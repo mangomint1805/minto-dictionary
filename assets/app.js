@@ -109,29 +109,34 @@
   function remember(w) { var r = J('md.recent', []).filter(function (x) { return x !== w; }); r.unshift(w); S('md.recent', r.slice(0, 20)); }
 
   /* ---------- hiển thị mục từ ---------- */
-  function senseHtml(s, i, n) {
-    var h = '<div class="sense"><div class="gw"><span>' + (n > 1 ? (i + 1) + '. ' : '') + esc(s.gw) + '</span><span class="lvl ' + esc(s.lv) + '">' + esc(s.lv) + '</span></div><div class="sb">';
-    h += '<p class="def">' + (s.gram ? '<span class="gram">' + esc(s.gram) + '</span>' : '') + esc(s.def) + '</p><p class="vi">' + esc(s.vi) + '</p>';
+  // kiểu Cambridge: dòng "từ · loại từ · (NGHĨA CHÍNH)", bậc + ngữ pháp, định nghĩa đậm, ví dụ gạch đầu dòng, khung kem cấu trúc / từ đi kèm
+  var SPK = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+  function senseHtml(s, i, n, word, pos) {
+    var h = '<div class="sense"><div class="gw"><b class="hw">' + esc(word) + '</b> <i class="ps">' + esc(pos) + '</i>' + (s.gw ? ' <span class="g">(' + esc(s.gw) + ')</span>' : '') + '</div><div class="sb">';
+    h += '<div class="dl">' + (s.lv ? '<span class="lvl ' + esc(s.lv) + '" title="Bậc CEFR">' + esc(s.lv) + '</span>' : '') + (s.gram ? '<span class="gram">' + esc(s.gram) + '</span>' : '') + '</div>';
+    h += '<p class="def">' + esc(s.def) + ':</p><p class="vi">' + esc(s.vi) + '</p>';
     if (s.ex && s.ex.length) h += '<ul class="ex">' + s.ex.map(function (x) { return '<li><span class="en">' + esc(x.en) + '</span><span class="tr">' + esc(x.vi) + '</span></li>'; }).join('') + '</ul>';
-    if (s.pat && s.pat.length) h += '<div class="box"><h3>Cấu trúc</h3><div class="pat">' + s.pat.map(function (p) { return '<span>' + esc(p) + '</span>'; }).join('') + '</div></div>';
-    if (s.col && s.col.length) h += '<div class="box"><h3>Từ hay đi kèm</h3>' + s.col.map(function (c) { return '<p class="col"><b>' + esc(c.t) + ':</b><span>' + c.w.map(esc).join(' · ') + '</span></p>'; }).join('') + '</div>';
+    var more = '';
+    if (s.pat && s.pat.length) more += '<h3>Cấu trúc</h3><div class="pat">' + s.pat.map(function (p) { return '<span>' + esc(p) + '</span>'; }).join('') + '</div>';
+    if (s.col && s.col.length) more += '<h3>Từ hay đi kèm</h3>' + s.col.map(function (c) { return '<p class="col"><b>' + esc(c.t) + ':</b> <span>' + c.w.map(esc).join(' · ') + '</span></p>'; }).join('');
+    if (more) h += '<details class="more" open><summary>Cấu trúc &amp; từ hay đi kèm</summary><div class="mb">' + more + '</div></details>';
     return h + '</div></div>';
   }
   function words(list) { return (list || []).map(function (x) { var w = x.replace(/\s*\(.*\)\s*$/, '').trim(); return HAS[w.toLowerCase()] ? '<a href="' + link(w.toLowerCase()) + '">' + esc(x) + '</a>' : '<span style="margin-right:8px">' + esc(x) + '</span>'; }).join(' '); }
   function renderRich(d) {
     var saved = !!cards()[d.w];
     function alts(rg) { return [d[rg]].concat(d.entries.map(function (e) { return e[rg] || d[rg]; })); }
-    var h = '<article><header class="head"><h1>' + esc(disp(d.w, 1)) + '</h1><div class="prons">' +
-      '<span class="pron"><span class="rg">UK</span><button class="say uk" type="button" data-say="' + esc(d.w) + '" data-rg="uk" aria-label="Nghe giọng Anh">🔊</button><span class="ipa">' + ipaHtml(d.uk, alts('uk')) + '</span></span>' +
-      '<span class="pron"><span class="rg">US</span><button class="say" type="button" data-say="' + esc(d.w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">🔊</button><span class="ipa">' + ipaHtml(d.us, alts('us')) + '</span></span>' +
+    var h = '<article><header class="head"><h1>' + esc(disp(d.w, 1)) + '</h1><p class="hpos">' + d.entries.map(function (e) { return esc(e.pos); }).filter(function (x, k, A) { return A.indexOf(x) === k; }).join(', ') + '</p><div class="prons">' +
+      '<span class="pron"><span class="rg">UK</span><button class="say uk" type="button" data-say="' + esc(d.w) + '" data-rg="uk" aria-label="Nghe giọng Anh">' + SPK + '</button><span class="ipa">' + ipaHtml(d.uk, alts('uk')) + '</span></span>' +
+      '<span class="pron"><span class="rg">US</span><button class="say" type="button" data-say="' + esc(d.w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">' + SPK + '</button><span class="ipa">' + ipaHtml(d.us, alts('us')) + '</span></span>' +
       '<span class="lvl ' + esc(d.lv) + '" title="Bậc CEFR">' + esc(d.lv) + '</span></div>' +
       '<div class="tools"><button class="btn' + (saved ? ' on' : '') + '" type="button" id="sv">' + (saved ? '★ Đã lưu' : '☆ Lưu flashcard') + '</button><a class="btn" href="https://mangomint1805.github.io/cam/flashcards.html">🃏 Ôn flashcard</a></div>' +
       (d.entries.length > 1 ? '<nav class="posnav" aria-label="Từ loại">' + d.entries.map(function (e, i) { return '<a href="#p' + i + '" data-jump="p' + i + '">' + esc(e.pos) + (d.entries.filter(function (x) { return x.pos === e.pos; }).length > 1 ? ' (' + esc(e.senses[0].gw.toLowerCase()) + ')' : '') + '</a>'; }).join('') + '</nav>' : '') + '</header>';
     var multi = d.entries.some(function (e) { return e.uk; });
     d.entries.forEach(function (e, i) {
       h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(disp(d.w)) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + (e.forms ? '<span class="forms">' + esc(e.forms) + '</span>' : '') + '</div>';
-      if (multi) h += '<div class="prons epron">' + ['uk', 'us'].map(function (rg) { return '<span class="pron"><span class="rg">' + rg.toUpperCase() + '</span><button class="say' + (rg === 'uk' ? ' uk' : '') + '" type="button" data-say="' + esc(e.uk ? d.w + '~' + i : d.w) + '" data-rg="' + rg + '" aria-label="Nghe ' + esc(e.pos) + (rg === 'uk' ? ' giọng Anh' : ' giọng Mỹ') + '">🔊</button><span class="ipa">' + ipaHtml(e[rg] || d[rg], alts(rg)) + '</span></span>'; }).join('') + '</div>';
-      h += e.senses.map(function (s, j) { return senseHtml(s, j, e.senses.length); }).join('');
+      if (multi) h += '<div class="prons epron">' + ['uk', 'us'].map(function (rg) { return '<span class="pron"><span class="rg">' + rg.toUpperCase() + '</span><button class="say' + (rg === 'uk' ? ' uk' : '') + '" type="button" data-say="' + esc(e.uk ? d.w + '~' + i : d.w) + '" data-rg="' + rg + '" aria-label="Nghe ' + esc(e.pos) + (rg === 'uk' ? ' giọng Anh' : ' giọng Mỹ') + '">' + SPK + '</button><span class="ipa">' + ipaHtml(e[rg] || d[rg], alts(rg)) + '</span></span>'; }).join('') + '</div>';
+      h += e.senses.map(function (s, j) { return senseHtml(s, j, e.senses.length, disp(d.w), e.pos); }).join('');
       if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { return '<div class="phr"><b>' + esc(p.p) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
       h += '</section>';
     });
@@ -146,7 +151,7 @@
   }
   function renderBasic(w, b) {
     var POS = b[1];
-    main.innerHTML = '<article><header class="head"><h1>' + esc(w) + '</h1><div class="prons"><span class="pron"><button class="say uk" type="button" data-say="' + esc(w) + '" data-rg="uk" aria-label="Nghe giọng Anh">🔊</button><span class="rg">UK</span></span><span class="pron"><button class="say" type="button" data-say="' + esc(w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">🔊</button><span class="rg">US</span></span><span class="ipa">' + esc(b[0]) + '</span></div></header>' +
+    main.innerHTML = '<article><header class="head"><h1>' + esc(w) + '</h1><div class="prons"><span class="pron"><button class="say uk" type="button" data-say="' + esc(w) + '" data-rg="uk" aria-label="Nghe giọng Anh">' + SPK + '</button><span class="rg">UK</span></span><span class="pron"><button class="say" type="button" data-say="' + esc(w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">' + SPK + '</button><span class="rg">US</span></span><span class="ipa">' + esc(b[0]) + '</span></div></header>' +
       '<div class="basic">' + POS.map(function (p) { return '<p><em>' + esc(p[0]) + '</em> — ' + esc(p[1].join('; ')) + '</p>'; }).join('') + '</div><p class="muted">Từ này hiện mới có nghĩa ngắn gọn, chưa có ví dụ. Khi gõ tìm, từ nào có nhãn <b>có ví dụ</b> là có đủ từng nghĩa, ví dụ kèm dịch, cấu trúc và từ hay đi kèm.</p></article>';
   }
   function renderMissing(w) {
