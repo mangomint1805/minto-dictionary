@@ -1,0 +1,111 @@
+{
+  "w": "dread",
+  "uk": "/dred/",
+  "us": "/dred/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "dreaded, dreaded, dreading",
+      "senses": [
+        {
+          "gw": "FEEL WORRIED",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to feel very worried or afraid about something that is going to happen",
+          "vi": "sợ, ngại, lo sợ (điều sắp xảy ra)",
+          "ex": [
+            {
+              "en": "I'm dreading my job interview tomorrow.",
+              "vi": "Tôi đang rất sợ buổi phỏng vấn xin việc ngày mai."
+            },
+            {
+              "en": "She dreads going to the dentist.",
+              "vi": "Cô ấy rất ngại đi nha sĩ."
+            },
+            {
+              "en": "Many students dread the speaking part of the test.",
+              "vi": "Nhiều học viên sợ phần thi nói."
+            }
+          ],
+          "pat": [
+            "dread sth",
+            "dread doing sth",
+            "dread (that)…",
+            "dread sb doing sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "I dread to think",
+          "def": "used to say that you do not want to imagine something because it is probably bad",
+          "vi": "nghĩ đến thôi đã thấy sợ",
+          "ex": "I dread to think how much that dinner cost."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FEAR",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a strong feeling of fear about something that will or may happen",
+          "vi": "nỗi sợ, nỗi kinh hãi, nỗi lo sợ",
+          "ex": [
+            {
+              "en": "The thought of flying fills me with dread.",
+              "vi": "Cứ nghĩ đến chuyện đi máy bay là tôi sợ hãi."
+            },
+            {
+              "en": "He lived in dread of losing his job.",
+              "vi": "Anh ấy sống trong nỗi lo sợ mất việc."
+            },
+            {
+              "en": "She felt a sense of dread as the exam results were announced.",
+              "vi": "Cô ấy thấy lo sợ khi kết quả thi được công bố."
+            }
+          ],
+          "pat": [
+            "dread of sth/doing sth",
+            "in dread of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + dread",
+              "w": [
+                "fill sb with",
+                "feel",
+                "live in"
+              ]
+            },
+            {
+              "t": "Tính từ + dread",
+              "w": [
+                "growing",
+                "sense of",
+                "deep"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dreadful (adj)",
+    "dreadfully (adv)",
+    "dreaded (adj)"
+  ],
+  "syn": [
+    "fear",
+    "be afraid of",
+    "be terrified of"
+  ],
+  "opp": [
+    "look forward to"
+  ],
+  "note": "dread + V-ing: I dread going there (không nói \"dread to go\"), trừ cụm cố định \"I dread to think\". Nghĩa gần như ngược với look forward to (mong chờ)."
+}
