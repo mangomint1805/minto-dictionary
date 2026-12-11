@@ -1,0 +1,103 @@
+{
+  "w": "rumour",
+  "uk": "/ˈruː.mər/",
+  "us": "/ˈruː.mɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rumours (Anh-Mỹ: rumor, rumors)",
+      "senses": [
+        {
+          "gw": "UNOFFICIAL NEWS",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a story or piece of news that is passed from person to person but may not be true",
+          "vi": "tin đồn",
+          "ex": [
+            {
+              "en": "There are rumours that the company will close.",
+              "vi": "Có tin đồn công ty sắp đóng cửa."
+            },
+            {
+              "en": "I heard a strange rumour about our new boss.",
+              "vi": "Tôi nghe một tin đồn lạ về sếp mới của chúng ta."
+            },
+            {
+              "en": "Don't believe every rumour you hear.",
+              "vi": "Đừng tin mọi tin đồn bạn nghe được."
+            }
+          ],
+          "pat": [
+            "rumour that…",
+            "rumour about/of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + rumour",
+              "w": [
+                "hear",
+                "spread",
+                "start",
+                "deny",
+                "believe"
+              ]
+            },
+            {
+              "t": "Tính từ + rumour",
+              "w": [
+                "false",
+                "wild",
+                "persistent",
+                "unfounded"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "rumour has it (that)…",
+          "def": "people are saying that…",
+          "vi": "người ta đồn rằng…",
+          "ex": "Rumour has it that they're getting married next year."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "rumoured (thường chỉ dùng ở dạng bị động)",
+      "senses": [
+        {
+          "gw": "SAY UNOFFICIALLY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "if something is rumoured, people are saying it is true, but nobody knows for sure",
+          "vi": "có tin đồn rằng, người ta đồn rằng",
+          "ex": [
+            {
+              "en": "It is rumoured that the singer will retire soon.",
+              "vi": "Có tin đồn cô ca sĩ sắp giải nghệ."
+            },
+            {
+              "en": "He is rumoured to be extremely rich.",
+              "vi": "Người ta đồn ông ấy cực kỳ giàu có."
+            }
+          ],
+          "pat": [
+            "it is rumoured that…",
+            "be rumoured to be/do sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "gossip",
+    "hearsay",
+    "whisper"
+  ],
+  "opp": [],
+  "note": "Anh-Mỹ viết rumor. Động từ gần như chỉ dùng bị động: He is rumoured to be rich / It is rumoured that… (KHÔNG nói \"People rumour that…\"). \"Tung tin đồn\" = spread a rumour."
+}

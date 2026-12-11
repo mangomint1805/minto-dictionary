@@ -1,0 +1,110 @@
+{
+  "w": "deaf",
+  "uk": "/def/",
+  "us": "/def/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "deafer, deafest",
+      "senses": [
+        {
+          "gw": "CANNOT HEAR",
+          "lv": "B1",
+          "def": "not able to hear, or not able to hear well",
+          "vi": "điếc, khiếm thính",
+          "ex": [
+            {
+              "en": "My grandmother is a bit deaf, so please speak loudly.",
+              "vi": "Bà tôi hơi lãng tai nên hãy nói to lên nhé."
+            },
+            {
+              "en": "He was born deaf and uses sign language.",
+              "vi": "Anh ấy bị điếc bẩm sinh và dùng ngôn ngữ ký hiệu."
+            },
+            {
+              "en": "Loud music can make you go deaf.",
+              "vi": "Nhạc quá to có thể làm bạn bị điếc."
+            }
+          ],
+          "pat": [
+            "go deaf",
+            "be deaf in one ear"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + deaf",
+              "w": [
+                "completely",
+                "partially",
+                "profoundly",
+                "a bit"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT LISTENING",
+          "lv": "C2",
+          "gram": "not before noun",
+          "def": "not willing to listen to something",
+          "vi": "làm ngơ, bỏ ngoài tai",
+          "ex": [
+            {
+              "en": "The government was deaf to the people's complaints.",
+              "vi": "Chính phủ làm ngơ trước những lời phàn nàn của người dân."
+            }
+          ],
+          "pat": [
+            "be deaf to sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "fall on deaf ears",
+          "def": "if advice or a request falls on deaf ears, people ignore it",
+          "vi": "nói như nước đổ lá khoai, bị bỏ ngoài tai",
+          "ex": "My warnings fell on deaf ears."
+        },
+        {
+          "p": "turn a deaf ear (to sth)",
+          "def": "to refuse to listen to something",
+          "vi": "làm ngơ, giả điếc",
+          "ex": "He turned a deaf ear to her advice."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PEOPLE",
+          "lv": "B2",
+          "gram": "[plural]",
+          "def": "the deaf: people who cannot hear",
+          "vi": "người khiếm thính, người điếc",
+          "ex": [
+            {
+              "en": "The school teaches sign language to the deaf.",
+              "vi": "Trường dạy ngôn ngữ ký hiệu cho người khiếm thính."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deafness (n)",
+    "deafen (v)",
+    "deafening (adj)"
+  ],
+  "syn": [
+    "hard of hearing",
+    "hearing-impaired"
+  ],
+  "opp": [
+    "hearing"
+  ],
+  "note": "deaf đọc là /def/ (giống \"đéf\"), không đọc \"đíp\". Nói lịch sự về người nghe kém: hard of hearing."
+}

@@ -1,0 +1,135 @@
+{
+  "w": "melt",
+  "uk": "/melt/",
+  "us": "/melt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "melted, melted, melting",
+      "senses": [
+        {
+          "gw": "BECOME LIQUID",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to change from a solid to a liquid because of heat; to make something do this",
+          "vi": "tan, chảy; làm tan, làm chảy",
+          "ex": [
+            {
+              "en": "The ice cream melted in the hot sun.",
+              "vi": "Kem bị chảy dưới nắng nóng."
+            },
+            {
+              "en": "Melt the butter in a small pan.",
+              "vi": "Đun chảy bơ trong một cái chảo nhỏ."
+            },
+            {
+              "en": "Rising temperatures are melting the polar ice.",
+              "vi": "Nhiệt độ tăng đang làm băng ở hai cực tan chảy."
+            }
+          ],
+          "col": [
+            {
+              "t": "melt + trạng từ",
+              "w": [
+                "quickly",
+                "slowly",
+                "completely"
+              ]
+            },
+            {
+              "t": "Danh từ + melt",
+              "w": [
+                "ice",
+                "snow",
+                "butter",
+                "chocolate",
+                "glaciers"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FEELINGS",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to become, or make someone become, kinder and less angry",
+          "vi": "mềm lòng, làm xiêu lòng",
+          "ex": [
+            {
+              "en": "Her heart melted when she saw the little puppy.",
+              "vi": "Cô ấy mềm lòng khi nhìn thấy chú cún nhỏ."
+            },
+            {
+              "en": "His smile melted my anger.",
+              "vi": "Nụ cười của anh ấy làm cơn giận của tôi tan biến."
+            }
+          ]
+        },
+        {
+          "gw": "DISAPPEAR",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to slowly disappear",
+          "vi": "tan biến, dần biến mất",
+          "ex": [
+            {
+              "en": "The crowd melted away when the rain started.",
+              "vi": "Đám đông tản dần khi trời bắt đầu mưa."
+            },
+            {
+              "en": "My worries melted away on holiday.",
+              "vi": "Mọi lo lắng của tôi tan biến trong kỳ nghỉ."
+            }
+          ],
+          "pat": [
+            "melt away",
+            "melt into sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "melt in your mouth",
+          "def": "(of food) to be very soft and delicious",
+          "vi": "mềm tan trong miệng",
+          "ex": "This cake just melts in your mouth."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: melts",
+      "senses": [
+        {
+          "gw": "ICE TURNING TO WATER",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the process of snow or ice changing into water; the water produced",
+          "vi": "sự tan (băng, tuyết); nước từ băng tuyết tan",
+          "ex": [
+            {
+              "en": "The spring melt causes rivers to rise.",
+              "vi": "Băng tuyết tan vào mùa xuân làm nước sông dâng lên."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "meltdown (n)",
+    "melting (adj)",
+    "molten (adj)"
+  ],
+  "syn": [
+    "thaw",
+    "dissolve",
+    "soften"
+  ],
+  "opp": [
+    "freeze",
+    "solidify"
+  ],
+  "note": "melt (tan chảy do nhiệt: đá, bơ, sô-cô-la) khác dissolve (tan trong nước: đường, muối). \"Đường tan trong nước\" là sugar dissolves in water, KHÔNG dùng melt."
+}

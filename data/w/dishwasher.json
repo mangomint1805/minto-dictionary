@@ -1,0 +1,75 @@
+{
+  "w": "dishwasher",
+  "uk": "/ˈdɪʃˌwɒʃ.ər/",
+  "us": "/ˈdɪʃˌwɑː.ʃɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dishwashers",
+      "senses": [
+        {
+          "gw": "MACHINE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a machine that washes plates, cups, knives, forks, etc.",
+          "vi": "máy rửa bát",
+          "ex": [
+            {
+              "en": "Can you put the dirty cups in the dishwasher?",
+              "vi": "Con bỏ mấy cái cốc bẩn vào máy rửa bát được không?"
+            },
+            {
+              "en": "The apartment comes with a fridge, an oven and a dishwasher.",
+              "vi": "Căn hộ có sẵn tủ lạnh, lò nướng và máy rửa bát."
+            },
+            {
+              "en": "Is this pan safe to put in the dishwasher?",
+              "vi": "Cái chảo này cho vào máy rửa bát có được không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + dishwasher",
+              "w": [
+                "load",
+                "empty",
+                "unload",
+                "run",
+                "put sth in"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person whose job is to wash plates and pans, for example in a restaurant",
+          "vi": "người rửa bát (ở nhà hàng)",
+          "ex": [
+            {
+              "en": "He worked as a dishwasher in a hotel kitchen while he was a student.",
+              "vi": "Hồi còn là sinh viên, anh ấy làm rửa bát trong bếp một khách sạn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "dishwasher-safe",
+          "def": "can be washed in a dishwasher without being damaged",
+          "vi": "dùng được trong máy rửa bát",
+          "ex": "All of these bowls are dishwasher-safe."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dish (n)",
+    "wash (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "load/empty the dishwasher = xếp bát vào / lấy bát ra khỏi máy rửa bát. Ở Anh hay nói \"do the washing-up\" (rửa bát bằng tay)."
+}

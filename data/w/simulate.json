@@ -1,0 +1,72 @@
+{
+  "w": "simulate",
+  "uk": "/ˈsɪm.jə.leɪt/",
+  "us": "/ˈsɪm.jə.leɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "simulated, simulated, simulating",
+      "senses": [
+        {
+          "gw": "COPY CONDITIONS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make something happen or look like something real, often using a computer, for training or testing",
+          "vi": "mô phỏng",
+          "ex": [
+            {
+              "en": "The program simulates the effects of an earthquake on buildings.",
+              "vi": "Chương trình mô phỏng tác động của động đất lên các toà nhà."
+            },
+            {
+              "en": "Pilots train in machines that simulate real flying conditions.",
+              "vi": "Phi công tập luyện trong máy mô phỏng điều kiện bay thật."
+            },
+            {
+              "en": "The test simulates a real TOEIC exam.",
+              "vi": "Bài kiểm tra mô phỏng một đề thi TOEIC thật."
+            }
+          ],
+          "col": [
+            {
+              "t": "simulate + danh từ",
+              "w": [
+                "conditions",
+                "the effects",
+                "a situation",
+                "an environment"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRETEND",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "(formal) to pretend to have a feeling",
+          "vi": "giả vờ, làm ra vẻ (trang trọng)",
+          "ex": [
+            {
+              "en": "She tried to simulate interest in his stories.",
+              "vi": "Cô ấy cố tỏ ra quan tâm đến những câu chuyện của anh ta."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "simulation (n)",
+    "simulator (n)",
+    "simulated (adj)"
+  ],
+  "syn": [
+    "imitate",
+    "reproduce",
+    "copy",
+    "fake"
+  ],
+  "opp": [],
+  "note": "Đừng nhầm simulate (mô phỏng) với stimulate (kích thích). Danh từ: simulation (sự mô phỏng); thiết bị: simulator (máy mô phỏng)."
+}

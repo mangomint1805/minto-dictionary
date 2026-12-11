@@ -1,0 +1,72 @@
+{
+  "w": "first-name",
+  "uk": "/ˈfɜːst ˌneɪm/",
+  "us": "/ˈfɝːst ˌneɪm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: first names",
+      "senses": [
+        {
+          "gw": "PERSONAL NAME",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "the name that was given to you when you were born, that comes before your family name",
+          "vi": "tên (gọi), tên riêng",
+          "ex": [
+            {
+              "en": "What's your first name?",
+              "vi": "Tên của bạn là gì?"
+            },
+            {
+              "en": "Please write your first name and surname in capital letters.",
+              "vi": "Vui lòng viết tên và họ bằng chữ in hoa."
+            },
+            {
+              "en": "My first name is Lan, and my family name is Nguyễn.",
+              "vi": "Tên tôi là Lan, còn họ là Nguyễn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "INFORMAL",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "used to describe a relationship in which people call each other by their first names, showing they are friendly and informal",
+          "vi": "thân mật (gọi nhau bằng tên)",
+          "ex": [
+            {
+              "en": "After a few weeks, we were on first-name terms with our manager.",
+              "vi": "Sau vài tuần, chúng tôi đã gọi quản lý bằng tên một cách thân mật."
+            },
+            {
+              "en": "Staff and customers are on a first-name basis at this café.",
+              "vi": "Ở quán cà phê này nhân viên và khách gọi nhau bằng tên."
+            }
+          ],
+          "pat": [
+            "be on first-name terms (with sb)",
+            "be on a first-name basis (with sb)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "given name",
+    "forename"
+  ],
+  "opp": [
+    "surname",
+    "family name",
+    "last name"
+  ],
+  "note": "Danh từ thường viết rời: first name (không gạch nối). Gạch nối chỉ dùng khi đứng trước danh từ: first-name terms. Người Việt hay nhầm: first name là TÊN (Lan), KHÔNG phải họ (Nguyễn); họ là surname / last name / family name."
+}

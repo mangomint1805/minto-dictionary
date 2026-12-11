@@ -1,0 +1,109 @@
+{
+  "w": "mineral",
+  "uk": "/ˈmɪn.ər.əl/",
+  "us": "/ˈmɪn.ɚ.əl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: minerals",
+      "senses": [
+        {
+          "gw": "IN THE GROUND",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a natural substance such as coal, gold or salt that is found in rocks or the ground",
+          "vi": "khoáng sản, khoáng vật",
+          "ex": [
+            {
+              "en": "The country is rich in minerals such as copper and iron.",
+              "vi": "Đất nước này giàu khoáng sản như đồng và sắt."
+            },
+            {
+              "en": "Mining companies are searching for valuable minerals.",
+              "vi": "Các công ty khai mỏ đang tìm kiếm khoáng sản có giá trị."
+            },
+            {
+              "en": "Quartz is one of the most common minerals.",
+              "vi": "Thạch anh là một trong những khoáng vật phổ biến nhất."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + mineral",
+              "w": [
+                "extract",
+                "mine",
+                "discover",
+                "explore for"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN FOOD",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a chemical substance such as iron or calcium that your body needs to stay healthy",
+          "vi": "chất khoáng",
+          "ex": [
+            {
+              "en": "Fruit and vegetables are full of vitamins and minerals.",
+              "vi": "Trái cây và rau củ giàu vitamin và khoáng chất."
+            },
+            {
+              "en": "Calcium is an important mineral for strong bones.",
+              "vi": "Canxi là khoáng chất quan trọng giúp xương chắc khoẻ."
+            }
+          ],
+          "pat": [
+            "vitamins and minerals"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FROM MINERALS",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "containing or relating to minerals",
+          "vi": "(thuộc) khoáng, có khoáng chất",
+          "ex": [
+            {
+              "en": "Would you like still or sparkling mineral water?",
+              "vi": "Bạn muốn nước khoáng không ga hay có ga?"
+            },
+            {
+              "en": "The region has huge mineral resources.",
+              "vi": "Vùng này có nguồn tài nguyên khoáng sản rất lớn."
+            }
+          ],
+          "col": [
+            {
+              "t": "mineral + danh từ",
+              "w": [
+                "water",
+                "resources",
+                "deposits",
+                "wealth",
+                "oil"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mineralogy (n)",
+    "mineralize (v)"
+  ],
+  "syn": [
+    "ore",
+    "nutrient"
+  ],
+  "opp": []
+}

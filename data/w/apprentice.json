@@ -1,0 +1,89 @@
+{
+  "w": "apprentice",
+  "uk": "/əˈpren.tɪs/",
+  "us": "/əˈpren.t̬ɪs/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: apprentices",
+      "senses": [
+        {
+          "gw": "LEARNER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person, usually young, who works for an employer for a fixed time to learn a skill or trade",
+          "vi": "người học việc, thợ học nghề",
+          "ex": [
+            {
+              "en": "He started as an apprentice in a car repair shop.",
+              "vi": "Anh ấy khởi đầu là thợ học việc trong một tiệm sửa xe."
+            },
+            {
+              "en": "The company takes on ten apprentices every year.",
+              "vi": "Mỗi năm công ty nhận mười người học việc."
+            },
+            {
+              "en": "She is an apprentice electrician.",
+              "vi": "Cô ấy là thợ điện học việc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + apprentice",
+              "w": [
+                "take on",
+                "train",
+                "work as"
+              ]
+            },
+            {
+              "t": "apprentice + danh từ",
+              "w": [
+                "electrician",
+                "chef",
+                "plumber",
+                "carpenter"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "apprenticed, apprenticed, apprenticing",
+      "senses": [
+        {
+          "gw": "SEND TO LEARN",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to arrange for someone to work as an apprentice",
+          "vi": "cho (ai) đi học việc",
+          "ex": [
+            {
+              "en": "At fifteen, he was apprenticed to a carpenter.",
+              "vi": "Năm mười lăm tuổi, cậu được gửi đi học việc ở chỗ một thợ mộc."
+            }
+          ],
+          "pat": [
+            "be apprenticed to sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "apprenticeship (n)"
+  ],
+  "syn": [
+    "trainee",
+    "learner",
+    "beginner",
+    "novice"
+  ],
+  "opp": [
+    "master",
+    "expert"
+  ]
+}

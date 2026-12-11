@@ -1,0 +1,58 @@
+{
+  "w": "neural",
+  "uk": "/ˈnjʊə.rəl/",
+  "us": "/ˈnʊr.əl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "OF NERVES",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "relating to the nerves or the nervous system",
+          "vi": "(thuộc) thần kinh",
+          "ex": [
+            {
+              "en": "The study measured neural activity in the brain.",
+              "vi": "Nghiên cứu đo hoạt động thần kinh trong não."
+            },
+            {
+              "en": "Learning a new skill builds new neural connections.",
+              "vi": "Học một kỹ năng mới tạo ra những kết nối thần kinh mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "neural + danh từ",
+              "w": [
+                "activity",
+                "connections",
+                "pathways",
+                "development"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "neural network",
+          "def": "a computer system designed to work in a way similar to the human brain",
+          "vi": "mạng nơ-ron (nhân tạo)",
+          "ex": "The app uses a neural network to recognise faces."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "neuron (n)",
+    "neurology (n)",
+    "nerve (n)"
+  ],
+  "syn": [
+    "nervous"
+  ],
+  "opp": []
+}

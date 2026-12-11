@@ -1,0 +1,122 @@
+{
+  "w": "withdrawal",
+  "uk": "/wɪðˈdrɔː.əl/",
+  "us": "/wɪðˈdrɑː.əl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: withdrawals",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the act of taking money out of a bank account, or the amount you take out",
+          "vi": "sự rút tiền, khoản tiền rút",
+          "ex": [
+            {
+              "en": "You can make withdrawals at any cash machine.",
+              "vi": "Bạn có thể rút tiền ở bất kỳ cây ATM nào."
+            },
+            {
+              "en": "There is a daily withdrawal limit of 10 million dong.",
+              "vi": "Hạn mức rút tiền mỗi ngày là 10 triệu đồng."
+            },
+            {
+              "en": "The bank charges a small fee for each withdrawal.",
+              "vi": "Ngân hàng thu một khoản phí nhỏ cho mỗi lần rút tiền."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + withdrawal",
+              "w": [
+                "make"
+              ]
+            },
+            {
+              "t": "withdrawal + danh từ",
+              "w": [
+                "limit",
+                "fee",
+                "slip"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MOVING AWAY",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the act of moving soldiers away from a place, or of no longer taking part in something",
+          "vi": "sự rút quân, sự rút lui, sự rút khỏi",
+          "ex": [
+            {
+              "en": "The government announced the withdrawal of troops from the area.",
+              "vi": "Chính phủ tuyên bố rút quân khỏi khu vực."
+            },
+            {
+              "en": "His withdrawal from the race surprised everyone.",
+              "vi": "Việc anh ấy rút khỏi cuộc đua khiến mọi người bất ngờ."
+            }
+          ],
+          "pat": [
+            "withdrawal from sth"
+          ]
+        },
+        {
+          "gw": "TAKING BACK",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "the act of stopping something from being available or no longer giving it",
+          "vi": "sự thu hồi, sự rút lại",
+          "ex": [
+            {
+              "en": "The faulty product led to its withdrawal from shops.",
+              "vi": "Sản phẩm lỗi khiến nó bị thu hồi khỏi các cửa hàng."
+            },
+            {
+              "en": "The withdrawal of funding forced the project to stop.",
+              "vi": "Việc rút tài trợ buộc dự án phải dừng lại."
+            }
+          ]
+        },
+        {
+          "gw": "DRUGS",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the unpleasant physical and mental effects when you stop taking a drug that your body depends on",
+          "vi": "(hội chứng) cai, triệu chứng khi ngừng dùng chất gây nghiện",
+          "ex": [
+            {
+              "en": "He had headaches as a withdrawal symptom after giving up coffee.",
+              "vi": "Anh ấy bị đau đầu, một triệu chứng khi bỏ cà phê."
+            }
+          ],
+          "col": [
+            {
+              "t": "withdrawal + danh từ",
+              "w": [
+                "symptoms"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "withdraw (v)",
+    "withdrawn (adj)"
+  ],
+  "syn": [
+    "removal",
+    "retreat",
+    "exit"
+  ],
+  "opp": [
+    "deposit"
+  ],
+  "note": "TOEIC hay gặp: rút tiền = withdraw money / make a withdrawal; gửi tiền = deposit money / make a deposit."
+}

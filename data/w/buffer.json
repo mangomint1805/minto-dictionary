@@ -1,0 +1,104 @@
+{
+  "w": "buffer",
+  "uk": "/ˈbʌf.ər/",
+  "us": "/ˈbʌf.ɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: buffers",
+      "senses": [
+        {
+          "gw": "PROTECTION",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "something that protects a person or thing from harm or from the bad effects of something else",
+          "vi": "vật đệm, lớp đệm, vùng đệm (để bảo vệ)",
+          "ex": [
+            {
+              "en": "Savings act as a buffer against sudden job loss.",
+              "vi": "Tiền tiết kiệm đóng vai trò như tấm đệm khi bất ngờ mất việc."
+            },
+            {
+              "en": "A row of trees forms a buffer between the factory and the houses.",
+              "vi": "Một hàng cây tạo thành vùng đệm giữa nhà máy và khu nhà ở."
+            }
+          ],
+          "pat": [
+            "a buffer against sth",
+            "a buffer between A and B"
+          ],
+          "col": [
+            {
+              "t": "Động từ + buffer",
+              "w": [
+                "act as",
+                "serve as",
+                "provide",
+                "create"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a place in a computer's memory where information is kept for a short time while it is being moved or used",
+          "vi": "bộ đệm",
+          "ex": [
+            {
+              "en": "The video keeps stopping while the buffer fills up.",
+              "vi": "Video cứ dừng lại trong lúc bộ đệm đang nạp."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "buffer zone",
+          "def": "an area between two places, groups or countries that keeps them apart",
+          "vi": "vùng đệm",
+          "ex": "The UN created a buffer zone between the two armies."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "buffered, buffered, buffering",
+      "senses": [
+        {
+          "gw": "PROTECT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to protect someone or something from harm, or to make a bad effect less strong",
+          "vi": "che chắn, làm giảm tác động xấu",
+          "ex": [
+            {
+              "en": "Strong exports helped buffer the economy against the crisis.",
+              "vi": "Xuất khẩu mạnh đã giúp nền kinh tế giảm bớt tác động của khủng hoảng."
+            },
+            {
+              "en": "Wetlands buffer the coast from storm waves.",
+              "vi": "Vùng đất ngập nước che chắn bờ biển khỏi sóng bão."
+            }
+          ],
+          "pat": [
+            "buffer sb/sth against/from sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "buffering (n)"
+  ],
+  "syn": [
+    "cushion",
+    "shield",
+    "barrier",
+    "protection"
+  ],
+  "opp": [],
+  "note": "Khi xem video, \"đang buffering\" nghĩa là máy đang nạp dữ liệu vào bộ đệm (đang tải), không phải lỗi."
+}

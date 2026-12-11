@@ -1,0 +1,108 @@
+{
+  "w": "worm",
+  "uk": "/wɜːm/",
+  "us": "/wɝːm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: worms",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a small animal with a long, thin, soft body and no legs, that lives in the soil",
+          "vi": "con giun, con sâu",
+          "ex": [
+            {
+              "en": "The birds were pulling worms out of the wet grass.",
+              "vi": "Lũ chim đang lôi giun ra khỏi bãi cỏ ướt."
+            },
+            {
+              "en": "Worms help to keep the soil healthy.",
+              "vi": "Giun giúp giữ cho đất màu mỡ."
+            },
+            {
+              "en": "There's a worm in my apple!",
+              "vi": "Có con sâu trong quả táo của tôi!"
+            }
+          ],
+          "col": [
+            {
+              "t": "Loại + worm",
+              "w": [
+                "earth",
+                "silk",
+                "tape"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a computer program that copies itself and spreads through a network, often causing damage",
+          "vi": "sâu máy tính",
+          "ex": [
+            {
+              "en": "The worm spread to thousands of computers in one night.",
+              "vi": "Con sâu máy tính đã lây sang hàng nghìn máy chỉ trong một đêm."
+            },
+            {
+              "en": "Update your software to protect it from worms and viruses.",
+              "vi": "Hãy cập nhật phần mềm để bảo vệ máy khỏi sâu và virus."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a can of worms",
+          "def": "a situation that causes a lot of new problems when you start dealing with it",
+          "vi": "một mớ rắc rối, chuyện phức tạp khó lường",
+          "ex": "Asking about the money opened a real can of worms."
+        },
+        {
+          "p": "the early bird catches the worm",
+          "def": "people who start early have a better chance of success",
+          "vi": "trâu chậm uống nước đục",
+          "ex": "Get there at 7 a.m. – the early bird catches the worm!"
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "wormed, wormed, worming",
+      "senses": [
+        {
+          "gw": "MOVE SLOWLY",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to move slowly through a small or crowded space by twisting and pushing",
+          "vi": "len lỏi, luồn lách",
+          "ex": [
+            {
+              "en": "She wormed her way through the crowd to the front.",
+              "vi": "Cô ấy len lỏi qua đám đông lên phía trước."
+            },
+            {
+              "en": "He managed to worm his way into the boss's favour.",
+              "vi": "Anh ta tìm cách lấy lòng sếp."
+            }
+          ],
+          "pat": [
+            "worm your way through/into sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wormy (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Worm là giun/sâu không chân (giun đất, sâu trong trái cây). Sâu bướm có chân là caterpillar; sâu bọ nói chung là insect/bug."
+}

@@ -1,0 +1,161 @@
+{
+  "w": "grind",
+  "uk": "/ɡraɪnd/",
+  "us": "/ɡraɪnd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "ground, ground, grinding",
+      "senses": [
+        {
+          "gw": "CRUSH",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to break something into very small pieces or powder, using a machine or by rubbing it between hard surfaces",
+          "vi": "xay, nghiền",
+          "ex": [
+            {
+              "en": "I grind the coffee beans every morning.",
+              "vi": "Sáng nào tôi cũng xay hạt cà phê."
+            },
+            {
+              "en": "The wheat is ground into flour.",
+              "vi": "Lúa mì được xay thành bột."
+            },
+            {
+              "en": "Grind the pepper just before you add it.",
+              "vi": "Xay tiêu ngay trước khi cho vào."
+            }
+          ],
+          "pat": [
+            "grind sth into/to sth",
+            "grind sth up"
+          ],
+          "col": [
+            {
+              "t": "grind + danh từ",
+              "w": [
+                "coffee",
+                "pepper",
+                "meat",
+                "wheat",
+                "spices"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SHARPEN/SMOOTH",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make something sharp or smooth by rubbing it against a hard surface",
+          "vi": "mài",
+          "ex": [
+            {
+              "en": "He ground the knife until it was very sharp.",
+              "vi": "Anh ấy mài con dao cho đến khi thật bén."
+            },
+            {
+              "en": "The lenses are ground by hand.",
+              "vi": "Các thấu kính được mài bằng tay."
+            }
+          ]
+        },
+        {
+          "gw": "PRESS HARD",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to press something down hard and turn it",
+          "vi": "dí, nghiến, chà mạnh",
+          "ex": [
+            {
+              "en": "He grinds his teeth in his sleep.",
+              "vi": "Anh ấy nghiến răng khi ngủ."
+            },
+            {
+              "en": "She ground her cigarette into the ashtray.",
+              "vi": "Cô ấy dí mạnh điếu thuốc vào gạt tàn."
+            }
+          ],
+          "pat": [
+            "grind your teeth"
+          ]
+        },
+        {
+          "gw": "MOVE SLOWLY",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of a machine or process) to move or work slowly with a lot of noise or difficulty",
+          "vi": "chạy ì ạch, nặng nề",
+          "ex": [
+            {
+              "en": "The old bus ground slowly up the hill.",
+              "vi": "Chiếc xe buýt cũ ì ạch leo lên dốc."
+            },
+            {
+              "en": "Traffic ground to a halt during the storm.",
+              "vi": "Giao thông bị tê liệt trong cơn bão."
+            }
+          ],
+          "pat": [
+            "grind to a halt"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "grind to a halt",
+          "def": "to slowly stop moving or working completely",
+          "vi": "dần dần đình trệ, tê liệt",
+          "ex": "Production ground to a halt when the power failed."
+        },
+        {
+          "p": "grind sb down",
+          "def": "to make someone feel tired and unhappy over a long time",
+          "vi": "làm ai kiệt sức, mòn mỏi",
+          "ex": "Years of hard work had ground her down."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "không đếm được (thường dùng the grind)",
+      "senses": [
+        {
+          "gw": "BORING WORK",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "work or activity that is hard, boring and repeated every day",
+          "vi": "công việc nhàm chán, cực nhọc lặp đi lặp lại",
+          "ex": [
+            {
+              "en": "I'm not looking forward to going back to the daily grind.",
+              "vi": "Tôi chẳng mong quay lại guồng công việc nhàm chán hằng ngày."
+            },
+            {
+              "en": "Studying for exams can be a real grind.",
+              "vi": "Ôn thi có thể thật sự là việc cực nhọc."
+            }
+          ],
+          "pat": [
+            "the daily grind"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "grinder (n)",
+    "grinding (adj)",
+    "ground (adj)"
+  ],
+  "syn": [
+    "crush",
+    "mill",
+    "sharpen",
+    "routine (n)"
+  ],
+  "opp": [],
+  "note": "Quá khứ là ground /ɡraʊnd/, trùng với ground (mặt đất): ground coffee = cà phê xay. Trong game, \"cày\" (grind) cũng là từ này."
+}

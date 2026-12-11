@@ -1,0 +1,70 @@
+{
+  "w": "pollutant",
+  "uk": "/pəˈluː.tənt/",
+  "us": "/pəˈluː.tənt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pollutants",
+      "senses": [
+        {
+          "gw": "HARMFUL SUBSTANCE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a substance that makes air, water or land dirty and harmful",
+          "vi": "chất gây ô nhiễm",
+          "ex": [
+            {
+              "en": "Cars release harmful pollutants into the air.",
+              "vi": "Ô tô thải các chất gây ô nhiễm độc hại vào không khí."
+            },
+            {
+              "en": "The river contains high levels of chemical pollutants.",
+              "vi": "Dòng sông chứa hàm lượng chất ô nhiễm hoá học cao."
+            },
+            {
+              "en": "Trees help to remove pollutants from the atmosphere.",
+              "vi": "Cây xanh giúp loại bỏ chất ô nhiễm khỏi khí quyển."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + pollutant",
+              "w": [
+                "release",
+                "emit",
+                "reduce",
+                "remove",
+                "filter"
+              ]
+            },
+            {
+              "t": "Tính từ + pollutant",
+              "w": [
+                "harmful",
+                "toxic",
+                "industrial",
+                "air",
+                "chemical"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pollute (v)",
+    "pollution (n)",
+    "polluted (adj)",
+    "polluter (n)"
+  ],
+  "syn": [
+    "contaminant",
+    "toxin",
+    "emission"
+  ],
+  "opp": [],
+  "note": "Phân biệt: pollution = sự ô nhiễm (không đếm được); pollutant = chất gây ô nhiễm (đếm được, thường số nhiều)."
+}

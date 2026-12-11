@@ -1,0 +1,127 @@
+{
+  "w": "drone",
+  "uk": "/drəʊn/",
+  "us": "/droʊn/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: drones",
+      "senses": [
+        {
+          "gw": "AIRCRAFT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an aircraft without a pilot that is controlled from the ground, used for taking photos, delivering goods or military purposes",
+          "vi": "máy bay không người lái, drone",
+          "ex": [
+            {
+              "en": "The wedding was filmed with a drone.",
+              "vi": "Đám cưới được quay bằng flycam."
+            },
+            {
+              "en": "Some companies are testing drones to deliver small parcels.",
+              "vi": "Một số công ty đang thử nghiệm máy bay không người lái để giao bưu kiện nhỏ."
+            },
+            {
+              "en": "Flying a drone near the airport is not allowed.",
+              "vi": "Không được thả máy bay không người lái gần sân bay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + drone",
+              "w": [
+                "fly",
+                "operate",
+                "launch",
+                "control"
+              ]
+            },
+            {
+              "t": "drone + danh từ",
+              "w": [
+                "footage",
+                "delivery",
+                "strike",
+                "pilot"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SOUND",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "a low, continuous sound that does not change",
+          "vi": "tiếng vo ve, tiếng ù ù đều đều",
+          "ex": [
+            {
+              "en": "I could hear the drone of traffic from the motorway.",
+              "vi": "Tôi nghe thấy tiếng xe cộ ù ù từ đường cao tốc."
+            }
+          ],
+          "pat": [
+            "the drone of sth"
+          ]
+        },
+        {
+          "gw": "BEE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a male bee that does no work",
+          "vi": "ong đực",
+          "ex": [
+            {
+              "en": "Drones do not collect honey.",
+              "vi": "Ong đực không đi lấy mật."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "droned, droned, droning",
+      "senses": [
+        {
+          "gw": "MAKE A SOUND",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to make a low, continuous sound",
+          "vi": "kêu vo ve, kêu ù ù",
+          "ex": [
+            {
+              "en": "A plane droned overhead.",
+              "vi": "Một chiếc máy bay kêu ù ù trên đầu."
+            }
+          ]
+        },
+        {
+          "gw": "TALK BORINGLY",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to talk for a long time in a boring way",
+          "vi": "nói đều đều, lải nhải",
+          "ex": [
+            {
+              "en": "The speaker droned on for over an hour.",
+              "vi": "Diễn giả nói đều đều suốt hơn một tiếng."
+            }
+          ],
+          "pat": [
+            "drone on (about sth)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "unmanned aerial vehicle (UAV)",
+    "hum",
+    "buzz"
+  ],
+  "opp": [],
+  "note": "Người Việt hay gọi \"flycam\", nhưng trong tiếng Anh chuẩn từ thông dụng là drone."
+}

@@ -1,0 +1,58 @@
+{
+  "w": "centigrade",
+  "uk": "/ˈsen.tɪ.ɡreɪd/",
+  "us": "/ˈsen.t̬ə.ɡreɪd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "TEMPERATURE",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "a scale for measuring temperature, in which water freezes at 0 degrees and boils at 100 degrees",
+          "vi": "độ C, thang nhiệt độ bách phân",
+          "ex": [
+            {
+              "en": "Temperatures will reach 35 degrees centigrade today.",
+              "vi": "Hôm nay nhiệt độ sẽ lên tới 35 độ C."
+            },
+            {
+              "en": "Water boils at 100 degrees centigrade.",
+              "vi": "Nước sôi ở 100 độ C."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TEMPERATURE",
+          "lv": "B1",
+          "def": "measured on the centigrade scale",
+          "vi": "(thuộc) độ C",
+          "ex": [
+            {
+              "en": "The recipe gives oven temperatures in centigrade and Fahrenheit.",
+              "vi": "Công thức ghi nhiệt độ lò nướng theo cả độ C và độ F."
+            },
+            {
+              "en": "Use a centigrade thermometer for this experiment.",
+              "vi": "Hãy dùng nhiệt kế đo độ C cho thí nghiệm này."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "Celsius"
+  ],
+  "opp": [],
+  "note": "Viết tắt là C (30°C). Ngày nay Celsius phổ biến hơn trong văn khoa học, nhưng centigrade vẫn hay gặp trong bản tin thời tiết. Mỹ thường dùng Fahrenheit (°F)."
+}
