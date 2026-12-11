@@ -1,0 +1,90 @@
+{
+  "w": "assemble",
+  "uk": "/əˈsem.bəl/",
+  "us": "/əˈsem.bəl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "assembled, assembled, assembling",
+      "senses": [
+        {
+          "gw": "GATHER",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to come together in one place as a group, or to bring people or things together",
+          "vi": "tập hợp, tụ họp; thu thập",
+          "ex": [
+            {
+              "en": "Staff assembled in the hall for the announcement.",
+              "vi": "Nhân viên tập trung ở hội trường để nghe thông báo."
+            },
+            {
+              "en": "The company has assembled a strong team of engineers.",
+              "vi": "Công ty đã tập hợp được một đội ngũ kỹ sư giỏi."
+            },
+            {
+              "en": "The lawyer is still assembling evidence for the case.",
+              "vi": "Luật sư vẫn đang thu thập chứng cứ cho vụ kiện."
+            }
+          ],
+          "col": [
+            {
+              "t": "assemble + danh từ",
+              "w": [
+                "a team",
+                "evidence",
+                "information",
+                "a collection"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BUILD",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to put all the parts of something together",
+          "vi": "lắp ráp",
+          "ex": [
+            {
+              "en": "The desk is easy to assemble.",
+              "vi": "Cái bàn này dễ lắp ráp."
+            },
+            {
+              "en": "These cars are assembled in Thailand.",
+              "vi": "Những chiếc xe này được lắp ráp ở Thái Lan."
+            }
+          ],
+          "col": [
+            {
+              "t": "assemble + trạng từ",
+              "w": [
+                "easily",
+                "quickly",
+                "locally"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "assembly (n)",
+    "assembler (n)",
+    "disassemble (v)",
+    "reassemble (v)"
+  ],
+  "syn": [
+    "gather",
+    "collect",
+    "put together",
+    "build"
+  ],
+  "opp": [
+    "disperse",
+    "take apart"
+  ],
+  "note": "Từ hay gặp trong TOEIC: assembly line (dây chuyền lắp ráp), assembly instructions (hướng dẫn lắp ráp)."
+}

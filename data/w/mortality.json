@@ -1,0 +1,78 @@
+{
+  "w": "mortality",
+  "uk": "/mɔːˈtæl.ə.ti/",
+  "us": "/mɔːrˈtæl.ə.t̬i/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "DEATH RATE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the number of deaths in a particular group or situation, often compared with the size of the group",
+          "vi": "tỉ lệ tử vong",
+          "ex": [
+            {
+              "en": "Infant mortality has fallen sharply over the last 50 years.",
+              "vi": "Tỉ lệ tử vong ở trẻ sơ sinh đã giảm mạnh trong 50 năm qua."
+            },
+            {
+              "en": "The disease has a high mortality rate.",
+              "vi": "Căn bệnh này có tỉ lệ tử vong cao."
+            },
+            {
+              "en": "Better hospitals have reduced mortality among older patients.",
+              "vi": "Bệnh viện tốt hơn đã làm giảm tỉ lệ tử vong ở bệnh nhân lớn tuổi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + mortality",
+              "w": [
+                "infant",
+                "child",
+                "maternal",
+                "high",
+                "low"
+              ]
+            },
+            {
+              "t": "mortality + danh từ",
+              "w": [
+                "rate",
+                "figures"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT LIVING FOREVER",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the fact that people cannot live forever and must die",
+          "vi": "sự không bất tử, kiếp người hữu hạn",
+          "ex": [
+            {
+              "en": "His illness made him think about his own mortality.",
+              "vi": "Cơn bệnh khiến anh ấy nghĩ về việc đời người là hữu hạn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mortal (adj)",
+    "immortal (adj)",
+    "immortality (n)"
+  ],
+  "syn": [
+    "death rate"
+  ],
+  "opp": [
+    "immortality"
+  ]
+}

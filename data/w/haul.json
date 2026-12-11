@@ -1,0 +1,101 @@
+{
+  "w": "haul",
+  "uk": "/hɔːl/",
+  "us": "/hɑːl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hauled, hauled, hauling",
+      "senses": [
+        {
+          "gw": "PULL",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to pull or carry something heavy slowly and with a lot of effort",
+          "vi": "kéo, lôi (vật nặng)",
+          "ex": [
+            {
+              "en": "They hauled the boat up onto the beach.",
+              "vi": "Họ kéo chiếc thuyền lên bãi biển."
+            },
+            {
+              "en": "The fishermen hauled in their nets at dawn.",
+              "vi": "Ngư dân kéo lưới lên lúc rạng sáng."
+            },
+            {
+              "en": "Huge stones were hauled many kilometres to build the monument.",
+              "vi": "Những khối đá khổng lồ được kéo đi nhiều cây số để xây dựng di tích."
+            }
+          ],
+          "pat": [
+            "haul sth up/in/onto sth"
+          ]
+        },
+        {
+          "gw": "TRANSPORT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to carry goods in a large vehicle such as a truck",
+          "vi": "chở, vận chuyển (hàng hóa)",
+          "ex": [
+            {
+              "en": "The company hauls freight across the country.",
+              "vi": "Công ty vận chuyển hàng hóa khắp cả nước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hauls",
+      "senses": [
+        {
+          "gw": "AMOUNT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a large amount of something that has been stolen, found or caught",
+          "vi": "mẻ (cá), số hàng (bị thu giữ, đánh cắp)",
+          "ex": [
+            {
+              "en": "Police found a large haul of stolen phones.",
+              "vi": "Cảnh sát phát hiện một lượng lớn điện thoại bị đánh cắp."
+            },
+            {
+              "en": "The fishermen came back with a good haul.",
+              "vi": "Ngư dân trở về với một mẻ cá lớn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "long-haul",
+          "def": "(of flights or journeys) travelling a long distance",
+          "vi": "đường dài (chuyến bay)",
+          "ex": "Long-haul flights can be very tiring."
+        },
+        {
+          "p": "the long haul",
+          "def": "a long and difficult period of work or effort",
+          "vi": "chặng đường dài, nỗ lực lâu dài",
+          "ex": "Learning a language is a long haul, so don't give up."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "haulage (n)"
+  ],
+  "syn": [
+    "drag",
+    "pull",
+    "lug",
+    "tow"
+  ],
+  "opp": [
+    "push"
+  ],
+  "note": "Ở giọng Anh, haul /hɔːl/ đọc giống hệt hall (hội trường). \"Long-haul flight\" (chuyến bay đường dài) hay gặp trong TOEIC."
+}

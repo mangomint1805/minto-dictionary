@@ -1,0 +1,83 @@
+{
+  "w": "hoist",
+  "uk": "/hɔɪst/",
+  "us": "/hɔɪst/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hoisted, hoisted, hoisting",
+      "senses": [
+        {
+          "gw": "LIFT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to lift something heavy, often using ropes or a machine",
+          "vi": "kéo lên, nâng lên (vật nặng)",
+          "ex": [
+            {
+              "en": "The workers hoisted the steel beams onto the roof.",
+              "vi": "Công nhân kéo những thanh dầm thép lên mái nhà."
+            },
+            {
+              "en": "He hoisted his suitcase into the overhead locker.",
+              "vi": "Anh ấy nhấc va li lên ngăn để hành lý phía trên."
+            },
+            {
+              "en": "The piano had to be hoisted through the window.",
+              "vi": "Chiếc đàn piano phải được kéo lên qua cửa sổ."
+            }
+          ],
+          "pat": [
+            "hoist sth up/onto/into sth"
+          ]
+        },
+        {
+          "gw": "FLAG",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to raise a flag or sail to the top of a pole",
+          "vi": "kéo (cờ), giương (buồm)",
+          "ex": [
+            {
+              "en": "The flag is hoisted every morning at seven.",
+              "vi": "Lá cờ được kéo lên mỗi sáng lúc bảy giờ."
+            },
+            {
+              "en": "The sailors hoisted the sails and left the harbour.",
+              "vi": "Các thủy thủ giương buồm và rời cảng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hoists",
+      "senses": [
+        {
+          "gw": "MACHINE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a piece of equipment used for lifting heavy things",
+          "vi": "máy tời, ròng rọc nâng",
+          "ex": [
+            {
+              "en": "A hoist was used to lift the engine out of the car.",
+              "vi": "Người ta dùng máy tời để nhấc động cơ ra khỏi xe."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "lift",
+    "raise",
+    "winch"
+  ],
+  "opp": [
+    "lower"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "w": "await",
+  "uk": "/əˈweɪt/",
+  "us": "/əˈweɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "awaited, awaited, awaiting",
+      "senses": [
+        {
+          "gw": "WAIT FOR",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to wait for something to happen or arrive (a formal word)",
+          "vi": "chờ đợi, đợi",
+          "ex": [
+            {
+              "en": "We are awaiting your reply.",
+              "vi": "Chúng tôi đang chờ phản hồi của quý vị."
+            },
+            {
+              "en": "The two men are in prison awaiting trial.",
+              "vi": "Hai người đàn ông đang bị giam chờ xét xử."
+            },
+            {
+              "en": "Passengers awaited news of the delayed flight.",
+              "vi": "Hành khách chờ tin về chuyến bay bị hoãn."
+            }
+          ],
+          "pat": [
+            "await sth",
+            "be awaiting sth"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + await",
+              "w": [
+                "eagerly",
+                "anxiously",
+                "keenly",
+                "still"
+              ]
+            },
+            {
+              "t": "await + danh từ",
+              "w": [
+                "reply",
+                "results",
+                "decision",
+                "approval",
+                "arrival"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BE READY FOR SB",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "if something awaits you, it is going to happen to you or is ready for you",
+          "vi": "đang chờ đón (ai)",
+          "ex": [
+            {
+              "en": "A warm welcome awaits all visitors.",
+              "vi": "Một sự chào đón nồng hậu đang chờ tất cả du khách."
+            },
+            {
+              "en": "Nobody knows what awaits us in the future.",
+              "vi": "Không ai biết điều gì đang chờ đợi chúng ta trong tương lai."
+            }
+          ],
+          "pat": [
+            "sth awaits sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "awaited (adj)"
+  ],
+  "syn": [
+    "wait for",
+    "expect",
+    "anticipate"
+  ],
+  "opp": [],
+  "note": "await KHÔNG đi với for: await the results = wait for the results. Lỗi hay gặp: \"await for\". Trong email công việc: \"We look forward to / We are awaiting your reply\"."
+}

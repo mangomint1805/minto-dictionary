@@ -1,0 +1,81 @@
+{
+  "w": "diagnose",
+  "uk": "/ˈdaɪ.əɡ.nəʊz/",
+  "us": "/ˌdaɪ.əɡˈnoʊs/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "diagnosed, diagnosed, diagnosing",
+      "senses": [
+        {
+          "gw": "ILLNESS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to find out what illness someone has by examining them or doing tests",
+          "vi": "chẩn đoán (bệnh)",
+          "ex": [
+            {
+              "en": "The doctor diagnosed a mild infection and gave her some medicine.",
+              "vi": "Bác sĩ chẩn đoán bị nhiễm trùng nhẹ và cho cô ấy thuốc."
+            },
+            {
+              "en": "He was diagnosed with diabetes at the age of 40.",
+              "vi": "Ông ấy được chẩn đoán mắc bệnh tiểu đường năm 40 tuổi."
+            },
+            {
+              "en": "Early tests can diagnose the disease before symptoms appear.",
+              "vi": "Xét nghiệm sớm có thể chẩn đoán bệnh trước khi triệu chứng xuất hiện."
+            }
+          ],
+          "pat": [
+            "diagnose sth",
+            "be diagnosed with sth",
+            "diagnose sth as sth"
+          ],
+          "col": [
+            {
+              "t": "diagnose + trạng từ",
+              "w": [
+                "correctly",
+                "wrongly",
+                "early",
+                "accurately"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PROBLEM",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to find out the cause of a problem with a machine, system, organization, etc.",
+          "vi": "xác định nguyên nhân (sự cố, vấn đề)",
+          "ex": [
+            {
+              "en": "The mechanic quickly diagnosed the problem with the engine.",
+              "vi": "Thợ máy nhanh chóng tìm ra lỗi của động cơ."
+            },
+            {
+              "en": "The report diagnoses the main reasons for falling sales.",
+              "vi": "Bản báo cáo chỉ ra những nguyên nhân chính khiến doanh số giảm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "diagnosis (n)",
+    "diagnostic (adj)"
+  ],
+  "syn": [
+    "identify",
+    "detect",
+    "determine"
+  ],
+  "opp": [
+    "misdiagnose"
+  ],
+  "note": "Người bệnh làm chủ ngữ phải dùng bị động: \"She was diagnosed with cancer\" (KHÔNG nói \"She diagnosed cancer\"). Danh từ là diagnosis, số nhiều diagnoses."
+}

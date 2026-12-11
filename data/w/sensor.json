@@ -1,0 +1,64 @@
+{
+  "w": "sensor",
+  "uk": "/ˈsen.sər/",
+  "us": "/ˈsen.sɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sensors",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a device that notices and reacts to things such as light, heat, movement or sound",
+          "vi": "cảm biến",
+          "ex": [
+            {
+              "en": "The lights turn on automatically when the sensor detects movement.",
+              "vi": "Đèn tự động bật khi cảm biến phát hiện chuyển động."
+            },
+            {
+              "en": "Modern cars have parking sensors.",
+              "vi": "Xe hơi hiện đại có cảm biến đỗ xe."
+            },
+            {
+              "en": "The watch uses a sensor to measure your heart rate.",
+              "vi": "Chiếc đồng hồ dùng cảm biến để đo nhịp tim của bạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Loại sensor",
+              "w": [
+                "motion",
+                "heat",
+                "light",
+                "temperature",
+                "parking"
+              ]
+            },
+            {
+              "t": "Động từ + sensor",
+              "w": [
+                "install",
+                "fit",
+                "trigger"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sense (n, v)",
+    "sensory (adj)"
+  ],
+  "syn": [
+    "detector"
+  ],
+  "opp": [],
+  "note": "Đừng nhầm sensor (cảm biến) với censor (kiểm duyệt) – hai từ đọc giống nhau /ˈsen.sər/."
+}

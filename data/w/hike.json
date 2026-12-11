@@ -1,0 +1,152 @@
+{
+  "w": "hike",
+  "uk": "/haɪk/",
+  "us": "/haɪk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hikes",
+      "senses": [
+        {
+          "gw": "WALK",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a long walk in the countryside, especially in hills or mountains",
+          "vi": "chuyến đi bộ đường dài (leo núi, băng rừng)",
+          "ex": [
+            {
+              "en": "We went on a five-hour hike in the mountains.",
+              "vi": "Chúng tôi đi bộ đường dài năm tiếng trên núi."
+            },
+            {
+              "en": "It's a short hike from the car park to the waterfall.",
+              "vi": "Từ bãi đỗ xe đi bộ một đoạn ngắn là tới thác."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + hike",
+              "w": [
+                "go on",
+                "take",
+                "do"
+              ]
+            },
+            {
+              "t": "Tính từ + hike",
+              "w": [
+                "long",
+                "short",
+                "easy",
+                "steep"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INCREASE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a large increase in prices, taxes, costs, etc. (informal)",
+          "vi": "sự tăng mạnh (giá, thuế, phí…)",
+          "ex": [
+            {
+              "en": "Customers are angry about the latest price hike.",
+              "vi": "Khách hàng bức xúc vì đợt tăng giá mới nhất."
+            },
+            {
+              "en": "The bank announced a hike in interest rates.",
+              "vi": "Ngân hàng thông báo tăng lãi suất."
+            }
+          ],
+          "pat": [
+            "hike in sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + hike",
+              "w": [
+                "price",
+                "tax",
+                "rate",
+                "fare",
+                "wage"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "take a hike",
+          "def": "an impolite way of telling someone to go away (informal)",
+          "vi": "biến đi, đi chỗ khác chơi",
+          "ex": "If he keeps bothering you, tell him to take a hike."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "hiked, hiked, hiking",
+      "senses": [
+        {
+          "gw": "WALK",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to go for a long walk in the countryside, especially in hills or mountains",
+          "vi": "đi bộ đường dài",
+          "ex": [
+            {
+              "en": "We hiked along the coast for three days.",
+              "vi": "Chúng tôi đi bộ dọc bờ biển suốt ba ngày."
+            },
+            {
+              "en": "They love to go hiking at the weekend.",
+              "vi": "Họ thích đi bộ đường dài vào cuối tuần."
+            }
+          ],
+          "pat": [
+            "go hiking",
+            "hike + giới từ (along/through/up…)"
+          ]
+        },
+        {
+          "gw": "INCREASE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to increase a price, tax, cost, etc. by a large amount (informal)",
+          "vi": "tăng mạnh (giá, thuế…)",
+          "ex": [
+            {
+              "en": "The airline has hiked its fares by 20 per cent.",
+              "vi": "Hãng hàng không đã tăng giá vé thêm 20%."
+            },
+            {
+              "en": "The government plans to hike taxes on cigarettes.",
+              "vi": "Chính phủ dự định tăng mạnh thuế thuốc lá."
+            }
+          ],
+          "pat": [
+            "hike sth (up)",
+            "hike sth by + số"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hiker (n)",
+    "hiking (n)"
+  ],
+  "syn": [
+    "trek",
+    "walk",
+    "increase",
+    "raise"
+  ],
+  "opp": [
+    "cut"
+  ],
+  "note": "Hike khác walk: hike là đi bộ đường dài ngoài thiên nhiên, mệt hơn đi dạo. Trong tin kinh tế/TOEIC, \"price hike\" = đợt tăng giá."
+}

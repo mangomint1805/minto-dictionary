@@ -1,0 +1,84 @@
+{
+  "w": "transmit",
+  "uk": "/trænzˈmɪt/",
+  "us": "/trænsˈmɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "transmitted, transmitted, transmitting",
+      "senses": [
+        {
+          "gw": "SEND SIGNAL",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to send out electronic signals, messages or programmes by radio, TV, cable, etc.",
+          "vi": "truyền, phát (tín hiệu, chương trình)",
+          "ex": [
+            {
+              "en": "The match will be transmitted live on TV.",
+              "vi": "Trận đấu sẽ được truyền hình trực tiếp."
+            },
+            {
+              "en": "The device transmits data to your phone via Bluetooth.",
+              "vi": "Thiết bị truyền dữ liệu đến điện thoại của bạn qua Bluetooth."
+            },
+            {
+              "en": "The satellite transmits images back to Earth.",
+              "vi": "Vệ tinh truyền hình ảnh về Trái Đất."
+            }
+          ],
+          "pat": [
+            "transmit sth to sb/sth"
+          ],
+          "col": [
+            {
+              "t": "transmit + danh từ",
+              "w": [
+                "data",
+                "signals",
+                "information",
+                "messages"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPREAD",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to pass something, especially a disease, from one person, animal or thing to another",
+          "vi": "lây truyền (bệnh)",
+          "ex": [
+            {
+              "en": "The virus is transmitted through the air.",
+              "vi": "Vi-rút lây truyền qua không khí."
+            },
+            {
+              "en": "Mosquitoes can transmit dengue fever.",
+              "vi": "Muỗi có thể truyền bệnh sốt xuất huyết."
+            }
+          ],
+          "pat": [
+            "be transmitted through/by sth",
+            "transmit sth to sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "transmission (n)",
+    "transmitter (n)"
+  ],
+  "syn": [
+    "send",
+    "broadcast",
+    "spread",
+    "pass on"
+  ],
+  "opp": [
+    "receive"
+  ],
+  "note": "Nhân đôi chữ t: transmitted, transmitting. Trọng âm ở âm tiết thứ hai: trans-MIT."
+}

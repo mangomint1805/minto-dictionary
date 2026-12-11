@@ -16,7 +16,7 @@ window.MD_NEWS = [
   ] },
   { id: '2026-12-11f', date: '11/12/2026', title: 'Đang thêm từ thông dụng lên gần 7.000 từ', items: [
     'Từ điển đang được bổ sung dần các từ hay gặp trong đề thi Cambridge, mục tiêu gần 7.000 từ có mục đầy đủ như danh sách từ cho người học của Cambridge.',
-    'Đã có thêm 1.126 từ, kể cả những từ nhỏ mà quan trọng như the, be, do, have, can, will, would, which, although, while, ever, neither.',
+    'Đã có thêm 1.408 từ, kể cả những từ nhỏ mà quan trọng như the, be, do, have, can, will, would, which, although, while, ever, neither.',
     'Mỗi từ đều có nghĩa, ví dụ kèm dịch và phát âm giọng Anh, giọng Mỹ.'
   ] },
   { id: '2026-12-11e', date: '11/12/2026', title: 'Thêm 183 từ vựng TOEIC', items: [

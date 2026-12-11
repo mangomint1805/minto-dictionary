@@ -1,0 +1,122 @@
+{
+  "w": "lapse",
+  "uk": "/læps/",
+  "us": "/læps/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: lapses",
+      "senses": [
+        {
+          "gw": "SHORT FAILURE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a short time when you fail to do something well or correctly, for example because you are not paying attention",
+          "vi": "sự sơ suất, phút lơ là",
+          "ex": [
+            {
+              "en": "A moment’s lapse in concentration caused the accident.",
+              "vi": "Một phút lơ là đã gây ra vụ tai nạn."
+            },
+            {
+              "en": "I had a memory lapse and forgot her name.",
+              "vi": "Tôi bị quên tạm thời và không nhớ ra tên cô ấy."
+            }
+          ],
+          "pat": [
+            "lapse in/of sth"
+          ],
+          "col": [
+            {
+              "t": "lapse + of/in",
+              "w": [
+                "concentration",
+                "memory",
+                "judgement",
+                "security"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TIME",
+          "lv": "C2",
+          "gram": "[C usually singular]",
+          "def": "a period of time that passes between two events",
+          "vi": "khoảng thời gian (trôi qua)",
+          "ex": [
+            {
+              "en": "After a lapse of ten years, the festival is being held again.",
+              "vi": "Sau mười năm gián đoạn, lễ hội lại được tổ chức."
+            }
+          ],
+          "pat": [
+            "after a lapse of + thời gian"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "time-lapse",
+          "def": "a way of filming in which many pictures are taken over a long time and then shown quickly",
+          "vi": "quay tua nhanh (time-lapse)",
+          "ex": "We watched a time-lapse video of the flower opening."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "lapsed, lapsed, lapsing",
+      "senses": [
+        {
+          "gw": "END",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of an agreement, right or document) to stop being valid because the time allowed has ended",
+          "vi": "hết hạn, mất hiệu lực",
+          "ex": [
+            {
+              "en": "I forgot to renew my membership and it lapsed.",
+              "vi": "Tôi quên gia hạn thẻ hội viên nên nó đã hết hạn."
+            },
+            {
+              "en": "The insurance policy will lapse if you do not pay.",
+              "vi": "Hợp đồng bảo hiểm sẽ mất hiệu lực nếu bạn không đóng phí."
+            }
+          ]
+        },
+        {
+          "gw": "CHANGE STATE",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to gradually go into a worse or quieter state",
+          "vi": "rơi vào, chìm vào (trạng thái)",
+          "ex": [
+            {
+              "en": "The room lapsed into silence.",
+              "vi": "Căn phòng chìm vào im lặng."
+            },
+            {
+              "en": "He started in English but lapsed into Vietnamese.",
+              "vi": "Anh ấy bắt đầu bằng tiếng Anh nhưng rồi chuyển sang nói tiếng Việt."
+            }
+          ],
+          "pat": [
+            "lapse into sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lapsed (adj)"
+  ],
+  "syn": [
+    "mistake",
+    "slip",
+    "expire"
+  ],
+  "opp": [],
+  "note": "Trong văn bản hợp đồng/TOEIC: \"your subscription has lapsed\" = gói đăng ký của bạn đã hết hạn (giống expire)."
+}

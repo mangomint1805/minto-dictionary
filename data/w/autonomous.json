@@ -1,0 +1,96 @@
+{
+  "w": "autonomous",
+  "uk": "/ɔːˈtɒn.ə.məs/",
+  "us": "/ɑːˈtɑː.nə.məs/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SELF-GOVERNING",
+          "lv": "C1",
+          "def": "(of a country, region or organization) able to govern or control itself",
+          "vi": "tự trị",
+          "ex": [
+            {
+              "en": "The island is an autonomous region with its own parliament.",
+              "vi": "Hòn đảo là một vùng tự trị có nghị viện riêng."
+            },
+            {
+              "en": "Each department is fully autonomous.",
+              "vi": "Mỗi phòng ban hoàn toàn tự quản."
+            }
+          ],
+          "col": [
+            {
+              "t": "autonomous + danh từ",
+              "w": [
+                "region",
+                "state",
+                "body",
+                "community"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INDEPENDENT",
+          "lv": "C1",
+          "def": "able to make your own decisions and act without help from others",
+          "vi": "tự chủ, tự lập",
+          "ex": [
+            {
+              "en": "We want our students to become autonomous learners.",
+              "vi": "Chúng tôi muốn học viên trở thành người học tự chủ."
+            },
+            {
+              "en": "Teenagers want to be more autonomous.",
+              "vi": "Tuổi teen muốn được tự lập hơn."
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE",
+          "lv": "C1",
+          "def": "(of a vehicle or machine) able to work without a person controlling it",
+          "vi": "tự hành, tự vận hành",
+          "ex": [
+            {
+              "en": "Several companies are testing autonomous cars on city roads.",
+              "vi": "Nhiều công ty đang thử xe tự lái trên đường phố."
+            },
+            {
+              "en": "The factory uses autonomous robots to move goods.",
+              "vi": "Nhà máy dùng robot tự hành để vận chuyển hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "autonomous + danh từ",
+              "w": [
+                "vehicle",
+                "car",
+                "robot",
+                "system",
+                "drone"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "autonomy (n)",
+    "autonomously (adv)"
+  ],
+  "syn": [
+    "independent",
+    "self-governing",
+    "self-driving"
+  ],
+  "opp": [
+    "dependent"
+  ]
+}
