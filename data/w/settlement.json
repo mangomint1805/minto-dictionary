@@ -1,0 +1,135 @@
+{
+  "w": "settlement",
+  "uk": "/ˈset.əl.mənt/",
+  "us": "/ˈset̬.əl.mənt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: settlements",
+      "senses": [
+        {
+          "gw": "AGREEMENT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an official agreement that ends an argument",
+          "vi": "sự thoả thuận, sự dàn xếp",
+          "ex": [
+            {
+              "en": "Both sides reached a settlement after long talks.",
+              "vi": "Hai bên đạt được thoả thuận sau những cuộc đàm phán dài."
+            },
+            {
+              "en": "The company paid $1 million in an out-of-court settlement.",
+              "vi": "Công ty trả 1 triệu đô để dàn xếp ngoài toà."
+            },
+            {
+              "en": "They are working towards a peace settlement.",
+              "vi": "Họ đang hướng tới một thoả thuận hoà bình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + settlement",
+              "w": [
+                "reach",
+                "agree",
+                "negotiate",
+                "accept"
+              ]
+            },
+            {
+              "t": "Tính từ + settlement",
+              "w": [
+                "peace",
+                "peaceful",
+                "final",
+                "divorce",
+                "out-of-court"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PLACE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a place where people have come to live, especially where none lived before",
+          "vi": "khu định cư, điểm dân cư",
+          "ex": [
+            {
+              "en": "It was a small fishing settlement.",
+              "vi": "Đó là một làng chài nhỏ."
+            },
+            {
+              "en": "The first settlements were built along the river.",
+              "vi": "Những khu dân cư đầu tiên được xây dọc bờ sông."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + settlement",
+              "w": [
+                "small",
+                "ancient",
+                "rural",
+                "permanent"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PAYING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the act of paying money that you owe",
+          "vi": "sự thanh toán",
+          "ex": [
+            {
+              "en": "Please send payment in settlement of this bill.",
+              "vi": "Vui lòng thanh toán hoá đơn này."
+            },
+            {
+              "en": "Settlement of the debt took years.",
+              "vi": "Việc trả hết nợ mất nhiều năm."
+            }
+          ],
+          "pat": [
+            "in settlement of sth"
+          ]
+        },
+        {
+          "gw": "SETTLING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the process of people starting to live in a new place",
+          "vi": "sự định cư",
+          "ex": [
+            {
+              "en": "The settlement of the area began in 1850.",
+              "vi": "Việc định cư ở vùng này bắt đầu năm 1850."
+            },
+            {
+              "en": "The government is planning the settlement of refugees in the area.",
+              "vi": "Chính phủ đang lên kế hoạch tái định cư người tị nạn ở vùng này."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "settle (v)",
+    "settler (n)",
+    "settled (adj)"
+  ],
+  "syn": [
+    "agreement",
+    "deal",
+    "colony",
+    "payment"
+  ],
+  "opp": [
+    "dispute"
+  ]
+}

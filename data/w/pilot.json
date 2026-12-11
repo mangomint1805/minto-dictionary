@@ -1,0 +1,139 @@
+{
+  "w": "pilot",
+  "uk": "/ˈpaɪ.lət/",
+  "us": "/ˈpaɪ.lət/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pilots",
+      "senses": [
+        {
+          "gw": "AIRCRAFT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a person whose job is to fly an aircraft",
+          "vi": "phi công",
+          "ex": [
+            {
+              "en": "My uncle is an airline pilot.",
+              "vi": "Chú tôi là phi công hàng không."
+            },
+            {
+              "en": "The pilot announced that we would land soon.",
+              "vi": "Phi công thông báo sắp hạ cánh."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + pilot",
+              "w": [
+                "airline",
+                "fighter",
+                "helicopter",
+                "experienced"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SHIP",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person who guides ships into or out of a port",
+          "vi": "hoa tiêu",
+          "ex": [
+            {
+              "en": "A pilot guided the ship into the harbour.",
+              "vi": "Một hoa tiêu dẫn tàu vào cảng."
+            }
+          ]
+        },
+        {
+          "gw": "TEST",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a test programme to see if a new idea will work before it is used widely; also the first show of a TV series",
+          "vi": "thí điểm; tập phim thử",
+          "ex": [
+            {
+              "en": "The pilot was so popular that a whole series was made.",
+              "vi": "Tập phim thử được ưa thích tới mức họ làm cả loạt phim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TEST",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "done on a small scale to test something before it is used widely",
+          "vi": "thí điểm",
+          "ex": [
+            {
+              "en": "The school is running a pilot project.",
+              "vi": "Trường đang chạy một dự án thí điểm."
+            },
+            {
+              "en": "a pilot study",
+              "vi": "một nghiên cứu thử nghiệm"
+            }
+          ],
+          "col": [
+            {
+              "t": "pilot + danh từ",
+              "w": [
+                "project",
+                "scheme",
+                "study",
+                "programme"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "piloted, piloted, piloting",
+      "senses": [
+        {
+          "gw": "FLY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to fly an aircraft or guide a ship",
+          "vi": "lái (máy bay, tàu)",
+          "ex": [
+            {
+              "en": "She piloted the plane safely to the ground.",
+              "vi": "Cô ấy lái máy bay hạ cánh an toàn."
+            }
+          ]
+        },
+        {
+          "gw": "TEST",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to test a new idea or product on a small number of people",
+          "vi": "thí điểm",
+          "ex": [
+            {
+              "en": "The new course is being piloted in three schools.",
+              "vi": "Khóa học mới đang được thí điểm ở ba trường."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "aviator",
+    "trial"
+  ],
+  "opp": []
+}

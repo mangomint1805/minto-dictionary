@@ -1,0 +1,97 @@
+{
+  "w": "immigration",
+  "uk": "/ˌɪm.ɪˈɡreɪ.ʃən/",
+  "us": "/ˌɪm.əˈɡreɪ.ʃən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MOVING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the process of people coming to live in a country that is not their own",
+          "vi": "sự nhập cư",
+          "ex": [
+            {
+              "en": "The government wants to reduce immigration.",
+              "vi": "Chính phủ muốn giảm nhập cư."
+            },
+            {
+              "en": "There was large-scale immigration from Europe to America.",
+              "vi": "Đã có làn sóng nhập cư lớn từ châu Âu sang Mỹ."
+            },
+            {
+              "en": "Immigration has changed the city.",
+              "vi": "Nhập cư đã làm thay đổi thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + immigration",
+              "w": [
+                "illegal",
+                "mass",
+                "large-scale",
+                "legal"
+              ]
+            },
+            {
+              "t": "immigration + danh từ",
+              "w": [
+                "policy",
+                "law",
+                "control",
+                "officer"
+              ]
+            },
+            {
+              "t": "Động từ + immigration",
+              "w": [
+                "reduce",
+                "control",
+                "limit",
+                "encourage"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AIRPORT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the place at an airport or border where passports are checked",
+          "vi": "quầy xuất nhập cảnh",
+          "ex": [
+            {
+              "en": "We waited an hour at immigration.",
+              "vi": "Chúng tôi chờ một tiếng ở cửa xuất nhập cảnh."
+            },
+            {
+              "en": "You have to go through immigration first.",
+              "vi": "Bạn phải qua cửa kiểm soát xuất nhập cảnh trước."
+            }
+          ],
+          "pat": [
+            "go through immigration"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "immigrate (v)",
+    "immigrant (n)",
+    "emigration (n)",
+    "migration (n)"
+  ],
+  "syn": [
+    "migration",
+    "settlement"
+  ],
+  "opp": [
+    "emigration"
+  ],
+  "note": "Immigration = nhập cư (đến nước khác sống); emigration = di cư (rời nước mình). Immigrant = người nhập cư."
+}

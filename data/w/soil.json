@@ -1,0 +1,101 @@
+{
+  "w": "soil",
+  "uk": "/sɔɪl/",
+  "us": "/sɔɪl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "EARTH",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the top layer of the earth in which plants grow",
+          "vi": "đất (trồng trọt)",
+          "ex": [
+            {
+              "en": "This soil is good for growing rice.",
+              "vi": "Đất này tốt để trồng lúa."
+            },
+            {
+              "en": "The plants need rich, wet soil.",
+              "vi": "Cây cần đất màu mỡ và ẩm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + soil",
+              "w": [
+                "rich",
+                "fertile",
+                "poor",
+                "dry",
+                "sandy"
+              ]
+            },
+            {
+              "t": "soil + danh từ",
+              "w": [
+                "erosion",
+                "quality",
+                "type"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COUNTRY",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "(literary) a country or its land",
+          "vi": "lãnh thổ, đất (nước)",
+          "ex": [
+            {
+              "en": "It was the first time he had set foot on foreign soil.",
+              "vi": "Đó là lần đầu anh ấy đặt chân lên đất nước ngoài."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + soil",
+              "w": [
+                "foreign",
+                "native",
+                "home"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "soiled, soiled, soiling",
+      "senses": [
+        {
+          "gw": "MAKE DIRTY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "(formal) to make something dirty",
+          "vi": "làm bẩn",
+          "ex": [
+            {
+              "en": "The sheets were soiled.",
+              "vi": "Ga trải giường bị bẩn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "earth",
+    "ground",
+    "land",
+    "dirt"
+  ],
+  "opp": [],
+  "note": "soil = đất trồng trọt; ground = mặt đất; land = đất đai (sở hữu, khu vực)."
+}

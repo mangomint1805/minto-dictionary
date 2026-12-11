@@ -1,0 +1,172 @@
+{
+  "w": "favour",
+  "uk": "/ˈfeɪ.vər/",
+  "us": "/ˈfeɪ.vɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "Anh-Mỹ: favor",
+      "senses": [
+        {
+          "gw": "HELP",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "something kind that you do to help someone",
+          "vi": "việc giúp đỡ, ân huệ",
+          "ex": [
+            {
+              "en": "Could you do me a favour and close the window?",
+              "vi": "Bạn giúp tôi đóng cửa sổ được không?"
+            },
+            {
+              "en": "Can I ask you a favour?",
+              "vi": "Tôi nhờ bạn một việc được không?"
+            }
+          ],
+          "pat": [
+            "do sb a favour",
+            "ask sb a favour",
+            "ask a favour of sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + favour",
+              "w": [
+                "do",
+                "ask",
+                "owe sb",
+                "return"
+              ]
+            },
+            {
+              "t": "Tính từ + favour",
+              "w": [
+                "big",
+                "small",
+                "personal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUPPORT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "support or approval for someone or something",
+          "vi": "sự ủng hộ, thiện cảm",
+          "ex": [
+            {
+              "en": "The idea is gaining favour with young people.",
+              "vi": "Ý tưởng này ngày càng được giới trẻ ủng hộ."
+            },
+            {
+              "en": "The team fell out of favour with the fans.",
+              "vi": "Đội bóng đã mất cảm tình của người hâm mộ."
+            }
+          ],
+          "pat": [
+            "in favour of sth",
+            "win/gain favour",
+            "fall out of favour"
+          ]
+        },
+        {
+          "gw": "UNFAIR SUPPORT",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "treatment that is more generous to one person than to others",
+          "vi": "sự thiên vị",
+          "ex": [
+            {
+              "en": "The teacher shows favour to the best students.",
+              "vi": "Thầy giáo thiên vị những học sinh giỏi nhất."
+            },
+            {
+              "en": "Judges must not show favour.",
+              "vi": "Thẩm phán không được thiên vị."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in favour of sth",
+          "def": "agreeing with or supporting something",
+          "vi": "ủng hộ, tán thành",
+          "ex": "Most people voted in favour of the plan."
+        },
+        {
+          "p": "in sb's favour",
+          "def": "giving someone an advantage",
+          "vi": "có lợi cho ai",
+          "ex": "The score was 2–0 in our favour."
+        },
+        {
+          "p": "do yourself a favour",
+          "def": "used to give advice",
+          "vi": "hãy làm điều tốt cho bản thân đi",
+          "ex": "Do yourself a favour and get some sleep."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "favoured, favoured, favouring (Anh-Mỹ: favor)",
+      "senses": [
+        {
+          "gw": "PREFER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to prefer or support one person, plan, etc. more than others",
+          "vi": "ưa chuộng, ủng hộ; thiên vị",
+          "ex": [
+            {
+              "en": "Most teachers favour the new timetable.",
+              "vi": "Hầu hết giáo viên ủng hộ thời khoá biểu mới."
+            },
+            {
+              "en": "Parents shouldn't favour one child over another.",
+              "vi": "Bố mẹ không nên thiên vị đứa con này hơn đứa con khác."
+            }
+          ],
+          "pat": [
+            "favour sb/sth over sb/sth",
+            "favour doing sth"
+          ]
+        },
+        {
+          "gw": "HELP",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to give an advantage to someone or something",
+          "vi": "có lợi cho, tạo thuận lợi cho",
+          "ex": [
+            {
+              "en": "The warm weather favoured the runners.",
+              "vi": "Thời tiết ấm áp có lợi cho các vận động viên chạy."
+            },
+            {
+              "en": "The system favours big companies.",
+              "vi": "Hệ thống này có lợi cho các công ty lớn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "favourite (adj, n)",
+    "favourable (adj)",
+    "favourably (adv)"
+  ],
+  "syn": [
+    "kindness",
+    "support",
+    "prefer"
+  ],
+  "opp": [
+    "disfavour"
+  ],
+  "note": "Nhờ ai giúp: Can you do me a favour? (KHÔNG nói \"make me a favour\"). Anh-Anh viết favour, Anh-Mỹ viết favor."
+}

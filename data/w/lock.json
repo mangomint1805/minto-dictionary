@@ -1,0 +1,155 @@
+{
+  "w": "lock",
+  "uk": "/lɒk/",
+  "us": "/lɑːk/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "locked, locked, locking",
+      "senses": [
+        {
+          "gw": "CLOSE WITH KEY",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to close something with a key so that it cannot be opened",
+          "vi": "khóa",
+          "ex": [
+            {
+              "en": "Did you lock the door?",
+              "vi": "Bạn đã khóa cửa chưa?"
+            },
+            {
+              "en": "The car locks automatically.",
+              "vi": "Xe tự động khóa."
+            }
+          ]
+        },
+        {
+          "gw": "PUT SAFELY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to put something in a safe place and close it with a key",
+          "vi": "cất (vào chỗ khóa)",
+          "ex": [
+            {
+              "en": "She locked her passport in the safe.",
+              "vi": "Cô ấy khóa hộ chiếu trong két."
+            },
+            {
+              "en": "He locked himself in his room.",
+              "vi": "Anh ấy tự nhốt mình trong phòng."
+            }
+          ],
+          "pat": [
+            "lock sth in/away",
+            "lock sb in/out"
+          ]
+        },
+        {
+          "gw": "NOT MOVE",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to become fixed in one position and unable to move",
+          "vi": "kẹt cứng, bị khóa",
+          "ex": [
+            {
+              "en": "The wheels locked and the car skidded.",
+              "vi": "Bánh xe bị bó cứng và xe trượt đi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "lock up",
+          "def": "to lock all the doors and windows of a building",
+          "vi": "khóa cửa nẻo",
+          "ex": "Don't forget to lock up when you leave."
+        },
+        {
+          "p": "lock sb out",
+          "def": "to prevent someone from entering",
+          "vi": "nhốt ai bên ngoài",
+          "ex": "I locked myself out of my flat."
+        },
+        {
+          "p": "lock sb up",
+          "def": "to put someone in prison",
+          "vi": "bỏ tù",
+          "ex": "He should be locked up!"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: locks",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a device that keeps a door, box, etc. closed, which you open with a key",
+          "vi": "ổ khóa",
+          "ex": [
+            {
+              "en": "Someone broke the lock on the door.",
+              "vi": "Ai đó phá ổ khóa cửa."
+            },
+            {
+              "en": "He turned the key in the lock.",
+              "vi": "Anh ấy vặn chìa trong ổ khóa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + lock",
+              "w": [
+                "break",
+                "change",
+                "fit",
+                "pick"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HAIR",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small group of hairs",
+          "vi": "lọn tóc",
+          "ex": [
+            {
+              "en": "She kept a lock of her baby's hair.",
+              "vi": "Cô ấy giữ một lọn tóc của con."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "under lock and key",
+          "def": "in a locked place",
+          "vi": "được khóa cẩn thận",
+          "ex": "The documents are kept under lock and key."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "locker (n)",
+    "locked (adj)",
+    "unlock (v)"
+  ],
+  "syn": [
+    "fasten",
+    "secure",
+    "padlock"
+  ],
+  "opp": [
+    "unlock",
+    "open"
+  ],
+  "note": "lock = khóa (ổ khóa); key = chìa khóa. 'Tôi quên chìa khóa' là I forgot my key, không phải 'my lock'."
+}

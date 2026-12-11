@@ -1,0 +1,161 @@
+{
+  "w": "spell",
+  "uk": "/spel/",
+  "us": "/spel/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "spelled/spelt, spelled/spelt, spelling (Anh-Mỹ: spelled)",
+      "senses": [
+        {
+          "gw": "WRITE LETTERS",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to say or write the letters of a word in the correct order",
+          "vi": "đánh vần, viết đúng chính tả",
+          "ex": [
+            {
+              "en": "How do you spell your name?",
+              "vi": "Tên bạn đánh vần thế nào?"
+            },
+            {
+              "en": "He can't spell very well.",
+              "vi": "Cậu ấy viết chính tả không giỏi lắm."
+            },
+            {
+              "en": "Could you spell that for me, please?",
+              "vi": "Bạn đánh vần giúp tôi được không?"
+            }
+          ]
+        },
+        {
+          "gw": "FORM A WORD",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "(of letters) to form a word",
+          "vi": "tạo thành (chữ)",
+          "ex": [
+            {
+              "en": "C-A-T spells cat.",
+              "vi": "C-A-T ghép thành chữ cat."
+            }
+          ]
+        },
+        {
+          "gw": "RESULT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to cause or mean something, usually something bad",
+          "vi": "báo hiệu, dẫn đến (điều xấu)",
+          "ex": [
+            {
+              "en": "The new supermarket could spell disaster for small shops.",
+              "vi": "Siêu thị mới có thể là thảm họa cho các cửa hàng nhỏ."
+            },
+            {
+              "en": "This could spell the end of his career.",
+              "vi": "Điều này có thể chấm dứt sự nghiệp của anh ta."
+            }
+          ],
+          "col": [
+            {
+              "t": "spell + danh từ",
+              "w": [
+                "disaster",
+                "trouble",
+                "the end of"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "spell sth out",
+          "def": "to explain something clearly and in detail",
+          "vi": "giải thích rõ ràng, nói rõ",
+          "ex": "Do I have to spell it out for you?"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: spells",
+      "senses": [
+        {
+          "gw": "PERIOD",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a period of time, especially of a particular type of weather or activity",
+          "vi": "một thời gian, đợt",
+          "ex": [
+            {
+              "en": "We've had a long spell of hot weather.",
+              "vi": "Chúng ta vừa trải qua một đợt nắng nóng kéo dài."
+            },
+            {
+              "en": "She had a short spell working in Japan.",
+              "vi": "Cô ấy từng làm việc một thời gian ngắn ở Nhật."
+            }
+          ],
+          "pat": [
+            "a spell of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + spell",
+              "w": [
+                "short",
+                "brief",
+                "long",
+                "dry",
+                "cold"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MAGIC",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "magic words or actions that make something happen",
+          "vi": "bùa chú, câu thần chú",
+          "ex": [
+            {
+              "en": "The witch put a spell on the prince.",
+              "vi": "Mụ phù thủy yểm bùa hoàng tử."
+            },
+            {
+              "en": "The spell was broken at midnight.",
+              "vi": "Phép thuật bị phá vào lúc nửa đêm."
+            }
+          ],
+          "pat": [
+            "put/cast a spell on sb",
+            "under a spell"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "under sb's spell",
+          "def": "strongly attracted to someone and influenced by them",
+          "vi": "bị ai đó mê hoặc",
+          "ex": "The audience was completely under her spell."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "spelling (n)",
+    "speller (n)",
+    "misspell (v)"
+  ],
+  "syn": [
+    "period",
+    "charm"
+  ],
+  "opp": [],
+  "note": "Hỏi cách viết: How do you spell…? (KHÔNG \"How to spell…?\" khi hỏi trực tiếp)."
+}

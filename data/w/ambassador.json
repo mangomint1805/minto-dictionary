@@ -1,0 +1,88 @@
+{
+  "w": "ambassador",
+  "uk": "/æmˈbæs.ə.dər/",
+  "us": "/æmˈbæs.ə.dɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ambassadors",
+      "senses": [
+        {
+          "gw": "DIPLOMAT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the most important official who represents their country in another country",
+          "vi": "đại sứ",
+          "ex": [
+            {
+              "en": "She is the Vietnamese ambassador to Japan.",
+              "vi": "Bà ấy là đại sứ Việt Nam tại Nhật Bản."
+            },
+            {
+              "en": "The ambassador met the Prime Minister yesterday.",
+              "vi": "Ngài đại sứ đã gặp Thủ tướng hôm qua."
+            },
+            {
+              "en": "He was appointed ambassador in 2020.",
+              "vi": "Ông ấy được bổ nhiệm làm đại sứ năm 2020."
+            }
+          ],
+          "pat": [
+            "ambassador to a country"
+          ],
+          "col": [
+            {
+              "t": "Động từ + ambassador",
+              "w": [
+                "appoint",
+                "recall",
+                "meet",
+                "become"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REPRESENTATIVE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person who represents or promotes an organization, activity or product",
+          "vi": "đại sứ (thương hiệu, thiện chí), người đại diện",
+          "ex": [
+            {
+              "en": "The footballer is a brand ambassador for a sports company.",
+              "vi": "Cầu thủ là đại sứ thương hiệu cho một công ty thể thao."
+            },
+            {
+              "en": "She's a UNICEF goodwill ambassador.",
+              "vi": "Cô ấy là đại sứ thiện chí của UNICEF."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + ambassador",
+              "w": [
+                "brand",
+                "goodwill",
+                "cultural",
+                "good"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "embassy (n)",
+    "ambassadorial (adj)"
+  ],
+  "syn": [
+    "diplomat",
+    "envoy",
+    "representative"
+  ],
+  "opp": [],
+  "note": "Đại sứ TẠI một nước: ambassador TO Japan (KHÔNG ambassador in Japan). Đại sứ quán = embassy."
+}

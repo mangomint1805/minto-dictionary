@@ -1,0 +1,81 @@
+{
+  "w": "audio",
+  "uk": "/ˈɔː.di.əʊ/",
+  "us": "/ˈɑː.di.oʊ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "relating to recorded sound",
+          "vi": "âm thanh, ghi âm",
+          "ex": [
+            {
+              "en": "Listen to the audio recording and answer the questions.",
+              "vi": "Nghe đoạn ghi âm và trả lời câu hỏi."
+            },
+            {
+              "en": "The museum offers an audio guide in five languages.",
+              "vi": "Bảo tàng có thiết bị thuyết minh bằng năm ngôn ngữ."
+            },
+            {
+              "en": "I prefer audio books when I drive.",
+              "vi": "Khi lái xe tôi thích nghe sách nói."
+            }
+          ],
+          "col": [
+            {
+              "t": "audio + danh từ",
+              "w": [
+                "file",
+                "recording",
+                "guide",
+                "book",
+                "equipment",
+                "track"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "recorded sound, especially the sound part of a video",
+          "vi": "âm thanh, phần tiếng",
+          "ex": [
+            {
+              "en": "The audio on this video is very poor.",
+              "vi": "Phần âm thanh của video này rất tệ."
+            },
+            {
+              "en": "Turn the audio up, please.",
+              "vi": "Vặn to tiếng lên giúp tôi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "audible (adj)",
+    "audience (n)",
+    "audiovisual (adj)"
+  ],
+  "syn": [
+    "sound"
+  ],
+  "opp": [
+    "visual",
+    "video"
+  ]
+}

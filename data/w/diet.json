@@ -1,0 +1,146 @@
+{
+  "w": "diet",
+  "uk": "/ˈdaɪ.ət/",
+  "us": "/ˈdaɪ.ət/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: diets",
+      "senses": [
+        {
+          "gw": "USUAL FOOD",
+          "lv": "A2",
+          "gram": "[C or U]",
+          "def": "the food and drink that a person or animal usually eats",
+          "vi": "chế độ ăn",
+          "ex": [
+            {
+              "en": "A healthy diet includes lots of fruit and vegetables.",
+              "vi": "Chế độ ăn lành mạnh gồm nhiều rau quả."
+            },
+            {
+              "en": "Rice is an important part of the Vietnamese diet.",
+              "vi": "Gạo là phần quan trọng trong bữa ăn của người Việt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + diet",
+              "w": [
+                "healthy",
+                "balanced",
+                "poor",
+                "vegetarian",
+                "daily"
+              ]
+            },
+            {
+              "t": "Động từ + diet",
+              "w": [
+                "improve",
+                "change",
+                "follow"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LOSING WEIGHT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a plan to eat less, or only certain foods, especially to lose weight",
+          "vi": "chế độ ăn kiêng",
+          "ex": [
+            {
+              "en": "I'm on a diet, so no cake for me.",
+              "vi": "Tôi đang ăn kiêng nên không ăn bánh đâu."
+            },
+            {
+              "en": "She went on a diet before the wedding.",
+              "vi": "Cô ấy ăn kiêng trước đám cưới."
+            }
+          ],
+          "pat": [
+            "be on a diet",
+            "go on a diet"
+          ],
+          "col": [
+            {
+              "t": "Động từ + diet",
+              "w": [
+                "be on",
+                "go on",
+                "start",
+                "stick to"
+              ]
+            },
+            {
+              "t": "Tính từ + diet",
+              "w": [
+                "strict",
+                "low-fat",
+                "low-carb"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "dieted, dieted, dieting",
+      "senses": [
+        {
+          "gw": "EAT LESS",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to eat less food, or only certain types of food, to lose weight",
+          "vi": "ăn kiêng",
+          "ex": [
+            {
+              "en": "She has been dieting for months.",
+              "vi": "Cô ấy ăn kiêng mấy tháng nay."
+            },
+            {
+              "en": "You don't need to diet – just exercise more.",
+              "vi": "Bạn không cần ăn kiêng – chỉ cần tập thể dục nhiều hơn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "LOW SUGAR",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "containing less sugar or fat than usual",
+          "vi": "ăn kiêng, ít đường",
+          "ex": [
+            {
+              "en": "I'll have a diet cola.",
+              "vi": "Cho tôi một lon cola ăn kiêng."
+            },
+            {
+              "en": "Diet drinks are not always healthy.",
+              "vi": "Nước uống ăn kiêng không phải lúc nào cũng tốt cho sức khỏe."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dietary (adj)",
+    "dietitian (n)"
+  ],
+  "syn": [
+    "food",
+    "nutrition"
+  ],
+  "opp": [],
+  "note": "diet không chỉ là 'ăn kiêng': 'a healthy diet' = chế độ ăn uống lành mạnh. 'Ăn kiêng' = be/go ON a diet."
+}

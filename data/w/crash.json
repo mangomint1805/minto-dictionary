@@ -1,0 +1,187 @@
+{
+  "w": "crash",
+  "uk": "/kræʃ/",
+  "us": "/kræʃ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ACCIDENT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an accident in which a vehicle hits something",
+          "vi": "vụ va chạm, tai nạn (xe cộ, máy bay)",
+          "ex": [
+            {
+              "en": "Three people were hurt in a car crash.",
+              "vi": "Ba người bị thương trong một vụ tai nạn xe hơi."
+            },
+            {
+              "en": "The plane crash killed everyone on board.",
+              "vi": "Vụ rơi máy bay khiến tất cả người trên máy bay thiệt mạng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + crash",
+              "w": [
+                "car",
+                "plane",
+                "train",
+                "motorbike"
+              ]
+            },
+            {
+              "t": "Động từ + crash",
+              "w": [
+                "have",
+                "be involved in",
+                "cause",
+                "survive"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LOUD NOISE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a sudden loud noise made by something falling or breaking",
+          "vi": "tiếng đổ vỡ, tiếng loảng xoảng",
+          "ex": [
+            {
+              "en": "I heard a crash in the kitchen.",
+              "vi": "Tôi nghe thấy tiếng đổ vỡ trong bếp."
+            },
+            {
+              "en": "The tree fell with a loud crash.",
+              "vi": "Cái cây đổ xuống đánh rầm."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a sudden failure of a computer or system",
+          "vi": "sự sập, treo (máy tính)",
+          "ex": [
+            {
+              "en": "I lost my work in a computer crash.",
+              "vi": "Tôi mất hết bài vì máy tính bị sập."
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a sudden large fall in the value of something, especially shares",
+          "vi": "sự sụp đổ (thị trường)",
+          "ex": [
+            {
+              "en": "Many people lost their savings in the stock market crash.",
+              "vi": "Nhiều người mất hết tiền tiết kiệm trong đợt sụp đổ thị trường chứng khoán."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "crashed, crashed, crashing",
+      "senses": [
+        {
+          "gw": "HIT",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "(of a vehicle) to hit something by accident, or to make a vehicle do this",
+          "vi": "đâm, va chạm; làm đâm",
+          "ex": [
+            {
+              "en": "The bus crashed into a tree.",
+              "vi": "Xe buýt đâm vào một cái cây."
+            },
+            {
+              "en": "He crashed his dad's car.",
+              "vi": "Cậu ấy làm đâm xe của bố."
+            }
+          ],
+          "pat": [
+            "crash into sth"
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of a computer or program) to suddenly stop working",
+          "vi": "bị treo, bị sập",
+          "ex": [
+            {
+              "en": "My laptop keeps crashing.",
+              "vi": "Máy tính xách tay của tôi cứ bị treo suốt."
+            },
+            {
+              "en": "The website crashed because too many people visited it.",
+              "vi": "Trang web bị sập vì quá nhiều người truy cập."
+            }
+          ]
+        },
+        {
+          "gw": "MAKE NOISE",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to hit something or fall with a loud noise",
+          "vi": "đổ sầm, va mạnh",
+          "ex": [
+            {
+              "en": "The waves crashed against the rocks.",
+              "vi": "Sóng đập mạnh vào đá."
+            },
+            {
+              "en": "A plate crashed to the floor.",
+              "vi": "Một chiếc đĩa rơi loảng xoảng xuống sàn."
+            }
+          ]
+        },
+        {
+          "gw": "SLEEP",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(informal) to sleep somewhere, often without planning to",
+          "vi": "ngủ nhờ, lăn ra ngủ",
+          "ex": [
+            {
+              "en": "Can I crash at your place tonight?",
+              "vi": "Tối nay tớ ngủ nhờ nhà cậu được không?"
+            }
+          ]
+        },
+        {
+          "gw": "VALUE FALLS",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(of prices or values) to fall suddenly and by a large amount",
+          "vi": "giảm mạnh, sụp đổ",
+          "ex": [
+            {
+              "en": "Share prices crashed yesterday.",
+              "vi": "Giá cổ phiếu hôm qua giảm mạnh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "collision",
+    "accident",
+    "smash"
+  ],
+  "opp": [],
+  "note": "Crash INTO sth (đâm vào). Khẩu ngữ: “máy bị đơ/treo” = it crashed / it froze."
+}

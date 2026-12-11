@@ -1,0 +1,131 @@
+{
+  "w": "steam",
+  "uk": "/stiːm/",
+  "us": "/stiːm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "HOT GAS",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the hot gas that is produced when water boils",
+          "vi": "hơi nước",
+          "ex": [
+            {
+              "en": "Steam rose from the hot soup.",
+              "vi": "Hơi nóng bốc lên từ bát canh."
+            },
+            {
+              "en": "The mirror was covered in steam.",
+              "vi": "Gương phủ đầy hơi nước."
+            }
+          ],
+          "col": [
+            {
+              "t": "steam + danh từ",
+              "w": [
+                "engine",
+                "train",
+                "iron",
+                "room"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ENERGY",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "energy or power",
+          "vi": "sức lực, đà",
+          "ex": [
+            {
+              "en": "I ran out of steam halfway through.",
+              "vi": "Đi được nửa đường tôi hết hơi."
+            },
+            {
+              "en": "The campaign is gathering steam.",
+              "vi": "Chiến dịch đang lấy đà."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "let off steam",
+          "def": "to do something to get rid of strong feelings or energy",
+          "vi": "xả hơi, giải tỏa",
+          "ex": "The kids let off steam in the playground."
+        },
+        {
+          "p": "run out of steam",
+          "def": "to lose energy or enthusiasm",
+          "vi": "hết hơi, đuối sức",
+          "ex": "The project ran out of steam."
+        },
+        {
+          "p": "full steam ahead",
+          "def": "with as much energy and speed as possible",
+          "vi": "dốc toàn lực",
+          "ex": "It's full steam ahead for the new store."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "steamed, steamed, steaming",
+      "senses": [
+        {
+          "gw": "COOK",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to cook food using steam",
+          "vi": "hấp",
+          "ex": [
+            {
+              "en": "Steam the fish for ten minutes.",
+              "vi": "Hấp cá mười phút."
+            },
+            {
+              "en": "I prefer steamed vegetables.",
+              "vi": "Tôi thích rau hấp hơn."
+            }
+          ]
+        },
+        {
+          "gw": "PRODUCE STEAM",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to produce steam",
+          "vi": "bốc hơi, bốc khói",
+          "ex": [
+            {
+              "en": "A cup of coffee was steaming on the table.",
+              "vi": "Tách cà phê đang bốc khói trên bàn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "steam up",
+          "def": "to become covered with steam",
+          "vi": "bị mờ hơi nước",
+          "ex": "My glasses steamed up."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "steamy (adj)",
+    "steamer (n)"
+  ],
+  "syn": [
+    "vapour"
+  ],
+  "opp": [],
+  "note": "'Bánh bao hấp', 'cá hấp' → steamed buns, steamed fish (dùng dạng V-ed làm tính từ)."
+}

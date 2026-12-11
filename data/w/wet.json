@@ -1,0 +1,140 @@
+{
+  "w": "wet",
+  "uk": "/wet/",
+  "us": "/wet/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "wetter, wettest",
+      "senses": [
+        {
+          "gw": "COVERED IN WATER",
+          "lv": "A2",
+          "def": "covered with water or another liquid",
+          "vi": "ướt",
+          "ex": [
+            {
+              "en": "Take off your wet clothes.",
+              "vi": "Cởi bộ quần áo ướt ra đi."
+            },
+            {
+              "en": "My hair is still wet.",
+              "vi": "Tóc tôi vẫn còn ướt."
+            },
+            {
+              "en": "We got wet on the way home.",
+              "vi": "Chúng tôi bị ướt trên đường về nhà."
+            }
+          ],
+          "pat": [
+            "get wet",
+            "wet with sth"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + wet",
+              "w": [
+                "soaking",
+                "dripping",
+                "completely"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RAINY",
+          "lv": "A2",
+          "def": "raining or rainy",
+          "vi": "mưa, ẩm ướt (thời tiết)",
+          "ex": [
+            {
+              "en": "It's been a wet week.",
+              "vi": "Cả tuần trời mưa."
+            },
+            {
+              "en": "The wet season lasts from May to October.",
+              "vi": "Mùa mưa kéo dài từ tháng Năm đến tháng Mười."
+            }
+          ],
+          "col": [
+            {
+              "t": "wet + danh từ",
+              "w": [
+                "weather",
+                "day",
+                "season",
+                "weekend"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT DRY YET",
+          "lv": "B1",
+          "def": "(of paint, ink, etc.) not yet dry",
+          "vi": "chưa khô",
+          "ex": [
+            {
+              "en": "Don't touch – the paint is still wet.",
+              "vi": "Đừng chạm vào – sơn còn ướt."
+            },
+            {
+              "en": "Wet paint!",
+              "vi": "Sơn còn ướt!"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "wet through",
+          "def": "completely wet",
+          "vi": "ướt sũng",
+          "ex": "I'm wet through – I forgot my umbrella."
+        },
+        {
+          "p": "wet blanket",
+          "def": "someone who spoils other people's fun",
+          "vi": "người phá đám, kẻ làm cụt hứng",
+          "ex": "Don't be such a wet blanket!"
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "wet/wetted, wet/wetted, wetting",
+      "senses": [
+        {
+          "gw": "MAKE WET",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make something wet",
+          "vi": "làm ướt",
+          "ex": [
+            {
+              "en": "Wet the cloth and wipe the table.",
+              "vi": "Làm ướt khăn rồi lau bàn."
+            },
+            {
+              "en": "Wet your hair before using the shampoo.",
+              "vi": "Làm ướt tóc trước khi dùng dầu gội."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wetness (n)"
+  ],
+  "syn": [
+    "damp",
+    "soaked",
+    "rainy"
+  ],
+  "opp": [
+    "dry"
+  ],
+  "note": "Wet (ướt) ≠ damp (ẩm, hơi ướt) ≠ humid (oi ẩm – không khí). “Ướt như chuột lột” = soaking wet / wet through."
+}

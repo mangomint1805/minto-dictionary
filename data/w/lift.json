@@ -1,0 +1,183 @@
+{
+  "w": "lift",
+  "uk": "/lɪft/",
+  "us": "/lɪft/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "lifted, lifted, lifting",
+      "senses": [
+        {
+          "gw": "RAISE",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to move something or someone to a higher position",
+          "vi": "nâng, nhấc lên",
+          "ex": [
+            {
+              "en": "Can you help me lift this box?",
+              "vi": "Bạn giúp tôi nhấc cái hộp này được không?"
+            },
+            {
+              "en": "She lifted the baby out of the bed.",
+              "vi": "Cô ấy bế em bé ra khỏi giường."
+            }
+          ],
+          "pat": [
+            "lift sth up",
+            "lift sth onto/off sth"
+          ],
+          "col": [
+            {
+              "t": "lift + danh từ",
+              "w": [
+                "a box",
+                "a weight",
+                "your head",
+                "your arm"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "END RULE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to remove a rule or limit",
+          "vi": "dỡ bỏ (lệnh cấm, hạn chế)",
+          "ex": [
+            {
+              "en": "The ban on travel has been lifted.",
+              "vi": "Lệnh cấm đi lại đã được dỡ bỏ."
+            },
+            {
+              "en": "They lifted restrictions on imports.",
+              "vi": "Họ dỡ bỏ hạn chế nhập khẩu."
+            }
+          ],
+          "col": [
+            {
+              "t": "lift + danh từ",
+              "w": [
+                "a ban",
+                "restrictions",
+                "sanctions",
+                "an embargo"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MOOD",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to make someone feel happier, or to become happier",
+          "vi": "làm phấn chấn",
+          "ex": [
+            {
+              "en": "The good news lifted our spirits.",
+              "vi": "Tin vui làm chúng tôi phấn chấn."
+            },
+            {
+              "en": "Her mood lifted when the sun came out.",
+              "vi": "Tâm trạng cô ấy vui lên khi nắng lên."
+            }
+          ]
+        },
+        {
+          "gw": "FOG",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "if fog or cloud lifts, it disappears",
+          "vi": "tan (sương mù)",
+          "ex": [
+            {
+              "en": "By noon the fog had lifted.",
+              "vi": "Đến trưa thì sương mù tan."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "not lift a finger",
+          "def": "to make no effort to help",
+          "vi": "không động tay vào",
+          "ex": "He didn't lift a finger to help."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: lifts",
+      "senses": [
+        {
+          "gw": "MACHINE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "(UK) a machine that carries people up and down in a building",
+          "vi": "thang máy",
+          "ex": [
+            {
+              "en": "Let's take the lift to the fifth floor.",
+              "vi": "Mình đi thang máy lên tầng năm nhé."
+            },
+            {
+              "en": "The lift is out of order.",
+              "vi": "Thang máy bị hỏng."
+            }
+          ],
+          "pat": [
+            "take the lift"
+          ]
+        },
+        {
+          "gw": "RIDE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a free ride in someone's car",
+          "vi": "sự cho đi nhờ xe",
+          "ex": [
+            {
+              "en": "Can you give me a lift to the station?",
+              "vi": "Bạn cho tôi đi nhờ ra ga được không?"
+            },
+            {
+              "en": "I got a lift home with Tom.",
+              "vi": "Tôi đi nhờ xe Tom về nhà."
+            }
+          ],
+          "pat": [
+            "give sb a lift",
+            "get a lift"
+          ]
+        },
+        {
+          "gw": "HAPPY FEELING",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a feeling of being happier",
+          "vi": "sự phấn chấn",
+          "ex": [
+            {
+              "en": "Winning gave the team a real lift.",
+              "vi": "Chiến thắng khiến cả đội phấn chấn hẳn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "raise",
+    "pick up",
+    "elevator (Anh-Mỹ)"
+  ],
+  "opp": [
+    "drop",
+    "lower"
+  ],
+  "note": "Thang máy: lift (Anh-Anh) = elevator (Anh-Mỹ). Cho đi nhờ xe: give sb a lift (Anh-Anh) = give sb a ride (Anh-Mỹ)."
+}

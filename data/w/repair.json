@@ -1,0 +1,158 @@
+{
+  "w": "repair",
+  "uk": "/rɪˈpeər/",
+  "us": "/rɪˈper/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "repaired, repaired, repairing",
+      "senses": [
+        {
+          "gw": "FIX",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to put something that is broken or damaged back into good condition",
+          "vi": "sửa chữa",
+          "ex": [
+            {
+              "en": "I need to get my bike repaired.",
+              "vi": "Tôi cần mang xe đạp đi sửa."
+            },
+            {
+              "en": "How much will it cost to repair the roof?",
+              "vi": "Sửa mái nhà hết bao nhiêu tiền?"
+            }
+          ],
+          "pat": [
+            "have/get sth repaired"
+          ],
+          "col": [
+            {
+              "t": "repair + danh từ",
+              "w": [
+                "a car",
+                "a roof",
+                "damage",
+                "a road"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IMPROVE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to improve a bad situation or relationship",
+          "vi": "hàn gắn, khắc phục",
+          "ex": [
+            {
+              "en": "They tried to repair their friendship.",
+              "vi": "Họ cố hàn gắn tình bạn."
+            },
+            {
+              "en": "The company is working to repair its reputation.",
+              "vi": "Công ty đang nỗ lực khôi phục danh tiếng."
+            }
+          ],
+          "col": [
+            {
+              "t": "repair + danh từ",
+              "w": [
+                "a relationship",
+                "the damage",
+                "trust",
+                "reputation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: repairs",
+      "senses": [
+        {
+          "gw": "ACT OF FIXING",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "something that you do to fix something that is broken or damaged",
+          "vi": "sự sửa chữa",
+          "ex": [
+            {
+              "en": "The road is closed for repairs.",
+              "vi": "Con đường bị đóng để sửa chữa."
+            },
+            {
+              "en": "The car needs some repairs.",
+              "vi": "Chiếc xe cần sửa vài chỗ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + repair",
+              "w": [
+                "carry out",
+                "do",
+                "make",
+                "need"
+              ]
+            },
+            {
+              "t": "repair + danh từ",
+              "w": [
+                "shop",
+                "work",
+                "bill",
+                "costs"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONDITION",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the condition something is in",
+          "vi": "tình trạng",
+          "ex": [
+            {
+              "en": "The house is in good repair.",
+              "vi": "Ngôi nhà còn tốt."
+            },
+            {
+              "en": "The bridge is in poor repair.",
+              "vi": "Cây cầu đang xuống cấp."
+            }
+          ],
+          "pat": [
+            "in good/bad/poor repair"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "beyond repair",
+          "def": "too badly damaged to be fixed",
+          "vi": "không thể sửa được nữa",
+          "ex": "My phone is damaged beyond repair."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "repairable (adj)",
+    "irreparable (adj)"
+  ],
+  "syn": [
+    "fix",
+    "mend",
+    "restore"
+  ],
+  "opp": [
+    "break",
+    "damage"
+  ],
+  "note": "\"Mang đồ đi sửa\" = get/have sth repaired (KHÔNG nói \"I repaired my bike\" nếu thợ sửa)."
+}

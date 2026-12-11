@@ -1,0 +1,90 @@
+{
+  "w": "output",
+  "uk": "/ˈaʊt.pʊt/",
+  "us": "/ˈaʊt.pʊt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "AMOUNT PRODUCED",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the amount of something that a person, machine, factory or country produces",
+          "vi": "sản lượng, năng suất",
+          "ex": [
+            {
+              "en": "The factory's output has doubled this year.",
+              "vi": "Sản lượng của nhà máy đã tăng gấp đôi trong năm nay."
+            },
+            {
+              "en": "Economic output fell by 2%.",
+              "vi": "Sản lượng kinh tế giảm 2%."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + output",
+              "w": [
+                "increase",
+                "boost",
+                "reduce",
+                "double"
+              ]
+            },
+            {
+              "t": "Tính từ + output",
+              "w": [
+                "total",
+                "annual",
+                "industrial",
+                "economic"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "information produced by a computer, or the power or signal that comes out of a machine",
+          "vi": "dữ liệu xuất ra, đầu ra",
+          "ex": [
+            {
+              "en": "Check the output on the screen.",
+              "vi": "Kiểm tra kết quả xuất ra trên màn hình."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "output, output, outputting",
+      "senses": [
+        {
+          "gw": "PRODUCE DATA",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(of a computer) to produce information",
+          "vi": "xuất (dữ liệu)",
+          "ex": [
+            {
+              "en": "The program outputs the results as a table.",
+              "vi": "Chương trình xuất kết quả dưới dạng bảng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "production",
+    "yield"
+  ],
+  "opp": [
+    "input"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "w": "exact",
+  "uk": "/ɪɡˈzækt/",
+  "us": "/ɪɡˈzækt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CORRECT",
+          "lv": "B1",
+          "def": "completely correct in every detail",
+          "vi": "chính xác",
+          "ex": [
+            {
+              "en": "What's the exact time?",
+              "vi": "Bây giờ chính xác là mấy giờ?"
+            },
+            {
+              "en": "I need the exact amount.",
+              "vi": "Tôi cần đúng số tiền chính xác."
+            }
+          ],
+          "col": [
+            {
+              "t": "exact + danh từ",
+              "w": [
+                "time",
+                "amount",
+                "number",
+                "date",
+                "location"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SAME",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "used to emphasize that something is the same",
+          "vi": "y hệt, đúng",
+          "ex": [
+            {
+              "en": "She said the exact same thing.",
+              "vi": "Cô ấy nói y hệt điều đó."
+            },
+            {
+              "en": "That's the exact opposite of what I meant.",
+              "vi": "Đó hoàn toàn ngược với ý tôi."
+            }
+          ],
+          "pat": [
+            "the exact same",
+            "the exact opposite"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "to be exact",
+          "def": "used to give more correct details",
+          "vi": "nói cho chính xác thì",
+          "ex": "He's been here a long time – ten years, to be exact."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "exacted, exacted, exacting",
+      "senses": [
+        {
+          "gw": "DEMAND",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to demand and get something, often by force",
+          "vi": "đòi hỏi, bắt phải trả",
+          "ex": [
+            {
+              "en": "He exacted revenge on his enemies.",
+              "vi": "Hắn trả thù kẻ thù của mình."
+            },
+            {
+              "en": "The war exacted a heavy price.",
+              "vi": "Chiến tranh gây ra cái giá đắt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "exactly (adv)",
+    "exactness (n)"
+  ],
+  "syn": [
+    "precise",
+    "accurate",
+    "correct"
+  ],
+  "opp": [
+    "approximate",
+    "rough"
+  ]
+}

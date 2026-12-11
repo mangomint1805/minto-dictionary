@@ -1,0 +1,91 @@
+{
+  "w": "reliable",
+  "uk": "/rɪˈlaɪ.ə.bəl/",
+  "us": "/rɪˈlaɪ.ə.bəl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "more reliable, most reliable",
+      "senses": [
+        {
+          "gw": "TRUST",
+          "lv": "B1",
+          "def": "able to be trusted to do what is expected or to work well",
+          "vi": "đáng tin cậy, chắc chắn",
+          "ex": [
+            {
+              "en": "My old car is still very reliable.",
+              "vi": "Xe cũ của tôi vẫn chạy rất ổn định."
+            },
+            {
+              "en": "We need someone reliable to look after the shop.",
+              "vi": "Chúng tôi cần người đáng tin để trông cửa hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + reliable",
+              "w": [
+                "very",
+                "highly",
+                "completely",
+                "not always"
+              ]
+            },
+            {
+              "t": "reliable + danh từ",
+              "w": [
+                "source",
+                "service",
+                "person",
+                "car",
+                "method"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CORRECT",
+          "lv": "B2",
+          "def": "likely to be correct or true",
+          "vi": "chính xác, đáng tin (thông tin)",
+          "ex": [
+            {
+              "en": "Is this information reliable?",
+              "vi": "Thông tin này có đáng tin không?"
+            },
+            {
+              "en": "The test gives reliable results.",
+              "vi": "Bài kiểm tra cho kết quả chính xác."
+            }
+          ],
+          "col": [
+            {
+              "t": "reliable + danh từ",
+              "w": [
+                "information",
+                "data",
+                "evidence",
+                "results"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rely (v)",
+    "reliability (n)",
+    "reliably (adv)",
+    "unreliable (adj)"
+  ],
+  "syn": [
+    "dependable",
+    "trustworthy"
+  ],
+  "opp": [
+    "unreliable"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "w": "paint",
+  "uk": "/peɪnt/",
+  "us": "/peɪnt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "painted, painted, painting",
+      "senses": [
+        {
+          "gw": "PICTURE",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to make a picture using paint",
+          "vi": "vẽ (bằng màu), vẽ tranh",
+          "ex": [
+            {
+              "en": "She paints beautiful landscapes.",
+              "vi": "Cô ấy vẽ phong cảnh rất đẹp."
+            },
+            {
+              "en": "I like to paint in my free time.",
+              "vi": "Lúc rảnh tôi thích vẽ tranh."
+            }
+          ],
+          "col": [
+            {
+              "t": "paint + danh từ",
+              "w": [
+                "a picture",
+                "a portrait",
+                "a landscape"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COVER WITH PAINT",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to cover a surface with paint",
+          "vi": "sơn, quét sơn",
+          "ex": [
+            {
+              "en": "We painted the kitchen white.",
+              "vi": "Chúng tôi sơn nhà bếp màu trắng."
+            },
+            {
+              "en": "He's painting the fence.",
+              "vi": "Anh ấy đang sơn hàng rào."
+            }
+          ],
+          "pat": [
+            "paint sth + màu"
+          ]
+        },
+        {
+          "gw": "DESCRIBE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to describe someone or something in a particular way",
+          "vi": "mô tả, khắc họa",
+          "ex": [
+            {
+              "en": "The report paints a worrying picture of the economy.",
+              "vi": "Bản báo cáo vẽ nên bức tranh đáng lo về nền kinh tế."
+            }
+          ],
+          "pat": [
+            "paint a picture of sth",
+            "paint sb as sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "paint the town red",
+          "def": "to go out and enjoy yourself in a noisy way",
+          "vi": "đi chơi tưng bừng",
+          "ex": "After the exams, we painted the town red."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: paints",
+      "senses": [
+        {
+          "gw": "SUBSTANCE",
+          "lv": "A2",
+          "gram": "[C or U]",
+          "def": "a coloured liquid that you put on a surface or use to make a picture",
+          "vi": "sơn; màu vẽ",
+          "ex": [
+            {
+              "en": "The door needs a fresh coat of paint.",
+              "vi": "Cánh cửa cần sơn lại một lớp."
+            },
+            {
+              "en": "Wet paint! Don't touch.",
+              "vi": "Sơn còn ướt! Đừng chạm vào."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + paint",
+              "w": [
+                "wet",
+                "fresh",
+                "bright"
+              ]
+            },
+            {
+              "t": "paint + of",
+              "w": [
+                "a coat of",
+                "a pot of",
+                "a tin of"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "painter (n)",
+    "painting (n)"
+  ],
+  "syn": [
+    "colour",
+    "draw"
+  ],
+  "opp": [],
+  "note": "Phân biệt: paint (vẽ bằng màu, sơn) và draw (vẽ bằng bút chì/bút mực). 'Vẽ tranh màu nước' = paint with watercolours."
+}

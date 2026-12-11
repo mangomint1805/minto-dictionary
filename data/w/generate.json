@@ -1,0 +1,105 @@
+{
+  "w": "generate",
+  "uk": "/ˈdʒen.ə.reɪt/",
+  "us": "/ˈdʒen.ə.reɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "generated, generated, generating",
+      "senses": [
+        {
+          "gw": "CAUSE TO EXIST",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to cause something to exist or happen",
+          "vi": "tạo ra, gây ra",
+          "ex": [
+            {
+              "en": "The project will generate hundreds of new jobs.",
+              "vi": "Dự án sẽ tạo ra hàng trăm việc làm mới."
+            },
+            {
+              "en": "The film generated a lot of interest.",
+              "vi": "Bộ phim gây được nhiều sự quan tâm."
+            },
+            {
+              "en": "The shop generates most of its income online.",
+              "vi": "Cửa hàng tạo ra phần lớn thu nhập qua mạng."
+            }
+          ],
+          "col": [
+            {
+              "t": "generate + danh từ",
+              "w": [
+                "income",
+                "revenue",
+                "jobs",
+                "interest",
+                "ideas"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ENERGY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to produce energy such as electricity or heat",
+          "vi": "sản sinh, phát (điện, nhiệt)",
+          "ex": [
+            {
+              "en": "Wind turbines generate electricity.",
+              "vi": "Tuabin gió tạo ra điện."
+            },
+            {
+              "en": "The engine generates a lot of heat.",
+              "vi": "Động cơ sinh ra rất nhiều nhiệt."
+            }
+          ],
+          "col": [
+            {
+              "t": "generate + danh từ",
+              "w": [
+                "electricity",
+                "power",
+                "heat",
+                "energy"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to produce something automatically using a computer",
+          "vi": "tạo (tự động bằng máy tính)",
+          "ex": [
+            {
+              "en": "The system generates a new password for you.",
+              "vi": "Hệ thống tự tạo mật khẩu mới cho bạn."
+            },
+            {
+              "en": "computer-generated images",
+              "vi": "hình ảnh do máy tính tạo ra"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "generation (n)",
+    "generator (n)",
+    "generative (adj)"
+  ],
+  "syn": [
+    "produce",
+    "create",
+    "cause"
+  ],
+  "opp": [
+    "destroy"
+  ]
+}

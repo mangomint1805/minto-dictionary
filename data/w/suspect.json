@@ -1,0 +1,154 @@
+{
+  "w": "suspect",
+  "uk": "/səˈspekt/",
+  "us": "/səˈspekt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "suspected, suspected, suspecting",
+      "senses": [
+        {
+          "gw": "THINK LIKELY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to think that something is probably true, especially something bad",
+          "vi": "nghi, ngờ rằng",
+          "ex": [
+            {
+              "en": "I suspect he's lying.",
+              "vi": "Tôi ngờ là anh ta đang nói dối."
+            },
+            {
+              "en": "Doctors suspect it's a virus.",
+              "vi": "Bác sĩ nghi là do vi-rút."
+            }
+          ],
+          "pat": [
+            "suspect that…",
+            "suspect sth"
+          ]
+        },
+        {
+          "gw": "CRIME",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to think that someone has done something wrong or illegal",
+          "vi": "nghi ngờ (ai phạm tội)",
+          "ex": [
+            {
+              "en": "He is suspected of stealing the money.",
+              "vi": "Anh ta bị nghi ăn cắp tiền."
+            },
+            {
+              "en": "Police suspect the cleaner.",
+              "vi": "Cảnh sát nghi người lao công."
+            }
+          ],
+          "pat": [
+            "suspect sb of (doing) sth",
+            "be suspected of sth"
+          ]
+        },
+        {
+          "gw": "NOT TRUST",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to not trust someone or something",
+          "vi": "không tin, nghi ngờ",
+          "ex": [
+            {
+              "en": "I suspected her motives.",
+              "vi": "Tôi nghi ngờ động cơ của cô ta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: suspects",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who is believed to have done a crime",
+          "vi": "nghi phạm",
+          "ex": [
+            {
+              "en": "Police have arrested two suspects.",
+              "vi": "Cảnh sát đã bắt hai nghi phạm."
+            },
+            {
+              "en": "He is the main suspect in the murder case.",
+              "vi": "Hắn là nghi phạm chính trong vụ án mạng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + suspect",
+              "w": [
+                "main",
+                "prime",
+                "chief",
+                "possible"
+              ]
+            },
+            {
+              "t": "Động từ + suspect",
+              "w": [
+                "arrest",
+                "question",
+                "identify"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the usual suspects",
+          "def": "the people you would expect to be involved",
+          "vi": "những gương mặt quen thuộc",
+          "ex": "At the party were the usual suspects."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT TRUSTED",
+          "lv": "C1",
+          "def": "possibly false, dangerous or not reliable",
+          "vi": "đáng ngờ",
+          "ex": [
+            {
+              "en": "The evidence is suspect.",
+              "vi": "Bằng chứng đáng ngờ."
+            },
+            {
+              "en": "Police found a suspect package.",
+              "vi": "Cảnh sát phát hiện một gói hàng khả nghi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "suspicion (n)",
+    "suspicious (adj)",
+    "suspiciously (adv)"
+  ],
+  "syn": [
+    "doubt",
+    "believe",
+    "guess"
+  ],
+  "opp": [
+    "trust"
+  ],
+  "note": "Trọng âm: động từ susPECT /səˈspekt/; danh từ và tính từ SUSpect /ˈsʌs.pekt/. Phân biệt suspect (ngờ là CÓ) và doubt (ngờ là KHÔNG): I suspect he's lying = có lẽ anh ta nói dối; I doubt he's lying = chắc anh ta không nói dối."
+}

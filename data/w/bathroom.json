@@ -1,0 +1,80 @@
+{
+  "w": "bathroom",
+  "uk": "/ˈbɑːθ.ruːm/",
+  "us": "/ˈbæθ.ruːm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ROOM WITH BATH",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a room with a bath or shower, a sink and usually a toilet",
+          "vi": "phòng tắm",
+          "ex": [
+            {
+              "en": "Our apartment has two bedrooms and a bathroom.",
+              "vi": "Căn hộ của chúng tôi có hai phòng ngủ và một phòng tắm."
+            },
+            {
+              "en": "She's in the bathroom brushing her teeth.",
+              "vi": "Cô ấy đang đánh răng trong phòng tắm."
+            }
+          ],
+          "col": [
+            {
+              "t": "bathroom + danh từ",
+              "w": [
+                "door",
+                "floor",
+                "sink",
+                "mirror",
+                "cabinet"
+              ]
+            },
+            {
+              "t": "Tính từ + bathroom",
+              "w": [
+                "private",
+                "shared",
+                "en-suite"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TOILET",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "(US) a room with a toilet, especially in a public place or someone's home",
+          "vi": "nhà vệ sinh",
+          "ex": [
+            {
+              "en": "Excuse me, where's the bathroom?",
+              "vi": "Xin lỗi, nhà vệ sinh ở đâu ạ?"
+            },
+            {
+              "en": "Can I use your bathroom?",
+              "vi": "Cho tôi dùng nhà vệ sinh được không?"
+            }
+          ],
+          "pat": [
+            "go to the bathroom"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bath (n)"
+  ],
+  "syn": [
+    "toilet",
+    "restroom (US)",
+    "loo (UK informal)"
+  ],
+  "opp": [],
+  "note": "Ở Mỹ, hỏi nhà vệ sinh lịch sự nhất là “Where's the bathroom/restroom?”; ở Anh thường nói toilet hoặc loo. “Go to the bathroom” (Mỹ) = đi vệ sinh."
+}

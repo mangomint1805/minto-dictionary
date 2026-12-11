@@ -1,0 +1,109 @@
+{
+  "w": "expense",
+  "uk": "/ɪkˈspens/",
+  "us": "/ɪkˈspens/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: expenses",
+      "senses": [
+        {
+          "gw": "COST",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the money that you spend on something",
+          "vi": "chi phí, phí tổn",
+          "ex": [
+            {
+              "en": "We can't afford the expense of a new car.",
+              "vi": "Chúng tôi không đủ tiền chi cho một chiếc xe mới."
+            },
+            {
+              "en": "They spared no expense on the wedding.",
+              "vi": "Họ chi tiêu không tiếc tiền cho đám cưới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + expense",
+              "w": [
+                "great",
+                "huge",
+                "unnecessary",
+                "extra",
+                "considerable"
+              ]
+            },
+            {
+              "t": "Động từ + expense",
+              "w": [
+                "cover",
+                "cut",
+                "spare no",
+                "go to"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WORK MONEY",
+          "lv": "B2",
+          "gram": "expenses [plural]",
+          "def": "money that you spend while doing your job, which your employer pays back",
+          "vi": "công tác phí, chi phí (được hoàn trả)",
+          "ex": [
+            {
+              "en": "The company pays my travel expenses.",
+              "vi": "Công ty trả chi phí đi lại cho tôi."
+            },
+            {
+              "en": "living expenses",
+              "vi": "chi phí sinh hoạt"
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + expenses",
+              "w": [
+                "travel",
+                "living",
+                "medical",
+                "business"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at the expense of sb/sth",
+          "def": "if you get something at the expense of something else, the other thing suffers",
+          "vi": "đánh đổi bằng, gây thiệt hại cho",
+          "ex": "He worked long hours at the expense of his health."
+        },
+        {
+          "p": "at sb's expense",
+          "def": "paid for by someone; or making someone look stupid",
+          "vi": "do ai trả tiền; lấy ai ra làm trò cười",
+          "ex": "We had dinner at the company's expense."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "expensive (adj)",
+    "expend (v)",
+    "expenditure (n)"
+  ],
+  "syn": [
+    "cost",
+    "spending",
+    "price"
+  ],
+  "opp": [
+    "income",
+    "profit"
+  ],
+  "note": "expense là danh từ (chi phí), expensive là tính từ (đắt). Đừng nói 'This bag is expense'."
+}

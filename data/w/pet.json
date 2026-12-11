@@ -1,0 +1,127 @@
+{
+  "w": "pet",
+  "uk": "/pet/",
+  "us": "/pet/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pets",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "an animal that you keep in your home for company or pleasure",
+          "vi": "thú cưng, vật nuôi trong nhà",
+          "ex": [
+            {
+              "en": "Do you have any pets?",
+              "vi": "Bạn có nuôi thú cưng không?"
+            },
+            {
+              "en": "Our pet dog is called Lu.",
+              "vi": "Chú chó cưng của chúng tôi tên là Lu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + pet",
+              "w": [
+                "have",
+                "keep",
+                "look after",
+                "feed"
+              ]
+            },
+            {
+              "t": "Pet + danh từ",
+              "w": [
+                "dog",
+                "cat",
+                "food",
+                "shop",
+                "owner"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FAVOURITE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person that someone, such as a teacher, likes more than others, in an unfair way",
+          "vi": "người được ưu ái, cưng chiều",
+          "ex": [
+            {
+              "en": "She's the teacher's pet.",
+              "vi": "Cô ấy là học trò cưng của thầy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SPECIAL",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "something you are very interested in or have strong feelings about",
+          "vi": "đặc biệt quan tâm, ưa thích riêng",
+          "ex": [
+            {
+              "en": "Recycling is her pet project.",
+              "vi": "Tái chế là dự án tâm huyết của cô ấy."
+            },
+            {
+              "en": "Bad grammar is my pet hate.",
+              "vi": "Sai ngữ pháp là điều tôi ghét nhất."
+            }
+          ],
+          "col": [
+            {
+              "t": "Pet + danh từ",
+              "w": [
+                "project",
+                "subject",
+                "hate (Anh-Anh)",
+                "peeve (Anh-Mỹ)",
+                "theory"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "petted, petted, petting",
+      "senses": [
+        {
+          "gw": "TOUCH",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to touch an animal gently and kindly with your hand",
+          "vi": "vuốt ve",
+          "ex": [
+            {
+              "en": "Can I pet your dog?",
+              "vi": "Tôi vuốt ve con chó của bạn được không?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "petting (n)"
+  ],
+  "syn": [
+    "animal companion",
+    "favourite"
+  ],
+  "opp": [],
+  "note": "Hỏi \"Bạn có nuôi thú cưng không?\" là Do you have any pets? (KHÔNG nói \"Do you raise pets?\" – raise dùng cho chăn nuôi gia súc, nuôi con)."
+}

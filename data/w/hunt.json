@@ -1,0 +1,154 @@
+{
+  "w": "hunt",
+  "uk": "/hʌnt/",
+  "us": "/hʌnt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hunted, hunted, hunting",
+      "senses": [
+        {
+          "gw": "CHASE ANIMALS",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to chase and kill wild animals for food or sport",
+          "vi": "săn, săn bắn",
+          "ex": [
+            {
+              "en": "Lions hunt in groups.",
+              "vi": "Sư tử săn mồi theo bầy."
+            },
+            {
+              "en": "They used to hunt deer in this forest.",
+              "vi": "Họ từng săn hươu trong khu rừng này."
+            },
+            {
+              "en": "Some birds hunt at night.",
+              "vi": "Một số loài chim săn mồi vào ban đêm."
+            }
+          ]
+        },
+        {
+          "gw": "SEARCH",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to search carefully for something or someone",
+          "vi": "tìm kiếm, lùng sục",
+          "ex": [
+            {
+              "en": "I've hunted everywhere for my keys.",
+              "vi": "Tôi đã lục tung mọi chỗ tìm chìa khoá."
+            },
+            {
+              "en": "She's hunting for a new job.",
+              "vi": "Cô ấy đang săn việc mới."
+            }
+          ],
+          "pat": [
+            "hunt for sth",
+            "hunt through sth"
+          ]
+        },
+        {
+          "gw": "CATCH PERSON",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to search for someone in order to catch them",
+          "vi": "truy lùng",
+          "ex": [
+            {
+              "en": "Police are hunting the escaped prisoner.",
+              "vi": "Cảnh sát đang truy lùng tên tù vượt ngục."
+            },
+            {
+              "en": "He is being hunted by the police.",
+              "vi": "Hắn đang bị cảnh sát truy nã."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "hunt sb/sth down",
+          "def": "to search for someone or something until you find them",
+          "vi": "lùng ra, truy tìm cho bằng được",
+          "ex": "The police hunted down the robbers."
+        },
+        {
+          "p": "hunt sth out",
+          "def": "to search for something that is difficult to find",
+          "vi": "lục tìm ra",
+          "ex": "I'll hunt out my old photos."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hunts",
+      "senses": [
+        {
+          "gw": "SEARCH",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "a search for something or someone",
+          "vi": "cuộc tìm kiếm, cuộc truy lùng",
+          "ex": [
+            {
+              "en": "The hunt for the missing child continues.",
+              "vi": "Cuộc tìm kiếm đứa trẻ mất tích vẫn tiếp tục."
+            },
+            {
+              "en": "The job hunt can be stressful.",
+              "vi": "Việc đi tìm việc có thể rất căng thẳng."
+            }
+          ],
+          "pat": [
+            "the hunt for sb/sth",
+            "on the hunt for sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + hunt",
+              "w": [
+                "job",
+                "house",
+                "treasure",
+                "police",
+                "manhunt"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ANIMALS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an occasion when people chase and kill wild animals",
+          "vi": "cuộc đi săn",
+          "ex": [
+            {
+              "en": "They went on a deer hunt.",
+              "vi": "Họ đi săn hươu."
+            },
+            {
+              "en": "The tiger hunt was banned.",
+              "vi": "Việc săn hổ đã bị cấm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hunter (n)",
+    "hunting (n)"
+  ],
+  "syn": [
+    "search",
+    "chase",
+    "track"
+  ],
+  "opp": [],
+  "note": "Hunt for sth = tìm kiếm (có for); hunt sth = săn (con vật) / truy lùng (người)."
+}

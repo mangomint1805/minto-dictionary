@@ -1,0 +1,93 @@
+{
+  "w": "medal",
+  "uk": "/ˈmed.əl/",
+  "us": "/ˈmed.əl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: medals",
+      "senses": [
+        {
+          "gw": "AWARD",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a round flat piece of metal given as a prize in a competition or to someone who has done something brave",
+          "vi": "huy chương, huân chương",
+          "ex": [
+            {
+              "en": "Vietnam won ten gold medals at the competition.",
+              "vi": "Việt Nam giành mười huy chương vàng tại cuộc thi."
+            },
+            {
+              "en": "He received a medal for bravery.",
+              "vi": "Ông ấy được trao huân chương vì lòng dũng cảm."
+            }
+          ],
+          "pat": [
+            "a medal for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + medal",
+              "w": [
+                "win",
+                "get",
+                "receive",
+                "award",
+                "present"
+              ]
+            },
+            {
+              "t": "Tính từ + medal",
+              "w": [
+                "gold",
+                "silver",
+                "bronze",
+                "Olympic"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "deserve a medal",
+          "def": "(humorous) to deserve praise for doing something difficult or unpleasant",
+          "vi": "đáng được khen thưởng",
+          "ex": "You stayed calm with those kids all day? You deserve a medal!"
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "medalled, medalled, medalling (Anh-Mỹ: medaled)",
+      "senses": [
+        {
+          "gw": "WIN",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to win a medal in a competition",
+          "vi": "giành huy chương",
+          "ex": [
+            {
+              "en": "She medalled in three events at the Olympics.",
+              "vi": "Cô ấy giành huy chương ở ba nội dung tại Olympic."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "medallist (n)",
+    "medallion (n)"
+  ],
+  "syn": [
+    "award",
+    "prize",
+    "trophy"
+  ],
+  "opp": [],
+  "note": "Đừng nhầm medal (huy chương) với metal (kim loại) và meddle (xen vào). Người đoạt huy chương: gold medallist."
+}

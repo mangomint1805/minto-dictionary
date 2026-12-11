@@ -1,0 +1,122 @@
+{
+  "w": "automatic",
+  "uk": "/ˌɔː.təˈmæt.ɪk/",
+  "us": "/ˌɑː.t̬əˈmæt̬.ɪk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "MACHINE",
+          "lv": "B1",
+          "gram": "",
+          "def": "(of a machine) able to work by itself without a person controlling it",
+          "vi": "tự động",
+          "ex": [
+            {
+              "en": "The building has automatic doors.",
+              "vi": "Tòa nhà có cửa tự động."
+            },
+            {
+              "en": "The camera has an automatic focus.",
+              "vi": "Máy ảnh có chế độ lấy nét tự động."
+            },
+            {
+              "en": "I prefer driving an automatic car.",
+              "vi": "Tôi thích lái xe số tự động hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "automatic + danh từ",
+              "w": [
+                "door",
+                "system",
+                "car",
+                "transmission",
+                "update"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WITHOUT THINKING",
+          "lv": "B2",
+          "gram": "",
+          "def": "done without thinking, often as a habit",
+          "vi": "vô thức, theo phản xạ",
+          "ex": [
+            {
+              "en": "Saying 'thank you' is automatic for her.",
+              "vi": "Nói \"cảm ơn\" là phản xạ tự nhiên của cô ấy."
+            },
+            {
+              "en": "My automatic reaction was to run.",
+              "vi": "Phản xạ của tôi là bỏ chạy."
+            }
+          ],
+          "col": [
+            {
+              "t": "automatic + danh từ",
+              "w": [
+                "reaction",
+                "response"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CERTAIN TO HAPPEN",
+          "lv": "C1",
+          "gram": "",
+          "def": "certain to happen as a result of something, especially because of a rule",
+          "vi": "đương nhiên, mặc nhiên",
+          "ex": [
+            {
+              "en": "Speeding means an automatic fine.",
+              "vi": "Chạy quá tốc độ đương nhiên bị phạt."
+            },
+            {
+              "en": "Membership is not automatic.",
+              "vi": "Tư cách thành viên không mặc nhiên có được."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: automatics",
+      "senses": [
+        {
+          "gw": "CAR",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a car with gears that change by themselves",
+          "vi": "xe số tự động",
+          "ex": [
+            {
+              "en": "I learned to drive in an automatic.",
+              "vi": "Tôi học lái trên xe số tự động."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "automatically (adv)",
+    "automation (n)",
+    "automate (v)"
+  ],
+  "syn": [
+    "self-operating",
+    "instinctive",
+    "spontaneous"
+  ],
+  "opp": [
+    "manual"
+  ]
+}

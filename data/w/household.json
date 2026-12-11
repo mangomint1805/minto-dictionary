@@ -1,0 +1,122 @@
+{
+  "w": "household",
+  "uk": "/ˈhaʊs.həʊld/",
+  "us": "/ˈhaʊs.hoʊld/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: households",
+      "senses": [
+        {
+          "gw": "PEOPLE",
+          "lv": "B1",
+          "gram": "[C, + sing/pl verb]",
+          "def": "a group of people, often a family, who live together",
+          "vi": "hộ gia đình",
+          "ex": [
+            {
+              "en": "Most households have a TV.",
+              "vi": "Hầu hết các hộ gia đình đều có ti vi."
+            },
+            {
+              "en": "He grew up in a household of six people.",
+              "vi": "Anh ấy lớn lên trong một gia đình sáu người."
+            },
+            {
+              "en": "The whole household was asleep.",
+              "vi": "Cả nhà đã ngủ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + household",
+              "w": [
+                "average",
+                "low-income",
+                "single-parent",
+                "large",
+                "whole"
+              ]
+            },
+            {
+              "t": "household + danh từ",
+              "w": [
+                "income",
+                "chores",
+                "goods",
+                "waste",
+                "items"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "HOME",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "relating to a house and the people living in it",
+          "vi": "(thuộc) gia đình, gia dụng",
+          "ex": [
+            {
+              "en": "I hate doing household chores.",
+              "vi": "Tôi ghét làm việc nhà."
+            },
+            {
+              "en": "This shop sells household goods.",
+              "vi": "Cửa hàng này bán đồ gia dụng."
+            }
+          ],
+          "col": [
+            {
+              "t": "household + danh từ",
+              "w": [
+                "chores",
+                "goods",
+                "appliances",
+                "products",
+                "items"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FAMOUS",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "very well known",
+          "vi": "quen thuộc, ai cũng biết",
+          "ex": [
+            {
+              "en": "The actor became a household name.",
+              "vi": "Nam diễn viên trở thành cái tên quen thuộc với mọi nhà."
+            },
+            {
+              "en": "It's a household brand in Vietnam.",
+              "vi": "Đó là thương hiệu quen thuộc ở Việt Nam."
+            }
+          ],
+          "pat": [
+            "a household name"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "house (n)",
+    "householder (n)"
+  ],
+  "syn": [
+    "family",
+    "home",
+    "domestic"
+  ],
+  "opp": [],
+  "note": "Household chores = việc nhà (KHÔNG 'house works'; 'housework' là danh từ không đếm được)."
+}

@@ -1,0 +1,90 @@
+{
+  "w": "virus",
+  "uk": "/ˈvaɪə.rəs/",
+  "us": "/ˈvaɪ.rəs/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: viruses",
+      "senses": [
+        {
+          "gw": "ILLNESS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a very small living thing that causes disease, or an illness caused by one",
+          "vi": "vi rút, bệnh do vi rút",
+          "ex": [
+            {
+              "en": "The flu is caused by a virus.",
+              "vi": "Cúm là do một loại vi rút gây ra."
+            },
+            {
+              "en": "There's a virus going around the office.",
+              "vi": "Văn phòng đang có dịch bệnh lây lan."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + virus",
+              "w": [
+                "catch",
+                "spread",
+                "carry",
+                "have"
+              ]
+            },
+            {
+              "t": "Tính từ + virus",
+              "w": [
+                "deadly",
+                "common",
+                "new"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a program that is secretly put into a computer to damage files or stop it working",
+          "vi": "vi rút máy tính",
+          "ex": [
+            {
+              "en": "My laptop got a virus from an email.",
+              "vi": "Laptop của tôi bị nhiễm vi rút từ một email."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + virus",
+              "w": [
+                "computer"
+              ]
+            },
+            {
+              "t": "Động từ + virus",
+              "w": [
+                "get",
+                "remove",
+                "scan for",
+                "detect"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "viral (adj)",
+    "antivirus (adj)"
+  ],
+  "syn": [
+    "bug",
+    "infection"
+  ],
+  "opp": [],
+  "note": "Phát âm /ˈvaɪ.rəs/ (\"vai-rơt\"), không đọc \"vi-rút\"."
+}

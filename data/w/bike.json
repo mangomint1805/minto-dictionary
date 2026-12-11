@@ -1,0 +1,106 @@
+{
+  "w": "bike",
+  "uk": "/baɪk/",
+  "us": "/baɪk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BICYCLE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a bicycle",
+          "vi": "xe đạp",
+          "ex": [
+            {
+              "en": "I ride my bike to school every day.",
+              "vi": "Ngày nào tôi cũng đạp xe đi học."
+            },
+            {
+              "en": "Can you ride a bike?",
+              "vi": "Bạn có biết đi xe đạp không?"
+            }
+          ],
+          "pat": [
+            "by bike",
+            "on a bike"
+          ],
+          "col": [
+            {
+              "t": "Động từ + bike",
+              "w": [
+                "ride",
+                "get on",
+                "get off",
+                "park",
+                "lock"
+              ]
+            },
+            {
+              "t": "Danh từ + bike",
+              "w": [
+                "mountain",
+                "electric",
+                "road",
+                "exercise"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MOTORCYCLE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "(informal) a motorcycle",
+          "vi": "xe máy, mô tô",
+          "ex": [
+            {
+              "en": "He bought a new bike last month.",
+              "vi": "Anh ấy mua một chiếc xe máy mới."
+            },
+            {
+              "en": "Vietnam has millions of bikes on the roads.",
+              "vi": "Việt Nam có hàng triệu xe máy trên đường."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "biked, biked, biking",
+      "senses": [
+        {
+          "gw": "RIDE",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to ride a bicycle or motorcycle",
+          "vi": "đạp xe, đi xe",
+          "ex": [
+            {
+              "en": "We biked along the river.",
+              "vi": "Chúng tôi đạp xe dọc bờ sông."
+            },
+            {
+              "en": "He bikes to work.",
+              "vi": "Anh ấy đạp xe đi làm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "biker (n)",
+    "bicycle (n)",
+    "motorbike (n)"
+  ],
+  "syn": [
+    "bicycle",
+    "cycle"
+  ],
+  "opp": [],
+  "note": "Đi xe đạp: ride a bike (KHÔNG “drive a bike”). Đi bằng xe đạp: by bike (KHÔNG “by a bike”). Ở Việt Nam “xe máy” thường gọi là motorbike/scooter."
+}

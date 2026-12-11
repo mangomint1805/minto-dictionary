@@ -1,0 +1,109 @@
+{
+  "w": "ghost",
+  "uk": "/ɡəʊst/",
+  "us": "/ɡoʊst/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ghosts",
+      "senses": [
+        {
+          "gw": "SPIRIT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "the spirit of a dead person that some people believe they can see",
+          "vi": "con ma, hồn ma",
+          "ex": [
+            {
+              "en": "Do you believe in ghosts?",
+              "vi": "Bạn có tin vào ma không?"
+            },
+            {
+              "en": "They say the old house is haunted by a ghost.",
+              "vi": "Người ta bảo ngôi nhà cũ có ma ám."
+            }
+          ],
+          "pat": [
+            "believe in ghosts"
+          ],
+          "col": [
+            {
+              "t": "ghost + danh từ",
+              "w": [
+                "story",
+                "town",
+                "ship"
+              ]
+            },
+            {
+              "t": "Động từ + ghost",
+              "w": [
+                "see",
+                "believe in"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEMORY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a memory of something bad that still affects you, or a very small amount of something",
+          "vi": "bóng ma (ký ức); một chút",
+          "ex": [
+            {
+              "en": "She could not escape the ghosts of her past.",
+              "vi": "Cô ấy không thoát được những bóng ma quá khứ."
+            },
+            {
+              "en": "There was the ghost of a smile on his face.",
+              "vi": "Trên mặt anh ấy thoáng một nụ cười."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "give up the ghost",
+          "def": "to stop working; to die",
+          "vi": "hỏng hẳn; tắt thở",
+          "ex": "My old laptop has finally given up the ghost."
+        },
+        {
+          "p": "ghost town",
+          "def": "a town where nobody lives any more, or which is very quiet",
+          "vi": "thị trấn ma, nơi vắng tanh",
+          "ex": "During the holiday, the city becomes a ghost town."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "ghosted, ghosted, ghosting",
+      "senses": [
+        {
+          "gw": "STOP CONTACT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "(informal) to suddenly stop all communication with someone, without explaining why",
+          "vi": "bơ, cắt liên lạc đột ngột (không giải thích)",
+          "ex": [
+            {
+              "en": "We went on three dates and then he ghosted me.",
+              "vi": "Bọn mình hẹn hò ba lần rồi anh ta lặn mất tăm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ghostly (adj)"
+  ],
+  "syn": [
+    "spirit",
+    "phantom"
+  ],
+  "opp": []
+}

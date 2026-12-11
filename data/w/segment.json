@@ -1,0 +1,104 @@
+{
+  "w": "segment",
+  "uk": "/ˈseɡ.mənt/",
+  "us": "/ˈseɡ.mənt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "PART",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "one of the parts that something is divided into",
+          "vi": "phần, đoạn, phân khúc",
+          "ex": [
+            {
+              "en": "Young people are the fastest-growing segment of the market.",
+              "vi": "Giới trẻ là phân khúc thị trường tăng nhanh nhất."
+            },
+            {
+              "en": "The show is divided into three short segments.",
+              "vi": "Chương trình được chia thành ba phần ngắn."
+            },
+            {
+              "en": "She cut the orange into segments.",
+              "vi": "Cô ấy tách quả cam thành từng múi."
+            }
+          ],
+          "pat": [
+            "a segment of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + segment",
+              "w": [
+                "large",
+                "small",
+                "key",
+                "important"
+              ]
+            },
+            {
+              "t": "segment + of",
+              "w": [
+                "the market",
+                "the population",
+                "society"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MATHS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a part of a line or circle that is cut off by a line",
+          "vi": "đoạn (thẳng), hình viên phân",
+          "ex": [
+            {
+              "en": "Draw a line segment from A to B.",
+              "vi": "Vẽ đoạn thẳng từ A đến B."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "segmented, segmented, segmenting",
+      "senses": [
+        {
+          "gw": "DIVIDE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to divide something into parts",
+          "vi": "chia thành phần, phân đoạn",
+          "ex": [
+            {
+              "en": "The company segments its customers by age.",
+              "vi": "Công ty phân nhóm khách hàng theo độ tuổi."
+            }
+          ],
+          "pat": [
+            "segment sth into sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "segmentation (n)",
+    "segmented (adj)"
+  ],
+  "syn": [
+    "part",
+    "section",
+    "portion"
+  ],
+  "opp": [
+    "whole"
+  ]
+}

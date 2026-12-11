@@ -1,0 +1,106 @@
+{
+  "w": "rail",
+  "uk": "/reɪl/",
+  "us": "/reɪl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rails",
+      "senses": [
+        {
+          "gw": "TRAINS",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the railway as a way of travelling or sending goods",
+          "vi": "đường sắt, tàu hoả",
+          "ex": [
+            {
+              "en": "It's cheaper to travel by rail.",
+              "vi": "Đi tàu hoả rẻ hơn."
+            },
+            {
+              "en": "The government is investing in high-speed rail.",
+              "vi": "Chính phủ đang đầu tư vào đường sắt cao tốc."
+            }
+          ],
+          "pat": [
+            "by rail"
+          ],
+          "col": [
+            {
+              "t": "rail + danh từ",
+              "w": [
+                "network",
+                "service",
+                "travel",
+                "ticket",
+                "fare"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "METAL BAR",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a long bar fixed to something, used to hang things on or to hold",
+          "vi": "thanh vịn, tay vịn, thanh treo",
+          "ex": [
+            {
+              "en": "Hold the rail as you go down the stairs.",
+              "vi": "Bám tay vịn khi xuống cầu thang."
+            },
+            {
+              "en": "Hang your towel on the rail.",
+              "vi": "Treo khăn lên thanh treo."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + rail",
+              "w": [
+                "towel",
+                "hand",
+                "guard",
+                "curtain"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TRACK",
+          "lv": "B2",
+          "gram": "[C usually plural]",
+          "def": "one of the two metal bars that a train runs on",
+          "vi": "ray (đường tàu)",
+          "ex": [
+            {
+              "en": "The train came off the rails.",
+              "vi": "Đoàn tàu trật đường ray."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "go off the rails",
+          "def": "to start behaving badly or strangely",
+          "vi": "đi chệch hướng, hư hỏng",
+          "ex": "He went off the rails after his parents divorced."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "railway (n)",
+    "railroad (n)",
+    "railing (n)"
+  ],
+  "syn": [
+    "railway",
+    "track",
+    "bar"
+  ],
+  "opp": []
+}

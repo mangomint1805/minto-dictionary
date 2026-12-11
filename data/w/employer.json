@@ -1,0 +1,63 @@
+{
+  "w": "employer",
+  "uk": "/ɪmˈplɔɪ.ər/",
+  "us": "/ɪmˈplɔɪ.ɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "PERSON/COMPANY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person or organization that pays people to work for them",
+          "vi": "chủ, người sử dụng lao động, nhà tuyển dụng",
+          "ex": [
+            {
+              "en": "My employer pays for my English classes.",
+              "vi": "Công ty tôi trả tiền học tiếng Anh cho tôi."
+            },
+            {
+              "en": "The factory is the biggest employer in the town.",
+              "vi": "Nhà máy là nơi tạo nhiều việc làm nhất thị trấn."
+            },
+            {
+              "en": "Employers are looking for people with good communication skills.",
+              "vi": "Nhà tuyển dụng tìm người có kỹ năng giao tiếp tốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + employer",
+              "w": [
+                "large",
+                "major",
+                "good",
+                "current",
+                "former",
+                "potential"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "employ (v)",
+    "employee (n)",
+    "employment (n)",
+    "unemployed (adj)"
+  ],
+  "syn": [
+    "boss",
+    "company"
+  ],
+  "opp": [
+    "employee",
+    "worker"
+  ],
+  "note": "employer = người thuê (chủ), employee = người được thuê (nhân viên). Người Việt hay nhầm hai từ này."
+}

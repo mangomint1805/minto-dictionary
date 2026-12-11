@@ -1,0 +1,153 @@
+{
+  "w": "grab",
+  "uk": "/ɡræb/",
+  "us": "/ɡræb/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "grabbed, grabbed, grabbing",
+      "senses": [
+        {
+          "gw": "TAKE SUDDENLY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to take hold of something or someone suddenly and roughly",
+          "vi": "chộp, giật, túm lấy",
+          "ex": [
+            {
+              "en": "He grabbed my arm.",
+              "vi": "Anh ta túm lấy tay tôi."
+            },
+            {
+              "en": "A thief grabbed her bag and ran.",
+              "vi": "Tên trộm giật túi của cô ấy rồi chạy."
+            }
+          ],
+          "pat": [
+            "grab sth from sb",
+            "grab hold of sth"
+          ]
+        },
+        {
+          "gw": "GET QUICKLY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to get or take something quickly because you are busy",
+          "vi": "tranh thủ lấy, ăn/uống vội",
+          "ex": [
+            {
+              "en": "Let's grab a coffee before the meeting.",
+              "vi": "Mình tranh thủ uống cà phê trước giờ họp nhé."
+            },
+            {
+              "en": "I'll grab a taxi.",
+              "vi": "Tôi sẽ bắt vội chiếc taxi."
+            }
+          ],
+          "col": [
+            {
+              "t": "grab + danh từ",
+              "w": [
+                "a coffee",
+                "a bite to eat",
+                "a sandwich",
+                "a seat",
+                "a taxi"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TAKE CHANCE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to take an opportunity quickly",
+          "vi": "chớp lấy (cơ hội)",
+          "ex": [
+            {
+              "en": "Grab the chance while you can.",
+              "vi": "Hãy chớp lấy cơ hội khi còn có thể."
+            }
+          ],
+          "col": [
+            {
+              "t": "grab + danh từ",
+              "w": [
+                "the chance",
+                "the opportunity"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ATTRACT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to get someone's attention",
+          "vi": "thu hút (sự chú ý)",
+          "ex": [
+            {
+              "en": "The headline grabbed my attention.",
+              "vi": "Dòng tít thu hút sự chú ý của tôi."
+            },
+            {
+              "en": "How does that idea grab you?",
+              "vi": "Bạn thấy ý đó thế nào?"
+            }
+          ],
+          "col": [
+            {
+              "t": "grab + danh từ",
+              "w": [
+                "attention",
+                "headlines",
+                "interest"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: grabs",
+      "senses": [
+        {
+          "gw": "SUDDEN MOVE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a sudden attempt to take hold of something",
+          "vi": "cú chộp",
+          "ex": [
+            {
+              "en": "He made a grab for the ball.",
+              "vi": "Anh ta lao tới chộp quả bóng."
+            }
+          ],
+          "pat": [
+            "make a grab for sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "up for grabs",
+          "def": "available for anyone to take or win",
+          "vi": "ai cũng có cơ hội giành lấy",
+          "ex": "There are prizes up for grabs."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "seize",
+    "snatch",
+    "grasp"
+  ],
+  "opp": [
+    "release",
+    "let go"
+  ]
+}

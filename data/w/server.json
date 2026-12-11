@@ -1,0 +1,78 @@
+{
+  "w": "server",
+  "uk": "/ˈsɜː.vər/",
+  "us": "/ˈsɝː.vɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: servers",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a central computer that stores information and provides it to other computers in a network or over the internet",
+          "vi": "máy chủ",
+          "ex": [
+            {
+              "en": "The website is down because of a server problem.",
+              "vi": "Trang web bị sập do lỗi máy chủ."
+            },
+            {
+              "en": "Our files are stored on the company server.",
+              "vi": "Tệp của chúng tôi được lưu trên máy chủ công ty."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + server",
+              "w": [
+                "web",
+                "mail",
+                "file",
+                "game"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "B2",
+          "gram": "[C] (Anh-Mỹ)",
+          "def": "someone who brings food and drink to customers in a restaurant",
+          "vi": "người phục vụ (nhà hàng)",
+          "ex": [
+            {
+              "en": "Our server was very friendly.",
+              "vi": "Người phục vụ bàn chúng tôi rất thân thiện."
+            }
+          ]
+        },
+        {
+          "gw": "SPORT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the player who hits the ball first in tennis or similar games",
+          "vi": "người giao bóng",
+          "ex": [
+            {
+              "en": "She's a powerful server.",
+              "vi": "Cô ấy giao bóng rất mạnh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "serve (v)",
+    "service (n)"
+  ],
+  "syn": [
+    "waiter",
+    "waitress"
+  ],
+  "opp": [],
+  "note": "Anh-Mỹ dùng server thay cho waiter/waitress để không phân biệt giới tính."
+}

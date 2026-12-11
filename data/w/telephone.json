@@ -1,0 +1,88 @@
+{
+  "w": "telephone",
+  "uk": "/ˈtel.ɪ.fəʊn/",
+  "us": "/ˈtel.ə.foʊn/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: telephones",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "A1",
+          "gram": "[C or U]",
+          "def": "a device used for talking to someone in another place (usually shortened to phone)",
+          "vi": "điện thoại",
+          "ex": [
+            {
+              "en": "The telephone rang in the middle of the night.",
+              "vi": "Điện thoại đổ chuông lúc nửa đêm."
+            },
+            {
+              "en": "Can I have your telephone number?",
+              "vi": "Cho tôi xin số điện thoại của bạn được không?"
+            }
+          ],
+          "pat": [
+            "on/over the telephone",
+            "by telephone"
+          ],
+          "col": [
+            {
+              "t": "Động từ + telephone",
+              "w": [
+                "answer",
+                "pick up",
+                "use"
+              ]
+            },
+            {
+              "t": "telephone + danh từ",
+              "w": [
+                "number",
+                "call",
+                "line",
+                "conversation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "telephoned, telephoned, telephoning",
+      "senses": [
+        {
+          "gw": "CALL",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "(formal) to call someone using a telephone",
+          "vi": "gọi điện thoại",
+          "ex": [
+            {
+              "en": "Please telephone us for more information.",
+              "vi": "Xin vui lòng gọi điện cho chúng tôi để biết thêm thông tin."
+            },
+            {
+              "en": "She telephoned the police at once.",
+              "vi": "Cô ấy gọi ngay cho cảnh sát."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "phone (n, v)",
+    "telephonist (n)"
+  ],
+  "syn": [
+    "phone",
+    "call",
+    "ring (Anh-Anh)"
+  ],
+  "opp": [],
+  "note": "Trong giao tiếp hằng ngày người ta nói phone hoặc call hơn là telephone. \"Gọi cho ai\" = call sb (KHÔNG \"call to sb\")."
+}

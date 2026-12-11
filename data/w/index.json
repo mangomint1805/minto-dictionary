@@ -1,0 +1,92 @@
+{
+  "w": "index",
+  "uk": "/ˈɪn.deks/",
+  "us": "/ˈɪn.deks/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: indexes hoặc indices",
+      "senses": [
+        {
+          "gw": "LIST",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an alphabetical list of subjects or names at the end of a book, showing on what page they appear",
+          "vi": "bảng chỉ mục, mục lục tra cứu",
+          "ex": [
+            {
+              "en": "Look up 'grammar' in the index.",
+              "vi": "Tra từ 'grammar' trong bảng chỉ mục."
+            },
+            {
+              "en": "The index is at the back of the book.",
+              "vi": "Bảng chỉ mục nằm ở cuối sách."
+            }
+          ]
+        },
+        {
+          "gw": "MEASURE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a system of numbers used to compare values that change, such as prices",
+          "vi": "chỉ số",
+          "ex": [
+            {
+              "en": "The price index rose by 3% last year.",
+              "vi": "Chỉ số giá tăng 3% năm ngoái."
+            },
+            {
+              "en": "Body mass index (BMI) is used to check if your weight is healthy.",
+              "vi": "Chỉ số khối cơ thể (BMI) dùng để kiểm tra cân nặng có hợp lý không."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + index",
+              "w": [
+                "price",
+                "stock",
+                "consumer price",
+                "body mass"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "indexed, indexed, indexing",
+      "senses": [
+        {
+          "gw": "LIST",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make an index for a book or collection of information",
+          "vi": "lập chỉ mục",
+          "ex": [
+            {
+              "en": "All the articles are indexed by subject.",
+              "vi": "Tất cả bài báo được lập chỉ mục theo chủ đề."
+            },
+            {
+              "en": "The search engine indexes millions of pages.",
+              "vi": "Công cụ tìm kiếm lập chỉ mục hàng triệu trang."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "index finger (n)"
+  ],
+  "syn": [
+    "list",
+    "catalogue",
+    "indicator"
+  ],
+  "opp": [],
+  "note": "index (bảng tra cứu ở CUỐI sách) khác 'table of contents' (mục lục ở ĐẦU sách). 'index finger' = ngón trỏ."
+}

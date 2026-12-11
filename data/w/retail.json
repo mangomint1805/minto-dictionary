@@ -1,0 +1,104 @@
+{
+  "w": "retail",
+  "uk": "/ˈriː.teɪl/",
+  "us": "/ˈriː.teɪl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SELLING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the activity of selling goods to the public, usually in shops",
+          "vi": "bán lẻ, ngành bán lẻ",
+          "ex": [
+            {
+              "en": "She has worked in retail for ten years.",
+              "vi": "Cô ấy làm trong ngành bán lẻ mười năm rồi."
+            },
+            {
+              "en": "Online retail is growing fast.",
+              "vi": "Bán lẻ trực tuyến đang tăng trưởng nhanh."
+            }
+          ],
+          "col": [
+            {
+              "t": "retail + danh từ",
+              "w": [
+                "price",
+                "store",
+                "sales",
+                "sector",
+                "chain",
+                "therapy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "PRICE",
+          "lv": "C1",
+          "def": "at the price that customers pay in shops",
+          "vi": "theo giá bán lẻ",
+          "ex": [
+            {
+              "en": "We buy wholesale and sell retail.",
+              "vi": "Chúng tôi mua sỉ và bán lẻ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "retailed, retailed, retailing",
+      "senses": [
+        {
+          "gw": "BE SOLD",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to be sold at a particular price",
+          "vi": "được bán lẻ với giá",
+          "ex": [
+            {
+              "en": "This phone retails at/for about 300 dollars.",
+              "vi": "Chiếc điện thoại này có giá bán lẻ khoảng 300 đô la."
+            }
+          ],
+          "pat": [
+            "retail at/for + giá"
+          ]
+        },
+        {
+          "gw": "SELL",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to sell goods to the public",
+          "vi": "bán lẻ",
+          "ex": [
+            {
+              "en": "The company retails clothing through its own shops.",
+              "vi": "Công ty bán lẻ quần áo qua hệ thống cửa hàng riêng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "retailer (n)",
+    "retailing (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "wholesale"
+  ],
+  "note": "Retail (bán lẻ) ≠ wholesale (bán sỉ). “Retail therapy” (đùa) = đi mua sắm để xả stress."
+}

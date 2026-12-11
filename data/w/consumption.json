@@ -1,0 +1,102 @@
+{
+  "w": "consumption",
+  "uk": "/kənˈsʌmp.ʃən/",
+  "us": "/kənˈsʌmp.ʃən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "AMOUNT USED",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the amount of something such as fuel, energy or food that is used",
+          "vi": "sự tiêu thụ, lượng tiêu thụ",
+          "ex": [
+            {
+              "en": "We need to reduce our energy consumption.",
+              "vi": "Chúng ta cần giảm lượng tiêu thụ năng lượng."
+            },
+            {
+              "en": "This car has low fuel consumption.",
+              "vi": "Chiếc xe này tiêu hao ít nhiên liệu."
+            },
+            {
+              "en": "Water consumption rises in summer.",
+              "vi": "Lượng nước tiêu thụ tăng vào mùa hè."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + consumption",
+              "w": [
+                "energy",
+                "fuel",
+                "water",
+                "alcohol",
+                "electricity"
+              ]
+            },
+            {
+              "t": "Động từ + consumption",
+              "w": [
+                "reduce",
+                "increase",
+                "cut",
+                "limit"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EATING/DRINKING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the act of eating or drinking something",
+          "vi": "sự ăn uống, sự dùng (thực phẩm)",
+          "ex": [
+            {
+              "en": "This water is not fit for human consumption.",
+              "vi": "Nước này không dùng được cho người."
+            },
+            {
+              "en": "Sugar consumption has increased among children.",
+              "vi": "Lượng đường trẻ em tiêu thụ đã tăng."
+            }
+          ],
+          "pat": [
+            "fit/unfit for human consumption"
+          ]
+        },
+        {
+          "gw": "BUYING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the buying and using of goods and services",
+          "vi": "sự tiêu dùng",
+          "ex": [
+            {
+              "en": "Consumption fell during the economic crisis.",
+              "vi": "Tiêu dùng giảm trong cuộc khủng hoảng kinh tế."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "consume (v)",
+    "consumer (n)"
+  ],
+  "syn": [
+    "use",
+    "intake",
+    "usage"
+  ],
+  "opp": [
+    "production"
+  ],
+  "note": "For public consumption = để công chúng biết (thường là thông tin đã \"lọc\")."
+}

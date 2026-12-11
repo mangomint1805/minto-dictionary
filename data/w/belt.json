@@ -1,0 +1,153 @@
+{
+  "w": "belt",
+  "uk": "/belt/",
+  "us": "/belt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: belts",
+      "senses": [
+        {
+          "gw": "CLOTHING",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a long thin piece of leather or cloth that you wear around your waist",
+          "vi": "thắt lưng, dây lưng",
+          "ex": [
+            {
+              "en": "These trousers are too big – I need a belt.",
+              "vi": "Quần này rộng quá – tôi cần thắt lưng."
+            },
+            {
+              "en": "He wore a black leather belt.",
+              "vi": "Anh ấy đeo thắt lưng da màu đen."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + belt",
+              "w": [
+                "wear",
+                "fasten",
+                "loosen",
+                "tighten",
+                "undo"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN A VEHICLE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a strap in a car or plane that holds you in your seat",
+          "vi": "dây an toàn",
+          "ex": [
+            {
+              "en": "Please fasten your seat belt.",
+              "vi": "Xin vui lòng thắt dây an toàn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + belt",
+              "w": [
+                "seat",
+                "safety"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a long band of material that moves things or turns wheels in a machine",
+          "vi": "băng chuyền, dây curoa",
+          "ex": [
+            {
+              "en": "Put your bags on the belt.",
+              "vi": "Đặt túi của bạn lên băng chuyền."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + belt",
+              "w": [
+                "conveyor",
+                "fan"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AREA",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an area of land that has a particular feature",
+          "vi": "vành đai, vùng",
+          "ex": [
+            {
+              "en": "Vietnam's rice belt is in the south.",
+              "vi": "Vùng lúa gạo của Việt Nam nằm ở phía Nam."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "tighten your belt",
+          "def": "to spend less money",
+          "vi": "thắt lưng buộc bụng",
+          "ex": "With prices rising, we all have to tighten our belts."
+        },
+        {
+          "p": "under your belt",
+          "def": "already achieved or experienced",
+          "vi": "đã có trong tay (kinh nghiệm, thành tích)",
+          "ex": "She has ten years of teaching under her belt."
+        },
+        {
+          "p": "below the belt",
+          "def": "unfair or cruel",
+          "vi": "chơi xấu, đánh dưới thắt lưng",
+          "ex": "That comment was a bit below the belt."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "belted, belted, belting",
+      "senses": [
+        {
+          "gw": "HIT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(informal) to hit someone or something very hard",
+          "vi": "đánh mạnh, phang",
+          "ex": [
+            {
+              "en": "He belted the ball into the net.",
+              "vi": "Anh ta sút mạnh bóng vào lưới."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "belt out sth",
+          "def": "to sing a song very loudly",
+          "vi": "hát vang, hát to",
+          "ex": "She belted out her favourite song."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "strap",
+    "band"
+  ],
+  "opp": []
+}

@@ -1,0 +1,115 @@
+{
+  "w": "script",
+  "uk": "/skrɪpt/",
+  "us": "/skrɪpt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: scripts",
+      "senses": [
+        {
+          "gw": "WORDS OF A FILM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the written words of a film, play or broadcast",
+          "vi": "kịch bản",
+          "ex": [
+            {
+              "en": "She's writing the script for a new film.",
+              "vi": "Cô ấy đang viết kịch bản cho một bộ phim mới."
+            },
+            {
+              "en": "The actor forgot his lines and had to check the script.",
+              "vi": "Diễn viên quên lời và phải xem lại kịch bản."
+            },
+            {
+              "en": "Don't just read from the script – talk naturally.",
+              "vi": "Đừng chỉ đọc kịch bản, hãy nói tự nhiên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + script",
+              "w": [
+                "write",
+                "read",
+                "follow",
+                "stick to"
+              ]
+            },
+            {
+              "t": "Danh từ + script",
+              "w": [
+                "film",
+                "movie",
+                "TV"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WRITING SYSTEM",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a set of letters used for writing a language",
+          "vi": "chữ viết, hệ chữ",
+          "ex": [
+            {
+              "en": "Russian is written in Cyrillic script.",
+              "vi": "Tiếng Nga được viết bằng chữ Kirin."
+            },
+            {
+              "en": "Old Vietnamese texts used Chinese script.",
+              "vi": "Văn bản tiếng Việt xưa dùng chữ Hán."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a set of instructions for a computer",
+          "vi": "đoạn mã, tập lệnh",
+          "ex": [
+            {
+              "en": "I wrote a script to rename all the files.",
+              "vi": "Tôi viết một đoạn mã để đổi tên toàn bộ tệp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "scripted, scripted, scripting",
+      "senses": [
+        {
+          "gw": "WRITE",
+          "lv": "C1",
+          "gram": "[T usually passive]",
+          "def": "to write the words for a film, play, etc.; to plan something in detail in advance",
+          "vi": "viết kịch bản; dàn dựng sẵn",
+          "ex": [
+            {
+              "en": "The interview felt carefully scripted.",
+              "vi": "Buổi phỏng vấn có vẻ được dàn dựng kỹ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "scriptwriter (n)",
+    "scripted (adj)",
+    "unscripted (adj)"
+  ],
+  "syn": [
+    "screenplay",
+    "text",
+    "handwriting"
+  ],
+  "opp": [],
+  "note": "Screenplay = kịch bản phim; script dùng chung cho phim, kịch, chương trình TV."
+}

@@ -1,0 +1,89 @@
+{
+  "w": "summary",
+  "uk": "/ˈsʌm.ər.i/",
+  "us": "/ˈsʌm.ɚ.i/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: summaries",
+      "senses": [
+        {
+          "gw": "SHORT ACCOUNT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a short statement that gives only the main points of something",
+          "vi": "bản tóm tắt",
+          "ex": [
+            {
+              "en": "Write a summary of the article in 100 words.",
+              "vi": "Viết bản tóm tắt bài báo trong 100 từ."
+            },
+            {
+              "en": "Here is a brief summary of the news.",
+              "vi": "Sau đây là tóm tắt ngắn các tin chính."
+            },
+            {
+              "en": "In summary, the project was a success.",
+              "vi": "Tóm lại, dự án đã thành công."
+            }
+          ],
+          "pat": [
+            "a summary of sth",
+            "in summary"
+          ],
+          "col": [
+            {
+              "t": "Động từ + summary",
+              "w": [
+                "write",
+                "give",
+                "provide",
+                "read"
+              ]
+            },
+            {
+              "t": "Tính từ + summary",
+              "w": [
+                "brief",
+                "short",
+                "useful",
+                "clear"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "QUICK",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "done immediately, without the usual formal process",
+          "vi": "ngay lập tức, không qua thủ tục",
+          "ex": [
+            {
+              "en": "He was given a summary dismissal.",
+              "vi": "Anh ta bị sa thải ngay lập tức."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "summarize (v)",
+    "summarise (Anh-Anh, v)"
+  ],
+  "syn": [
+    "outline",
+    "overview",
+    "abstract"
+  ],
+  "opp": [],
+  "note": "\"Tóm tắt\" động từ là summarize (KHÔNG \"summary the text\")."
+}

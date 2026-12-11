@@ -1,0 +1,91 @@
+{
+  "w": "reader",
+  "uk": "/ˈriː.dər/",
+  "us": "/ˈriː.dɚ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: readers",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a person who reads, especially one who reads a particular newspaper, book, etc.",
+          "vi": "người đọc, độc giả",
+          "ex": [
+            {
+              "en": "She's a keen reader of crime novels.",
+              "vi": "Cô ấy là độc giả cuồng nhiệt của tiểu thuyết trinh thám."
+            },
+            {
+              "en": "The magazine has over a million readers.",
+              "vi": "Tạp chí có hơn một triệu độc giả."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + reader",
+              "w": [
+                "keen",
+                "avid",
+                "regular",
+                "young",
+                "fast"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BOOK",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an easy book for people learning to read or learning a language",
+          "vi": "sách đọc (cho người học)",
+          "ex": [
+            {
+              "en": "We use graded readers in our English class.",
+              "vi": "Lớp tiếng Anh của chúng tôi dùng sách đọc phân cấp độ."
+            }
+          ]
+        },
+        {
+          "gw": "DEVICE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a device that reads information, such as e-books or cards",
+          "vi": "thiết bị đọc",
+          "ex": [
+            {
+              "en": "She reads novels on her e-reader.",
+              "vi": "Cô ấy đọc tiểu thuyết trên máy đọc sách."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + reader",
+              "w": [
+                "e-",
+                "card",
+                "barcode"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "read (v)",
+    "reading (n)",
+    "readership (n)",
+    "readable (adj)"
+  ],
+  "syn": [
+    "audience"
+  ],
+  "opp": [
+    "writer"
+  ]
+}

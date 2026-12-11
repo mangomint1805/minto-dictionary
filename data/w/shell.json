@@ -1,0 +1,154 @@
+{
+  "w": "shell",
+  "uk": "/ʃel/",
+  "us": "/ʃel/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shells",
+      "senses": [
+        {
+          "gw": "COVERING",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the hard outer covering of an egg, nut, or some animals",
+          "vi": "vỏ (trứng, hạt); mai, vỏ (động vật)",
+          "ex": [
+            {
+              "en": "Turtles have hard shells to protect them.",
+              "vi": "Rùa có mai cứng để tự bảo vệ."
+            },
+            {
+              "en": "Remove the shells from the boiled eggs.",
+              "vi": "Bóc vỏ trứng luộc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + shell",
+              "w": [
+                "egg",
+                "nut",
+                "snail",
+                "turtle",
+                "crab"
+              ]
+            },
+            {
+              "t": "Tính từ + shell",
+              "w": [
+                "hard",
+                "outer",
+                "empty"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON BEACH",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the empty hard covering of a sea animal, often found on beaches",
+          "vi": "vỏ sò, vỏ ốc",
+          "ex": [
+            {
+              "en": "The children collected shells on the beach.",
+              "vi": "Bọn trẻ nhặt vỏ sò trên bãi biển."
+            }
+          ]
+        },
+        {
+          "gw": "BOMB",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a bomb fired from a large gun",
+          "vi": "đạn pháo",
+          "ex": [
+            {
+              "en": "Shells exploded near the village.",
+              "vi": "Đạn pháo nổ gần ngôi làng."
+            }
+          ]
+        },
+        {
+          "gw": "STRUCTURE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the outer structure of a building or vehicle when the inside is not finished or has been destroyed",
+          "vi": "phần vỏ, khung (nhà, xe)",
+          "ex": [
+            {
+              "en": "After the fire, only the shell of the house remained.",
+              "vi": "Sau vụ cháy, chỉ còn trơ lại khung nhà."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "come out of your shell",
+          "def": "to become more confident and friendly",
+          "vi": "cởi mở hơn, bớt nhút nhát",
+          "ex": "She's really come out of her shell since she joined the club."
+        },
+        {
+          "p": "go into your shell",
+          "def": "to become shy and quiet",
+          "vi": "thu mình lại",
+          "ex": "He goes into his shell when he meets new people."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "shelled, shelled, shelling",
+      "senses": [
+        {
+          "gw": "REMOVE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to remove the outer covering of nuts, peas, etc.",
+          "vi": "bóc vỏ",
+          "ex": [
+            {
+              "en": "She sat shelling peanuts.",
+              "vi": "Cô ấy ngồi bóc lạc."
+            }
+          ]
+        },
+        {
+          "gw": "ATTACK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to attack a place with bombs from large guns",
+          "vi": "nã pháo",
+          "ex": [
+            {
+              "en": "The town was shelled for three days.",
+              "vi": "Thị trấn bị nã pháo suốt ba ngày."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "shell out (sth)",
+          "def": "(informal) to pay money, especially more than you want",
+          "vi": "chi tiền, móc hầu bao",
+          "ex": "I had to shell out $200 to fix my phone."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shellfish (n)"
+  ],
+  "syn": [
+    "case",
+    "husk",
+    "covering"
+  ],
+  "opp": [],
+  "note": "seashell = vỏ sò/ốc biển; shellfish = hải sản có vỏ (tôm, cua, sò). Vỏ chuối/cam là peel/skin, KHÔNG phải shell."
+}

@@ -1,0 +1,112 @@
+{
+  "w": "tank",
+  "uk": "/tæŋk/",
+  "us": "/tæŋk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tanks",
+      "senses": [
+        {
+          "gw": "CONTAINER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a large container for holding liquid or gas",
+          "vi": "bể, bồn, bình chứa",
+          "ex": [
+            {
+              "en": "The car's petrol tank is almost empty.",
+              "vi": "Bình xăng xe gần cạn."
+            },
+            {
+              "en": "We keep fish in a tank.",
+              "vi": "Chúng tôi nuôi cá trong bể."
+            },
+            {
+              "en": "The water tank is on the roof.",
+              "vi": "Bồn nước ở trên mái nhà."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + tank",
+              "w": [
+                "water",
+                "petrol (UK)",
+                "gas (US)",
+                "fuel",
+                "fish",
+                "oxygen"
+              ]
+            },
+            {
+              "t": "Động từ + tank",
+              "w": [
+                "fill",
+                "empty"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MILITARY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a very strong military vehicle with a large gun, that moves on metal belts",
+          "vi": "xe tăng",
+          "ex": [
+            {
+              "en": "Tanks moved into the city.",
+              "vi": "Xe tăng tiến vào thành phố."
+            },
+            {
+              "en": "The museum has an old tank from the war.",
+              "vi": "Bảo tàng có một chiếc xe tăng cũ từ thời chiến."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "think tank",
+          "def": "a group of experts who give advice and ideas on a subject",
+          "vi": "nhóm chuyên gia tư vấn",
+          "ex": "She works for a political think tank."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "tanked, tanked, tanking",
+      "senses": [
+        {
+          "gw": "FAIL",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(informal) to fail badly",
+          "vi": "thất bại thảm hại, lao dốc",
+          "ex": [
+            {
+              "en": "The film tanked at the box office.",
+              "vi": "Bộ phim thất bại thảm hại về doanh thu."
+            },
+            {
+              "en": "Share prices tanked after the news.",
+              "vi": "Giá cổ phiếu lao dốc sau tin đó."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tanker (n)"
+  ],
+  "syn": [
+    "container",
+    "reservoir"
+  ],
+  "opp": [],
+  "note": "'a tank of petrol' = một bình xăng. 'full tank' = đầy bình."
+}

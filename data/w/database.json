@@ -1,0 +1,64 @@
+{
+  "w": "database",
+  "uk": "/ˈdeɪ.tə.beɪs/",
+  "us": "/ˈdeɪ.t̬ə.beɪs/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: databases",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a large collection of information stored on a computer in an organized way so that it is easy to search",
+          "vi": "cơ sở dữ liệu",
+          "ex": [
+            {
+              "en": "All customer details are kept in a database.",
+              "vi": "Mọi thông tin khách hàng đều được lưu trong một cơ sở dữ liệu."
+            },
+            {
+              "en": "You can search the library database by author or title.",
+              "vi": "Bạn có thể tra cơ sở dữ liệu của thư viện theo tác giả hoặc tên sách."
+            }
+          ],
+          "pat": [
+            "in/on a database",
+            "a database of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + database",
+              "w": [
+                "create",
+                "build",
+                "search",
+                "update",
+                "access"
+              ]
+            },
+            {
+              "t": "Tính từ/Danh từ + database",
+              "w": [
+                "online",
+                "central",
+                "customer",
+                "national"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "data (n)"
+  ],
+  "syn": [
+    "data bank"
+  ],
+  "opp": [],
+  "note": "Không nhầm database (cơ sở dữ liệu, có hệ thống) với data (dữ liệu nói chung, danh từ không đếm được)."
+}

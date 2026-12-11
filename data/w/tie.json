@@ -1,0 +1,201 @@
+{
+  "w": "tie",
+  "uk": "/taɪ/",
+  "us": "/taɪ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "tied, tied, tying",
+      "senses": [
+        {
+          "gw": "FASTEN",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to fasten two ends of string, rope, etc. together, or to fasten something with string or rope",
+          "vi": "buộc, cột, thắt",
+          "ex": [
+            {
+              "en": "Tie your shoelaces.",
+              "vi": "Buộc dây giày vào."
+            },
+            {
+              "en": "He tied the dog to a tree.",
+              "vi": "Anh ấy buộc con chó vào cây."
+            }
+          ],
+          "pat": [
+            "tie sth to sth",
+            "tie sth up",
+            "tie a knot"
+          ]
+        },
+        {
+          "gw": "SPORT",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to have the same score as another player or team",
+          "vi": "hòa",
+          "ex": [
+            {
+              "en": "The two teams tied 2–2.",
+              "vi": "Hai đội hòa 2–2."
+            },
+            {
+              "en": "She tied for second place.",
+              "vi": "Cô ấy đồng hạng nhì."
+            }
+          ],
+          "pat": [
+            "tie with sb",
+            "tie for sth"
+          ]
+        },
+        {
+          "gw": "CONNECT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to connect or limit someone or something",
+          "vi": "gắn với, ràng buộc",
+          "ex": [
+            {
+              "en": "Pay rises are tied to performance.",
+              "vi": "Tăng lương gắn với hiệu quả công việc."
+            },
+            {
+              "en": "I don't want to be tied to one job.",
+              "vi": "Tôi không muốn bị ràng buộc với một công việc."
+            }
+          ],
+          "pat": [
+            "be tied to sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "tie up",
+          "def": "to tie someone so they cannot move; to keep someone busy",
+          "vi": "trói; làm bận rộn",
+          "ex": "I'm tied up in meetings all day."
+        },
+        {
+          "p": "tie the knot",
+          "def": "to get married",
+          "vi": "kết hôn",
+          "ex": "They tied the knot last summer."
+        },
+        {
+          "p": "tie in with",
+          "def": "to be connected with something",
+          "vi": "khớp với, liên quan",
+          "ex": "His story ties in with what the witness said."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ties",
+      "senses": [
+        {
+          "gw": "CLOTHING",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a long narrow piece of cloth worn around the neck under a shirt collar",
+          "vi": "cà vạt",
+          "ex": [
+            {
+              "en": "He wore a suit and tie.",
+              "vi": "Anh ấy mặc vest thắt cà vạt."
+            },
+            {
+              "en": "Do I need to wear a tie?",
+              "vi": "Tôi có cần đeo cà vạt không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + tie",
+              "w": [
+                "wear",
+                "put on",
+                "loosen"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONNECTION",
+          "lv": "B2",
+          "gram": "[C usually plural]",
+          "def": "a connection or relationship between people or groups",
+          "vi": "mối quan hệ, sợi dây gắn kết",
+          "ex": [
+            {
+              "en": "The two countries have close ties.",
+              "vi": "Hai nước có quan hệ mật thiết."
+            },
+            {
+              "en": "family ties",
+              "vi": "mối quan hệ gia đình"
+            }
+          ],
+          "pat": [
+            "ties with/to sb/sth",
+            "ties between A and B"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + ties",
+              "w": [
+                "close",
+                "strong",
+                "family",
+                "economic"
+              ]
+            },
+            {
+              "t": "Động từ + ties",
+              "w": [
+                "have",
+                "strengthen",
+                "cut",
+                "break"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SCORE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a game or competition in which two people or teams have the same score",
+          "vi": "trận hòa",
+          "ex": [
+            {
+              "en": "The match ended in a tie.",
+              "vi": "Trận đấu kết thúc với tỉ số hòa."
+            }
+          ],
+          "pat": [
+            "end in a tie"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "untie (v)",
+    "tied (adj)"
+  ],
+  "syn": [
+    "fasten",
+    "knot",
+    "bond",
+    "draw"
+  ],
+  "opp": [
+    "untie"
+  ],
+  "note": "V-ing của tie là tying (không phải 'tieing'). 'Trận hòa' Anh-Anh hay dùng draw, Anh-Mỹ hay dùng tie."
+}

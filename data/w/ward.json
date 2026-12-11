@@ -1,0 +1,109 @@
+{
+  "w": "ward",
+  "uk": "/wɔːd/",
+  "us": "/wɔːrd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: wards",
+      "senses": [
+        {
+          "gw": "HOSPITAL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a large room in a hospital where people who need similar treatment stay",
+          "vi": "phòng bệnh, khoa (bệnh viện)",
+          "ex": [
+            {
+              "en": "She works on the children's ward.",
+              "vi": "Cô ấy làm việc ở khoa nhi."
+            },
+            {
+              "en": "She was moved to the maternity ward.",
+              "vi": "Chị ấy được chuyển sang khoa sản."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + ward",
+              "w": [
+                "children's",
+                "maternity",
+                "emergency",
+                "surgical"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AREA OF CITY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "one of the areas a city is divided into for elections or government",
+          "vi": "phường, khu vực bầu cử",
+          "ex": [
+            {
+              "en": "She lives in Ward 3, District 10.",
+              "vi": "Cô ấy sống ở Phường 3, Quận 10."
+            },
+            {
+              "en": "Each ward elects two councillors.",
+              "vi": "Mỗi khu vực bầu ra hai ủy viên hội đồng."
+            }
+          ]
+        },
+        {
+          "gw": "CHILD",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a child who is legally looked after by someone who is not their parent",
+          "vi": "người được giám hộ",
+          "ex": [
+            {
+              "en": "The boy became a ward of the court.",
+              "vi": "Cậu bé trở thành người được tòa án giám hộ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "warded, warded, warding",
+      "senses": [
+        {
+          "gw": "PROTECT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "(ward sth off) to protect yourself from something dangerous or unpleasant",
+          "vi": "phòng tránh, xua đuổi",
+          "ex": [
+            {
+              "en": "She took vitamin C to ward off colds.",
+              "vi": "Cô ấy uống vitamin C để phòng cảm lạnh."
+            },
+            {
+              "en": "People hung garlic to ward off evil spirits.",
+              "vi": "Người ta treo tỏi để xua đuổi tà ma."
+            }
+          ],
+          "pat": [
+            "ward sth off"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "warden (n)",
+    "guardian (n)"
+  ],
+  "syn": [
+    "unit",
+    "district",
+    "fend off"
+  ],
+  "opp": [],
+  "note": "Trong địa chỉ ở Việt Nam, \"Phường\" thường dịch là Ward, \"Quận\" là District."
+}

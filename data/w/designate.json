@@ -1,0 +1,86 @@
+{
+  "w": "designate",
+  "uk": "/ˈdez.ɪɡ.neɪt/",
+  "us": "/ˈdez.ɪɡ.neɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "designated, designated, designating",
+      "senses": [
+        {
+          "gw": "CHOOSE",
+          "lv": "C1",
+          "gram": "[T often passive]",
+          "def": "to choose someone officially to do a particular job",
+          "vi": "chỉ định, bổ nhiệm",
+          "ex": [
+            {
+              "en": "She was designated as the team leader.",
+              "vi": "Cô ấy được chỉ định làm trưởng nhóm."
+            },
+            {
+              "en": "He has been designated to replace the manager.",
+              "vi": "Anh ấy được chỉ định thay thế quản lý."
+            }
+          ],
+          "pat": [
+            "designate sb (as) sth",
+            "designate sb to do sth"
+          ]
+        },
+        {
+          "gw": "NAME",
+          "lv": "C1",
+          "gram": "[T often passive]",
+          "def": "to say officially that a place or thing has a particular use or character",
+          "vi": "chỉ định, quy định (dùng cho mục đích gì)",
+          "ex": [
+            {
+              "en": "This area has been designated a national park.",
+              "vi": "Khu vực này đã được công nhận là vườn quốc gia."
+            },
+            {
+              "en": "Smoking is allowed only in designated areas.",
+              "vi": "Chỉ được hút thuốc ở những khu vực quy định."
+            }
+          ],
+          "pat": [
+            "designate sth (as) sth",
+            "designate sth for sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "CHOSEN",
+          "lv": "C2",
+          "gram": "after noun",
+          "def": "chosen for a job but not yet officially started",
+          "vi": "đã được chỉ định (chưa nhậm chức)",
+          "ex": [
+            {
+              "en": "She is the director designate.",
+              "vi": "Bà ấy là giám đốc sắp nhậm chức."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "designation (n)",
+    "designated (adj)"
+  ],
+  "syn": [
+    "appoint",
+    "name",
+    "assign"
+  ],
+  "opp": [],
+  "note": "designated driver = người được chọn không uống rượu để lái xe đưa mọi người về."
+}

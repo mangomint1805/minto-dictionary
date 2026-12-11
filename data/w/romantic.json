@@ -1,0 +1,100 @@
+{
+  "w": "romantic",
+  "uk": "/rəʊˈmæn.tɪk/",
+  "us": "/roʊˈmæn.t̬ɪk/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "more romantic, most romantic",
+      "senses": [
+        {
+          "gw": "LOVE",
+          "lv": "A2",
+          "def": "relating to love or a loving relationship",
+          "vi": "lãng mạn, (thuộc) tình yêu",
+          "ex": [
+            {
+              "en": "They had a romantic dinner by the river.",
+              "vi": "Họ có bữa tối lãng mạn bên sông."
+            },
+            {
+              "en": "Is it a romantic relationship or just friendship?",
+              "vi": "Đó là quan hệ yêu đương hay chỉ là bạn bè?"
+            }
+          ],
+          "col": [
+            {
+              "t": "romantic + danh từ",
+              "w": [
+                "dinner",
+                "comedy",
+                "relationship",
+                "evening",
+                "gesture"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT PRACTICAL",
+          "lv": "B2",
+          "def": "having ideas that are beautiful but not realistic",
+          "vi": "mơ mộng, viển vông",
+          "ex": [
+            {
+              "en": "He has a romantic idea of life in the countryside.",
+              "vi": "Anh ấy có cái nhìn mơ mộng về cuộc sống ở nông thôn."
+            }
+          ]
+        },
+        {
+          "gw": "ART",
+          "lv": "C1",
+          "gram": "Romantic",
+          "def": "relating to the Romantic movement in art, music and literature in the 18th and 19th centuries",
+          "vi": "thuộc trường phái lãng mạn",
+          "ex": [
+            {
+              "en": "Beethoven bridges the Classical and Romantic periods.",
+              "vi": "Beethoven là cầu nối giữa thời kỳ Cổ điển và Lãng mạn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: romantics",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who is not practical and has ideas that are not realistic, especially about love",
+          "vi": "người lãng mạn, người mơ mộng",
+          "ex": [
+            {
+              "en": "I'm a hopeless romantic.",
+              "vi": "Tôi là kẻ lãng mạn hết thuốc chữa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "romance (n)",
+    "romantically (adv)",
+    "romanticize (v)"
+  ],
+  "syn": [
+    "loving",
+    "sentimental",
+    "idealistic"
+  ],
+  "opp": [
+    "realistic",
+    "practical"
+  ]
+}

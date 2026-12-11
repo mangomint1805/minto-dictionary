@@ -1,0 +1,168 @@
+{
+  "w": "wash",
+  "uk": "/wɒʃ/",
+  "us": "/wɑːʃ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "washed, washed, washing",
+      "senses": [
+        {
+          "gw": "CLEAN",
+          "lv": "A1",
+          "gram": "[T]",
+          "def": "to clean something using water and often soap",
+          "vi": "rửa, giặt",
+          "ex": [
+            {
+              "en": "Wash your hands before eating.",
+              "vi": "Rửa tay trước khi ăn."
+            },
+            {
+              "en": "I need to wash my car.",
+              "vi": "Tôi cần rửa xe."
+            },
+            {
+              "en": "Can you wash these shirts?",
+              "vi": "Bạn giặt mấy cái áo này được không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Wash + danh từ",
+              "w": [
+                "hands",
+                "face",
+                "hair",
+                "clothes",
+                "dishes",
+                "car"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "YOURSELF",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to clean your body with soap and water",
+          "vi": "tắm rửa, rửa ráy",
+          "ex": [
+            {
+              "en": "He washed and got dressed quickly.",
+              "vi": "Anh ấy rửa mặt mũi rồi mặc quần áo thật nhanh."
+            }
+          ]
+        },
+        {
+          "gw": "WATER MOVES",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "(of water) to flow or move something somewhere",
+          "vi": "(nước) cuốn, vỗ, dạt",
+          "ex": [
+            {
+              "en": "Waves washed over the rocks.",
+              "vi": "Sóng vỗ qua những tảng đá."
+            },
+            {
+              "en": "The boat was washed onto the beach.",
+              "vi": "Con thuyền bị sóng đánh dạt vào bờ."
+            }
+          ]
+        },
+        {
+          "gw": "BE BELIEVED",
+          "lv": "C2",
+          "gram": "[I] (thường câu phủ định)",
+          "def": "(of an excuse or explanation) to be believed",
+          "vi": "nghe xuôi tai, có thể tin được",
+          "ex": [
+            {
+              "en": "I'm sorry, but that excuse won't wash.",
+              "vi": "Xin lỗi, lý do đó không thuyết phục đâu."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "wash up",
+          "def": "(Anh-Anh) to wash plates, pans, etc. after a meal; (Anh-Mỹ) to wash your hands and face",
+          "vi": "rửa bát; rửa tay mặt",
+          "ex": "I'll cook if you wash up."
+        },
+        {
+          "p": "wash sth away",
+          "def": "(of water) to remove or destroy something",
+          "vi": "cuốn trôi",
+          "ex": "The flood washed away the bridge."
+        },
+        {
+          "p": "wash sth off",
+          "def": "to remove something by washing",
+          "vi": "rửa sạch, tẩy đi",
+          "ex": "Wash the mud off your shoes."
+        },
+        {
+          "p": "wash out",
+          "def": "to remove dirt or a stain by washing",
+          "vi": "giặt sạch (vết bẩn)",
+          "ex": "Will this stain wash out?"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: washes",
+      "senses": [
+        {
+          "gw": "CLEANING",
+          "lv": "A2",
+          "gram": "[C usually singular]",
+          "def": "the act of washing something or yourself",
+          "vi": "sự rửa, sự giặt",
+          "ex": [
+            {
+              "en": "This shirt needs a wash.",
+              "vi": "Cái áo này cần giặt."
+            },
+            {
+              "en": "I'll just have a quick wash.",
+              "vi": "Tôi đi rửa ráy nhanh một chút."
+            }
+          ],
+          "pat": [
+            "have a wash",
+            "give sth a wash"
+          ]
+        },
+        {
+          "gw": "CLOTHES",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "(the wash) clothes that are being washed or need washing",
+          "vi": "đồ (đang) giặt",
+          "ex": [
+            {
+              "en": "Your jeans are in the wash.",
+              "vi": "Quần bò của bạn đang trong đống đồ giặt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "washing (n)",
+    "washable (adj)",
+    "washer (n)"
+  ],
+  "syn": [
+    "clean",
+    "rinse"
+  ],
+  "opp": [],
+  "note": "Wash the dishes / do the washing-up (rửa bát); do the washing (giặt quần áo). Tắm toàn thân thường nói have a shower/bath, không chỉ \"wash\"."
+}

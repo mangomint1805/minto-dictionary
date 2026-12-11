@@ -1,0 +1,147 @@
+{
+  "w": "monitor",
+  "uk": "/ˈmɒn.ɪ.tər/",
+  "us": "/ˈmɑː.nə.t̬ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: monitors",
+      "senses": [
+        {
+          "gw": "SCREEN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a screen that shows information from a computer or pictures from a camera",
+          "vi": "màn hình",
+          "ex": [
+            {
+              "en": "I use two monitors at work.",
+              "vi": "Ở chỗ làm tôi dùng hai màn hình."
+            },
+            {
+              "en": "The security guard watched the monitors.",
+              "vi": "Người bảo vệ theo dõi các màn hình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + monitor",
+              "w": [
+                "computer",
+                "widescreen",
+                "flat-screen",
+                "TV"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a machine that checks and records something, especially in a hospital",
+          "vi": "máy theo dõi",
+          "ex": [
+            {
+              "en": "The patient was attached to a heart monitor.",
+              "vi": "Bệnh nhân được gắn máy theo dõi tim."
+            },
+            {
+              "en": "We bought a baby monitor so we can hear her at night.",
+              "vi": "Chúng tôi mua máy báo khóc để nghe tiếng bé ban đêm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + monitor",
+              "w": [
+                "heart",
+                "baby",
+                "blood pressure"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person whose job is to watch an activity to check it is fair or correct; a student with a special duty in class",
+          "vi": "người giám sát; lớp trưởng, cán sự lớp",
+          "ex": [
+            {
+              "en": "UN monitors watched the election.",
+              "vi": "Các quan sát viên Liên Hợp Quốc giám sát cuộc bầu cử."
+            },
+            {
+              "en": "She was the class monitor in primary school.",
+              "vi": "Hồi tiểu học cô ấy là cán sự lớp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "monitored, monitored, monitoring",
+      "senses": [
+        {
+          "gw": "WATCH",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to watch and check something carefully over a period of time",
+          "vi": "theo dõi, giám sát",
+          "ex": [
+            {
+              "en": "Doctors are monitoring his condition closely.",
+              "vi": "Các bác sĩ đang theo dõi sát tình trạng của anh ấy."
+            },
+            {
+              "en": "The company monitors employees' emails.",
+              "vi": "Công ty giám sát email của nhân viên."
+            },
+            {
+              "en": "We need to monitor how much money we spend.",
+              "vi": "Chúng ta cần theo dõi số tiền mình tiêu."
+            }
+          ],
+          "pat": [
+            "monitor sth",
+            "monitor how/whether …"
+          ],
+          "col": [
+            {
+              "t": "monitor + trạng từ",
+              "w": [
+                "closely",
+                "carefully",
+                "regularly",
+                "constantly"
+              ]
+            },
+            {
+              "t": "monitor + danh từ",
+              "w": [
+                "progress",
+                "situation",
+                "condition",
+                "performance"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "monitoring (n)"
+  ],
+  "syn": [
+    "screen",
+    "observe",
+    "check",
+    "track"
+  ],
+  "opp": []
+}

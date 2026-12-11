@@ -1,0 +1,134 @@
+{
+  "w": "capture",
+  "uk": "/ˈkæp.tʃər/",
+  "us": "/ˈkæp.tʃɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "captured, captured, capturing",
+      "senses": [
+        {
+          "gw": "CATCH",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to catch a person or animal and keep them as a prisoner",
+          "vi": "bắt, bắt giữ",
+          "ex": [
+            {
+              "en": "The police captured the escaped prisoner.",
+              "vi": "Cảnh sát bắt được tên tù vượt ngục."
+            },
+            {
+              "en": "The tiger was captured and taken to a zoo.",
+              "vi": "Con hổ bị bắt và đưa vào sở thú."
+            }
+          ]
+        },
+        {
+          "gw": "RECORD",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to show or describe something very well in a photo, film, words, etc.",
+          "vi": "ghi lại, nắm bắt (khoảnh khắc, không khí)",
+          "ex": [
+            {
+              "en": "The photo captures the beauty of Ha Long Bay.",
+              "vi": "Bức ảnh ghi lại vẻ đẹp của vịnh Hạ Long."
+            },
+            {
+              "en": "The film captures the spirit of the 1980s.",
+              "vi": "Bộ phim tái hiện tinh thần những năm 1980."
+            }
+          ],
+          "col": [
+            {
+              "t": "Capture + danh từ",
+              "w": [
+                "moment",
+                "beauty",
+                "spirit",
+                "atmosphere",
+                "image"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ATTRACT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to get someone's attention or interest",
+          "vi": "thu hút, chiếm (sự chú ý)",
+          "ex": [
+            {
+              "en": "The story captured the imagination of children everywhere.",
+              "vi": "Câu chuyện chinh phục trí tưởng tượng của trẻ em khắp nơi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Capture + danh từ",
+              "w": [
+                "attention",
+                "imagination",
+                "interest",
+                "heart"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TAKE CONTROL",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to take control of a place or thing using force or by competing",
+          "vi": "chiếm, giành",
+          "ex": [
+            {
+              "en": "The city was captured by enemy soldiers.",
+              "vi": "Thành phố bị quân địch chiếm."
+            },
+            {
+              "en": "The company has captured 30% of the market.",
+              "vi": "Công ty đã giành được 30% thị phần."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CATCHING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the act of catching or being caught",
+          "vi": "sự bắt giữ",
+          "ex": [
+            {
+              "en": "He managed to avoid capture for three months.",
+              "vi": "Hắn lẩn tránh được ba tháng mới bị bắt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "captive (n, adj)",
+    "captivity (n)",
+    "captor (n)"
+  ],
+  "syn": [
+    "catch",
+    "seize",
+    "record"
+  ],
+  "opp": [
+    "release",
+    "free"
+  ],
+  "note": "Screen capture / screenshot = ảnh chụp màn hình."
+}

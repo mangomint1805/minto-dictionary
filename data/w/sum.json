@@ -1,0 +1,137 @@
+{
+  "w": "sum",
+  "uk": "/sʌm/",
+  "us": "/sʌm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sums",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an amount of money",
+          "vi": "khoản tiền, số tiền",
+          "ex": [
+            {
+              "en": "They paid a large sum for the house.",
+              "vi": "Họ trả một khoản tiền lớn cho căn nhà."
+            },
+            {
+              "en": "He borrowed a small sum from his brother.",
+              "vi": "Anh ấy vay anh trai một khoản nhỏ."
+            }
+          ],
+          "pat": [
+            "a sum of money"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + sum",
+              "w": [
+                "large",
+                "huge",
+                "small",
+                "considerable",
+                "lump"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TOTAL",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "the total when two or more numbers are added together",
+          "vi": "tổng, tổng số",
+          "ex": [
+            {
+              "en": "The sum of 5 and 7 is 12.",
+              "vi": "Tổng của 5 và 7 là 12."
+            },
+            {
+              "en": "The whole is greater than the sum of its parts.",
+              "vi": "Tổng thể lớn hơn tổng các bộ phận."
+            }
+          ],
+          "pat": [
+            "the sum of sth"
+          ]
+        },
+        {
+          "gw": "CALCULATION",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "(UK) a simple calculation, especially one done by children at school",
+          "vi": "bài toán, phép tính",
+          "ex": [
+            {
+              "en": "My son is good at sums.",
+              "vi": "Con trai tôi giỏi làm tính."
+            },
+            {
+              "en": "Let me do a quick sum.",
+              "vi": "Để tôi tính nhanh một chút."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in sum",
+          "def": "used to introduce a short summary",
+          "vi": "tóm lại",
+          "ex": "In sum, the plan was a success."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "summed, summed, summing",
+      "senses": [
+        {
+          "gw": "SUMMARIZE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "(sum up) to describe the main facts or ideas of something briefly",
+          "vi": "tóm tắt, tóm lại",
+          "ex": [
+            {
+              "en": "To sum up, we need more time and money.",
+              "vi": "Tóm lại, chúng ta cần thêm thời gian và tiền."
+            },
+            {
+              "en": "Can you sum up the story in one sentence?",
+              "vi": "Bạn có thể tóm tắt câu chuyện trong một câu không?"
+            }
+          ],
+          "pat": [
+            "sum up sth",
+            "to sum up, …"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "sum up",
+          "def": "to summarize; or to show the typical qualities of something",
+          "vi": "tóm tắt; thể hiện đúng bản chất",
+          "ex": "That photo sums up the whole holiday."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "summary (n)",
+    "summarize (v)",
+    "summation (n)"
+  ],
+  "syn": [
+    "amount",
+    "total",
+    "summarize"
+  ],
+  "opp": []
+}

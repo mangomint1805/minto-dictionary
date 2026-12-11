@@ -1,0 +1,200 @@
+{
+  "w": "pocket",
+  "uk": "/ˈpɒk.ɪt/",
+  "us": "/ˈpɑː.kɪt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pockets",
+      "senses": [
+        {
+          "gw": "IN CLOTHES",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a small bag sewn into or onto clothes, for keeping things in",
+          "vi": "túi (quần áo)",
+          "ex": [
+            {
+              "en": "He put his hands in his pockets.",
+              "vi": "Anh ấy đút tay vào túi."
+            },
+            {
+              "en": "My phone is in my jacket pocket.",
+              "vi": "Điện thoại tôi ở trong túi áo khoác."
+            },
+            {
+              "en": "Empty your pockets, please.",
+              "vi": "Vui lòng lấy hết đồ trong túi ra."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/tính từ + pocket",
+              "w": [
+                "back",
+                "front",
+                "coat",
+                "inside",
+                "jacket",
+                "trouser"
+              ]
+            },
+            {
+              "t": "Động từ + pocket",
+              "w": [
+                "put sth in",
+                "take sth out of",
+                "empty"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "the amount of money you have to spend",
+          "vi": "túi tiền",
+          "ex": [
+            {
+              "en": "There are hotels to suit every pocket.",
+              "vi": "Có khách sạn phù hợp với mọi túi tiền."
+            },
+            {
+              "en": "He paid for it out of his own pocket.",
+              "vi": "Anh ấy tự bỏ tiền túi ra trả."
+            }
+          ],
+          "pat": [
+            "out of your own pocket"
+          ]
+        },
+        {
+          "gw": "SMALL AREA",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small area or group that is different from what is around it",
+          "vi": "khu vực nhỏ, ổ, túi",
+          "ex": [
+            {
+              "en": "There are still pockets of poverty in the city.",
+              "vi": "Vẫn còn những khu nghèo đói trong thành phố."
+            },
+            {
+              "en": "The plane hit an air pocket.",
+              "vi": "Máy bay gặp túi khí."
+            }
+          ],
+          "pat": [
+            "pocket of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be out of pocket",
+          "def": "to have less money than you should, e.g. after paying for something",
+          "vi": "bị lỗ, mất tiền",
+          "ex": "I'm £20 out of pocket after the trip."
+        },
+        {
+          "p": "pick sb's pocket",
+          "def": "to steal from someone's pocket",
+          "vi": "móc túi ai",
+          "ex": "Someone picked my pocket on the bus."
+        },
+        {
+          "p": "pocket money",
+          "def": "(UK) money that parents give a child regularly",
+          "vi": "tiền tiêu vặt",
+          "ex": "I get £5 pocket money a week."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "pocketed, pocketed, pocketing",
+      "senses": [
+        {
+          "gw": "TAKE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to take money that is not yours, or to win money",
+          "vi": "bỏ túi, đút túi (tiền)",
+          "ex": [
+            {
+              "en": "He pocketed the money and left.",
+              "vi": "Hắn bỏ túi số tiền rồi bỏ đi."
+            },
+            {
+              "en": "She pocketed $5,000 in prize money.",
+              "vi": "Cô ấy bỏ túi 5.000 đô tiền thưởng."
+            }
+          ]
+        },
+        {
+          "gw": "PUT IN POCKET",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put something in your pocket",
+          "vi": "cho vào túi",
+          "ex": [
+            {
+              "en": "He pocketed his keys.",
+              "vi": "Anh ấy bỏ chìa khoá vào túi."
+            },
+            {
+              "en": "She pocketed the note quickly.",
+              "vi": "Cô ấy nhanh tay nhét tờ giấy vào túi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SMALL",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "small enough to fit into a pocket",
+          "vi": "bỏ túi, cỡ nhỏ",
+          "ex": [
+            {
+              "en": "I always carry a pocket dictionary.",
+              "vi": "Tôi luôn mang theo cuốn từ điển bỏ túi."
+            },
+            {
+              "en": "He has a pocket calculator.",
+              "vi": "Anh ấy có một máy tính bỏ túi."
+            }
+          ],
+          "col": [
+            {
+              "t": "pocket + danh từ",
+              "w": [
+                "dictionary",
+                "calculator",
+                "knife",
+                "guide",
+                "watch"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pocketful (n)",
+    "pickpocket (n)"
+  ],
+  "syn": [
+    "pouch",
+    "budget"
+  ],
+  "opp": [],
+  "note": "Tiền tiêu vặt: Anh-Anh pocket money, Anh-Mỹ allowance."
+}

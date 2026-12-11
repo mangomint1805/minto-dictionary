@@ -1,0 +1,130 @@
+{
+  "w": "hire",
+  "uk": "/haɪər/",
+  "us": "/haɪr/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hired, hired, hiring",
+      "senses": [
+        {
+          "gw": "EMPLOY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to start to employ someone",
+          "vi": "thuê (người), tuyển",
+          "ex": [
+            {
+              "en": "The company is hiring new staff.",
+              "vi": "Công ty đang tuyển nhân viên mới."
+            },
+            {
+              "en": "We hired a lawyer to help us.",
+              "vi": "Chúng tôi thuê một luật sư giúp đỡ."
+            }
+          ],
+          "pat": [
+            "hire sb to do sth",
+            "hire sb as sth"
+          ]
+        },
+        {
+          "gw": "PAY TO USE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "(UK) to pay to use something for a short time",
+          "vi": "thuê (đồ vật, trong thời gian ngắn)",
+          "ex": [
+            {
+              "en": "We hired a car for the weekend.",
+              "vi": "Chúng tôi thuê một chiếc ô tô cho cuối tuần."
+            },
+            {
+              "en": "You can hire bikes at the hotel.",
+              "vi": "Bạn có thể thuê xe đạp ở khách sạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "hire + danh từ",
+              "w": [
+                "a car",
+                "a bike",
+                "a boat",
+                "a room"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "hire out sth",
+          "def": "to let people use something in exchange for money",
+          "vi": "cho thuê",
+          "ex": "They hire out boats by the hour."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "RENTING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "(UK) the act of paying to use something for a short time",
+          "vi": "sự thuê",
+          "ex": [
+            {
+              "en": "Car hire is cheap here.",
+              "vi": "Thuê ô tô ở đây rẻ."
+            },
+            {
+              "en": "Bikes are available for hire.",
+              "vi": "Có xe đạp cho thuê."
+            }
+          ],
+          "pat": [
+            "for hire"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + hire",
+              "w": [
+                "car",
+                "bike",
+                "equipment"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NEW WORKER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(US) a person who has recently been employed",
+          "vi": "nhân viên mới",
+          "ex": [
+            {
+              "en": "The new hires start on Monday.",
+              "vi": "Các nhân viên mới bắt đầu làm từ thứ Hai."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "employ",
+    "rent",
+    "recruit"
+  ],
+  "opp": [
+    "fire",
+    "dismiss"
+  ],
+  "note": "Anh-Anh: hire a car (thuê ngắn ngày), rent a flat (thuê dài hạn). Anh-Mỹ dùng rent cho cả hai."
+}

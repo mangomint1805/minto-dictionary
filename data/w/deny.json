@@ -1,0 +1,120 @@
+{
+  "w": "deny",
+  "uk": "/dɪˈnaɪ/",
+  "us": "/dɪˈnaɪ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "denied, denied, denying",
+      "senses": [
+        {
+          "gw": "SAY NOT TRUE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to say that something is not true, especially something that you are accused of",
+          "vi": "phủ nhận, chối",
+          "ex": [
+            {
+              "en": "He denied stealing the money.",
+              "vi": "Anh ta chối là đã ăn cắp tiền."
+            },
+            {
+              "en": "She denied that she had been there.",
+              "vi": "Cô ấy phủ nhận việc đã có mặt ở đó."
+            }
+          ],
+          "pat": [
+            "deny doing sth",
+            "deny that…",
+            "deny sth"
+          ],
+          "col": [
+            {
+              "t": "deny + danh từ",
+              "w": [
+                "a claim",
+                "an accusation",
+                "a report",
+                "the charges"
+              ]
+            },
+            {
+              "t": "trạng từ + deny",
+              "w": [
+                "strongly",
+                "firmly",
+                "flatly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT ALLOW",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to not allow someone to have or do something",
+          "vi": "từ chối (không cho), khước từ",
+          "ex": [
+            {
+              "en": "They were denied entry to the country.",
+              "vi": "Họ bị từ chối nhập cảnh."
+            },
+            {
+              "en": "No child should be denied an education.",
+              "vi": "Không đứa trẻ nào bị tước quyền được học hành."
+            }
+          ],
+          "pat": [
+            "deny sb sth",
+            "deny sth to sb",
+            "be denied sth"
+          ],
+          "col": [
+            {
+              "t": "deny + danh từ",
+              "w": [
+                "access",
+                "entry",
+                "permission",
+                "the right"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REFUSE FEELING",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to refuse to accept that you have a feeling or that something exists",
+          "vi": "không thừa nhận, chối bỏ",
+          "ex": [
+            {
+              "en": "There's no denying that the city has changed.",
+              "vi": "Không thể phủ nhận rằng thành phố đã thay đổi."
+            },
+            {
+              "en": "You can't deny your feelings forever.",
+              "vi": "Bạn không thể chối bỏ cảm xúc của mình mãi được."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "denial (n)",
+    "undeniable (adj)",
+    "undeniably (adv)"
+  ],
+  "syn": [
+    "reject",
+    "refuse",
+    "contradict"
+  ],
+  "opp": [
+    "admit",
+    "confirm"
+  ],
+  "note": "Sau deny dùng V-ing, không dùng to V: He denied taking it (KHÔNG \"denied to take\")."
+}

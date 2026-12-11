@@ -1,0 +1,99 @@
+{
+  "w": "landing",
+  "uk": "/ˈlæn.dɪŋ/",
+  "us": "/ˈlæn.dɪŋ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: landings",
+      "senses": [
+        {
+          "gw": "AIRCRAFT",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the act of a plane or spacecraft coming down to the ground",
+          "vi": "sự hạ cánh",
+          "ex": [
+            {
+              "en": "The plane made a smooth landing.",
+              "vi": "Máy bay hạ cánh êm ái."
+            },
+            {
+              "en": "The pilot had to make an emergency landing.",
+              "vi": "Phi công phải hạ cánh khẩn cấp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + landing",
+              "w": [
+                "make",
+                "attempt"
+              ]
+            },
+            {
+              "t": "Tính từ + landing",
+              "w": [
+                "emergency",
+                "safe",
+                "smooth",
+                "crash",
+                "soft"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STAIRS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the flat area at the top of stairs or between two sets of stairs",
+          "vi": "chiếu nghỉ cầu thang, đầu cầu thang",
+          "ex": [
+            {
+              "en": "The bathroom is on the landing.",
+              "vi": "Phòng tắm ở ngay đầu cầu thang."
+            },
+            {
+              "en": "She waited for me on the first-floor landing.",
+              "vi": "Cô ấy đợi tôi ở chiếu nghỉ tầng một."
+            }
+          ]
+        },
+        {
+          "gw": "FROM SEA",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the act of soldiers arriving on land from the sea",
+          "vi": "cuộc đổ bộ",
+          "ex": [
+            {
+              "en": "The landings began at dawn.",
+              "vi": "Các cuộc đổ bộ bắt đầu lúc rạng sáng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "landing page",
+          "def": "the first page of a website that a visitor sees",
+          "vi": "trang đích (trang web)",
+          "ex": "Click the link to go to the landing page."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "land (v, n)"
+  ],
+  "syn": [
+    "touchdown",
+    "arrival"
+  ],
+  "opp": [
+    "take-off"
+  ],
+  "note": ""
+}

@@ -1,0 +1,137 @@
+{
+  "w": "nurse",
+  "uk": "/nɜːs/",
+  "us": "/nɝːs/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: nurses",
+      "senses": [
+        {
+          "gw": "HOSPITAL",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a person whose job is to take care of sick or injured people, usually in a hospital",
+          "vi": "y tá, điều dưỡng",
+          "ex": [
+            {
+              "en": "My sister works as a nurse in a children's hospital.",
+              "vi": "Chị tôi làm y tá ở bệnh viện nhi."
+            },
+            {
+              "en": "The nurse took my temperature.",
+              "vi": "Cô y tá đo nhiệt độ cho tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + nurse",
+              "w": [
+                "qualified",
+                "senior",
+                "student",
+                "night",
+                "school"
+              ]
+            },
+            {
+              "t": "Động từ + nurse",
+              "w": [
+                "work as",
+                "train as",
+                "call"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHILDREN",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(old-fashioned) a woman employed to take care of young children",
+          "vi": "vú em, bảo mẫu",
+          "ex": [
+            {
+              "en": "The children were looked after by a nurse.",
+              "vi": "Lũ trẻ được một bảo mẫu chăm sóc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "nursed, nursed, nursing",
+      "senses": [
+        {
+          "gw": "CARE FOR",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to take care of someone who is sick or injured",
+          "vi": "chăm sóc, điều dưỡng (người ốm)",
+          "ex": [
+            {
+              "en": "She nursed her mother through a long illness.",
+              "vi": "Cô ấy chăm sóc mẹ suốt một trận ốm dài."
+            },
+            {
+              "en": "He nursed the bird back to health.",
+              "vi": "Anh ấy chăm con chim cho đến khi nó khoẻ lại."
+            }
+          ],
+          "pat": [
+            "nurse sb back to health"
+          ]
+        },
+        {
+          "gw": "FEELING",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to keep a strong feeling, especially a bad one, for a long time",
+          "vi": "nuôi (mối hận, hy vọng…)",
+          "ex": [
+            {
+              "en": "He's been nursing a grudge against his boss for years.",
+              "vi": "Anh ta ôm mối hận với sếp suốt nhiều năm."
+            }
+          ],
+          "col": [
+            {
+              "t": "nurse + danh từ",
+              "w": [
+                "a grudge",
+                "an ambition",
+                "a hope"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BABY",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to feed a baby with milk from the breast",
+          "vi": "cho con bú",
+          "ex": [
+            {
+              "en": "She was nursing her baby when I arrived.",
+              "vi": "Khi tôi đến chị ấy đang cho con bú."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "nursing (n)",
+    "nursery (n)"
+  ],
+  "syn": [
+    "carer",
+    "look after",
+    "care for"
+  ],
+  "opp": [],
+  "note": "nurse là y tá (nam hoặc nữ); KHÔNG gọi y tá là \"doctor\". Viện dưỡng lão là nursing home, còn nursery là nhà trẻ / vườn ươm."
+}

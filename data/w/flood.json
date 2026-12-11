@@ -1,0 +1,145 @@
+{
+  "w": "flood",
+  "uk": "/flʌd/",
+  "us": "/flʌd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: floods",
+      "senses": [
+        {
+          "gw": "WATER",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a large amount of water covering an area that is usually dry",
+          "vi": "lũ lụt, trận lụt",
+          "ex": [
+            {
+              "en": "The floods destroyed hundreds of homes.",
+              "vi": "Lũ lụt đã phá hủy hàng trăm ngôi nhà."
+            },
+            {
+              "en": "Many parts of central Vietnam are at risk of flood every autumn.",
+              "vi": "Nhiều vùng miền Trung có nguy cơ bị lũ mỗi mùa thu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + flood",
+              "w": [
+                "severe",
+                "major",
+                "flash",
+                "heavy"
+              ]
+            },
+            {
+              "t": "flood + danh từ",
+              "w": [
+                "water",
+                "warning",
+                "damage",
+                "victims"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LARGE AMOUNT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a very large number of things or people that arrive at the same time",
+          "vi": "sự tràn ngập, dồn dập",
+          "ex": [
+            {
+              "en": "We received a flood of complaints after the show.",
+              "vi": "Chúng tôi nhận được hàng loạt lời phàn nàn sau buổi diễn."
+            },
+            {
+              "en": "a flood of tourists",
+              "vi": "dòng du khách ồ ạt"
+            }
+          ],
+          "pat": [
+            "a flood of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in floods of tears",
+          "def": "crying a lot",
+          "vi": "khóc như mưa",
+          "ex": "She was in floods of tears when she heard the news."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "flooded, flooded, flooding",
+      "senses": [
+        {
+          "gw": "FILL WITH WATER",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to cover an area with water, or to become covered with water",
+          "vi": "làm ngập; bị ngập",
+          "ex": [
+            {
+              "en": "The river flooded the village.",
+              "vi": "Con sông làm ngập cả ngôi làng."
+            },
+            {
+              "en": "The streets flood every time it rains heavily.",
+              "vi": "Đường phố ngập mỗi khi mưa to."
+            }
+          ]
+        },
+        {
+          "gw": "ARRIVE IN LARGE NUMBERS",
+          "lv": "B2",
+          "gram": "[I + adv/prep, T]",
+          "def": "to arrive or fill a place in very large numbers",
+          "vi": "tràn vào, đổ dồn về",
+          "ex": [
+            {
+              "en": "Messages flooded in from all over the world.",
+              "vi": "Tin nhắn đổ về từ khắp nơi trên thế giới."
+            },
+            {
+              "en": "Cheap products are flooding the market.",
+              "vi": "Hàng giá rẻ đang tràn ngập thị trường."
+            }
+          ],
+          "pat": [
+            "flood in/into sth",
+            "be flooded with sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "flood back",
+          "def": "if memories flood back, you suddenly remember them clearly",
+          "vi": "(kỷ niệm) ùa về",
+          "ex": "Seeing the old school made memories flood back."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "flooding (n)",
+    "flooded (adj)",
+    "floodlight (n)"
+  ],
+  "syn": [
+    "deluge",
+    "overflow",
+    "stream"
+  ],
+  "opp": [
+    "drought",
+    "trickle"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "w": "acid",
+  "uk": "/ˈæs.ɪd/",
+  "us": "/ˈæs.ɪd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: acids",
+      "senses": [
+        {
+          "gw": "CHEMICAL",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a chemical substance that can burn things or dissolve metal",
+          "vi": "axit",
+          "ex": [
+            {
+              "en": "Be careful – this acid can burn your skin.",
+              "vi": "Cẩn thận, axit này có thể làm bỏng da."
+            },
+            {
+              "en": "Lemon juice contains citric acid.",
+              "vi": "Nước chanh chứa axit xitric."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + acid",
+              "w": [
+                "strong",
+                "weak",
+                "citric",
+                "amino"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "acid test",
+          "def": "a test that shows whether something is really good or effective",
+          "vi": "phép thử quyết định",
+          "ex": "The acid test of the new phone is how long the battery lasts."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SOUR",
+          "lv": "C1",
+          "def": "having a sour taste",
+          "vi": "chua",
+          "ex": [
+            {
+              "en": "These apples are a bit acid.",
+              "vi": "Mấy quả táo này hơi chua."
+            }
+          ]
+        },
+        {
+          "gw": "UNKIND",
+          "lv": "C2",
+          "def": "(of words) unkind and critical",
+          "vi": "chua cay, gay gắt",
+          "ex": [
+            {
+              "en": "an acid comment",
+              "vi": "một lời bình phẩm chua cay"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "acidic (adj)",
+    "acidity (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "alkali",
+    "base"
+  ],
+  "note": "Acid rain = mưa axit. Tính từ chỉ đồ ăn có vị axit hay dùng acidic hơn acid."
+}

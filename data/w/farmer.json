@@ -1,0 +1,68 @@
+{
+  "w": "farmer",
+  "uk": "/ˈfɑː.mər/",
+  "us": "/ˈfɑːr.mɚ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: farmers",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a person who owns or looks after a farm",
+          "vi": "nông dân, chủ trang trại",
+          "ex": [
+            {
+              "en": "My grandparents were rice farmers.",
+              "vi": "Ông bà tôi là nông dân trồng lúa."
+            },
+            {
+              "en": "Farmers are worried about the dry weather.",
+              "vi": "Nông dân lo lắng về thời tiết khô hạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + farmer",
+              "w": [
+                "local",
+                "small",
+                "poor",
+                "organic"
+              ]
+            },
+            {
+              "t": "Danh từ + farmer",
+              "w": [
+                "rice",
+                "dairy",
+                "pig",
+                "fish"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "farmers' market",
+          "def": "a market where farmers sell food directly to people",
+          "vi": "chợ nông sản",
+          "ex": "We buy our vegetables at the farmers' market."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "farm (n, v)",
+    "farming (n)"
+  ],
+  "syn": [
+    "grower",
+    "peasant"
+  ],
+  "opp": []
+}

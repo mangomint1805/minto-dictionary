@@ -1,0 +1,154 @@
+{
+  "w": "relative",
+  "uk": "/ˈrel.ə.tɪv/",
+  "us": "/ˈrel.ə.t̬ɪv/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: relatives",
+      "senses": [
+        {
+          "gw": "FAMILY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a member of your family",
+          "vi": "họ hàng, người thân",
+          "ex": [
+            {
+              "en": "We visited relatives in the countryside during Tet.",
+              "vi": "Tết chúng tôi về quê thăm họ hàng."
+            },
+            {
+              "en": "She has no living relatives.",
+              "vi": "Bà ấy không còn người thân nào."
+            },
+            {
+              "en": "He's a distant relative of mine.",
+              "vi": "Ông ấy là họ hàng xa của tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + relative",
+              "w": [
+                "close",
+                "distant",
+                "elderly",
+                "living",
+                "blood"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SIMILAR",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "something that belongs to the same group as something else",
+          "vi": "họ hàng (loài vật, vật)",
+          "ex": [
+            {
+              "en": "The lion is a relative of the domestic cat.",
+              "vi": "Sư tử là họ hàng của mèo nhà."
+            },
+            {
+              "en": "Chimps are our closest living relatives.",
+              "vi": "Tinh tinh là họ hàng gần nhất còn sống của loài người."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPARED",
+          "lv": "B2",
+          "def": "considered when compared with something else",
+          "vi": "tương đối",
+          "ex": [
+            {
+              "en": "They live in relative comfort.",
+              "vi": "Họ sống tương đối thoải mái."
+            },
+            {
+              "en": "After the storm came a period of relative calm.",
+              "vi": "Sau cơn bão là khoảng thời gian tương đối yên ả."
+            },
+            {
+              "en": "Prices are low relative to last year.",
+              "vi": "Giá thấp so với năm ngoái."
+            }
+          ],
+          "pat": [
+            "relative to sth"
+          ],
+          "col": [
+            {
+              "t": "relative + danh từ",
+              "w": [
+                "ease",
+                "comfort",
+                "calm",
+                "safety",
+                "importance",
+                "success"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GRAMMAR",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "(grammar) a relative pronoun or clause refers to a noun mentioned before",
+          "vi": "(ngữ pháp) quan hệ",
+          "ex": [
+            {
+              "en": "'Who' and 'which' are relative pronouns.",
+              "vi": "'Who' và 'which' là đại từ quan hệ."
+            },
+            {
+              "en": "Join the sentences with a relative clause.",
+              "vi": "Nối các câu bằng mệnh đề quan hệ."
+            }
+          ],
+          "col": [
+            {
+              "t": "relative + danh từ",
+              "w": [
+                "clause",
+                "pronoun"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "it's all relative",
+          "def": "used to say that something depends on what you compare it with",
+          "vi": "tất cả đều tương đối",
+          "ex": "Is he rich? Well, it's all relative."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "relate (v)",
+    "relation (n)",
+    "relationship (n)",
+    "relatively (adv)"
+  ],
+  "syn": [
+    "relation",
+    "family member",
+    "comparative"
+  ],
+  "opp": [
+    "absolute"
+  ],
+  "note": "Relative/relation = họ hàng (người). Relationship = mối quan hệ. Relatively = tương đối (relatively cheap)."
+}

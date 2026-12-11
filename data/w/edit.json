@@ -1,0 +1,134 @@
+{
+  "w": "edit",
+  "uk": "/ˈed.ɪt/",
+  "us": "/ˈed.ɪt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "edited, edited, editing",
+      "senses": [
+        {
+          "gw": "CHANGE TEXT",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to make changes to a text, photo, film, etc. to correct it or make it better",
+          "vi": "chỉnh sửa, biên tập",
+          "ex": [
+            {
+              "en": "Can you edit my essay before I hand it in?",
+              "vi": "Bạn sửa giúp bài luận của mình trước khi nộp được không?"
+            },
+            {
+              "en": "I edited the photo to make it brighter.",
+              "vi": "Tôi chỉnh ảnh cho sáng hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "edit + danh từ",
+              "w": [
+                "text",
+                "video",
+                "photo",
+                "file",
+                "document"
+              ]
+            },
+            {
+              "t": "edit + trạng từ",
+              "w": [
+                "carefully",
+                "heavily"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BE IN CHARGE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to be in charge of a newspaper, magazine or book and decide what goes in it",
+          "vi": "làm biên tập viên, chủ biên",
+          "ex": [
+            {
+              "en": "She edits a fashion magazine.",
+              "vi": "Cô ấy là biên tập viên một tạp chí thời trang."
+            },
+            {
+              "en": "The book was edited by Professor Lan.",
+              "vi": "Cuốn sách do Giáo sư Lan chủ biên."
+            }
+          ]
+        },
+        {
+          "gw": "FILM",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to choose parts of a film or recording and put them in order",
+          "vi": "dựng (phim), biên tập (video)",
+          "ex": [
+            {
+              "en": "He spent weeks editing the film.",
+              "vi": "Anh ấy dành nhiều tuần để dựng phim."
+            },
+            {
+              "en": "The interview was edited for TV.",
+              "vi": "Cuộc phỏng vấn đã được biên tập lại để phát trên TV."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "edit sth out",
+          "def": "to remove something from a text, film, etc.",
+          "vi": "cắt bỏ (đoạn nào đó)",
+          "ex": "The bad language was edited out."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CHANGE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a change made to a text, film, etc.",
+          "vi": "sự chỉnh sửa",
+          "ex": [
+            {
+              "en": "I made a few edits to the report.",
+              "vi": "Tôi đã chỉnh vài chỗ trong báo cáo."
+            },
+            {
+              "en": "The final edit of the film is ready.",
+              "vi": "Bản dựng cuối của bộ phim đã xong."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + edit",
+              "w": [
+                "make",
+                "do"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "editor (n)",
+    "edition (n)",
+    "editorial (adj, n)"
+  ],
+  "syn": [
+    "revise",
+    "correct",
+    "change"
+  ],
+  "opp": []
+}

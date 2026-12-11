@@ -1,0 +1,132 @@
+{
+  "w": "boot",
+  "uk": "/buːt/",
+  "us": "/buːt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: boots",
+      "senses": [
+        {
+          "gw": "SHOE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a strong shoe that covers the whole foot and the lower part of the leg",
+          "vi": "giày ống, ủng, bốt",
+          "ex": [
+            {
+              "en": "She bought a pair of leather boots.",
+              "vi": "Cô ấy mua một đôi bốt da."
+            },
+            {
+              "en": "Wear walking boots for the hike.",
+              "vi": "Hãy đi giày leo núi khi đi bộ đường dài."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + boot",
+              "w": [
+                "leather",
+                "walking",
+                "football",
+                "rubber",
+                "knee-high"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "OF CAR",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "(UK) the closed space at the back of a car for carrying bags (US trunk)",
+          "vi": "cốp xe",
+          "ex": [
+            {
+              "en": "Put the suitcases in the boot.",
+              "vi": "Để vali vào cốp xe đi."
+            },
+            {
+              "en": "The boot is full.",
+              "vi": "Cốp xe đầy rồi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "get the boot",
+          "def": "(informal) to be dismissed from your job",
+          "vi": "bị đuổi việc",
+          "ex": "He got the boot for being late every day."
+        },
+        {
+          "p": "to boot",
+          "def": "(old-fashioned) as well; in addition",
+          "vi": "thêm vào đó",
+          "ex": "She's clever, and kind to boot."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "booted, booted, booting",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to start a computer so that it is ready to use",
+          "vi": "khởi động (máy tính)",
+          "ex": [
+            {
+              "en": "Wait for the computer to boot up.",
+              "vi": "Chờ máy tính khởi động xong."
+            },
+            {
+              "en": "It takes a minute to boot.",
+              "vi": "Mất một phút để khởi động."
+            }
+          ],
+          "pat": [
+            "boot (sth) up"
+          ]
+        },
+        {
+          "gw": "KICK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(informal) to kick someone or something hard",
+          "vi": "đá mạnh",
+          "ex": [
+            {
+              "en": "He booted the ball over the fence.",
+              "vi": "Anh ta sút quả bóng bay qua hàng rào."
+            },
+            {
+              "en": "They were booted out of the club.",
+              "vi": "Họ bị tống cổ khỏi câu lạc bộ."
+            }
+          ],
+          "pat": [
+            "boot sb out (of sth)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bootleg (adj)",
+    "reboot (v)"
+  ],
+  "syn": [
+    "trunk (Anh-Mỹ)",
+    "start up"
+  ],
+  "opp": [
+    "shut down"
+  ],
+  "note": "Cốp xe: Anh-Anh = boot, Anh-Mỹ = trunk."
+}

@@ -1,0 +1,74 @@
+{
+  "w": "client",
+  "uk": "/ˈklaɪ.ənt/",
+  "us": "/ˈklaɪ.ənt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CUSTOMER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "someone who pays for the services of a professional person or company, such as a lawyer or a bank",
+          "vi": "khách hàng (dịch vụ)",
+          "ex": [
+            {
+              "en": "The lawyer is meeting a client at 10 o'clock.",
+              "vi": "Luật sư gặp một khách hàng lúc 10 giờ."
+            },
+            {
+              "en": "We have clients all over the world.",
+              "vi": "Chúng tôi có khách hàng trên khắp thế giới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + client",
+              "w": [
+                "meet",
+                "serve",
+                "attract",
+                "advise",
+                "represent"
+              ]
+            },
+            {
+              "t": "Tính từ + client",
+              "w": [
+                "important",
+                "regular",
+                "new",
+                "potential",
+                "private"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a computer or program that gets information from a server",
+          "vi": "máy khách (tin học)",
+          "ex": [
+            {
+              "en": "The email client downloads messages from the server.",
+              "vi": "Trình duyệt thư tải thư từ máy chủ về."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "clientele (n)"
+  ],
+  "syn": [
+    "customer",
+    "patron"
+  ],
+  "opp": [],
+  "note": "Client = khách hàng sử dụng dịch vụ chuyên môn (luật sư, ngân hàng, công ty quảng cáo). Customer = khách mua hàng ở cửa hàng. Bệnh nhân = patient; khách khách sạn = guest."
+}

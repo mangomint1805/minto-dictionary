@@ -1,0 +1,106 @@
+{
+  "w": "arrival",
+  "uk": "/əˈraɪ.vəl/",
+  "us": "/əˈraɪ.vəl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: arrivals",
+      "senses": [
+        {
+          "gw": "REACHING",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the act of reaching a place",
+          "vi": "sự đến, sự tới nơi",
+          "ex": [
+            {
+              "en": "Please call me on your arrival in Hanoi.",
+              "vi": "Khi đến Hà Nội hãy gọi cho tôi."
+            },
+            {
+              "en": "The arrival of the flight was delayed.",
+              "vi": "Chuyến bay đến bị hoãn."
+            }
+          ],
+          "pat": [
+            "arrival in/at a place",
+            "on arrival"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + arrival",
+              "w": [
+                "early",
+                "late",
+                "safe",
+                "expected"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NEW PERSON/THING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person or thing that has just arrived or appeared",
+          "vi": "người/vật mới đến; sự xuất hiện",
+          "ex": [
+            {
+              "en": "New arrivals at the school get a welcome pack.",
+              "vi": "Học sinh mới đến trường được nhận một túi quà chào mừng."
+            },
+            {
+              "en": "the arrival of smartphones",
+              "vi": "sự ra đời của điện thoại thông minh"
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + arrival",
+              "w": [
+                "new",
+                "recent",
+                "latest"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AIRPORT",
+          "lv": "B1",
+          "gram": "[plural]",
+          "def": "(Arrivals) the part of an airport where passengers arrive",
+          "vi": "sảnh đến (sân bay)",
+          "ex": [
+            {
+              "en": "I'll meet you in Arrivals.",
+              "vi": "Tôi sẽ đón bạn ở sảnh đến."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on arrival",
+          "def": "when someone arrives",
+          "vi": "khi đến nơi",
+          "ex": "Guests pay on arrival."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "arrive (v)"
+  ],
+  "syn": [
+    "coming",
+    "appearance",
+    "entrance"
+  ],
+  "opp": [
+    "departure"
+  ],
+  "note": "Arrive in + thành phố/quốc gia, arrive at + địa điểm nhỏ (station, airport) – KHÔNG nói \"arrive to\". Danh từ arrival cũng theo quy tắc in/at."
+}

@@ -1,0 +1,192 @@
+{
+  "w": "print",
+  "uk": "/prɪnt/",
+  "us": "/prɪnt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "printed, printed, printing",
+      "senses": [
+        {
+          "gw": "ON PAPER",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to produce writing or pictures on paper using a machine",
+          "vi": "in",
+          "ex": [
+            {
+              "en": "Can you print this document for me?",
+              "vi": "Bạn in tài liệu này giúp tôi được không?"
+            },
+            {
+              "en": "I need to print my boarding pass.",
+              "vi": "Tôi cần in thẻ lên máy bay."
+            }
+          ],
+          "pat": [
+            "print sth (out)"
+          ]
+        },
+        {
+          "gw": "PUBLISH",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to publish something in a book, newspaper or magazine",
+          "vi": "đăng, xuất bản",
+          "ex": [
+            {
+              "en": "The newspaper printed the story on its front page.",
+              "vi": "Tờ báo đăng câu chuyện trên trang nhất."
+            },
+            {
+              "en": "The book was first printed in 1950.",
+              "vi": "Cuốn sách được in lần đầu năm 1950."
+            }
+          ]
+        },
+        {
+          "gw": "WRITE",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to write without joining the letters together",
+          "vi": "viết chữ in, viết rời từng chữ",
+          "ex": [
+            {
+              "en": "Please print your name in capital letters.",
+              "vi": "Vui lòng viết tên bằng chữ in hoa."
+            }
+          ]
+        },
+        {
+          "gw": "PATTERN",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put a pattern or picture onto cloth, paper, etc.",
+          "vi": "in (hoa văn lên vải)",
+          "ex": [
+            {
+              "en": "The T-shirts are printed with the school logo.",
+              "vi": "Áo phông được in logo của trường."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "print sth out/off",
+          "def": "to make a paper copy of a document from a computer",
+          "vi": "in ra",
+          "ex": "I'll print out the tickets tonight."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LETTERS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "letters, words or numbers printed on paper",
+          "vi": "chữ in",
+          "ex": [
+            {
+              "en": "The print is too small for me to read.",
+              "vi": "Chữ in nhỏ quá, tôi không đọc được."
+            },
+            {
+              "en": "Always read the small print before you sign.",
+              "vi": "Luôn đọc phần chữ nhỏ (điều khoản) trước khi ký."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + print",
+              "w": [
+                "small",
+                "fine",
+                "large",
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PICTURE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a copy of a painting or photograph made by printing",
+          "vi": "bản in (tranh, ảnh)",
+          "ex": [
+            {
+              "en": "There's a print of a famous painting on the wall.",
+              "vi": "Trên tường có bản in của một bức tranh nổi tiếng."
+            }
+          ]
+        },
+        {
+          "gw": "MARK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a mark left on a surface by something pressing on it",
+          "vi": "dấu vết (vân tay, dấu chân)",
+          "ex": [
+            {
+              "en": "The police found his prints on the glass.",
+              "vi": "Cảnh sát tìm thấy dấu vân tay của anh ta trên cốc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + print",
+              "w": [
+                "finger",
+                "foot",
+                "paw"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PATTERN",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a pattern printed on cloth",
+          "vi": "vải in hoa, họa tiết in",
+          "ex": [
+            {
+              "en": "She wore a dress with a flower print.",
+              "vi": "Cô ấy mặc chiếc váy in hoa."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in print",
+          "def": "(of a book) available to buy from the publisher",
+          "vi": "còn được in, còn bán",
+          "ex": "Is the book still in print?"
+        },
+        {
+          "p": "out of print",
+          "def": "(of a book) no longer being printed or sold",
+          "vi": "không còn in nữa",
+          "ex": "That dictionary is out of print."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "printer (n)",
+    "printing (n)",
+    "printout (n)"
+  ],
+  "syn": [
+    "publish",
+    "copy"
+  ],
+  "opp": [],
+  "note": "“In tài liệu ra” = print (out) a document. “Small print/fine print” = phần điều khoản chữ nhỏ dễ bị bỏ qua trong hợp đồng."
+}

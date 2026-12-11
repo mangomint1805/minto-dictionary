@@ -1,0 +1,112 @@
+{
+  "w": "gate",
+  "uk": "/ɡeɪt/",
+  "us": "/ɡeɪt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: gates",
+      "senses": [
+        {
+          "gw": "DOOR IN WALL",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a part of a fence or wall that opens like a door",
+          "vi": "cổng",
+          "ex": [
+            {
+              "en": "Please close the gate behind you.",
+              "vi": "Vui lòng đóng cổng sau khi vào."
+            },
+            {
+              "en": "I'll meet you at the school gate.",
+              "vi": "Tôi sẽ gặp bạn ở cổng trường."
+            },
+            {
+              "en": "The front gate was locked.",
+              "vi": "Cổng trước đã khoá."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + gate",
+              "w": [
+                "front",
+                "main",
+                "back",
+                "garden",
+                "iron",
+                "school"
+              ]
+            },
+            {
+              "t": "Động từ + gate",
+              "w": [
+                "open",
+                "close",
+                "shut",
+                "lock"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AIRPORT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "the place at an airport where passengers get on a plane",
+          "vi": "cửa ra máy bay",
+          "ex": [
+            {
+              "en": "Flight VN123 is now boarding at gate 12.",
+              "vi": "Chuyến bay VN123 đang lên máy bay tại cửa số 12."
+            },
+            {
+              "en": "Please go to the gate 30 minutes before departure.",
+              "vi": "Vui lòng đến cửa ra máy bay 30 phút trước giờ khởi hành."
+            }
+          ],
+          "col": [
+            {
+              "t": "gate + danh từ",
+              "w": [
+                "number",
+                "change"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PEOPLE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the number of people who watch a sports event, or the money from ticket sales",
+          "vi": "số khán giả, tiền vé (trận đấu)",
+          "ex": [
+            {
+              "en": "The match had a gate of 30,000.",
+              "vi": "Trận đấu có 30.000 khán giả."
+            },
+            {
+              "en": "Gate receipts were higher this season.",
+              "vi": "Tiền bán vé mùa này cao hơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gateway (n)",
+    "gatekeeper (n)"
+  ],
+  "syn": [
+    "entrance",
+    "door",
+    "barrier",
+    "exit"
+  ],
+  "opp": [],
+  "note": "Gate là cổng (ở rào, tường, sân bay); door là cửa (nhà, phòng). Ở sân bay: boarding gate."
+}

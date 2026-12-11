@@ -1,0 +1,116 @@
+{
+  "w": "input",
+  "uk": "/ˈɪn.pʊt/",
+  "us": "/ˈɪn.pʊt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: inputs",
+      "senses": [
+        {
+          "gw": "CONTRIBUTION",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "ideas, advice, effort or money that you put into something to help it succeed",
+          "vi": "sự đóng góp (ý kiến, công sức)",
+          "ex": [
+            {
+              "en": "Thanks for your input at the meeting.",
+              "vi": "Cảm ơn bạn đã góp ý trong cuộc họp."
+            },
+            {
+              "en": "The project needs input from all team members.",
+              "vi": "Dự án cần sự đóng góp của mọi thành viên."
+            },
+            {
+              "en": "We value your input.",
+              "vi": "Chúng tôi trân trọng ý kiến đóng góp của bạn."
+            }
+          ],
+          "pat": [
+            "input into/to sth",
+            "input from sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + input",
+              "w": [
+                "provide",
+                "give",
+                "need",
+                "welcome",
+                "value"
+              ]
+            },
+            {
+              "t": "Tính từ + input",
+              "w": [
+                "valuable",
+                "useful",
+                "creative"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "information that is put into a computer",
+          "vi": "dữ liệu đầu vào, đầu vào",
+          "ex": [
+            {
+              "en": "The program checks the user's input.",
+              "vi": "Chương trình kiểm tra dữ liệu người dùng nhập vào."
+            },
+            {
+              "en": "Input and output devices include keyboards and screens.",
+              "vi": "Thiết bị đầu vào và đầu ra gồm bàn phím và màn hình."
+            }
+          ],
+          "col": [
+            {
+              "t": "input + danh từ",
+              "w": [
+                "device",
+                "data",
+                "field"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "input/inputted, input/inputted, inputting",
+      "senses": [
+        {
+          "gw": "PUT IN",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put information into a computer",
+          "vi": "nhập (dữ liệu)",
+          "ex": [
+            {
+              "en": "It took hours to input all the data.",
+              "vi": "Mất hàng giờ để nhập hết dữ liệu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "contribution",
+    "data",
+    "enter",
+    "type in"
+  ],
+  "opp": [
+    "output"
+  ],
+  "note": "Danh từ input thường không đếm được: Thanks for your input (KHÔNG inputs trong nghĩa góp ý thường ngày)."
+}

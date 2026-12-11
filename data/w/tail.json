@@ -1,0 +1,146 @@
+{
+  "w": "tail",
+  "uk": "/teɪl/",
+  "us": "/teɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tails",
+      "senses": [
+        {
+          "gw": "OF ANIMAL",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "the long thin part at the back end of an animal's body that it can move",
+          "vi": "cái đuôi",
+          "ex": [
+            {
+              "en": "The dog wagged its tail happily.",
+              "vi": "Con chó vẫy đuôi vui vẻ."
+            },
+            {
+              "en": "Monkeys use their tails to hold branches.",
+              "vi": "Khỉ dùng đuôi để bám cành cây."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + tail",
+              "w": [
+                "wag",
+                "swish",
+                "chase"
+              ]
+            },
+            {
+              "t": "Tính từ + tail",
+              "w": [
+                "long",
+                "short",
+                "bushy",
+                "curly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BACK PART",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the back part of something, such as a plane or a line of things",
+          "vi": "phần đuôi, phần cuối",
+          "ex": [
+            {
+              "en": "the tail of the plane",
+              "vi": "đuôi máy bay"
+            },
+            {
+              "en": "We were at the tail end of the queue.",
+              "vi": "Chúng tôi đứng ở cuối hàng."
+            }
+          ],
+          "pat": [
+            "the tail end of sth"
+          ]
+        },
+        {
+          "gw": "COIN",
+          "lv": "B2",
+          "gram": "tails [U]",
+          "def": "the side of a coin without a person's head on it",
+          "vi": "mặt sấp (đồng xu)",
+          "ex": [
+            {
+              "en": "Heads or tails?",
+              "vi": "Ngửa hay sấp?"
+            },
+            {
+              "en": "It landed tails up.",
+              "vi": "Đồng xu rơi mặt sấp."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "can't make head or tail of sth",
+          "def": "to be unable to understand something at all",
+          "vi": "chẳng hiểu đầu cua tai nheo gì",
+          "ex": "I can't make head or tail of these instructions."
+        },
+        {
+          "p": "with your tail between your legs",
+          "def": "feeling ashamed after failing",
+          "vi": "cụp đuôi, xấu hổ",
+          "ex": "He went home with his tail between his legs."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "tailed, tailed, tailing",
+      "senses": [
+        {
+          "gw": "FOLLOW",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to follow someone secretly to watch where they go",
+          "vi": "bám đuôi, theo dõi",
+          "ex": [
+            {
+              "en": "The police tailed the suspect for weeks.",
+              "vi": "Cảnh sát bám theo nghi phạm suốt nhiều tuần."
+            },
+            {
+              "en": "I think we're being tailed.",
+              "vi": "Hình như chúng ta đang bị theo dõi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "tail off",
+          "def": "to become gradually less, smaller or quieter",
+          "vi": "giảm dần, nhỏ dần",
+          "ex": "Her voice tailed off as she saw his face."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tailback (n)",
+    "tailgate (v)"
+  ],
+  "syn": [
+    "end",
+    "rear",
+    "follow"
+  ],
+  "opp": [
+    "head",
+    "front"
+  ],
+  "note": "Đừng nhầm tail (cái đuôi) với tale (câu chuyện) – phát âm giống nhau /teɪl/."
+}

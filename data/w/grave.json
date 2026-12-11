@@ -1,0 +1,126 @@
+{
+  "w": "grave",
+  "uk": "/ɡreɪv/",
+  "us": "/ɡreɪv/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: graves",
+      "senses": [
+        {
+          "gw": "BURIAL PLACE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a place in the ground where a dead person is buried",
+          "vi": "mộ, ngôi mộ",
+          "ex": [
+            {
+              "en": "We visit my grandfather's grave every year.",
+              "vi": "Năm nào chúng tôi cũng đi thăm mộ ông."
+            },
+            {
+              "en": "They put flowers on the grave.",
+              "vi": "Họ đặt hoa lên mộ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + grave",
+              "w": [
+                "visit",
+                "dig",
+                "put flowers on"
+              ]
+            },
+            {
+              "t": "Tính từ + grave",
+              "w": [
+                "mass",
+                "unmarked",
+                "early"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "turn in your grave",
+          "def": "said when a dead person would be very upset about something",
+          "vi": "(người đã khuất) chắc không yên lòng nơi chín suối",
+          "ex": "Dad would turn in his grave if he saw this."
+        },
+        {
+          "p": "from the cradle to the grave",
+          "def": "for your whole life",
+          "vi": "suốt cả đời, từ lúc sinh ra đến lúc chết",
+          "ex": "The system cares for people from the cradle to the grave."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "graver, gravest",
+      "senses": [
+        {
+          "gw": "SERIOUS",
+          "lv": "C1",
+          "def": "very serious and worrying",
+          "vi": "nghiêm trọng, hệ trọng",
+          "ex": [
+            {
+              "en": "The patient is in grave danger.",
+              "vi": "Bệnh nhân đang gặp nguy hiểm nghiêm trọng."
+            },
+            {
+              "en": "This is a matter of grave concern.",
+              "vi": "Đây là vấn đề hết sức đáng lo ngại."
+            }
+          ],
+          "col": [
+            {
+              "t": "grave + danh từ",
+              "w": [
+                "danger",
+                "concern",
+                "mistake",
+                "consequences",
+                "risk"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SAD AND QUIET",
+          "lv": "C2",
+          "def": "looking serious and worried",
+          "vi": "nghiêm nghị, trang nghiêm",
+          "ex": [
+            {
+              "en": "The doctor's face was grave.",
+              "vi": "Gương mặt bác sĩ trông rất nghiêm trọng."
+            },
+            {
+              "en": "He spoke in a grave voice.",
+              "vi": "Ông ấy nói với giọng nghiêm nghị."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gravely (adv)",
+    "gravity (n)",
+    "graveyard (n)"
+  ],
+  "syn": [
+    "tomb",
+    "serious",
+    "solemn"
+  ],
+  "opp": [
+    "trivial"
+  ]
+}

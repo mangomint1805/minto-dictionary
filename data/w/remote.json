@@ -1,0 +1,151 @@
+{
+  "w": "remote",
+  "uk": "/rɪˈməʊt/",
+  "us": "/rɪˈmoʊt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "remoter, remotest",
+      "senses": [
+        {
+          "gw": "FAR AWAY",
+          "lv": "B1",
+          "def": "far away from other places where people live",
+          "vi": "xa xôi, hẻo lánh",
+          "ex": [
+            {
+              "en": "They live in a remote village in the mountains.",
+              "vi": "Họ sống ở một ngôi làng hẻo lánh trên núi."
+            },
+            {
+              "en": "The island is very remote.",
+              "vi": "Hòn đảo rất xa xôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "remote + danh từ",
+              "w": [
+                "area",
+                "village",
+                "island",
+                "region"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FROM A DISTANCE",
+          "lv": "B1",
+          "def": "done or controlled from a different place, often using computers",
+          "vi": "từ xa",
+          "ex": [
+            {
+              "en": "Many people now do remote work.",
+              "vi": "Nhiều người bây giờ làm việc từ xa."
+            },
+            {
+              "en": "The drone is operated by remote control.",
+              "vi": "Máy bay không người lái được điều khiển từ xa."
+            }
+          ],
+          "col": [
+            {
+              "t": "remote + danh từ",
+              "w": [
+                "work",
+                "learning",
+                "control",
+                "access"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SMALL",
+          "lv": "B2",
+          "def": "very small; unlikely to happen",
+          "vi": "rất nhỏ, mong manh",
+          "ex": [
+            {
+              "en": "There's only a remote chance of rain.",
+              "vi": "Khả năng mưa rất thấp."
+            },
+            {
+              "en": "I don't have the remotest idea.",
+              "vi": "Tôi chẳng biết tí gì."
+            }
+          ],
+          "col": [
+            {
+              "t": "remote + danh từ",
+              "w": [
+                "chance",
+                "possibility"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UNFRIENDLY",
+          "lv": "C1",
+          "def": "not friendly or not interested in others",
+          "vi": "xa cách, lạnh nhạt",
+          "ex": [
+            {
+              "en": "He seemed cold and remote.",
+              "vi": "Anh ta có vẻ lạnh lùng và xa cách."
+            }
+          ]
+        },
+        {
+          "gw": "IN TIME",
+          "lv": "C1",
+          "def": "far away in time",
+          "vi": "xa xưa",
+          "ex": [
+            {
+              "en": "These customs date back to the remote past.",
+              "vi": "Những phong tục này có từ thời xa xưa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: remotes",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "(informal) a remote control: a device used to control a TV, etc. from a distance",
+          "vi": "cái điều khiển (từ xa)",
+          "ex": [
+            {
+              "en": "Where's the TV remote?",
+              "vi": "Cái điều khiển TV đâu rồi?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "remotely (adv)",
+    "remoteness (n)"
+  ],
+  "syn": [
+    "distant",
+    "isolated",
+    "far"
+  ],
+  "opp": [
+    "near",
+    "close",
+    "nearby"
+  ],
+  "note": "\"work remotely\" = làm việc từ xa. \"not remotely\" = không hề: I'm not remotely interested."
+}

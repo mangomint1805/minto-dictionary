@@ -1,0 +1,130 @@
+{
+  "w": "package",
+  "uk": "/ˈpæk.ɪdʒ/",
+  "us": "/ˈpæk.ɪdʒ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: packages",
+      "senses": [
+        {
+          "gw": "PARCEL",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an object or set of objects wrapped in paper or put in a box so it can be sent by post",
+          "vi": "bưu kiện, gói hàng",
+          "ex": [
+            {
+              "en": "A package arrived for you this morning.",
+              "vi": "Sáng nay có một bưu kiện gửi cho bạn."
+            },
+            {
+              "en": "The delivery man left the package at the door.",
+              "vi": "Anh giao hàng để gói hàng ở cửa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + package",
+              "w": [
+                "send",
+                "receive",
+                "deliver",
+                "open",
+                "wrap"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SET",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a set of things that are offered or sold together as one unit",
+          "vi": "gói (dịch vụ, ưu đãi)",
+          "ex": [
+            {
+              "en": "We booked a holiday package to Phu Quoc.",
+              "vi": "Chúng tôi đặt một tour trọn gói đi Phú Quốc."
+            },
+            {
+              "en": "The job comes with a good benefits package.",
+              "vi": "Công việc đi kèm gói phúc lợi tốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/tính từ + package",
+              "w": [
+                "holiday",
+                "benefits",
+                "salary",
+                "software",
+                "aid",
+                "rescue"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONTAINER",
+          "lv": "B2",
+          "gram": "[C] (Anh-Mỹ)",
+          "def": "a box or bag in which goods are sold",
+          "vi": "hộp, bao bì (Mỹ)",
+          "ex": [
+            {
+              "en": "a package of biscuits",
+              "vi": "một gói bánh quy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "packaged, packaged, packaging",
+      "senses": [
+        {
+          "gw": "PUT IN BOX",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put something into a box or bag to be sold or sent",
+          "vi": "đóng gói",
+          "ex": [
+            {
+              "en": "The fruit is packaged in plastic boxes.",
+              "vi": "Trái cây được đóng gói trong hộp nhựa."
+            }
+          ]
+        },
+        {
+          "gw": "PRESENT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to show someone or something in an attractive way",
+          "vi": "làm đẹp hình ảnh, quảng bá",
+          "ex": [
+            {
+              "en": "The singer was packaged as a teen idol.",
+              "vi": "Ca sĩ được xây dựng hình ảnh như một thần tượng tuổi teen."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "packaging (n)",
+    "pack (n, v)",
+    "packet (n)"
+  ],
+  "syn": [
+    "parcel",
+    "packet",
+    "bundle"
+  ],
+  "opp": [],
+  "note": "Package holiday / package tour = tour trọn gói. Anh-Anh hay dùng parcel cho bưu kiện, packet cho gói nhỏ (a packet of crisps)."
+}

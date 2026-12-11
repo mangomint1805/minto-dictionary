@@ -1,0 +1,76 @@
+{
+  "w": "density",
+  "uk": "/ˈden.sə.ti/",
+  "us": "/ˈden.sə.t̬i/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: densities",
+      "senses": [
+        {
+          "gw": "NUMBER IN AREA",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the number of people or things in an area compared to the size of the area",
+          "vi": "mật độ",
+          "ex": [
+            {
+              "en": "Ho Chi Minh City has a high population density.",
+              "vi": "TP. Hồ Chí Minh có mật độ dân số cao."
+            },
+            {
+              "en": "the density of traffic",
+              "vi": "mật độ giao thông"
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + density",
+              "w": [
+                "high",
+                "low"
+              ]
+            },
+            {
+              "t": "danh từ + density",
+              "w": [
+                "population",
+                "traffic",
+                "housing"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SCIENCE",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the relationship between the mass of a substance and its size",
+          "vi": "tỷ trọng, khối lượng riêng",
+          "ex": [
+            {
+              "en": "Water has a higher density than oil.",
+              "vi": "Nước có khối lượng riêng lớn hơn dầu."
+            },
+            {
+              "en": "bone density",
+              "vi": "mật độ xương"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dense (adj)",
+    "densely (adv)"
+  ],
+  "syn": [
+    "concentration",
+    "thickness"
+  ],
+  "opp": [
+    "sparseness"
+  ]
+}

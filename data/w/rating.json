@@ -1,0 +1,88 @@
+{
+  "w": "rating",
+  "uk": "/ˈreɪ.tɪŋ/",
+  "us": "/ˈreɪ.t̬ɪŋ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ratings",
+      "senses": [
+        {
+          "gw": "SCORE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a measurement of how good, popular or important someone or something is",
+          "vi": "sự xếp hạng, điểm đánh giá",
+          "ex": [
+            {
+              "en": "The hotel has a five-star rating.",
+              "vi": "Khách sạn được xếp hạng năm sao."
+            },
+            {
+              "en": "The app has a rating of 4.8 out of 5.",
+              "vi": "Ứng dụng có điểm đánh giá 4,8/5."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + rating",
+              "w": [
+                "high",
+                "low",
+                "top",
+                "approval",
+                "credit"
+              ]
+            },
+            {
+              "t": "Động từ + rating",
+              "w": [
+                "give",
+                "get",
+                "receive",
+                "have"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TV",
+          "lv": "B2",
+          "gram": "[plural]",
+          "def": "(the ratings) a list showing how many people watch or listen to a programme",
+          "vi": "tỷ suất người xem",
+          "ex": [
+            {
+              "en": "The show is top of the ratings.",
+              "vi": "Chương trình đứng đầu về lượng người xem."
+            }
+          ]
+        },
+        {
+          "gw": "FILM",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a letter or number that shows whether a film is suitable for children",
+          "vi": "phân loại độ tuổi (phim)",
+          "ex": [
+            {
+              "en": "The film has an 18 rating.",
+              "vi": "Bộ phim được dán nhãn 18+."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rate (v, n)"
+  ],
+  "syn": [
+    "score",
+    "grade",
+    "ranking"
+  ],
+  "opp": [],
+  "note": "Rating là điểm/mức đánh giá; review là bài nhận xét. Ví dụ: The restaurant has good reviews and a high rating."
+}

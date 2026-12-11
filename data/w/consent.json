@@ -1,0 +1,101 @@
+{
+  "w": "consent",
+  "uk": "/kənˈsent/",
+  "us": "/kənˈsent/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "PERMISSION",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "permission or agreement to do something",
+          "vi": "sự đồng ý, sự cho phép",
+          "ex": [
+            {
+              "en": "You need your parents' consent to join the trip.",
+              "vi": "Em cần bố mẹ đồng ý mới được tham gia chuyến đi."
+            },
+            {
+              "en": "Photos were used without her consent.",
+              "vi": "Ảnh bị sử dụng mà không có sự đồng ý của cô ấy."
+            },
+            {
+              "en": "The patient gave written consent for the operation.",
+              "vi": "Bệnh nhân đã đồng ý bằng văn bản cho ca phẫu thuật."
+            }
+          ],
+          "pat": [
+            "consent to/for sth",
+            "without sb's consent",
+            "by mutual consent"
+          ],
+          "col": [
+            {
+              "t": "Động từ + consent",
+              "w": [
+                "give",
+                "ask for",
+                "get",
+                "obtain",
+                "refuse"
+              ]
+            },
+            {
+              "t": "Tính từ + consent",
+              "w": [
+                "written",
+                "verbal",
+                "parental",
+                "informed"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "consented, consented, consenting",
+      "senses": [
+        {
+          "gw": "AGREE",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to agree to do something or to allow someone to do something",
+          "vi": "đồng ý, ưng thuận",
+          "ex": [
+            {
+              "en": "Her father consented to the marriage.",
+              "vi": "Bố cô ấy đã đồng ý cho cuộc hôn nhân."
+            },
+            {
+              "en": "He finally consented to answer our questions.",
+              "vi": "Cuối cùng anh ta đồng ý trả lời câu hỏi của chúng tôi."
+            }
+          ],
+          "pat": [
+            "consent to sth",
+            "consent to do sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "consensual (adj)"
+  ],
+  "syn": [
+    "permission",
+    "agreement",
+    "approval"
+  ],
+  "opp": [
+    "refusal",
+    "dissent"
+  ],
+  "note": "Đừng nhầm consent (đồng ý) với consensus (sự đồng thuận chung của một nhóm)."
+}

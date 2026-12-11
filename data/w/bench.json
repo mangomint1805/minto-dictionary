@@ -1,0 +1,119 @@
+{
+  "w": "bench",
+  "uk": "/bentʃ/",
+  "us": "/bentʃ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: benches",
+      "senses": [
+        {
+          "gw": "SEAT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a long seat for two or more people, usually made of wood or metal",
+          "vi": "ghế băng, ghế dài",
+          "ex": [
+            {
+              "en": "We sat on a bench in the park.",
+              "vi": "Chúng tôi ngồi trên một chiếc ghế dài trong công viên."
+            },
+            {
+              "en": "There are benches along the river.",
+              "vi": "Có nhiều ghế đá dọc bờ sông."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + bench",
+              "w": [
+                "park",
+                "wooden",
+                "stone",
+                "long"
+              ]
+            },
+            {
+              "t": "Động từ + bench",
+              "w": [
+                "sit on",
+                "share"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN SPORT",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "the place where players who are not playing sit during a game",
+          "vi": "băng ghế dự bị",
+          "ex": [
+            {
+              "en": "He spent most of the season on the bench.",
+              "vi": "Anh ấy ngồi dự bị gần như cả mùa giải."
+            }
+          ],
+          "pat": [
+            "on the bench",
+            "come off the bench"
+          ]
+        },
+        {
+          "gw": "TABLE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a long, strong table for working on",
+          "vi": "bàn làm việc (thợ, phòng thí nghiệm)",
+          "ex": [
+            {
+              "en": "Tools were laid out on the work bench.",
+              "vi": "Dụng cụ được bày trên bàn làm việc."
+            }
+          ]
+        },
+        {
+          "gw": "LAW",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "(the bench) the judge or judges in a court",
+          "vi": "ghế thẩm phán, các thẩm phán",
+          "ex": [
+            {
+              "en": "He spoke directly to the bench.",
+              "vi": "Ông ấy phát biểu thẳng với hội đồng xét xử."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "benched, benched, benching",
+      "senses": [
+        {
+          "gw": "IN SPORT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(US) to stop a player from playing in a game",
+          "vi": "cho ngồi dự bị",
+          "ex": [
+            {
+              "en": "The coach benched him for being late.",
+              "vi": "Huấn luyện viên cho cậu ấy ngồi ngoài vì đến muộn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "benchmark (n)"
+  ],
+  "syn": [
+    "seat",
+    "pew"
+  ],
+  "opp": []
+}

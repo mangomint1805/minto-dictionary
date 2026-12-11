@@ -1,0 +1,200 @@
+{
+  "w": "pitch",
+  "uk": "/pɪtʃ/",
+  "us": "/pɪtʃ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pitches",
+      "senses": [
+        {
+          "gw": "SPORTS FIELD",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(UK) an area of ground where football, cricket, etc. is played",
+          "vi": "sân (bóng đá, cricket)",
+          "ex": [
+            {
+              "en": "The players ran onto the pitch.",
+              "vi": "Các cầu thủ chạy vào sân."
+            },
+            {
+              "en": "The pitch was wet after the rain.",
+              "vi": "Sân bị ướt sau cơn mưa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + pitch",
+              "w": [
+                "football",
+                "cricket",
+                "rugby"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SOUND",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "how high or low a sound or voice is",
+          "vi": "cao độ (âm thanh)",
+          "ex": [
+            {
+              "en": "She can sing every note at perfect pitch.",
+              "vi": "Cô ấy hát mọi nốt chuẩn cao độ."
+            },
+            {
+              "en": "His voice rose in pitch as he got excited.",
+              "vi": "Giọng anh ấy cao vút lên khi phấn khích."
+            }
+          ]
+        },
+        {
+          "gw": "SELLING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "what someone says to persuade people to buy something or accept an idea",
+          "vi": "lời chào hàng, bài thuyết trình thuyết phục",
+          "ex": [
+            {
+              "en": "The salesman gave us his sales pitch.",
+              "vi": "Người bán hàng tung ra một tràng chào hàng."
+            },
+            {
+              "en": "They made a pitch to investors.",
+              "vi": "Họ thuyết trình kêu gọi nhà đầu tư."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + pitch",
+              "w": [
+                "sales",
+                "elevator"
+              ]
+            },
+            {
+              "t": "Động từ + pitch",
+              "w": [
+                "make",
+                "give"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LEVEL",
+          "lv": "C1",
+          "gram": "[S or U]",
+          "def": "the strength of a feeling or activity",
+          "vi": "mức độ, cường độ",
+          "ex": [
+            {
+              "en": "Excitement reached fever pitch.",
+              "vi": "Sự phấn khích lên đến cực điểm."
+            }
+          ]
+        },
+        {
+          "gw": "BASEBALL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a throw of the ball towards the batter in baseball",
+          "vi": "cú ném bóng (bóng chày)",
+          "ex": [
+            {
+              "en": "That was a fast pitch.",
+              "vi": "Đó là một cú ném nhanh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "pitched, pitched, pitching",
+      "senses": [
+        {
+          "gw": "THROW",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to throw something, especially the ball in baseball",
+          "vi": "ném, quăng",
+          "ex": [
+            {
+              "en": "He pitched the ball to the batter.",
+              "vi": "Anh ấy ném bóng cho người đánh."
+            }
+          ]
+        },
+        {
+          "gw": "PERSUADE",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to try to persuade someone to buy or accept something",
+          "vi": "chào hàng, thuyết phục",
+          "ex": [
+            {
+              "en": "The company pitched its idea to the TV channel.",
+              "vi": "Công ty đã chào ý tưởng của mình với đài truyền hình."
+            }
+          ],
+          "pat": [
+            "pitch sth to sb",
+            "pitch for sth"
+          ]
+        },
+        {
+          "gw": "TENT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to put up a tent",
+          "vi": "dựng (lều)",
+          "ex": [
+            {
+              "en": "We pitched our tent near the lake.",
+              "vi": "Chúng tôi dựng lều gần hồ."
+            }
+          ]
+        },
+        {
+          "gw": "SET A LEVEL",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to set something at a particular level",
+          "vi": "điều chỉnh mức độ (cho phù hợp)",
+          "ex": [
+            {
+              "en": "The lesson was pitched at the right level for beginners.",
+              "vi": "Bài học được thiết kế đúng mức cho người mới."
+            }
+          ],
+          "pat": [
+            "pitch sth at sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "pitch in",
+          "def": "to start working together on something to help",
+          "vi": "xắn tay vào giúp",
+          "ex": "Everyone pitched in to clean up after the party."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pitcher (n)"
+  ],
+  "syn": [
+    "field",
+    "ground",
+    "tone"
+  ],
+  "opp": [],
+  "note": "Anh-Anh: football pitch; Anh-Mỹ hay nói football field."
+}

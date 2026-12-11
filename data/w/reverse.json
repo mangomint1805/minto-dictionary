@@ -1,0 +1,153 @@
+{
+  "w": "reverse",
+  "uk": "/rɪˈvɜːs/",
+  "us": "/rɪˈvɝːs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "reversed, reversed, reversing",
+      "senses": [
+        {
+          "gw": "CHANGE DIRECTION",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to change a decision, process or situation so it becomes the opposite",
+          "vi": "đảo ngược, lật ngược",
+          "ex": [
+            {
+              "en": "The court reversed the earlier decision.",
+              "vi": "Tòa án đã đảo ngược phán quyết trước đó."
+            },
+            {
+              "en": "It's not too late to reverse the damage.",
+              "vi": "Vẫn chưa quá muộn để khắc phục thiệt hại."
+            },
+            {
+              "en": "They have reversed their roles.",
+              "vi": "Họ đã đổi vai cho nhau."
+            }
+          ],
+          "col": [
+            {
+              "t": "reverse + danh từ",
+              "w": [
+                "a decision",
+                "a trend",
+                "the damage",
+                "the order",
+                "a policy"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DRIVE BACK",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "(mainly UK) to drive a vehicle backwards",
+          "vi": "lùi xe",
+          "ex": [
+            {
+              "en": "She reversed the car into the garage.",
+              "vi": "Cô ấy lùi xe vào ga-ra."
+            },
+            {
+              "en": "Be careful when you reverse.",
+              "vi": "Cẩn thận khi lùi xe nhé."
+            }
+          ],
+          "pat": [
+            "reverse (sth) into/out of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "OPPOSITE",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "the opposite of what has been said or expected",
+          "vi": "điều ngược lại",
+          "ex": [
+            {
+              "en": "I thought she would be angry, but the reverse was true.",
+              "vi": "Tôi tưởng cô ấy sẽ giận, nhưng thực tế ngược lại."
+            },
+            {
+              "en": "He did the reverse of what I asked.",
+              "vi": "Anh ta làm ngược lại điều tôi yêu cầu."
+            }
+          ],
+          "pat": [
+            "the reverse (of sth)",
+            "in reverse"
+          ]
+        },
+        {
+          "gw": "GEAR",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the gear used to make a vehicle go backwards",
+          "vi": "số lùi",
+          "ex": [
+            {
+              "en": "Put the car into reverse.",
+              "vi": "Vào số lùi đi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "OPPOSITE",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "opposite to what is usual or expected",
+          "vi": "ngược, đảo ngược",
+          "ex": [
+            {
+              "en": "Read the names in reverse order.",
+              "vi": "Đọc tên theo thứ tự ngược lại."
+            },
+            {
+              "en": "The plan had the reverse effect.",
+              "vi": "Kế hoạch có tác dụng ngược lại."
+            }
+          ],
+          "col": [
+            {
+              "t": "reverse + danh từ",
+              "w": [
+                "order",
+                "side",
+                "direction",
+                "effect"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reversal (n)",
+    "reversible (adj)",
+    "irreversible (adj)"
+  ],
+  "syn": [
+    "opposite",
+    "overturn",
+    "back"
+  ],
+  "opp": [],
+  "note": "Anh-Mỹ hay nói back up (the car) thay cho reverse. \"The reverse\" (ngược lại) khác \"the other side\"."
+}

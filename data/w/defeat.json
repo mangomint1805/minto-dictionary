@@ -1,0 +1,117 @@
+{
+  "w": "defeat",
+  "uk": "/dɪˈfiːt/",
+  "us": "/dɪˈfiːt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "defeated, defeated, defeating",
+      "senses": [
+        {
+          "gw": "WIN",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to win against someone in a game, war or competition",
+          "vi": "đánh bại",
+          "ex": [
+            {
+              "en": "Vietnam defeated Thailand 2–1.",
+              "vi": "Việt Nam đánh bại Thái Lan 2–1."
+            },
+            {
+              "en": "The army was defeated in battle.",
+              "vi": "Đội quân bị đánh bại trong trận chiến."
+            }
+          ]
+        },
+        {
+          "gw": "STOP",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to stop something from succeeding",
+          "vi": "bác bỏ, làm thất bại",
+          "ex": [
+            {
+              "en": "The proposal was defeated in parliament.",
+              "vi": "Đề xuất bị quốc hội bác bỏ."
+            }
+          ]
+        },
+        {
+          "gw": "TOO DIFFICULT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to be too difficult for someone to understand or solve",
+          "vi": "làm bó tay",
+          "ex": [
+            {
+              "en": "This crossword has defeated me.",
+              "vi": "Ô chữ này làm tôi bó tay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: defeats",
+      "senses": [
+        {
+          "gw": "LOSING",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the fact of losing a game, war or competition",
+          "vi": "thất bại, trận thua",
+          "ex": [
+            {
+              "en": "It was the team's worst defeat this season.",
+              "vi": "Đó là trận thua tệ nhất của đội mùa này."
+            },
+            {
+              "en": "They refused to admit defeat.",
+              "vi": "Họ không chịu nhận thua."
+            }
+          ],
+          "pat": [
+            "defeat for sb",
+            "defeat by sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + defeat",
+              "w": [
+                "suffer",
+                "admit",
+                "accept"
+              ]
+            },
+            {
+              "t": "Tính từ + defeat",
+              "w": [
+                "heavy",
+                "narrow",
+                "crushing",
+                "humiliating"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "defeated (adj)",
+    "defeatist (adj, n)"
+  ],
+  "syn": [
+    "beat",
+    "win against",
+    "loss"
+  ],
+  "opp": [
+    "victory",
+    "win"
+  ],
+  "note": "Lỗi hay gặp: 'win' + trận/giải (win the match), 'defeat/beat' + đối thủ (defeat Thailand). Không nói 'win Thailand'."
+}

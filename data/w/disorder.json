@@ -1,0 +1,114 @@
+{
+  "w": "disorder",
+  "uk": "/dɪˈsɔː.dər/",
+  "us": "/dɪˈsɔːr.dɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: disorders",
+      "senses": [
+        {
+          "gw": "ILLNESS",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "an illness or condition that stops part of the body or mind from working normally",
+          "vi": "rối loạn, bệnh",
+          "ex": [
+            {
+              "en": "He has a rare blood disorder.",
+              "vi": "Anh ấy mắc một chứng rối loạn máu hiếm gặp."
+            },
+            {
+              "en": "Eating disorders are common among teenagers.",
+              "vi": "Rối loạn ăn uống khá phổ biến ở tuổi thiếu niên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + disorder",
+              "w": [
+                "mental",
+                "eating",
+                "sleep",
+                "genetic",
+                "personality"
+              ]
+            },
+            {
+              "t": "Động từ + disorder",
+              "w": [
+                "have",
+                "suffer from",
+                "develop",
+                "treat",
+                "diagnose"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UNTIDINESS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "a state in which things are untidy or not organized",
+          "vi": "tình trạng lộn xộn, bừa bộn",
+          "ex": [
+            {
+              "en": "The office was in complete disorder.",
+              "vi": "Văn phòng hoàn toàn lộn xộn."
+            },
+            {
+              "en": "Papers lay in disorder on the floor.",
+              "vi": "Giấy tờ nằm bừa bộn trên sàn."
+            }
+          ],
+          "pat": [
+            "in disorder"
+          ]
+        },
+        {
+          "gw": "VIOLENCE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "angry or violent behaviour by a crowd of people in public",
+          "vi": "sự náo loạn, bạo loạn",
+          "ex": [
+            {
+              "en": "Police were called to stop the public disorder.",
+              "vi": "Cảnh sát được gọi đến để dẹp tình trạng gây rối nơi công cộng."
+            },
+            {
+              "en": "The match ended in violence and disorder.",
+              "vi": "Trận đấu kết thúc trong bạo lực và hỗn loạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + disorder",
+              "w": [
+                "public",
+                "civil",
+                "violent"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "disordered (adj)",
+    "order (n)",
+    "orderly (adj)"
+  ],
+  "syn": [
+    "illness",
+    "condition",
+    "chaos",
+    "mess"
+  ],
+  "opp": [
+    "order"
+  ]
+}

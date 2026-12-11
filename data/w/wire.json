@@ -1,0 +1,130 @@
+{
+  "w": "wire",
+  "uk": "/waɪər/",
+  "us": "/waɪr/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: wires",
+      "senses": [
+        {
+          "gw": "METAL THREAD",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a long thin piece of metal, used to fasten things or to carry electricity",
+          "vi": "dây kim loại, dây điện",
+          "ex": [
+            {
+              "en": "Don't touch that wire – it's live!",
+              "vi": "Đừng chạm vào sợi dây đó – nó đang có điện!"
+            },
+            {
+              "en": "The fence was made of wire.",
+              "vi": "Hàng rào làm bằng dây thép."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + wire",
+              "w": [
+                "electric",
+                "copper",
+                "barbed",
+                "live"
+              ]
+            },
+            {
+              "t": "Động từ + wire",
+              "w": [
+                "cut",
+                "connect"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MESSAGE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(old-fashioned, US) a message sent by telegraph",
+          "vi": "bức điện tín",
+          "ex": [
+            {
+              "en": "He sent a wire to say he had arrived.",
+              "vi": "Ông ấy đánh điện báo đã đến nơi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "get your wires crossed",
+          "def": "to misunderstand each other",
+          "vi": "hiểu lầm nhau",
+          "ex": "We got our wires crossed and went to different restaurants."
+        },
+        {
+          "p": "down to the wire",
+          "def": "until the last possible moment",
+          "vi": "đến phút chót",
+          "ex": "The game went down to the wire."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "wired, wired, wiring",
+      "senses": [
+        {
+          "gw": "ELECTRICITY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to put electrical wires into a building or connect equipment with wires",
+          "vi": "đi dây điện, mắc điện",
+          "ex": [
+            {
+              "en": "The house needs to be rewired.",
+              "vi": "Ngôi nhà cần được đi lại dây điện."
+            },
+            {
+              "en": "Is the speaker wired to the TV?",
+              "vi": "Loa đã nối dây với TV chưa?"
+            }
+          ],
+          "pat": [
+            "wire sth (up) to sth"
+          ]
+        },
+        {
+          "gw": "SEND MONEY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(US) to send money electronically",
+          "vi": "chuyển (tiền)",
+          "ex": [
+            {
+              "en": "My parents wired me some money.",
+              "vi": "Bố mẹ chuyển cho tôi ít tiền."
+            }
+          ],
+          "pat": [
+            "wire sb sth",
+            "wire sth to sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wireless (adj)",
+    "wiring (n)",
+    "wired (adj)"
+  ],
+  "syn": [
+    "cable",
+    "cord",
+    "line"
+  ],
+  "opp": []
+}
