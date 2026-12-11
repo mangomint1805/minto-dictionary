@@ -1,5 +1,9 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11-gop-chinh-ta', date: '11/12/2026', title: 'Gộp các từ viết khác nhau giữa Anh-Anh và Anh-Mỹ', items: [
+    'Những từ chỉ khác cách viết như colour/color, centre/center, analyse/analyze, grey/gray, theatre/theater… giờ chỉ còn một trang, không bị lặp hai lần.',
+    'Gõ cách viết nào cũng ra đúng trang đó, và phần Lưu ý ghi rõ cách viết Anh-Anh và Anh-Mỹ.'
+  ] },
   { id: '2026-12-11-phongcach', date: '11/12/2026', title: 'Đổi phong cách giống các web khác', items: [
     'Có thêm 3 phong cách như các web Minto English khác: Hành baro, Thiên thần, Băng hoại. Bấm nút tròn nhiều màu ở thanh trên cùng để đổi.',
     'Đã chọn phong cách ở web IELTS, TOEIC hay Bài học thì vào đây cũng tự đổi theo.'
