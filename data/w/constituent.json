@@ -1,0 +1,87 @@
+{
+  "w": "constituent",
+  "uk": "/kənˈstɪtʃ.u.ənt/",
+  "us": "/kənˈstɪtʃ.u.ənt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: constituents",
+      "senses": [
+        {
+          "gw": "VOTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who lives in an area that an elected politician represents",
+          "vi": "cử tri (của một khu vực bầu cử)",
+          "ex": [
+            {
+              "en": "The MP holds a meeting with her constituents every month.",
+              "vi": "Nữ nghị sĩ họp với cử tri của mình mỗi tháng."
+            },
+            {
+              "en": "Many constituents complained about the new road.",
+              "vi": "Nhiều cử tri phàn nàn về con đường mới."
+            }
+          ]
+        },
+        {
+          "gw": "PART",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "one of the parts that something is made of",
+          "vi": "thành phần, yếu tố cấu thành",
+          "ex": [
+            {
+              "en": "Water is the main constituent of the human body.",
+              "vi": "Nước là thành phần chính của cơ thể người."
+            },
+            {
+              "en": "Trust is a key constituent of a good team.",
+              "vi": "Sự tin tưởng là yếu tố then chốt tạo nên một đội nhóm tốt."
+            }
+          ],
+          "pat": [
+            "a constituent of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PART",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "being one of the parts that form a whole",
+          "vi": "cấu thành, hợp thành",
+          "ex": [
+            {
+              "en": "The company is divided into several constituent businesses.",
+              "vi": "Công ty được chia thành nhiều đơn vị kinh doanh hợp thành."
+            },
+            {
+              "en": "Let's look at the constituent parts of the machine.",
+              "vi": "Hãy xem các bộ phận cấu thành của cỗ máy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "constitute (v)",
+    "constituency (n)"
+  ],
+  "syn": [
+    "component",
+    "element",
+    "ingredient",
+    "voter"
+  ],
+  "opp": [
+    "whole"
+  ],
+  "note": "constituent (cử tri, một người) khác constituency (khu vực bầu cử, hoặc toàn bộ cử tri của khu vực đó)."
+}
