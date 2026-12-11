@@ -1,0 +1,95 @@
+{
+  "w": "snarl",
+  "uk": "/snɑːl/",
+  "us": "/snɑːrl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "snarled, snarled, snarling",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of an animal) to make a deep, angry sound while showing its teeth",
+          "vi": "gầm gừ, nhe nanh",
+          "ex": [
+            {
+              "en": "The dog snarled at the stranger at the gate.",
+              "vi": "Con chó nhe nanh gầm gừ với người lạ ở cổng."
+            },
+            {
+              "en": "A wolf snarled and backed away.",
+              "vi": "Một con sói gầm gừ rồi lùi lại."
+            }
+          ],
+          "pat": [
+            "snarl at sb/sth"
+          ]
+        },
+        {
+          "gw": "SPEAK ANGRILY",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to say something in an angry, rude way",
+          "vi": "gắt, quát",
+          "ex": [
+            {
+              "en": "\"Get out of my way!\" he snarled.",
+              "vi": "\"Tránh ra!\" anh ta quát."
+            },
+            {
+              "en": "She snarled at the waiter when her food was late.",
+              "vi": "Cô ấy gắt với người phục vụ khi đồ ăn ra trễ."
+            }
+          ],
+          "pat": [
+            "snarl at sb",
+            "snarl sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "snarl up",
+          "def": "(of traffic) to become blocked so that it cannot move, or to make it blocked",
+          "vi": "làm tắc nghẽn, bị kẹt cứng",
+          "ex": "An accident snarled up traffic on the bridge for hours."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: snarls",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a deep, angry sound, or an angry expression on someone's face",
+          "vi": "tiếng gầm gừ, vẻ mặt cau có",
+          "ex": [
+            {
+              "en": "The dog gave a low snarl.",
+              "vi": "Con chó gầm gừ khe khẽ."
+            },
+            {
+              "en": "He answered with a snarl.",
+              "vi": "Anh ta đáp lại với vẻ cau có."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "snarl-up (n)"
+  ],
+  "syn": [
+    "growl",
+    "snap"
+  ],
+  "opp": [],
+  "note": "Growl là tiếng gầm gừ nói chung; snarl thường kèm nhe răng, trông hung dữ hơn. Traffic snarl / snarl-up (Anh-Anh) là \"vụ kẹt xe\"."
+}

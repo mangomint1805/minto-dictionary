@@ -1,0 +1,85 @@
+{
+  "w": "grunt",
+  "uk": "/ɡrʌnt/",
+  "us": "/ɡrʌnt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "grunted, grunted, grunting",
+      "senses": [
+        {
+          "gw": "PIG",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of a pig) to make a low, rough sound",
+          "vi": "(lợn) ủn ỉn, kêu ụt ịt",
+          "ex": [
+            {
+              "en": "The pigs were grunting in the farmyard.",
+              "vi": "Lũ lợn đang ủn ỉn trong sân trại."
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "(of a person) to make a short, low sound, because of effort or pain, or to answer in a way that shows you are not interested",
+          "vi": "hự, càu nhàu, ậm ừ",
+          "ex": [
+            {
+              "en": "He grunted as he lifted the heavy box.",
+              "vi": "Anh ấy hự một tiếng khi nhấc cái thùng nặng."
+            },
+            {
+              "en": "I asked him how school was, and he just grunted.",
+              "vi": "Tôi hỏi nó đi học thế nào, nó chỉ ậm ừ."
+            },
+            {
+              "en": "\"Fine,\" she grunted, without looking up.",
+              "vi": "\"Được,\" cô ấy càu nhàu, chẳng thèm ngẩng lên."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: grunts",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a short, low sound made by a pig or a person",
+          "vi": "tiếng ủn ỉn, tiếng hự, tiếng ậm ừ",
+          "ex": [
+            {
+              "en": "With a grunt, he pushed the car out of the mud.",
+              "vi": "Hự một tiếng, anh ấy đẩy chiếc xe ra khỏi bùn."
+            },
+            {
+              "en": "His only reply was a grunt.",
+              "vi": "Câu trả lời duy nhất của anh ta là một tiếng ậm ừ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "grunt work",
+          "def": "(informal, mainly US) hard, boring work that needs no special skill",
+          "vi": "việc tay chân, việc vặt nhàm chán",
+          "ex": "As the new intern, I did most of the grunt work."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "snort",
+    "mutter"
+  ],
+  "opp": []
+}
