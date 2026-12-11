@@ -1,0 +1,88 @@
+{
+  "w": "translate",
+  "uk": "/trænzˈleɪt/",
+  "us": "/trænsˈleɪt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "translated, translated, translating",
+      "senses": [
+        {
+          "gw": "LANGUAGE",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to change words from one language into another",
+          "vi": "dịch",
+          "ex": [
+            {
+              "en": "Can you translate this letter into English?",
+              "vi": "Bạn dịch giúp lá thư này sang tiếng Anh được không?"
+            },
+            {
+              "en": "The book has been translated from French.",
+              "vi": "Cuốn sách được dịch từ tiếng Pháp."
+            },
+            {
+              "en": "She translates for a big company.",
+              "vi": "Cô ấy làm phiên dịch cho một công ty lớn."
+            }
+          ],
+          "pat": [
+            "translate sth (from X) into Y"
+          ],
+          "col": [
+            {
+              "t": "translate + trạng từ",
+              "w": [
+                "literally",
+                "directly",
+                "roughly",
+                "accurately"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RESULT IN",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to change into or cause something different",
+          "vi": "chuyển thành, dẫn đến",
+          "ex": [
+            {
+              "en": "Good ideas don't always translate into profits.",
+              "vi": "Ý tưởng hay không phải lúc nào cũng chuyển thành lợi nhuận."
+            }
+          ],
+          "pat": [
+            "translate into sth"
+          ]
+        },
+        {
+          "gw": "EXPLAIN",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to explain something in a way that is easier to understand",
+          "vi": "diễn giải",
+          "ex": [
+            {
+              "en": "Can you translate that into plain English?",
+              "vi": "Bạn nói dễ hiểu hơn được không?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "translation (n)",
+    "translator (n)"
+  ],
+  "syn": [
+    "interpret",
+    "convert"
+  ],
+  "opp": [],
+  "note": "Dịch SANG ngôn ngữ nào dùng INTO: translate into Vietnamese ✓ (không phải \"translate to\" trong văn chuẩn Anh-Anh). Translate là dịch viết; interpret là phiên dịch nói."
+}

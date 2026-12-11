@@ -1,0 +1,204 @@
+{
+  "w": "shade",
+  "uk": "/ʃeɪd/",
+  "us": "/ʃeɪd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shades",
+      "senses": [
+        {
+          "gw": "NO SUN",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "an area that is darker and cooler because the sun's light is blocked",
+          "vi": "bóng râm, chỗ râm mát",
+          "ex": [
+            {
+              "en": "Let's sit in the shade of that tree.",
+              "vi": "Mình ngồi dưới bóng cây kia đi."
+            },
+            {
+              "en": "It's 35 degrees in the shade.",
+              "vi": "Trong bóng râm cũng 35 độ."
+            }
+          ],
+          "pat": [
+            "in the shade",
+            "in the shade of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + shade",
+              "w": [
+                "sit in",
+                "stay in",
+                "provide",
+                "find"
+              ]
+            },
+            {
+              "t": "Tính từ + shade",
+              "w": [
+                "cool",
+                "deep"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COLOUR",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a slightly different type of a particular colour",
+          "vi": "sắc độ, tông màu",
+          "ex": [
+            {
+              "en": "The walls are painted in a pale shade of blue.",
+              "vi": "Tường được sơn màu xanh nhạt."
+            },
+            {
+              "en": "This lipstick comes in ten shades.",
+              "vi": "Cây son này có mười tông màu."
+            }
+          ],
+          "pat": [
+            "a shade of + màu"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + shade",
+              "w": [
+                "pale",
+                "light",
+                "dark",
+                "deep",
+                "bright"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COVER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a cover that reduces light, e.g. on a lamp or window",
+          "vi": "chao đèn, mành che",
+          "ex": [
+            {
+              "en": "Pull down the shade, the sun is too bright.",
+              "vi": "Kéo mành xuống đi, nắng chói quá."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + shade",
+              "w": [
+                "lamp",
+                "window",
+                "eye"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SMALL DIFFERENCE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a slight difference in meaning or opinion",
+          "vi": "sắc thái",
+          "ex": [
+            {
+              "en": "The word has several shades of meaning.",
+              "vi": "Từ này có nhiều sắc thái nghĩa."
+            }
+          ],
+          "pat": [
+            "shades of meaning/opinion"
+          ]
+        },
+        {
+          "gw": "SUNGLASSES",
+          "lv": "B2",
+          "gram": "[plural]",
+          "def": "(informal) sunglasses",
+          "vi": "kính râm",
+          "ex": [
+            {
+              "en": "Don't forget your shades!",
+              "vi": "Đừng quên kính râm nhé!"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a shade + so sánh hơn",
+          "def": "a little",
+          "vi": "một chút, hơi",
+          "ex": "The jacket is a shade too big."
+        },
+        {
+          "p": "put sb/sth in the shade",
+          "def": "to be much better than someone or something",
+          "vi": "làm lu mờ",
+          "ex": "Her new song puts all the others in the shade."
+        },
+        {
+          "p": "throw shade",
+          "def": "(informal) to show dislike for someone in an indirect way",
+          "vi": "nói xéo, đá đểu",
+          "ex": "Was he throwing shade at me?"
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "shaded, shaded, shading",
+      "senses": [
+        {
+          "gw": "PROTECT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to protect something from direct light",
+          "vi": "che (nắng)",
+          "ex": [
+            {
+              "en": "She shaded her eyes from the sun.",
+              "vi": "Cô ấy lấy tay che mắt khỏi nắng."
+            }
+          ],
+          "pat": [
+            "shade sth from sth"
+          ]
+        },
+        {
+          "gw": "DRAW",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make part of a drawing darker",
+          "vi": "tô bóng, tô đậm",
+          "ex": [
+            {
+              "en": "Shade the correct answer on the sheet.",
+              "vi": "Tô đậm đáp án đúng trên phiếu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shady (adj)",
+    "shading (n)",
+    "shadow (n)"
+  ],
+  "syn": [
+    "shadow",
+    "tone",
+    "hue"
+  ],
+  "opp": [],
+  "note": "Shade là chỗ râm mát (không có hình dạng); shadow là cái bóng có hình dạng của vật/người. Sit in the shade ✓ (không nói sit in the shadow để tránh nắng)."
+}

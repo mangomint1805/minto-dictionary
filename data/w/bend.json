@@ -1,0 +1,159 @@
+{
+  "w": "bend",
+  "uk": "/bend/",
+  "us": "/bend/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bent, bent, bending",
+      "senses": [
+        {
+          "gw": "BODY",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to move the top part of your body down or forward",
+          "vi": "cúi (người)",
+          "ex": [
+            {
+              "en": "She bent down to pick up the coin.",
+              "vi": "Cô ấy cúi xuống nhặt đồng xu."
+            },
+            {
+              "en": "He bent over the table to read the map.",
+              "vi": "Anh ấy cúi người trên bàn để xem bản đồ."
+            }
+          ],
+          "pat": [
+            "bend down/over/forward"
+          ]
+        },
+        {
+          "gw": "MAKE CURVED",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to become curved, or to make something curved or not straight",
+          "vi": "bẻ cong, uốn cong; co (chân, tay)",
+          "ex": [
+            {
+              "en": "Bend your knees when you lift heavy things.",
+              "vi": "Hãy co gối khi nâng vật nặng."
+            },
+            {
+              "en": "The metal bar bent under the weight.",
+              "vi": "Thanh kim loại bị cong vì sức nặng."
+            }
+          ],
+          "col": [
+            {
+              "t": "bend + danh từ",
+              "w": [
+                "knees",
+                "arm",
+                "elbow",
+                "wire"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ROAD/RIVER",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of a road or river) to change direction",
+          "vi": "(đường, sông) uốn cong, rẽ",
+          "ex": [
+            {
+              "en": "The road bends to the left after the bridge.",
+              "vi": "Con đường rẽ sang trái sau cây cầu."
+            }
+          ]
+        },
+        {
+          "gw": "RULES",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to change a rule slightly, often unfairly",
+          "vi": "lách (luật), châm chước",
+          "ex": [
+            {
+              "en": "They bent the rules to let him join.",
+              "vi": "Họ châm chước quy định để cho anh ấy tham gia."
+            }
+          ],
+          "col": [
+            {
+              "t": "bend + danh từ",
+              "w": [
+                "the rules",
+                "the truth"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "bend over backwards",
+          "def": "to try very hard to help or please someone",
+          "vi": "cố hết sức (giúp đỡ, chiều lòng)",
+          "ex": "The hotel staff bent over backwards to help us."
+        },
+        {
+          "p": "round the bend",
+          "def": "crazy (UK, informal)",
+          "vi": "phát điên",
+          "ex": "This noise is driving me round the bend."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bends",
+      "senses": [
+        {
+          "gw": "CURVE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a curved part of something, especially a road or river",
+          "vi": "khúc cua, chỗ uốn",
+          "ex": [
+            {
+              "en": "Slow down – there's a sharp bend ahead.",
+              "vi": "Đi chậm lại – phía trước có khúc cua gấp."
+            },
+            {
+              "en": "The house is just round the bend.",
+              "vi": "Ngôi nhà ở ngay sau khúc cua."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + bend",
+              "w": [
+                "sharp",
+                "sudden",
+                "gentle",
+                "tight"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bent (adj)",
+    "bendy (adj)"
+  ],
+  "syn": [
+    "curve",
+    "bow",
+    "twist",
+    "turn"
+  ],
+  "opp": [
+    "straighten"
+  ],
+  "note": "Quá khứ và phân từ là bent (không phải \"bended\", trừ cụm \"on bended knee\")."
+}

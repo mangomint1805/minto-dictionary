@@ -1,0 +1,97 @@
+{
+  "w": "marathon",
+  "uk": "/ˈmær.ə.θən/",
+  "us": "/ˈmer.ə.θɑːn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: marathons",
+      "senses": [
+        {
+          "gw": "RACE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a running race of about 42 kilometres",
+          "vi": "cuộc chạy marathon (khoảng 42 km)",
+          "ex": [
+            {
+              "en": "She ran her first marathon last year.",
+              "vi": "Năm ngoái cô ấy chạy marathon đầu tiên."
+            },
+            {
+              "en": "Thousands of people took part in the city marathon.",
+              "vi": "Hàng nghìn người tham gia giải marathon thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + marathon",
+              "w": [
+                "run",
+                "finish",
+                "complete",
+                "train for"
+              ]
+            },
+            {
+              "t": "Tính từ + marathon",
+              "w": [
+                "half",
+                "full",
+                "city"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LONG ACTIVITY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an activity that takes a very long time and needs a lot of effort",
+          "vi": "việc kéo dài, cuộc chạy đường dài",
+          "ex": [
+            {
+              "en": "Learning a language is a marathon, not a sprint.",
+              "vi": "Học ngoại ngữ là chạy đường dài, không phải chạy nước rút."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "VERY LONG",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "lasting a very long time",
+          "vi": "kéo dài, dài dằng dặc",
+          "ex": [
+            {
+              "en": "After a marathon meeting, they reached an agreement.",
+              "vi": "Sau một cuộc họp dài dằng dặc, họ đã đạt được thoả thuận."
+            }
+          ],
+          "col": [
+            {
+              "t": "marathon + danh từ",
+              "w": [
+                "session",
+                "meeting",
+                "journey",
+                "talks"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "marathoner (n)"
+  ],
+  "syn": [],
+  "opp": []
+}

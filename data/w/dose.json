@@ -1,0 +1,122 @@
+{
+  "w": "dose",
+  "uk": "/dəʊs/",
+  "us": "/doʊs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MEDICINE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a measured amount of a medicine or drug taken at one time",
+          "vi": "liều, liều lượng (thuốc)",
+          "ex": [
+            {
+              "en": "Take one dose three times a day.",
+              "vi": "Uống mỗi lần một liều, ngày ba lần."
+            },
+            {
+              "en": "Don't take more than the recommended dose.",
+              "vi": "Đừng uống quá liều khuyến cáo."
+            },
+            {
+              "en": "He received his second dose of the vaccine.",
+              "vi": "Anh ấy đã tiêm mũi vắc-xin thứ hai."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + dose",
+              "w": [
+                "high",
+                "low",
+                "small",
+                "lethal",
+                "daily"
+              ]
+            },
+            {
+              "t": "Động từ + dose",
+              "w": [
+                "take",
+                "give",
+                "increase",
+                "reduce"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AMOUNT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an amount of something, especially something unpleasant",
+          "vi": "một liều, một lượng (trải nghiệm)",
+          "ex": [
+            {
+              "en": "A dose of fresh air will do you good.",
+              "vi": "Hít thở chút không khí trong lành sẽ tốt cho bạn."
+            },
+            {
+              "en": "She needed a healthy dose of luck.",
+              "vi": "Cô ấy cần kha khá may mắn."
+            }
+          ],
+          "pat": [
+            "a dose of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in small doses",
+          "def": "for short periods, not too much at a time",
+          "vi": "từng chút một, liều nhỏ",
+          "ex": "I like him, but only in small doses."
+        },
+        {
+          "p": "a dose of your own medicine",
+          "def": "the same bad treatment that you have given to others",
+          "vi": "gậy ông đập lưng ông",
+          "ex": "Give him a dose of his own medicine."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "senses": [
+        {
+          "gw": "GIVE MEDICINE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to give someone a drug or medicine",
+          "vi": "cho uống thuốc",
+          "ex": [
+            {
+              "en": "She dosed herself with painkillers.",
+              "vi": "Cô ấy tự uống thuốc giảm đau."
+            }
+          ],
+          "pat": [
+            "dose sb with sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dosage (n)",
+    "overdose (n)",
+    "overdose (v)"
+  ],
+  "syn": [
+    "amount",
+    "measure",
+    "portion"
+  ],
+  "opp": [],
+  "note": "\"Dose\" là một lần dùng; \"dosage\" là liều lượng nói chung (cách dùng). Uống thuốc quá liều: \"overdose\"."
+}

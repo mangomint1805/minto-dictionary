@@ -1,0 +1,81 @@
+{
+  "w": "minimal",
+  "uk": "/ˈmɪn.ɪ.məl/",
+  "us": "/ˈmɪn.ə.məl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "VERY SMALL",
+          "lv": "C1",
+          "def": "very small in amount or degree; as little as possible",
+          "vi": "rất ít, tối thiểu",
+          "ex": [
+            {
+              "en": "The storm caused minimal damage.",
+              "vi": "Cơn bão gây thiệt hại không đáng kể."
+            },
+            {
+              "en": "The job requires minimal training.",
+              "vi": "Công việc chỉ cần đào tạo tối thiểu."
+            },
+            {
+              "en": "Costs were kept to a minimal level.",
+              "vi": "Chi phí được giữ ở mức tối thiểu."
+            }
+          ],
+          "col": [
+            {
+              "t": "minimal + danh từ",
+              "w": [
+                "damage",
+                "effort",
+                "cost",
+                "risk",
+                "impact"
+              ]
+            },
+            {
+              "t": "trạng từ + minimal",
+              "w": [
+                "very",
+                "relatively",
+                "fairly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SIMPLE STYLE",
+          "lv": "C1",
+          "def": "using very few things or decorations, in a simple style",
+          "vi": "tối giản",
+          "ex": [
+            {
+              "en": "The room has a minimal design with white walls.",
+              "vi": "Căn phòng được thiết kế tối giản với tường trắng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "minimum (n, adj)",
+    "minimize (v)",
+    "minimalist (adj, n)",
+    "minimally (adv)"
+  ],
+  "syn": [
+    "slight",
+    "small",
+    "negligible"
+  ],
+  "opp": [
+    "maximal",
+    "considerable"
+  ],
+  "note": "minimal (rất ít, không đáng kể) khác minimum (mức thấp nhất có thể, thường dùng cho con số: minimum age, minimum wage)."
+}

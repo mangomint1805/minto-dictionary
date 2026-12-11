@@ -1,0 +1,183 @@
+{
+  "w": "patch",
+  "uk": "/pætʃ/",
+  "us": "/pætʃ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "AREA",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small area of something that is different from the area around it",
+          "vi": "mảng, vết, đốm",
+          "ex": [
+            {
+              "en": "There's a damp patch on the ceiling.",
+              "vi": "Có một mảng ẩm trên trần nhà."
+            },
+            {
+              "en": "Drive carefully — there are icy patches on the road.",
+              "vi": "Lái cẩn thận, đường có nhiều chỗ đóng băng."
+            },
+            {
+              "en": "The dog has a white patch on its back.",
+              "vi": "Con chó có một đốm trắng trên lưng."
+            }
+          ],
+          "pat": [
+            "a patch of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + patch",
+              "w": [
+                "bald",
+                "damp",
+                "dark",
+                "icy",
+                "wet"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CLOTH",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a piece of material used to cover a hole or a damaged area",
+          "vi": "miếng vá",
+          "ex": [
+            {
+              "en": "My jeans have a patch on the knee.",
+              "vi": "Quần bò của tôi có một miếng vá ở đầu gối."
+            },
+            {
+              "en": "He wore a patch over one eye.",
+              "vi": "Ông ấy đeo miếng che một bên mắt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + patch",
+              "w": [
+                "eye",
+                "knee",
+                "nicotine"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LAND",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small area of land used for growing vegetables or fruit",
+          "vi": "mảnh đất nhỏ, luống",
+          "ex": [
+            {
+              "en": "We grow potatoes in our vegetable patch.",
+              "vi": "Chúng tôi trồng khoai tây trên luống rau."
+            }
+          ]
+        },
+        {
+          "gw": "PERIOD",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a period of time, especially a difficult one",
+          "vi": "giai đoạn, thời kỳ",
+          "ex": [
+            {
+              "en": "Their marriage is going through a rough patch.",
+              "vi": "Cuộc hôn nhân của họ đang trải qua giai đoạn khó khăn."
+            }
+          ],
+          "pat": [
+            "go through a bad/rough/difficult patch"
+          ]
+        },
+        {
+          "gw": "SOFTWARE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small piece of computer code added to a program to fix a problem",
+          "vi": "bản vá (phần mềm)",
+          "ex": [
+            {
+              "en": "Download the latest security patch.",
+              "vi": "Hãy tải bản vá bảo mật mới nhất."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "not be a patch on sb/sth",
+          "def": "to be much less good than someone or something (UK)",
+          "vi": "không bằng một góc",
+          "ex": "The sequel isn't a patch on the original film."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "senses": [
+        {
+          "gw": "REPAIR",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to cover a hole in something with a piece of material",
+          "vi": "vá",
+          "ex": [
+            {
+              "en": "She patched the holes in his trousers.",
+              "vi": "Cô ấy vá những lỗ thủng trên quần anh ấy."
+            }
+          ]
+        },
+        {
+          "gw": "FIX",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to fix a problem in a computer program",
+          "vi": "vá lỗi",
+          "ex": [
+            {
+              "en": "The bug was patched in the latest update.",
+              "vi": "Lỗi đã được vá trong bản cập nhật mới nhất."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "patch sth up",
+          "def": "to repair something quickly; to end an argument and become friends again",
+          "vi": "sửa tạm; làm lành",
+          "ex": "They've patched up their differences."
+        },
+        {
+          "p": "patch sb through",
+          "def": "to connect a phone call to another line",
+          "vi": "nối máy",
+          "ex": "I'll patch you through to the manager."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "patchy (adj)",
+    "patchwork (n)"
+  ],
+  "syn": [
+    "area",
+    "spot",
+    "piece",
+    "fix"
+  ],
+  "opp": [],
+  "note": "\"Go through a rough patch\" = trải qua giai đoạn khó khăn (rất hay gặp)."
+}

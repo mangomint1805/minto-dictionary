@@ -1,0 +1,131 @@
+{
+  "w": "crop",
+  "uk": "/krɒp/",
+  "us": "/krɑːp/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: crops",
+      "senses": [
+        {
+          "gw": "PLANT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a plant such as rice or wheat that is grown in large amounts, especially for food",
+          "vi": "cây trồng, hoa màu",
+          "ex": [
+            {
+              "en": "Rice is the main crop in this area.",
+              "vi": "Lúa là cây trồng chính ở vùng này."
+            },
+            {
+              "en": "The farmers grow crops such as corn and beans.",
+              "vi": "Nông dân trồng các loại cây như ngô và đậu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + crop",
+              "w": [
+                "grow",
+                "plant",
+                "harvest",
+                "damage"
+              ]
+            },
+            {
+              "t": "Tính từ + crop",
+              "w": [
+                "main",
+                "cash",
+                "food",
+                "staple"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HARVEST",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the amount of a plant that is collected at one time",
+          "vi": "vụ mùa, sản lượng thu hoạch",
+          "ex": [
+            {
+              "en": "This year's coffee crop was poor.",
+              "vi": "Vụ cà phê năm nay mất mùa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + crop",
+              "w": [
+                "good",
+                "bumper",
+                "poor",
+                "record"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GROUP",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "a group of people who appear or are dealt with at the same time",
+          "vi": "lứa, lớp (người)",
+          "ex": [
+            {
+              "en": "This year's crop of students is very talented.",
+              "vi": "Lứa học sinh năm nay rất tài năng."
+            }
+          ],
+          "pat": [
+            "a crop of sb/sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "cropped, cropped, cropping",
+      "senses": [
+        {
+          "gw": "CUT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to cut a photo or picture to make it smaller, or to cut hair short",
+          "vi": "cắt (ảnh), cắt ngắn (tóc)",
+          "ex": [
+            {
+              "en": "Crop the photo before you post it.",
+              "vi": "Cắt ảnh trước khi đăng lên."
+            },
+            {
+              "en": "She had her hair cropped.",
+              "vi": "Cô ấy cắt tóc ngắn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "crop up",
+          "def": "to happen or appear suddenly, often a problem",
+          "vi": "bất ngờ xảy ra, nảy sinh",
+          "ex": "Sorry I'm late – something cropped up at work."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cropped (adj)"
+  ],
+  "syn": [
+    "harvest",
+    "yield",
+    "produce"
+  ],
+  "opp": []
+}

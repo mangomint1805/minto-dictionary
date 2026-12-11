@@ -1,0 +1,113 @@
+{
+  "w": "exhibit",
+  "uk": "/ɪɡˈzɪb.ɪt/",
+  "us": "/ɪɡˈzɪb.ɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "exhibited, exhibited, exhibiting",
+      "senses": [
+        {
+          "gw": "SHOW IN PUBLIC",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to show objects such as paintings to the public",
+          "vi": "trưng bày, triển lãm",
+          "ex": [
+            {
+              "en": "Her paintings are exhibited in a gallery in Hanoi.",
+              "vi": "Tranh của cô được trưng bày ở một phòng tranh tại Hà Nội."
+            },
+            {
+              "en": "The museum will exhibit old photos of the city.",
+              "vi": "Bảo tàng sẽ trưng bày ảnh cũ về thành phố."
+            }
+          ]
+        },
+        {
+          "gw": "SHOW FEELING",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(formal) to show a feeling, quality or sign",
+          "vi": "bộc lộ, biểu hiện",
+          "ex": [
+            {
+              "en": "The patient exhibited signs of stress.",
+              "vi": "Bệnh nhân có biểu hiện căng thẳng."
+            }
+          ],
+          "col": [
+            {
+              "t": "exhibit + danh từ",
+              "w": [
+                "signs",
+                "symptoms",
+                "behaviour"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: exhibits",
+      "senses": [
+        {
+          "gw": "OBJECT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an object shown in a museum or gallery",
+          "vi": "vật trưng bày, hiện vật",
+          "ex": [
+            {
+              "en": "Please do not touch the exhibits.",
+              "vi": "Vui lòng không chạm vào hiện vật."
+            }
+          ]
+        },
+        {
+          "gw": "SHOW",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(US) an exhibition",
+          "vi": "cuộc triển lãm",
+          "ex": [
+            {
+              "en": "We went to a photography exhibit.",
+              "vi": "Chúng tôi đi xem triển lãm ảnh."
+            }
+          ]
+        },
+        {
+          "gw": "IN COURT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an object shown in a court of law as evidence",
+          "vi": "tang vật, vật chứng",
+          "ex": [
+            {
+              "en": "The knife was shown as exhibit A.",
+              "vi": "Con dao được trình ra làm vật chứng A."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "exhibition (n)",
+    "exhibitor (n)"
+  ],
+  "syn": [
+    "display",
+    "show",
+    "demonstrate"
+  ],
+  "opp": [
+    "hide",
+    "conceal"
+  ],
+  "note": "Anh-Anh: an exhibition (cuộc triển lãm), an exhibit (một hiện vật). Anh-Mỹ dùng exhibit cho cả hai."
+}

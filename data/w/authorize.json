@@ -1,0 +1,67 @@
+{
+  "w": "authorize",
+  "uk": "/ˈɔː.θər.aɪz/",
+  "us": "/ˈɑː.θɚ.aɪz/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "authorized, authorized, authorizing (Anh-Anh cũng viết authorise)",
+      "senses": [
+        {
+          "gw": "GIVE PERMISSION",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to give official permission for something, or to give someone the right to do something",
+          "vi": "cho phép (chính thức), ủy quyền",
+          "ex": [
+            {
+              "en": "Who authorized this payment?",
+              "vi": "Ai đã phê duyệt khoản thanh toán này?"
+            },
+            {
+              "en": "Only managers are authorized to sign contracts.",
+              "vi": "Chỉ quản lý mới được ủy quyền ký hợp đồng."
+            },
+            {
+              "en": "The council authorized the building of a new school.",
+              "vi": "Hội đồng đã cho phép xây trường mới."
+            }
+          ],
+          "pat": [
+            "authorize sb to do sth",
+            "be authorized to do sth"
+          ],
+          "col": [
+            {
+              "t": "authorize + danh từ",
+              "w": [
+                "payment",
+                "use",
+                "release",
+                "spending"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "authority (n)",
+    "authorization (n)",
+    "authorized (adj)",
+    "unauthorized (adj)"
+  ],
+  "syn": [
+    "permit",
+    "approve",
+    "allow",
+    "sanction"
+  ],
+  "opp": [
+    "forbid",
+    "ban"
+  ],
+  "note": "\"unauthorized\" = không được phép: unauthorized access (truy cập trái phép)."
+}

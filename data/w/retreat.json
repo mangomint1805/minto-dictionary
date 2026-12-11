@@ -1,0 +1,144 @@
+{
+  "w": "retreat",
+  "uk": "/rɪˈtriːt/",
+  "us": "/rɪˈtriːt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "retreated, retreated, retreating",
+      "senses": [
+        {
+          "gw": "MOVE BACK",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to move back or away, especially from danger or an attack",
+          "vi": "rút lui, lùi lại",
+          "ex": [
+            {
+              "en": "The army was forced to retreat.",
+              "vi": "Quân đội buộc phải rút lui."
+            },
+            {
+              "en": "She retreated to her room after the argument.",
+              "vi": "Cô ấy lui về phòng sau cuộc cãi vã."
+            }
+          ],
+          "pat": [
+            "retreat from/to sth"
+          ]
+        },
+        {
+          "gw": "CHANGE PLAN",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to decide not to do something or to change your opinion because of problems",
+          "vi": "rút lại, thoái lui (kế hoạch)",
+          "ex": [
+            {
+              "en": "The government has retreated from its promise.",
+              "vi": "Chính phủ đã rút lại lời hứa."
+            }
+          ]
+        },
+        {
+          "gw": "DECREASE",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of prices) to go down",
+          "vi": "(giá) giảm",
+          "ex": [
+            {
+              "en": "Oil prices retreated after the news.",
+              "vi": "Giá dầu giảm sau tin tức."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: retreats",
+      "senses": [
+        {
+          "gw": "MOVING BACK",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a movement away from danger or a position",
+          "vi": "sự rút lui",
+          "ex": [
+            {
+              "en": "The soldiers made a quick retreat.",
+              "vi": "Những người lính rút lui nhanh chóng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + retreat",
+              "w": [
+                "beat",
+                "make",
+                "order"
+              ]
+            },
+            {
+              "t": "Tính từ + retreat",
+              "w": [
+                "hasty",
+                "full",
+                "rapid"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "QUIET PLACE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a quiet place where you can go to rest or be alone; a time spent there",
+          "vi": "nơi ẩn dật, chốn nghỉ dưỡng; kỳ tĩnh tâm",
+          "ex": [
+            {
+              "en": "They have a mountain retreat in Da Lat.",
+              "vi": "Họ có một chốn nghỉ dưỡng trên núi ở Đà Lạt."
+            },
+            {
+              "en": "The company organized a weekend retreat for its managers.",
+              "vi": "Công ty tổ chức kỳ nghỉ cuối tuần cho các quản lý."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + retreat",
+              "w": [
+                "peaceful",
+                "quiet",
+                "country",
+                "mountain",
+                "yoga"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "beat a (hasty) retreat",
+          "def": "to leave a place quickly to avoid an unpleasant situation",
+          "vi": "vội vàng rút lui",
+          "ex": "When the dog barked, we beat a hasty retreat."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "withdraw",
+    "back away",
+    "refuge",
+    "sanctuary"
+  ],
+  "opp": [
+    "advance"
+  ]
+}

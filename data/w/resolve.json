@@ -1,0 +1,129 @@
+{
+  "w": "resolve",
+  "uk": "/rɪˈzɒlv/",
+  "us": "/rɪˈzɑːlv/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "resolved, resolved, resolving",
+      "senses": [
+        {
+          "gw": "SOLVE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to find a solution to a problem or end a disagreement",
+          "vi": "giải quyết",
+          "ex": [
+            {
+              "en": "We need to resolve this problem quickly.",
+              "vi": "Chúng ta cần giải quyết vấn đề này nhanh chóng."
+            },
+            {
+              "en": "The two sides finally resolved their differences.",
+              "vi": "Hai bên cuối cùng đã giải quyết được bất đồng."
+            }
+          ],
+          "col": [
+            {
+              "t": "resolve + danh từ",
+              "w": [
+                "a problem",
+                "an issue",
+                "a conflict",
+                "a dispute",
+                "differences"
+              ]
+            },
+            {
+              "t": "resolve + trạng từ",
+              "w": [
+                "quickly",
+                "peacefully",
+                "successfully"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DECIDE",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to make a firm decision to do something",
+          "vi": "quyết tâm, kiên quyết",
+          "ex": [
+            {
+              "en": "She resolved to work harder next year.",
+              "vi": "Cô ấy quyết tâm năm sau sẽ học chăm hơn."
+            },
+            {
+              "en": "He resolved that he would never go back.",
+              "vi": "Anh ấy quyết rằng sẽ không bao giờ quay lại."
+            }
+          ],
+          "pat": [
+            "resolve to do sth",
+            "resolve that…"
+          ]
+        },
+        {
+          "gw": "VOTE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make a formal decision by voting at a meeting",
+          "vi": "quyết nghị (qua biểu quyết)",
+          "ex": [
+            {
+              "en": "The committee resolved that the fees should be lowered.",
+              "vi": "Uỷ ban quyết nghị giảm học phí."
+            }
+          ],
+          "pat": [
+            "resolve that…"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DETERMINATION",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "strong determination to do something",
+          "vi": "quyết tâm",
+          "ex": [
+            {
+              "en": "The difficulties only strengthened her resolve.",
+              "vi": "Khó khăn chỉ càng làm cô ấy thêm quyết tâm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + resolve",
+              "w": [
+                "strengthen",
+                "show",
+                "weaken",
+                "test"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "resolution (n)",
+    "resolved (adj)",
+    "unresolved (adj)"
+  ],
+  "syn": [
+    "solve",
+    "settle",
+    "decide",
+    "determination"
+  ],
+  "opp": []
+}

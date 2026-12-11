@@ -1,0 +1,141 @@
+{
+  "w": "breach",
+  "uk": "/briːtʃ/",
+  "us": "/briːtʃ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: breaches",
+      "senses": [
+        {
+          "gw": "BREAKING RULE",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "an action that breaks a law, rule or agreement",
+          "vi": "sự vi phạm (luật, hợp đồng)",
+          "ex": [
+            {
+              "en": "The company is in breach of contract.",
+              "vi": "Công ty đang vi phạm hợp đồng."
+            },
+            {
+              "en": "Sharing the files was a serious breach of trust.",
+              "vi": "Chia sẻ tài liệu là một sự bội tín nghiêm trọng."
+            }
+          ],
+          "pat": [
+            "breach of sth",
+            "in breach of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + breach",
+              "w": [
+                "serious",
+                "clear",
+                "major"
+              ]
+            },
+            {
+              "t": "breach of + danh từ",
+              "w": [
+                "contract",
+                "trust",
+                "security",
+                "the peace"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SECURITY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a situation in which information or a protected place is reached by people who should not reach it",
+          "vi": "sự rò rỉ, xâm nhập (dữ liệu, an ninh)",
+          "ex": [
+            {
+              "en": "A data breach exposed the details of millions of customers.",
+              "vi": "Một vụ rò rỉ dữ liệu làm lộ thông tin của hàng triệu khách hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + breach",
+              "w": [
+                "data",
+                "security"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GAP",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a hole or opening in a wall or barrier",
+          "vi": "lỗ thủng, chỗ vỡ",
+          "ex": [
+            {
+              "en": "The water poured through a breach in the dam.",
+              "vi": "Nước tràn qua chỗ vỡ của con đập."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "breached, breached, breaching",
+      "senses": [
+        {
+          "gw": "BREAK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to break a law, rule or agreement",
+          "vi": "vi phạm",
+          "ex": [
+            {
+              "en": "The newspaper breached her privacy.",
+              "vi": "Tờ báo đã xâm phạm quyền riêng tư của cô ấy."
+            }
+          ],
+          "col": [
+            {
+              "t": "breach + danh từ",
+              "w": [
+                "rules",
+                "agreement",
+                "regulations",
+                "security"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MAKE HOLE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make a hole in a wall or get through a barrier",
+          "vi": "phá vỡ, chọc thủng",
+          "ex": [
+            {
+              "en": "Floodwater breached the river banks.",
+              "vi": "Nước lũ phá vỡ bờ sông."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "violation",
+    "infringement",
+    "break"
+  ],
+  "opp": [
+    "compliance"
+  ]
+}

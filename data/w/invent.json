@@ -1,0 +1,82 @@
+{
+  "w": "invent",
+  "uk": "/ɪnˈvent/",
+  "us": "/ɪnˈvent/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "invented, invented, inventing",
+      "senses": [
+        {
+          "gw": "CREATE",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to design or create something that did not exist before",
+          "vi": "phát minh, sáng chế",
+          "ex": [
+            {
+              "en": "Who invented the telephone?",
+              "vi": "Ai đã phát minh ra điện thoại?"
+            },
+            {
+              "en": "The game was invented in the 19th century.",
+              "vi": "Trò chơi này được sáng tạo vào thế kỷ 19."
+            }
+          ],
+          "col": [
+            {
+              "t": "invent + danh từ",
+              "w": [
+                "a machine",
+                "a device",
+                "a game",
+                "a method"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT TRUE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to make up a story, excuse, etc. that is not true",
+          "vi": "bịa ra, đặt chuyện",
+          "ex": [
+            {
+              "en": "He invented an excuse for being late.",
+              "vi": "Anh ta bịa ra một lý do để đi trễ."
+            },
+            {
+              "en": "She invented a story about losing her bag.",
+              "vi": "Cô ấy bịa chuyện bị mất túi."
+            }
+          ],
+          "col": [
+            {
+              "t": "invent + danh từ",
+              "w": [
+                "an excuse",
+                "a story",
+                "a reason",
+                "a name"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "invention (n)",
+    "inventor (n)",
+    "inventive (adj)"
+  ],
+  "syn": [
+    "create",
+    "devise",
+    "make up"
+  ],
+  "opp": [],
+  "note": "Phân biệt invent (tạo ra cái CHƯA TỪNG có: invent the light bulb) với discover (tìm ra cái ĐÃ có sẵn: discover a new planet)."
+}

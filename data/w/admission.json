@@ -1,0 +1,125 @@
+{
+  "w": "admission",
+  "uk": "/ədˈmɪʃ.ən/",
+  "us": "/ədˈmɪʃ.ən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: admissions",
+      "senses": [
+        {
+          "gw": "ENTERING",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "permission to enter a place, school, university, etc.",
+          "vi": "sự cho vào, sự nhận vào (trường…)",
+          "ex": [
+            {
+              "en": "She applied for admission to Harvard.",
+              "vi": "Cô ấy nộp đơn xin nhập học vào Harvard."
+            },
+            {
+              "en": "No admission after 10 p.m.",
+              "vi": "Không cho vào sau 10 giờ tối."
+            }
+          ],
+          "pat": [
+            "admission to sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + admission",
+              "w": [
+                "apply for",
+                "gain",
+                "refuse"
+              ]
+            },
+            {
+              "t": "admission + danh từ",
+              "w": [
+                "requirements",
+                "office",
+                "process"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the money you pay to enter a place",
+          "vi": "phí vào cửa",
+          "ex": [
+            {
+              "en": "Admission is free for children under five.",
+              "vi": "Trẻ dưới năm tuổi được vào cửa miễn phí."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + admission",
+              "w": [
+                "free"
+              ]
+            },
+            {
+              "t": "admission + danh từ",
+              "w": [
+                "fee",
+                "charge",
+                "price",
+                "ticket"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HOSPITAL",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the act of taking someone into hospital for treatment",
+          "vi": "sự nhập viện",
+          "ex": [
+            {
+              "en": "Hospital admissions rise in winter.",
+              "vi": "Số ca nhập viện tăng vào mùa đông."
+            }
+          ]
+        },
+        {
+          "gw": "SAYING TRUE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a statement that something bad is true",
+          "vi": "sự thừa nhận, lời thú nhận",
+          "ex": [
+            {
+              "en": "His silence was an admission of guilt.",
+              "vi": "Sự im lặng của anh ta là một lời thừa nhận tội lỗi."
+            }
+          ],
+          "pat": [
+            "an admission of sth",
+            "by sb's own admission"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "admit (v)",
+    "admittance (n)"
+  ],
+  "syn": [
+    "entry",
+    "entrance",
+    "confession"
+  ],
+  "opp": [
+    "denial",
+    "refusal"
+  ]
+}

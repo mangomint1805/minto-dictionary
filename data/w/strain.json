@@ -1,0 +1,180 @@
+{
+  "w": "strain",
+  "uk": "/streɪn/",
+  "us": "/streɪn/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: strains",
+      "senses": [
+        {
+          "gw": "PRESSURE",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a force or pressure that causes problems, worry or damage",
+          "vi": "áp lực, sự căng thẳng",
+          "ex": [
+            {
+              "en": "Working long hours puts a strain on your health.",
+              "vi": "Làm việc nhiều giờ gây áp lực lên sức khoẻ."
+            },
+            {
+              "en": "She was under a lot of strain before the exam.",
+              "vi": "Trước kỳ thi cô ấy chịu rất nhiều căng thẳng."
+            }
+          ],
+          "pat": [
+            "put a strain on sth",
+            "under strain"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + strain",
+              "w": [
+                "great",
+                "severe",
+                "financial",
+                "emotional"
+              ]
+            },
+            {
+              "t": "Động từ + strain",
+              "w": [
+                "put",
+                "ease",
+                "cope with",
+                "feel"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INJURY",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "an injury to a muscle caused by stretching or using it too much",
+          "vi": "sự căng cơ, bong gân nhẹ",
+          "ex": [
+            {
+              "en": "He's out of the game with a back strain.",
+              "vi": "Anh ấy phải nghỉ thi đấu vì căng cơ lưng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + strain",
+              "w": [
+                "muscle",
+                "back",
+                "eye"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TYPE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a particular type of virus, plant or animal",
+          "vi": "chủng, giống",
+          "ex": [
+            {
+              "en": "A new strain of the virus has appeared.",
+              "vi": "Một chủng virus mới đã xuất hiện."
+            }
+          ],
+          "pat": [
+            "a strain of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "strained, strained, straining",
+      "senses": [
+        {
+          "gw": "INJURE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to injure a part of your body by using it too much",
+          "vi": "làm căng, làm mỏi (cơ, mắt)",
+          "ex": [
+            {
+              "en": "Don't strain your eyes by reading in the dark.",
+              "vi": "Đừng đọc trong tối kẻo mỏi mắt."
+            },
+            {
+              "en": "I strained a muscle at the gym.",
+              "vi": "Tôi bị căng cơ ở phòng gym."
+            }
+          ]
+        },
+        {
+          "gw": "TRY HARD",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to try very hard to do something",
+          "vi": "cố gắng hết sức",
+          "ex": [
+            {
+              "en": "We strained to hear what he was saying.",
+              "vi": "Chúng tôi cố hết sức để nghe anh ấy nói gì."
+            }
+          ],
+          "pat": [
+            "strain to do sth"
+          ]
+        },
+        {
+          "gw": "CAUSE PROBLEMS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to cause problems for a relationship, system, etc.",
+          "vi": "gây sức ép, làm căng thẳng",
+          "ex": [
+            {
+              "en": "The argument strained their friendship.",
+              "vi": "Cuộc cãi vã làm tình bạn của họ căng thẳng."
+            }
+          ],
+          "col": [
+            {
+              "t": "strain + danh từ",
+              "w": [
+                "relations",
+                "resources",
+                "the budget"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SEPARATE LIQUID",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to pour food through a utensil with small holes to remove the liquid",
+          "vi": "lọc, chắt",
+          "ex": [
+            {
+              "en": "Strain the pasta and add the sauce.",
+              "vi": "Chắt nước mì rồi cho sốt vào."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "strained (adj)",
+    "strainer (n)"
+  ],
+  "syn": [
+    "stress",
+    "pressure",
+    "tension",
+    "variety"
+  ],
+  "opp": []
+}

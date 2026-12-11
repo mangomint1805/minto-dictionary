@@ -1,0 +1,83 @@
+{
+  "w": "protocol",
+  "uk": "/ˈprəʊ.tə.kɒl/",
+  "us": "/ˈproʊ.t̬ə.kɑːl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: protocols",
+      "senses": [
+        {
+          "gw": "RULES",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a set of rules about the correct way to behave or do something, especially on formal occasions or in science and medicine",
+          "vi": "nghi thức, quy trình, phác đồ",
+          "ex": [
+            {
+              "en": "Hospital staff must follow strict safety protocols.",
+              "vi": "Nhân viên bệnh viện phải tuân thủ quy trình an toàn nghiêm ngặt."
+            },
+            {
+              "en": "According to protocol, the president speaks first.",
+              "vi": "Theo nghi thức, tổng thống phát biểu trước."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + protocol",
+              "w": [
+                "follow",
+                "break",
+                "establish"
+              ]
+            },
+            {
+              "t": "Tính từ + protocol",
+              "w": [
+                "strict",
+                "safety",
+                "diplomatic",
+                "treatment"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a set of rules for how computers send data to each other",
+          "vi": "giao thức (máy tính)",
+          "ex": [
+            {
+              "en": "HTTP is a common internet protocol.",
+              "vi": "HTTP là một giao thức internet phổ biến."
+            }
+          ]
+        },
+        {
+          "gw": "AGREEMENT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a formal agreement between countries",
+          "vi": "nghị định thư",
+          "ex": [
+            {
+              "en": "Many countries signed the Kyoto Protocol.",
+              "vi": "Nhiều nước đã ký Nghị định thư Kyoto."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "procedure",
+    "rules",
+    "etiquette"
+  ],
+  "opp": []
+}

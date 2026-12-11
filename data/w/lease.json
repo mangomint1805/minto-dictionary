@@ -1,0 +1,98 @@
+{
+  "w": "lease",
+  "uk": "/liːs/",
+  "us": "/liːs/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: leases",
+      "senses": [
+        {
+          "gw": "CONTRACT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a legal agreement to pay money to use a building, land or equipment for a period of time",
+          "vi": "hợp đồng thuê",
+          "ex": [
+            {
+              "en": "We signed a two-year lease on the flat.",
+              "vi": "Chúng tôi ký hợp đồng thuê căn hộ hai năm."
+            },
+            {
+              "en": "The lease runs out in March.",
+              "vi": "Hợp đồng thuê hết hạn vào tháng Ba."
+            }
+          ],
+          "pat": [
+            "a lease on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + lease",
+              "w": [
+                "sign",
+                "renew",
+                "extend",
+                "break"
+              ]
+            },
+            {
+              "t": "Tính từ + lease",
+              "w": [
+                "long",
+                "short-term",
+                "five-year"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a new lease of life (UK) / a new lease on life (US)",
+          "def": "a chance to be active, happy or successful again",
+          "vi": "sức sống mới, luồng sinh khí mới",
+          "ex": "The new job gave him a new lease of life."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "leased, leased, leasing",
+      "senses": [
+        {
+          "gw": "RENT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to rent something to someone, or from someone, under a lease",
+          "vi": "cho thuê, thuê (theo hợp đồng)",
+          "ex": [
+            {
+              "en": "The company leases its cars rather than buying them.",
+              "vi": "Công ty thuê xe thay vì mua."
+            },
+            {
+              "en": "They leased the building to a bank.",
+              "vi": "Họ cho một ngân hàng thuê toà nhà."
+            }
+          ],
+          "pat": [
+            "lease sth to sb",
+            "lease sth from sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "leasing (n)",
+    "leaseholder (n)"
+  ],
+  "syn": [
+    "rent",
+    "hire",
+    "contract"
+  ],
+  "opp": []
+}

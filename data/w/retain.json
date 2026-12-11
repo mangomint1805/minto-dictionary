@@ -1,0 +1,102 @@
+{
+  "w": "retain",
+  "uk": "/rɪˈteɪn/",
+  "us": "/rɪˈteɪn/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "retained, retained, retaining",
+      "senses": [
+        {
+          "gw": "KEEP",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to continue to have or keep something",
+          "vi": "giữ lại, duy trì",
+          "ex": [
+            {
+              "en": "The company wants to retain its best staff.",
+              "vi": "Công ty muốn giữ chân những nhân viên giỏi nhất."
+            },
+            {
+              "en": "The town has retained its old charm.",
+              "vi": "Thị trấn vẫn giữ được nét duyên cổ kính."
+            }
+          ],
+          "col": [
+            {
+              "t": "retain + danh từ",
+              "w": [
+                "control",
+                "staff",
+                "customers",
+                "the title",
+                "its character"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REMEMBER",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to remember information",
+          "vi": "ghi nhớ",
+          "ex": [
+            {
+              "en": "It's hard to retain so many new words at once.",
+              "vi": "Thật khó nhớ nhiều từ mới như vậy cùng lúc."
+            }
+          ],
+          "col": [
+            {
+              "t": "retain + danh từ",
+              "w": [
+                "information",
+                "knowledge",
+                "facts"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HOLD",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to hold a liquid or heat inside",
+          "vi": "giữ (nước, nhiệt)",
+          "ex": [
+            {
+              "en": "This soil retains water well.",
+              "vi": "Loại đất này giữ nước tốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "retain + danh từ",
+              "w": [
+                "heat",
+                "water",
+                "moisture"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "retention (n)"
+  ],
+  "syn": [
+    "keep",
+    "maintain",
+    "preserve",
+    "remember"
+  ],
+  "opp": [
+    "lose",
+    "give up"
+  ]
+}

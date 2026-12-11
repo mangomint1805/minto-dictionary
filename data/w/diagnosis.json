@@ -1,0 +1,83 @@
+{
+  "w": "diagnosis",
+  "uk": "/ˌdaɪ.əɡˈnəʊ.sɪs/",
+  "us": "/ˌdaɪ.əɡˈnoʊ.sɪs/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: diagnoses",
+      "senses": [
+        {
+          "gw": "ILLNESS",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the act of discovering what illness someone has, or the decision about what it is",
+          "vi": "chẩn đoán, sự chẩn đoán",
+          "ex": [
+            {
+              "en": "The doctor made a diagnosis of pneumonia.",
+              "vi": "Bác sĩ chẩn đoán là viêm phổi."
+            },
+            {
+              "en": "Early diagnosis can save lives.",
+              "vi": "Chẩn đoán sớm có thể cứu sống nhiều người."
+            },
+            {
+              "en": "I want a second opinion on the diagnosis.",
+              "vi": "Tôi muốn hỏi thêm ý kiến bác sĩ khác về chẩn đoán này."
+            }
+          ],
+          "pat": [
+            "diagnosis of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + diagnosis",
+              "w": [
+                "make",
+                "give",
+                "receive",
+                "confirm"
+              ]
+            },
+            {
+              "t": "Tính từ + diagnosis",
+              "w": [
+                "early",
+                "correct",
+                "wrong",
+                "initial"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PROBLEM",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a judgement about the cause of a problem",
+          "vi": "sự xác định nguyên nhân, đánh giá",
+          "ex": [
+            {
+              "en": "The report gives a clear diagnosis of the company's problems.",
+              "vi": "Bản báo cáo chỉ rõ nguyên nhân các vấn đề của công ty."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "diagnose (v)",
+    "diagnostic (adj)"
+  ],
+  "syn": [
+    "identification",
+    "analysis"
+  ],
+  "opp": [
+    "misdiagnosis"
+  ],
+  "note": "Số nhiều: diagnoses /-siːz/. Động từ: diagnose sb with sth (He was diagnosed with diabetes)."
+}

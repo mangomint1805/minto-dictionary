@@ -1,0 +1,106 @@
+{
+  "w": "lesser",
+  "uk": "/ˈles.ər/",
+  "us": "/ˈles.ɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "SMALLER/LESS IMPORTANT",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "smaller in amount, degree or importance than something else",
+          "vi": "kém hơn, ít hơn, nhỏ hơn",
+          "ex": [
+            {
+              "en": "He was charged with a lesser offence.",
+              "vi": "Anh ta bị buộc tội nhẹ hơn."
+            },
+            {
+              "en": "I prefer a lesser-known beach away from the crowds.",
+              "vi": "Tôi thích một bãi biển ít người biết, tránh xa đám đông."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ đi kèm",
+              "w": [
+                "extent",
+                "degree",
+                "offence",
+                "evil"
+              ]
+            },
+            {
+              "t": "lesser + tính từ",
+              "w": [
+                "-known"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ANIMAL NAME",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "used in the names of some animals and plants that are smaller than others of the same type",
+          "vi": "(trong tên loài) nhỏ",
+          "ex": [
+            {
+              "en": "The lesser panda is also called the red panda.",
+              "vi": "Gấu trúc nhỏ còn được gọi là gấu trúc đỏ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the lesser of two evils",
+          "def": "the less bad of two bad choices",
+          "vi": "chọn cái ít tệ hơn trong hai cái tệ",
+          "ex": "I voted for him as the lesser of two evils."
+        },
+        {
+          "p": "to a lesser extent/degree",
+          "def": "not as much",
+          "vi": "ở mức độ thấp hơn",
+          "ex": "The problem affects cities and, to a lesser extent, villages."
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "LESS",
+          "lv": "C2",
+          "gram": "",
+          "def": "less (usually before a past participle)",
+          "vi": "ít hơn",
+          "ex": [
+            {
+              "en": "It is a lesser-known work by the artist.",
+              "vi": "Đây là một tác phẩm ít được biết đến của họa sĩ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "less (det, adv)",
+    "least (det, adv)"
+  ],
+  "syn": [
+    "minor",
+    "smaller",
+    "lower"
+  ],
+  "opp": [
+    "greater"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "w": "podcast",
+  "uk": "/ˈpɒd.kɑːst/",
+  "us": "/ˈpɑːd.kæst/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: podcasts",
+      "senses": [
+        {
+          "gw": "AUDIO SHOW",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a series of audio or video recordings on the internet that you can listen to or download",
+          "vi": "podcast, chương trình phát thanh trực tuyến",
+          "ex": [
+            {
+              "en": "I listen to English podcasts on my way to work.",
+              "vi": "Tôi nghe podcast tiếng Anh trên đường đi làm."
+            },
+            {
+              "en": "She started a podcast about travel.",
+              "vi": "Cô ấy lập một podcast về du lịch."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + podcast",
+              "w": [
+                "listen to",
+                "download",
+                "host",
+                "start",
+                "record"
+              ]
+            },
+            {
+              "t": "podcast + danh từ",
+              "w": [
+                "episode",
+                "host",
+                "series"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "podcast/podcasted, podcasting",
+      "senses": [
+        {
+          "gw": "MAKE",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to make a recording available as a podcast",
+          "vi": "phát dưới dạng podcast",
+          "ex": [
+            {
+              "en": "The lectures are podcast every week.",
+              "vi": "Các bài giảng được phát dạng podcast hằng tuần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "podcaster (n)",
+    "podcasting (n)"
+  ],
+  "syn": [
+    "show",
+    "broadcast"
+  ],
+  "opp": []
+}

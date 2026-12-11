@@ -1,0 +1,74 @@
+{
+  "w": "dam",
+  "uk": "/dæm/",
+  "us": "/dæm/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dams",
+      "senses": [
+        {
+          "gw": "WALL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a wall built across a river to stop the water and make a lake, often to produce electricity",
+          "vi": "đập (nước)",
+          "ex": [
+            {
+              "en": "The government plans to build a dam on the river.",
+              "vi": "Chính phủ dự định xây một con đập trên sông."
+            },
+            {
+              "en": "The dam provides electricity for the whole region.",
+              "vi": "Con đập cung cấp điện cho cả vùng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + dam",
+              "w": [
+                "build",
+                "construct",
+                "open"
+              ]
+            },
+            {
+              "t": "Tính từ + dam",
+              "w": [
+                "hydroelectric",
+                "huge"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "dammed, dammed, damming",
+      "senses": [
+        {
+          "gw": "BLOCK RIVER",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to build a dam across a river",
+          "vi": "chặn dòng, đắp đập",
+          "ex": [
+            {
+              "en": "The river was dammed in the 1970s.",
+              "vi": "Con sông bị chặn dòng vào những năm 1970."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "barrier",
+    "embankment"
+  ],
+  "opp": [],
+  "note": "Đừng nhầm dam /dæm/ (con đập) với damn /dæm/ (câu chửi) — đọc giống nhau nhưng viết khác."
+}

@@ -1,0 +1,149 @@
+{
+  "w": "yield",
+  "uk": "/jiːld/",
+  "us": "/jiːld/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "yielded, yielded, yielding",
+      "senses": [
+        {
+          "gw": "PRODUCE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to produce a result, profit or crop",
+          "vi": "mang lại, sinh ra, cho (năng suất)",
+          "ex": [
+            {
+              "en": "The research yielded some surprising results.",
+              "vi": "Nghiên cứu mang lại một số kết quả bất ngờ."
+            },
+            {
+              "en": "These fields yield two rice crops a year.",
+              "vi": "Những cánh đồng này cho hai vụ lúa mỗi năm."
+            }
+          ],
+          "col": [
+            {
+              "t": "yield + danh từ",
+              "w": [
+                "results",
+                "information",
+                "a profit",
+                "a return",
+                "crops"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GIVE UP",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to finally agree to do something you did not want to do",
+          "vi": "nhượng bộ, khuất phục",
+          "ex": [
+            {
+              "en": "The government refused to yield to their demands.",
+              "vi": "Chính phủ từ chối nhượng bộ trước những yêu sách của họ."
+            }
+          ],
+          "pat": [
+            "yield to sth/sb"
+          ],
+          "col": [
+            {
+              "t": "yield to + danh từ",
+              "w": [
+                "pressure",
+                "demands",
+                "temptation"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN TRAFFIC",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(US) to let other vehicles go first",
+          "vi": "nhường đường",
+          "ex": [
+            {
+              "en": "You must yield to cars coming from the right.",
+              "vi": "Bạn phải nhường đường cho xe đến từ bên phải."
+            }
+          ],
+          "pat": [
+            "yield to sb/sth"
+          ]
+        },
+        {
+          "gw": "BEND, BREAK",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to bend or break because of pressure",
+          "vi": "oằn, sụp, gãy",
+          "ex": [
+            {
+              "en": "The door finally yielded and opened.",
+              "vi": "Cánh cửa cuối cùng cũng bật ra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: yields",
+      "senses": [
+        {
+          "gw": "AMOUNT PRODUCED",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the amount of something such as crops or profit that is produced",
+          "vi": "sản lượng, năng suất, lợi suất",
+          "ex": [
+            {
+              "en": "Rice yields have increased this year.",
+              "vi": "Sản lượng lúa năm nay đã tăng."
+            },
+            {
+              "en": "The bond offers a yield of 5%.",
+              "vi": "Trái phiếu có lợi suất 5%."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + yield",
+              "w": [
+                "high",
+                "low",
+                "annual",
+                "average"
+              ]
+            },
+            {
+              "t": "Danh từ + yield",
+              "w": [
+                "crop",
+                "rice"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "produce",
+    "generate",
+    "give in",
+    "surrender"
+  ],
+  "opp": [
+    "resist"
+  ]
+}

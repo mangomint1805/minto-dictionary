@@ -1,0 +1,73 @@
+{
+  "w": "provider",
+  "uk": "/prəˈvaɪ.dər/",
+  "us": "/prəˈvaɪ.dɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: providers",
+      "senses": [
+        {
+          "gw": "COMPANY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a company or organization that supplies a service",
+          "vi": "nhà cung cấp (dịch vụ)",
+          "ex": [
+            {
+              "en": "I'm changing my internet provider.",
+              "vi": "Tôi sắp đổi nhà mạng internet."
+            },
+            {
+              "en": "It is the country's largest healthcare provider.",
+              "vi": "Đây là nhà cung cấp dịch vụ y tế lớn nhất cả nước."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + provider",
+              "w": [
+                "service",
+                "internet",
+                "healthcare",
+                "insurance",
+                "mobile"
+              ]
+            },
+            {
+              "t": "Tính từ + provider",
+              "w": [
+                "leading",
+                "main",
+                "private"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person who earns money to support a family",
+          "vi": "trụ cột (gia đình)",
+          "ex": [
+            {
+              "en": "He was the only provider for a family of six.",
+              "vi": "Ông ấy là trụ cột duy nhất của gia đình sáu người."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "provide (v)",
+    "provision (n)"
+  ],
+  "syn": [
+    "supplier",
+    "breadwinner"
+  ],
+  "opp": []
+}

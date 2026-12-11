@@ -1,0 +1,97 @@
+{
+  "w": "cage",
+  "uk": "/keɪdʒ/",
+  "us": "/keɪdʒ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cages",
+      "senses": [
+        {
+          "gw": "FOR ANIMALS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a structure made of metal bars or wire in which birds or animals are kept",
+          "vi": "cái lồng, chuồng",
+          "ex": [
+            {
+              "en": "The bird escaped from its cage.",
+              "vi": "Con chim sổng khỏi lồng."
+            },
+            {
+              "en": "It's cruel to keep lions in cages.",
+              "vi": "Nhốt sư tử trong lồng là tàn nhẫn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + cage",
+              "w": [
+                "bird",
+                "animal",
+                "metal"
+              ]
+            },
+            {
+              "t": "Động từ + cage",
+              "w": [
+                "keep in",
+                "escape from",
+                "lock in"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BONES",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a structure like a cage, such as the bones around your chest",
+          "vi": "lồng (ngực)",
+          "ex": [
+            {
+              "en": "He broke a rib in his rib cage.",
+              "vi": "Anh ấy gãy một xương sườn ở lồng ngực."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "rattle sb's cage",
+          "def": "to annoy or upset someone (informal)",
+          "vi": "chọc tức ai",
+          "ex": "Who rattled your cage this morning?"
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "caged, caged, caging",
+      "senses": [
+        {
+          "gw": "KEEP IN CAGE",
+          "lv": "C1",
+          "gram": "[T usually passive]",
+          "def": "to put or keep an animal in a cage",
+          "vi": "nhốt vào lồng",
+          "ex": [
+            {
+              "en": "The tigers were caged for the journey.",
+              "vi": "Những con hổ bị nhốt lồng trong suốt chuyến đi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "caged (adj)"
+  ],
+  "syn": [
+    "enclosure",
+    "pen"
+  ],
+  "opp": []
+}

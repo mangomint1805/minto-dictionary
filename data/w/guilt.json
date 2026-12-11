@@ -1,0 +1,117 @@
+{
+  "w": "guilt",
+  "uk": "/ɡɪlt/",
+  "us": "/ɡɪlt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "FEELING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a feeling of worry or unhappiness because you have done something wrong",
+          "vi": "cảm giác tội lỗi",
+          "ex": [
+            {
+              "en": "She felt a lot of guilt about leaving her children.",
+              "vi": "Cô ấy cảm thấy rất có lỗi khi để con lại."
+            },
+            {
+              "en": "He was full of guilt after the argument.",
+              "vi": "Anh ấy đầy mặc cảm tội lỗi sau cuộc cãi vã."
+            }
+          ],
+          "pat": [
+            "guilt about/over sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + guilt",
+              "w": [
+                "feel",
+                "suffer from",
+                "be overcome with"
+              ]
+            },
+            {
+              "t": "Tính từ + guilt",
+              "w": [
+                "deep",
+                "terrible"
+              ]
+            },
+            {
+              "t": "guilt + danh từ",
+              "w": [
+                "trip",
+                "complex",
+                "feelings"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CRIME",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the fact of having done something wrong or illegal",
+          "vi": "sự có tội",
+          "ex": [
+            {
+              "en": "The police have no proof of his guilt.",
+              "vi": "Cảnh sát không có bằng chứng anh ta có tội."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + guilt",
+              "w": [
+                "prove",
+                "admit",
+                "deny",
+                "establish"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BLAME",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "responsibility for doing something bad",
+          "vi": "trách nhiệm (về điều sai)",
+          "ex": [
+            {
+              "en": "The guilt for the accident lies with the driver.",
+              "vi": "Trách nhiệm cho vụ tai nạn thuộc về tài xế."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a guilt trip",
+          "def": "an attempt to make someone feel guilty (informal)",
+          "vi": "sự bắt ai cảm thấy có lỗi",
+          "ex": "Stop trying to put a guilt trip on me!"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "guilty (adj)",
+    "guiltily (adv)",
+    "guiltless (adj)"
+  ],
+  "syn": [
+    "shame",
+    "remorse",
+    "blame"
+  ],
+  "opp": [
+    "innocence"
+  ]
+}

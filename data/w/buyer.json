@@ -1,0 +1,83 @@
+{
+  "w": "buyer",
+  "uk": "/ˈbaɪ.ər/",
+  "us": "/ˈbaɪ.ɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: buyers",
+      "senses": [
+        {
+          "gw": "PERSON WHO BUYS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person who buys something, especially something expensive like a house",
+          "vi": "người mua",
+          "ex": [
+            {
+              "en": "We have found a buyer for our house.",
+              "vi": "Chúng tôi đã tìm được người mua nhà."
+            },
+            {
+              "en": "First-time buyers often find it hard to get a loan.",
+              "vi": "Người mua nhà lần đầu thường khó vay vốn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + buyer",
+              "w": [
+                "potential",
+                "first-time",
+                "foreign",
+                "serious"
+              ]
+            },
+            {
+              "t": "Động từ + buyer",
+              "w": [
+                "find",
+                "attract",
+                "look for"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "JOB",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person whose job is to choose and buy goods for a shop or company",
+          "vi": "nhân viên thu mua",
+          "ex": [
+            {
+              "en": "She works as a fashion buyer for a big store.",
+              "vi": "Cô ấy làm nhân viên thu mua thời trang cho một cửa hàng lớn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "buyer's market",
+          "def": "a situation where there are more things for sale than people who want to buy, so prices are low",
+          "vi": "thị trường có lợi cho người mua",
+          "ex": "It's a buyer's market for houses right now."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "buy (v, n)"
+  ],
+  "syn": [
+    "purchaser",
+    "customer",
+    "consumer"
+  ],
+  "opp": [
+    "seller",
+    "vendor"
+  ]
+}

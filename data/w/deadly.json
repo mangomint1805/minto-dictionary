@@ -1,0 +1,118 @@
+{
+  "w": "deadly",
+  "uk": "/ˈded.li/",
+  "us": "/ˈded.li/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "deadlier, deadliest",
+      "senses": [
+        {
+          "gw": "CAUSING DEATH",
+          "lv": "B2",
+          "def": "able or likely to kill people",
+          "vi": "chết người, gây chết người",
+          "ex": [
+            {
+              "en": "Some snakes have a deadly bite.",
+              "vi": "Một số loài rắn có vết cắn chết người."
+            },
+            {
+              "en": "The deadly virus spread quickly.",
+              "vi": "Loại virus chết người lây lan nhanh chóng."
+            }
+          ],
+          "col": [
+            {
+              "t": "deadly + danh từ",
+              "w": [
+                "disease",
+                "virus",
+                "weapon",
+                "poison",
+                "attack"
+              ]
+            },
+            {
+              "t": "trạng từ + deadly",
+              "w": [
+                "potentially",
+                "extremely"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPLETE",
+          "lv": "C1",
+          "def": "complete or extreme",
+          "vi": "hoàn toàn, cực kỳ (nghiêm túc…)",
+          "ex": [
+            {
+              "en": "I'm in deadly earnest.",
+              "vi": "Tôi hoàn toàn nghiêm túc đấy."
+            },
+            {
+              "en": "There was a deadly silence in the room.",
+              "vi": "Căn phòng im lặng như tờ."
+            }
+          ]
+        },
+        {
+          "gw": "BORING",
+          "lv": "C1",
+          "def": "(informal) very boring",
+          "vi": "chán ngắt",
+          "ex": [
+            {
+              "en": "The lecture was absolutely deadly.",
+              "vi": "Bài giảng chán kinh khủng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "EXTREMELY",
+          "lv": "C1",
+          "def": "extremely",
+          "vi": "cực kỳ, vô cùng",
+          "ex": [
+            {
+              "en": "She was deadly serious about leaving.",
+              "vi": "Cô ấy cực kỳ nghiêm túc về chuyện ra đi."
+            }
+          ],
+          "col": [
+            {
+              "t": "deadly + tính từ",
+              "w": [
+                "serious",
+                "dull",
+                "boring"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dead (adj)",
+    "death (n)",
+    "deadline (n)"
+  ],
+  "syn": [
+    "fatal",
+    "lethal",
+    "dangerous"
+  ],
+  "opp": [
+    "harmless"
+  ],
+  "note": "Deadly có đuôi -ly nhưng chủ yếu là TÍNH TỪ (a deadly disease). Đừng nhầm với deadline (hạn chót)."
+}

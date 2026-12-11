@@ -1,0 +1,100 @@
+{
+  "w": "precise",
+  "uk": "/prɪˈsaɪs/",
+  "us": "/prɪˈsaɪs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "EXACT",
+          "lv": "B2",
+          "gram": "",
+          "def": "exact and accurate",
+          "vi": "chính xác",
+          "ex": [
+            {
+              "en": "Can you give me the precise time of the meeting?",
+              "vi": "Bạn có thể cho tôi biết chính xác giờ họp không?"
+            },
+            {
+              "en": "The instructions were clear and precise.",
+              "vi": "Hướng dẫn rõ ràng và chính xác."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ đi kèm",
+              "w": [
+                "details",
+                "location",
+                "time",
+                "nature",
+                "measurement"
+              ]
+            },
+            {
+              "t": "trạng từ + precise",
+              "w": [
+                "very",
+                "more",
+                "extremely"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CAREFUL",
+          "lv": "C1",
+          "gram": "",
+          "def": "careful about small details and accuracy",
+          "vi": "tỉ mỉ, cẩn thận",
+          "ex": [
+            {
+              "en": "He is very precise in his work.",
+              "vi": "Anh ấy rất tỉ mỉ trong công việc."
+            }
+          ]
+        },
+        {
+          "gw": "EMPHASIS",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "used to emphasize that you are talking about one particular thing",
+          "vi": "đúng (lúc, chỗ…)",
+          "ex": [
+            {
+              "en": "At that precise moment, the phone rang.",
+              "vi": "Đúng lúc đó, điện thoại reo."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "to be precise",
+          "def": "used when giving more exact information",
+          "vi": "nói cho chính xác thì",
+          "ex": "I've lived here for years – twelve, to be precise."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "precisely (adv)",
+    "precision (n)",
+    "imprecise (adj)"
+  ],
+  "syn": [
+    "exact",
+    "accurate",
+    "specific"
+  ],
+  "opp": [
+    "imprecise",
+    "vague",
+    "rough"
+  ]
+}

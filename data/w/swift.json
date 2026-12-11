@@ -1,0 +1,86 @@
+{
+  "w": "swift",
+  "uk": "/swɪft/",
+  "us": "/swɪft/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "swifter, swiftest",
+      "senses": [
+        {
+          "gw": "QUICK",
+          "lv": "C1",
+          "def": "happening or done quickly and immediately",
+          "vi": "nhanh chóng, mau lẹ",
+          "ex": [
+            {
+              "en": "Thank you for your swift reply.",
+              "vi": "Cảm ơn bạn đã phản hồi nhanh chóng."
+            },
+            {
+              "en": "The government promised swift action.",
+              "vi": "Chính phủ hứa sẽ hành động nhanh chóng."
+            }
+          ],
+          "col": [
+            {
+              "t": "swift + danh từ",
+              "w": [
+                "action",
+                "response",
+                "reply",
+                "recovery",
+                "decision"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FAST MOVING",
+          "lv": "C1",
+          "def": "moving very fast",
+          "vi": "nhanh nhẹn, lướt nhanh",
+          "ex": [
+            {
+              "en": "He's a swift runner.",
+              "vi": "Anh ấy chạy rất nhanh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: swifts",
+      "senses": [
+        {
+          "gw": "BIRD",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a small bird with long pointed wings that flies very fast",
+          "vi": "chim yến, chim én",
+          "ex": [
+            {
+              "en": "Swifts spend most of their lives in the air.",
+              "vi": "Chim yến dành gần như cả đời trên không trung."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "swiftly (adv)",
+    "swiftness (n)"
+  ],
+  "syn": [
+    "quick",
+    "fast",
+    "rapid",
+    "prompt"
+  ],
+  "opp": [
+    "slow"
+  ]
+}
