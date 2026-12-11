@@ -2,8 +2,8 @@
 window.MD_NEWS = [
   { id: '2026-12-11-luuy', date: '11/12/2026', title: 'Khung Lưu ý dễ đọc hơn', items: [
     'Khung 💡 Lưu ý tách thành từng ý có chấm đầu dòng, không còn một đoạn dài.',
-    'Ví dụ tiếng Anh nằm trong ô trắng in nghiêng, phiên âm màu xanh, chữ nhấn mạnh như KHÔNG màu đỏ, câu sai có ✗ đỏ và câu đúng có ✓ xanh.',
-    'Các nhãn như "Phân biệt", "Lỗi hay gặp" hiện thành thẻ màu ở đầu dòng để nhìn là biết.'
+    'Ví dụ tiếng Anh in nghiêng, chữ nhấn mạnh như KHÔNG in đậm, câu sai có ✗ đỏ và câu đúng có ✓ xanh.',
+    'Các nhãn như "Phân biệt", "Lỗi hay gặp" in đậm ở đầu dòng để nhìn là biết.'
   ] },
   { id: '2026-12-11-giaodien', date: '11/12/2026', title: 'Giao diện giống Cambridge', items: [
     'Trang từ trình bày giống từ điển Cambridge cho quen mắt: từ to, loại từ in nghiêng ngay dưới, phiên âm UK / US kèm nút loa nhỏ.',
