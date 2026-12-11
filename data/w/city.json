@@ -1,0 +1,111 @@
+{
+  "w": "city",
+  "uk": "/ˈsɪt.i/",
+  "us": "/ˈsɪt̬.i/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cities",
+      "senses": [
+        {
+          "gw": "LARGE TOWN",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a large and important town",
+          "vi": "thành phố",
+          "ex": [
+            {
+              "en": "Hanoi is the capital city of Vietnam.",
+              "vi": "Hà Nội là thủ đô của Việt Nam."
+            },
+            {
+              "en": "I prefer living in the city to the countryside.",
+              "vi": "Tôi thích sống ở thành phố hơn nông thôn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + city",
+              "w": [
+                "big",
+                "capital",
+                "busy",
+                "modern",
+                "historic",
+                "major"
+              ]
+            },
+            {
+              "t": "city + danh từ",
+              "w": [
+                "centre",
+                "life",
+                "council",
+                "hall",
+                "break"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PEOPLE",
+          "lv": "B2",
+          "gram": "[C, + sing/pl verb]",
+          "def": "all the people who live in a city",
+          "vi": "người dân thành phố",
+          "ex": [
+            {
+              "en": "The whole city celebrated the victory.",
+              "vi": "Cả thành phố ăn mừng chiến thắng."
+            },
+            {
+              "en": "The city went quiet during Tet.",
+              "vi": "Thành phố trở nên yên ắng dịp Tết."
+            }
+          ]
+        },
+        {
+          "gw": "FINANCE",
+          "lv": "C1",
+          "gram": "the City [S]",
+          "def": "the part of London where many big banks and financial companies are",
+          "vi": "khu tài chính London",
+          "ex": [
+            {
+              "en": "He works in the City.",
+              "vi": "Anh ấy làm ở khu tài chính London."
+            },
+            {
+              "en": "The City reacted badly to the news.",
+              "vi": "Giới tài chính London phản ứng tiêu cực với tin này."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "inner city",
+          "def": "the central part of a city, often with poor housing",
+          "vi": "nội đô (khu nghèo)",
+          "ex": "Inner-city schools need more money."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "citizen (n)",
+    "civic (adj)",
+    "urban (adj)"
+  ],
+  "syn": [
+    "town",
+    "metropolis",
+    "urban area"
+  ],
+  "opp": [
+    "countryside",
+    "village"
+  ],
+  "note": "city lớn hơn town. Tên thành phố viết hoa và thường không có “city”: in Hanoi (KHÔNG “in Hanoi city”), trừ tên chính thức như Ho Chi Minh City."
+}

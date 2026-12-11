@@ -26,7 +26,7 @@
       document.head.appendChild(s);
     }));
   }
-  function lemma(q) { q = norm(q); if (HAS[q] || !BASIC) return q; var f = BASIC.f[q]; if (f && HAS[f]) return f; if (BASIC.e[q]) return q; return f || q; }
+  function lemma(q) { q = norm(q); if (HAS[q]) return q; var mf = (window.MD_FORMS || {})[q]; if (mf && HAS[mf]) return mf; if (!BASIC) return q; var f = BASIC.f[q]; if (f && HAS[f]) return f; if (BASIC.e[q]) return q; return f || q; }
 
   /* ---------- phát âm ---------- */
   function say(w, rg) {
@@ -48,7 +48,7 @@
     if (BASIC) { var L = lemma(q); if (L !== q && (HAS[L] || BASIC.e[L])) add(L, '← ' + q, !!HAS[L]); BASIC.keys.forEach(function (k) { if (out.length < 10 && k.indexOf(q) === 0) add(k, (BASIC.e[k][1][0] || ['', []])[1].slice(0, 2).join(', '), !!HAS[k]); }); }
     if (out.length < 10 && (vn || out.length < 3)) { var dq = deaccent(q); RICH.forEach(function (r) { if (deaccent(r[3].toLowerCase()).indexOf(dq) >= 0) add(r[0], r[3], 1); }); }
     LIST = out;
-    sug.innerHTML = out.map(function (o, i) { return '<li role="option" id="sg' + i + '" data-w="' + esc(o[0]) + '"><b>' + esc(o[0]) + '</b>' + (o[2] ? '<span class="full">đầy đủ</span>' : '') + '<small>' + esc(o[1]) + '</small></li>'; }).join('');
+    sug.innerHTML = out.map(function (o, i) { return '<li role="option" id="sg' + i + '" data-w="' + esc(o[0]) + '"><b>' + esc(disp(o[0])) + '</b>' + (o[2] ? '<span class="full">đầy đủ</span>' : '') + '<small>' + esc(o[1]) + '</small></li>'; }).join('');
     sug.hidden = !out.length;
   }
   if (inp) {
@@ -129,7 +129,7 @@
     w = norm(w); document.title = w + ' · Minto Dictionary'; if (inp) inp.value = w;
     main.innerHTML = '<p class="muted" style="margin-top:24px">Đang tải…</p>';
     var tryRich = function (x) { return fetch('data/w/' + encodeURIComponent(x) + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }); };
-    (HAS[w] ? tryRich(w) : Promise.reject()).then(function (d) { renderRich(d); remember(w); }, function () {
+    ((window.MD_FORMS || {})[w] && !HAS[w] ? (history.replaceState(null, '', link(MD_FORMS[w])), w = MD_FORMS[w], tryRich(w)) : HAS[w] ? tryRich(w) : Promise.reject()).then(function (d) { renderRich(d); remember(w); }, function () {
       return loadBasic().then(function () {
         var L = lemma(w);
         if (L !== w && HAS[L]) { history.replaceState(null, '', link(L)); return showWord(L); }
@@ -153,7 +153,7 @@
     h += '<p style="margin:28px 0 0"><a class="btn" href="cap-nhat.html">✨ Có gì mới</a></p>';
     h += '<footer>Nội dung mục từ do Minto English biên soạn. Nghĩa ngắn gọn cho các từ còn lại: en_vn_dic (MIT). Phiên âm bổ sung: CMU Pronouncing Dictionary.</footer>';
     main.innerHTML = h;
-    function lv(l) { [].forEach.call(document.querySelectorAll('#lvs button'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-l') === l)); }); document.getElementById('lvw').innerHTML = RICH.filter(function (r) { return r[1] === l || (l === 'C1' && r[1] === 'C2'); }).map(function (r) { return '<a href="' + link(r[0]) + '">' + esc(r[0]) + '</a>'; }).join('') || '<span class="muted">Chưa có từ.</span>'; }
+    function lv(l) { [].forEach.call(document.querySelectorAll('#lvs button'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-l') === l)); }); document.getElementById('lvw').innerHTML = RICH.filter(function (r) { return r[1] === l || (l === 'C1' && r[1] === 'C2'); }).map(function (r) { return '<a href="' + link(r[0]) + '">' + esc(disp(r[0])) + '</a>'; }).join('') || '<span class="muted">Chưa có từ.</span>'; }
     document.getElementById('lvs').onclick = function (e) { var b = e.target.closest('button'); if (b) lv(b.getAttribute('data-l')); };
     lv('A1');
   }

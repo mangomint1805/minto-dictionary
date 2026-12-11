@@ -1,0 +1,216 @@
+{
+  "w": "number",
+  "uk": "/ˈnʌm.bər/",
+  "us": "/ˈnʌm.bɚ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SYMBOL",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a word or symbol that shows an amount, such as 1, 2 or 3",
+          "vi": "số, con số",
+          "ex": [
+            {
+              "en": "Choose a number between one and ten.",
+              "vi": "Chọn một số từ một đến mười."
+            },
+            {
+              "en": "Seven is my lucky number.",
+              "vi": "Bảy là con số may mắn của tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + number",
+              "w": [
+                "even",
+                "odd",
+                "lucky",
+                "whole",
+                "large",
+                "small"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PHONE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a series of numbers you use to phone someone",
+          "vi": "số điện thoại",
+          "ex": [
+            {
+              "en": "Can I have your number?",
+              "vi": "Cho mình xin số điện thoại nhé?"
+            },
+            {
+              "en": "Sorry, wrong number.",
+              "vi": "Xin lỗi, nhầm số rồi."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + number",
+              "w": [
+                "phone",
+                "mobile",
+                "home",
+                "work",
+                "wrong"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN A SERIES",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a number used to show the position of something in a series",
+          "vi": "số (nhà, phòng, thứ tự)",
+          "ex": [
+            {
+              "en": "I live at number 25.",
+              "vi": "Tôi sống ở số nhà 25."
+            },
+            {
+              "en": "Look at question number 4.",
+              "vi": "Xem câu số 4."
+            }
+          ]
+        },
+        {
+          "gw": "AMOUNT",
+          "lv": "A2",
+          "gram": "[C or U]",
+          "def": "an amount or total",
+          "vi": "số lượng",
+          "ex": [
+            {
+              "en": "The number of students has increased.",
+              "vi": "Số lượng học sinh đã tăng."
+            },
+            {
+              "en": "A number of people complained.",
+              "vi": "Một số người đã phàn nàn."
+            }
+          ],
+          "pat": [
+            "the number of + plural noun + SINGULAR verb",
+            "a number of + plural noun + PLURAL verb"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + number",
+              "w": [
+                "large",
+                "small",
+                "growing",
+                "increasing",
+                "total",
+                "huge"
+              ]
+            },
+            {
+              "t": "Động từ + number",
+              "w": [
+                "increase",
+                "reduce",
+                "limit",
+                "count"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SONG",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a song or piece of music in a show",
+          "vi": "tiết mục, bài hát",
+          "ex": [
+            {
+              "en": "The band played some old numbers.",
+              "vi": "Ban nhạc chơi vài bài hát cũ."
+            },
+            {
+              "en": "Her last number was beautiful.",
+              "vi": "Tiết mục cuối của cô ấy rất hay."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "any number of",
+          "def": "a lot of",
+          "vi": "rất nhiều",
+          "ex": "There are any number of ways to do it."
+        },
+        {
+          "p": "number one",
+          "def": "the best or most important",
+          "vi": "số một",
+          "ex": "Safety is our number one priority."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "numbered, numbered, numbering",
+      "senses": [
+        {
+          "gw": "GIVE NUMBER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to give a number to each thing in a series",
+          "vi": "đánh số",
+          "ex": [
+            {
+              "en": "Please number the pages.",
+              "vi": "Vui lòng đánh số trang."
+            },
+            {
+              "en": "The seats are numbered 1 to 50.",
+              "vi": "Ghế được đánh số từ 1 đến 50."
+            }
+          ]
+        },
+        {
+          "gw": "TOTAL",
+          "lv": "C1",
+          "gram": "[L]",
+          "def": "to be a particular total",
+          "vi": "lên tới, tổng cộng",
+          "ex": [
+            {
+              "en": "The crowd numbered over 10,000.",
+              "vi": "Đám đông lên tới hơn 10.000 người."
+            },
+            {
+              "en": "Her fans number in the millions.",
+              "vi": "Người hâm mộ của cô ấy lên tới hàng triệu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "numeral (n)",
+    "numerous (adj)",
+    "numerical (adj)"
+  ],
+  "syn": [
+    "figure",
+    "digit",
+    "amount",
+    "quantity"
+  ],
+  "opp": [],
+  "note": "the number of + danh từ số nhiều + động từ SỐ ÍT: The number of cars IS rising. a number of (= một số) + động từ SỐ NHIỀU: A number of cars ARE… Với danh từ không đếm được dùng amount: the amount of money (KHÔNG “the number of money”)."
+}

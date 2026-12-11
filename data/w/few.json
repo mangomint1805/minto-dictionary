@@ -1,0 +1,109 @@
+{
+  "w": "few",
+  "uk": "/fjuː/",
+  "us": "/fjuː/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "determiner",
+      "forms": "fewer, fewest",
+      "senses": [
+        {
+          "gw": "SOME",
+          "lv": "A1",
+          "def": "a few = a small number of; some",
+          "vi": "một vài, một ít",
+          "ex": [
+            {
+              "en": "I'll be back in a few minutes.",
+              "vi": "Vài phút nữa tôi quay lại."
+            },
+            {
+              "en": "A few friends came to visit.",
+              "vi": "Vài người bạn đến thăm."
+            }
+          ],
+          "pat": [
+            "a few + plural noun",
+            "quite a few (= khá nhiều)"
+          ]
+        },
+        {
+          "gw": "NOT MANY",
+          "lv": "A2",
+          "def": "not many; a very small number of",
+          "vi": "ít, rất ít (gần như không)",
+          "ex": [
+            {
+              "en": "Few people know the answer.",
+              "vi": "Rất ít người biết câu trả lời."
+            },
+            {
+              "en": "There are very few shops in the village.",
+              "vi": "Làng có rất ít cửa hàng."
+            }
+          ],
+          "pat": [
+            "(very) few + plural noun"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "SMALL NUMBER",
+          "lv": "A2",
+          "def": "a small number of people or things",
+          "vi": "một vài người/cái; ít người/cái",
+          "ex": [
+            {
+              "en": "“Do you have any stamps?” “Yes, a few.”",
+              "vi": "“Bạn có tem không?” “Có, vài cái.”"
+            },
+            {
+              "en": "Many were invited, but few came.",
+              "vi": "Mời nhiều nhưng ít người đến."
+            }
+          ],
+          "pat": [
+            "a few of + the/my … + plural noun"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "quite a few",
+          "def": "a fairly large number",
+          "vi": "khá nhiều",
+          "ex": "Quite a few students failed the test."
+        },
+        {
+          "p": "few and far between",
+          "def": "not happening or found often",
+          "vi": "hiếm hoi",
+          "ex": "Good jobs are few and far between."
+        },
+        {
+          "p": "every few days/weeks",
+          "def": "regularly, with a short time between",
+          "vi": "cứ vài ngày/tuần một lần",
+          "ex": "I call my parents every few days."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fewer (determiner)"
+  ],
+  "syn": [
+    "a couple of",
+    "several"
+  ],
+  "opp": [
+    "many",
+    "a lot of"
+  ],
+  "note": "few (ít, gần như không — nghĩa tiêu cực) khác a few (một vài — nghĩa tích cực): I have few friends (gần như không có bạn) / I have a few friends (có vài người bạn). few dùng với danh từ đếm được; danh từ không đếm được dùng little / a little."
+}

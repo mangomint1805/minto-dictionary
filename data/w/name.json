@@ -1,0 +1,197 @@
+{
+  "w": "name",
+  "uk": "/neɪm/",
+  "us": "/neɪm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WHAT YOU ARE CALLED",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "the word or words that a person, place or thing is called",
+          "vi": "tên",
+          "ex": [
+            {
+              "en": "What's your name?",
+              "vi": "Bạn tên là gì?"
+            },
+            {
+              "en": "I can't remember the name of the restaurant.",
+              "vi": "Tôi không nhớ tên nhà hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + name",
+              "w": [
+                "first",
+                "last",
+                "family",
+                "full",
+                "middle",
+                "real"
+              ]
+            },
+            {
+              "t": "Động từ + name",
+              "w": [
+                "give",
+                "change",
+                "remember",
+                "forget",
+                "spell"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REPUTATION",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "the opinion that people have about someone or something",
+          "vi": "danh tiếng, tiếng tăm",
+          "ex": [
+            {
+              "en": "The hotel has a good name.",
+              "vi": "Khách sạn có tiếng tốt."
+            },
+            {
+              "en": "She made a name for herself as a singer.",
+              "vi": "Cô ấy đã gây dựng được tên tuổi với tư cách ca sĩ."
+            }
+          ],
+          "pat": [
+            "make a name for yourself",
+            "give sb/sth a bad name"
+          ]
+        },
+        {
+          "gw": "FAMOUS PERSON",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a famous person or company",
+          "vi": "người/hãng nổi tiếng",
+          "ex": [
+            {
+              "en": "Many big names came to the film festival.",
+              "vi": "Nhiều ngôi sao lớn đến dự liên hoan phim."
+            },
+            {
+              "en": "It's a well-known name in fashion.",
+              "vi": "Đó là một thương hiệu nổi tiếng trong ngành thời trang."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "by name",
+          "def": "using the name of someone",
+          "vi": "bằng tên",
+          "ex": "The teacher knows every student by name."
+        },
+        {
+          "p": "in the name of sth",
+          "def": "for the benefit of or in support of something",
+          "vi": "nhân danh",
+          "ex": "They did it in the name of science."
+        },
+        {
+          "p": "call sb names",
+          "def": "to say rude things to someone",
+          "vi": "chửi, gọi bằng tên xấu",
+          "ex": "The other kids called him names."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "named, named, naming",
+      "senses": [
+        {
+          "gw": "GIVE A NAME",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to give someone or something a name",
+          "vi": "đặt tên",
+          "ex": [
+            {
+              "en": "They named their son Minh.",
+              "vi": "Họ đặt tên con trai là Minh."
+            },
+            {
+              "en": "The bridge was named after a hero.",
+              "vi": "Cây cầu được đặt theo tên một anh hùng."
+            }
+          ],
+          "pat": [
+            "name sb/sth + name",
+            "name sb/sth after sb (Anh-Anh) / for sb (Anh-Mỹ)"
+          ]
+        },
+        {
+          "gw": "SAY NAME",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to say what the name of someone or something is",
+          "vi": "kể tên, nêu tên",
+          "ex": [
+            {
+              "en": "Can you name three Asian capitals?",
+              "vi": "Bạn kể tên được ba thủ đô châu Á không?"
+            },
+            {
+              "en": "The victim has not been named.",
+              "vi": "Danh tính nạn nhân chưa được công bố."
+            }
+          ]
+        },
+        {
+          "gw": "CHOOSE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to choose someone for a job or prize, or decide on something",
+          "vi": "bổ nhiệm, chọn; định (ngày, giá)",
+          "ex": [
+            {
+              "en": "She was named best actress.",
+              "vi": "Cô ấy được chọn là nữ diễn viên xuất sắc nhất."
+            },
+            {
+              "en": "Name your price.",
+              "vi": "Anh cứ ra giá đi."
+            }
+          ],
+          "pat": [
+            "name sb (as) sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "you name it",
+          "def": "used to say there are many things of a type",
+          "vi": "kể gì có nấy",
+          "ex": "Pizza, sushi, pho — you name it, they sell it."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "namely (adv)",
+    "nameless (adj)",
+    "nickname (n)",
+    "surname (n)"
+  ],
+  "syn": [
+    "title",
+    "label",
+    "reputation",
+    "call"
+  ],
+  "opp": [],
+  "note": "Họ trong tiếng Anh là last name / family name / surname; tên là first name. Người Việt hay nhầm vì thứ tự ngược: Nguyễn Văn An → first name: An, last name: Nguyễn. Hỏi tên: What's your name? (KHÔNG “What's your name is?”)."
+}

@@ -1,0 +1,134 @@
+{
+  "w": "let",
+  "uk": "/let/",
+  "us": "/let/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "let, let, letting",
+      "senses": [
+        {
+          "gw": "SUGGEST",
+          "lv": "A1",
+          "gram": "[T]",
+          "def": "let's (= let us) is used to make a suggestion",
+          "vi": "chúng ta hãy…, mình… đi",
+          "ex": [
+            {
+              "en": "Let's go to the beach!",
+              "vi": "Mình đi biển đi!"
+            },
+            {
+              "en": "Let's not argue about it.",
+              "vi": "Chúng ta đừng cãi nhau chuyện này nữa."
+            }
+          ],
+          "pat": [
+            "let's + verb",
+            "let's not + verb"
+          ]
+        },
+        {
+          "gw": "ALLOW",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to allow someone to do something, or allow something to happen",
+          "vi": "để, cho phép",
+          "ex": [
+            {
+              "en": "My parents let me stay up late on Saturdays.",
+              "vi": "Bố mẹ cho tôi thức khuya vào thứ Bảy."
+            },
+            {
+              "en": "Don't let the dog sleep on the bed.",
+              "vi": "Đừng để con chó ngủ trên giường."
+            }
+          ],
+          "pat": [
+            "let sb/sth do sth (KHÔNG có “to”)",
+            "let sb in/out/through"
+          ]
+        },
+        {
+          "gw": "OFFER",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "let me / let us is used to offer help",
+          "vi": "để tôi…",
+          "ex": [
+            {
+              "en": "Let me help you with your bags.",
+              "vi": "Để tôi xách túi giúp bạn."
+            },
+            {
+              "en": "Let me know if you need anything.",
+              "vi": "Cần gì thì báo tôi nhé."
+            }
+          ],
+          "pat": [
+            "let me + verb",
+            "let sb know"
+          ]
+        },
+        {
+          "gw": "RENT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to allow someone to use a room or building in return for money (mainly UK)",
+          "vi": "cho thuê (nhà, phòng)",
+          "ex": [
+            {
+              "en": "They let their flat to students.",
+              "vi": "Họ cho sinh viên thuê căn hộ."
+            },
+            {
+              "en": "Room to let.",
+              "vi": "Có phòng cho thuê."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "let sb down",
+          "def": "to disappoint someone by not doing what they expected",
+          "vi": "làm ai thất vọng",
+          "ex": "I promise I won't let you down."
+        },
+        {
+          "p": "let go (of sth)",
+          "def": "to stop holding something",
+          "vi": "buông ra",
+          "ex": "Don't let go of my hand."
+        },
+        {
+          "p": "let alone",
+          "def": "used to say something is even less likely than the thing before",
+          "vi": "huống chi, nói gì đến",
+          "ex": "I can't walk, let alone run."
+        },
+        {
+          "p": "let off",
+          "def": "to not punish someone",
+          "vi": "tha cho",
+          "ex": "The police let him off with a warning."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "outlet (n)",
+    "letting (n)"
+  ],
+  "syn": [
+    "allow",
+    "permit",
+    "rent"
+  ],
+  "opp": [
+    "forbid",
+    "prevent"
+  ],
+  "note": "let sb do sth KHÔNG có “to”: Let me go (KHÔNG “let me to go”). let không dùng ở bị động; muốn bị động dùng be allowed to: I was allowed to go (KHÔNG “I was let to go”). Dạng quá khứ vẫn là let."
+}
