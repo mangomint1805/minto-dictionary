@@ -1,0 +1,81 @@
+{
+  "w": "compensate",
+  "uk": "/ˈkɒm.pən.seɪt/",
+  "us": "/ˈkɑːm.pən.seɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "compensated, compensated, compensating",
+      "senses": [
+        {
+          "gw": "MAKE UP FOR",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to reduce the bad effect of something by doing or having something good",
+          "vi": "bù đắp, bù lại",
+          "ex": [
+            {
+              "en": "He works late to compensate for starting late in the morning.",
+              "vi": "Anh ấy làm muộn để bù cho việc đi làm trễ buổi sáng."
+            },
+            {
+              "en": "The good food compensated for the small, noisy room.",
+              "vi": "Đồ ăn ngon đã bù lại cho căn phòng nhỏ và ồn ào."
+            },
+            {
+              "en": "Nothing can compensate for losing a family member.",
+              "vi": "Không gì có thể bù đắp được sự mất mát người thân."
+            }
+          ],
+          "pat": [
+            "compensate for sth"
+          ]
+        },
+        {
+          "gw": "PAY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to pay someone money because they have lost something, been hurt, or done work",
+          "vi": "bồi thường, đền bù",
+          "ex": [
+            {
+              "en": "The airline compensated passengers for the long delay.",
+              "vi": "Hãng hàng không đã bồi thường cho hành khách vì chuyến bay trễ lâu."
+            },
+            {
+              "en": "Workers will be compensated for any overtime.",
+              "vi": "Công nhân sẽ được trả tiền cho mọi giờ làm thêm."
+            }
+          ],
+          "pat": [
+            "compensate sb for sth"
+          ],
+          "col": [
+            {
+              "t": "compensate + trạng từ",
+              "w": [
+                "fully",
+                "fairly",
+                "financially",
+                "adequately"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "compensation (n)",
+    "compensatory (adj)"
+  ],
+  "syn": [
+    "make up for",
+    "offset",
+    "reimburse",
+    "pay back"
+  ],
+  "opp": [],
+  "note": "Phải có for trước điều bị mất/thiệt: compensate sb FOR the damage (không nói \"compensate the damage\")."
+}

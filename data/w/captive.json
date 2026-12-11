@@ -1,0 +1,102 @@
+{
+  "w": "captive",
+  "uk": "/ˈkæp.tɪv/",
+  "us": "/ˈkæp.tɪv/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT FREE",
+          "lv": "C1",
+          "def": "(of a person or animal) kept as a prisoner or in a place they cannot leave",
+          "vi": "bị bắt giữ, bị giam cầm, bị nuôi nhốt",
+          "ex": [
+            {
+              "en": "The soldiers were held captive for two years.",
+              "vi": "Những người lính bị giam giữ suốt hai năm."
+            },
+            {
+              "en": "The zoo has a captive breeding programme for rare tigers.",
+              "vi": "Sở thú có chương trình nhân giống nuôi nhốt cho loài hổ quý hiếm."
+            },
+            {
+              "en": "Captive animals often behave differently from wild ones.",
+              "vi": "Động vật bị nuôi nhốt thường cư xử khác với động vật hoang dã."
+            }
+          ],
+          "pat": [
+            "hold/keep sb captive",
+            "take sb captive"
+          ]
+        },
+        {
+          "gw": "NO CHOICE",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "(of people) having no choice about staying somewhere, buying something or listening to something",
+          "vi": "(khách, khán giả…) không có lựa chọn khác, buộc phải ở lại",
+          "ex": [
+            {
+              "en": "Airport shops can charge high prices because travellers are a captive market.",
+              "vi": "Cửa hàng ở sân bay có thể bán giá cao vì hành khách là thị trường không có lựa chọn khác."
+            },
+            {
+              "en": "The speaker had a captive audience on the long train journey.",
+              "vi": "Diễn giả có một nhóm người nghe \"bất đắc dĩ\" trên chuyến tàu dài."
+            }
+          ],
+          "col": [
+            {
+              "t": "captive + danh từ",
+              "w": [
+                "audience",
+                "market"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: captives",
+      "senses": [
+        {
+          "gw": "PRISONER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who is kept as a prisoner, especially during a war",
+          "vi": "tù binh, người bị bắt giữ",
+          "ex": [
+            {
+              "en": "The captives were released after the peace talks.",
+              "vi": "Các tù binh được thả sau cuộc đàm phán hòa bình."
+            },
+            {
+              "en": "The pirates took ten captives from the ship.",
+              "vi": "Bọn cướp biển bắt mười người trên tàu làm con tin."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "captivity (n)",
+    "captor (n)",
+    "capture (v, n)",
+    "captivate (v)"
+  ],
+  "syn": [
+    "imprisoned",
+    "confined",
+    "prisoner",
+    "hostage"
+  ],
+  "opp": [
+    "free",
+    "wild"
+  ]
+}

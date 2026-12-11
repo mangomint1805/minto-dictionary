@@ -1,0 +1,90 @@
+{
+  "w": "vent",
+  "uk": "/vent/",
+  "us": "/vent/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: vents",
+      "senses": [
+        {
+          "gw": "OPENING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a small opening that lets air, smoke or gas go in or out",
+          "vi": "lỗ thông hơi, khe thông gió",
+          "ex": [
+            {
+              "en": "Don't block the air vents on the back of the laptop.",
+              "vi": "Đừng che lỗ thông hơi phía sau máy tính xách tay."
+            },
+            {
+              "en": "Warm air comes out of a vent in the floor.",
+              "vi": "Không khí ấm thổi ra từ một khe thông gió dưới sàn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + vent",
+              "w": [
+                "air",
+                "heating",
+                "exhaust"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "give vent to sth",
+          "def": "to express a strong feeling, especially anger",
+          "vi": "trút, bộc lộ (cảm xúc mạnh)",
+          "ex": "She gave vent to her anger in a long email."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "vented, vented, venting",
+      "senses": [
+        {
+          "gw": "EXPRESS FEELINGS",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to express a strong negative feeling, especially anger, often by talking about it",
+          "vi": "trút (giận), xả (bực tức)",
+          "ex": [
+            {
+              "en": "He vented his anger on his younger brother.",
+              "vi": "Anh ấy trút giận lên em trai."
+            },
+            {
+              "en": "Sometimes you just need to vent to a friend.",
+              "vi": "Đôi khi bạn chỉ cần xả hết bực bội với một người bạn."
+            },
+            {
+              "en": "Customers vented their frustration on social media.",
+              "vi": "Khách hàng trút nỗi bực tức lên mạng xã hội."
+            }
+          ],
+          "pat": [
+            "vent sth on sb",
+            "vent (to sb) about sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ventilate (v)",
+    "ventilation (n)"
+  ],
+  "syn": [
+    "outlet",
+    "opening",
+    "express"
+  ],
+  "opp": []
+}

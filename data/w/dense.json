@@ -1,0 +1,103 @@
+{
+  "w": "dense",
+  "uk": "/dens/",
+  "us": "/dens/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "denser, densest",
+      "senses": [
+        {
+          "gw": "CLOSE TOGETHER",
+          "lv": "B2",
+          "def": "having a lot of things or people very close together",
+          "vi": "dày đặc, rậm rạp, đông đúc",
+          "ex": [
+            {
+              "en": "They got lost in the dense forest.",
+              "vi": "Họ bị lạc trong khu rừng rậm rạp."
+            },
+            {
+              "en": "Ho Chi Minh City has a very dense population.",
+              "vi": "Thành phố Hồ Chí Minh có mật độ dân số rất cao."
+            },
+            {
+              "en": "The path was hidden by dense bushes.",
+              "vi": "Lối đi bị che khuất bởi những bụi cây rậm."
+            }
+          ],
+          "col": [
+            {
+              "t": "dense + danh từ",
+              "w": [
+                "forest",
+                "jungle",
+                "population",
+                "crowd",
+                "vegetation"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "THICK",
+          "lv": "B2",
+          "def": "(of smoke, fog, etc.) so thick that it is difficult to see through",
+          "vi": "dày đặc (khói, sương mù)",
+          "ex": [
+            {
+              "en": "Dense fog delayed all the morning flights.",
+              "vi": "Sương mù dày đặc làm trễ tất cả chuyến bay buổi sáng."
+            },
+            {
+              "en": "A dense cloud of smoke rose from the factory.",
+              "vi": "Một đám khói dày đặc bốc lên từ nhà máy."
+            }
+          ],
+          "col": [
+            {
+              "t": "dense + danh từ",
+              "w": [
+                "fog",
+                "smoke",
+                "cloud",
+                "mist"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DIFFICULT",
+          "lv": "C2",
+          "def": "(of a text) containing a lot of ideas or information, so it is hard to understand",
+          "vi": "khó hiểu, nặng nề (văn bản)",
+          "ex": [
+            {
+              "en": "The report is dense and full of technical terms.",
+              "vi": "Bản báo cáo khó đọc và đầy thuật ngữ chuyên môn."
+            },
+            {
+              "en": "I found the first chapter quite dense.",
+              "vi": "Tôi thấy chương đầu khá khó đọc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "density (n)",
+    "densely (adv)"
+  ],
+  "syn": [
+    "thick",
+    "crowded",
+    "packed"
+  ],
+  "opp": [
+    "sparse",
+    "thin"
+  ],
+  "note": "Danh từ là density (mật độ): population density = mật độ dân số. Hay gặp trong bài IELTS Writing Task 1."
+}

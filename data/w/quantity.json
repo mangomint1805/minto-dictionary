@@ -1,0 +1,105 @@
+{
+  "w": "quantity",
+  "uk": "/ˈkwɒn.tə.ti/",
+  "us": "/ˈkwɑːn.t̬ə.t̬i/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: quantities",
+      "senses": [
+        {
+          "gw": "AMOUNT",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "an amount or number of something, especially one that can be measured",
+          "vi": "số lượng, lượng",
+          "ex": [
+            {
+              "en": "Please check the quantity before you sign for the delivery.",
+              "vi": "Vui lòng kiểm tra số lượng trước khi ký nhận hàng."
+            },
+            {
+              "en": "Add a small quantity of salt.",
+              "vi": "Thêm một lượng nhỏ muối."
+            },
+            {
+              "en": "Large quantities of food were wasted.",
+              "vi": "Rất nhiều thức ăn đã bị lãng phí."
+            }
+          ],
+          "pat": [
+            "a quantity of sth",
+            "quantities of sth",
+            "in large/small quantities"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + quantity",
+              "w": [
+                "large",
+                "small",
+                "huge",
+                "sufficient",
+                "limited"
+              ]
+            },
+            {
+              "t": "Động từ + quantity",
+              "w": [
+                "order",
+                "reduce",
+                "increase",
+                "check"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BEING MEASURABLE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the fact of being measured by amount, rather than by how good something is",
+          "vi": "lượng (so với chất)",
+          "ex": [
+            {
+              "en": "The company cares more about quantity than quality.",
+              "vi": "Công ty quan tâm số lượng hơn chất lượng."
+            },
+            {
+              "en": "It's quality, not quantity, that matters.",
+              "vi": "Chất lượng mới quan trọng, không phải số lượng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in quantity",
+          "def": "in large amounts",
+          "vi": "với số lượng lớn",
+          "ex": "It's cheaper to buy paper in quantity."
+        },
+        {
+          "p": "an unknown quantity",
+          "def": "a person or thing you do not know much about",
+          "vi": "ẩn số (người/vật chưa rõ)",
+          "ex": "The new manager is still an unknown quantity."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "quantify (v)",
+    "quantitative (adj)"
+  ],
+  "syn": [
+    "amount",
+    "number",
+    "volume"
+  ],
+  "opp": [
+    "quality"
+  ],
+  "note": "Trong TOEIC, quantity hay đi với order/discount: \"a discount for large quantities\", \"bulk quantity\". Đừng nhầm quantity (số lượng) với quality (chất lượng)."
+}

@@ -1,0 +1,79 @@
+{
+  "w": "occurrence",
+  "uk": "/əˈkʌr.əns/",
+  "us": "/əˈkɝː.əns/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: occurrences",
+      "senses": [
+        {
+          "gw": "EVENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "something that happens",
+          "vi": "sự việc, chuyện xảy ra",
+          "ex": [
+            {
+              "en": "Power cuts are a common occurrence in this area.",
+              "vi": "Mất điện là chuyện thường xảy ra ở khu vực này."
+            },
+            {
+              "en": "Snow in Ho Chi Minh City would be a rare occurrence.",
+              "vi": "Tuyết rơi ở Thành phố Hồ Chí Minh sẽ là chuyện hiếm có."
+            },
+            {
+              "en": "Being late is becoming a daily occurrence for him.",
+              "vi": "Đi trễ đang trở thành chuyện thường ngày với anh ta."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + occurrence",
+              "w": [
+                "common",
+                "rare",
+                "regular",
+                "daily",
+                "everyday",
+                "frequent"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FACT OF HAPPENING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the fact of something happening or existing",
+          "vi": "sự xảy ra, sự xuất hiện",
+          "ex": [
+            {
+              "en": "Scientists are studying the occurrence of the disease in young people.",
+              "vi": "Các nhà khoa học đang nghiên cứu sự xuất hiện của căn bệnh ở người trẻ."
+            },
+            {
+              "en": "Regular checks can reduce the occurrence of errors.",
+              "vi": "Kiểm tra thường xuyên có thể giảm việc xảy ra lỗi."
+            }
+          ],
+          "pat": [
+            "the occurrence of sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "occur (v)"
+  ],
+  "syn": [
+    "event",
+    "incident",
+    "happening",
+    "case"
+  ],
+  "opp": [],
+  "note": "Chính tả hay sai: occurrence có hai chữ c và hai chữ r (occur → occurred, occurring, occurrence)."
+}

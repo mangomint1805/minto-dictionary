@@ -1,0 +1,122 @@
+{
+  "w": "prey",
+  "uk": "/preɪ/",
+  "us": "/preɪ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "an animal that is hunted and killed by another animal for food",
+          "vi": "con mồi",
+          "ex": [
+            {
+              "en": "The eagle watched its prey from high in the sky.",
+              "vi": "Con đại bàng quan sát con mồi từ trên cao."
+            },
+            {
+              "en": "Mice are common prey for owls.",
+              "vi": "Chuột là con mồi phổ biến của cú."
+            },
+            {
+              "en": "Lions usually hunt their prey at night.",
+              "vi": "Sư tử thường săn mồi vào ban đêm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + prey",
+              "w": [
+                "hunt",
+                "catch",
+                "chase",
+                "kill"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "VICTIM",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a person who is easily tricked or harmed by someone",
+          "vi": "nạn nhân, con mồi (người dễ bị lừa)",
+          "ex": [
+            {
+              "en": "Elderly people are easy prey for online scammers.",
+              "vi": "Người già là con mồi dễ dàng cho những kẻ lừa đảo trên mạng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "bird of prey",
+          "def": "a bird such as an eagle or hawk that kills other animals for food",
+          "vi": "chim săn mồi",
+          "ex": "The park has a show with birds of prey."
+        },
+        {
+          "p": "fall prey to sth/sb",
+          "def": "to be harmed or tricked by something or someone",
+          "vi": "trở thành nạn nhân của",
+          "ex": "Many young people fall prey to fake job offers."
+        }
+      ]
+    },
+    {
+      "pos": "phrasal verb",
+      "senses": [
+        {
+          "gw": "HUNT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "prey on sth: (of an animal) to hunt and kill another animal for food",
+          "vi": "săn bắt (làm mồi)",
+          "ex": [
+            {
+              "en": "Foxes prey on rabbits and small birds.",
+              "vi": "Cáo săn thỏ và chim nhỏ làm mồi."
+            }
+          ],
+          "pat": [
+            "prey on/upon sth"
+          ]
+        },
+        {
+          "gw": "HARM",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "prey on sb: to harm or trick people who are weak or easy to deceive",
+          "vi": "lợi dụng, nhắm vào (người yếu thế)",
+          "ex": [
+            {
+              "en": "These companies prey on people who are desperate for money.",
+              "vi": "Những công ty này nhắm vào những người đang cần tiền gấp."
+            }
+          ],
+          "pat": [
+            "prey on/upon sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "predator (n)",
+    "predatory (adj)"
+  ],
+  "syn": [
+    "quarry",
+    "victim",
+    "target"
+  ],
+  "opp": [
+    "predator"
+  ],
+  "note": "prey đọc giống pray (cầu nguyện) /preɪ/ nhưng nghĩa khác hẳn. prey là danh từ không đếm được: KHÔNG nói \"a prey\" hay \"preys\"."
+}

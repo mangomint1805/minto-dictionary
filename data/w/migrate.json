@@ -1,0 +1,79 @@
+{
+  "w": "migrate",
+  "uk": "/maɪˈɡreɪt/",
+  "us": "/ˈmaɪ.ɡreɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "migrated, migrated, migrating",
+      "senses": [
+        {
+          "gw": "ANIMALS",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of birds, fish or animals) to travel to a different place, usually when the season changes",
+          "vi": "di cư (động vật)",
+          "ex": [
+            {
+              "en": "These birds migrate south every winter.",
+              "vi": "Những con chim này di cư về phương nam mỗi mùa đông."
+            },
+            {
+              "en": "Whales migrate thousands of kilometres each year.",
+              "vi": "Cá voi di cư hàng nghìn ki-lô-mét mỗi năm."
+            }
+          ],
+          "pat": [
+            "migrate from… to…"
+          ]
+        },
+        {
+          "gw": "PEOPLE",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(of people) to move to another town, area or country, especially to find work",
+          "vi": "di cư, di dân (con người)",
+          "ex": [
+            {
+              "en": "Many young people migrate to the cities to find jobs.",
+              "vi": "Nhiều người trẻ di cư lên thành phố để tìm việc."
+            },
+            {
+              "en": "His family migrated from the countryside in the 1990s.",
+              "vi": "Gia đình anh ấy chuyển từ nông thôn lên thành phố vào những năm 1990."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to move data, programs or users from one computer system to another",
+          "vi": "chuyển (dữ liệu, hệ thống) sang nền tảng khác",
+          "ex": [
+            {
+              "en": "We are migrating all our files to the new server.",
+              "vi": "Chúng tôi đang chuyển toàn bộ tệp sang máy chủ mới."
+            },
+            {
+              "en": "The company migrated to a cloud system last year.",
+              "vi": "Công ty đã chuyển sang hệ thống đám mây năm ngoái."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "migration (n)",
+    "migrant (n)",
+    "migratory (adj)"
+  ],
+  "syn": [
+    "move",
+    "relocate"
+  ],
+  "opp": [],
+  "note": "migrate = di chuyển nơi sống (nói chung, cả động vật); emigrate = rời khỏi nước mình để sang nước khác; immigrate = đến sống ở một nước khác."
+}

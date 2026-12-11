@@ -1,0 +1,150 @@
+{
+  "w": "wipe",
+  "uk": "/waɪp/",
+  "us": "/waɪp/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "wiped, wiped, wiping",
+      "senses": [
+        {
+          "gw": "CLEAN",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to clean or dry something by rubbing it with a cloth, paper or your hand",
+          "vi": "lau, chùi",
+          "ex": [
+            {
+              "en": "Please wipe the table after you eat.",
+              "vi": "Ăn xong làm ơn lau bàn."
+            },
+            {
+              "en": "He wiped his face with a towel.",
+              "vi": "Anh ấy lau mặt bằng khăn."
+            },
+            {
+              "en": "Wipe your feet before you come in.",
+              "vi": "Chùi chân trước khi vào nhà."
+            }
+          ],
+          "pat": [
+            "wipe sth with sth",
+            "wipe sth clean/dry"
+          ],
+          "col": [
+            {
+              "t": "wipe + danh từ",
+              "w": [
+                "table",
+                "hands",
+                "face",
+                "nose",
+                "feet"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REMOVE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to remove dirt, liquid, etc. from a surface by rubbing it",
+          "vi": "lau đi, chùi sạch",
+          "ex": [
+            {
+              "en": "She wiped the tears from her eyes.",
+              "vi": "Cô ấy lau nước mắt."
+            },
+            {
+              "en": "Wipe the dust off the screen with a soft cloth.",
+              "vi": "Lau bụi trên màn hình bằng khăn mềm."
+            }
+          ],
+          "pat": [
+            "wipe sth off/from sth",
+            "wipe sth away"
+          ]
+        },
+        {
+          "gw": "DELETE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to remove all the information stored on a computer, phone, tape, etc.",
+          "vi": "xóa (dữ liệu)",
+          "ex": [
+            {
+              "en": "All the files were wiped when the computer crashed.",
+              "vi": "Toàn bộ tệp bị xóa khi máy tính bị sập."
+            },
+            {
+              "en": "Make sure you wipe your phone before you sell it.",
+              "vi": "Nhớ xóa sạch dữ liệu điện thoại trước khi bán."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "wipe sth out",
+          "def": "to destroy something completely",
+          "vi": "xóa sổ, phá hủy hoàn toàn",
+          "ex": "The storm wiped out the whole village."
+        },
+        {
+          "p": "wipe sth up",
+          "def": "to remove liquid from a surface with a cloth",
+          "vi": "lau sạch (chất lỏng bị đổ)",
+          "ex": "Can you wipe up the coffee you spilt?"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: wipes",
+      "senses": [
+        {
+          "gw": "ACT OF CLEANING",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "the act of cleaning something with a cloth",
+          "vi": "sự lau, cái lau",
+          "ex": [
+            {
+              "en": "Give the table a quick wipe before dinner.",
+              "vi": "Lau qua cái bàn trước bữa tối."
+            }
+          ]
+        },
+        {
+          "gw": "CLOTH",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small wet piece of paper or cloth that you use for cleaning",
+          "vi": "khăn ướt, giấy ướt",
+          "ex": [
+            {
+              "en": "Do you have any wet wipes?",
+              "vi": "Bạn có khăn ướt không?"
+            },
+            {
+              "en": "She always carries baby wipes in her bag.",
+              "vi": "Cô ấy luôn mang khăn ướt em bé trong túi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wiper (n)"
+  ],
+  "syn": [
+    "clean",
+    "rub",
+    "delete",
+    "erase"
+  ],
+  "opp": [],
+  "note": "wipe là lau bằng khăn/giấy trên bề mặt (bàn, mặt, tay). Lau sàn bằng cây lau nhà là mop the floor. windscreen wiper (Mỹ: windshield wiper) là cần gạt nước ô tô."
+}

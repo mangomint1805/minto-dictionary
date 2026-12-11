@@ -1,0 +1,100 @@
+{
+  "w": "singular",
+  "uk": "/ˈsɪŋ.ɡjə.lər/",
+  "us": "/ˈsɪŋ.ɡjə.lɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "lv": "B1",
+          "def": "(of a word or form) referring to only one person or thing",
+          "vi": "số ít (ngữ pháp)",
+          "ex": [
+            {
+              "en": "\"Child\" is singular and \"children\" is plural.",
+              "vi": "\"Child\" là số ít còn \"children\" là số nhiều."
+            },
+            {
+              "en": "Use a singular verb after \"everyone\".",
+              "vi": "Dùng động từ số ít sau \"everyone\"."
+            },
+            {
+              "en": "Is \"news\" singular or plural?",
+              "vi": "\"News\" là số ít hay số nhiều?"
+            }
+          ],
+          "col": [
+            {
+              "t": "singular + danh từ",
+              "w": [
+                "noun",
+                "verb",
+                "form",
+                "subject"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UNUSUAL",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "(formal) very special or unusual, and better than others",
+          "vi": "phi thường, đặc biệt, có một không hai",
+          "ex": [
+            {
+              "en": "The singer has a singular talent.",
+              "vi": "Ca sĩ ấy có một tài năng phi thường."
+            },
+            {
+              "en": "It was a singular achievement for such a young team.",
+              "vi": "Đó là một thành tích đặc biệt với một đội trẻ như vậy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "the form of a word that is used for only one person or thing",
+          "vi": "dạng số ít",
+          "ex": [
+            {
+              "en": "The singular of \"mice\" is \"mouse\".",
+              "vi": "Dạng số ít của \"mice\" là \"mouse\"."
+            },
+            {
+              "en": "This noun is always used in the singular.",
+              "vi": "Danh từ này luôn được dùng ở dạng số ít."
+            }
+          ],
+          "pat": [
+            "in the singular",
+            "the singular of sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "singularly (adv)",
+    "singularity (n)"
+  ],
+  "syn": [
+    "single",
+    "remarkable",
+    "exceptional"
+  ],
+  "opp": [
+    "plural"
+  ],
+  "note": "Lỗi hay gặp: chủ ngữ là everyone, each, every + danh từ thì động từ chia SỐ ÍT: \"Every student has a book\" (không dùng have)."
+}
