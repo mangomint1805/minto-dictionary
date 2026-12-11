@@ -1,0 +1,115 @@
+{
+  "w": "terminate",
+  "uk": "/ˈtɜː.mɪ.neɪt/",
+  "us": "/ˈtɝː.mə.neɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "terminated, terminated, terminating",
+      "senses": [
+        {
+          "gw": "END",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to end something officially, especially an agreement or contract",
+          "vi": "chấm dứt, kết thúc (chính thức)",
+          "ex": [
+            {
+              "en": "Either party may terminate the contract with 30 days' notice.",
+              "vi": "Bất kỳ bên nào cũng có thể chấm dứt hợp đồng nếu báo trước 30 ngày."
+            },
+            {
+              "en": "The agreement will terminate at the end of the year.",
+              "vi": "Thỏa thuận sẽ chấm dứt vào cuối năm."
+            },
+            {
+              "en": "The bank terminated the service because the fees were not paid.",
+              "vi": "Ngân hàng đã ngừng dịch vụ vì phí chưa được thanh toán."
+            }
+          ],
+          "pat": [
+            "terminate sth",
+            "sth terminates"
+          ],
+          "col": [
+            {
+              "t": "terminate + danh từ",
+              "w": [
+                "contract",
+                "agreement",
+                "lease",
+                "employment",
+                "service"
+              ]
+            },
+            {
+              "t": "terminate + trạng từ",
+              "w": [
+                "immediately",
+                "early",
+                "automatically"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DISMISS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(mainly US, formal) to make someone leave their job",
+          "vi": "sa thải, cho thôi việc",
+          "ex": [
+            {
+              "en": "Employees can be terminated for serious misconduct.",
+              "vi": "Nhân viên có thể bị sa thải nếu vi phạm nghiêm trọng."
+            },
+            {
+              "en": "The manager was terminated for breaking company rules.",
+              "vi": "Người quản lý bị cho thôi việc vì vi phạm quy định công ty."
+            }
+          ],
+          "pat": [
+            "be terminated (for sth)"
+          ]
+        },
+        {
+          "gw": "END A JOURNEY",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of a train or bus) to finish its journey at a particular place",
+          "vi": "dừng ở ga/bến cuối",
+          "ex": [
+            {
+              "en": "This train terminates at Saigon Station.",
+              "vi": "Chuyến tàu này dừng ở ga cuối là ga Sài Gòn."
+            },
+            {
+              "en": "The bus terminates here; all passengers must get off.",
+              "vi": "Xe buýt kết thúc lộ trình tại đây; mời tất cả hành khách xuống xe."
+            }
+          ],
+          "pat": [
+            "terminate at/in sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "termination (n)",
+    "terminal (n, adj)"
+  ],
+  "syn": [
+    "end",
+    "cancel",
+    "discontinue",
+    "dismiss"
+  ],
+  "opp": [
+    "continue",
+    "extend",
+    "renew"
+  ],
+  "note": "terminate trang trọng hơn end, hay gặp trong hợp đồng: terminate the contract/agreement. Danh từ là termination (early termination fee = phí chấm dứt trước hạn)."
+}

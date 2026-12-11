@@ -1,0 +1,101 @@
+{
+  "w": "occupancy",
+  "uk": "/ˈɒk.jə.pən.si/",
+  "us": "/ˈɑː.kjə.pən.si/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "RATE OF USE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the number or percentage of rooms, beds or seats in a hotel, office, etc. that are being used",
+          "vi": "tỉ lệ lấp đầy, công suất (phòng, chỗ ngồi); sức chứa",
+          "ex": [
+            {
+              "en": "Hotel occupancy reached 90% during the music festival.",
+              "vi": "Công suất phòng khách sạn đạt 90% trong dịp lễ hội âm nhạc."
+            },
+            {
+              "en": "Maximum occupancy for this meeting room is 40 people.",
+              "vi": "Sức chứa tối đa của phòng họp này là 40 người."
+            },
+            {
+              "en": "The airline is trying to increase seat occupancy on morning flights.",
+              "vi": "Hãng hàng không đang cố tăng tỉ lệ lấp đầy ghế trên các chuyến bay buổi sáng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + occupancy",
+              "w": [
+                "high",
+                "low",
+                "full",
+                "maximum",
+                "average"
+              ]
+            },
+            {
+              "t": "occupancy + danh từ",
+              "w": [
+                "rate",
+                "level",
+                "limit"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIVING OR USING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the fact of living in or using a building, room or piece of land, usually for a period of time",
+          "vi": "sự cư trú, sự sử dụng (nhà, phòng, đất)",
+          "ex": [
+            {
+              "en": "The new office tower will be ready for occupancy in March.",
+              "vi": "Tòa văn phòng mới sẽ sẵn sàng đưa vào sử dụng vào tháng Ba."
+            },
+            {
+              "en": "Room rates are based on double occupancy.",
+              "vi": "Giá phòng được tính cho hai người ở."
+            },
+            {
+              "en": "The company took occupancy of the building last year.",
+              "vi": "Công ty bắt đầu sử dụng tòa nhà từ năm ngoái."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + occupancy",
+              "w": [
+                "single",
+                "double",
+                "long-term"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "occupy (v)",
+    "occupant (n)",
+    "occupation (n)",
+    "occupied (adj)",
+    "unoccupied (adj)"
+  ],
+  "syn": [
+    "use",
+    "tenancy",
+    "capacity"
+  ],
+  "opp": [
+    "vacancy"
+  ],
+  "note": "occupancy (sự sử dụng, tỉ lệ lấp đầy) khác occupant (người ở, người dùng) và occupation (nghề nghiệp). Trong khách sạn, \"occupancy rate\" = công suất phòng; \"single/double occupancy\" = phòng cho 1/2 người."
+}

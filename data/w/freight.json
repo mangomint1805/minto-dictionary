@@ -1,0 +1,122 @@
+{
+  "w": "freight",
+  "uk": "/freɪt/",
+  "us": "/freɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "GOODS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "goods that are carried by ship, train, truck or plane",
+          "vi": "hàng hóa (vận chuyển)",
+          "ex": [
+            {
+              "en": "The ship carries both passengers and freight.",
+              "vi": "Con tàu chở cả hành khách lẫn hàng hóa."
+            },
+            {
+              "en": "Most of the freight is moved by rail.",
+              "vi": "Phần lớn hàng hóa được vận chuyển bằng đường sắt."
+            },
+            {
+              "en": "The freight arrived at the port two days late.",
+              "vi": "Lô hàng đến cảng trễ hai ngày."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + freight",
+              "w": [
+                "carry",
+                "ship",
+                "handle",
+                "load",
+                "unload"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TRANSPORT",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the system of moving goods from one place to another, or the money paid for this",
+          "vi": "việc vận chuyển hàng hóa; cước vận chuyển",
+          "ex": [
+            {
+              "en": "We send heavy machinery by sea freight to save money.",
+              "vi": "Chúng tôi gửi máy móc nặng bằng đường biển để tiết kiệm chi phí."
+            },
+            {
+              "en": "Freight costs have risen sharply this year.",
+              "vi": "Cước vận chuyển đã tăng mạnh trong năm nay."
+            },
+            {
+              "en": "The price includes freight and insurance.",
+              "vi": "Giá đã bao gồm cước vận chuyển và bảo hiểm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + freight",
+              "w": [
+                "air",
+                "sea",
+                "rail",
+                "road"
+              ]
+            },
+            {
+              "t": "freight + danh từ",
+              "w": [
+                "charges",
+                "costs",
+                "company",
+                "train",
+                "forwarder"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "freighted, freighted, freighting",
+      "senses": [
+        {
+          "gw": "SEND GOODS",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to send goods by ship, train, truck or plane",
+          "vi": "vận chuyển (hàng hóa)",
+          "ex": [
+            {
+              "en": "The parts are freighted from Japan every month.",
+              "vi": "Linh kiện được vận chuyển từ Nhật Bản sang mỗi tháng."
+            },
+            {
+              "en": "We freight most orders by road.",
+              "vi": "Chúng tôi vận chuyển hầu hết đơn hàng bằng đường bộ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "freighter (n)"
+  ],
+  "syn": [
+    "cargo",
+    "goods",
+    "shipment",
+    "shipping"
+  ],
+  "opp": [],
+  "note": "Freight là danh từ không đếm được: KHÔNG nói \"a freight\" hay \"freights\"; muốn đếm dùng a shipment / a load of freight. Đọc /freɪt/ giống \"eight\" (chữ gh câm)."
+}

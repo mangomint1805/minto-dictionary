@@ -1,0 +1,102 @@
+{
+  "w": "vendor",
+  "uk": "/ˈven.dər/",
+  "us": "/ˈven.dɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: vendors",
+      "senses": [
+        {
+          "gw": "SELLER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who sells things, especially from a small stall or cart in the street",
+          "vi": "người bán hàng (rong, ở quầy nhỏ)",
+          "ex": [
+            {
+              "en": "Street vendors sell fruit and snacks outside the station.",
+              "vi": "Những người bán hàng rong bán trái cây và đồ ăn vặt bên ngoài nhà ga."
+            },
+            {
+              "en": "Food vendors set up their stalls early in the morning.",
+              "vi": "Những người bán đồ ăn dựng quầy từ sáng sớm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + vendor",
+              "w": [
+                "street",
+                "food",
+                "market",
+                "ice cream"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BUSINESS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a company that sells a particular product or service, especially to other businesses",
+          "vi": "nhà cung cấp, bên bán (cho doanh nghiệp)",
+          "ex": [
+            {
+              "en": "The IT department is comparing three software vendors.",
+              "vi": "Phòng IT đang so sánh ba nhà cung cấp phần mềm."
+            },
+            {
+              "en": "All vendors must send their invoices by the 25th.",
+              "vi": "Mọi nhà cung cấp phải gửi hóa đơn trước ngày 25."
+            },
+            {
+              "en": "We have worked with this vendor for many years.",
+              "vi": "Chúng tôi đã làm việc với nhà cung cấp này nhiều năm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + vendor",
+              "w": [
+                "choose",
+                "select",
+                "pay",
+                "approve"
+              ]
+            },
+            {
+              "t": "Tính từ + vendor",
+              "w": [
+                "approved",
+                "outside",
+                "third-party",
+                "software"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "vending machine",
+          "def": "a machine that sells drinks or snacks when you put money in it",
+          "vi": "máy bán hàng tự động",
+          "ex": "There is a vending machine on the second floor."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "vend (v)"
+  ],
+  "syn": [
+    "seller",
+    "supplier",
+    "trader",
+    "merchant"
+  ],
+  "opp": [],
+  "note": "Trong TOEIC, vendor thường mang nghĩa nhà cung cấp cho công ty (gần như supplier), không chỉ là người bán hàng rong."
+}

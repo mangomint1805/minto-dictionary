@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11e', date: '11/12/2026', title: 'Thêm 183 từ vựng TOEIC', items: [
+    'Thêm 183 từ hay gặp trong đề TOEIC về công sở, mua bán, giao hàng, tuyển dụng, du lịch: invoice, refund, itinerary, warranty, reimburse, supplier, shipment, vacancy…',
+    'Từ điển giờ có 3.388 từ có mục đầy đủ, mỗi nghĩa đều có ví dụ đặt trong bối cảnh công việc kèm bản dịch.',
+    'Nhiều từ có ghi chú bẫy hay ra trong Part 5: stationery khác stationary, luggage không đếm được, premises luôn ở số nhiều, shipping khác shipment…'
+  ] },
   { id: '2026-12-11d', date: '11/12/2026', title: 'Giao diện mới, tô màu chỗ đọc khác', items: [
     'Từ điển đổi sang giao diện giống web IELTS và TOEIC, có thanh menu để chuyển nhanh sang luyện đề, Aptis và flashcard.',
     'Bấm vào loại từ (noun, verb, adjective…) ở đầu trang là nhảy thẳng xuống phần nghĩa của loại từ đó.',

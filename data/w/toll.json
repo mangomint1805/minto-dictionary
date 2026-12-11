@@ -1,0 +1,120 @@
+{
+  "w": "toll",
+  "uk": "/təʊl/",
+  "us": "/toʊl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tolls",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "money that you pay to use a road, bridge or tunnel",
+          "vi": "phí cầu đường, lệ phí qua đường",
+          "ex": [
+            {
+              "en": "Drivers have to pay a toll to cross the bridge.",
+              "vi": "Tài xế phải trả phí để qua cầu."
+            },
+            {
+              "en": "Tolls on the highway went up by 10% this year.",
+              "vi": "Phí trên đường cao tốc tăng 10% trong năm nay."
+            },
+            {
+              "en": "Trucks pay a higher toll than cars.",
+              "vi": "Xe tải trả phí cao hơn xe hơi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + toll",
+              "w": [
+                "pay",
+                "charge",
+                "collect",
+                "raise"
+              ]
+            },
+            {
+              "t": "toll + danh từ",
+              "w": [
+                "road",
+                "bridge",
+                "booth",
+                "gate",
+                "plaza"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NUMBER OF DEATHS",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "the number of people killed or hurt in an accident, a disaster or a war",
+          "vi": "số người thương vong",
+          "ex": [
+            {
+              "en": "The death toll from the storm has risen to 15.",
+              "vi": "Số người chết do cơn bão đã tăng lên 15."
+            },
+            {
+              "en": "The final toll is not yet known.",
+              "vi": "Con số thương vong cuối cùng vẫn chưa được biết."
+            }
+          ],
+          "pat": [
+            "the death toll"
+          ]
+        },
+        {
+          "gw": "BAD EFFECT",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "the bad effect that something has on a person or a situation over time",
+          "vi": "tác hại, ảnh hưởng xấu",
+          "ex": [
+            {
+              "en": "Long working hours are taking a toll on the staff's health.",
+              "vi": "Giờ làm việc kéo dài đang gây hại cho sức khỏe của nhân viên."
+            },
+            {
+              "en": "The rise in fuel prices has taken its toll on small shipping firms.",
+              "vi": "Giá nhiên liệu tăng đã ảnh hưởng nặng nề đến các công ty vận chuyển nhỏ."
+            }
+          ],
+          "pat": [
+            "take a/its toll (on sb/sth)"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "toll-free",
+          "def": "(Anh-Mỹ) a toll-free phone number can be called without paying",
+          "vi": "(số điện thoại) gọi miễn phí",
+          "ex": "For more information, call our toll-free number: 1-800-555-0199."
+        },
+        {
+          "p": "take a/its toll (on sb/sth)",
+          "def": "to have a bad effect on someone or something over time",
+          "vi": "gây tổn hại, ảnh hưởng xấu",
+          "ex": "Stress at work can take a toll on your health."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tollbooth (n)",
+    "toll-free (adj)"
+  ],
+  "syn": [
+    "fee",
+    "charge"
+  ],
+  "opp": [],
+  "note": "TOEIC hay gặp \"toll-free number\" = số điện thoại miễn phí (Anh-Anh gọi là freephone). \"death toll\" là số người chết, không liên quan đến phí."
+}

@@ -1,0 +1,124 @@
+{
+  "w": "checkout",
+  "uk": "/ˈtʃek.aʊt/",
+  "us": "/ˈtʃek.aʊt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: checkouts",
+      "senses": [
+        {
+          "gw": "IN A SHOP",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the place in a supermarket or large shop where you pay for the things you are buying",
+          "vi": "quầy thanh toán, quầy tính tiền",
+          "ex": [
+            {
+              "en": "There was a long line at the checkout.",
+              "vi": "Quầy thanh toán có hàng dài người xếp hàng."
+            },
+            {
+              "en": "Please pay at the checkout near the exit.",
+              "vi": "Vui lòng thanh toán tại quầy gần lối ra."
+            }
+          ],
+          "pat": [
+            "at the checkout"
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + checkout",
+              "w": [
+                "self-service",
+                "express",
+                "supermarket"
+              ]
+            },
+            {
+              "t": "checkout + danh từ",
+              "w": [
+                "counter",
+                "line",
+                "queue",
+                "assistant"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ONLINE",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the part of a website where you pay for the things you are buying",
+          "vi": "trang/bước thanh toán (mua hàng trực tuyến)",
+          "ex": [
+            {
+              "en": "Enter the discount code at checkout.",
+              "vi": "Nhập mã giảm giá ở bước thanh toán."
+            },
+            {
+              "en": "Shipping costs are shown before you go to checkout.",
+              "vi": "Phí vận chuyển được hiển thị trước khi bạn chuyển sang bước thanh toán."
+            }
+          ],
+          "pat": [
+            "at checkout",
+            "proceed to checkout"
+          ]
+        },
+        {
+          "gw": "HOTEL",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the time when you must leave your hotel room, or the act of leaving and paying",
+          "vi": "giờ trả phòng, việc trả phòng",
+          "ex": [
+            {
+              "en": "Checkout is at 12 noon.",
+              "vi": "Giờ trả phòng là 12 giờ trưa."
+            },
+            {
+              "en": "Could we have a late checkout, please?",
+              "vi": "Chúng tôi có thể trả phòng muộn được không?"
+            },
+            {
+              "en": "Please return your key card at checkout.",
+              "vi": "Vui lòng trả lại thẻ phòng khi làm thủ tục trả phòng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + checkout",
+              "w": [
+                "late",
+                "early",
+                "express"
+              ]
+            },
+            {
+              "t": "checkout + danh từ",
+              "w": [
+                "time",
+                "date",
+                "desk"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "check out (phrasal verb)"
+  ],
+  "syn": [
+    "till (Anh-Anh)",
+    "cash register"
+  ],
+  "opp": [
+    "check-in"
+  ],
+  "note": "checkout (danh từ, viết liền hoặc check-out) khác check out (cụm động từ, viết rời): Guests must check out by noon. / Checkout is at noon."
+}

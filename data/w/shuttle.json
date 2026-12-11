@@ -1,0 +1,109 @@
+{
+  "w": "shuttle",
+  "uk": "/ˈʃʌt.əl/",
+  "us": "/ˈʃʌt̬.əl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shuttles",
+      "senses": [
+        {
+          "gw": "VEHICLE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a bus, train or plane that makes regular short trips between two places",
+          "vi": "xe (chuyến) đưa đón, xe trung chuyển",
+          "ex": [
+            {
+              "en": "The hotel offers a free shuttle to and from the airport.",
+              "vi": "Khách sạn có xe đưa đón miễn phí đi và về sân bay."
+            },
+            {
+              "en": "A shuttle bus runs every 20 minutes between the parking lot and the convention center.",
+              "vi": "Xe buýt trung chuyển chạy 20 phút một chuyến giữa bãi đỗ xe và trung tâm hội nghị."
+            },
+            {
+              "en": "We took the shuttle into town after the conference.",
+              "vi": "Sau hội nghị chúng tôi đi xe đưa đón vào thị trấn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + shuttle",
+              "w": [
+                "free",
+                "airport",
+                "hotel",
+                "regular"
+              ]
+            },
+            {
+              "t": "shuttle + danh từ",
+              "w": [
+                "bus",
+                "service",
+                "flight"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPACE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a spacecraft that can go into space and come back to Earth many times (space shuttle)",
+          "vi": "tàu con thoi",
+          "ex": [
+            {
+              "en": "The space shuttle landed safely in Florida.",
+              "vi": "Tàu con thoi đã hạ cánh an toàn ở Florida."
+            },
+            {
+              "en": "The museum has a model of a space shuttle.",
+              "vi": "Bảo tàng có một mô hình tàu con thoi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "shuttled, shuttled, shuttling",
+      "senses": [
+        {
+          "gw": "TRAVEL OR CARRY",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to travel, or to take people, regularly between two places",
+          "vi": "đưa đón; đi lại qua lại (giữa hai nơi)",
+          "ex": [
+            {
+              "en": "Buses shuttle guests between the hotel and the beach.",
+              "vi": "Xe buýt đưa đón khách giữa khách sạn và bãi biển."
+            },
+            {
+              "en": "I spent the whole week shuttling between our two offices.",
+              "vi": "Tôi mất cả tuần đi đi lại lại giữa hai văn phòng của công ty."
+            },
+            {
+              "en": "Visitors were shuttled to the trade fair from the city center.",
+              "vi": "Khách tham quan được đưa từ trung tâm thành phố đến hội chợ thương mại."
+            }
+          ],
+          "pat": [
+            "shuttle between A and B",
+            "shuttle sb between/to…"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "shuttle bus",
+    "transfer"
+  ],
+  "opp": [],
+  "note": "TOEIC hay gặp \"shuttle service\" / \"airport shuttle\" = dịch vụ xe đưa đón (thường miễn phí). Đừng nhầm shuttle với shuffle (xáo trộn)."
+}

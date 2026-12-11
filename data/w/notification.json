@@ -1,0 +1,107 @@
+{
+  "w": "notification",
+  "uk": "/ˌnəʊ.tɪ.fɪˈkeɪ.ʃən/",
+  "us": "/ˌnoʊ.t̬ə.fəˈkeɪ.ʃən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: notifications",
+      "senses": [
+        {
+          "gw": "OFFICIAL MESSAGE",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the act of telling someone officially about something, or a letter or message that does this",
+          "vi": "sự thông báo, giấy/thư báo (chính thức)",
+          "ex": [
+            {
+              "en": "You will receive written notification of the interview date.",
+              "vi": "Bạn sẽ nhận được thông báo bằng văn bản về ngày phỏng vấn."
+            },
+            {
+              "en": "Customers must give 30 days' notification before cancelling.",
+              "vi": "Khách hàng phải thông báo trước 30 ngày nếu muốn huỷ."
+            },
+            {
+              "en": "We have not yet had any notification from the bank.",
+              "vi": "Chúng tôi vẫn chưa nhận được thông báo nào từ ngân hàng."
+            }
+          ],
+          "pat": [
+            "notification of sth",
+            "notification that…"
+          ],
+          "col": [
+            {
+              "t": "Động từ + notification",
+              "w": [
+                "receive",
+                "send",
+                "give",
+                "get"
+              ]
+            },
+            {
+              "t": "Tính từ + notification",
+              "w": [
+                "written",
+                "official",
+                "prior",
+                "advance"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON A PHONE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a short message that appears on a phone or computer screen to tell you about something new",
+          "vi": "thông báo (trên điện thoại, máy tính)",
+          "ex": [
+            {
+              "en": "I got a notification that my order has been shipped.",
+              "vi": "Tôi nhận được thông báo rằng đơn hàng đã được gửi đi."
+            },
+            {
+              "en": "Turn off notifications during the meeting.",
+              "vi": "Hãy tắt thông báo trong suốt cuộc họp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + notification",
+              "w": [
+                "get",
+                "turn on",
+                "turn off",
+                "check"
+              ]
+            },
+            {
+              "t": "Tính từ + notification",
+              "w": [
+                "push",
+                "email",
+                "app"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "notify (v)",
+    "notice (n)"
+  ],
+  "syn": [
+    "notice",
+    "announcement",
+    "alert",
+    "message"
+  ],
+  "opp": [],
+  "note": "Bẫy Part 5: notify là động từ, notification là danh từ (\"Please send notification of…\" / \"We will notify you…\"). notice cũng là \"thông báo\" nhưng hay dùng trong cụm give notice (báo trước nghỉ việc) và at short notice."
+}

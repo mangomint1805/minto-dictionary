@@ -1,0 +1,135 @@
+{
+  "w": "dispatch",
+  "uk": "/dɪˈspætʃ/",
+  "us": "/dɪˈspætʃ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "dispatched, dispatched, dispatching",
+      "senses": [
+        {
+          "gw": "SEND GOODS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to send goods, letters or packages to a place",
+          "vi": "gửi đi, xuất (hàng)",
+          "ex": [
+            {
+              "en": "Your order will be dispatched within two working days.",
+              "vi": "Đơn hàng của bạn sẽ được gửi đi trong vòng hai ngày làm việc."
+            },
+            {
+              "en": "The warehouse dispatches over 1,000 parcels a day.",
+              "vi": "Kho hàng xuất đi hơn 1.000 kiện hàng mỗi ngày."
+            },
+            {
+              "en": "All items were dispatched to customers on Monday.",
+              "vi": "Tất cả mặt hàng đã được gửi đến khách hàng vào thứ Hai."
+            }
+          ],
+          "pat": [
+            "dispatch sth to sb/sth"
+          ],
+          "col": [
+            {
+              "t": "dispatch + danh từ",
+              "w": [
+                "orders",
+                "goods",
+                "parcels",
+                "a letter",
+                "a shipment"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SEND PERSON",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to send someone somewhere for a particular purpose",
+          "vi": "phái, cử (người) đi",
+          "ex": [
+            {
+              "en": "The company dispatched a technician to fix the problem.",
+              "vi": "Công ty đã cử một kỹ thuật viên đến khắc phục sự cố."
+            },
+            {
+              "en": "An ambulance was dispatched to the scene.",
+              "vi": "Một xe cứu thương đã được điều đến hiện trường."
+            }
+          ],
+          "pat": [
+            "dispatch sb to sth",
+            "dispatch sb to do sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dispatches",
+      "senses": [
+        {
+          "gw": "SENDING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the act of sending goods, letters, etc. somewhere",
+          "vi": "việc gửi hàng, việc xuất hàng",
+          "ex": [
+            {
+              "en": "The goods are packed and ready for dispatch.",
+              "vi": "Hàng đã được đóng gói và sẵn sàng để gửi đi."
+            },
+            {
+              "en": "Please allow three days for dispatch.",
+              "vi": "Vui lòng chờ ba ngày để hàng được gửi đi."
+            }
+          ],
+          "col": [
+            {
+              "t": "dispatch + danh từ",
+              "w": [
+                "date",
+                "note",
+                "department",
+                "centre"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REPORT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an official report, or a news report sent by a journalist from another place",
+          "vi": "bản tin, công văn (gửi về)",
+          "ex": [
+            {
+              "en": "The reporter sent a dispatch from the capital.",
+              "vi": "Phóng viên đã gửi về một bản tin từ thủ đô."
+            },
+            {
+              "en": "Dispatches from the regional offices arrive every week.",
+              "vi": "Công văn từ các văn phòng khu vực được gửi về hằng tuần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dispatcher (n)"
+  ],
+  "syn": [
+    "send",
+    "ship",
+    "post",
+    "forward"
+  ],
+  "opp": [
+    "receive"
+  ],
+  "note": "Anh-Anh còn viết despatch (cùng nghĩa). Trong email đặt hàng: \"dispatched\" = đã gửi khỏi kho, chưa chắc đã giao tới tay khách (delivered)."
+}

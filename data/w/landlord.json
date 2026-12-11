@@ -1,0 +1,84 @@
+{
+  "w": "landlord",
+  "uk": "/ˈlænd.lɔːd/",
+  "us": "/ˈlænd.lɔːrd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: landlords",
+      "senses": [
+        {
+          "gw": "RENTING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person or company that owns a house, flat, office, etc. and rents it to other people",
+          "vi": "chủ nhà (cho thuê), chủ cho thuê",
+          "ex": [
+            {
+              "en": "We pay the rent to our landlord at the beginning of each month.",
+              "vi": "Chúng tôi trả tiền thuê cho chủ nhà vào đầu mỗi tháng."
+            },
+            {
+              "en": "The landlord agreed to repair the heating system.",
+              "vi": "Chủ nhà đồng ý sửa hệ thống sưởi."
+            },
+            {
+              "en": "Our landlord has raised the rent on the office by 10%.",
+              "vi": "Chủ cho thuê đã tăng tiền thuê văn phòng thêm 10%."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + landlord",
+              "w": [
+                "private",
+                "new",
+                "previous",
+                "absentee"
+              ]
+            },
+            {
+              "t": "Động từ + landlord",
+              "w": [
+                "contact",
+                "pay",
+                "complain to"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PUB",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(Anh-Anh) a man who owns or manages a pub",
+          "vi": "chủ quán rượu",
+          "ex": [
+            {
+              "en": "The landlord of the village pub knows everyone by name.",
+              "vi": "Ông chủ quán rượu trong làng biết tên tất cả mọi người."
+            },
+            {
+              "en": "We asked the landlord if they served food.",
+              "vi": "Chúng tôi hỏi chủ quán xem có phục vụ đồ ăn không."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "landlady (n)"
+  ],
+  "syn": [
+    "owner",
+    "property owner",
+    "lessor"
+  ],
+  "opp": [
+    "tenant",
+    "renter"
+  ],
+  "note": "Landlord = người CHO thuê; tenant = người THUÊ. Chủ nhà là nữ có thể gọi là landlady. Trả tiền thuê CHO chủ nhà: pay the rent to the landlord."
+}

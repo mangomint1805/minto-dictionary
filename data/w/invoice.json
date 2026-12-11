@@ -1,0 +1,104 @@
+{
+  "w": "invoice",
+  "uk": "/ˈɪn.vɔɪs/",
+  "us": "/ˈɪn.vɔɪs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: invoices",
+      "senses": [
+        {
+          "gw": "BILL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a document that lists goods or work that someone has provided and says how much money must be paid for them",
+          "vi": "hóa đơn (đòi tiền), phiếu thanh toán",
+          "ex": [
+            {
+              "en": "Please pay the invoice within 30 days.",
+              "vi": "Vui lòng thanh toán hóa đơn trong vòng 30 ngày."
+            },
+            {
+              "en": "The supplier sent us an invoice for the new printers.",
+              "vi": "Nhà cung cấp đã gửi cho chúng tôi hóa đơn cho những chiếc máy in mới."
+            },
+            {
+              "en": "Our accounting team checks every invoice before payment.",
+              "vi": "Bộ phận kế toán của chúng tôi kiểm tra mọi hóa đơn trước khi thanh toán."
+            }
+          ],
+          "pat": [
+            "invoice for sth",
+            "an invoice for + số tiền"
+          ],
+          "col": [
+            {
+              "t": "Động từ + invoice",
+              "w": [
+                "send",
+                "issue",
+                "pay",
+                "receive",
+                "process"
+              ]
+            },
+            {
+              "t": "Tính từ + invoice",
+              "w": [
+                "unpaid",
+                "outstanding",
+                "overdue",
+                "final"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "invoice number",
+          "def": "the number printed on an invoice so that it can be found and checked",
+          "vi": "số hóa đơn",
+          "ex": "Please include the invoice number when you make the payment."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "invoiced, invoiced, invoicing",
+      "senses": [
+        {
+          "gw": "ASK FOR PAYMENT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to send someone a document that asks them to pay for goods or work",
+          "vi": "gửi hóa đơn, lập hóa đơn (cho ai)",
+          "ex": [
+            {
+              "en": "We will invoice you at the end of the month.",
+              "vi": "Chúng tôi sẽ gửi hóa đơn cho quý khách vào cuối tháng."
+            },
+            {
+              "en": "The hotel invoiced the company for the conference room.",
+              "vi": "Khách sạn đã lập hóa đơn tính tiền phòng hội nghị cho công ty."
+            }
+          ],
+          "pat": [
+            "invoice sb for sth",
+            "invoice sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "invoicing (n)"
+  ],
+  "syn": [
+    "bill",
+    "statement"
+  ],
+  "opp": [],
+  "note": "invoice là hóa đơn đòi tiền (gửi TRƯỚC khi trả tiền); receipt là biên lai/hóa đơn chứng nhận ĐÃ trả tiền. \"Thanh toán hóa đơn\" là pay an invoice, không nói \"pay for an invoice\"."
+}

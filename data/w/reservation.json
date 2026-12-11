@@ -1,0 +1,104 @@
+{
+  "w": "reservation",
+  "uk": "/ˌrez.əˈveɪ.ʃən/",
+  "us": "/ˌrez.ɚˈveɪ.ʃən/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: reservations",
+      "senses": [
+        {
+          "gw": "BOOKING",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an arrangement to keep a table, room, seat, etc. for you to use later",
+          "vi": "sự đặt chỗ, đặt phòng, đặt bàn",
+          "ex": [
+            {
+              "en": "I'd like to make a reservation for two at 7 p.m.",
+              "vi": "Tôi muốn đặt bàn cho hai người lúc 7 giờ tối."
+            },
+            {
+              "en": "Your hotel reservation has been confirmed.",
+              "vi": "Việc đặt phòng khách sạn của bạn đã được xác nhận."
+            },
+            {
+              "en": "If you need to cancel your reservation, please call us 24 hours in advance.",
+              "vi": "Nếu cần hủy đặt chỗ, vui lòng gọi cho chúng tôi trước 24 giờ."
+            }
+          ],
+          "pat": [
+            "reservation for sb/sth",
+            "reservation at (a hotel/restaurant)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + reservation",
+              "w": [
+                "make",
+                "have",
+                "confirm",
+                "cancel",
+                "change"
+              ]
+            },
+            {
+              "t": "Danh từ + reservation",
+              "w": [
+                "hotel",
+                "dinner",
+                "restaurant",
+                "flight",
+                "advance"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DOUBT",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a feeling of doubt about whether something is good or right",
+          "vi": "sự e ngại, sự do dự",
+          "ex": [
+            {
+              "en": "Some managers had reservations about the new work schedule.",
+              "vi": "Một số quản lý còn e ngại về lịch làm việc mới."
+            },
+            {
+              "en": "I support the plan without reservation.",
+              "vi": "Tôi ủng hộ kế hoạch này không chút do dự."
+            }
+          ],
+          "pat": [
+            "have reservations about sth",
+            "without reservation"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + reservations",
+              "w": [
+                "serious",
+                "strong",
+                "some",
+                "no"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reserve (v)",
+    "reserved (adj)"
+  ],
+  "syn": [
+    "booking",
+    "doubt",
+    "hesitation"
+  ],
+  "opp": [],
+  "note": "\"Đặt chỗ\" là make a reservation (không dùng do). Nghĩa \"e ngại\" thường ở số nhiều: have reservations about sth."
+}

@@ -1,0 +1,116 @@
+{
+  "w": "safeguard",
+  "uk": "/ˈseɪf.ɡɑːd/",
+  "us": "/ˈseɪf.ɡɑːrd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: safeguards",
+      "senses": [
+        {
+          "gw": "PROTECTION",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a rule, law, system or action that protects someone or something from harm, loss or danger",
+          "vi": "biện pháp bảo vệ, sự phòng ngừa",
+          "ex": [
+            {
+              "en": "The new password system is a safeguard against fraud.",
+              "vi": "Hệ thống mật khẩu mới là biện pháp phòng chống gian lận."
+            },
+            {
+              "en": "There are strict safeguards to protect customers' personal data.",
+              "vi": "Có những biện pháp nghiêm ngặt để bảo vệ dữ liệu cá nhân của khách hàng."
+            },
+            {
+              "en": "The company has put new safeguards in place at the factory.",
+              "vi": "Công ty đã áp dụng các biện pháp an toàn mới tại nhà máy."
+            }
+          ],
+          "pat": [
+            "safeguard against sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + safeguard",
+              "w": [
+                "provide",
+                "introduce",
+                "put in place",
+                "need"
+              ]
+            },
+            {
+              "t": "Tính từ + safeguard",
+              "w": [
+                "strict",
+                "strong",
+                "legal",
+                "important"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "safeguarded, safeguarded, safeguarding",
+      "senses": [
+        {
+          "gw": "PROTECT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to protect something or someone from harm, loss or danger",
+          "vi": "bảo vệ, giữ an toàn",
+          "ex": [
+            {
+              "en": "We use encryption to safeguard customer information.",
+              "vi": "Chúng tôi dùng mã hóa để bảo vệ thông tin khách hàng."
+            },
+            {
+              "en": "The new policy is designed to safeguard workers' rights.",
+              "vi": "Chính sách mới nhằm bảo vệ quyền lợi của người lao động."
+            },
+            {
+              "en": "Backing up files regularly safeguards your work against computer failure.",
+              "vi": "Sao lưu tệp thường xuyên giúp bảo vệ công việc của bạn khi máy tính gặp sự cố."
+            }
+          ],
+          "pat": [
+            "safeguard sth/sb against/from sth"
+          ],
+          "col": [
+            {
+              "t": "safeguard + danh từ",
+              "w": [
+                "interests",
+                "rights",
+                "data",
+                "jobs",
+                "health"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "safe (adj)",
+    "safety (n)",
+    "safely (adv)"
+  ],
+  "syn": [
+    "protect",
+    "protection",
+    "defend",
+    "precaution"
+  ],
+  "opp": [
+    "endanger",
+    "threaten"
+  ],
+  "note": "safeguard vừa là danh từ vừa là động từ, cách đọc giống nhau. Đi với giới từ against hoặc from: \"a safeguard against fraud\", \"safeguard data from hackers\"."
+}

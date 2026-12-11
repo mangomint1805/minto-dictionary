@@ -1,0 +1,93 @@
+{
+  "w": "shipment",
+  "uk": "/ˈʃɪp.mənt/",
+  "us": "/ˈʃɪp.mənt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shipments",
+      "senses": [
+        {
+          "gw": "GOODS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an amount of goods that are sent together",
+          "vi": "lô hàng, chuyến hàng",
+          "ex": [
+            {
+              "en": "The next shipment of paper will arrive on Thursday.",
+              "vi": "Lô giấy tiếp theo sẽ đến vào thứ Năm."
+            },
+            {
+              "en": "The shipment was delayed because of bad weather.",
+              "vi": "Lô hàng bị chậm trễ do thời tiết xấu."
+            },
+            {
+              "en": "You can track your shipment online.",
+              "vi": "Quý khách có thể theo dõi lô hàng trên mạng."
+            }
+          ],
+          "pat": [
+            "shipment of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + shipment",
+              "w": [
+                "send",
+                "receive",
+                "track",
+                "delay",
+                "inspect"
+              ]
+            },
+            {
+              "t": "Tính từ + shipment",
+              "w": [
+                "large",
+                "small",
+                "next",
+                "overseas",
+                "damaged"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SENDING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the act of sending goods from one place to another",
+          "vi": "việc vận chuyển, gửi hàng",
+          "ex": [
+            {
+              "en": "The items are packed and ready for shipment.",
+              "vi": "Hàng đã được đóng gói và sẵn sàng để gửi đi."
+            },
+            {
+              "en": "Please allow three days for shipment.",
+              "vi": "Xin vui lòng chờ ba ngày cho việc vận chuyển."
+            }
+          ],
+          "pat": [
+            "ready for shipment"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ship (v)",
+    "shipping (n)",
+    "shipper (n)"
+  ],
+  "syn": [
+    "consignment",
+    "delivery",
+    "cargo",
+    "load"
+  ],
+  "opp": [],
+  "note": "ship / shipment / shipping không chỉ dùng cho tàu thủy: gửi hàng bằng xe tải, máy bay cũng gọi là ship. shipment (lô hàng, đếm được) khác shipping (việc vận chuyển, phí vận chuyển: shipping cost)."
+}

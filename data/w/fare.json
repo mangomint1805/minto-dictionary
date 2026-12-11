@@ -1,0 +1,124 @@
+{
+  "w": "fare",
+  "uk": "/feər/",
+  "us": "/fer/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fares",
+      "senses": [
+        {
+          "gw": "TRAVEL MONEY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the money you pay to travel on a bus, train, plane, taxi, etc.",
+          "vi": "giá vé, tiền vé (đi xe, tàu, máy bay)",
+          "ex": [
+            {
+              "en": "The bus fare to the airport is 20,000 dong.",
+              "vi": "Giá vé xe buýt ra sân bay là 20.000 đồng."
+            },
+            {
+              "en": "Air fares usually go up before Tet.",
+              "vi": "Giá vé máy bay thường tăng trước Tết."
+            },
+            {
+              "en": "The company will refund your taxi fare.",
+              "vi": "Công ty sẽ hoàn lại tiền taxi cho bạn."
+            }
+          ],
+          "pat": [
+            "fare to + nơi đến"
+          ],
+          "col": [
+            {
+              "t": "danh từ + fare",
+              "w": [
+                "bus",
+                "train",
+                "air",
+                "taxi",
+                "return",
+                "one-way"
+              ]
+            },
+            {
+              "t": "Động từ + fare",
+              "w": [
+                "pay",
+                "charge",
+                "raise",
+                "cover",
+                "refund"
+              ]
+            },
+            {
+              "t": "Tính từ + fare",
+              "w": [
+                "full",
+                "half",
+                "cheap",
+                "discounted"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FOOD",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "food of a particular type, especially food served in a restaurant",
+          "vi": "đồ ăn, món ăn (loại nào đó)",
+          "ex": [
+            {
+              "en": "The café serves simple local fare at low prices.",
+              "vi": "Quán cà phê phục vụ các món địa phương đơn giản với giá rẻ."
+            },
+            {
+              "en": "The hotel restaurant offers traditional Vietnamese fare.",
+              "vi": "Nhà hàng của khách sạn phục vụ các món Việt truyền thống."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "fared, fared, faring",
+      "senses": [
+        {
+          "gw": "SUCCEED OR NOT",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to be successful or not successful in a particular situation",
+          "vi": "xoay xở, làm ăn (tốt/kém)",
+          "ex": [
+            {
+              "en": "How did the new branch fare in its first year?",
+              "vi": "Chi nhánh mới làm ăn thế nào trong năm đầu tiên?"
+            },
+            {
+              "en": "Smaller shops fared badly during the holiday season.",
+              "vi": "Các cửa hàng nhỏ làm ăn kém trong mùa lễ."
+            }
+          ],
+          "pat": [
+            "fare well/badly/better/worse"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "airfare (n)",
+    "farewell (n)"
+  ],
+  "syn": [
+    "ticket price",
+    "charge",
+    "cost"
+  ],
+  "opp": [],
+  "note": "Bẫy đồng âm: fare (giá vé) và fair (công bằng; hội chợ — trade fair) đọc giống nhau /feər/. Nói the bus FARE, không nói \"the bus price\". Trả tiền xe/taxi: pay the fare."
+}

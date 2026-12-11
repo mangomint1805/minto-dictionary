@@ -1,0 +1,87 @@
+{
+  "w": "tariff",
+  "uk": "/ˈtær.ɪf/",
+  "us": "/ˈter.ɪf/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tariffs",
+      "senses": [
+        {
+          "gw": "TAX",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a tax that a government puts on goods coming into or going out of a country",
+          "vi": "thuế quan, thuế xuất nhập khẩu",
+          "ex": [
+            {
+              "en": "The government raised tariffs on imported cars.",
+              "vi": "Chính phủ tăng thuế đối với ô tô nhập khẩu."
+            },
+            {
+              "en": "New tariffs could make our raw materials more expensive.",
+              "vi": "Các mức thuế quan mới có thể khiến nguyên liệu thô của chúng ta đắt hơn."
+            },
+            {
+              "en": "The two countries agreed to remove tariffs on farm products.",
+              "vi": "Hai nước đồng ý bỏ thuế quan đối với nông sản."
+            }
+          ],
+          "pat": [
+            "tariff on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + tariff",
+              "w": [
+                "impose",
+                "introduce",
+                "raise",
+                "cut",
+                "remove",
+                "lift"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + tariff",
+              "w": [
+                "import",
+                "export",
+                "high",
+                "low",
+                "trade"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRICE LIST",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(mainly UK) a list of fixed prices, for example for hotel rooms, electricity or phone services",
+          "vi": "bảng giá, biểu giá",
+          "ex": [
+            {
+              "en": "Room tariffs are displayed at reception.",
+              "vi": "Bảng giá phòng được niêm yết ở quầy lễ tân."
+            },
+            {
+              "en": "Check which electricity tariff is cheapest for your home.",
+              "vi": "Hãy xem biểu giá điện nào rẻ nhất cho nhà bạn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "duty",
+    "tax",
+    "levy",
+    "price list"
+  ],
+  "opp": [],
+  "note": "Thuế đánh VÀO mặt hàng nào dùng on: tariffs on steel (không dùng for/to). Nghĩa \"bảng giá\" (khách sạn, điện) chủ yếu gặp trong Anh-Anh."
+}

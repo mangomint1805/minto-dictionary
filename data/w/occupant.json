@@ -1,0 +1,80 @@
+{
+  "w": "occupant",
+  "uk": "/ˈɒk.jə.pənt/",
+  "us": "/ˈɑː.kjə.pənt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: occupants",
+      "senses": [
+        {
+          "gw": "OF A BUILDING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person who lives in or uses a house, room, office or building",
+          "vi": "người ở, người sử dụng (nhà, phòng, văn phòng)",
+          "ex": [
+            {
+              "en": "All occupants must leave the building during the fire drill.",
+              "vi": "Tất cả người trong tòa nhà phải ra ngoài khi diễn tập phòng cháy."
+            },
+            {
+              "en": "The previous occupants left the apartment clean and tidy.",
+              "vi": "Những người ở trước đã để lại căn hộ sạch sẽ, gọn gàng."
+            },
+            {
+              "en": "The office's new occupant will move in next week.",
+              "vi": "Người sử dụng mới của văn phòng sẽ chuyển vào tuần sau."
+            }
+          ],
+          "pat": [
+            "the occupant(s) of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + occupant",
+              "w": [
+                "current",
+                "previous",
+                "new",
+                "former"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "OF A VEHICLE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who is in a car or other vehicle",
+          "vi": "người ngồi trong xe",
+          "ex": [
+            {
+              "en": "None of the car's occupants were hurt in the accident.",
+              "vi": "Không ai trong xe bị thương trong vụ tai nạn."
+            },
+            {
+              "en": "The van has seats for up to eight occupants.",
+              "vi": "Chiếc xe van có chỗ cho tối đa tám người."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "occupy (v)",
+    "occupancy (n)",
+    "occupation (n)",
+    "occupied (adj)"
+  ],
+  "syn": [
+    "resident",
+    "tenant",
+    "inhabitant",
+    "user"
+  ],
+  "opp": [],
+  "note": "occupant chỉ NGƯỜI (đếm được: an occupant, occupants); occupancy chỉ sự sử dụng/tỉ lệ lấp đầy (không đếm được). Câu Part 5 \"the building's ___ must…\" cần occupants."
+}

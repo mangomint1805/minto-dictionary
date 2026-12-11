@@ -1,0 +1,75 @@
+{
+  "w": "expire",
+  "uk": "/ɪkˈspaɪər/",
+  "us": "/ɪkˈspaɪr/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "expired, expired, expiring",
+      "senses": [
+        {
+          "gw": "END",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "if a document, agreement or offer expires, the time when you can use it ends",
+          "vi": "hết hạn, hết hiệu lực",
+          "ex": [
+            {
+              "en": "My passport expires next month, so I need to renew it.",
+              "vi": "Hộ chiếu của tôi hết hạn vào tháng sau nên tôi cần gia hạn."
+            },
+            {
+              "en": "The special offer expires on 31 December.",
+              "vi": "Chương trình ưu đãi đặc biệt hết hạn vào ngày 31 tháng 12."
+            },
+            {
+              "en": "Our contract with the supplier will expire at the end of the year.",
+              "vi": "Hợp đồng của chúng tôi với nhà cung cấp sẽ hết hạn vào cuối năm."
+            }
+          ],
+          "pat": [
+            "expire on (ngày)",
+            "expire in (tháng/năm)",
+            "expire at the end of sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + expire",
+              "w": [
+                "passport",
+                "visa",
+                "contract",
+                "membership",
+                "warranty",
+                "offer"
+              ]
+            },
+            {
+              "t": "Trạng từ + expire",
+              "w": [
+                "soon",
+                "shortly",
+                "automatically"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "expiry (n, Anh-Anh)",
+    "expiration (n, Anh-Mỹ)",
+    "expired (adj)"
+  ],
+  "syn": [
+    "run out",
+    "end",
+    "lapse"
+  ],
+  "opp": [
+    "renew"
+  ],
+  "note": "Expire là nội động từ (không có tân ngữ): \"My card expires in May\", KHÔNG \"The bank expired my card\". Ngày hết hạn: expiry date (Anh-Anh) = expiration date (Anh-Mỹ)."
+}

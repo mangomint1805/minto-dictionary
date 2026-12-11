@@ -1,0 +1,95 @@
+{
+  "w": "shipping",
+  "uk": "/ˈʃɪp.ɪŋ/",
+  "us": "/ˈʃɪp.ɪŋ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "SENDING GOODS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the business or activity of sending goods from one place to another, by ship, plane, truck, etc.; also the cost of this",
+          "vi": "sự vận chuyển, giao hàng; phí vận chuyển",
+          "ex": [
+            {
+              "en": "We offer free shipping on all orders over $100.",
+              "vi": "Chúng tôi miễn phí vận chuyển cho mọi đơn hàng trên 100 đô."
+            },
+            {
+              "en": "Shipping costs will be added at checkout.",
+              "vi": "Phí vận chuyển sẽ được cộng vào khi thanh toán."
+            },
+            {
+              "en": "Please check that your shipping address is correct.",
+              "vi": "Vui lòng kiểm tra lại địa chỉ giao hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + shipping",
+              "w": [
+                "free",
+                "fast",
+                "express",
+                "international",
+                "standard"
+              ]
+            },
+            {
+              "t": "shipping + danh từ",
+              "w": [
+                "costs",
+                "charges",
+                "fee",
+                "address",
+                "company",
+                "department"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SHIPS",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "ships as a group, or the movement of ships",
+          "vi": "tàu thuyền (nói chung), giao thông đường biển",
+          "ex": [
+            {
+              "en": "The port was closed to shipping because of the storm.",
+              "vi": "Cảng bị đóng cửa với tàu thuyền vì bão."
+            },
+            {
+              "en": "The canal is one of the busiest shipping routes in the world.",
+              "vi": "Con kênh này là một trong những tuyến hàng hải nhộn nhịp nhất thế giới."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "shipping and handling",
+          "def": "(mainly US) the cost of packing goods and sending them to a customer",
+          "vi": "phí vận chuyển và đóng gói",
+          "ex": "Shipping and handling is $8.50 per order."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ship (v, n)",
+    "shipment (n)",
+    "shipper (n)"
+  ],
+  "syn": [
+    "delivery",
+    "transport",
+    "freight"
+  ],
+  "opp": [],
+  "note": "shipping (không đếm được) = việc vận chuyển, phí vận chuyển; shipment (đếm được) = một lô hàng được gửi: \"The shipment arrived late\" (không nói \"a shipping arrived\")."
+}

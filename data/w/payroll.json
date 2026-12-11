@@ -1,0 +1,108 @@
+{
+  "w": "payroll",
+  "uk": "/ˈpeɪ.rəʊl/",
+  "us": "/ˈpeɪ.roʊl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: payrolls",
+      "senses": [
+        {
+          "gw": "LIST OF STAFF",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a list of the people employed by a company and how much each person is paid",
+          "vi": "bảng lương, danh sách nhân viên được trả lương",
+          "ex": [
+            {
+              "en": "The firm has 250 people on its payroll.",
+              "vi": "Công ty có 250 người trong danh sách trả lương."
+            },
+            {
+              "en": "She was added to the payroll after her trial period.",
+              "vi": "Cô ấy được đưa vào bảng lương sau thời gian thử việc."
+            }
+          ],
+          "pat": [
+            "on the payroll"
+          ]
+        },
+        {
+          "gw": "TOTAL PAY",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "the total amount of money that a company pays to its employees",
+          "vi": "tổng quỹ lương",
+          "ex": [
+            {
+              "en": "The company's monthly payroll is over $2 million.",
+              "vi": "Quỹ lương hằng tháng của công ty là hơn 2 triệu đô."
+            },
+            {
+              "en": "Cutting the payroll was the only way to save money.",
+              "vi": "Cắt giảm quỹ lương là cách duy nhất để tiết kiệm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + payroll",
+              "w": [
+                "cut",
+                "reduce",
+                "meet"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEPARTMENT",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the work or the department that deals with paying employees",
+          "vi": "bộ phận tính lương, công việc tính lương",
+          "ex": [
+            {
+              "en": "If there is a mistake in your salary, contact payroll.",
+              "vi": "Nếu lương của bạn bị sai, hãy liên hệ bộ phận tính lương."
+            },
+            {
+              "en": "Timesheets must reach the payroll department by Friday.",
+              "vi": "Bảng chấm công phải được nộp cho phòng tính lương trước thứ Sáu."
+            }
+          ],
+          "col": [
+            {
+              "t": "payroll + danh từ",
+              "w": [
+                "department",
+                "office",
+                "system",
+                "software",
+                "tax"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on the payroll",
+          "def": "employed and paid by a company",
+          "vi": "có tên trong bảng lương, là nhân viên chính thức",
+          "ex": "How many people do you have on the payroll?"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pay (v, n)",
+    "payment (n)"
+  ],
+  "syn": [
+    "wage bill",
+    "salary list"
+  ],
+  "opp": [],
+  "note": "payroll khác salary: salary là lương của MỘT người; payroll là bảng lương/quỹ lương của cả công ty, hoặc bộ phận tính lương."
+}

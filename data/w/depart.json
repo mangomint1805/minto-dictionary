@@ -1,0 +1,84 @@
+{
+  "w": "depart",
+  "uk": "/dɪˈpɑːt/",
+  "us": "/dɪˈpɑːrt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "departed, departed, departing",
+      "senses": [
+        {
+          "gw": "LEAVE",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to leave a place, especially to start a journey; used about trains, planes, buses and people",
+          "vi": "khởi hành, rời đi",
+          "ex": [
+            {
+              "en": "Flight VN302 departs at 8:45 from Gate 12.",
+              "vi": "Chuyến bay VN302 khởi hành lúc 8 giờ 45 tại cửa 12."
+            },
+            {
+              "en": "The shuttle bus departs from the hotel every 30 minutes.",
+              "vi": "Xe đưa đón rời khách sạn mỗi 30 phút."
+            },
+            {
+              "en": "We departed for Da Nang early on Monday morning.",
+              "vi": "Chúng tôi lên đường đi Đà Nẵng sáng sớm thứ Hai."
+            }
+          ],
+          "pat": [
+            "depart from + nơi đi",
+            "depart for + nơi đến",
+            "depart at + giờ"
+          ],
+          "col": [
+            {
+              "t": "depart + trạng từ",
+              "w": [
+                "on time",
+                "early",
+                "late",
+                "shortly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DO DIFFERENTLY",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to do something in a different way from what is usual or expected",
+          "vi": "làm khác đi, đi chệch khỏi (thói quen, kế hoạch)",
+          "ex": [
+            {
+              "en": "The new manager departed from the usual way of running meetings.",
+              "vi": "Quản lý mới đã làm khác với cách điều hành cuộc họp thông thường."
+            },
+            {
+              "en": "We cannot depart from the agreed budget without approval.",
+              "vi": "Chúng ta không được đi chệch khỏi ngân sách đã thống nhất nếu chưa được duyệt."
+            }
+          ],
+          "pat": [
+            "depart from sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "departure (n)",
+    "departed (adj)"
+  ],
+  "syn": [
+    "leave",
+    "set off",
+    "take off"
+  ],
+  "opp": [
+    "arrive"
+  ],
+  "note": "depart là nội động từ: nói depart FROM Hanoi / depart FOR Tokyo, không nói \"depart Hanoi\" (trừ kiểu viết bảng giờ bay). Danh từ là departure (departure time, departure lounge) — bẫy từ loại Part 5. Đừng nhầm với department (phòng ban)."
+}

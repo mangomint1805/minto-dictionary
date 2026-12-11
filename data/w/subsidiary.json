@@ -1,0 +1,101 @@
+{
+  "w": "subsidiary",
+  "uk": "/səbˈsɪd.i.ə.ri/",
+  "us": "/səbˈsɪd.i.er.i/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subsidiaries",
+      "senses": [
+        {
+          "gw": "COMPANY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a company that is owned and controlled by a bigger company",
+          "vi": "công ty con",
+          "ex": [
+            {
+              "en": "The bank has subsidiaries in five Asian countries.",
+              "vi": "Ngân hàng có công ty con tại năm quốc gia châu Á."
+            },
+            {
+              "en": "The hotel chain is a subsidiary of a Japanese group.",
+              "vi": "Chuỗi khách sạn này là công ty con của một tập đoàn Nhật Bản."
+            },
+            {
+              "en": "They plan to open a new subsidiary in Da Nang next year.",
+              "vi": "Họ dự định mở một công ty con mới ở Đà Nẵng vào năm tới."
+            }
+          ],
+          "pat": [
+            "a subsidiary of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + subsidiary",
+              "w": [
+                "wholly owned",
+                "foreign",
+                "overseas",
+                "local"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "OWNED",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "(of a company) owned and controlled by a bigger company",
+          "vi": "(công ty) con, trực thuộc",
+          "ex": [
+            {
+              "en": "The subsidiary company handles all of the group's exports.",
+              "vi": "Công ty con phụ trách toàn bộ hàng xuất khẩu của tập đoàn."
+            },
+            {
+              "en": "Each subsidiary business has its own manager.",
+              "vi": "Mỗi doanh nghiệp trực thuộc đều có quản lý riêng."
+            }
+          ]
+        },
+        {
+          "gw": "LESS IMPORTANT",
+          "lv": "C2",
+          "def": "connected with something but less important than it",
+          "vi": "phụ, thứ yếu",
+          "ex": [
+            {
+              "en": "Cost was a subsidiary issue; quality came first.",
+              "vi": "Chi phí chỉ là vấn đề phụ; chất lượng mới là ưu tiên hàng đầu."
+            },
+            {
+              "en": "The assistant plays a subsidiary role in the project.",
+              "vi": "Trợ lý chỉ giữ vai trò phụ trong dự án."
+            }
+          ],
+          "pat": [
+            "subsidiary to sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "branch",
+    "affiliate",
+    "secondary"
+  ],
+  "opp": [
+    "parent company",
+    "main"
+  ],
+  "note": "subsidiary (công ty con) là một công ty riêng do công ty mẹ (parent company) sở hữu; branch (chi nhánh) chỉ là một bộ phận của cùng một công ty. Đừng nhầm với subsidy (tiền trợ cấp)."
+}
