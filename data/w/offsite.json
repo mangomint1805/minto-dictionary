@@ -1,0 +1,99 @@
+{
+  "w": "offsite",
+  "uk": "/ˌɒfˈsaɪt/",
+  "us": "/ˌɑːfˈsaɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "AWAY FROM PLACE",
+          "lv": "B2",
+          "def": "happening or located away from the main office, building or area of an organization",
+          "vi": "ở bên ngoài (trụ sở, công trường…), không tại chỗ",
+          "ex": [
+            {
+              "en": "The company keeps backup copies of its data at an offsite location.",
+              "vi": "Công ty lưu các bản sao dữ liệu ở một địa điểm bên ngoài."
+            },
+            {
+              "en": "The hotel has offsite parking five minutes away.",
+              "vi": "Khách sạn có bãi đỗ xe bên ngoài, cách năm phút đi bộ."
+            },
+            {
+              "en": "We're planning an offsite meeting for the sales team.",
+              "vi": "Chúng tôi đang lên kế hoạch một buổi họp bên ngoài văn phòng cho đội bán hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "offsite + danh từ",
+              "w": [
+                "meeting",
+                "storage",
+                "backup",
+                "parking",
+                "training"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "AWAY FROM PLACE",
+          "lv": "B2",
+          "def": "away from the main office, building or area",
+          "vi": "ở bên ngoài, ngoài trụ sở",
+          "ex": [
+            {
+              "en": "Visitors must park offsite during the building work.",
+              "vi": "Khách phải đỗ xe bên ngoài trong thời gian thi công."
+            },
+            {
+              "en": "Some of the staff now work offsite.",
+              "vi": "Một số nhân viên hiện làm việc bên ngoài văn phòng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: offsites",
+      "senses": [
+        {
+          "gw": "MEETING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a meeting or event for a company's staff held away from the office (mainly US)",
+          "vi": "buổi họp/sự kiện tổ chức bên ngoài công ty",
+          "ex": [
+            {
+              "en": "The management team is away at an offsite this week.",
+              "vi": "Tuần này ban quản lý đi họp bên ngoài công ty."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "site (n)",
+    "onsite (adj, adv)"
+  ],
+  "syn": [
+    "off-premises",
+    "external"
+  ],
+  "opp": [
+    "onsite",
+    "on-site",
+    "in-house"
+  ],
+  "note": "Cũng viết off-site. Trái nghĩa onsite/on-site (tại chỗ): onsite parking = bãi đỗ xe ngay trong khuôn viên."
+}

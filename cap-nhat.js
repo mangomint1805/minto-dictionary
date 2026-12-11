@@ -25,7 +25,7 @@ window.MD_NEWS = [
     'Mỗi từ có nghĩa theo bậc CEFR, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
   ] },
   { id: '2026-12-11h', date: '11/12/2026', title: 'Thêm từ theo chủ đề: tiền bạc, công việc, công nghệ, sức khoẻ, học tập', items: [
-    'Thêm khoảng 790 từ hay gặp trong đời sống và công việc, như deficit, shortlist, long-term, splurge, haggle, rip-off, babysitter, son-in-law, light-hearted, frugal, phishing, troubleshoot, lockdown, migraine, midterm, flashcard, paraphrase, staycation, whistleblower, odourless.',
+    'Thêm khoảng 875 từ hay gặp trong đời sống và công việc, như deficit, shortlist, long-term, splurge, haggle, rip-off, babysitter, son-in-law, light-hearted, frugal, phishing, troubleshoot, lockdown, migraine, midterm, flashcard, paraphrase, staycation, whistleblower, odourless, headhunter, micromanage, timesheet, keepsake.',
     'Nhiều từ ghép có gạch nối (well-off, sold-out, check-in…) giờ tra được đúng như cách viết.',
     'Từ nào cũng có ví dụ kèm dịch và phát âm giọng Anh, giọng Mỹ.'
   ] },

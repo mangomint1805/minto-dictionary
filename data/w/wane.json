@@ -1,0 +1,103 @@
+{
+  "w": "wane",
+  "uk": "/weɪn/",
+  "us": "/weɪn/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "waned, waned, waning",
+      "senses": [
+        {
+          "gw": "BECOME WEAKER",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to become gradually weaker, smaller or less important",
+          "vi": "suy yếu dần, giảm dần, phai nhạt",
+          "ex": [
+            {
+              "en": "Interest in the game began to wane after a few weeks.",
+              "vi": "Sau vài tuần, sự hứng thú với trò chơi bắt đầu giảm dần."
+            },
+            {
+              "en": "His popularity has waned since the election.",
+              "vi": "Sự nổi tiếng của ông ấy đã giảm dần kể từ cuộc bầu cử."
+            },
+            {
+              "en": "As the afternoon went on, my energy started to wane.",
+              "vi": "Càng về chiều, sức lực của tôi càng giảm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + wane",
+              "w": [
+                "interest",
+                "popularity",
+                "influence",
+                "enthusiasm",
+                "support"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MOON",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of the moon) to appear slightly smaller each night after being full",
+          "vi": "(mặt trăng) khuyết dần",
+          "ex": [
+            {
+              "en": "The moon was waning, so the night was very dark.",
+              "vi": "Trăng đang khuyết dần nên đêm rất tối."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "wax and wane",
+          "def": "to increase and then decrease, again and again",
+          "vi": "lúc tăng lúc giảm, lên xuống thất thường",
+          "ex": "Public support for the plan has waxed and waned over the years."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DECREASE",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "the process of becoming weaker or less important",
+          "vi": "sự suy giảm",
+          "ex": [
+            {
+              "en": "The singer's fame is now on the wane.",
+              "vi": "Danh tiếng của ca sĩ đó hiện đang suy giảm."
+            }
+          ],
+          "pat": [
+            "be on the wane"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "waning (adj)"
+  ],
+  "syn": [
+    "decline",
+    "fade",
+    "diminish",
+    "decrease"
+  ],
+  "opp": [
+    "wax",
+    "grow",
+    "increase"
+  ]
+}

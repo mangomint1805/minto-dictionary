@@ -1,0 +1,73 @@
+{
+  "w": "stash",
+  "uk": "/stæʃ/",
+  "us": "/stæʃ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "stashed, stashed, stashing",
+      "senses": [
+        {
+          "gw": "HIDE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to keep or hide something somewhere, especially a large amount, so you can use it later",
+          "vi": "cất giấu, giấu kín",
+          "ex": [
+            {
+              "en": "He stashed the money under his bed.",
+              "vi": "Anh ta giấu tiền dưới gầm giường."
+            },
+            {
+              "en": "I've got some chocolate stashed in my desk drawer.",
+              "vi": "Tôi có giấu ít sô-cô-la trong ngăn bàn."
+            },
+            {
+              "en": "Stash your bags in the locker before the tour.",
+              "vi": "Hãy cất túi vào tủ khóa trước khi đi tham quan."
+            }
+          ],
+          "pat": [
+            "stash sth away",
+            "stash sth in/under sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: stashes",
+      "senses": [
+        {
+          "gw": "HIDDEN SUPPLY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an amount of something that has been hidden or saved",
+          "vi": "kho giấu, số đồ cất giấu",
+          "ex": [
+            {
+              "en": "The police found a stash of stolen phones.",
+              "vi": "Cảnh sát phát hiện một kho điện thoại ăn cắp được cất giấu."
+            },
+            {
+              "en": "She keeps a secret stash of snacks in her room.",
+              "vi": "Cô ấy có một kho đồ ăn vặt bí mật trong phòng."
+            }
+          ],
+          "pat": [
+            "a stash of sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "hide",
+    "store",
+    "hoard",
+    "cache"
+  ],
+  "opp": []
+}

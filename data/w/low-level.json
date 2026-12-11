@@ -1,0 +1,89 @@
+{
+  "w": "low-level",
+  "uk": "/ˌləʊˈlev.əl/",
+  "us": "/ˌloʊˈlev.əl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT IMPORTANT",
+          "lv": "C1",
+          "gram": "usually before noun",
+          "def": "having a low rank or not much power in an organization",
+          "vi": "cấp thấp",
+          "ex": [
+            {
+              "en": "He started as a low-level clerk and became a manager.",
+              "vi": "Anh ấy khởi đầu là một nhân viên cấp thấp và trở thành quản lý."
+            },
+            {
+              "en": "Low-level staff were not told about the plan.",
+              "vi": "Nhân viên cấp thấp không được cho biết về kế hoạch."
+            }
+          ]
+        },
+        {
+          "gw": "SMALL AMOUNT",
+          "lv": "C1",
+          "gram": "usually before noun",
+          "def": "small in amount, strength or seriousness",
+          "vi": "ở mức thấp, nhẹ",
+          "ex": [
+            {
+              "en": "I've had a low-level headache all day.",
+              "vi": "Tôi bị đau đầu âm ỉ suốt cả ngày."
+            },
+            {
+              "en": "The area still has low-level crime such as graffiti.",
+              "vi": "Khu vực này vẫn có những tội phạm nhẹ như vẽ bậy lên tường."
+            }
+          ],
+          "col": [
+            {
+              "t": "low-level + danh từ",
+              "w": [
+                "crime",
+                "radiation",
+                "noise",
+                "risk",
+                "pain"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SIMPLE",
+          "lv": "C2",
+          "gram": "usually before noun",
+          "def": "basic or simple; in computing, close to the language that a computer itself uses",
+          "vi": "ở trình độ cơ bản; (tin học) cấp thấp",
+          "ex": [
+            {
+              "en": "These are low-level tasks that anyone can do.",
+              "vi": "Đây là những việc đơn giản ai cũng làm được."
+            },
+            {
+              "en": "C is often described as a low-level programming language.",
+              "vi": "C thường được gọi là ngôn ngữ lập trình cấp thấp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "level (n)",
+    "high-level (adj)",
+    "mid-level (adj)"
+  ],
+  "syn": [
+    "junior",
+    "minor",
+    "basic"
+  ],
+  "opp": [
+    "high-level"
+  ]
+}

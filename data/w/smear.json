@@ -1,0 +1,102 @@
+{
+  "w": "smear",
+  "uk": "/smɪər/",
+  "us": "/smɪr/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "smeared, smeared, smearing",
+      "senses": [
+        {
+          "gw": "SPREAD",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to spread a thick, oily or dirty substance over a surface",
+          "vi": "bôi, trét, làm lem nhem",
+          "ex": [
+            {
+              "en": "The child had chocolate smeared all over his face.",
+              "vi": "Đứa bé bị dính sô-cô-la lem nhem khắp mặt."
+            },
+            {
+              "en": "She smeared some cream on the burn.",
+              "vi": "Cô ấy bôi chút kem lên vết bỏng."
+            },
+            {
+              "en": "Rain smeared the ink on the letter.",
+              "vi": "Mưa làm nhòe mực trên lá thư."
+            }
+          ],
+          "pat": [
+            "smear sth on/over sth",
+            "smear sth with sth"
+          ]
+        },
+        {
+          "gw": "DAMAGE REPUTATION",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to say false or unfair things about someone in order to damage their reputation",
+          "vi": "bôi nhọ, vu khống",
+          "ex": [
+            {
+              "en": "Someone tried to smear the candidate by spreading lies online.",
+              "vi": "Có người tìm cách bôi nhọ ứng viên bằng cách tung tin sai trên mạng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: smears",
+      "senses": [
+        {
+          "gw": "MARK",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a dirty mark made by spreading something",
+          "vi": "vết bẩn, vết lem",
+          "ex": [
+            {
+              "en": "There was a smear of lipstick on the glass.",
+              "vi": "Trên ly có một vết son."
+            }
+          ]
+        },
+        {
+          "gw": "FALSE CLAIM",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a false statement made to damage someone's reputation",
+          "vi": "lời bôi nhọ, vu khống",
+          "ex": [
+            {
+              "en": "The minister called the story a smear.",
+              "vi": "Bộ trưởng gọi bài báo đó là trò bôi nhọ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Cụm hay gặp",
+              "w": [
+                "smear campaign",
+                "a smear on sb"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "spread",
+    "daub",
+    "slander",
+    "defame"
+  ],
+  "opp": [],
+  "note": "smear campaign = chiến dịch bôi nhọ (hay gặp trong tin chính trị). Trong y khoa Anh-Anh, smear test là xét nghiệm phết tế bào cổ tử cung."
+}

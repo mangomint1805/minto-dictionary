@@ -1,0 +1,80 @@
+{
+  "w": "bidder",
+  "uk": "/ˈbɪd.ər/",
+  "us": "/ˈbɪd.ɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bidders",
+      "senses": [
+        {
+          "gw": "OFFERING MONEY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person or company that offers to pay a particular amount of money for something, especially at an auction",
+          "vi": "người trả giá (trong cuộc đấu giá)",
+          "ex": [
+            {
+              "en": "The painting was sold to the highest bidder.",
+              "vi": "Bức tranh được bán cho người trả giá cao nhất."
+            },
+            {
+              "en": "Several bidders are interested in buying the hotel.",
+              "vi": "Nhiều bên trả giá đang muốn mua lại khách sạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + bidder",
+              "w": [
+                "highest",
+                "successful",
+                "winning",
+                "potential",
+                "rival"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FOR A CONTRACT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a company that offers to do a piece of work for a particular price, competing with other companies",
+          "vi": "bên dự thầu, nhà thầu dự thầu",
+          "ex": [
+            {
+              "en": "Three bidders are competing for the bridge contract.",
+              "vi": "Ba nhà thầu đang cạnh tranh hợp đồng xây cầu."
+            },
+            {
+              "en": "The successful bidder will be announced next week.",
+              "vi": "Đơn vị trúng thầu sẽ được công bố vào tuần sau."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the highest bidder",
+          "def": "the person who offers the most money for something",
+          "vi": "người trả giá cao nhất",
+          "ex": "The tickets will go to the highest bidder."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bid (n)",
+    "bid (v)",
+    "bidding (n)"
+  ],
+  "syn": [
+    "buyer",
+    "offerer",
+    "tenderer"
+  ],
+  "opp": [],
+  "note": "Trong TOEIC, successful bidder = bên trúng thầu / người thắng đấu giá; động từ là bid for sth (đấu giá, dự thầu)."
+}

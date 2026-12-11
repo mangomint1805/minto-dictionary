@@ -1,0 +1,74 @@
+{
+  "w": "liquidity",
+  "uk": "/lɪˈkwɪd.ə.ti/",
+  "us": "/lɪˈkwɪd.ə.t̬i/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "FINANCE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "how easily a company or person can get cash or change their assets into cash to pay debts",
+          "vi": "khả năng thanh khoản",
+          "ex": [
+            {
+              "en": "The company sold some buildings to improve its liquidity.",
+              "vi": "Công ty bán một số tòa nhà để cải thiện khả năng thanh khoản."
+            },
+            {
+              "en": "Banks must keep enough liquidity to cover customer withdrawals.",
+              "vi": "Ngân hàng phải giữ đủ thanh khoản để đáp ứng việc khách rút tiền."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + liquidity",
+              "w": [
+                "high",
+                "low",
+                "sufficient"
+              ]
+            },
+            {
+              "t": "liquidity + danh từ",
+              "w": [
+                "problem",
+                "crisis",
+                "risk"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MARKET",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "how easily something can be bought or sold in a market without changing its price much",
+          "vi": "tính thanh khoản (của thị trường, tài sản)",
+          "ex": [
+            {
+              "en": "Gold has high liquidity because it is easy to sell.",
+              "vi": "Vàng có tính thanh khoản cao vì dễ bán."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "liquid (adj)",
+    "liquidate (v)",
+    "liquidation (n)"
+  ],
+  "syn": [
+    "cash flow"
+  ],
+  "opp": [
+    "illiquidity"
+  ],
+  "note": "Tài sản \"thanh khoản cao\" = highly liquid assets. Liquidation lại là \"thanh lý, giải thể\" công ty – đừng nhầm."
+}
