@@ -1,0 +1,103 @@
+{
+  "w": "trigger",
+  "uk": "/ˈtrɪɡ.ər/",
+  "us": "/ˈtrɪɡ.ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "triggered, triggered, triggering",
+      "senses": [
+        {
+          "gw": "CAUSE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make something happen suddenly, especially something bad",
+          "vi": "gây ra, kích hoạt",
+          "ex": [
+            {
+              "en": "Stress can trigger headaches.",
+              "vi": "Căng thẳng có thể gây đau đầu."
+            },
+            {
+              "en": "The news triggered a fall in prices.",
+              "vi": "Tin đó khiến giá cả sụt giảm."
+            },
+            {
+              "en": "His comment triggered an argument.",
+              "vi": "Lời bình luận của anh ta châm ngòi cho một cuộc cãi vã."
+            }
+          ],
+          "pat": [
+            "trigger sth",
+            "trigger sth off"
+          ]
+        },
+        {
+          "gw": "START MACHINE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make a machine or system start working",
+          "vi": "làm (thiết bị) hoạt động, kích hoạt",
+          "ex": [
+            {
+              "en": "Smoke from the kitchen triggered the fire alarm.",
+              "vi": "Khói từ bếp làm chuông báo cháy kêu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "ON GUN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the part of a gun that you pull with your finger to fire it",
+          "vi": "cò súng",
+          "ex": [
+            {
+              "en": "He pulled the trigger.",
+              "vi": "Anh ta bóp cò."
+            }
+          ]
+        },
+        {
+          "gw": "CAUSE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "something that causes something else to happen",
+          "vi": "nguyên nhân, ngòi nổ",
+          "ex": [
+            {
+              "en": "Certain foods can be a trigger for allergies.",
+              "vi": "Một số thực phẩm có thể là nguyên nhân gây dị ứng."
+            },
+            {
+              "en": "The price rise was the trigger for the protests.",
+              "vi": "Việc tăng giá là ngòi nổ cho các cuộc biểu tình."
+            }
+          ],
+          "pat": [
+            "a trigger for sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "triggered (adj)"
+  ],
+  "syn": [
+    "cause",
+    "spark",
+    "set off",
+    "provoke"
+  ],
+  "opp": [
+    "prevent"
+  ]
+}

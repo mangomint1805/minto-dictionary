@@ -1,0 +1,192 @@
+{
+  "w": "shake",
+  "uk": "/ʃeɪk/",
+  "us": "/ʃeɪk/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "shook, shaken, shaking",
+      "senses": [
+        {
+          "gw": "MOVE QUICKLY",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to move up and down or from side to side with short quick movements",
+          "vi": "lắc, rung, lay",
+          "ex": [
+            {
+              "en": "Shake the bottle before use.",
+              "vi": "Lắc chai trước khi dùng."
+            },
+            {
+              "en": "The whole building shook during the earthquake.",
+              "vi": "Cả tòa nhà rung lên trong trận động đất."
+            },
+            {
+              "en": "She shook him to wake him up.",
+              "vi": "Cô ấy lay anh ta dậy."
+            }
+          ]
+        },
+        {
+          "gw": "BODY",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "if you shake, your body makes small quick movements because you are cold, afraid, etc.",
+          "vi": "run, run rẩy",
+          "ex": [
+            {
+              "en": "I was shaking with fear.",
+              "vi": "Tôi run lên vì sợ."
+            },
+            {
+              "en": "His hands shook as he opened the letter.",
+              "vi": "Tay anh ấy run run khi mở lá thư."
+            }
+          ],
+          "pat": [
+            "shake with fear/cold/anger"
+          ]
+        },
+        {
+          "gw": "HEAD",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to shake your head means to move it from side to side to say 'no' or show surprise or sadness",
+          "vi": "lắc đầu",
+          "ex": [
+            {
+              "en": "He shook his head and said nothing.",
+              "vi": "Anh ấy lắc đầu và không nói gì."
+            },
+            {
+              "en": "She shook her head in disbelief.",
+              "vi": "Cô ấy lắc đầu không tin nổi."
+            }
+          ]
+        },
+        {
+          "gw": "HANDS",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to hold someone's hand and move it up and down as a greeting or agreement",
+          "vi": "bắt tay",
+          "ex": [
+            {
+              "en": "They shook hands and smiled.",
+              "vi": "Họ bắt tay và mỉm cười."
+            },
+            {
+              "en": "He shook my hand firmly.",
+              "vi": "Ông ấy bắt tay tôi chặt."
+            }
+          ],
+          "pat": [
+            "shake hands (with sb)",
+            "shake sb's hand"
+          ]
+        },
+        {
+          "gw": "UPSET",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make someone feel shocked and upset, or less confident",
+          "vi": "làm bàng hoàng, làm lung lay",
+          "ex": [
+            {
+              "en": "She was badly shaken by the accident.",
+              "vi": "Cô ấy bị sốc nặng sau vụ tai nạn."
+            },
+            {
+              "en": "Nothing could shake his belief in her.",
+              "vi": "Không gì có thể lay chuyển niềm tin của anh ấy vào cô."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "shake off",
+          "def": "to get rid of an illness, problem or someone following you",
+          "vi": "rũ bỏ, thoát khỏi",
+          "ex": "I can't shake off this cold."
+        },
+        {
+          "p": "shake up",
+          "def": "to make big changes to an organization",
+          "vi": "cải tổ mạnh",
+          "ex": "The new boss shook up the whole department."
+        },
+        {
+          "p": "shake a leg",
+          "def": "(informal) to hurry",
+          "vi": "nhanh lên",
+          "ex": "Shake a leg, or we'll miss the train!"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shakes",
+      "senses": [
+        {
+          "gw": "MOVEMENT",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "the action of shaking something",
+          "vi": "cái lắc, sự rung",
+          "ex": [
+            {
+              "en": "Give the bottle a good shake.",
+              "vi": "Lắc mạnh chai một cái."
+            },
+            {
+              "en": "He said no with a shake of his head.",
+              "vi": "Anh ấy lắc đầu từ chối."
+            }
+          ]
+        },
+        {
+          "gw": "DRINK",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a milkshake",
+          "vi": "sữa lắc",
+          "ex": [
+            {
+              "en": "a chocolate shake",
+              "vi": "sữa lắc sô-cô-la"
+            },
+            {
+              "en": "I'll have a burger and a shake.",
+              "vi": "Cho tôi một bánh mì kẹp và một ly sữa lắc."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "no great shakes",
+          "def": "(informal) not very good",
+          "vi": "chẳng giỏi giang gì",
+          "ex": "I'm no great shakes at cooking."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shaky (adj)",
+    "shaken (adj)",
+    "shake-up (n)",
+    "milkshake (n)"
+  ],
+  "syn": [
+    "tremble",
+    "rock",
+    "vibrate"
+  ],
+  "opp": [
+    "steady"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "w": "fence",
+  "uk": "/fens/",
+  "us": "/fens/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BARRIER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a structure made of wood, wire or metal that divides two areas of land",
+          "vi": "hàng rào",
+          "ex": [
+            {
+              "en": "There's a wooden fence around the garden.",
+              "vi": "Có một hàng rào gỗ quanh khu vườn."
+            },
+            {
+              "en": "The dog jumped over the fence.",
+              "vi": "Con chó nhảy qua hàng rào."
+            },
+            {
+              "en": "They put up a fence to keep animals out.",
+              "vi": "Họ dựng hàng rào để ngăn thú vật vào."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fence",
+              "w": [
+                "wooden",
+                "high",
+                "electric",
+                "wire",
+                "garden"
+              ]
+            },
+            {
+              "t": "Động từ + fence",
+              "w": [
+                "put up",
+                "build",
+                "climb",
+                "jump over",
+                "paint"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CRIMINAL",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "someone who buys and sells stolen goods (informal)",
+          "vi": "kẻ tiêu thụ đồ ăn cắp",
+          "ex": [
+            {
+              "en": "The thieves sold the jewellery to a fence.",
+              "vi": "Bọn trộm bán số trang sức cho kẻ tiêu thụ đồ gian."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "sit on the fence",
+          "def": "to avoid choosing between two sides in an argument",
+          "vi": "đứng giữa, ba phải, không ngả về bên nào",
+          "ex": "You can't sit on the fence forever — you need to decide."
+        },
+        {
+          "p": "mend fences",
+          "def": "to try to become friends with someone again after an argument",
+          "vi": "hàn gắn quan hệ",
+          "ex": "He called her to mend fences after the fight."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "senses": [
+        {
+          "gw": "PUT FENCE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to put a fence around an area",
+          "vi": "rào lại",
+          "ex": [
+            {
+              "en": "The field has been fenced off.",
+              "vi": "Cánh đồng đã được rào lại."
+            }
+          ],
+          "pat": [
+            "fence sth (off/in)"
+          ]
+        },
+        {
+          "gw": "SPORT",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to fight with a long thin sword as a sport",
+          "vi": "đấu kiếm",
+          "ex": [
+            {
+              "en": "She fenced for her university team.",
+              "vi": "Cô ấy đấu kiếm cho đội tuyển trường đại học."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fencing (n)"
+  ],
+  "syn": [
+    "barrier",
+    "railing",
+    "wall"
+  ],
+  "opp": [],
+  "note": "\"Sit on the fence\" không phải ngồi trên hàng rào theo nghĩa đen mà là không chịu đưa ra lập trường."
+}

@@ -1,0 +1,166 @@
+{
+  "w": "dish",
+  "uk": "/dɪʃ/",
+  "us": "/dɪʃ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FOOD",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "food prepared in a particular way as part of a meal",
+          "vi": "món ăn",
+          "ex": [
+            {
+              "en": "Phở is a popular Vietnamese dish.",
+              "vi": "Phở là món ăn Việt Nam phổ biến."
+            },
+            {
+              "en": "This restaurant serves vegetarian dishes.",
+              "vi": "Nhà hàng này phục vụ món chay."
+            },
+            {
+              "en": "The main dish was chicken with rice.",
+              "vi": "Món chính là gà với cơm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + dish",
+              "w": [
+                "main",
+                "side",
+                "traditional",
+                "national",
+                "vegetarian",
+                "favourite"
+              ]
+            },
+            {
+              "t": "Động từ + dish",
+              "w": [
+                "cook",
+                "prepare",
+                "serve",
+                "try",
+                "order"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONTAINER",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a container, usually curved, for cooking or serving food",
+          "vi": "đĩa, khay, đĩa sâu lòng",
+          "ex": [
+            {
+              "en": "Put the potatoes in a baking dish.",
+              "vi": "Cho khoai tây vào khay nướng."
+            },
+            {
+              "en": "She passed me a dish of olives.",
+              "vi": "Cô ấy đưa tôi một đĩa ô liu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + dish",
+              "w": [
+                "serving",
+                "baking",
+                "soap",
+                "pie"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PLATES",
+          "lv": "A2",
+          "gram": "[plural]",
+          "def": "all the plates, bowls, etc. that have been used for a meal",
+          "vi": "bát đĩa (cần rửa)",
+          "ex": [
+            {
+              "en": "It's your turn to do the dishes.",
+              "vi": "Đến lượt bạn rửa bát rồi."
+            },
+            {
+              "en": "Leave the dishes — I'll wash them later.",
+              "vi": "Cứ để bát đĩa đó, lát tôi rửa."
+            }
+          ],
+          "pat": [
+            "do/wash the dishes"
+          ]
+        },
+        {
+          "gw": "SATELLITE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a round piece of equipment that receives television signals",
+          "vi": "chảo vệ tinh",
+          "ex": [
+            {
+              "en": "They put a satellite dish on the roof.",
+              "vi": "Họ lắp chảo vệ tinh trên mái nhà."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "senses": [
+        {
+          "gw": "SERVE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(dish sth up/out) to put food onto plates; to give out a lot of something",
+          "vi": "múc ra đĩa, phát ra",
+          "ex": [
+            {
+              "en": "Can you dish up the rice?",
+              "vi": "Bạn xới cơm ra được không?"
+            }
+          ],
+          "pat": [
+            "dish sth up",
+            "dish sth out"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "dish sth out",
+          "def": "to give out something, especially criticism or advice, freely",
+          "vi": "phát ra; chỉ trích (người khác)",
+          "ex": "He likes to dish out advice but never takes it."
+        },
+        {
+          "p": "dish up",
+          "def": "to serve food onto plates",
+          "vi": "múc thức ăn ra đĩa",
+          "ex": "I'll dish up while you set the table."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dishwasher (n)",
+    "dishcloth (n)"
+  ],
+  "syn": [
+    "plate",
+    "bowl",
+    "meal",
+    "course"
+  ],
+  "opp": [],
+  "note": "\"Dish\" là MÓN ăn (a fish dish) hoặc cái đĩa/khay; \"do the dishes\" = rửa bát. Đĩa phẳng thường gọi là \"plate\"."
+}

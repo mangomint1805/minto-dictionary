@@ -1,0 +1,122 @@
+{
+  "w": "underground",
+  "uk": "/ˌʌn.dəˈɡraʊnd/",
+  "us": "/ˌʌn.dɚˈɡraʊnd/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BELOW GROUND",
+          "lv": "B1",
+          "def": "under the surface of the ground",
+          "vi": "dưới mặt đất, ngầm",
+          "ex": [
+            {
+              "en": "an underground car park",
+              "vi": "bãi đỗ xe ngầm"
+            },
+            {
+              "en": "underground water",
+              "vi": "nước ngầm"
+            }
+          ]
+        },
+        {
+          "gw": "SECRET",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "secret and illegal, or not part of the official culture",
+          "vi": "bí mật, hoạt động ngầm",
+          "ex": [
+            {
+              "en": "an underground movement",
+              "vi": "phong trào hoạt động bí mật"
+            },
+            {
+              "en": "underground music",
+              "vi": "nhạc 'underground' (ngoài dòng chính thống)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "BELOW GROUND",
+          "lv": "B1",
+          "def": "below the surface of the ground",
+          "vi": "ở dưới đất",
+          "ex": [
+            {
+              "en": "The cables are buried underground.",
+              "vi": "Dây cáp được chôn ngầm dưới đất."
+            },
+            {
+              "en": "Moles live underground.",
+              "vi": "Chuột chũi sống dưới lòng đất."
+            }
+          ]
+        },
+        {
+          "gw": "IN SECRET",
+          "lv": "C1",
+          "def": "into a secret place to hide",
+          "vi": "vào bí mật",
+          "ex": [
+            {
+              "en": "The rebels went underground.",
+              "vi": "Quân nổi dậy chuyển sang hoạt động bí mật."
+            },
+            {
+              "en": "He was forced to go underground.",
+              "vi": "Ông ta buộc phải lẩn trốn."
+            }
+          ],
+          "pat": [
+            "go underground"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "TRAIN",
+          "lv": "A2",
+          "gram": "[S]",
+          "def": "(UK) a railway system under the ground in a city",
+          "vi": "tàu điện ngầm",
+          "ex": [
+            {
+              "en": "We took the underground to Oxford Street.",
+              "vi": "Chúng tôi đi tàu điện ngầm tới phố Oxford."
+            },
+            {
+              "en": "the London Underground",
+              "vi": "hệ thống tàu điện ngầm London"
+            }
+          ],
+          "pat": [
+            "on/by the underground"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "subway (Anh-Mỹ)",
+    "metro",
+    "the Tube"
+  ],
+  "opp": [
+    "overground",
+    "above ground"
+  ],
+  "note": "Tàu điện ngầm: Anh-Anh = the underground / the Tube (London), Anh-Mỹ = subway, nhiều thành phố khác = metro."
+}

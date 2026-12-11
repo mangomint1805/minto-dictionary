@@ -1,0 +1,114 @@
+{
+  "w": "encounter",
+  "uk": "/ɪnˈkaʊn.tər/",
+  "us": "/ɪnˈkaʊn.t̬ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "encountered, encountered, encountering",
+      "senses": [
+        {
+          "gw": "PROBLEM",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to experience or have to deal with something, especially something unpleasant",
+          "vi": "gặp phải, đối mặt với",
+          "ex": [
+            {
+              "en": "We encountered a few problems on the way.",
+              "vi": "Trên đường đi chúng tôi gặp phải vài trục trặc."
+            },
+            {
+              "en": "Students often encounter difficulties with grammar.",
+              "vi": "Học viên thường gặp khó khăn với ngữ pháp."
+            }
+          ],
+          "col": [
+            {
+              "t": "encounter + danh từ",
+              "w": [
+                "problems",
+                "difficulties",
+                "resistance",
+                "opposition"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEET",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to meet someone or find something, especially unexpectedly",
+          "vi": "tình cờ gặp",
+          "ex": [
+            {
+              "en": "It was the first time I had encountered such kindness.",
+              "vi": "Đó là lần đầu tiên tôi gặp được sự tử tế như vậy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MEETING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an occasion when you meet someone or experience something, especially unexpectedly",
+          "vi": "cuộc gặp gỡ (tình cờ)",
+          "ex": [
+            {
+              "en": "I had a strange encounter with a stranger on the train.",
+              "vi": "Tôi có một cuộc gặp lạ lùng với một người lạ trên tàu."
+            },
+            {
+              "en": "This was my first encounter with Vietnamese food.",
+              "vi": "Đó là lần đầu tôi được biết đến món ăn Việt."
+            }
+          ],
+          "pat": [
+            "encounter with sb/sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + encounter",
+              "w": [
+                "chance",
+                "brief",
+                "close",
+                "first",
+                "strange"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FIGHT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a fight or difficult meeting between people or teams",
+          "vi": "cuộc chạm trán, cuộc đụng độ",
+          "ex": [
+            {
+              "en": "a violent encounter between police and protesters",
+              "vi": "cuộc đụng độ dữ dội giữa cảnh sát và người biểu tình"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "meet",
+    "face",
+    "come across",
+    "meeting"
+  ],
+  "opp": [],
+  "note": "\"Encounter\" là ngoại động từ: encounter a problem (KHÔNG có \"with\"). Danh từ thì có \"with\": an encounter with a bear."
+}

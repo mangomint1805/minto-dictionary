@@ -1,0 +1,81 @@
+{
+  "w": "taxi",
+  "uk": "/ˈtæk.si/",
+  "us": "/ˈtæk.si/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: taxis",
+      "senses": [
+        {
+          "gw": "CAR",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a car with a driver that you pay to take you somewhere",
+          "vi": "xe taxi",
+          "ex": [
+            {
+              "en": "Let's take a taxi to the airport.",
+              "vi": "Mình đi taxi ra sân bay nhé."
+            },
+            {
+              "en": "I called a taxi but it didn't come.",
+              "vi": "Tôi gọi taxi nhưng xe không đến."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + taxi",
+              "w": [
+                "take",
+                "get",
+                "call",
+                "book",
+                "hail"
+              ]
+            },
+            {
+              "t": "taxi + danh từ",
+              "w": [
+                "driver",
+                "rank",
+                "fare",
+                "stand"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "taxied, taxied, taxiing",
+      "senses": [
+        {
+          "gw": "PLANE",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(of a plane) to move slowly on the ground before taking off or after landing",
+          "vi": "(máy bay) lăn bánh",
+          "ex": [
+            {
+              "en": "The plane taxied to the runway.",
+              "vi": "Máy bay lăn bánh ra đường băng."
+            },
+            {
+              "en": "Please stay seated while the aircraft is taxiing.",
+              "vi": "Vui lòng ngồi yên khi máy bay đang lăn bánh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "cab"
+  ],
+  "opp": [],
+  "note": "Nói take a taxi / go by taxi (KHÔNG nói \"go by a taxi\" hay \"ride taxi\")."
+}

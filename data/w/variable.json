@@ -1,0 +1,121 @@
+{
+  "w": "variable",
+  "uk": "/ˈveə.ri.ə.bəl/",
+  "us": "/ˈver.i.ə.bəl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CHANGING",
+          "lv": "B2",
+          "def": "likely to change often; not staying the same",
+          "vi": "hay thay đổi, thất thường",
+          "ex": [
+            {
+              "en": "The weather here is very variable in spring.",
+              "vi": "Thời tiết ở đây rất thất thường vào mùa xuân."
+            },
+            {
+              "en": "The quality of the food is variable.",
+              "vi": "Chất lượng đồ ăn lúc được lúc không."
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + variable",
+              "w": [
+                "highly",
+                "extremely",
+                "very"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CAN BE CHANGED",
+          "lv": "C1",
+          "def": "able to be changed or adjusted",
+          "vi": "có thể điều chỉnh",
+          "ex": [
+            {
+              "en": "The fan has variable speed settings.",
+              "vi": "Quạt có nhiều mức tốc độ điều chỉnh được."
+            },
+            {
+              "en": "The loan has a variable interest rate.",
+              "vi": "Khoản vay có lãi suất thả nổi."
+            }
+          ],
+          "col": [
+            {
+              "t": "variable + danh từ",
+              "w": [
+                "rate",
+                "speed",
+                "cost"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: variables",
+      "senses": [
+        {
+          "gw": "FACTOR",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a number, amount or situation that can change and that affects the result of something",
+          "vi": "biến số, yếu tố thay đổi",
+          "ex": [
+            {
+              "en": "Weather is an important variable in farming.",
+              "vi": "Thời tiết là một biến số quan trọng trong nông nghiệp."
+            },
+            {
+              "en": "The study controlled for variables such as age and income.",
+              "vi": "Nghiên cứu đã kiểm soát các biến như tuổi và thu nhập."
+            },
+            {
+              "en": "In the equation, x is a variable.",
+              "vi": "Trong phương trình, x là biến số."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + variable",
+              "w": [
+                "key",
+                "important",
+                "independent",
+                "dependent"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "vary (v)",
+    "variation (n)",
+    "variety (n)",
+    "various (adj)",
+    "variability (n)"
+  ],
+  "syn": [
+    "changeable",
+    "unstable",
+    "factor"
+  ],
+  "opp": [
+    "constant",
+    "fixed",
+    "stable"
+  ],
+  "note": "Phân biệt: variable (hay thay đổi) – various (nhiều loại khác nhau) – varied (đa dạng)."
+}

@@ -1,0 +1,87 @@
+{
+  "w": "cow",
+  "uk": "/kaʊ/",
+  "us": "/kaʊ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cows",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a large female farm animal kept for its milk or meat",
+          "vi": "con bò (cái)",
+          "ex": [
+            {
+              "en": "The farmer milks the cows every morning.",
+              "vi": "Người nông dân vắt sữa bò mỗi sáng."
+            },
+            {
+              "en": "Cows were eating grass in the field.",
+              "vi": "Những con bò đang ăn cỏ trên đồng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cow",
+              "w": [
+                "dairy",
+                "milk",
+                "sacred"
+              ]
+            },
+            {
+              "t": "Động từ + cow",
+              "w": [
+                "milk",
+                "keep",
+                "raise"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FEMALE ANIMAL",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the female of some large animals, such as elephants or whales",
+          "vi": "con cái (voi, cá voi...)",
+          "ex": [
+            {
+              "en": "A cow elephant protected her baby.",
+              "vi": "Một con voi cái bảo vệ con của nó."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "till the cows come home",
+          "def": "for a very long time",
+          "vi": "mãi mãi, dài dài",
+          "ex": "You can argue till the cows come home, but I won't change my mind."
+        },
+        {
+          "p": "a sacred cow",
+          "def": "an idea or system that people do not dare to criticize",
+          "vi": "điều bất khả xâm phạm",
+          "ex": "The health service is a political sacred cow."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cowboy (n)",
+    "bull (n: bò đực)",
+    "calf (n: bê)",
+    "beef (n: thịt bò)"
+  ],
+  "syn": [
+    "cattle"
+  ],
+  "opp": [],
+  "note": "cow là bò cái; bò đực là bull; thịt bò là beef (không nói \"cow meat\")."
+}

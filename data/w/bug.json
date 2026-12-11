@@ -1,0 +1,166 @@
+{
+  "w": "bug",
+  "uk": "/bʌɡ/",
+  "us": "/bʌɡ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "INSECT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a very small insect",
+          "vi": "con bọ, côn trùng",
+          "ex": [
+            {
+              "en": "There are bugs all over the kitchen.",
+              "vi": "Có bọ khắp nhà bếp."
+            },
+            {
+              "en": "The kids collected bugs in the garden.",
+              "vi": "Bọn trẻ bắt côn trùng trong vườn."
+            }
+          ]
+        },
+        {
+          "gw": "ILLNESS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an illness caused by a virus or bacteria that is not serious (informal)",
+          "vi": "bệnh vặt, vi-rút",
+          "ex": [
+            {
+              "en": "I think I've caught a stomach bug.",
+              "vi": "Chắc tôi bị đau bụng do nhiễm vi-rút rồi."
+            },
+            {
+              "en": "There's a bug going around the office.",
+              "vi": "Có một loại bệnh vặt đang lây khắp văn phòng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + bug",
+              "w": [
+                "stomach",
+                "tummy",
+                "flu",
+                "nasty"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a mistake in a computer program that stops it working correctly",
+          "vi": "lỗi (phần mềm)",
+          "ex": [
+            {
+              "en": "The update fixes several bugs.",
+              "vi": "Bản cập nhật sửa một số lỗi."
+            },
+            {
+              "en": "There's a bug in the app that makes it crash.",
+              "vi": "Ứng dụng có lỗi khiến nó bị treo."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bug",
+              "w": [
+                "fix",
+                "find",
+                "report",
+                "contain"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ENTHUSIASM",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "a sudden strong interest in something (informal)",
+          "vi": "niềm đam mê (bất chợt), cơn nghiện",
+          "ex": [
+            {
+              "en": "She caught the travel bug after her first trip abroad.",
+              "vi": "Sau chuyến đi nước ngoài đầu tiên, cô ấy mê du lịch luôn."
+            }
+          ],
+          "pat": [
+            "catch/get the (noun) bug"
+          ]
+        },
+        {
+          "gw": "DEVICE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small device used to secretly listen to people's conversations",
+          "vi": "thiết bị nghe lén",
+          "ex": [
+            {
+              "en": "Police found a bug in his phone.",
+              "vi": "Cảnh sát tìm thấy thiết bị nghe lén trong điện thoại anh ta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bugged, bugged, bugging",
+      "senses": [
+        {
+          "gw": "ANNOY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to annoy or worry someone (informal)",
+          "vi": "làm phiền, làm khó chịu",
+          "ex": [
+            {
+              "en": "Stop bugging me — I'm busy!",
+              "vi": "Đừng làm phiền tớ nữa, tớ đang bận!"
+            },
+            {
+              "en": "It really bugs me when people are late.",
+              "vi": "Tôi rất khó chịu khi người ta đến muộn."
+            }
+          ],
+          "pat": [
+            "it bugs sb that/when…"
+          ]
+        },
+        {
+          "gw": "LISTEN SECRETLY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put a secret listening device somewhere",
+          "vi": "đặt máy nghe lén",
+          "ex": [
+            {
+              "en": "They suspected that their office had been bugged.",
+              "vi": "Họ nghi văn phòng đã bị đặt máy nghe lén."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "debug (v)",
+    "bugged (adj)"
+  ],
+  "syn": [
+    "insect",
+    "virus",
+    "glitch",
+    "annoy"
+  ],
+  "opp": [],
+  "note": "\"Bug\" (Anh-Mỹ) hay dùng cho mọi loại côn trùng nhỏ. \"Debug\" = gỡ lỗi chương trình. \"It bugs me\" = nó làm tôi bực."
+}

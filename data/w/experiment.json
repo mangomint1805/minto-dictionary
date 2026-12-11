@@ -1,0 +1,129 @@
+{
+  "w": "experiment",
+  "uk": "/ɪkˈsper.ɪ.mənt/",
+  "us": "/ɪkˈsper.ə.mənt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: experiments",
+      "senses": [
+        {
+          "gw": "TEST",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a scientific test done to find out what happens or to prove something",
+          "vi": "thí nghiệm",
+          "ex": [
+            {
+              "en": "We did an experiment in the chemistry lab.",
+              "vi": "Chúng tôi làm thí nghiệm trong phòng hoá."
+            },
+            {
+              "en": "Many people are against experiments on animals.",
+              "vi": "Nhiều người phản đối thí nghiệm trên động vật."
+            }
+          ],
+          "pat": [
+            "an experiment on/with sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + experiment",
+              "w": [
+                "do",
+                "carry out",
+                "conduct",
+                "perform",
+                "repeat"
+              ]
+            },
+            {
+              "t": "Tính từ + experiment",
+              "w": [
+                "scientific",
+                "simple",
+                "laboratory",
+                "controlled"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NEW IDEA",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a test of a new idea or way of doing something to see if it works",
+          "vi": "sự thử nghiệm, cuộc thử",
+          "ex": [
+            {
+              "en": "As an experiment, we tried studying with music.",
+              "vi": "Để thử, chúng tôi học bài có nghe nhạc."
+            },
+            {
+              "en": "The four-day week is just an experiment.",
+              "vi": "Tuần làm việc bốn ngày chỉ là thử nghiệm."
+            }
+          ],
+          "pat": [
+            "as an experiment",
+            "an experiment in sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "experimented, experimented, experimenting",
+      "senses": [
+        {
+          "gw": "TRY",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to try new things or ways of doing something to see what they are like",
+          "vi": "thử, thử nghiệm",
+          "ex": [
+            {
+              "en": "She likes to experiment with new recipes.",
+              "vi": "Cô ấy thích thử các công thức nấu ăn mới."
+            },
+            {
+              "en": "Many teenagers experiment with different styles.",
+              "vi": "Nhiều bạn trẻ thử nghiệm các phong cách khác nhau."
+            }
+          ],
+          "pat": [
+            "experiment with sth"
+          ]
+        },
+        {
+          "gw": "SCIENCE",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to do scientific tests",
+          "vi": "làm thí nghiệm",
+          "ex": [
+            {
+              "en": "Scientists experimented on mice.",
+              "vi": "Các nhà khoa học làm thí nghiệm trên chuột."
+            }
+          ],
+          "pat": [
+            "experiment on sb/sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "experimental (adj)",
+    "experimentation (n)"
+  ],
+  "syn": [
+    "test",
+    "trial",
+    "try"
+  ],
+  "opp": [],
+  "note": "Nói do/carry out/conduct an experiment, KHÔNG nói \"make an experiment\". Đừng nhầm experiment (thí nghiệm) với experience (kinh nghiệm, trải nghiệm)."
+}

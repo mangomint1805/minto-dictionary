@@ -1,0 +1,78 @@
+{
+  "w": "transmission",
+  "uk": "/trænzˈmɪʃ.ən/",
+  "us": "/trænsˈmɪʃ.ən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: transmissions",
+      "senses": [
+        {
+          "gw": "SPREADING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the process of passing something, such as a disease or information, from one person or place to another",
+          "vi": "sự lây truyền, truyền tải",
+          "ex": [
+            {
+              "en": "the transmission of the virus",
+              "vi": "sự lây truyền của vi-rút"
+            },
+            {
+              "en": "data transmission",
+              "vi": "truyền dữ liệu"
+            }
+          ],
+          "pat": [
+            "the transmission of sth"
+          ]
+        },
+        {
+          "gw": "BROADCAST",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the act of broadcasting something on radio or television, or a programme that is broadcast",
+          "vi": "sự phát sóng; chương trình phát sóng",
+          "ex": [
+            {
+              "en": "The transmission was interrupted by a storm.",
+              "vi": "Việc phát sóng bị gián đoạn do bão."
+            },
+            {
+              "en": "live transmission",
+              "vi": "phát sóng trực tiếp"
+            }
+          ]
+        },
+        {
+          "gw": "IN VEHICLE",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the parts of a vehicle that carry power from the engine to the wheels",
+          "vi": "hộp số, bộ truyền động",
+          "ex": [
+            {
+              "en": "a car with automatic transmission",
+              "vi": "xe số tự động"
+            },
+            {
+              "en": "The transmission needs repairing.",
+              "vi": "Hộp số cần được sửa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "transmit (v)",
+    "transmitter (n)"
+  ],
+  "syn": [
+    "spread",
+    "broadcast",
+    "transfer"
+  ],
+  "opp": []
+}

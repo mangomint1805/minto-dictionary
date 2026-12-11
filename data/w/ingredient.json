@@ -1,0 +1,90 @@
+{
+  "w": "ingredient",
+  "uk": "/ɪnˈɡriː.di.ənt/",
+  "us": "/ɪnˈɡriː.di.ənt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ingredients",
+      "senses": [
+        {
+          "gw": "FOOD",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "one of the foods used to make a particular dish",
+          "vi": "nguyên liệu (nấu ăn)",
+          "ex": [
+            {
+              "en": "Mix all the ingredients in a large bowl.",
+              "vi": "Trộn tất cả nguyên liệu trong một cái bát lớn."
+            },
+            {
+              "en": "Fresh ingredients make the best food.",
+              "vi": "Nguyên liệu tươi làm nên món ăn ngon nhất."
+            },
+            {
+              "en": "What are the main ingredients of pho?",
+              "vi": "Nguyên liệu chính của phở là gì?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + ingredient",
+              "w": [
+                "fresh",
+                "main",
+                "basic",
+                "natural",
+                "local"
+              ]
+            },
+            {
+              "t": "Động từ + ingredient",
+              "w": [
+                "mix",
+                "add",
+                "combine",
+                "use"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PART",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "one of the parts or qualities needed to make something successful",
+          "vi": "yếu tố (làm nên thành công)",
+          "ex": [
+            {
+              "en": "Hard work is a key ingredient of success.",
+              "vi": "Chăm chỉ là yếu tố then chốt của thành công."
+            }
+          ],
+          "pat": [
+            "ingredient of/in/for sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + ingredient",
+              "w": [
+                "key",
+                "essential",
+                "vital",
+                "secret"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "component",
+    "element",
+    "part"
+  ],
+  "opp": []
+}

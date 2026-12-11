@@ -1,0 +1,90 @@
+{
+  "w": "interface",
+  "uk": "/ˈɪn.tə.feɪs/",
+  "us": "/ˈɪn.t̬ɚ.feɪs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: interfaces",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the way a computer program or device shows information and lets a user control it",
+          "vi": "giao diện",
+          "ex": [
+            {
+              "en": "The app has a simple, clean interface.",
+              "vi": "Ứng dụng có giao diện đơn giản, gọn gàng."
+            },
+            {
+              "en": "The new user interface is much easier to use.",
+              "vi": "Giao diện người dùng mới dễ sử dụng hơn nhiều."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + interface",
+              "w": [
+                "user",
+                "simple",
+                "friendly",
+                "graphical"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONNECTION",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a point where two systems, subjects or groups meet and affect each other",
+          "vi": "điểm giao nhau, chỗ tiếp giáp",
+          "ex": [
+            {
+              "en": "The course looks at the interface between science and art.",
+              "vi": "Khoá học xem xét điểm giao thoa giữa khoa học và nghệ thuật."
+            },
+            {
+              "en": "She works at the interface between sales and design.",
+              "vi": "Cô ấy làm việc ở vị trí kết nối giữa bộ phận bán hàng và thiết kế."
+            }
+          ],
+          "pat": [
+            "the interface between A and B"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "interfaced, interfaced, interfacing",
+      "senses": [
+        {
+          "gw": "CONNECT",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to connect with another system or to communicate with it",
+          "vi": "kết nối, giao tiếp (giữa các hệ thống)",
+          "ex": [
+            {
+              "en": "The software can interface with most printers.",
+              "vi": "Phần mềm có thể kết nối với hầu hết các loại máy in."
+            }
+          ],
+          "pat": [
+            "interface with sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "connection",
+    "link"
+  ],
+  "opp": []
+}

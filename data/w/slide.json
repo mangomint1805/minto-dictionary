@@ -1,0 +1,161 @@
+{
+  "w": "slide",
+  "uk": "/slaɪd/",
+  "us": "/slaɪd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "slid, slid, sliding",
+      "senses": [
+        {
+          "gw": "MOVE SMOOTHLY",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to move smoothly over a surface, or to make something do this",
+          "vi": "trượt, lướt",
+          "ex": [
+            {
+              "en": "The children slid down the hill on a sheet of plastic.",
+              "vi": "Bọn trẻ trượt xuống đồi trên một tấm ni-lông."
+            },
+            {
+              "en": "She slid the door open.",
+              "vi": "Cô ấy kéo trượt cửa mở ra."
+            }
+          ],
+          "pat": [
+            "slide (sth) across/down/into sth",
+            "slide sth open/shut"
+          ]
+        },
+        {
+          "gw": "MOVE QUIETLY",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to move somewhere quietly so that nobody notices",
+          "vi": "lẻn, len lén",
+          "ex": [
+            {
+              "en": "He slid into the back of the classroom.",
+              "vi": "Cậu ấy lẻn vào cuối lớp."
+            },
+            {
+              "en": "She slid the note into his pocket.",
+              "vi": "Cô ấy lén nhét mẩu giấy vào túi anh ấy."
+            }
+          ]
+        },
+        {
+          "gw": "GET WORSE",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to become lower in value or worse in quality",
+          "vi": "giảm, sa sút",
+          "ex": [
+            {
+              "en": "The price of oil continued to slide.",
+              "vi": "Giá dầu tiếp tục giảm."
+            },
+            {
+              "en": "His grades began to slide.",
+              "vi": "Điểm của cậu ấy bắt đầu sa sút."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "let sth slide",
+          "def": "to allow a situation to get worse because you do not deal with it",
+          "vi": "để mặc, bỏ qua",
+          "ex": "I've let my exercise routine slide lately."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: slides",
+      "senses": [
+        {
+          "gw": "PRESENTATION",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "one page of a computer presentation, or a small photo that you show on a screen",
+          "vi": "trang chiếu, slide",
+          "ex": [
+            {
+              "en": "Please go to the next slide.",
+              "vi": "Mời chuyển sang trang chiếu tiếp theo."
+            },
+            {
+              "en": "Her presentation had twenty slides.",
+              "vi": "Bài thuyết trình của cô ấy có hai mươi slide."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + slide",
+              "w": [
+                "show",
+                "prepare",
+                "make",
+                "click to the next"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PLAYGROUND",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a structure in a playground with a slope that children go down",
+          "vi": "cầu trượt",
+          "ex": [
+            {
+              "en": "The kids love the slide in the park.",
+              "vi": "Bọn trẻ mê cái cầu trượt trong công viên."
+            },
+            {
+              "en": "She went down the slide five times.",
+              "vi": "Cô bé trượt cầu trượt năm lần."
+            }
+          ]
+        },
+        {
+          "gw": "FALL",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "a fall in value, amount or quality",
+          "vi": "sự sụt giảm",
+          "ex": [
+            {
+              "en": "The company is trying to stop the slide in sales.",
+              "vi": "Công ty đang cố ngăn đà sụt giảm doanh số."
+            },
+            {
+              "en": "Experts expect a slide in house prices.",
+              "vi": "Các chuyên gia dự đoán giá nhà sẽ sụt giảm."
+            }
+          ],
+          "pat": [
+            "a slide in sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sliding (adj)",
+    "landslide (n)"
+  ],
+  "syn": [
+    "slip",
+    "glide",
+    "fall",
+    "drop"
+  ],
+  "opp": [
+    "rise"
+  ]
+}

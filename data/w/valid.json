@@ -1,0 +1,115 @@
+{
+  "w": "valid",
+  "uk": "/ˈvæl.ɪd/",
+  "us": "/ˈvæl.ɪd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "OFFICIAL",
+          "lv": "B2",
+          "gram": "",
+          "def": "(of a ticket or document) that can be used legally and officially",
+          "vi": "có hiệu lực, còn hạn",
+          "ex": [
+            {
+              "en": "Your passport must be valid for at least six months.",
+              "vi": "Hộ chiếu của bạn phải còn hạn ít nhất sáu tháng."
+            },
+            {
+              "en": "This ticket is valid for one month.",
+              "vi": "Vé này có giá trị trong một tháng."
+            }
+          ],
+          "pat": [
+            "valid for + thời gian",
+            "valid until + ngày"
+          ],
+          "col": [
+            {
+              "t": "valid + danh từ",
+              "w": [
+                "passport",
+                "ticket",
+                "visa",
+                "licence",
+                "ID"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REASONABLE",
+          "lv": "B2",
+          "gram": "",
+          "def": "based on good reasons or facts, and therefore acceptable",
+          "vi": "hợp lý, có cơ sở, xác đáng",
+          "ex": [
+            {
+              "en": "That's a valid point.",
+              "vi": "Đó là một ý rất xác đáng."
+            },
+            {
+              "en": "Do you have a valid reason for being late?",
+              "vi": "Bạn có lý do chính đáng cho việc đến muộn không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "valid + danh từ",
+              "w": [
+                "point",
+                "reason",
+                "argument",
+                "excuse",
+                "concern",
+                "criticism"
+              ]
+            },
+            {
+              "t": "trạng từ + valid",
+              "w": [
+                "perfectly",
+                "equally",
+                "still",
+                "scientifically"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "",
+          "def": "(of data) correct and acceptable to a computer system",
+          "vi": "hợp lệ",
+          "ex": [
+            {
+              "en": "Please enter a valid email address.",
+              "vi": "Vui lòng nhập địa chỉ email hợp lệ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "validity (n)",
+    "validate (v)",
+    "invalid (adj)"
+  ],
+  "syn": [
+    "legal",
+    "sound",
+    "reasonable",
+    "genuine"
+  ],
+  "opp": [
+    "invalid",
+    "expired"
+  ],
+  "note": "\"valid point\" = ý đúng/xác đáng, rất hay dùng khi thảo luận. Trái nghĩa invalid có nghĩa \"không hợp lệ\"."
+}

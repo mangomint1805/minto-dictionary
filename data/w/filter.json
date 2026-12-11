@@ -1,0 +1,142 @@
+{
+  "w": "filter",
+  "uk": "/ˈfɪl.tər/",
+  "us": "/ˈfɪl.tɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a device or material that lets liquid, gas or light pass through but stops solid pieces or unwanted substances",
+          "vi": "bộ lọc, màng lọc",
+          "ex": [
+            {
+              "en": "Change the water filter every three months.",
+              "vi": "Thay lõi lọc nước ba tháng một lần."
+            },
+            {
+              "en": "The air filter in the car needs cleaning.",
+              "vi": "Lọc gió của xe cần vệ sinh."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + filter",
+              "w": [
+                "water",
+                "air",
+                "coffee",
+                "oil"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER/PHOTO",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a program or effect that removes certain content or changes how an image looks",
+          "vi": "bộ lọc (thư rác, ảnh…)",
+          "ex": [
+            {
+              "en": "I always use a filter on my selfies.",
+              "vi": "Tôi luôn dùng filter cho ảnh tự sướng."
+            },
+            {
+              "en": "The email went into my spam filter.",
+              "vi": "Thư bị vào bộ lọc thư rác."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + filter",
+              "w": [
+                "spam",
+                "photo",
+                "search",
+                "content"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "filtered, filtered, filtering",
+      "senses": [
+        {
+          "gw": "CLEAN",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to pass a liquid or gas through a filter to remove unwanted substances",
+          "vi": "lọc",
+          "ex": [
+            {
+              "en": "You should filter the water before you drink it.",
+              "vi": "Bạn nên lọc nước trước khi uống."
+            }
+          ]
+        },
+        {
+          "gw": "SELECT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to remove things you do not want from a group, or to show only things that match",
+          "vi": "lọc (dữ liệu, kết quả)",
+          "ex": [
+            {
+              "en": "You can filter the results by price.",
+              "vi": "Bạn có thể lọc kết quả theo giá."
+            }
+          ],
+          "pat": [
+            "filter sth by sth"
+          ]
+        },
+        {
+          "gw": "MOVE SLOWLY",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to move or come in slowly or in small amounts",
+          "vi": "lọt vào, lan dần (ánh sáng, tin tức, đám đông)",
+          "ex": [
+            {
+              "en": "Sunlight filtered through the curtains.",
+              "vi": "Ánh nắng lọt qua rèm cửa."
+            },
+            {
+              "en": "News of the accident began to filter through.",
+              "vi": "Tin về vụ tai nạn bắt đầu lan ra."
+            }
+          ],
+          "pat": [
+            "filter in/out/through"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "filter sth out",
+          "def": "to remove something unwanted using a filter or a careful process",
+          "vi": "lọc bỏ",
+          "ex": "This app filters out junk mail."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "filtered (adj)",
+    "filtration (n)"
+  ],
+  "syn": [
+    "sieve",
+    "screen",
+    "strain"
+  ],
+  "opp": []
+}

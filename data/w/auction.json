@@ -1,0 +1,80 @@
+{
+  "w": "auction",
+  "uk": "/ˈɔːk.ʃən/",
+  "us": "/ˈɑːk.ʃən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SALE",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a public sale where things are sold to the person who offers the most money",
+          "vi": "cuộc bán đấu giá",
+          "ex": [
+            {
+              "en": "The painting was sold at auction for $2 million.",
+              "vi": "Bức tranh được bán đấu giá với giá 2 triệu đô."
+            },
+            {
+              "en": "They're holding an online auction for charity.",
+              "vi": "Họ đang tổ chức đấu giá trực tuyến để làm từ thiện."
+            }
+          ],
+          "pat": [
+            "at auction",
+            "up for auction"
+          ],
+          "col": [
+            {
+              "t": "Động từ + auction",
+              "w": [
+                "hold",
+                "sell sth at",
+                "put sth up for",
+                "go to"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "auctioned, auctioned, auctioning",
+      "senses": [
+        {
+          "gw": "SELL",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to sell something at an auction",
+          "vi": "bán đấu giá",
+          "ex": [
+            {
+              "en": "Her old guitar was auctioned for charity.",
+              "vi": "Cây đàn cũ của cô ấy được bán đấu giá làm từ thiện."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "auction sth off",
+          "def": "to sell something at an auction, usually because you need money",
+          "vi": "đem bán đấu giá",
+          "ex": "The company auctioned off its old equipment."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "auctioneer (n)"
+  ],
+  "syn": [
+    "sale"
+  ],
+  "opp": [],
+  "note": "Giới từ: sell sth AT auction / be up FOR auction."
+}

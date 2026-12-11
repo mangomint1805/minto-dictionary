@@ -1,0 +1,117 @@
+{
+  "w": "curve",
+  "uk": "/kɜːv/",
+  "us": "/kɝːv/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: curves",
+      "senses": [
+        {
+          "gw": "LINE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a line or shape that bends smoothly, like part of a circle",
+          "vi": "đường cong",
+          "ex": [
+            {
+              "en": "The road follows the curve of the river.",
+              "vi": "Con đường chạy theo đường cong của dòng sông."
+            },
+            {
+              "en": "Draw a smooth curve between the points.",
+              "vi": "Vẽ một đường cong mượt nối các điểm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + curve",
+              "w": [
+                "gentle",
+                "sharp",
+                "smooth",
+                "steep"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON GRAPH",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a line on a graph showing how something changes",
+          "vi": "đường cong (biểu đồ)",
+          "ex": [
+            {
+              "en": "Learning a new language has a steep learning curve.",
+              "vi": "Học ngôn ngữ mới có đường cong học tập dốc (lúc đầu rất khó)."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + curve",
+              "w": [
+                "learning",
+                "demand",
+                "growth"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "ahead of the curve",
+          "def": "more advanced or modern than others",
+          "vi": "đi trước xu hướng",
+          "ex": "The company has always stayed ahead of the curve."
+        },
+        {
+          "p": "throw sb a curve (ball)",
+          "def": "to surprise someone with something difficult (US)",
+          "vi": "làm ai bất ngờ với điều khó",
+          "ex": "The last question threw me a curve."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "curved, curved, curving",
+      "senses": [
+        {
+          "gw": "BEND",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to move in or have the shape of a curve",
+          "vi": "uốn cong, lượn cong",
+          "ex": [
+            {
+              "en": "The path curves around the lake.",
+              "vi": "Con đường lượn quanh hồ."
+            },
+            {
+              "en": "The ball curved into the net.",
+              "vi": "Quả bóng cong vào lưới."
+            }
+          ],
+          "pat": [
+            "curve around/round sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "curved (adj)",
+    "curvy (adj)"
+  ],
+  "syn": [
+    "bend",
+    "arc",
+    "turn"
+  ],
+  "opp": [
+    "straight line"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "w": "grid",
+  "uk": "/ɡrɪd/",
+  "us": "/ɡrɪd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: grids",
+      "senses": [
+        {
+          "gw": "PATTERN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a pattern of straight lines that cross each other to form squares",
+          "vi": "lưới ô vuông",
+          "ex": [
+            {
+              "en": "Draw a grid of ten by ten squares.",
+              "vi": "Vẽ một lưới mười nhân mười ô."
+            },
+            {
+              "en": "The streets are laid out in a grid.",
+              "vi": "Các con phố được quy hoạch theo kiểu bàn cờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "grid + danh từ",
+              "w": [
+                "pattern",
+                "system",
+                "reference"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "POWER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a system of wires that carries electricity across an area",
+          "vi": "lưới điện",
+          "ex": [
+            {
+              "en": "The village is not connected to the national grid.",
+              "vi": "Ngôi làng chưa được nối với lưới điện quốc gia."
+            },
+            {
+              "en": "Solar power is fed into the grid.",
+              "vi": "Điện mặt trời được hoà vào lưới điện."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + grid",
+              "w": [
+                "national",
+                "power",
+                "electricity"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "off-grid",
+          "def": "not connected to the public electricity supply",
+          "vi": "không dùng điện lưới, sống tự cung",
+          "ex": "They live off-grid in the mountains."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "network",
+    "lattice"
+  ],
+  "opp": []
+}

@@ -1,0 +1,90 @@
+{
+  "w": "advisory",
+  "uk": "/ədˈvaɪ.zər.i/",
+  "us": "/ədˈvaɪ.zɚ.i/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "GIVING ADVICE",
+          "lv": "C1",
+          "def": "giving advice only, without having the power to make decisions",
+          "vi": "(mang tính) tư vấn, cố vấn",
+          "ex": [
+            {
+              "en": "She works for an advisory committee on education.",
+              "vi": "Cô ấy làm việc cho một hội đồng tư vấn về giáo dục."
+            },
+            {
+              "en": "His role is purely advisory.",
+              "vi": "Vai trò của ông ấy chỉ mang tính tư vấn."
+            }
+          ],
+          "col": [
+            {
+              "t": "advisory + danh từ",
+              "w": [
+                "committee",
+                "board",
+                "group",
+                "role",
+                "service"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: advisories",
+      "senses": [
+        {
+          "gw": "WARNING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(US) an official warning or piece of advice",
+          "vi": "bản cảnh báo, khuyến cáo chính thức",
+          "ex": [
+            {
+              "en": "A travel advisory warned people not to visit the area.",
+              "vi": "Một khuyến cáo du lịch cảnh báo mọi người không đến khu vực đó."
+            },
+            {
+              "en": "The weather service issued a storm advisory.",
+              "vi": "Cơ quan khí tượng ra cảnh báo bão."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + advisory",
+              "w": [
+                "issue",
+                "lift"
+              ]
+            },
+            {
+              "t": "danh từ + advisory",
+              "w": [
+                "travel",
+                "weather",
+                "health"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "advise (v)",
+    "adviser (n)",
+    "advice (n)"
+  ],
+  "syn": [
+    "consultative"
+  ],
+  "opp": []
+}

@@ -1,0 +1,89 @@
+{
+  "w": "inventory",
+  "uk": "/ˈɪn.vən.tər.i/",
+  "us": "/ˈɪn.vən.tɔːr.i/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: inventories",
+      "senses": [
+        {
+          "gw": "LIST",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a detailed list of all the things in a place",
+          "vi": "bảng kê, danh mục (tài sản)",
+          "ex": [
+            {
+              "en": "We made an inventory of everything in the flat.",
+              "vi": "Chúng tôi lập bảng kê mọi thứ trong căn hộ."
+            },
+            {
+              "en": "The landlord gave us an inventory to sign.",
+              "vi": "Chủ nhà đưa chúng tôi bảng kê đồ đạc để ký."
+            }
+          ],
+          "pat": [
+            "inventory of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + inventory",
+              "w": [
+                "make",
+                "draw up",
+                "keep",
+                "take"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GOODS",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "all the goods that a shop or company has in stock (mainly US)",
+          "vi": "hàng tồn kho",
+          "ex": [
+            {
+              "en": "The store is reducing its inventory before the new season.",
+              "vi": "Cửa hàng đang giảm hàng tồn kho trước mùa mới."
+            },
+            {
+              "en": "We check inventory at the end of every month.",
+              "vi": "Chúng tôi kiểm kê hàng tồn cuối mỗi tháng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + inventory",
+              "w": [
+                "check",
+                "reduce",
+                "manage",
+                "control"
+              ]
+            },
+            {
+              "t": "inventory + danh từ",
+              "w": [
+                "management",
+                "control",
+                "levels"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "list",
+    "stock",
+    "record"
+  ],
+  "opp": [],
+  "note": "Anh-Anh hay dùng stock cho hàng tồn kho; Anh-Mỹ hay dùng inventory."
+}

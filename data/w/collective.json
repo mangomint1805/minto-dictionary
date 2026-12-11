@@ -1,0 +1,79 @@
+{
+  "w": "collective",
+  "uk": "/kəˈlek.tɪv/",
+  "us": "/kəˈlek.tɪv/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SHARED",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "done or shared by all the members of a group",
+          "vi": "chung, tập thể",
+          "ex": [
+            {
+              "en": "It was a collective decision.",
+              "vi": "Đó là quyết định tập thể."
+            },
+            {
+              "en": "We all have a collective responsibility to protect the planet.",
+              "vi": "Tất cả chúng ta có trách nhiệm chung bảo vệ hành tinh."
+            }
+          ],
+          "col": [
+            {
+              "t": "collective + danh từ",
+              "w": [
+                "decision",
+                "responsibility",
+                "effort",
+                "memory",
+                "action"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: collectives",
+      "senses": [
+        {
+          "gw": "GROUP",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a business or group owned and run by the people who work in it",
+          "vi": "tập thể, hợp tác xã",
+          "ex": [
+            {
+              "en": "She works for an artists' collective.",
+              "vi": "Cô ấy làm việc trong một nhóm nghệ sĩ cùng hoạt động."
+            },
+            {
+              "en": "The farm is run as a collective.",
+              "vi": "Trang trại được điều hành theo kiểu hợp tác xã."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "collectively (adv)",
+    "collect (v)",
+    "collection (n)"
+  ],
+  "syn": [
+    "joint",
+    "shared",
+    "common"
+  ],
+  "opp": [
+    "individual"
+  ],
+  "note": "Ngữ pháp: collective noun = danh từ tập hợp (team, family, class)."
+}

@@ -1,0 +1,139 @@
+{
+  "w": "swim",
+  "uk": "/swɪm/",
+  "us": "/swɪm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "swam, swum, swimming",
+      "senses": [
+        {
+          "gw": "MOVE IN WATER",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to move through water by moving your arms and legs",
+          "vi": "bơi",
+          "ex": [
+            {
+              "en": "Can you swim?",
+              "vi": "Bạn biết bơi không?"
+            },
+            {
+              "en": "We swam in the sea every morning.",
+              "vi": "Sáng nào chúng tôi cũng bơi ở biển."
+            },
+            {
+              "en": "She swims 20 lengths of the pool every day.",
+              "vi": "Mỗi ngày cô ấy bơi 20 vòng hồ."
+            }
+          ],
+          "pat": [
+            "go swimming",
+            "swim across sth",
+            "swim + khoảng cách"
+          ],
+          "col": [
+            {
+              "t": "swim + danh từ",
+              "w": [
+                "lengths",
+                "the Channel",
+                "a race"
+              ]
+            },
+            {
+              "t": "Kiểu bơi",
+              "w": [
+                "breaststroke",
+                "backstroke",
+                "front crawl",
+                "butterfly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DIZZY",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to feel confused or dizzy, as if things are moving",
+          "vi": "choáng váng, quay cuồng",
+          "ex": [
+            {
+              "en": "My head was swimming after so many numbers.",
+              "vi": "Đầu tôi quay cuồng sau ngần ấy con số."
+            },
+            {
+              "en": "The room began to swim.",
+              "vi": "Căn phòng bắt đầu quay mòng mòng."
+            }
+          ]
+        },
+        {
+          "gw": "COVERED IN LIQUID",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to be covered with or full of liquid",
+          "vi": "ngập, đẫm",
+          "ex": [
+            {
+              "en": "The pasta was swimming in oil.",
+              "vi": "Món mì ngập trong dầu."
+            }
+          ],
+          "pat": [
+            "be swimming in sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "swim against the tide",
+          "def": "to do the opposite of what most people do",
+          "vi": "đi ngược dòng",
+          "ex": "He's always swum against the tide in politics."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ACTIVITY",
+          "lv": "A2",
+          "gram": "[C usually singular]",
+          "def": "a period of time spent swimming",
+          "vi": "lần bơi, buổi bơi",
+          "ex": [
+            {
+              "en": "Let's go for a swim.",
+              "vi": "Đi bơi đi."
+            },
+            {
+              "en": "I had a quick swim before breakfast.",
+              "vi": "Tôi bơi một chút trước bữa sáng."
+            }
+          ],
+          "pat": [
+            "go for a swim",
+            "have a swim"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "swimmer (n)",
+    "swimming (n)",
+    "swimsuit (n)",
+    "swimming pool (n)"
+  ],
+  "syn": [
+    "bathe"
+  ],
+  "opp": [
+    "sink"
+  ],
+  "note": "Bất quy tắc: swim – swam – swum (KHÔNG \"swimmed\"). Gấp đôi m: swimming, swimmer. \"Go swimming\" (KHÔNG \"go to swim\")."
+}

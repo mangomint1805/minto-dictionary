@@ -1,0 +1,132 @@
+{
+  "w": "bat",
+  "uk": "/bæt/",
+  "us": "/bæt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bats",
+      "senses": [
+        {
+          "gw": "SPORT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a piece of wood used for hitting the ball in sports such as baseball and cricket",
+          "vi": "cây gậy (bóng chày, cricket); vợt (bóng bàn)",
+          "ex": [
+            {
+              "en": "He swung the bat and hit the ball.",
+              "vi": "Anh ấy vung gậy và đánh trúng bóng."
+            },
+            {
+              "en": "I need a new table tennis bat.",
+              "vi": "Tôi cần một cây vợt bóng bàn mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + bat",
+              "w": [
+                "baseball",
+                "cricket",
+                "table tennis"
+              ]
+            },
+            {
+              "t": "Động từ + bat",
+              "w": [
+                "swing",
+                "hold"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ANIMAL",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a small animal like a mouse with wings that flies at night",
+          "vi": "con dơi",
+          "ex": [
+            {
+              "en": "Bats sleep upside down during the day.",
+              "vi": "Dơi ngủ treo ngược vào ban ngày."
+            },
+            {
+              "en": "There are bats living in the cave.",
+              "vi": "Có dơi sống trong hang."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "off your own bat",
+          "def": "(UK) without anyone asking you to",
+          "vi": "tự nguyện, tự ý",
+          "ex": "She cleaned the room off her own bat."
+        },
+        {
+          "p": "as blind as a bat",
+          "def": "not able to see well",
+          "vi": "mắt kém như dơi",
+          "ex": "Without my glasses I'm as blind as a bat."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "batted, batted, batting",
+      "senses": [
+        {
+          "gw": "HIT BALL",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to hit the ball with a bat, or to have a turn at hitting the ball",
+          "vi": "đánh bóng (bằng gậy), đến lượt đánh",
+          "ex": [
+            {
+              "en": "Our team is batting first.",
+              "vi": "Đội chúng tôi đánh trước."
+            },
+            {
+              "en": "He batted well in the last game.",
+              "vi": "Anh ấy đánh bóng tốt ở trận vừa rồi."
+            }
+          ]
+        },
+        {
+          "gw": "EYES",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "not bat an eye/eyelid: to show no surprise or worry",
+          "vi": "(không) chớp mắt, (không) tỏ ra ngạc nhiên",
+          "ex": [
+            {
+              "en": "She didn't bat an eyelid when she heard the price.",
+              "vi": "Nghe giá mà cô ấy chẳng hề chớp mắt."
+            },
+            {
+              "en": "He told the lie without batting an eye.",
+              "vi": "Anh ta nói dối mà mặt không biến sắc."
+            }
+          ],
+          "pat": [
+            "not bat an eye/eyelid"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "batter (n)",
+    "batting (n)"
+  ],
+  "syn": [
+    "racket",
+    "club"
+  ],
+  "opp": [],
+  "note": "Vợt cầu lông/quần vợt là racket; bat dùng cho bóng bàn (UK), bóng chày, cricket."
+}

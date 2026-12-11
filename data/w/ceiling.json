@@ -1,0 +1,93 @@
+{
+  "w": "ceiling",
+  "uk": "/ˈsiː.lɪŋ/",
+  "us": "/ˈsiː.lɪŋ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ceilings",
+      "senses": [
+        {
+          "gw": "ROOM",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "the inside surface at the top of a room",
+          "vi": "trần nhà",
+          "ex": [
+            {
+              "en": "There's a fan on the ceiling.",
+              "vi": "Có một cái quạt trên trần nhà."
+            },
+            {
+              "en": "The rooms have very high ceilings.",
+              "vi": "Các phòng có trần rất cao."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + ceiling",
+              "w": [
+                "high",
+                "low"
+              ]
+            },
+            {
+              "t": "ceiling + danh từ",
+              "w": [
+                "fan",
+                "light"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIMIT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an upper limit on the amount of something",
+          "vi": "mức trần, giới hạn trên",
+          "ex": [
+            {
+              "en": "The government set a ceiling on rice prices.",
+              "vi": "Chính phủ đặt mức trần cho giá gạo."
+            },
+            {
+              "en": "There is a ceiling of 20 students per class.",
+              "vi": "Mỗi lớp tối đa 20 học viên."
+            }
+          ],
+          "pat": [
+            "a ceiling on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + ceiling",
+              "w": [
+                "set",
+                "impose",
+                "raise"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "glass ceiling",
+          "def": "an unofficial barrier that stops women or minority groups from getting top jobs",
+          "vi": "rào cản vô hình (trong thăng tiến)",
+          "ex": "She was the first woman to break the glass ceiling in the company."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "limit",
+    "cap"
+  ],
+  "opp": [
+    "floor"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "w": "pen",
+  "uk": "/pen/",
+  "us": "/pen/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pens",
+      "senses": [
+        {
+          "gw": "FOR WRITING",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a long thin object used for writing or drawing with ink",
+          "vi": "bút (mực, bi)",
+          "ex": [
+            {
+              "en": "Can I borrow your pen?",
+              "vi": "Mình mượn bút bạn được không?"
+            },
+            {
+              "en": "Please write in black pen.",
+              "vi": "Vui lòng viết bằng bút mực đen."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + pen",
+              "w": [
+                "ballpoint",
+                "felt-tip",
+                "fountain",
+                "marker"
+              ]
+            },
+            {
+              "t": "Động từ + pen",
+              "w": [
+                "borrow",
+                "use",
+                "write with"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FOR ANIMALS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small area with a fence around it for keeping animals in",
+          "vi": "chuồng, bãi quây (gia súc)",
+          "ex": [
+            {
+              "en": "The sheep were kept in a pen.",
+              "vi": "Đàn cừu được nhốt trong bãi quây."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + pen",
+              "w": [
+                "sheep",
+                "pig",
+                "play"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "put pen to paper",
+          "def": "to start writing something",
+          "vi": "đặt bút viết",
+          "ex": "It's time I put pen to paper and wrote to her."
+        },
+        {
+          "p": "pen pal",
+          "def": "a person you write friendly letters to, often in another country",
+          "vi": "bạn qua thư",
+          "ex": "I had a pen pal in Australia."
+        },
+        {
+          "p": "pen name",
+          "def": "a name used by a writer instead of their real name",
+          "vi": "bút danh",
+          "ex": "Mark Twain was a pen name."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "penned, penned, penning",
+      "senses": [
+        {
+          "gw": "WRITE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(formal) to write something",
+          "vi": "viết, sáng tác",
+          "ex": [
+            {
+              "en": "She penned a letter to the newspaper.",
+              "vi": "Bà ấy viết một lá thư gửi toà báo."
+            }
+          ]
+        },
+        {
+          "gw": "KEEP IN",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to keep a person or animal in a small space",
+          "vi": "nhốt, quây lại",
+          "ex": [
+            {
+              "en": "The cattle were penned in for the night.",
+              "vi": "Đàn bò được quây lại qua đêm."
+            }
+          ],
+          "pat": [
+            "pen sb/sth in/up"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pencil (n)"
+  ],
+  "syn": [
+    "biro (Anh-Anh)",
+    "ballpoint"
+  ],
+  "opp": [],
+  "note": "\"Viết bằng bút\" là write IN pen (nói về loại mực) hoặc write WITH a pen. Bút chì là pencil."
+}

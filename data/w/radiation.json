@@ -1,0 +1,89 @@
+{
+  "w": "radiation",
+  "uk": "/ˌreɪ.diˈeɪ.ʃən/",
+  "us": "/ˌreɪ.diˈeɪ.ʃən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ENERGY",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a form of energy that comes from a nuclear reaction and is dangerous in large amounts",
+          "vi": "phóng xạ",
+          "ex": [
+            {
+              "en": "Workers were exposed to high levels of radiation.",
+              "vi": "Công nhân bị nhiễm phóng xạ ở mức cao."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + radiation",
+              "w": [
+                "nuclear",
+                "high levels of",
+                "low levels of"
+              ]
+            },
+            {
+              "t": "Động từ + radiation",
+              "w": [
+                "be exposed to",
+                "emit",
+                "absorb"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HEAT/LIGHT",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "energy in the form of heat, light or waves",
+          "vi": "bức xạ",
+          "ex": [
+            {
+              "en": "Sunscreen protects you from ultraviolet radiation.",
+              "vi": "Kem chống nắng bảo vệ bạn khỏi bức xạ tia cực tím."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + radiation",
+              "w": [
+                "solar",
+                "ultraviolet",
+                "electromagnetic"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEDICAL",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the use of radiation to treat illnesses such as cancer",
+          "vi": "xạ trị",
+          "ex": [
+            {
+              "en": "She is having radiation treatment.",
+              "vi": "Cô ấy đang xạ trị."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "radiate (v)",
+    "radioactive (adj)",
+    "radiator (n)"
+  ],
+  "syn": [
+    "radioactivity"
+  ],
+  "opp": []
+}

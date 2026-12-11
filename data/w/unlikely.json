@@ -1,0 +1,88 @@
+{
+  "w": "unlikely",
+  "uk": "/ʌnˈlaɪ.kli/",
+  "us": "/ʌnˈlaɪ.kli/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "unlikelier, unlikeliest (thường dùng more/most unlikely)",
+      "senses": [
+        {
+          "gw": "NOT PROBABLE",
+          "lv": "B1",
+          "def": "not likely to happen or be true",
+          "vi": "khó xảy ra, không chắc",
+          "ex": [
+            {
+              "en": "It's unlikely that it will rain today.",
+              "vi": "Hôm nay khó mà mưa."
+            },
+            {
+              "en": "He's unlikely to come before ten.",
+              "vi": "Anh ấy chắc không đến trước mười giờ đâu."
+            }
+          ],
+          "pat": [
+            "be unlikely to do sth",
+            "it is unlikely (that)…"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + unlikely",
+              "w": [
+                "very",
+                "highly",
+                "extremely",
+                "most"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SURPRISING",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "not what you would expect; surprising",
+          "vi": "bất ngờ, không ngờ tới",
+          "ex": [
+            {
+              "en": "They became an unlikely pair of friends.",
+              "vi": "Họ trở thành đôi bạn không ai ngờ tới."
+            },
+            {
+              "en": "The idea came from an unlikely source.",
+              "vi": "Ý tưởng đến từ một nguồn không ngờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "unlikely + danh từ",
+              "w": [
+                "hero",
+                "friendship",
+                "combination",
+                "place",
+                "source"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "likely (adj)",
+    "likelihood (n)",
+    "unlikelihood (n)"
+  ],
+  "syn": [
+    "improbable",
+    "doubtful"
+  ],
+  "opp": [
+    "likely",
+    "probable"
+  ],
+  "note": "unlikely là TÍNH TỪ, không phải trạng từ: He is unlikely to win (KHÔNG nói \"He unlikely wins\")."
+}

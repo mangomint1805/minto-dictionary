@@ -1,0 +1,180 @@
+{
+  "w": "seal",
+  "uk": "/siːl/",
+  "us": "/siːl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: seals",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a large sea animal with thick fur that eats fish and lives near the coast",
+          "vi": "hải cẩu",
+          "ex": [
+            {
+              "en": "We saw seals lying on the rocks.",
+              "vi": "Chúng tôi thấy hải cẩu nằm trên những tảng đá."
+            },
+            {
+              "en": "Seals are excellent swimmers.",
+              "vi": "Hải cẩu bơi rất giỏi."
+            }
+          ]
+        },
+        {
+          "gw": "CLOSING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "something that closes a container or gap so air or liquid cannot get in or out",
+          "vi": "miếng niêm phong, gioăng",
+          "ex": [
+            {
+              "en": "Don't use it if the seal is broken.",
+              "vi": "Đừng dùng nếu niêm phong bị rách."
+            },
+            {
+              "en": "The rubber seal on the fridge door is old.",
+              "vi": "Gioăng cao su ở cửa tủ lạnh đã cũ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + seal",
+              "w": [
+                "airtight",
+                "broken",
+                "rubber",
+                "tight"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MARK",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an official mark or stamp on a document to show that it is real",
+          "vi": "con dấu",
+          "ex": [
+            {
+              "en": "The letter carried the royal seal.",
+              "vi": "Lá thư có đóng dấu hoàng gia."
+            },
+            {
+              "en": "The document needs an official seal.",
+              "vi": "Tài liệu cần có con dấu chính thức."
+            }
+          ],
+          "pat": [
+            "the seal of approval"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "seal of approval",
+          "def": "official agreement or support",
+          "vi": "sự chấp thuận chính thức",
+          "ex": "The plan has the boss's seal of approval."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "sealed, sealed, sealing",
+      "senses": [
+        {
+          "gw": "CLOSE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to close a container, envelope, etc. so that nothing can get in or out",
+          "vi": "dán kín, đóng kín",
+          "ex": [
+            {
+              "en": "Seal the envelope before you post it.",
+              "vi": "Dán kín phong bì trước khi gửi."
+            },
+            {
+              "en": "Keep the food in a sealed container.",
+              "vi": "Giữ thức ăn trong hộp đậy kín."
+            }
+          ],
+          "col": [
+            {
+              "t": "seal + trạng từ",
+              "w": [
+                "tightly",
+                "firmly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BLOCK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to stop people from entering or leaving an area",
+          "vi": "phong toả, chặn",
+          "ex": [
+            {
+              "en": "Police sealed off the street.",
+              "vi": "Cảnh sát phong toả con phố."
+            },
+            {
+              "en": "The borders were sealed.",
+              "vi": "Biên giới đã bị đóng."
+            }
+          ],
+          "pat": [
+            "seal sth off"
+          ]
+        },
+        {
+          "gw": "MAKE CERTAIN",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make something certain or final",
+          "vi": "quyết định, định đoạt; chốt",
+          "ex": [
+            {
+              "en": "A late goal sealed the win.",
+              "vi": "Bàn thắng muộn đã ấn định chiến thắng."
+            },
+            {
+              "en": "They sealed the deal with a handshake.",
+              "vi": "Họ chốt thoả thuận bằng một cái bắt tay."
+            }
+          ],
+          "col": [
+            {
+              "t": "seal + danh từ",
+              "w": [
+                "a deal",
+                "victory",
+                "the win",
+                "sb's fate"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sealed (adj)",
+    "sealant (n)"
+  ],
+  "syn": [
+    "close",
+    "shut",
+    "stamp"
+  ],
+  "opp": [
+    "open",
+    "unseal"
+  ]
+}

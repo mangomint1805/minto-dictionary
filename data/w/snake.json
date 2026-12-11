@@ -1,0 +1,85 @@
+{
+  "w": "snake",
+  "uk": "/sneɪk/",
+  "us": "/sneɪk/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a long thin animal with no legs that slides along the ground",
+          "vi": "con rắn",
+          "ex": [
+            {
+              "en": "Be careful – there are snakes in the grass.",
+              "vi": "Cẩn thận, có rắn trong cỏ đấy."
+            },
+            {
+              "en": "He was bitten by a snake.",
+              "vi": "Anh ấy bị rắn cắn."
+            },
+            {
+              "en": "Some snakes are poisonous.",
+              "vi": "Một số loài rắn có độc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + snake",
+              "w": [
+                "poisonous",
+                "venomous",
+                "harmless",
+                "giant"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who cannot be trusted",
+          "vi": "kẻ lươn lẹo, người không đáng tin",
+          "ex": [
+            {
+              "en": "He's a snake – he lied to all of us.",
+              "vi": "Hắn là kẻ lươn lẹo, hắn đã lừa tất cả chúng ta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "snaked, snaked, snaking",
+      "senses": [
+        {
+          "gw": "TURN",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to follow a path with many bends",
+          "vi": "uốn lượn, ngoằn ngoèo",
+          "ex": [
+            {
+              "en": "The road snakes through the mountains.",
+              "vi": "Con đường uốn lượn qua núi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "snakebite (n)"
+  ],
+  "syn": [
+    "serpent"
+  ],
+  "opp": []
+}

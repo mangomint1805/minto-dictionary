@@ -1,0 +1,122 @@
+{
+  "w": "grass",
+  "uk": "/ɡrɑːs/",
+  "us": "/ɡræs/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: grasses",
+      "senses": [
+        {
+          "gw": "PLANT",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "a common plant with thin green leaves that covers the ground",
+          "vi": "cỏ",
+          "ex": [
+            {
+              "en": "The children are playing on the grass.",
+              "vi": "Lũ trẻ đang chơi trên bãi cỏ."
+            },
+            {
+              "en": "Keep off the grass.",
+              "vi": "Không giẫm lên cỏ."
+            },
+            {
+              "en": "He cuts the grass every Saturday.",
+              "vi": "Thứ Bảy nào anh ấy cũng cắt cỏ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + grass",
+              "w": [
+                "cut",
+                "mow",
+                "sit on",
+                "walk on"
+              ]
+            },
+            {
+              "t": "Tính từ + grass",
+              "w": [
+                "green",
+                "long",
+                "short",
+                "wet",
+                "dry"
+              ]
+            },
+            {
+              "t": "Lượng từ + grass",
+              "w": [
+                "a blade of",
+                "a patch of"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TYPE OF PLANT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a type of grass",
+          "vi": "loại cỏ",
+          "ex": [
+            {
+              "en": "Many different grasses grow in this field.",
+              "vi": "Có nhiều loại cỏ mọc trên cánh đồng này."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the grass is always greener (on the other side)",
+          "def": "other people's situations always seem better than yours",
+          "vi": "đứng núi này trông núi nọ",
+          "ex": "He keeps changing jobs – the grass is always greener."
+        },
+        {
+          "p": "grass roots",
+          "def": "the ordinary people in an organization, not the leaders",
+          "vi": "cơ sở, quần chúng",
+          "ex": "Support comes from the grass roots of the party."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "grassed, grassed, grassing",
+      "senses": [
+        {
+          "gw": "TELL POLICE",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(UK, informal) to tell the police about someone's crimes",
+          "vi": "chỉ điểm, mách lẻo (với công an)",
+          "ex": [
+            {
+              "en": "Someone grassed on him to the police.",
+              "vi": "Có kẻ đã chỉ điểm hắn với cảnh sát."
+            }
+          ],
+          "pat": [
+            "grass on sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "grassy (adj)",
+    "grassland (n)"
+  ],
+  "syn": [
+    "lawn",
+    "turf"
+  ],
+  "opp": [],
+  "note": "grass là danh từ không đếm được khi chỉ cỏ nói chung: KHÔNG nói \"a grass\" hay \"grasses\" trong nghĩa này. Một ngọn cỏ: a blade of grass."
+}

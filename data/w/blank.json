@@ -1,0 +1,205 @@
+{
+  "w": "blank",
+  "uk": "/blæŋk/",
+  "us": "/blæŋk/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "EMPTY",
+          "lv": "A2",
+          "gram": "",
+          "def": "with no writing, pictures or marks",
+          "vi": "trống, để trắng",
+          "ex": [
+            {
+              "en": "Write your name on a blank sheet of paper.",
+              "vi": "Viết tên bạn lên một tờ giấy trắng."
+            },
+            {
+              "en": "Don't leave any answers blank.",
+              "vi": "Đừng để trống câu trả lời nào."
+            },
+            {
+              "en": "The screen suddenly went blank.",
+              "vi": "Màn hình đột nhiên tắt trắng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ đi kèm",
+              "w": [
+                "page",
+                "sheet",
+                "space",
+                "screen",
+                "wall"
+              ]
+            },
+            {
+              "t": "Động từ + blank",
+              "w": [
+                "leave",
+                "go"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NO EXPRESSION",
+          "lv": "B2",
+          "gram": "",
+          "def": "showing no feeling or understanding",
+          "vi": "vô cảm, ngơ ngác",
+          "ex": [
+            {
+              "en": "He gave me a blank look when I asked him.",
+              "vi": "Anh ấy nhìn tôi ngơ ngác khi tôi hỏi."
+            },
+            {
+              "en": "Her face was completely blank.",
+              "vi": "Mặt cô ấy hoàn toàn vô cảm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ đi kèm",
+              "w": [
+                "look",
+                "stare",
+                "expression",
+                "face"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT REMEMBERING",
+          "lv": "B2",
+          "gram": "",
+          "def": "unable to remember or think of anything",
+          "vi": "trống rỗng (đầu óc)",
+          "ex": [
+            {
+              "en": "My mind went blank in the exam.",
+              "vi": "Đầu óc tôi trống rỗng trong giờ thi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: blanks",
+      "senses": [
+        {
+          "gw": "SPACE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an empty space on a page where you should write something",
+          "vi": "chỗ trống",
+          "ex": [
+            {
+              "en": "Fill in the blanks with the correct words.",
+              "vi": "Điền vào chỗ trống bằng từ đúng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + blank",
+              "w": [
+                "fill in",
+                "complete",
+                "leave"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT REMEMBERING",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a time when you cannot remember anything",
+          "vi": "khoảng trống trong trí nhớ",
+          "ex": [
+            {
+              "en": "I tried to remember his name, but I drew a blank.",
+              "vi": "Tôi cố nhớ tên anh ta nhưng không nhớ nổi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "draw a blank",
+          "def": "to fail to find or remember something",
+          "vi": "không tìm ra / không nhớ ra",
+          "ex": "The police drew a blank in their search."
+        },
+        {
+          "p": "fill in the blanks",
+          "def": "to supply missing information",
+          "vi": "điền vào chỗ trống; bổ sung thông tin còn thiếu",
+          "ex": "I'll fill in the blanks for you later."
+        },
+        {
+          "p": "a blank cheque",
+          "def": "freedom to do whatever you want, especially to spend money",
+          "vi": "toàn quyền (chi tiêu, quyết định)",
+          "ex": "The new manager was given a blank cheque."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "blanked, blanked, blanking",
+      "senses": [
+        {
+          "gw": "IGNORE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to ignore someone you know (informal, UK)",
+          "vi": "phớt lờ, lơ (ai đó)",
+          "ex": [
+            {
+              "en": "I said hello but she completely blanked me.",
+              "vi": "Tôi chào nhưng cô ấy lơ tôi luôn."
+            }
+          ]
+        },
+        {
+          "gw": "FORGET",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to be suddenly unable to remember something",
+          "vi": "bỗng quên sạch",
+          "ex": [
+            {
+              "en": "I blanked on her name.",
+              "vi": "Tôi chợt quên mất tên cô ấy."
+            }
+          ],
+          "pat": [
+            "blank on sth",
+            "blank out"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "blankly (adv)"
+  ],
+  "syn": [
+    "empty",
+    "clear",
+    "expressionless"
+  ],
+  "opp": [
+    "full",
+    "filled"
+  ]
+}

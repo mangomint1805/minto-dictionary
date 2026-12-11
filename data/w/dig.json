@@ -1,0 +1,154 @@
+{
+  "w": "dig",
+  "uk": "/dɪɡ/",
+  "us": "/dɪɡ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "dug, dug, digging",
+      "senses": [
+        {
+          "gw": "MAKE HOLE",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to make a hole in the ground or move soil, using your hands, a tool or a machine",
+          "vi": "đào, xới",
+          "ex": [
+            {
+              "en": "The dog is digging in the garden again.",
+              "vi": "Con chó lại đang bới đất trong vườn."
+            },
+            {
+              "en": "They dug a hole to plant the tree.",
+              "vi": "Họ đào một cái hố để trồng cây."
+            },
+            {
+              "en": "Workers are digging up the road.",
+              "vi": "Công nhân đang đào đường."
+            }
+          ],
+          "pat": [
+            "dig sth",
+            "dig (for sth)"
+          ],
+          "col": [
+            {
+              "t": "dig + danh từ",
+              "w": [
+                "a hole",
+                "a tunnel",
+                "a grave",
+                "the garden"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SEARCH",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to search for something, for example in a bag or for information",
+          "vi": "lục tìm, tìm hiểu",
+          "ex": [
+            {
+              "en": "She dug around in her bag for her keys.",
+              "vi": "Cô ấy lục túi tìm chìa khoá."
+            },
+            {
+              "en": "Journalists have been digging into his past.",
+              "vi": "Các nhà báo đang đào bới quá khứ của ông ta."
+            }
+          ],
+          "pat": [
+            "dig for sth",
+            "dig into sth"
+          ]
+        },
+        {
+          "gw": "PRESS",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to press or push something hard into something",
+          "vi": "ấn, thọc, cắm",
+          "ex": [
+            {
+              "en": "The strap was digging into my shoulder.",
+              "vi": "Quai túi hằn vào vai tôi."
+            }
+          ],
+          "pat": [
+            "dig sth into sth",
+            "dig into sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "dig sth up",
+          "def": "to remove something from the ground by digging; to find hidden information",
+          "vi": "đào lên; moi ra (thông tin)",
+          "ex": "They dug up some old coins in the field."
+        },
+        {
+          "p": "dig in",
+          "def": "to start eating (informal)",
+          "vi": "ăn đi, bắt đầu ăn",
+          "ex": "Dinner's ready — dig in!"
+        },
+        {
+          "p": "dig sth out",
+          "def": "to find something you have not used for a long time",
+          "vi": "lục ra, tìm lại",
+          "ex": "I dug out my old photos."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "REMARK",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a remark that is meant to criticize or annoy someone",
+          "vi": "lời châm chọc, lời đá xoáy",
+          "ex": [
+            {
+              "en": "Was that a dig at me?",
+              "vi": "Câu đó là đá xoáy tôi à?"
+            }
+          ],
+          "pat": [
+            "a dig at sb"
+          ]
+        },
+        {
+          "gw": "ARCHAEOLOGY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a place where scientists dig to find old objects",
+          "vi": "cuộc khai quật",
+          "ex": [
+            {
+              "en": "Students worked on an archaeological dig in Egypt.",
+              "vi": "Sinh viên tham gia một cuộc khai quật khảo cổ ở Ai Cập."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "digger (n)"
+  ],
+  "syn": [
+    "excavate",
+    "burrow"
+  ],
+  "opp": [
+    "bury",
+    "fill"
+  ],
+  "note": "Động từ bất quy tắc: dig – dug – dug (KHÔNG \"digged\")."
+}

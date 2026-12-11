@@ -1,0 +1,91 @@
+{
+  "w": "passenger",
+  "uk": "/ˈpæs.ən.dʒər/",
+  "us": "/ˈpæs.ən.dʒɚ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: passengers",
+      "senses": [
+        {
+          "gw": "TRAVELLER",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a person who is travelling in a vehicle, plane, boat or train but is not driving it",
+          "vi": "hành khách",
+          "ex": [
+            {
+              "en": "The plane was carrying 180 passengers.",
+              "vi": "Máy bay chở 180 hành khách."
+            },
+            {
+              "en": "Passengers are asked to fasten their seat belts.",
+              "vi": "Đề nghị hành khách thắt dây an toàn."
+            },
+            {
+              "en": "I sat in the passenger seat next to my dad.",
+              "vi": "Tôi ngồi ghế phụ cạnh bố."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + passenger",
+              "w": [
+                "carry",
+                "pick up",
+                "drop off",
+                "take"
+              ]
+            },
+            {
+              "t": "passenger + danh từ",
+              "w": [
+                "seat",
+                "train",
+                "plane",
+                "ship",
+                "list",
+                "numbers"
+              ]
+            },
+            {
+              "t": "Tính từ + passenger",
+              "w": [
+                "fellow",
+                "front-seat",
+                "injured"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LAZY MEMBER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(UK, disapproving) a member of a team who does not do much work",
+          "vi": "người ăn theo, người không đóng góp",
+          "ex": [
+            {
+              "en": "We can't afford any passengers in this project.",
+              "vi": "Dự án này không thể có người ăn theo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pass (v)"
+  ],
+  "syn": [
+    "traveller",
+    "rider",
+    "commuter"
+  ],
+  "opp": [
+    "driver",
+    "pilot"
+  ],
+  "note": "Hành khách đi taxi/máy bay là passenger; khách hàng của cửa hàng là customer; khách đến nhà là guest. Không có từ \"passager\"."
+}

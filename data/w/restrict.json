@@ -1,0 +1,105 @@
+{
+  "w": "restrict",
+  "uk": "/rɪˈstrɪkt/",
+  "us": "/rɪˈstrɪkt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "restricted, restricted, restricting",
+      "senses": [
+        {
+          "gw": "LIMIT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to limit the amount, size or range of something",
+          "vi": "hạn chế, giới hạn",
+          "ex": [
+            {
+              "en": "The government restricted the number of cars in the city centre.",
+              "vi": "Chính phủ hạn chế số lượng ô tô ở trung tâm thành phố."
+            },
+            {
+              "en": "Speed is restricted to 50 km/h here.",
+              "vi": "Tốc độ ở đây bị giới hạn 50 km/h."
+            }
+          ],
+          "pat": [
+            "restrict sth to sth"
+          ],
+          "col": [
+            {
+              "t": "restrict + danh từ",
+              "w": [
+                "access",
+                "the number of",
+                "freedom",
+                "growth",
+                "use"
+              ]
+            },
+            {
+              "t": "trạng từ + restrict",
+              "w": [
+                "severely",
+                "strictly",
+                "heavily"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONTROL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to control someone's freedom or movement",
+          "vi": "ràng buộc, kìm hãm",
+          "ex": [
+            {
+              "en": "The long dress restricted her movement.",
+              "vi": "Chiếc váy dài làm cô ấy khó cử động."
+            },
+            {
+              "en": "Don't let fear restrict you.",
+              "vi": "Đừng để nỗi sợ trói buộc bạn."
+            }
+          ]
+        },
+        {
+          "gw": "ONLY FOR",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to allow something only for a particular group",
+          "vi": "chỉ dành riêng cho",
+          "ex": [
+            {
+              "en": "The pool is restricted to hotel guests.",
+              "vi": "Hồ bơi chỉ dành cho khách của khách sạn."
+            },
+            {
+              "en": "Entry is restricted to adults.",
+              "vi": "Chỉ người lớn được vào."
+            }
+          ],
+          "pat": [
+            "be restricted to sb/sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "restriction (n)",
+    "restricted (adj)",
+    "restrictive (adj)"
+  ],
+  "syn": [
+    "limit",
+    "control",
+    "confine"
+  ],
+  "opp": [
+    "allow",
+    "free"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "w": "fortune",
+  "uk": "/ˈfɔː.tʃuːn/",
+  "us": "/ˈfɔːr.tʃən/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fortunes",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a very large amount of money",
+          "vi": "gia tài, tài sản lớn, khoản tiền lớn",
+          "ex": [
+            {
+              "en": "He made a fortune selling phones.",
+              "vi": "Anh ấy kiếm được bộn tiền nhờ bán điện thoại."
+            },
+            {
+              "en": "That bag must have cost a fortune!",
+              "vi": "Cái túi đó chắc tốn cả gia tài!"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + fortune",
+              "w": [
+                "make",
+                "cost",
+                "spend",
+                "inherit",
+                "lose"
+              ]
+            },
+            {
+              "t": "Tính từ + fortune",
+              "w": [
+                "small",
+                "large",
+                "vast",
+                "family"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LUCK",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "chance or luck, especially in the way it affects people's lives",
+          "vi": "vận may, may mắn",
+          "ex": [
+            {
+              "en": "I had the good fortune to meet a great teacher.",
+              "vi": "Tôi may mắn được gặp một người thầy tuyệt vời."
+            },
+            {
+              "en": "By good fortune, nobody was hurt.",
+              "vi": "May mắn là không ai bị thương."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fortune",
+              "w": [
+                "good",
+                "bad",
+                "ill"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FUTURE",
+          "lv": "B2",
+          "gram": "[C usually plural]",
+          "def": "the things that happen to a person or organization, good or bad",
+          "vi": "vận mệnh, số phận",
+          "ex": [
+            {
+              "en": "The team's fortunes changed after the new coach arrived.",
+              "vi": "Vận may của đội thay đổi khi có huấn luyện viên mới."
+            },
+            {
+              "en": "A fortune teller read my palm.",
+              "vi": "Một thầy bói xem chỉ tay cho tôi."
+            }
+          ],
+          "pat": [
+            "tell sb's fortune"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "cost a fortune",
+          "def": "to be very expensive",
+          "vi": "đắt kinh khủng",
+          "ex": "Repairing the car cost a fortune."
+        },
+        {
+          "p": "fortune teller",
+          "def": "a person who says they can tell what will happen to you in the future",
+          "vi": "thầy bói",
+          "ex": "She visited a fortune teller."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fortunate (adj)",
+    "fortunately (adv)",
+    "unfortunate (adj)",
+    "misfortune (n)"
+  ],
+  "syn": [
+    "wealth",
+    "luck",
+    "fate"
+  ],
+  "opp": [
+    "misfortune"
+  ]
+}

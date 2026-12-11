@@ -1,0 +1,124 @@
+{
+  "w": "coin",
+  "uk": "/kɔɪn/",
+  "us": "/kɔɪn/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a small round piece of metal used as money",
+          "vi": "đồng xu, tiền xu",
+          "ex": [
+            {
+              "en": "He put a coin in the machine.",
+              "vi": "Anh ấy bỏ một đồng xu vào máy."
+            },
+            {
+              "en": "She collects old coins.",
+              "vi": "Cô ấy sưu tầm tiền xu cổ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + coin",
+              "w": [
+                "gold",
+                "silver",
+                "old",
+                "foreign",
+                "pound"
+              ]
+            },
+            {
+              "t": "Động từ + coin",
+              "w": [
+                "toss",
+                "flip",
+                "collect",
+                "insert"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DIGITAL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a unit of a digital currency",
+          "vi": "đồng (tiền mã hoá)",
+          "ex": [
+            {
+              "en": "He bought some coins on a crypto exchange.",
+              "vi": "Anh ấy mua vài đồng coin trên sàn tiền mã hoá."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "toss/flip a coin",
+          "def": "to throw a coin in the air to decide something by chance",
+          "vi": "tung đồng xu",
+          "ex": "Let's flip a coin to decide who goes first."
+        },
+        {
+          "p": "the other side of the coin",
+          "def": "a different way of looking at a situation",
+          "vi": "mặt trái, mặt khác của vấn đề",
+          "ex": "The other side of the coin is that prices will rise."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "coined, coined, coining",
+      "senses": [
+        {
+          "gw": "INVENT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to invent a new word or phrase",
+          "vi": "đặt ra, tạo ra (từ mới)",
+          "ex": [
+            {
+              "en": "Who coined the term 'selfie'?",
+              "vi": "Ai đã đặt ra từ 'selfie'?"
+            }
+          ],
+          "col": [
+            {
+              "t": "coin + danh từ",
+              "w": [
+                "a word",
+                "a phrase",
+                "a term"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "to coin a phrase",
+          "def": "used when you are saying something that is not original",
+          "vi": "nói theo kiểu cũ rích",
+          "ex": "Well, to coin a phrase, time is money."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "coinage (n)"
+  ],
+  "syn": [
+    "piece",
+    "invent"
+  ],
+  "opp": [],
+  "note": "\"Heads or tails?\" = Sấp hay ngửa? (khi tung đồng xu)."
+}

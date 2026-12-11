@@ -1,0 +1,81 @@
+{
+  "w": "execute",
+  "uk": "/ˈek.sɪ.kjuːt/",
+  "us": "/ˈek.sə.kjuːt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "executed, executed, executing",
+      "senses": [
+        {
+          "gw": "KILL",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to kill someone as a legal punishment",
+          "vi": "xử tử, hành hình",
+          "ex": [
+            {
+              "en": "He was executed for murder.",
+              "vi": "Hắn bị xử tử vì tội giết người."
+            }
+          ]
+        },
+        {
+          "gw": "DO",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to do or carry out a plan, order or piece of work",
+          "vi": "thực hiện, tiến hành",
+          "ex": [
+            {
+              "en": "The plan was well executed.",
+              "vi": "Kế hoạch được thực hiện tốt."
+            },
+            {
+              "en": "The players executed the move perfectly.",
+              "vi": "Các cầu thủ thực hiện pha phối hợp hoàn hảo."
+            }
+          ],
+          "col": [
+            {
+              "t": "execute + danh từ",
+              "w": [
+                "a plan",
+                "an order",
+                "a strategy",
+                "a task"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make a computer program or command run",
+          "vi": "chạy, thực thi (lệnh)",
+          "ex": [
+            {
+              "en": "Click here to execute the program.",
+              "vi": "Nhấn vào đây để chạy chương trình."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "execution (n)",
+    "executive (n, adj)",
+    "executor (n)"
+  ],
+  "syn": [
+    "carry out",
+    "perform",
+    "implement",
+    "put to death"
+  ],
+  "opp": [],
+  "note": "Danh từ \"executive\" = giám đốc/người điều hành, không phải người xử tử (executioner)."
+}

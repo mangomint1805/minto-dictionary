@@ -1,0 +1,109 @@
+{
+  "w": "utility",
+  "uk": "/juːˈtɪl.ə.ti/",
+  "us": "/juːˈtɪl.ə.t̬i/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: utilities",
+      "senses": [
+        {
+          "gw": "SERVICE",
+          "lv": "C1",
+          "gram": "[C usually plural]",
+          "def": "a service such as electricity, water or gas that is provided to the public",
+          "vi": "dịch vụ công cộng (điện, nước, ga)",
+          "ex": [
+            {
+              "en": "The rent doesn't include utilities.",
+              "vi": "Tiền thuê chưa bao gồm điện nước."
+            },
+            {
+              "en": "Utility bills have gone up again.",
+              "vi": "Hoá đơn điện nước lại tăng."
+            }
+          ],
+          "col": [
+            {
+              "t": "utility + danh từ",
+              "w": [
+                "bills",
+                "company",
+                "costs"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "USEFULNESS",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the quality of being useful",
+          "vi": "tính hữu ích",
+          "ex": [
+            {
+              "en": "I question the utility of these meetings.",
+              "vi": "Tôi nghi ngờ tính hữu ích của những cuộc họp này."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a small computer program that does a particular job",
+          "vi": "tiện ích (phần mềm)",
+          "ex": [
+            {
+              "en": "a file compression utility",
+              "vi": "tiện ích nén tệp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PRACTICAL",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "designed to be useful and practical, often for several purposes",
+          "vi": "đa năng, đa dụng",
+          "ex": [
+            {
+              "en": "a utility vehicle",
+              "vi": "xe đa dụng"
+            },
+            {
+              "en": "The utility room is next to the kitchen.",
+              "vi": "Phòng giặt đồ (để máy giặt, dụng cụ) ở cạnh bếp."
+            }
+          ],
+          "col": [
+            {
+              "t": "utility + danh từ",
+              "w": [
+                "room",
+                "vehicle",
+                "knife",
+                "player"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "utilize (v)",
+    "utilization (n)"
+  ],
+  "syn": [
+    "usefulness",
+    "service"
+  ],
+  "opp": []
+}

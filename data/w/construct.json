@@ -1,0 +1,109 @@
+{
+  "w": "construct",
+  "uk": "/kənˈstrʌkt/",
+  "us": "/kənˈstrʌkt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "constructed, constructed, constructing",
+      "senses": [
+        {
+          "gw": "BUILD",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to build something such as a house, bridge or road",
+          "vi": "xây dựng",
+          "ex": [
+            {
+              "en": "The bridge was constructed in 1999.",
+              "vi": "Cây cầu được xây dựng năm 1999."
+            },
+            {
+              "en": "They plan to construct a new airport.",
+              "vi": "Họ dự định xây một sân bay mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "construct + danh từ",
+              "w": [
+                "a building",
+                "a bridge",
+                "a road",
+                "a dam"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CREATE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to create something such as an argument or sentence by putting different parts together",
+          "vi": "đặt (câu), xây dựng (lập luận)",
+          "ex": [
+            {
+              "en": "Construct a sentence using the word 'although'.",
+              "vi": "Hãy đặt câu với từ 'although'."
+            },
+            {
+              "en": "She constructed a clear argument.",
+              "vi": "Cô ấy xây dựng một lập luận rõ ràng."
+            }
+          ],
+          "col": [
+            {
+              "t": "construct + danh từ",
+              "w": [
+                "a sentence",
+                "an argument",
+                "a theory",
+                "a model"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: constructs",
+      "senses": [
+        {
+          "gw": "IDEA",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an idea or belief based on many different pieces of information",
+          "vi": "khái niệm, cấu trúc (tư duy) (đọc /ˈkɒn.strʌkt/)",
+          "ex": [
+            {
+              "en": "Gender roles are a social construct.",
+              "vi": "Vai trò giới là một khái niệm do xã hội tạo ra."
+            },
+            {
+              "en": "Time is partly a human construct.",
+              "vi": "Thời gian phần nào là khái niệm do con người đặt ra."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "construction (n)",
+    "constructive (adj)",
+    "reconstruct (v)"
+  ],
+  "syn": [
+    "build",
+    "make",
+    "assemble",
+    "create"
+  ],
+  "opp": [
+    "destroy",
+    "demolish"
+  ],
+  "note": "Trọng âm: động từ con-STRUCT, danh từ CON-struct."
+}

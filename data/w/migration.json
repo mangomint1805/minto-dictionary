@@ -1,0 +1,81 @@
+{
+  "w": "migration",
+  "uk": "/maɪˈɡreɪ.ʃən/",
+  "us": "/maɪˈɡreɪ.ʃən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: migrations",
+      "senses": [
+        {
+          "gw": "PEOPLE",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the movement of people from one place to another to live or work",
+          "vi": "sự di cư",
+          "ex": [
+            {
+              "en": "There has been large-scale migration from the countryside to cities.",
+              "vi": "Đã có làn sóng di cư lớn từ nông thôn ra thành phố."
+            },
+            {
+              "en": "Migration is changing the population of many countries.",
+              "vi": "Di cư đang làm thay đổi dân số nhiều nước."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + migration",
+              "w": [
+                "mass",
+                "large-scale",
+                "rural-urban",
+                "economic",
+                "illegal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ANIMALS",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the movement of birds or animals to another region at a particular time of year",
+          "vi": "sự di trú (động vật)",
+          "ex": [
+            {
+              "en": "We watched the migration of birds in autumn.",
+              "vi": "Chúng tôi ngắm chim di trú vào mùa thu."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of moving data or programs to a new computer system",
+          "vi": "sự chuyển đổi (dữ liệu, hệ thống)",
+          "ex": [
+            {
+              "en": "The data migration took two weeks.",
+              "vi": "Việc chuyển dữ liệu mất hai tuần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "migrate (v)",
+    "migrant (n)",
+    "immigration (n)",
+    "emigration (n)"
+  ],
+  "syn": [
+    "movement",
+    "relocation"
+  ],
+  "opp": [],
+  "note": "migration là di cư nói chung; immigration là nhập cư (vào nước khác), emigration là xuất cư (rời nước mình)."
+}

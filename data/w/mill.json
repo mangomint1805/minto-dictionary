@@ -1,0 +1,141 @@
+{
+  "w": "mill",
+  "uk": "/mɪl/",
+  "us": "/mɪl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mills",
+      "senses": [
+        {
+          "gw": "FOR FLOUR",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a building with a machine for crushing grain into flour",
+          "vi": "cối xay, nhà máy xay (bột)",
+          "ex": [
+            {
+              "en": "There is an old water mill by the river.",
+              "vi": "Có một cối xay nước cũ bên bờ sông."
+            },
+            {
+              "en": "The farmers took their rice to the mill.",
+              "vi": "Nông dân mang lúa đến nhà máy xay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + mill",
+              "w": [
+                "water",
+                "wind",
+                "flour",
+                "rice"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FACTORY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a factory where a particular material is made",
+          "vi": "nhà máy, xưởng (dệt, giấy, thép…)",
+          "ex": [
+            {
+              "en": "Her grandmother worked in a cotton mill.",
+              "vi": "Bà cô ấy từng làm ở xưởng dệt bông."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + mill",
+              "w": [
+                "cotton",
+                "paper",
+                "steel",
+                "textile",
+                "saw"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SMALL MACHINE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small machine for crushing things such as coffee beans or pepper",
+          "vi": "cối xay (nhỏ)",
+          "ex": [
+            {
+              "en": "Pass me the pepper mill, please.",
+              "vi": "Đưa giúp tôi cái cối xay tiêu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + mill",
+              "w": [
+                "pepper",
+                "coffee",
+                "salt"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "go through the mill",
+          "def": "to have a very difficult experience",
+          "vi": "trải qua nhiều gian truân",
+          "ex": "She's really been through the mill this year."
+        },
+        {
+          "p": "run-of-the-mill",
+          "def": "ordinary and not special",
+          "vi": "bình thường, tầm thường",
+          "ex": "It was just a run-of-the-mill hotel."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "milled, milled, milling",
+      "senses": [
+        {
+          "gw": "CRUSH",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to crush grain into flour or powder",
+          "vi": "xay (thành bột)",
+          "ex": [
+            {
+              "en": "The rice is milled before it is sold.",
+              "vi": "Lúa được xay xát trước khi bán."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "mill about/around",
+          "def": "(of a crowd) to move around without a purpose",
+          "vi": "đi lại lộn xộn, túm tụm",
+          "ex": "Fans were milling around outside the stadium."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "miller (n)",
+    "windmill (n)"
+  ],
+  "syn": [
+    "factory",
+    "plant",
+    "grinder"
+  ],
+  "opp": []
+}

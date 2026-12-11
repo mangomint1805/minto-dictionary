@@ -1,0 +1,86 @@
+{
+  "w": "transit",
+  "uk": "/ˈtræn.zɪt/",
+  "us": "/ˈtræn.zɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MOVING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the process of moving people or goods from one place to another",
+          "vi": "sự vận chuyển, quá cảnh",
+          "ex": [
+            {
+              "en": "Some of the glasses were broken in transit.",
+              "vi": "Một số cái ly bị vỡ trong quá trình vận chuyển."
+            },
+            {
+              "en": "We spent three hours in transit at Singapore airport.",
+              "vi": "Chúng tôi quá cảnh ba tiếng ở sân bay Singapore."
+            }
+          ],
+          "col": [
+            {
+              "t": "transit + danh từ",
+              "w": [
+                "passenger",
+                "visa",
+                "lounge",
+                "time",
+                "area"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PUBLIC TRANSPORT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "(US) the system of buses, trains, etc. that people use in a city",
+          "vi": "giao thông công cộng (Anh-Mỹ)",
+          "ex": [
+            {
+              "en": "More people in the city now use public transit.",
+              "vi": "Giờ đây nhiều người trong thành phố đi phương tiện công cộng hơn."
+            },
+            {
+              "en": "The new transit system opened last year.",
+              "vi": "Hệ thống giao thông công cộng mới khai trương năm ngoái."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + transit",
+              "w": [
+                "public",
+                "mass",
+                "rapid"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in transit",
+          "def": "while being moved from one place to another",
+          "vi": "đang trên đường vận chuyển",
+          "ex": "Your parcel is still in transit."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "transition (n)",
+    "transport (n, v)"
+  ],
+  "syn": [
+    "transport",
+    "passage"
+  ],
+  "opp": []
+}

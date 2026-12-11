@@ -1,0 +1,79 @@
+{
+  "w": "tunnel",
+  "uk": "/ˈtʌn.əl/",
+  "us": "/ˈtʌn.əl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "PASSAGE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a long passage under the ground or through a hill",
+          "vi": "đường hầm",
+          "ex": [
+            {
+              "en": "The train went through a long tunnel.",
+              "vi": "Đoàn tàu đi qua một đường hầm dài."
+            },
+            {
+              "en": "The Cu Chi tunnels attract many tourists.",
+              "vi": "Địa đạo Củ Chi thu hút nhiều khách du lịch."
+            },
+            {
+              "en": "They are building a tunnel under the river.",
+              "vi": "Họ đang xây đường hầm dưới lòng sông."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + tunnel",
+              "w": [
+                "dig",
+                "build",
+                "go through",
+                "enter"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "light at the end of the tunnel",
+          "def": "a sign that a difficult time is nearly over",
+          "vi": "tia hy vọng cuối đường hầm",
+          "ex": "After months of hard work, we can finally see light at the end of the tunnel."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "tunnelled, tunnelled, tunnelling (Anh-Mỹ: tunneled, tunneling)",
+      "senses": [
+        {
+          "gw": "DIG",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to dig a tunnel",
+          "vi": "đào hầm",
+          "ex": [
+            {
+              "en": "The prisoners tunnelled under the wall.",
+              "vi": "Các tù nhân đào hầm dưới tường."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "passage",
+    "underpass"
+  ],
+  "opp": []
+}

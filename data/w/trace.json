@@ -1,0 +1,146 @@
+{
+  "w": "trace",
+  "uk": "/treɪs/",
+  "us": "/treɪs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "traced, traced, tracing",
+      "senses": [
+        {
+          "gw": "FIND",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to find someone or something that was lost or hidden",
+          "vi": "lần ra, truy tìm",
+          "ex": [
+            {
+              "en": "Police traced the stolen car to a garage.",
+              "vi": "Cảnh sát lần ra chiếc xe bị trộm ở một gara."
+            },
+            {
+              "en": "They are trying to trace the missing girl.",
+              "vi": "Họ đang cố truy tìm cô bé mất tích."
+            }
+          ],
+          "pat": [
+            "trace sb/sth to sth"
+          ]
+        },
+        {
+          "gw": "ORIGIN",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to find the origin or the history of something",
+          "vi": "truy nguyên, tìm lại nguồn gốc",
+          "ex": [
+            {
+              "en": "She can trace her family back to the 18th century.",
+              "vi": "Cô ấy có thể lần lại dòng họ mình đến thế kỷ 18."
+            },
+            {
+              "en": "The problem was traced to a faulty cable.",
+              "vi": "Sự cố được xác định là do một sợi cáp hỏng."
+            }
+          ],
+          "pat": [
+            "trace sth back to sth"
+          ]
+        },
+        {
+          "gw": "COPY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to copy a picture by drawing over its lines through thin paper",
+          "vi": "đồ lại (hình vẽ), can",
+          "ex": [
+            {
+              "en": "The child traced the map onto a piece of paper.",
+              "vi": "Đứa trẻ đồ lại tấm bản đồ lên tờ giấy."
+            },
+            {
+              "en": "Trace the letters to practise your handwriting.",
+              "vi": "Tô theo các chữ cái để luyện viết."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: traces",
+      "senses": [
+        {
+          "gw": "SIGN",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a sign that someone or something was present",
+          "vi": "dấu vết",
+          "ex": [
+            {
+              "en": "The thieves left no trace.",
+              "vi": "Bọn trộm không để lại dấu vết nào."
+            },
+            {
+              "en": "There was no trace of the missing boat.",
+              "vi": "Không có dấu vết gì của chiếc thuyền mất tích."
+            }
+          ],
+          "pat": [
+            "no trace of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + trace",
+              "w": [
+                "leave",
+                "find",
+                "show",
+                "disappear without"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SMALL AMOUNT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a very small amount of something",
+          "vi": "một chút, lượng rất nhỏ",
+          "ex": [
+            {
+              "en": "Traces of poison were found in the food.",
+              "vi": "Người ta tìm thấy dấu vết chất độc trong thức ăn."
+            },
+            {
+              "en": "She spoke without a trace of anger.",
+              "vi": "Cô ấy nói không chút giận dữ nào."
+            }
+          ],
+          "pat": [
+            "a trace of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "without (a) trace",
+          "def": "completely, so that nobody can find someone or something",
+          "vi": "không để lại dấu vết",
+          "ex": "The plane disappeared without trace."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "traceable (adj)",
+    "tracing (n)"
+  ],
+  "syn": [
+    "track",
+    "sign",
+    "find"
+  ],
+  "opp": []
+}

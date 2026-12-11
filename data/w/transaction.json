@@ -1,0 +1,81 @@
+{
+  "w": "transaction",
+  "uk": "/trænˈzæk.ʃən/",
+  "us": "/trænˈzæk.ʃən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BUYING/SELLING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an occasion when someone buys or sells something, or when money moves between accounts",
+          "vi": "giao dịch",
+          "ex": [
+            {
+              "en": "Each transaction is recorded by the bank.",
+              "vi": "Mỗi giao dịch đều được ngân hàng ghi lại."
+            },
+            {
+              "en": "You can check your recent transactions online.",
+              "vi": "Bạn có thể xem các giao dịch gần đây trên mạng."
+            },
+            {
+              "en": "The shop charges a fee for card transactions.",
+              "vi": "Cửa hàng thu phí với giao dịch bằng thẻ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + transaction",
+              "w": [
+                "financial",
+                "business",
+                "online",
+                "card",
+                "cash"
+              ]
+            },
+            {
+              "t": "Động từ + transaction",
+              "w": [
+                "make",
+                "carry out",
+                "complete",
+                "process",
+                "cancel"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PROCESS",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of doing business",
+          "vi": "việc tiến hành giao dịch, kinh doanh",
+          "ex": [
+            {
+              "en": "Online banking makes the transaction of business much easier.",
+              "vi": "Ngân hàng trực tuyến giúp việc kinh doanh dễ dàng hơn nhiều."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "transact (v)",
+    "transactional (adj)"
+  ],
+  "syn": [
+    "deal",
+    "exchange",
+    "sale",
+    "payment"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong ngân hàng: \"transaction history\" (lịch sử giao dịch), \"transaction fee\" (phí giao dịch)."
+}

@@ -1,0 +1,174 @@
+{
+  "w": "drag",
+  "uk": "/dræɡ/",
+  "us": "/dræɡ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "dragged, dragged, dragging",
+      "senses": [
+        {
+          "gw": "PULL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to pull something heavy along the ground with difficulty",
+          "vi": "kéo lê, lôi",
+          "ex": [
+            {
+              "en": "She dragged the heavy suitcase up the stairs.",
+              "vi": "Cô ấy kéo lê chiếc vali nặng lên cầu thang."
+            },
+            {
+              "en": "Don't drag your feet when you walk.",
+              "vi": "Đi đừng lê chân."
+            }
+          ],
+          "pat": [
+            "drag sth/sb across/along/into sth"
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to move something on a computer screen using the mouse or your finger",
+          "vi": "kéo (thả)",
+          "ex": [
+            {
+              "en": "Drag the file into the folder.",
+              "vi": "Kéo tệp vào thư mục."
+            },
+            {
+              "en": "You can drag and drop photos here.",
+              "vi": "Bạn có thể kéo thả ảnh vào đây."
+            }
+          ],
+          "pat": [
+            "drag and drop"
+          ]
+        },
+        {
+          "gw": "FORCE TO GO",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make someone go somewhere they do not want to go",
+          "vi": "lôi kéo, bắt (ai) đi",
+          "ex": [
+            {
+              "en": "My friends dragged me to the party.",
+              "vi": "Bạn bè lôi tôi đi dự tiệc."
+            },
+            {
+              "en": "I had to drag myself out of bed.",
+              "vi": "Tôi phải cố lết ra khỏi giường."
+            }
+          ]
+        },
+        {
+          "gw": "BE SLOW",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of time or an event) to seem to go very slowly",
+          "vi": "kéo dài lê thê",
+          "ex": [
+            {
+              "en": "The meeting dragged on for hours.",
+              "vi": "Cuộc họp kéo dài lê thê hàng giờ."
+            },
+            {
+              "en": "Time drags when you're bored.",
+              "vi": "Thời gian trôi chậm khi bạn buồn chán."
+            }
+          ],
+          "pat": [
+            "drag on"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "drag your feet",
+          "def": "to do something slowly because you do not want to do it",
+          "vi": "lề mề, chần chừ",
+          "ex": "The council is dragging its feet over the new park."
+        },
+        {
+          "p": "drag sb/sth into sth",
+          "def": "to involve someone in a situation they do not want to be in",
+          "vi": "lôi kéo ai vào chuyện gì",
+          "ex": "Don't drag me into your argument."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BORING",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "(informal) something boring or annoying",
+          "vi": "điều chán ngắt, phiền phức",
+          "ex": [
+            {
+              "en": "Doing homework on Sunday is such a drag.",
+              "vi": "Làm bài tập vào Chủ nhật chán ngắt."
+            },
+            {
+              "en": "What a drag! The bus is late again.",
+              "vi": "Phiền thật! Xe buýt lại trễ."
+            }
+          ]
+        },
+        {
+          "gw": "SMOKE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the act of breathing in smoke from a cigarette",
+          "vi": "hơi thuốc",
+          "ex": [
+            {
+              "en": "He took a long drag on his cigarette.",
+              "vi": "Anh ta rít một hơi thuốc dài."
+            },
+            {
+              "en": "She had a quick drag and put it out.",
+              "vi": "Cô ấy rít vội một hơi rồi dụi tắt."
+            }
+          ]
+        },
+        {
+          "gw": "CLOTHES",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "clothes of the opposite sex, especially when worn for entertainment",
+          "vi": "trang phục giả giới (biểu diễn)",
+          "ex": [
+            {
+              "en": "He performed in drag.",
+              "vi": "Anh ấy biểu diễn trong trang phục nữ."
+            },
+            {
+              "en": "They went to a drag show.",
+              "vi": "Họ đi xem một buổi diễn drag."
+            }
+          ],
+          "pat": [
+            "in drag"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "pull",
+    "haul",
+    "tow",
+    "bore"
+  ],
+  "opp": [
+    "push"
+  ]
+}

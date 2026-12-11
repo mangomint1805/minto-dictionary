@@ -1,0 +1,108 @@
+{
+  "w": "slave",
+  "uk": "/sleɪv/",
+  "us": "/sleɪv/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: slaves",
+      "senses": [
+        {
+          "gw": "PERSON OWNED",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who is legally owned by someone else and has to work for them without pay",
+          "vi": "nô lệ",
+          "ex": [
+            {
+              "en": "Millions of slaves were taken from Africa.",
+              "vi": "Hàng triệu nô lệ đã bị đưa đi từ châu Phi."
+            },
+            {
+              "en": "The slaves were finally set free.",
+              "vi": "Những người nô lệ cuối cùng cũng được giải phóng."
+            }
+          ],
+          "col": [
+            {
+              "t": "slave + danh từ",
+              "w": [
+                "trade",
+                "labour",
+                "owner",
+                "market"
+              ]
+            },
+            {
+              "t": "Động từ + slave",
+              "w": [
+                "free",
+                "sell",
+                "buy"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONTROLLED",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "someone who is controlled by something so much that they cannot live without it",
+          "vi": "người bị lệ thuộc, nô lệ (của cái gì)",
+          "ex": [
+            {
+              "en": "He's a slave to fashion.",
+              "vi": "Anh ta là nô lệ của thời trang."
+            },
+            {
+              "en": "Don't become a slave to your phone.",
+              "vi": "Đừng trở thành nô lệ của điện thoại."
+            }
+          ],
+          "pat": [
+            "a slave to/of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "slaved, slaved, slaving",
+      "senses": [
+        {
+          "gw": "WORK HARD",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to work very hard with little rest",
+          "vi": "làm việc cật lực, làm quần quật",
+          "ex": [
+            {
+              "en": "I've been slaving away all day in the kitchen.",
+              "vi": "Tôi đã làm quần quật cả ngày trong bếp."
+            },
+            {
+              "en": "She slaved over her thesis for months.",
+              "vi": "Cô ấy vùi đầu viết luận văn hàng tháng trời."
+            }
+          ],
+          "pat": [
+            "slave (away) at/over sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "slavery (n)",
+    "enslave (v)"
+  ],
+  "syn": [
+    "servant",
+    "toil"
+  ],
+  "opp": [
+    "master",
+    "free person"
+  ]
+}

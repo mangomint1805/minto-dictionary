@@ -1,0 +1,131 @@
+{
+  "w": "shed",
+  "uk": "/ʃed/",
+  "us": "/ʃed/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "BUILDING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small simple building, usually made of wood, used for storing things",
+          "vi": "nhà kho nhỏ, lán",
+          "ex": [
+            {
+              "en": "The bikes are kept in the shed.",
+              "vi": "Xe đạp được cất trong nhà kho."
+            },
+            {
+              "en": "Dad built a garden shed.",
+              "vi": "Bố dựng một cái lán trong vườn."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + shed",
+              "w": [
+                "garden",
+                "tool",
+                "bike",
+                "cow"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "shed, shed, shedding",
+      "senses": [
+        {
+          "gw": "GET RID OF",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to get rid of something you do not need or want",
+          "vi": "loại bỏ, cắt giảm, giảm (cân)",
+          "ex": [
+            {
+              "en": "I want to shed a few kilos before summer.",
+              "vi": "Tôi muốn giảm vài cân trước mùa hè."
+            },
+            {
+              "en": "The company plans to shed 500 jobs.",
+              "vi": "Công ty định cắt giảm 500 việc làm."
+            }
+          ],
+          "col": [
+            {
+              "t": "shed + danh từ",
+              "w": [
+                "weight",
+                "pounds",
+                "jobs",
+                "staff",
+                "image"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LOSE NATURALLY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(of an animal or plant) to lose hair, skin or leaves naturally",
+          "vi": "rụng (lá, lông); lột (da)",
+          "ex": [
+            {
+              "en": "The trees shed their leaves in autumn.",
+              "vi": "Cây rụng lá vào mùa thu."
+            },
+            {
+              "en": "Our dog sheds a lot of hair.",
+              "vi": "Con chó nhà tôi rụng lông nhiều."
+            },
+            {
+              "en": "Snakes shed their skin.",
+              "vi": "Rắn lột da."
+            }
+          ]
+        },
+        {
+          "gw": "LIGHT/TEARS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to produce light or let tears or blood flow",
+          "vi": "toả (ánh sáng); rơi (nước mắt), đổ (máu)",
+          "ex": [
+            {
+              "en": "She didn't shed a tear at the funeral.",
+              "vi": "Cô ấy không rơi một giọt nước mắt nào ở đám tang."
+            }
+          ],
+          "pat": [
+            "shed tears/blood/light"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "shed light on sth",
+          "def": "to help explain something or make it easier to understand",
+          "vi": "làm sáng tỏ",
+          "ex": "The new evidence may shed light on the crime."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "cast off",
+    "lose",
+    "hut"
+  ],
+  "opp": [
+    "gain"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "w": "shield",
+  "uk": "/ʃiːld/",
+  "us": "/ʃiːld/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shields",
+      "senses": [
+        {
+          "gw": "PROTECTION",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "something that protects a person or thing from harm",
+          "vi": "tấm chắn, lá chắn",
+          "ex": [
+            {
+              "en": "Sunscreen acts as a shield against UV rays.",
+              "vi": "Kem chống nắng như lá chắn chống tia UV."
+            },
+            {
+              "en": "Police officers carried riot shields.",
+              "vi": "Cảnh sát mang khiên chống bạo động."
+            }
+          ],
+          "pat": [
+            "a shield against sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + shield",
+              "w": [
+                "protective",
+                "human",
+                "riot",
+                "heat"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WEAPON",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a large flat object that soldiers held in the past to protect themselves",
+          "vi": "cái khiên",
+          "ex": [
+            {
+              "en": "The knight raised his shield.",
+              "vi": "Hiệp sĩ giơ khiên lên."
+            },
+            {
+              "en": "Ancient soldiers fought with swords and shields.",
+              "vi": "Binh lính thời xưa chiến đấu bằng gươm và khiên."
+            }
+          ]
+        },
+        {
+          "gw": "PRIZE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a prize in the shape of a shield, given to the winner of a competition",
+          "vi": "huy hiệu, kỷ niệm chương hình khiên",
+          "ex": [
+            {
+              "en": "Our school won the debate shield.",
+              "vi": "Trường tôi giành kỷ niệm chương cuộc thi tranh biện."
+            },
+            {
+              "en": "The shield is given to the best team.",
+              "vi": "Kỷ niệm chương được trao cho đội xuất sắc nhất."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "shielded, shielded, shielding",
+      "senses": [
+        {
+          "gw": "PROTECT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to protect someone or something from harm or danger",
+          "vi": "che chắn, bảo vệ",
+          "ex": [
+            {
+              "en": "She shielded her eyes from the sun.",
+              "vi": "Cô ấy che mắt khỏi ánh nắng."
+            },
+            {
+              "en": "Parents can't shield children from every problem.",
+              "vi": "Bố mẹ không thể che chở con cái khỏi mọi rắc rối."
+            }
+          ],
+          "pat": [
+            "shield sb/sth from/against sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "protection",
+    "guard",
+    "protect",
+    "defend"
+  ],
+  "opp": [
+    "expose"
+  ]
+}

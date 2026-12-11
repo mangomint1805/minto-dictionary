@@ -1,0 +1,119 @@
+{
+  "w": "specialist",
+  "uk": "/ˈspeʃ.əl.ɪst/",
+  "us": "/ˈspeʃ.əl.ɪst/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "EXPERT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "someone who has a lot of knowledge or skill in a particular subject",
+          "vi": "chuyên gia",
+          "ex": [
+            {
+              "en": "She's a specialist in Asian history.",
+              "vi": "Bà ấy là chuyên gia về lịch sử châu Á."
+            },
+            {
+              "en": "We asked a computer specialist for help.",
+              "vi": "Chúng tôi nhờ một chuyên gia máy tính giúp đỡ."
+            }
+          ],
+          "pat": [
+            "specialist in sth"
+          ],
+          "col": [
+            {
+              "t": "danh từ + specialist",
+              "w": [
+                "IT",
+                "computer",
+                "marketing",
+                "security"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DOCTOR",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a doctor who has special training in one area of medicine",
+          "vi": "bác sĩ chuyên khoa",
+          "ex": [
+            {
+              "en": "My GP sent me to see a heart specialist.",
+              "vi": "Bác sĩ đa khoa giới thiệu tôi đến bác sĩ chuyên khoa tim."
+            },
+            {
+              "en": "You should see a skin specialist.",
+              "vi": "Bạn nên đi khám bác sĩ da liễu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + specialist",
+              "w": [
+                "see",
+                "consult",
+                "refer sb to"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SPECIAL",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "having or needing special knowledge or skill",
+          "vi": "chuyên môn, chuyên dụng",
+          "ex": [
+            {
+              "en": "You need specialist equipment for this job.",
+              "vi": "Việc này cần thiết bị chuyên dụng."
+            },
+            {
+              "en": "specialist knowledge",
+              "vi": "kiến thức chuyên môn"
+            }
+          ],
+          "col": [
+            {
+              "t": "specialist + danh từ",
+              "w": [
+                "knowledge",
+                "equipment",
+                "advice",
+                "training",
+                "shop"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "special (adj)",
+    "specialize (v)",
+    "specialized (adj)",
+    "specialty (n)"
+  ],
+  "syn": [
+    "expert",
+    "professional"
+  ],
+  "opp": [
+    "generalist",
+    "amateur"
+  ]
+}

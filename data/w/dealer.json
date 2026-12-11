@@ -1,0 +1,96 @@
+{
+  "w": "dealer",
+  "uk": "/ˈdiː.lər/",
+  "us": "/ˈdiː.lɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dealers",
+      "senses": [
+        {
+          "gw": "BUSINESS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person or company that buys and sells a particular type of product",
+          "vi": "người buôn bán, đại lý",
+          "ex": [
+            {
+              "en": "He bought his car from a local dealer.",
+              "vi": "Anh ấy mua xe từ một đại lý địa phương."
+            },
+            {
+              "en": "She is an antiques dealer.",
+              "vi": "Bà ấy là người buôn đồ cổ."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + dealer",
+              "w": [
+                "car",
+                "art",
+                "antiques",
+                "arms"
+              ]
+            },
+            {
+              "t": "Tính từ + dealer",
+              "w": [
+                "authorized",
+                "licensed",
+                "local"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DRUGS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "someone who sells illegal drugs",
+          "vi": "kẻ buôn ma tuý",
+          "ex": [
+            {
+              "en": "Police arrested two drug dealers.",
+              "vi": "Cảnh sát bắt giữ hai kẻ buôn ma tuý."
+            },
+            {
+              "en": "The dealer was sent to prison.",
+              "vi": "Kẻ buôn ma tuý bị tống vào tù."
+            }
+          ]
+        },
+        {
+          "gw": "CARD GAMES",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the person who gives out the cards in a card game",
+          "vi": "người chia bài",
+          "ex": [
+            {
+              "en": "The dealer gave each player five cards.",
+              "vi": "Người chia bài chia cho mỗi người năm lá."
+            },
+            {
+              "en": "It's your turn to be the dealer.",
+              "vi": "Đến lượt bạn chia bài."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deal (v, n)",
+    "dealership (n)"
+  ],
+  "syn": [
+    "trader",
+    "seller",
+    "merchant"
+  ],
+  "opp": [
+    "buyer"
+  ]
+}

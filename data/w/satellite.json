@@ -1,0 +1,92 @@
+{
+  "w": "satellite",
+  "uk": "/ˈsæt.əl.aɪt/",
+  "us": "/ˈsæt̬.əl.aɪt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: satellites",
+      "senses": [
+        {
+          "gw": "MACHINE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a machine sent into space to go around the Earth, used for communication or collecting information",
+          "vi": "vệ tinh (nhân tạo)",
+          "ex": [
+            {
+              "en": "The match was shown live by satellite.",
+              "vi": "Trận đấu được truyền hình trực tiếp qua vệ tinh."
+            },
+            {
+              "en": "satellite TV",
+              "vi": "truyền hình vệ tinh"
+            },
+            {
+              "en": "Vietnam launched a new satellite.",
+              "vi": "Việt Nam đã phóng một vệ tinh mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + satellite",
+              "w": [
+                "launch",
+                "send up"
+              ]
+            },
+            {
+              "t": "satellite + danh từ",
+              "w": [
+                "TV",
+                "dish",
+                "image",
+                "navigation"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN SPACE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a natural object that moves around a planet",
+          "vi": "vệ tinh (tự nhiên)",
+          "ex": [
+            {
+              "en": "The Moon is the Earth's satellite.",
+              "vi": "Mặt Trăng là vệ tinh của Trái Đất."
+            },
+            {
+              "en": "Jupiter has many satellites.",
+              "vi": "Sao Mộc có nhiều vệ tinh."
+            }
+          ]
+        },
+        {
+          "gw": "DEPENDENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a town, organization or country that depends on a larger one",
+          "vi": "(thành phố, nước) vệ tinh, chi nhánh",
+          "ex": [
+            {
+              "en": "a satellite town",
+              "vi": "đô thị vệ tinh"
+            },
+            {
+              "en": "The university has a satellite campus.",
+              "vi": "Trường đại học có một cơ sở vệ tinh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "moon"
+  ],
+  "opp": []
+}

@@ -1,0 +1,67 @@
+{
+  "w": "enable",
+  "uk": "/ɪˈneɪ.bəl/",
+  "us": "/ɪˈneɪ.bəl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "enabled, enabled, enabling",
+      "senses": [
+        {
+          "gw": "MAKE POSSIBLE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make it possible for someone to do something, or for something to happen",
+          "vi": "giúp, cho phép, tạo điều kiện",
+          "ex": [
+            {
+              "en": "The scholarship enabled her to study abroad.",
+              "vi": "Học bổng giúp cô ấy đi du học."
+            },
+            {
+              "en": "New technology enables us to work from home.",
+              "vi": "Công nghệ mới cho phép chúng ta làm việc tại nhà."
+            }
+          ],
+          "pat": [
+            "enable sb to do sth",
+            "enable sth"
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to turn on a feature in a computer or device",
+          "vi": "bật (tính năng)",
+          "ex": [
+            {
+              "en": "Enable notifications to get updates.",
+              "vi": "Hãy bật thông báo để nhận cập nhật."
+            },
+            {
+              "en": "Cookies must be enabled in your browser.",
+              "vi": "Trình duyệt của bạn phải bật cookie."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "able (adj)",
+    "ability (n)",
+    "disable (v)"
+  ],
+  "syn": [
+    "allow",
+    "let",
+    "permit"
+  ],
+  "opp": [
+    "prevent",
+    "disable"
+  ],
+  "note": "Cấu trúc: enable sb TO do sth (KHÔNG nói \"enable sb doing\" hay \"enable to do\" khi thiếu tân ngữ)."
+}

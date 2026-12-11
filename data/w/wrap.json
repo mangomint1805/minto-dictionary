@@ -1,0 +1,147 @@
+{
+  "w": "wrap",
+  "uk": "/ræp/",
+  "us": "/ræp/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "wrapped, wrapped, wrapping",
+      "senses": [
+        {
+          "gw": "COVER",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to cover something by putting paper, cloth, etc. around it",
+          "vi": "gói, bọc",
+          "ex": [
+            {
+              "en": "She wrapped the present in red paper.",
+              "vi": "Cô ấy gói món quà bằng giấy đỏ."
+            },
+            {
+              "en": "Wrap the sandwiches so they stay fresh.",
+              "vi": "Bọc bánh mì kẹp lại để chúng còn tươi."
+            }
+          ],
+          "pat": [
+            "wrap sth (up) in sth"
+          ],
+          "col": [
+            {
+              "t": "wrap + danh từ",
+              "w": [
+                "a present",
+                "a gift",
+                "a parcel",
+                "food"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PUT AROUND",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to put something like cloth or your arms around something or someone",
+          "vi": "quấn, choàng, vòng (tay)",
+          "ex": [
+            {
+              "en": "He wrapped a towel around his waist.",
+              "vi": "Anh ấy quấn khăn tắm quanh eo."
+            },
+            {
+              "en": "She wrapped her arms around her son.",
+              "vi": "Cô ấy vòng tay ôm lấy con trai."
+            }
+          ],
+          "pat": [
+            "wrap sth around/round sb/sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "wrap up",
+          "def": "to finish something such as a meeting or job",
+          "vi": "kết thúc, hoàn tất",
+          "ex": "Let's wrap up the meeting by five."
+        },
+        {
+          "p": "wrap up (warm)",
+          "def": "to put on warm clothes",
+          "vi": "mặc ấm",
+          "ex": "Wrap up warm, it's freezing outside."
+        },
+        {
+          "p": "be wrapped up in sth",
+          "def": "to give so much attention to something that you forget other things",
+          "vi": "mải mê, chìm đắm vào việc gì",
+          "ex": "He's too wrapped up in his work to notice."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: wraps",
+      "senses": [
+        {
+          "gw": "FOOD",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a thin, soft bread rolled around a filling of meat, vegetables, etc.",
+          "vi": "bánh cuốn kiểu wrap (bánh mì mỏng cuộn nhân)",
+          "ex": [
+            {
+              "en": "I had a chicken wrap for lunch.",
+              "vi": "Tôi ăn một cái wrap gà cho bữa trưa."
+            },
+            {
+              "en": "The café sells salads and wraps.",
+              "vi": "Quán cà phê bán salad và bánh wrap."
+            }
+          ]
+        },
+        {
+          "gw": "COVERING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "thin material such as plastic used for covering things",
+          "vi": "màng bọc, giấy gói",
+          "ex": [
+            {
+              "en": "Cover the bowl with plastic wrap.",
+              "vi": "Bọc cái bát bằng màng bọc thực phẩm."
+            },
+            {
+              "en": "We ran out of gift wrap.",
+              "vi": "Chúng tôi hết giấy gói quà rồi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "under wraps",
+          "def": "kept secret",
+          "vi": "được giữ bí mật",
+          "ex": "The new phone is still under wraps."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wrapper (n)",
+    "wrapping (n)",
+    "unwrap (v)"
+  ],
+  "syn": [
+    "cover",
+    "pack",
+    "fold"
+  ],
+  "opp": [
+    "unwrap"
+  ],
+  "note": "Lưu ý: quá khứ là wrapped (gấp đôi p). wrap up còn có nghĩa \"kết thúc\" (họp, dự án), rất hay gặp trong công việc."
+}

@@ -1,0 +1,152 @@
+{
+  "w": "deposit",
+  "uk": "/dɪˈpɒz.ɪt/",
+  "us": "/dɪˈpɑː.zɪt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "FIRST PAYMENT",
+          "lv": "B1",
+          "gram": "[C usually singular]",
+          "def": "a part of the price that you pay at the start, showing you will pay the rest later",
+          "vi": "tiền đặt cọc, tiền trả trước",
+          "ex": [
+            {
+              "en": "We paid a deposit of $500 on the car.",
+              "vi": "Chúng tôi đặt cọc 500 đô cho chiếc xe."
+            },
+            {
+              "en": "You need to pay a 10% deposit to book the room.",
+              "vi": "Bạn cần trả trước 10% để đặt phòng."
+            }
+          ],
+          "pat": [
+            "a deposit on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + deposit",
+              "w": [
+                "pay",
+                "put down",
+                "leave",
+                "lose",
+                "return"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RETURNABLE",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "money you pay when you rent something, which you get back if you do not damage it",
+          "vi": "tiền cọc (được hoàn lại)",
+          "ex": [
+            {
+              "en": "The landlord kept our deposit because the wall was damaged.",
+              "vi": "Chủ nhà giữ tiền cọc vì tường bị hỏng."
+            },
+            {
+              "en": "You'll get your deposit back when you return the bike.",
+              "vi": "Bạn sẽ được trả lại tiền cọc khi trả xe đạp."
+            }
+          ]
+        },
+        {
+          "gw": "BANK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an amount of money that you put into a bank account",
+          "vi": "tiền gửi (ngân hàng)",
+          "ex": [
+            {
+              "en": "I made a deposit of two million dong.",
+              "vi": "Tôi gửi vào hai triệu đồng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + deposit",
+              "w": [
+                "make"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LAYER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a layer of a substance, such as oil or gold, that has formed naturally",
+          "vi": "mỏ, lớp trầm tích",
+          "ex": [
+            {
+              "en": "Large deposits of oil were found off the coast.",
+              "vi": "Người ta tìm thấy các mỏ dầu lớn ngoài khơi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "deposited, deposited, depositing",
+      "senses": [
+        {
+          "gw": "BANK",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to put money into a bank account",
+          "vi": "gửi (tiền vào ngân hàng)",
+          "ex": [
+            {
+              "en": "I deposited my salary into my savings account.",
+              "vi": "Tôi gửi lương vào tài khoản tiết kiệm."
+            },
+            {
+              "en": "Customers can deposit cash at any branch.",
+              "vi": "Khách hàng có thể gửi tiền mặt tại bất kỳ chi nhánh nào."
+            }
+          ],
+          "pat": [
+            "deposit sth in/into sth"
+          ]
+        },
+        {
+          "gw": "PUT DOWN",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put something down somewhere, or to leave something somewhere",
+          "vi": "đặt, để lại; (dòng nước) bồi đắp",
+          "ex": [
+            {
+              "en": "The river deposits mud along its banks.",
+              "vi": "Con sông bồi phù sa dọc hai bờ."
+            },
+            {
+              "en": "Please deposit your bags at the front desk.",
+              "vi": "Vui lòng gửi túi tại quầy lễ tân."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "depositor (n)"
+  ],
+  "syn": [
+    "down payment",
+    "put in"
+  ],
+  "opp": [
+    "withdraw",
+    "withdrawal"
+  ],
+  "note": "Gửi tiền = deposit; rút tiền = withdraw. Đặt cọc: pay a deposit (KHÔNG nói \"give a deposit money\")."
+}

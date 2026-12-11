@@ -1,0 +1,145 @@
+{
+  "w": "discipline",
+  "uk": "/ˈdɪs.ə.plɪn/",
+  "us": "/ˈdɪs.ə.plɪn/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "CONTROL",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "training people to obey rules, and the control that results from this",
+          "vi": "kỷ luật",
+          "ex": [
+            {
+              "en": "The teacher keeps good discipline in her class.",
+              "vi": "Cô giáo giữ kỷ luật tốt trong lớp."
+            },
+            {
+              "en": "Some parents think schools need stricter discipline.",
+              "vi": "Một số phụ huynh cho rằng trường cần kỷ luật nghiêm hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + discipline",
+              "w": [
+                "keep",
+                "maintain",
+                "impose",
+                "enforce"
+              ]
+            },
+            {
+              "t": "Tính từ + discipline",
+              "w": [
+                "strict",
+                "firm",
+                "military",
+                "harsh"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SELF-CONTROL",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the ability to control yourself and do what you should",
+          "vi": "tính kỷ luật, tự giác",
+          "ex": [
+            {
+              "en": "Learning a language takes a lot of discipline.",
+              "vi": "Học ngoại ngữ cần nhiều tính kỷ luật."
+            },
+            {
+              "en": "I lack the discipline to exercise every day.",
+              "vi": "Tôi thiếu tự giác để tập thể dục mỗi ngày."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + discipline",
+              "w": [
+                "self-"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUBJECT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a particular subject of study",
+          "vi": "môn học, ngành học",
+          "ex": [
+            {
+              "en": "Linguistics is an academic discipline.",
+              "vi": "Ngôn ngữ học là một ngành học thuật."
+            },
+            {
+              "en": "Students from different disciplines worked together.",
+              "vi": "Sinh viên từ nhiều ngành khác nhau đã làm việc cùng nhau."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "disciplined, disciplined, disciplining",
+      "senses": [
+        {
+          "gw": "PUNISH",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to punish someone for breaking rules",
+          "vi": "kỷ luật, phạt",
+          "ex": [
+            {
+              "en": "The staff member was disciplined for being late.",
+              "vi": "Nhân viên đó bị kỷ luật vì đi muộn."
+            }
+          ],
+          "pat": [
+            "discipline sb for sth"
+          ]
+        },
+        {
+          "gw": "TRAIN",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to train yourself to do something in a controlled way",
+          "vi": "rèn luyện, tự giác",
+          "ex": [
+            {
+              "en": "I disciplined myself to study for an hour every day.",
+              "vi": "Tôi rèn cho mình học một tiếng mỗi ngày."
+            }
+          ],
+          "pat": [
+            "discipline yourself to do sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "disciplined (adj)",
+    "disciplinary (adj)",
+    "self-discipline (n)"
+  ],
+  "syn": [
+    "control",
+    "order",
+    "training"
+  ],
+  "opp": [
+    "disorder",
+    "chaos"
+  ]
+}

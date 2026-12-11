@@ -1,0 +1,122 @@
+{
+  "w": "slight",
+  "uk": "/slaɪt/",
+  "us": "/slaɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "slighter, slightest",
+      "senses": [
+        {
+          "gw": "SMALL",
+          "lv": "B2",
+          "def": "small in amount or degree",
+          "vi": "nhẹ, chút ít, không đáng kể",
+          "ex": [
+            {
+              "en": "There's been a slight increase in prices.",
+              "vi": "Giá cả tăng nhẹ."
+            },
+            {
+              "en": "I have a slight headache.",
+              "vi": "Tôi hơi đau đầu."
+            },
+            {
+              "en": "There's been a slight change of plan.",
+              "vi": "Kế hoạch có chút thay đổi."
+            }
+          ],
+          "col": [
+            {
+              "t": "slight + danh từ",
+              "w": [
+                "increase",
+                "change",
+                "difference",
+                "problem",
+                "delay"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "THIN",
+          "lv": "C1",
+          "def": "thin and delicate",
+          "vi": "mảnh khảnh",
+          "ex": [
+            {
+              "en": "She was a slight woman with grey hair.",
+              "vi": "Bà ấy là người phụ nữ mảnh khảnh, tóc bạc."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "not in the slightest",
+          "def": "not at all",
+          "vi": "không hề, chẳng chút nào",
+          "ex": "\"Do you mind?\" \"Not in the slightest.\""
+        },
+        {
+          "p": "not have the slightest idea",
+          "def": "to not know at all",
+          "vi": "không biết một chút gì",
+          "ex": "I don't have the slightest idea where he is."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "INSULT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an action or remark that insults someone by not showing them respect",
+          "vi": "sự coi thường, xúc phạm",
+          "ex": [
+            {
+              "en": "She took his comment as a personal slight.",
+              "vi": "Cô ấy coi lời nhận xét của anh ta là sự xúc phạm cá nhân."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "senses": [
+        {
+          "gw": "INSULT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to insult someone by treating them without respect",
+          "vi": "coi thường, xem nhẹ",
+          "ex": [
+            {
+              "en": "He felt slighted when he wasn't invited.",
+              "vi": "Anh ấy cảm thấy bị coi thường khi không được mời."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "slightly (adv)"
+  ],
+  "syn": [
+    "small",
+    "minor",
+    "little"
+  ],
+  "opp": [
+    "considerable",
+    "major",
+    "significant"
+  ],
+  "note": "\"Slightly\" (hơi, một chút) rất hay dùng: slightly bigger, slightly different. \"Not in the slightest\" là cách nhấn mạnh \"không hề\"."
+}

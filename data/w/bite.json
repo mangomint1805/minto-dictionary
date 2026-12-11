@@ -1,0 +1,179 @@
+{
+  "w": "bite",
+  "uk": "/baɪt/",
+  "us": "/baɪt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bit, bitten, biting",
+      "senses": [
+        {
+          "gw": "USE TEETH",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to cut into something with your teeth",
+          "vi": "cắn",
+          "ex": [
+            {
+              "en": "The dog bit the postman.",
+              "vi": "Con chó cắn người đưa thư."
+            },
+            {
+              "en": "She bit into the apple.",
+              "vi": "Cô ấy cắn một miếng táo."
+            },
+            {
+              "en": "Stop biting your nails!",
+              "vi": "Đừng cắn móng tay nữa!"
+            }
+          ],
+          "pat": [
+            "bite into sth",
+            "bite sb on the leg/hand"
+          ]
+        },
+        {
+          "gw": "INSECT",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "if an insect or snake bites you, it hurts you by making a small hole in your skin",
+          "vi": "đốt, chích, cắn (côn trùng, rắn)",
+          "ex": [
+            {
+              "en": "I got bitten by mosquitoes all night.",
+              "vi": "Tôi bị muỗi đốt cả đêm."
+            },
+            {
+              "en": "Does this spider bite?",
+              "vi": "Con nhện này có cắn không?"
+            }
+          ]
+        },
+        {
+          "gw": "HAVE EFFECT",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to start to have a bad effect",
+          "vi": "bắt đầu gây ảnh hưởng (xấu)",
+          "ex": [
+            {
+              "en": "The tax increases are beginning to bite.",
+              "vi": "Đợt tăng thuế bắt đầu ngấm."
+            },
+            {
+              "en": "The recession is starting to bite.",
+              "vi": "Suy thoái bắt đầu gây ảnh hưởng."
+            }
+          ]
+        },
+        {
+          "gw": "FISH",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "if a fish bites, it takes food from a hook",
+          "vi": "(cá) cắn câu",
+          "ex": [
+            {
+              "en": "The fish aren't biting today.",
+              "vi": "Hôm nay cá không cắn câu."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "bite your tongue",
+          "def": "to stop yourself from saying something",
+          "vi": "cố nhịn không nói",
+          "ex": "I wanted to argue, but I bit my tongue."
+        },
+        {
+          "p": "bite off more than you can chew",
+          "def": "to try to do more than you are able to",
+          "vi": "ôm đồm quá sức",
+          "ex": "With two jobs, I think I've bitten off more than I can chew."
+        },
+        {
+          "p": "bite the bullet",
+          "def": "to make yourself do something unpleasant that you have been avoiding",
+          "vi": "cắn răng chịu đựng, đánh liều làm",
+          "ex": "I finally bit the bullet and went to the dentist."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bites",
+      "senses": [
+        {
+          "gw": "ACT OF BITING",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the act of biting, or a piece taken from food by biting",
+          "vi": "miếng cắn, miếng (ăn)",
+          "ex": [
+            {
+              "en": "Can I have a bite of your sandwich?",
+              "vi": "Cho tôi cắn một miếng bánh mì của bạn được không?"
+            },
+            {
+              "en": "He took a big bite of the cake.",
+              "vi": "Anh ấy cắn một miếng bánh lớn."
+            }
+          ],
+          "pat": [
+            "a bite of sth"
+          ]
+        },
+        {
+          "gw": "SMALL MEAL",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "(informal) a small meal",
+          "vi": "bữa ăn nhẹ",
+          "ex": [
+            {
+              "en": "Let's grab a bite to eat.",
+              "vi": "Đi ăn chút gì đi."
+            },
+            {
+              "en": "We had a quick bite before the film.",
+              "vi": "Chúng tôi ăn vội trước khi xem phim."
+            }
+          ],
+          "pat": [
+            "a bite (to eat)"
+          ]
+        },
+        {
+          "gw": "INJURY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a wound made by an animal or insect biting",
+          "vi": "vết cắn, vết đốt",
+          "ex": [
+            {
+              "en": "mosquito bites",
+              "vi": "vết muỗi đốt"
+            },
+            {
+              "en": "a dog bite",
+              "vi": "vết chó cắn"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "biting (adj)",
+    "bite-sized (adj)"
+  ],
+  "syn": [
+    "nip",
+    "sting",
+    "snack"
+  ],
+  "opp": []
+}

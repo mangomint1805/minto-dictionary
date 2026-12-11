@@ -1,0 +1,97 @@
+{
+  "w": "warrant",
+  "uk": "/ˈwɒr.ənt/",
+  "us": "/ˈwɔːr.ənt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "DOCUMENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an official document from a court that allows the police to do something",
+          "vi": "lệnh (bắt, khám xét)",
+          "ex": [
+            {
+              "en": "The police have a warrant for his arrest.",
+              "vi": "Cảnh sát có lệnh bắt anh ta."
+            },
+            {
+              "en": "They searched the house without a warrant.",
+              "vi": "Họ khám xét ngôi nhà mà không có lệnh."
+            }
+          ],
+          "pat": [
+            "a warrant for sth"
+          ],
+          "col": [
+            {
+              "t": "danh từ + warrant",
+              "w": [
+                "arrest",
+                "search"
+              ]
+            },
+            {
+              "t": "Động từ + warrant",
+              "w": [
+                "issue",
+                "have",
+                "get"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REASON",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a good reason for something",
+          "vi": "lý do chính đáng",
+          "ex": [
+            {
+              "en": "There is no warrant for such rude behaviour.",
+              "vi": "Không có lý do gì để cư xử thô lỗ như vậy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "warranted, warranted, warranting",
+      "senses": [
+        {
+          "gw": "JUSTIFY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make an action necessary or reasonable",
+          "vi": "là lý do chính đáng cho, đáng để",
+          "ex": [
+            {
+              "en": "The situation doesn't warrant such a strong reaction.",
+              "vi": "Tình hình không đáng để phản ứng mạnh như vậy."
+            },
+            {
+              "en": "His injury was serious enough to warrant a hospital visit.",
+              "vi": "Vết thương của anh ấy đủ nghiêm trọng để phải đi viện."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "warranty (n)",
+    "unwarranted (adj)"
+  ],
+  "syn": [
+    "justify",
+    "authorization"
+  ],
+  "opp": [],
+  "note": "Đừng nhầm warrant (lệnh; biện minh) với warranty (giấy bảo hành)."
+}

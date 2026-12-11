@@ -1,0 +1,95 @@
+{
+  "w": "certificate",
+  "uk": "/səˈtɪf.ɪ.kət/",
+  "us": "/sɚˈtɪf.ə.kət/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: certificates",
+      "senses": [
+        {
+          "gw": "DOCUMENT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an official document that states that something is true",
+          "vi": "giấy chứng nhận",
+          "ex": [
+            {
+              "en": "You'll need your birth certificate.",
+              "vi": "Bạn sẽ cần giấy khai sinh."
+            },
+            {
+              "en": "The car comes with a safety certificate.",
+              "vi": "Chiếc xe có kèm giấy chứng nhận an toàn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + certificate",
+              "w": [
+                "birth",
+                "death",
+                "marriage",
+                "medical",
+                "gift"
+              ]
+            },
+            {
+              "t": "Động từ + certificate",
+              "w": [
+                "issue",
+                "receive",
+                "get",
+                "show"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "QUALIFICATION",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an official document that shows you have finished a course or passed an exam",
+          "vi": "chứng chỉ, bằng",
+          "ex": [
+            {
+              "en": "She has an IELTS certificate.",
+              "vi": "Cô ấy có chứng chỉ IELTS."
+            },
+            {
+              "en": "You'll get a certificate at the end of the course.",
+              "vi": "Cuối khoá bạn sẽ được nhận chứng chỉ."
+            }
+          ],
+          "pat": [
+            "a certificate in sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + certificate",
+              "w": [
+                "award",
+                "get",
+                "earn",
+                "hold"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "certify (v)",
+    "certified (adj)",
+    "certification (n)"
+  ],
+  "syn": [
+    "document",
+    "diploma",
+    "qualification"
+  ],
+  "opp": [],
+  "note": "Chứng chỉ ngắn hạn = certificate; bằng tốt nghiệp đại học = degree; bằng (cao đẳng, tốt nghiệp) = diploma."
+}

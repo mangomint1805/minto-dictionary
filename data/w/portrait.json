@@ -1,0 +1,105 @@
+{
+  "w": "portrait",
+  "uk": "/ˈpɔː.trət/",
+  "us": "/ˈpɔːr.trət/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PICTURE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a painting, drawing or photograph of a person, especially of the face",
+          "vi": "bức chân dung, ảnh chân dung",
+          "ex": [
+            {
+              "en": "There's a portrait of the queen on the wall.",
+              "vi": "Trên tường có bức chân dung nữ hoàng."
+            },
+            {
+              "en": "She painted a portrait of her grandmother.",
+              "vi": "Cô ấy vẽ chân dung bà mình."
+            },
+            {
+              "en": "We had our family portrait taken.",
+              "vi": "Chúng tôi chụp ảnh chân dung gia đình."
+            }
+          ],
+          "pat": [
+            "a portrait of sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + portrait",
+              "w": [
+                "paint",
+                "draw",
+                "take",
+                "sit for"
+              ]
+            },
+            {
+              "t": "Tính từ + portrait",
+              "w": [
+                "family",
+                "official",
+                "self-"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DESCRIPTION",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a description of someone or something in a book, film, etc.",
+          "vi": "sự khắc hoạ, bức tranh (mô tả)",
+          "ex": [
+            {
+              "en": "The book gives a vivid portrait of life in the 1950s.",
+              "vi": "Cuốn sách khắc hoạ sinh động cuộc sống thập niên 1950."
+            }
+          ],
+          "pat": [
+            "a portrait of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PAGE SHAPE",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "(of a page or screen) taller than it is wide",
+          "vi": "(khổ) dọc",
+          "ex": [
+            {
+              "en": "Print the document in portrait format.",
+              "vi": "In tài liệu theo khổ dọc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "portray (v)",
+    "portrayal (n)",
+    "self-portrait (n)",
+    "portraiture (n)"
+  ],
+  "syn": [
+    "picture",
+    "painting",
+    "depiction"
+  ],
+  "opp": [
+    "landscape (khổ ngang)"
+  ],
+  "note": "portrait mode = khổ/chế độ dọc, landscape = ngang. Ảnh tự sướng là \"selfie\"; tranh tự hoạ là \"self-portrait\"."
+}

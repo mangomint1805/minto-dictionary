@@ -1,0 +1,82 @@
+{
+  "w": "metro",
+  "uk": "/ˈmet.rəʊ/",
+  "us": "/ˈmet.roʊ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: metros",
+      "senses": [
+        {
+          "gw": "TRAIN",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an underground or electric railway system in a city",
+          "vi": "tàu điện (ngầm), metro",
+          "ex": [
+            {
+              "en": "I take the metro to work every day.",
+              "vi": "Tôi đi metro đi làm hằng ngày."
+            },
+            {
+              "en": "Ho Chi Minh City's first metro line opened in 2024.",
+              "vi": "Tuyến metro đầu tiên của TP.HCM khai trương năm 2024."
+            }
+          ],
+          "col": [
+            {
+              "t": "metro + danh từ",
+              "w": [
+                "line",
+                "station",
+                "system",
+                "ticket"
+              ]
+            },
+            {
+              "t": "Động từ + metro",
+              "w": [
+                "take",
+                "ride",
+                "use"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CITY",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "(US) relating to a large city and the area around it",
+          "vi": "thuộc đô thị, vùng đô thị",
+          "ex": [
+            {
+              "en": "The metro area has over ten million people.",
+              "vi": "Vùng đô thị có hơn mười triệu dân."
+            },
+            {
+              "en": "She writes for the metro section of the paper.",
+              "vi": "Cô ấy viết cho mục tin đô thị của tờ báo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "metropolitan (adj)",
+    "metropolis (n)"
+  ],
+  "syn": [
+    "underground (Anh-Anh)",
+    "subway (Anh-Mỹ)",
+    "tube"
+  ],
+  "opp": []
+}

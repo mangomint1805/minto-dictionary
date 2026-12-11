@@ -1,0 +1,89 @@
+{
+  "w": "sheep",
+  "uk": "/ʃiːp/",
+  "us": "/ʃiːp/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sheep",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a farm animal with thick wool, kept for its wool and meat",
+          "vi": "con cừu",
+          "ex": [
+            {
+              "en": "The farmer has two hundred sheep.",
+              "vi": "Người nông dân có hai trăm con cừu."
+            },
+            {
+              "en": "Sheep were eating grass on the hill.",
+              "vi": "Đàn cừu đang gặm cỏ trên đồi."
+            }
+          ],
+          "col": [
+            {
+              "t": "sheep + danh từ",
+              "w": [
+                "farm",
+                "farmer",
+                "dog",
+                "wool"
+              ]
+            },
+            {
+              "t": "danh từ + of sheep",
+              "w": [
+                "flock",
+                "herd"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person who does what other people do without thinking",
+          "vi": "người a dua, người làm theo đám đông",
+          "ex": [
+            {
+              "en": "Don't be a sheep, think for yourself.",
+              "vi": "Đừng a dua theo người khác, hãy tự suy nghĩ."
+            },
+            {
+              "en": "They followed the leader like sheep.",
+              "vi": "Họ đi theo người lãnh đạo như một bầy cừu."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the black sheep (of the family)",
+          "def": "a person who is seen as bad or different by their family",
+          "vi": "con cừu đen, kẻ khác người trong gia đình",
+          "ex": "He was always the black sheep of the family."
+        },
+        {
+          "p": "count sheep",
+          "def": "to imagine sheep in order to fall asleep",
+          "vi": "đếm cừu (để dễ ngủ)",
+          "ex": "When I can't sleep, I try counting sheep."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sheepish (adj)"
+  ],
+  "syn": [
+    "lamb (cừu non)",
+    "ewe (cừu cái)"
+  ],
+  "opp": [],
+  "note": "Số nhiều KHÔNG thêm -s: one sheep, two sheep. Thịt cừu là lamb hoặc mutton."
+}

@@ -1,0 +1,128 @@
+{
+  "w": "default",
+  "uk": "/dɪˈfɒlt/",
+  "us": "/dɪˈfɑːlt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "what a computer or device does or uses if you do not change it",
+          "vi": "mặc định",
+          "ex": [
+            {
+              "en": "The default language is English.",
+              "vi": "Ngôn ngữ mặc định là tiếng Anh."
+            },
+            {
+              "en": "Restore the settings to default.",
+              "vi": "Khôi phục cài đặt về mặc định."
+            }
+          ],
+          "pat": [
+            "by default"
+          ],
+          "col": [
+            {
+              "t": "default + danh từ",
+              "w": [
+                "setting",
+                "option",
+                "value",
+                "browser"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT PAYING",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "failure to pay money that you owe",
+          "vi": "sự vỡ nợ, sự không trả nợ",
+          "ex": [
+            {
+              "en": "The company is in default on its loans.",
+              "vi": "Công ty đang vỡ nợ các khoản vay."
+            },
+            {
+              "en": "Defaults on credit cards are rising.",
+              "vi": "Số người không trả nợ thẻ tín dụng đang tăng."
+            }
+          ],
+          "pat": [
+            "in default",
+            "default on sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "by default",
+          "def": "because something else did not happen, not because of your own action",
+          "vi": "mặc nhiên, do không có lựa chọn khác",
+          "ex": "We won by default because the other team didn't show up."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "defaulted, defaulted, defaulting",
+      "senses": [
+        {
+          "gw": "NOT PAY",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to fail to pay money that you owe",
+          "vi": "không trả được nợ, vỡ nợ",
+          "ex": [
+            {
+              "en": "He defaulted on his loan.",
+              "vi": "Anh ta không trả được khoản vay."
+            },
+            {
+              "en": "The country may default on its debts.",
+              "vi": "Nước này có thể vỡ nợ."
+            }
+          ],
+          "pat": [
+            "default on sth"
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to automatically use a particular setting",
+          "vi": "mặc định chuyển về",
+          "ex": [
+            {
+              "en": "The printer defaults to black and white.",
+              "vi": "Máy in mặc định in đen trắng."
+            },
+            {
+              "en": "The app defaults to the last file you opened.",
+              "vi": "Ứng dụng mặc định mở tệp cuối cùng bạn dùng."
+            }
+          ],
+          "pat": [
+            "default to sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "defaulter (n)"
+  ],
+  "syn": [
+    "standard",
+    "preset",
+    "non-payment"
+  ],
+  "opp": []
+}

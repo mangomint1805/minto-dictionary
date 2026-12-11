@@ -1,0 +1,83 @@
+{
+  "w": "operational",
+  "uk": "/ˌɒp.ərˈeɪ.ʃən.əl/",
+  "us": "/ˌɑː.pəˈreɪ.ʃən.əl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WORKING",
+          "lv": "C1",
+          "def": "working and ready to be used",
+          "vi": "đang hoạt động, sẵn sàng vận hành",
+          "ex": [
+            {
+              "en": "The new airport will be fully operational next year.",
+              "vi": "Sân bay mới sẽ hoạt động hoàn toàn vào năm tới."
+            },
+            {
+              "en": "Only two of the lifts are operational.",
+              "vi": "Chỉ có hai thang máy đang hoạt động."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + operational",
+              "w": [
+                "fully",
+                "partly",
+                "now"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "OF OPERATIONS",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "connected with the way a business, machine or system works",
+          "vi": "(thuộc) vận hành, hoạt động",
+          "ex": [
+            {
+              "en": "The company is trying to cut operational costs.",
+              "vi": "Công ty đang cố cắt giảm chi phí vận hành."
+            },
+            {
+              "en": "There were some operational problems at the factory.",
+              "vi": "Nhà máy gặp một số trục trặc trong vận hành."
+            }
+          ],
+          "col": [
+            {
+              "t": "operational + danh từ",
+              "w": [
+                "costs",
+                "problems",
+                "efficiency",
+                "management"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "operate (v)",
+    "operation (n)",
+    "operator (n)",
+    "operationally (adv)"
+  ],
+  "syn": [
+    "working",
+    "functional",
+    "running"
+  ],
+  "opp": [
+    "out of order",
+    "non-operational"
+  ],
+  "note": "\"Operational\" trang trọng hơn \"working\": The machine is working = The machine is operational."
+}

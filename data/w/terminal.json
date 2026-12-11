@@ -1,0 +1,120 @@
+{
+  "w": "terminal",
+  "uk": "/ˈtɜː.mɪ.nəl/",
+  "us": "/ˈtɝː.mə.nəl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: terminals",
+      "senses": [
+        {
+          "gw": "BUILDING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a building where people get on and off planes, buses or ships",
+          "vi": "nhà ga (sân bay), bến",
+          "ex": [
+            {
+              "en": "Our flight leaves from Terminal 2.",
+              "vi": "Chuyến bay của chúng tôi khởi hành từ nhà ga số 2."
+            },
+            {
+              "en": "The bus terminal is near the market.",
+              "vi": "Bến xe buýt ở gần chợ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + terminal",
+              "w": [
+                "airport",
+                "bus",
+                "ferry",
+                "international",
+                "domestic"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a computer screen and keyboard connected to a main computer, or a machine used for a particular purpose",
+          "vi": "thiết bị đầu cuối, máy trạm",
+          "ex": [
+            {
+              "en": "You can pay at the card terminal.",
+              "vi": "Bạn có thể trả tiền ở máy quẹt thẻ."
+            },
+            {
+              "en": "Each desk has its own computer terminal.",
+              "vi": "Mỗi bàn có một máy trạm riêng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ILLNESS",
+          "lv": "B2",
+          "def": "(of an illness) that cannot be cured and will cause death",
+          "vi": "(bệnh) giai đoạn cuối, không chữa được",
+          "ex": [
+            {
+              "en": "He has terminal cancer.",
+              "vi": "Ông ấy bị ung thư giai đoạn cuối."
+            },
+            {
+              "en": "The disease is terminal.",
+              "vi": "Căn bệnh này không thể chữa khỏi."
+            }
+          ],
+          "col": [
+            {
+              "t": "terminal + danh từ",
+              "w": [
+                "illness",
+                "cancer",
+                "disease",
+                "patient"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NO HOPE",
+          "lv": "C2",
+          "def": "certain to get worse and fail",
+          "vi": "không thể cứu vãn",
+          "ex": [
+            {
+              "en": "The industry is in terminal decline.",
+              "vi": "Ngành công nghiệp này đang suy thoái không thể cứu vãn."
+            },
+            {
+              "en": "The company's problems look terminal.",
+              "vi": "Các vấn đề của công ty có vẻ không thể cứu vãn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "terminate (v)",
+    "terminally (adv)",
+    "termination (n)"
+  ],
+  "syn": [
+    "station",
+    "depot",
+    "incurable",
+    "fatal"
+  ],
+  "opp": []
+}

@@ -1,0 +1,114 @@
+{
+  "w": "awake",
+  "uk": "/əˈweɪk/",
+  "us": "/əˈweɪk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "not before noun",
+      "senses": [
+        {
+          "gw": "NOT SLEEPING",
+          "lv": "B1",
+          "gram": "not before noun",
+          "def": "not sleeping",
+          "vi": "thức, tỉnh (không ngủ)",
+          "ex": [
+            {
+              "en": "I was still awake at 2 a.m.",
+              "vi": "2 giờ sáng tôi vẫn còn thức."
+            },
+            {
+              "en": "The coffee kept me awake all night.",
+              "vi": "Cà phê làm tôi thức trắng cả đêm."
+            },
+            {
+              "en": "Are you awake?",
+              "vi": "Bạn dậy chưa?"
+            }
+          ],
+          "pat": [
+            "stay/keep/lie awake",
+            "keep sb awake"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + awake",
+              "w": [
+                "wide",
+                "fully",
+                "still",
+                "half"
+              ]
+            },
+            {
+              "t": "Động từ + awake",
+              "w": [
+                "stay",
+                "keep",
+                "lie",
+                "be"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AWARE",
+          "lv": "C2",
+          "gram": "not before noun",
+          "def": "aware of a situation or danger",
+          "vi": "nhận thức được, tỉnh táo trước",
+          "ex": [
+            {
+              "en": "Few people were awake to the danger.",
+              "vi": "Ít người nhận ra mối nguy hiểm."
+            }
+          ],
+          "pat": [
+            "be awake to sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "awoke, awoken, awaking",
+      "senses": [
+        {
+          "gw": "STOP SLEEPING",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to wake up, or to make someone wake up (formal)",
+          "vi": "thức dậy; đánh thức",
+          "ex": [
+            {
+              "en": "I awoke to the sound of rain.",
+              "vi": "Tôi tỉnh giấc vì tiếng mưa."
+            },
+            {
+              "en": "We were awoken by a loud noise.",
+              "vi": "Chúng tôi bị đánh thức bởi một tiếng động lớn."
+            }
+          ],
+          "pat": [
+            "awake to sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "awaken (v)",
+    "wake (v)",
+    "awakening (n)"
+  ],
+  "syn": [
+    "up",
+    "conscious"
+  ],
+  "opp": [
+    "asleep"
+  ],
+  "note": "awake (tính từ) không đứng trước danh từ: KHÔNG nói \"an awake child\" → nói \"a child who is awake\". \"wide awake\" = tỉnh hẳn."
+}

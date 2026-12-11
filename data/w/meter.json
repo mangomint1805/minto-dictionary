@@ -1,0 +1,100 @@
+{
+  "w": "meter",
+  "uk": "/ˈmiː.tər/",
+  "us": "/ˈmiː.t̬ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a device that measures and records how much of something has been used, such as gas, electricity or water",
+          "vi": "đồng hồ đo (điện, nước, ga…)",
+          "ex": [
+            {
+              "en": "Someone came to read the electricity meter.",
+              "vi": "Có người đến ghi số đồng hồ điện."
+            },
+            {
+              "en": "The taxi meter kept running in the traffic jam.",
+              "vi": "Đồng hồ taxi cứ nhảy số khi tắc đường."
+            },
+            {
+              "en": "We had a new water meter installed.",
+              "vi": "Chúng tôi được lắp đồng hồ nước mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + meter",
+              "w": [
+                "electricity",
+                "gas",
+                "water",
+                "parking",
+                "taxi"
+              ]
+            },
+            {
+              "t": "Động từ + meter",
+              "w": [
+                "read",
+                "check",
+                "install"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LENGTH",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "US spelling of metre: a unit for measuring length, equal to 100 centimeters",
+          "vi": "mét (cách viết Anh-Mỹ)",
+          "ex": [
+            {
+              "en": "The room is five meters wide.",
+              "vi": "Căn phòng rộng năm mét."
+            },
+            {
+              "en": "She won the 100-meter race.",
+              "vi": "Cô ấy thắng cuộc đua 100 mét."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "senses": [
+        {
+          "gw": "MEASURE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to measure how much of something is used with a meter",
+          "vi": "đo bằng đồng hồ",
+          "ex": [
+            {
+              "en": "Water use is metered in every flat.",
+              "vi": "Lượng nước dùng ở mỗi căn hộ được đo bằng đồng hồ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "metre (n, Anh-Anh)",
+    "metric (adj)",
+    "-meter (thermometer, speedometer)"
+  ],
+  "syn": [
+    "gauge",
+    "counter"
+  ],
+  "opp": [],
+  "note": "Anh-Anh: metre = mét, meter = đồng hồ đo. Anh-Mỹ: \"meter\" dùng cho cả hai."
+}

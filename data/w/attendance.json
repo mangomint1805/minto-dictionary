@@ -1,0 +1,99 @@
+{
+  "w": "attendance",
+  "uk": "/əˈten.dəns/",
+  "us": "/əˈten.dəns/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BEING PRESENT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the fact of going to an event, class, etc. regularly or at a particular time",
+          "vi": "sự có mặt, sự tham dự, chuyên cần",
+          "ex": [
+            {
+              "en": "Attendance at all classes is required.",
+              "vi": "Bắt buộc phải tham dự đầy đủ các buổi học."
+            },
+            {
+              "en": "The teacher takes attendance every morning.",
+              "vi": "Giáo viên điểm danh mỗi sáng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + attendance",
+              "w": [
+                "take",
+                "check",
+                "improve",
+                "record"
+              ]
+            },
+            {
+              "t": "Tính từ + attendance",
+              "w": [
+                "regular",
+                "good",
+                "poor",
+                "full"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NUMBER",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the number of people who go to an event",
+          "vi": "số người tham dự",
+          "ex": [
+            {
+              "en": "Attendance at the match was over 40,000.",
+              "vi": "Số khán giả đến xem trận đấu là hơn 40.000 người."
+            },
+            {
+              "en": "Attendance has fallen this year.",
+              "vi": "Số người tham dự đã giảm trong năm nay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + attendance",
+              "w": [
+                "high",
+                "low",
+                "record",
+                "average"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in attendance",
+          "def": "(formal) present at an event",
+          "vi": "có mặt",
+          "ex": "Several ministers were in attendance."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "attend (v)",
+    "attendee (n)",
+    "attendant (n)"
+  ],
+  "syn": [
+    "presence",
+    "turnout"
+  ],
+  "opp": [
+    "absence"
+  ],
+  "note": "attend là ngoại động từ: attend a class (KHÔNG nói \"attend to a class\" – attend to sth nghĩa là \"giải quyết, chăm sóc\")."
+}

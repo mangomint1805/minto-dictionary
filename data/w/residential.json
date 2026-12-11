@@ -1,0 +1,70 @@
+{
+  "w": "residential",
+  "uk": "/ˌrez.ɪˈden.ʃəl/",
+  "us": "/ˌrez.əˈden.ʃəl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "AREA",
+          "lv": "B2",
+          "def": "a residential area has houses rather than offices or factories",
+          "vi": "(khu) dân cư",
+          "ex": [
+            {
+              "en": "We live in a quiet residential area.",
+              "vi": "Chúng tôi sống ở một khu dân cư yên tĩnh."
+            },
+            {
+              "en": "residential buildings",
+              "vi": "các tòa nhà để ở"
+            }
+          ],
+          "col": [
+            {
+              "t": "residential + danh từ",
+              "w": [
+                "area",
+                "street",
+                "district",
+                "property",
+                "building"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIVING THERE",
+          "lv": "C1",
+          "def": "a residential job, course or home is one where you live at the place",
+          "vi": "nội trú, ở tại chỗ",
+          "ex": [
+            {
+              "en": "a residential course",
+              "vi": "khóa học nội trú"
+            },
+            {
+              "en": "a residential care home",
+              "vi": "viện dưỡng lão (ở tại chỗ)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reside (v)",
+    "resident (n)",
+    "residence (n)"
+  ],
+  "syn": [
+    "suburban",
+    "housing"
+  ],
+  "opp": [
+    "commercial",
+    "industrial"
+  ]
+}

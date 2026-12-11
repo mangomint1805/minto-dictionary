@@ -1,0 +1,100 @@
+{
+  "w": "disabled",
+  "uk": "/dɪˈseɪ.bəld/",
+  "us": "/dɪˈseɪ.bəld/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PHYSICAL CONDITION",
+          "lv": "B1",
+          "def": "having an illness, injury or condition that makes it difficult to do things that other people do",
+          "vi": "khuyết tật",
+          "ex": [
+            {
+              "en": "The building has access for disabled people.",
+              "vi": "Toà nhà có lối đi cho người khuyết tật."
+            },
+            {
+              "en": "He was disabled in a car accident.",
+              "vi": "Anh ấy bị khuyết tật sau một tai nạn xe hơi."
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + disabled",
+              "w": [
+                "physically",
+                "mentally",
+                "severely",
+                "permanently"
+              ]
+            },
+            {
+              "t": "disabled + danh từ",
+              "w": [
+                "people",
+                "access",
+                "parking",
+                "toilet"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT WORKING",
+          "lv": "B2",
+          "def": "(of a machine or feature) turned off or not able to work",
+          "vi": "bị vô hiệu hoá, bị tắt",
+          "ex": [
+            {
+              "en": "Your account has been disabled.",
+              "vi": "Tài khoản của bạn đã bị vô hiệu hoá."
+            },
+            {
+              "en": "Comments are disabled on this video.",
+              "vi": "Video này đã tắt bình luận."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PEOPLE",
+          "lv": "B2",
+          "gram": "[plural]",
+          "def": "the disabled: people who are disabled",
+          "vi": "người khuyết tật (nói chung)",
+          "ex": [
+            {
+              "en": "The city has improved transport for the disabled.",
+              "vi": "Thành phố đã cải thiện giao thông cho người khuyết tật."
+            },
+            {
+              "en": "The charity helps the disabled find jobs.",
+              "vi": "Tổ chức từ thiện giúp người khuyết tật tìm việc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "disable (v)",
+    "disability (n)",
+    "able (adj)"
+  ],
+  "syn": [
+    "handicapped (old-fashioned)",
+    "impaired"
+  ],
+  "opp": [
+    "able-bodied"
+  ],
+  "note": "Nên nói \"disabled people\" hoặc \"people with disabilities\"; tránh \"handicapped\" vì nghe thiếu tôn trọng."
+}

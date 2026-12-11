@@ -1,0 +1,184 @@
+{
+  "w": "spare",
+  "uk": "/speər/",
+  "us": "/sper/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "EXTRA",
+          "lv": "B1",
+          "def": "kept in addition to what is usually needed, so it can be used if necessary",
+          "vi": "dự phòng, dự trữ",
+          "ex": [
+            {
+              "en": "Always carry a spare key.",
+              "vi": "Lúc nào cũng nên mang theo chìa khoá dự phòng."
+            },
+            {
+              "en": "Do you have a spare pen?",
+              "vi": "Bạn có cây bút nào dư không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "spare + danh từ",
+              "w": [
+                "key",
+                "tyre",
+                "part",
+                "battery",
+                "clothes"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FREE",
+          "lv": "B1",
+          "def": "not being used or not busy",
+          "vi": "rảnh, trống",
+          "ex": [
+            {
+              "en": "What do you do in your spare time?",
+              "vi": "Lúc rảnh bạn làm gì?"
+            },
+            {
+              "en": "We have a spare room for guests.",
+              "vi": "Nhà chúng tôi có phòng trống cho khách."
+            }
+          ],
+          "col": [
+            {
+              "t": "spare + danh từ",
+              "w": [
+                "time",
+                "room",
+                "seat",
+                "moment",
+                "cash"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "go spare",
+          "def": "to become very angry or worried (UK, informal)",
+          "vi": "phát điên lên",
+          "ex": "Mum will go spare if we're late again."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "spared, spared, sparing",
+      "senses": [
+        {
+          "gw": "GIVE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to give time, money or something else to someone, especially when it is difficult for you",
+          "vi": "dành ra, bớt ra",
+          "ex": [
+            {
+              "en": "Can you spare a few minutes to talk?",
+              "vi": "Anh có thể dành vài phút nói chuyện được không?"
+            },
+            {
+              "en": "I can't spare any money this month.",
+              "vi": "Tháng này tôi không thể bớt ra đồng nào."
+            }
+          ],
+          "pat": [
+            "spare sb sth",
+            "spare sth for sb"
+          ]
+        },
+        {
+          "gw": "PREVENT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to prevent someone from having to experience something unpleasant",
+          "vi": "tránh cho, miễn cho",
+          "ex": [
+            {
+              "en": "I wanted to spare her the pain of hearing the truth.",
+              "vi": "Tôi muốn tránh cho cô ấy nỗi đau khi biết sự thật."
+            },
+            {
+              "en": "Spare me the details!",
+              "vi": "Khỏi kể chi tiết đi!"
+            }
+          ],
+          "pat": [
+            "spare sb sth"
+          ]
+        },
+        {
+          "gw": "NOT HURT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to not kill, harm or damage someone or something",
+          "vi": "tha, chừa",
+          "ex": [
+            {
+              "en": "The soldiers spared the children.",
+              "vi": "Binh lính đã tha cho bọn trẻ."
+            },
+            {
+              "en": "Only one house was spared by the fire.",
+              "vi": "Chỉ một ngôi nhà thoát khỏi đám cháy."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "to spare",
+          "def": "left over; more than you need",
+          "vi": "còn dư",
+          "ex": "We arrived with ten minutes to spare."
+        },
+        {
+          "p": "spare no expense/effort",
+          "def": "to use as much money or effort as needed",
+          "vi": "không tiếc tiền/công sức",
+          "ex": "They spared no expense on the wedding."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "EXTRA THING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an extra thing, especially a tyre, kept for use if needed",
+          "vi": "đồ dự phòng; lốp dự phòng",
+          "ex": [
+            {
+              "en": "I've lost my key – have you got a spare?",
+              "vi": "Tớ mất chìa rồi – cậu có chìa dự phòng không?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sparing (adj)",
+    "sparingly (adv)"
+  ],
+  "syn": [
+    "extra",
+    "free",
+    "save"
+  ],
+  "opp": [],
+  "note": "\"Spare time\" = \"free time\" (thời gian rảnh). \"Can you spare me a minute?\" = Bạn có rảnh một phút không?"
+}

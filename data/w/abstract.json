@@ -1,0 +1,127 @@
+{
+  "w": "abstract",
+  "uk": "/ˈæb.strækt/",
+  "us": "/ˈæb.strækt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "IDEA",
+          "lv": "B2",
+          "gram": "",
+          "def": "existing as an idea or quality rather than as something you can see or touch",
+          "vi": "trừu tượng",
+          "ex": [
+            {
+              "en": "Love and freedom are abstract ideas.",
+              "vi": "Tình yêu và tự do là những khái niệm trừu tượng."
+            },
+            {
+              "en": "His explanation was too abstract for the students.",
+              "vi": "Lời giải thích của anh ấy quá trừu tượng với học sinh."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ đi kèm",
+              "w": [
+                "idea",
+                "concept",
+                "thinking",
+                "noun",
+                "principle"
+              ]
+            },
+            {
+              "t": "trạng từ + abstract",
+              "w": [
+                "highly",
+                "rather",
+                "purely"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ART",
+          "lv": "B2",
+          "gram": "",
+          "def": "(of art) showing shapes, colours and lines rather than real people or things",
+          "vi": "(nghệ thuật) trừu tượng",
+          "ex": [
+            {
+              "en": "She paints large abstract pictures.",
+              "vi": "Cô ấy vẽ những bức tranh trừu tượng khổ lớn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ đi kèm",
+              "w": [
+                "art",
+                "painting",
+                "artist",
+                "design"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: abstracts",
+      "senses": [
+        {
+          "gw": "SUMMARY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a short summary of a research article or speech",
+          "vi": "bản tóm tắt (bài nghiên cứu)",
+          "ex": [
+            {
+              "en": "Read the abstract first to see if the article is useful.",
+              "vi": "Đọc phần tóm tắt trước để xem bài báo có hữu ích không."
+            }
+          ]
+        },
+        {
+          "gw": "ART",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an abstract painting or other work of art",
+          "vi": "tác phẩm trừu tượng",
+          "ex": [
+            {
+              "en": "The gallery has several abstracts by local artists.",
+              "vi": "Phòng tranh có vài bức trừu tượng của họa sĩ địa phương."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in the abstract",
+          "def": "in general, without thinking about real examples",
+          "vi": "trên lý thuyết, nói chung chung",
+          "ex": "It's easy to talk about poverty in the abstract."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "abstraction (n)",
+    "abstractly (adv)"
+  ],
+  "syn": [
+    "theoretical",
+    "conceptual"
+  ],
+  "opp": [
+    "concrete",
+    "real"
+  ]
+}

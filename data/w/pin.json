@@ -1,0 +1,187 @@
+{
+  "w": "pin",
+  "uk": "/pɪn/",
+  "us": "/pɪn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SHARP OBJECT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a thin piece of metal with a sharp point, used to hold pieces of cloth or paper together",
+          "vi": "ghim, kim găm",
+          "ex": [
+            {
+              "en": "She held the pattern in place with pins.",
+              "vi": "Cô ấy dùng ghim giữ cố định tấm rập."
+            },
+            {
+              "en": "Ouch! I've stuck a pin in my finger.",
+              "vi": "Ui! Tôi bị kim găm đâm vào ngón tay."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + pin",
+              "w": [
+                "safety",
+                "drawing",
+                "hair"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BADGE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a piece of jewellery or a badge fastened with a pin",
+          "vi": "ghim cài, huy hiệu",
+          "ex": [
+            {
+              "en": "He wore a small flag pin on his jacket.",
+              "vi": "Anh ấy cài một chiếc ghim hình lá cờ trên áo khoác."
+            }
+          ]
+        },
+        {
+          "gw": "NUMBER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a secret number used with a bank card or phone (often PIN)",
+          "vi": "mã PIN",
+          "ex": [
+            {
+              "en": "Enter your PIN and press OK.",
+              "vi": "Nhập mã PIN rồi bấm OK."
+            }
+          ]
+        },
+        {
+          "gw": "METAL ROD",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a thin metal rod used to hold things together, for example broken bones",
+          "vi": "đinh nẹp, chốt",
+          "ex": [
+            {
+              "en": "He has a metal pin in his leg.",
+              "vi": "Chân anh ấy có đinh nẹp kim loại."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "pins and needles",
+          "def": "an uncomfortable feeling in part of your body after you have not moved it for a while",
+          "vi": "tê rần, kiến bò",
+          "ex": "I've got pins and needles in my foot."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "pinned, pinned, pinning",
+      "senses": [
+        {
+          "gw": "FASTEN",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to fasten something with a pin",
+          "vi": "ghim, găm",
+          "ex": [
+            {
+              "en": "She pinned the notice to the wall.",
+              "vi": "Cô ấy ghim tờ thông báo lên tường."
+            },
+            {
+              "en": "Pin the photo on the board.",
+              "vi": "Ghim tấm ảnh lên bảng."
+            }
+          ],
+          "pat": [
+            "pin sth to/on sth"
+          ]
+        },
+        {
+          "gw": "HOLD DOWN",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to hold someone or something firmly so they cannot move",
+          "vi": "đè chặt, ghì",
+          "ex": [
+            {
+              "en": "He was pinned under the fallen tree.",
+              "vi": "Anh ấy bị kẹt dưới cái cây đổ."
+            }
+          ],
+          "pat": [
+            "pin sb against/to sth",
+            "pin sb down"
+          ]
+        },
+        {
+          "gw": "ONLINE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to fix a message or app so that it stays at the top of a page or screen",
+          "vi": "ghim (tin nhắn, bài đăng)",
+          "ex": [
+            {
+              "en": "I've pinned the class rules at the top of the group chat.",
+              "vi": "Tôi đã ghim nội quy lớp lên đầu nhóm chat."
+            }
+          ]
+        },
+        {
+          "gw": "HOPE/BLAME",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put your hopes on someone, or to blame someone for something",
+          "vi": "đặt (hy vọng) vào; đổ (lỗi) cho",
+          "ex": [
+            {
+              "en": "We're pinning our hopes on the new player.",
+              "vi": "Chúng tôi đặt hết hy vọng vào cầu thủ mới."
+            },
+            {
+              "en": "They tried to pin the blame on me.",
+              "vi": "Họ cố đổ lỗi cho tôi."
+            }
+          ],
+          "pat": [
+            "pin your hopes on sb/sth",
+            "pin sth on sb"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "pin sb down",
+          "def": "to make someone give clear details or a firm decision",
+          "vi": "bắt ai nói rõ, ép ai quyết định",
+          "ex": "It's hard to pin him down to a date."
+        },
+        {
+          "p": "pin sth down",
+          "def": "to understand or describe something exactly",
+          "vi": "xác định chính xác",
+          "ex": "Doctors can't pin down the cause."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pinned (adj)"
+  ],
+  "syn": [
+    "clip",
+    "fasten",
+    "attach"
+  ],
+  "opp": []
+}

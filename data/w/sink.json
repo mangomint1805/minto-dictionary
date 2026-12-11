@@ -1,0 +1,187 @@
+{
+  "w": "sink",
+  "uk": "/sɪŋk/",
+  "us": "/sɪŋk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "sank, sunk, sinking",
+      "senses": [
+        {
+          "gw": "GO DOWN IN WATER",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to go down below the surface of water; to make a ship do this",
+          "vi": "chìm; đánh chìm",
+          "ex": [
+            {
+              "en": "The ship sank in a storm.",
+              "vi": "Con tàu bị chìm trong cơn bão."
+            },
+            {
+              "en": "Stones sink, but wood floats.",
+              "vi": "Đá thì chìm, còn gỗ thì nổi."
+            },
+            {
+              "en": "The submarine sank two enemy ships.",
+              "vi": "Tàu ngầm đánh chìm hai tàu địch."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + sink",
+              "w": [
+                "ship",
+                "boat",
+                "stone"
+              ]
+            },
+            {
+              "t": "sink + trạng từ",
+              "w": [
+                "quickly",
+                "slowly",
+                "to the bottom"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MOVE DOWN",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to move down slowly to a lower level",
+          "vi": "hạ xuống, lún xuống",
+          "ex": [
+            {
+              "en": "The sun sank below the horizon.",
+              "vi": "Mặt trời lặn xuống dưới đường chân trời."
+            },
+            {
+              "en": "She sank into a chair, exhausted.",
+              "vi": "Cô ấy mệt lả ngồi phịch xuống ghế."
+            }
+          ],
+          "pat": [
+            "sink into/onto sth",
+            "sink to the ground/floor"
+          ]
+        },
+        {
+          "gw": "BECOME LESS",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to fall to a lower amount, value or quality",
+          "vi": "giảm, tụt",
+          "ex": [
+            {
+              "en": "The pound sank to its lowest level in years.",
+              "vi": "Đồng bảng tụt xuống mức thấp nhất trong nhiều năm."
+            }
+          ],
+          "pat": [
+            "sink to sth"
+          ]
+        },
+        {
+          "gw": "PUSH INTO",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to push something sharp deep into something",
+          "vi": "cắm sâu, ngập (răng, dao…)",
+          "ex": [
+            {
+              "en": "The dog sank its teeth into my leg.",
+              "vi": "Con chó cắn ngập răng vào chân tôi."
+            }
+          ],
+          "pat": [
+            "sink sth into sth"
+          ]
+        },
+        {
+          "gw": "INVEST",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to spend a lot of money on something",
+          "vi": "đổ (tiền) vào",
+          "ex": [
+            {
+              "en": "They sank all their savings into the business.",
+              "vi": "Họ đổ hết tiền tiết kiệm vào việc kinh doanh."
+            }
+          ],
+          "pat": [
+            "sink money into sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "sink in",
+          "def": "(of an idea or fact) to be fully understood or accepted",
+          "vi": "ngấm, thấm (hiểu ra)",
+          "ex": "It took a while for the news to sink in."
+        },
+        {
+          "p": "sink or swim",
+          "def": "to succeed or fail with no help from anyone",
+          "vi": "tự bơi, tự lo liệu",
+          "ex": "New staff are left to sink or swim."
+        },
+        {
+          "p": "sb's heart sinks",
+          "def": "to suddenly feel sad or disappointed",
+          "vi": "chột dạ, thất vọng",
+          "ex": "My heart sank when I saw the bill."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BASIN",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a bowl fixed to the wall in a kitchen or bathroom, with taps, for washing dishes or your hands",
+          "vi": "bồn rửa, chậu rửa",
+          "ex": [
+            {
+              "en": "Leave the dirty dishes in the sink.",
+              "vi": "Để bát đĩa bẩn trong bồn rửa."
+            },
+            {
+              "en": "The kitchen sink is blocked.",
+              "vi": "Bồn rửa trong bếp bị tắc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + sink",
+              "w": [
+                "kitchen",
+                "bathroom"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sunken (adj)"
+  ],
+  "syn": [
+    "go under",
+    "drop",
+    "fall",
+    "basin"
+  ],
+  "opp": [
+    "float",
+    "rise"
+  ],
+  "note": "Bất quy tắc: sink – sank – sunk. Tính từ \"sunken\" (bị chìm, trũng): a sunken ship."
+}

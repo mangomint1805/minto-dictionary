@@ -1,0 +1,113 @@
+{
+  "w": "acknowledge",
+  "uk": "/əkˈnɒl.ɪdʒ/",
+  "us": "/əkˈnɑː.lɪdʒ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "acknowledged, acknowledged, acknowledging",
+      "senses": [
+        {
+          "gw": "ACCEPT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to accept or admit that something is true or exists",
+          "vi": "thừa nhận",
+          "ex": [
+            {
+              "en": "He acknowledged that he had made a mistake.",
+              "vi": "Anh ấy thừa nhận mình đã mắc lỗi."
+            },
+            {
+              "en": "The government acknowledged the problem.",
+              "vi": "Chính phủ thừa nhận vấn đề."
+            }
+          ],
+          "pat": [
+            "acknowledge that…",
+            "acknowledge doing sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + acknowledge",
+              "w": [
+                "openly",
+                "publicly",
+                "widely",
+                "generally"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RECEIVED",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to tell someone that you have received something they sent",
+          "vi": "xác nhận đã nhận",
+          "ex": [
+            {
+              "en": "Please acknowledge receipt of this email.",
+              "vi": "Vui lòng xác nhận đã nhận email này."
+            },
+            {
+              "en": "They never acknowledged my letter.",
+              "vi": "Họ chẳng bao giờ hồi âm thư của tôi."
+            }
+          ]
+        },
+        {
+          "gw": "NOTICE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to show that you have noticed someone, for example by smiling or waving",
+          "vi": "chào hỏi, ra hiệu là đã thấy",
+          "ex": [
+            {
+              "en": "She walked past without acknowledging me.",
+              "vi": "Cô ấy đi ngang qua mà không chào tôi."
+            },
+            {
+              "en": "He acknowledged the crowd with a wave.",
+              "vi": "Anh ấy vẫy tay chào đám đông."
+            }
+          ]
+        },
+        {
+          "gw": "THANK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to publicly thank someone or say that they are important",
+          "vi": "ghi nhận, cảm ơn (công lao)",
+          "ex": [
+            {
+              "en": "The author acknowledges the help of her teachers.",
+              "vi": "Tác giả ghi nhận sự giúp đỡ của các thầy cô."
+            },
+            {
+              "en": "She is acknowledged as the best player in the team.",
+              "vi": "Cô ấy được công nhận là cầu thủ giỏi nhất đội."
+            }
+          ],
+          "pat": [
+            "be acknowledged as sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "acknowledgement (n)",
+    "acknowledged (adj)"
+  ],
+  "syn": [
+    "admit",
+    "accept",
+    "recognize"
+  ],
+  "opp": [
+    "deny",
+    "ignore"
+  ]
+}

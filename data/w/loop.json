@@ -1,0 +1,109 @@
+{
+  "w": "loop",
+  "uk": "/luːp/",
+  "us": "/luːp/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: loops",
+      "senses": [
+        {
+          "gw": "SHAPE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a curved shape made when something long and thin bends round and crosses itself",
+          "vi": "vòng, vòng tròn",
+          "ex": [
+            {
+              "en": "Tie the rope in a loop.",
+              "vi": "Buộc dây thành một vòng."
+            },
+            {
+              "en": "The road makes a loop around the lake.",
+              "vi": "Con đường vòng quanh hồ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + loop",
+              "w": [
+                "make",
+                "form",
+                "tie"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REPEATED",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a set of actions, sounds or images that is repeated again and again",
+          "vi": "vòng lặp",
+          "ex": [
+            {
+              "en": "The song played on a loop all day.",
+              "vi": "Bài hát phát lặp đi lặp lại cả ngày."
+            },
+            {
+              "en": "The program got stuck in a loop.",
+              "vi": "Chương trình bị kẹt trong một vòng lặp."
+            }
+          ],
+          "pat": [
+            "on a loop",
+            "in a loop"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "keep sb in the loop",
+          "def": "to keep someone informed about something",
+          "vi": "cập nhật thông tin cho ai",
+          "ex": "Please keep me in the loop about the project."
+        },
+        {
+          "p": "out of the loop",
+          "def": "not informed about something that other people know",
+          "vi": "không được biết, bị ra rìa",
+          "ex": "I've been out of the loop since I moved."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "looped, looped, looping",
+      "senses": [
+        {
+          "gw": "MAKE A LOOP",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to make a loop or move in a loop",
+          "vi": "vòng quanh, buộc thành vòng",
+          "ex": [
+            {
+              "en": "He looped the rope around the tree.",
+              "vi": "Anh ấy quấn dây vòng quanh cái cây."
+            },
+            {
+              "en": "The river loops around the town.",
+              "vi": "Dòng sông uốn quanh thị trấn."
+            }
+          ],
+          "pat": [
+            "loop sth around/over sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "circle",
+    "ring",
+    "coil"
+  ],
+  "opp": []
+}

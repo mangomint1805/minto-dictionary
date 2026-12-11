@@ -1,0 +1,102 @@
+{
+  "w": "manual",
+  "uk": "/ˈmæn.ju.əl/",
+  "us": "/ˈmæn.ju.əl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WITH HANDS",
+          "lv": "B2",
+          "def": "done with the hands or using physical strength",
+          "vi": "bằng tay, chân tay",
+          "ex": [
+            {
+              "en": "manual work",
+              "vi": "lao động chân tay"
+            },
+            {
+              "en": "manual workers",
+              "vi": "công nhân lao động chân tay"
+            }
+          ],
+          "col": [
+            {
+              "t": "manual + danh từ",
+              "w": [
+                "labour",
+                "work",
+                "worker",
+                "job",
+                "skills"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT AUTOMATIC",
+          "lv": "B2",
+          "def": "operated by a person, not automatically",
+          "vi": "thủ công, (xe) số sàn",
+          "ex": [
+            {
+              "en": "Can you drive a manual car?",
+              "vi": "Bạn có lái được xe số sàn không?"
+            },
+            {
+              "en": "Switch the camera to manual mode.",
+              "vi": "Chuyển máy ảnh sang chế độ chỉnh tay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: manuals",
+      "senses": [
+        {
+          "gw": "BOOK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a book that tells you how to use a machine or do something",
+          "vi": "sách hướng dẫn",
+          "ex": [
+            {
+              "en": "Read the user manual first.",
+              "vi": "Hãy đọc sách hướng dẫn sử dụng trước."
+            },
+            {
+              "en": "a training manual",
+              "vi": "tài liệu hướng dẫn đào tạo"
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + manual",
+              "w": [
+                "user",
+                "instruction",
+                "training",
+                "owner's"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "manually (adv)"
+  ],
+  "syn": [
+    "handbook",
+    "guide",
+    "physical"
+  ],
+  "opp": [
+    "automatic"
+  ]
+}

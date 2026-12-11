@@ -1,0 +1,149 @@
+{
+  "w": "tap",
+  "uk": "/tæp/",
+  "us": "/tæp/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WATER",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "(UK) a device that controls the flow of water from a pipe",
+          "vi": "vòi nước",
+          "ex": [
+            {
+              "en": "Turn off the tap when you brush your teeth.",
+              "vi": "Khoá vòi nước khi đánh răng."
+            },
+            {
+              "en": "Can I drink the tap water here?",
+              "vi": "Ở đây uống nước máy được không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + tap",
+              "w": [
+                "turn on",
+                "turn off",
+                "leave running"
+              ]
+            },
+            {
+              "t": "tap + danh từ",
+              "w": [
+                "water"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TOUCH",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a quick light hit or touch",
+          "vi": "cái gõ nhẹ, cái chạm nhẹ",
+          "ex": [
+            {
+              "en": "I felt a tap on my shoulder.",
+              "vi": "Tôi thấy có người vỗ nhẹ vào vai."
+            },
+            {
+              "en": "With one tap, you can send the photo.",
+              "vi": "Chỉ cần chạm một cái là gửi được ảnh."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on tap",
+          "def": "available whenever you need it",
+          "vi": "có sẵn",
+          "ex": "They have local beer on tap."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "tapped, tapped, tapping",
+      "senses": [
+        {
+          "gw": "TOUCH",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to hit or touch something quickly and lightly",
+          "vi": "gõ nhẹ, chạm nhẹ, vỗ nhẹ",
+          "ex": [
+            {
+              "en": "Someone tapped on the window.",
+              "vi": "Có người gõ nhẹ vào cửa sổ."
+            },
+            {
+              "en": "Tap the screen to open the app.",
+              "vi": "Chạm vào màn hình để mở ứng dụng."
+            },
+            {
+              "en": "She was tapping her foot to the music.",
+              "vi": "Cô ấy nhịp chân theo điệu nhạc."
+            }
+          ],
+          "pat": [
+            "tap on/at sth",
+            "tap sb on the shoulder"
+          ]
+        },
+        {
+          "gw": "USE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to use a supply of something that is available, such as energy, knowledge or money",
+          "vi": "khai thác, tận dụng",
+          "ex": [
+            {
+              "en": "We need to tap the skills of our older workers.",
+              "vi": "Chúng ta cần tận dụng kỹ năng của những nhân viên lớn tuổi."
+            }
+          ],
+          "pat": [
+            "tap (into) sth"
+          ]
+        },
+        {
+          "gw": "PHONE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to secretly listen to someone's phone calls using special equipment",
+          "vi": "nghe lén (điện thoại)",
+          "ex": [
+            {
+              "en": "The police tapped his phone.",
+              "vi": "Cảnh sát đã nghe lén điện thoại của hắn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "tap into sth",
+          "def": "to use or take advantage of something that is available",
+          "vi": "khai thác",
+          "ex": "The company wants to tap into the Asian market."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tap water (n)"
+  ],
+  "syn": [
+    "knock",
+    "pat",
+    "faucet (Anh-Mỹ)"
+  ],
+  "opp": [],
+  "note": "Vòi nước: Anh-Anh \"tap\", Anh-Mỹ \"faucet\". Trên điện thoại: tap = chạm, double-tap = chạm hai lần."
+}

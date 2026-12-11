@@ -1,0 +1,114 @@
+{
+  "w": "failing",
+  "uk": "/ˈfeɪ.lɪŋ/",
+  "us": "/ˈfeɪ.lɪŋ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: failings",
+      "senses": [
+        {
+          "gw": "WEAKNESS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a weakness or fault in someone or something",
+          "vi": "khuyết điểm, thiếu sót",
+          "ex": [
+            {
+              "en": "We all have our failings.",
+              "vi": "Ai cũng có khuyết điểm."
+            },
+            {
+              "en": "The report showed serious failings in the hospital.",
+              "vi": "Báo cáo chỉ ra những thiếu sót nghiêm trọng ở bệnh viện."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + failing",
+              "w": [
+                "serious",
+                "major",
+                "human",
+                "personal"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "IF NOT POSSIBLE",
+          "lv": "C1",
+          "def": "used to say what you should do if something else is not possible",
+          "vi": "nếu không thì, nếu không được",
+          "ex": [
+            {
+              "en": "Ask a teacher or, failing that, another student.",
+              "vi": "Hãy hỏi giáo viên, nếu không thì hỏi một bạn khác."
+            },
+            {
+              "en": "Failing an agreement, the case will go to court.",
+              "vi": "Nếu không đạt được thoả thuận, vụ việc sẽ ra toà."
+            }
+          ],
+          "pat": [
+            "failing that",
+            "failing sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "GETTING WORSE",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "becoming weaker or less successful",
+          "vi": "đang yếu đi, đang suy giảm",
+          "ex": [
+            {
+              "en": "My grandmother has failing eyesight.",
+              "vi": "Bà tôi mắt ngày càng kém."
+            },
+            {
+              "en": "He tried to save the failing business.",
+              "vi": "Anh ấy cố cứu công ty đang làm ăn sa sút."
+            }
+          ],
+          "col": [
+            {
+              "t": "failing + danh từ",
+              "w": [
+                "health",
+                "eyesight",
+                "business",
+                "school",
+                "memory"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fail (v)",
+    "failure (n)"
+  ],
+  "syn": [
+    "fault",
+    "weakness",
+    "shortcoming",
+    "flaw"
+  ],
+  "opp": [
+    "strength"
+  ]
+}

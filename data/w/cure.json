@@ -1,0 +1,134 @@
+{
+  "w": "cure",
+  "uk": "/kjʊər/",
+  "us": "/kjʊr/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "cured, cured, curing",
+      "senses": [
+        {
+          "gw": "MAKE WELL",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to make an ill person well again, or to make an illness go away",
+          "vi": "chữa khỏi",
+          "ex": [
+            {
+              "en": "This medicine will cure your cough.",
+              "vi": "Thuốc này sẽ chữa khỏi bệnh ho của bạn."
+            },
+            {
+              "en": "She was cured of cancer.",
+              "vi": "Bà ấy đã khỏi bệnh ung thư."
+            }
+          ],
+          "pat": [
+            "cure sb of sth"
+          ]
+        },
+        {
+          "gw": "SOLVE PROBLEM",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to solve a problem or stop a bad habit",
+          "vi": "khắc phục, chữa (thói quen)",
+          "ex": [
+            {
+              "en": "The new system cured the delays.",
+              "vi": "Hệ thống mới đã khắc phục tình trạng chậm trễ."
+            },
+            {
+              "en": "Nothing could cure him of his laziness.",
+              "vi": "Không gì chữa được tật lười của anh ta."
+            }
+          ]
+        },
+        {
+          "gw": "FOOD",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to treat meat or fish with salt or smoke so it lasts a long time",
+          "vi": "ướp muối, hun khói (để bảo quản)",
+          "ex": [
+            {
+              "en": "cured ham",
+              "vi": "thịt giăm bông muối"
+            },
+            {
+              "en": "The fish is cured in salt.",
+              "vi": "Cá được ướp muối."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cures",
+      "senses": [
+        {
+          "gw": "MEDICINE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "something that makes an ill person well again",
+          "vi": "phương thuốc, cách chữa",
+          "ex": [
+            {
+              "en": "There is still no cure for the common cold.",
+              "vi": "Vẫn chưa có thuốc chữa cảm cúm thông thường."
+            },
+            {
+              "en": "Scientists are looking for a cure.",
+              "vi": "Các nhà khoa học đang tìm cách chữa trị."
+            }
+          ],
+          "pat": [
+            "a cure for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + cure",
+              "w": [
+                "find",
+                "discover",
+                "look for",
+                "develop"
+              ]
+            },
+            {
+              "t": "Tính từ + cure",
+              "w": [
+                "miracle",
+                "effective",
+                "possible"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "prevention is better than cure",
+          "def": "it is better to stop something bad happening than to deal with it later",
+          "vi": "phòng bệnh hơn chữa bệnh",
+          "ex": "Get vaccinated – prevention is better than cure."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "curable (adj)",
+    "incurable (adj)"
+  ],
+  "syn": [
+    "heal",
+    "treat",
+    "remedy"
+  ],
+  "opp": [
+    "disease"
+  ],
+  "note": "cure = chữa KHỎI (kết quả); treat = điều trị (quá trình, chưa chắc khỏi)."
+}

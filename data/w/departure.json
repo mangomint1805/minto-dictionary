@@ -1,0 +1,102 @@
+{
+  "w": "departure",
+  "uk": "/dɪˈpɑː.tʃər/",
+  "us": "/dɪˈpɑːr.tʃɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LEAVING",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the act of leaving a place, especially at the start of a journey",
+          "vi": "sự khởi hành, chuyến đi (cất cánh, xuất phát)",
+          "ex": [
+            {
+              "en": "Please arrive two hours before departure.",
+              "vi": "Vui lòng có mặt hai tiếng trước giờ khởi hành."
+            },
+            {
+              "en": "Check the departure board for your gate.",
+              "vi": "Xem bảng khởi hành để biết cửa ra máy bay."
+            },
+            {
+              "en": "The flight's departure was delayed by fog.",
+              "vi": "Chuyến bay bị hoãn cất cánh vì sương mù."
+            }
+          ],
+          "col": [
+            {
+              "t": "departure + danh từ",
+              "w": [
+                "time",
+                "date",
+                "gate",
+                "lounge",
+                "board"
+              ]
+            },
+            {
+              "t": "Tính từ + departure",
+              "w": [
+                "early",
+                "late",
+                "delayed",
+                "scheduled"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LEAVING JOB",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the act of leaving a job or organization",
+          "vi": "sự ra đi, nghỉ việc",
+          "ex": [
+            {
+              "en": "His sudden departure surprised everyone.",
+              "vi": "Sự ra đi đột ngột của anh ấy làm mọi người bất ngờ."
+            },
+            {
+              "en": "She announced her departure from the company.",
+              "vi": "Cô ấy thông báo rời công ty."
+            }
+          ],
+          "pat": [
+            "departure from sth"
+          ]
+        },
+        {
+          "gw": "CHANGE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a change from what is usual or expected",
+          "vi": "sự khác lệ, sự rời bỏ (lối cũ)",
+          "ex": [
+            {
+              "en": "The new album is a departure from his usual style.",
+              "vi": "Album mới khác hẳn phong cách thường thấy của anh ấy."
+            }
+          ],
+          "pat": [
+            "a departure from sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "depart (v)"
+  ],
+  "syn": [
+    "leaving",
+    "exit"
+  ],
+  "opp": [
+    "arrival"
+  ],
+  "note": "Ở sân bay: \"Departures\" (ga đi) đối với \"Arrivals\" (ga đến). Động từ \"depart\" trang trọng hơn \"leave\"."
+}

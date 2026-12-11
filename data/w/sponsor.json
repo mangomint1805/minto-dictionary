@@ -1,0 +1,102 @@
+{
+  "w": "sponsor",
+  "uk": "/ˈspɒn.sər/",
+  "us": "/ˈspɑːn.sɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "sponsored, sponsored, sponsoring",
+      "senses": [
+        {
+          "gw": "PAY FOR",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to pay some or all of the cost of an event, programme or person, often in exchange for advertising",
+          "vi": "tài trợ",
+          "ex": [
+            {
+              "en": "The concert is sponsored by a bank.",
+              "vi": "Buổi hoà nhạc do một ngân hàng tài trợ."
+            },
+            {
+              "en": "A local company sponsors our football team.",
+              "vi": "Một công ty địa phương tài trợ cho đội bóng của chúng tôi."
+            }
+          ]
+        },
+        {
+          "gw": "FOR CHARITY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to promise to give money to a charity if someone completes an activity",
+          "vi": "ủng hộ tiền (cho người tham gia hoạt động từ thiện)",
+          "ex": [
+            {
+              "en": "Will you sponsor me for the charity run?",
+              "vi": "Bạn ủng hộ tiền cho mình chạy từ thiện nhé?"
+            }
+          ]
+        },
+        {
+          "gw": "SUPPORT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to officially support or suggest a law or plan",
+          "vi": "bảo trợ, đỡ đầu",
+          "ex": [
+            {
+              "en": "The bill was sponsored by two senators.",
+              "vi": "Dự luật do hai thượng nghị sĩ đề xuất."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "PERSON/COMPANY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person or company that sponsors something",
+          "vi": "nhà tài trợ",
+          "ex": [
+            {
+              "en": "The team is looking for a new sponsor.",
+              "vi": "Đội bóng đang tìm nhà tài trợ mới."
+            },
+            {
+              "en": "Our main sponsor is a phone company.",
+              "vi": "Nhà tài trợ chính của chúng tôi là một công ty điện thoại."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + sponsor",
+              "w": [
+                "main",
+                "official",
+                "major",
+                "corporate"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sponsorship (n)",
+    "sponsored (adj)"
+  ],
+  "syn": [
+    "fund",
+    "finance",
+    "back",
+    "supporter"
+  ],
+  "opp": []
+}

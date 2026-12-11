@@ -1,0 +1,127 @@
+{
+  "w": "stem",
+  "uk": "/stem/",
+  "us": "/stem/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: stems",
+      "senses": [
+        {
+          "gw": "PLANT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the long thin part of a plant that the leaves or flowers grow from",
+          "vi": "thân (cây nhỏ), cuống",
+          "ex": [
+            {
+              "en": "Cut the stems before putting the flowers in water.",
+              "vi": "Cắt bớt cuống trước khi cắm hoa vào nước."
+            },
+            {
+              "en": "Roses have thorns on their stems.",
+              "vi": "Hoa hồng có gai trên thân."
+            }
+          ]
+        },
+        {
+          "gw": "GLASS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the long thin part of a wine glass, between the base and the bowl",
+          "vi": "chân ly",
+          "ex": [
+            {
+              "en": "Hold the glass by the stem.",
+              "vi": "Cầm ly ở phần chân."
+            },
+            {
+              "en": "The stem of the glass broke.",
+              "vi": "Chân ly bị gãy."
+            }
+          ]
+        },
+        {
+          "gw": "WORD",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the main part of a word that other parts are added to",
+          "vi": "gốc từ",
+          "ex": [
+            {
+              "en": "'Teach' is the stem of 'teacher'.",
+              "vi": "'Teach' là gốc của từ 'teacher'."
+            },
+            {
+              "en": "Add -ing to the verb stem.",
+              "vi": "Thêm -ing vào gốc động từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "stemmed, stemmed, stemming",
+      "senses": [
+        {
+          "gw": "COME FROM",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "stem from sth: to be caused by something",
+          "vi": "bắt nguồn từ, xuất phát từ",
+          "ex": [
+            {
+              "en": "Her fear of water stems from a childhood accident.",
+              "vi": "Nỗi sợ nước của cô ấy bắt nguồn từ một tai nạn hồi nhỏ."
+            },
+            {
+              "en": "Many health problems stem from poor diet.",
+              "vi": "Nhiều vấn đề sức khoẻ xuất phát từ chế độ ăn kém."
+            }
+          ],
+          "pat": [
+            "stem from sth"
+          ]
+        },
+        {
+          "gw": "STOP",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to stop something from flowing or increasing",
+          "vi": "ngăn chặn, cầm (máu)",
+          "ex": [
+            {
+              "en": "She pressed the cut to stem the bleeding.",
+              "vi": "Cô ấy ấn vào vết cắt để cầm máu."
+            },
+            {
+              "en": "The government tried to stem the flow of migrants.",
+              "vi": "Chính phủ cố ngăn dòng người di cư."
+            }
+          ],
+          "col": [
+            {
+              "t": "stem + danh từ",
+              "w": [
+                "the flow",
+                "the bleeding",
+                "the tide",
+                "losses"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "stalk",
+    "originate",
+    "arise"
+  ],
+  "opp": [],
+  "note": "STEM còn là viết tắt của Science, Technology, Engineering, Maths (giáo dục STEM)."
+}

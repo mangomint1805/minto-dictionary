@@ -1,0 +1,143 @@
+{
+  "w": "trap",
+  "uk": "/træp/",
+  "us": "/træp/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: traps",
+      "senses": [
+        {
+          "gw": "FOR ANIMALS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a piece of equipment for catching animals",
+          "vi": "cái bẫy",
+          "ex": [
+            {
+              "en": "a mouse trap",
+              "vi": "bẫy chuột"
+            },
+            {
+              "en": "The fox was caught in a trap.",
+              "vi": "Con cáo bị sập bẫy."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + trap",
+              "w": [
+                "set",
+                "lay",
+                "be caught in"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TRICK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a dangerous or unpleasant situation that is difficult to escape from, or a trick to catch someone",
+          "vi": "cái bẫy, mưu, cạm bẫy",
+          "ex": [
+            {
+              "en": "The police set a trap to catch the thief.",
+              "vi": "Cảnh sát giăng bẫy để bắt tên trộm."
+            },
+            {
+              "en": "Don't fall into the trap of comparing yourself with others.",
+              "vi": "Đừng sa vào cái bẫy so sánh mình với người khác."
+            },
+            {
+              "en": "the poverty trap",
+              "vi": "vòng luẩn quẩn của nghèo đói"
+            }
+          ],
+          "pat": [
+            "fall into the trap of doing sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + trap",
+              "w": [
+                "set",
+                "fall into",
+                "walk into",
+                "avoid"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "keep your trap shut",
+          "def": "(informal, rude) to not say anything",
+          "vi": "câm miệng lại",
+          "ex": "Just keep your trap shut about this."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "trapped, trapped, trapping",
+      "senses": [
+        {
+          "gw": "CANNOT ESCAPE",
+          "lv": "B1",
+          "gram": "[T often passive]",
+          "def": "to keep someone in a dangerous place or bad situation that they cannot escape from",
+          "vi": "mắc kẹt, giam hãm",
+          "ex": [
+            {
+              "en": "Two people were trapped in the burning building.",
+              "vi": "Hai người bị mắc kẹt trong tòa nhà đang cháy."
+            },
+            {
+              "en": "She felt trapped in her job.",
+              "vi": "Cô ấy cảm thấy bị mắc kẹt trong công việc."
+            }
+          ],
+          "pat": [
+            "be trapped in sth"
+          ]
+        },
+        {
+          "gw": "CATCH",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to catch an animal or person using a trap or a trick",
+          "vi": "bẫy, đánh bẫy; lừa",
+          "ex": [
+            {
+              "en": "They trap rabbits for food.",
+              "vi": "Họ đặt bẫy thỏ để làm thức ăn."
+            },
+            {
+              "en": "He was trapped into admitting the truth.",
+              "vi": "Anh ta bị gài nói ra sự thật."
+            }
+          ],
+          "pat": [
+            "trap sb into doing sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "trapped (adj)",
+    "trapdoor (n)"
+  ],
+  "syn": [
+    "snare",
+    "trick",
+    "catch"
+  ],
+  "opp": [
+    "free",
+    "release"
+  ]
+}

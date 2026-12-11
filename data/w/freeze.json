@@ -1,0 +1,181 @@
+{
+  "w": "freeze",
+  "uk": "/friːz/",
+  "us": "/friːz/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "froze, frozen, freezing",
+      "senses": [
+        {
+          "gw": "BECOME ICE",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to become hard because it is very cold, or to make something do this",
+          "vi": "đóng băng, đông cứng",
+          "ex": [
+            {
+              "en": "Water freezes at 0°C.",
+              "vi": "Nước đóng băng ở 0°C."
+            },
+            {
+              "en": "The lake froze last winter.",
+              "vi": "Mùa đông năm ngoái mặt hồ đóng băng."
+            }
+          ]
+        },
+        {
+          "gw": "FOOD",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to keep food very cold so that it lasts longer",
+          "vi": "để đông lạnh, cấp đông",
+          "ex": [
+            {
+              "en": "You can freeze the soup for later.",
+              "vi": "Bạn có thể cấp đông món súp để ăn sau."
+            },
+            {
+              "en": "frozen vegetables",
+              "vi": "rau đông lạnh"
+            }
+          ]
+        },
+        {
+          "gw": "FEEL COLD",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "(informal) to be very cold",
+          "vi": "lạnh cóng",
+          "ex": [
+            {
+              "en": "I'm freezing! Close the window.",
+              "vi": "Lạnh cóng rồi! Đóng cửa sổ lại đi."
+            },
+            {
+              "en": "We froze waiting for the bus.",
+              "vi": "Chúng tôi lạnh cóng khi chờ xe buýt."
+            }
+          ]
+        },
+        {
+          "gw": "STOP MOVING",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to suddenly stop moving, especially because you are afraid",
+          "vi": "đứng sững, chết lặng",
+          "ex": [
+            {
+              "en": "She froze when she heard the noise.",
+              "vi": "Cô ấy đứng sững lại khi nghe tiếng động."
+            },
+            {
+              "en": "Freeze! Police!",
+              "vi": "Đứng yên! Cảnh sát đây!"
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "if a computer or screen freezes, it suddenly stops working",
+          "vi": "(máy tính) bị treo, đơ",
+          "ex": [
+            {
+              "en": "My laptop keeps freezing.",
+              "vi": "Laptop của tôi cứ bị treo."
+            },
+            {
+              "en": "The screen froze during the video call.",
+              "vi": "Màn hình bị đơ trong cuộc gọi video."
+            }
+          ]
+        },
+        {
+          "gw": "PRICES / MONEY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to fix prices or pay at a certain level, or to stop money from being used",
+          "vi": "đóng băng (giá, lương, tài khoản)",
+          "ex": [
+            {
+              "en": "The company has frozen salaries.",
+              "vi": "Công ty đã đóng băng lương."
+            },
+            {
+              "en": "The bank froze his account.",
+              "vi": "Ngân hàng phong tỏa tài khoản của anh ta."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "freeze sb out",
+          "def": "to stop someone from taking part by being unfriendly",
+          "vi": "gạt ai ra ngoài",
+          "ex": "The other girls froze her out of the group."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "STOP",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "an official decision to stop increases in prices, pay, etc.",
+          "vi": "sự đóng băng (giá, lương)",
+          "ex": [
+            {
+              "en": "a pay freeze",
+              "vi": "sự đóng băng lương"
+            },
+            {
+              "en": "a freeze on hiring",
+              "vi": "lệnh ngừng tuyển dụng"
+            }
+          ],
+          "pat": [
+            "a freeze on sth"
+          ]
+        },
+        {
+          "gw": "COLD WEATHER",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "a period of very cold weather",
+          "vi": "đợt rét đậm",
+          "ex": [
+            {
+              "en": "The big freeze lasted two weeks.",
+              "vi": "Đợt rét đậm kéo dài hai tuần."
+            },
+            {
+              "en": "a sudden freeze",
+              "vi": "đợt băng giá bất ngờ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "freezer (n)",
+    "freezing (adj)",
+    "frozen (adj)"
+  ],
+  "syn": [
+    "ice over",
+    "chill",
+    "halt"
+  ],
+  "opp": [
+    "melt",
+    "thaw",
+    "defrost"
+  ]
+}

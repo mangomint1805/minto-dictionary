@@ -1,0 +1,112 @@
+{
+  "w": "custody",
+  "uk": "/ˈkʌs.tə.di/",
+  "us": "/ˈkʌs.tə.di/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "OF CHILD",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the legal right to take care of a child, especially after parents divorce",
+          "vi": "quyền nuôi con, quyền giám hộ",
+          "ex": [
+            {
+              "en": "The mother was given custody of the children.",
+              "vi": "Người mẹ được trao quyền nuôi các con."
+            },
+            {
+              "en": "They are fighting for custody of their son.",
+              "vi": "Họ đang tranh giành quyền nuôi con trai."
+            }
+          ],
+          "pat": [
+            "custody of sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + custody",
+              "w": [
+                "get",
+                "win",
+                "lose",
+                "have",
+                "be awarded"
+              ]
+            },
+            {
+              "t": "Tính từ + custody",
+              "w": [
+                "full",
+                "joint",
+                "sole",
+                "shared"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN PRISON",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the state of being kept in prison, especially while waiting for a trial",
+          "vi": "sự giam giữ, tạm giam",
+          "ex": [
+            {
+              "en": "Two men are being held in custody.",
+              "vi": "Hai người đàn ông đang bị tạm giam."
+            },
+            {
+              "en": "The suspect was taken into custody last night.",
+              "vi": "Nghi phạm bị bắt giữ tối qua."
+            }
+          ],
+          "pat": [
+            "in custody",
+            "take sb into custody"
+          ],
+          "col": [
+            {
+              "t": "Động từ + custody",
+              "w": [
+                "take sb into",
+                "hold sb in",
+                "remand sb in",
+                "release sb from"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CARE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the responsibility for keeping or protecting something",
+          "vi": "sự trông coi, bảo quản",
+          "ex": [
+            {
+              "en": "The documents are in the custody of the bank.",
+              "vi": "Các giấy tờ được ngân hàng bảo quản."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "custodian (n)",
+    "custodial (adj)"
+  ],
+  "syn": [
+    "guardianship",
+    "detention"
+  ],
+  "opp": [
+    "release",
+    "freedom"
+  ],
+  "note": "\"In custody\" = đang bị giam giữ (không phải đang được chăm sóc). Quyền nuôi con chung sau ly hôn là \"joint custody\"."
+}

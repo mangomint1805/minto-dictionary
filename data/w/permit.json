@@ -1,0 +1,122 @@
+{
+  "w": "permit",
+  "uk": "/pəˈmɪt/",
+  "us": "/pɚˈmɪt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "permitted, permitted, permitting",
+      "senses": [
+        {
+          "gw": "ALLOW",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to allow something or allow someone to do something, especially officially",
+          "vi": "cho phép",
+          "ex": [
+            {
+              "en": "Smoking is not permitted inside the building.",
+              "vi": "Không được phép hút thuốc trong toà nhà."
+            },
+            {
+              "en": "Visitors are not permitted to take photos.",
+              "vi": "Khách tham quan không được phép chụp ảnh."
+            },
+            {
+              "en": "The law permits companies to employ workers over 16.",
+              "vi": "Luật cho phép công ty tuyển người lao động trên 16 tuổi."
+            }
+          ],
+          "pat": [
+            "permit sth",
+            "permit sb to do sth",
+            "be permitted to do sth"
+          ]
+        },
+        {
+          "gw": "MAKE POSSIBLE",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to make something possible",
+          "vi": "cho phép (điều kiện), tạo điều kiện",
+          "ex": [
+            {
+              "en": "We'll eat outside, weather permitting.",
+              "vi": "Chúng ta sẽ ăn ngoài trời nếu thời tiết cho phép."
+            },
+            {
+              "en": "If time permits, we'll visit the museum too.",
+              "vi": "Nếu thời gian cho phép, chúng ta sẽ thăm cả bảo tàng."
+            }
+          ],
+          "pat": [
+            "weather/time permitting",
+            "if time permits"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DOCUMENT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an official document that allows you to do something",
+          "vi": "giấy phép",
+          "ex": [
+            {
+              "en": "You need a permit to park here.",
+              "vi": "Bạn cần giấy phép để đỗ xe ở đây."
+            },
+            {
+              "en": "He applied for a work permit.",
+              "vi": "Anh ấy xin giấy phép lao động."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + permit",
+              "w": [
+                "work",
+                "residence",
+                "parking",
+                "building",
+                "fishing"
+              ]
+            },
+            {
+              "t": "Động từ + permit",
+              "w": [
+                "apply for",
+                "get",
+                "issue",
+                "need",
+                "grant"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "permission (n)",
+    "permissible (adj)",
+    "permissive (adj)"
+  ],
+  "syn": [
+    "allow",
+    "let",
+    "authorize",
+    "licence"
+  ],
+  "opp": [
+    "forbid",
+    "ban",
+    "prohibit"
+  ],
+  "note": "Trọng âm: động từ per-MIT /pəˈmɪt/, danh từ (giấy phép) PER-mit /ˈpɜː.mɪt/ (Anh-Mỹ /ˈpɝː.mɪt/). \"Permit\" trang trọng hơn \"allow\"; dùng permit sb TO do sth (KHÔNG \"permit sb do sth\" như let)."
+}
