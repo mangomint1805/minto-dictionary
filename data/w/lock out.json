@@ -1,0 +1,64 @@
+{
+  "w": "lock out",
+  "uk": "/ˌlɒk ˈaʊt/",
+  "us": "/ˌlɑːk ˈaʊt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "phrasal verb",
+      "forms": "locked out, locked out, locking out",
+      "senses": [
+        {
+          "gw": "CANNOT ENTER",
+          "lv": "B2",
+          "gram": "[T, separable]",
+          "def": "to stop someone from getting into a building or room by locking the door, often by accident",
+          "vi": "nhốt ai ở ngoài, khóa cửa không cho vào",
+          "ex": [
+            {
+              "en": "I locked myself out and had to call my roommate.",
+              "vi": "Tôi tự nhốt mình ở ngoài nên phải gọi bạn cùng phòng."
+            },
+            {
+              "en": "The cat got locked out in the rain.",
+              "vi": "Con mèo bị nhốt bên ngoài dưới trời mưa."
+            }
+          ],
+          "pat": [
+            "lock sb out (of sth)",
+            "lock yourself out"
+          ]
+        },
+        {
+          "gw": "ACCOUNT",
+          "lv": "B2",
+          "gram": "[T, separable]",
+          "def": "to stop someone from using a computer, phone or account, usually after they enter the wrong password several times",
+          "vi": "khóa (tài khoản, thiết bị), không cho truy cập",
+          "ex": [
+            {
+              "en": "After three wrong passwords, the app locked me out.",
+              "vi": "Nhập sai mật khẩu ba lần, ứng dụng khóa tôi lại."
+            },
+            {
+              "en": "Thousands of users were locked out of their accounts for hours.",
+              "vi": "Hàng nghìn người dùng không vào được tài khoản trong nhiều giờ."
+            }
+          ],
+          "pat": [
+            "be locked out of sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lockout (n)"
+  ],
+  "syn": [
+    "shut out",
+    "exclude"
+  ],
+  "opp": [],
+  "note": "lock yourself out = tự nhốt mình bên ngoài (thường do quên chìa khóa); lock yourself in = tự nhốt mình bên trong."
+}

@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11-kenh-dot7', date: '11/12/2026', title: 'Thêm 296 phrasal verb', items: [
+    'Thêm 296 phrasal verb có trang riêng, như hand in, hang out, keep up, kick off, look after, look forward to, pick up, point out, put off, rule out.',
+    'Mỗi cụm có cấu trúc đầy đủ, cho biết tách được hay không, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.',
+    'Sửa phiên âm giọng Mỹ của reel cho đúng.'
+  ] },
   { id: '2026-12-11-kenh-dot6', date: '11/12/2026', title: 'Có trang riêng cho phrasal verb, thêm 500 từ cùng họ', items: [
     'Thêm 222 phrasal verb có trang riêng, như act out, back up, blow up, break out, catch on, come back, cough up, deal with, dig in, fill up.',
     'Mỗi phrasal verb có cấu trúc đầy đủ (ví dụ give sth up), cho biết có tách được hay không, kèm ví dụ và dịch.',

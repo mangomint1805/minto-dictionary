@@ -1,0 +1,66 @@
+{
+  "w": "log in",
+  "uk": "/ˌlɒɡ ˈɪn/",
+  "us": "/ˌlɑːɡ ˈɪn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "phrasal verb",
+      "forms": "logged in, logged in, logging in",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to type your name and password so that you can start using a computer, website or app",
+          "vi": "đăng nhập",
+          "ex": [
+            {
+              "en": "Log in with your student number and password.",
+              "vi": "Đăng nhập bằng mã số sinh viên và mật khẩu."
+            },
+            {
+              "en": "I can't log in to my email account.",
+              "vi": "Tôi không đăng nhập vào tài khoản email được."
+            }
+          ],
+          "pat": [
+            "log in (to sth)",
+            "log into sth"
+          ]
+        },
+        {
+          "gw": "LET SB USE",
+          "lv": "C1",
+          "gram": "[T, separable]",
+          "def": "to make it possible for someone to start using a system",
+          "vi": "đăng nhập cho ai",
+          "ex": [
+            {
+              "en": "The IT assistant logged me in on the new laptop.",
+              "vi": "Nhân viên IT đăng nhập giúp tôi trên chiếc laptop mới."
+            },
+            {
+              "en": "The app logs you in automatically.",
+              "vi": "Ứng dụng tự động đăng nhập cho bạn."
+            }
+          ],
+          "pat": [
+            "log sb in"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "login (n)"
+  ],
+  "syn": [
+    "log on",
+    "sign in"
+  ],
+  "opp": [
+    "log out"
+  ],
+  "note": "Động từ viết rời: log in (to sth) hoặc log into sth; danh từ/tính từ viết liền: login (login page, login details)."
+}
