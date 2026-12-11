@@ -1,0 +1,56 @@
+{
+  "w": "firmware",
+  "uk": "/ˈfɜːm.weər/",
+  "us": "/ˈfɝːm.wer/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "software that is stored permanently inside a piece of electronic equipment and controls how it works",
+          "vi": "phần sụn, firmware (phần mềm cài sẵn trong thiết bị)",
+          "ex": [
+            {
+              "en": "Update the router's firmware to fix the security problem.",
+              "vi": "Hãy cập nhật firmware của bộ định tuyến để sửa lỗi bảo mật."
+            },
+            {
+              "en": "The camera needs a firmware update before it can use the new lens.",
+              "vi": "Máy ảnh cần cập nhật firmware mới dùng được ống kính mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "firmware + danh từ",
+              "w": [
+                "update",
+                "version",
+                "upgrade"
+              ]
+            },
+            {
+              "t": "Động từ + firmware",
+              "w": [
+                "update",
+                "install",
+                "upgrade"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "software (n)",
+    "hardware (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Không đếm được: a firmware update (một bản cập nhật firmware), không nói \"a firmware\" hay \"firmwares\"."
+}

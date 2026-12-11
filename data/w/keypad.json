@@ -1,0 +1,60 @@
+{
+  "w": "keypad",
+  "uk": "/ˈkiː.pæd/",
+  "us": "/ˈkiː.pæd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: keypads",
+      "senses": [
+        {
+          "gw": "BUTTONS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small set of buttons with numbers or letters on them, used to operate a phone, a machine, a lock, etc.",
+          "vi": "bàn phím số, bảng phím bấm",
+          "ex": [
+            {
+              "en": "Enter your PIN on the keypad.",
+              "vi": "Nhập mã PIN trên bàn phím số."
+            },
+            {
+              "en": "You need to type a code into the keypad to open the door.",
+              "vi": "Bạn cần bấm mã vào bảng phím để mở cửa."
+            },
+            {
+              "en": "Old mobile phones had a keypad instead of a touch screen.",
+              "vi": "Điện thoại di động đời cũ có bàn phím bấm thay vì màn hình cảm ứng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + keypad",
+              "w": [
+                "numeric",
+                "security",
+                "phone"
+              ]
+            },
+            {
+              "t": "Động từ + keypad",
+              "w": [
+                "use",
+                "press (a key on)",
+                "type on"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "key (n)",
+    "keyboard (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "keypad là bảng phím nhỏ (thường chỉ có số); keyboard là bàn phím đầy đủ của máy tính."
+}

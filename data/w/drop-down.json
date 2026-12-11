@@ -1,0 +1,69 @@
+{
+  "w": "drop-down",
+  "uk": "/ˈdrɒp.daʊn/",
+  "us": "/ˈdrɑːp.daʊn/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTER MENU",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "describes a list of choices on a computer screen that appears below a word or button when you click on it",
+          "vi": "thả xuống, sổ xuống (menu, danh sách)",
+          "ex": [
+            {
+              "en": "Choose your country from the drop-down menu.",
+              "vi": "Hãy chọn quốc gia của bạn trong menu thả xuống."
+            },
+            {
+              "en": "Click the arrow to open the drop-down list.",
+              "vi": "Nhấn vào mũi tên để mở danh sách thả xuống."
+            }
+          ],
+          "col": [
+            {
+              "t": "drop-down + danh từ",
+              "w": [
+                "menu",
+                "list",
+                "box"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: drop-downs",
+      "senses": [
+        {
+          "gw": "COMPUTER MENU",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a list of choices that appears below a word or button when you click on it",
+          "vi": "menu thả xuống, ô chọn",
+          "ex": [
+            {
+              "en": "Select the date from the drop-down and press Save.",
+              "vi": "Chọn ngày trong ô thả xuống rồi nhấn Lưu."
+            },
+            {
+              "en": "The language drop-down is at the top of the page.",
+              "vi": "Ô chọn ngôn ngữ nằm ở đầu trang."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "pull-down menu"
+  ],
+  "opp": [],
+  "note": "Cũng viết liền là dropdown (hay gặp trong giao diện web). Cách nói tự nhiên: \"select/choose … from the drop-down menu\" (chọn … trong menu thả xuống)."
+}

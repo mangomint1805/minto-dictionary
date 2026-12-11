@@ -1,0 +1,60 @@
+{
+  "w": "modem",
+  "uk": "/ˈməʊ.dem/",
+  "us": "/ˈmoʊ.dem/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: modems",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a piece of equipment that connects a computer or a home network to the internet",
+          "vi": "modem, thiết bị kết nối mạng",
+          "ex": [
+            {
+              "en": "If the internet stops working, try turning the modem off and on again.",
+              "vi": "Nếu mạng bị mất, hãy thử tắt modem rồi bật lại."
+            },
+            {
+              "en": "The technician installed a new modem in our office.",
+              "vi": "Kỹ thuật viên đã lắp một modem mới ở văn phòng chúng tôi."
+            },
+            {
+              "en": "The lights on the modem show whether you are online.",
+              "vi": "Đèn trên modem cho biết bạn có đang kết nối mạng hay không."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + modem",
+              "w": [
+                "install",
+                "connect",
+                "restart",
+                "reset"
+              ]
+            },
+            {
+              "t": "Danh từ + modem",
+              "w": [
+                "cable",
+                "wireless",
+                "broadband"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "router (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Người Việt hay gọi chung \"cục wifi\" là modem; tiếng Anh thường nói the router hoặc the wifi router cho thiết bị phát wifi, còn modem là thiết bị nối với đường mạng của nhà mạng."
+}

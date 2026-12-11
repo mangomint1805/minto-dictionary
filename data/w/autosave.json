@@ -1,0 +1,69 @@
+{
+  "w": "autosave",
+  "uk": "/ˈɔː.təʊ.seɪv/",
+  "us": "/ˈɑː.t̬oʊ.seɪv/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "a feature of a computer program that saves your work automatically at regular times",
+          "vi": "chức năng tự động lưu",
+          "ex": [
+            {
+              "en": "Turn on autosave so you don't lose your work if the computer crashes.",
+              "vi": "Hãy bật chức năng tự động lưu để không mất bài nếu máy bị treo."
+            },
+            {
+              "en": "Thanks to autosave, I only lost two minutes of typing.",
+              "vi": "Nhờ có tự động lưu, tôi chỉ mất hai phút gõ phím."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + X",
+              "w": [
+                "turn on",
+                "turn off",
+                "enable"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "autosaved, autosaved, autosaving",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "(of a program) to save work automatically, or to set a program to do this",
+          "vi": "tự động lưu",
+          "ex": [
+            {
+              "en": "The document autosaves every five minutes.",
+              "vi": "Tài liệu tự động lưu mỗi năm phút."
+            },
+            {
+              "en": "The game autosaves your progress at each checkpoint.",
+              "vi": "Trò chơi tự động lưu tiến trình của bạn ở mỗi điểm mốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "save (v)"
+  ],
+  "syn": [],
+  "opp": []
+}

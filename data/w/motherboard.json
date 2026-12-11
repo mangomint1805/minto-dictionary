@@ -1,0 +1,52 @@
+{
+  "w": "motherboard",
+  "uk": "/ˈmʌð.ə.bɔːd/",
+  "us": "/ˈmʌð.ɚ.bɔːrd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: motherboards",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the main circuit board inside a computer, which holds the processor, memory and other important parts",
+          "vi": "bo mạch chủ",
+          "ex": [
+            {
+              "en": "The repair shop said the motherboard was damaged by water.",
+              "vi": "Tiệm sửa máy nói bo mạch chủ bị hỏng do nước."
+            },
+            {
+              "en": "You need a new motherboard if you want to use this processor.",
+              "vi": "Bạn cần bo mạch chủ mới nếu muốn dùng bộ xử lý này."
+            },
+            {
+              "en": "Replacing a motherboard is often expensive.",
+              "vi": "Thay bo mạch chủ thường khá tốn kém."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + motherboard",
+              "w": [
+                "replace",
+                "repair",
+                "upgrade"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hardware (n)"
+  ],
+  "syn": [
+    "mainboard"
+  ],
+  "opp": []
+}

@@ -1,0 +1,81 @@
+{
+  "w": "configuration",
+  "uk": "/kənˌfɪɡ.əˈreɪ.ʃən/",
+  "us": "/kənˌfɪɡ.jəˈreɪ.ʃən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: configurations",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the way a computer system, program or device is set up so that it works in a particular way",
+          "vi": "cấu hình",
+          "ex": [
+            {
+              "en": "The IT team changed the network configuration last night.",
+              "vi": "Đội IT đã thay đổi cấu hình mạng tối qua."
+            },
+            {
+              "en": "This laptop comes in several different configurations.",
+              "vi": "Mẫu laptop này có nhiều cấu hình khác nhau."
+            },
+            {
+              "en": "Save the configuration file before you restart the program.",
+              "vi": "Hãy lưu tệp cấu hình trước khi khởi động lại chương trình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + configuration",
+              "w": [
+                "default",
+                "network",
+                "system",
+                "hardware"
+              ]
+            },
+            {
+              "t": "Động từ + configuration",
+              "w": [
+                "change",
+                "save",
+                "check"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ARRANGEMENT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the way the parts of something are arranged",
+          "vi": "cách sắp xếp, cách bố trí",
+          "ex": [
+            {
+              "en": "The seats can be put in a different configuration for meetings.",
+              "vi": "Ghế có thể được sắp xếp theo kiểu khác cho các cuộc họp."
+            },
+            {
+              "en": "The configuration of the rooms makes the office feel open.",
+              "vi": "Cách bố trí các phòng làm văn phòng có cảm giác thoáng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "configure (v)"
+  ],
+  "syn": [
+    "set-up",
+    "arrangement",
+    "layout"
+  ],
+  "opp": [],
+  "note": "Trong tin học, \"cấu hình máy\" là the configuration / the specs. \"Cấu hình mạnh\" thường nói a high-spec computer hoặc a powerful configuration."
+}
