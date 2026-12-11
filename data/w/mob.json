@@ -1,0 +1,111 @@
+{
+  "w": "mob",
+  "uk": "/mɒb/",
+  "us": "/mɑːb/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mobs",
+      "senses": [
+        {
+          "gw": "CROWD",
+          "lv": "C2",
+          "gram": "[C, + sing/pl verb]",
+          "def": "a large crowd of people, especially an angry one that may become violent",
+          "vi": "đám đông hỗn loạn, đám đông quá khích",
+          "ex": [
+            {
+              "en": "An angry mob attacked the police station.",
+              "vi": "Một đám đông giận dữ tấn công đồn cảnh sát."
+            },
+            {
+              "en": "The singer was surrounded by a mob of screaming fans.",
+              "vi": "Ca sĩ bị một đám đông người hâm mộ la hét vây quanh."
+            },
+            {
+              "en": "Police tried to control the mob outside the stadium.",
+              "vi": "Cảnh sát cố kiểm soát đám đông quá khích bên ngoài sân vận động."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + mob",
+              "w": [
+                "angry",
+                "violent",
+                "furious",
+                "rioting"
+              ]
+            },
+            {
+              "t": "mob + danh từ",
+              "w": [
+                "violence",
+                "rule",
+                "mentality"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CRIMINALS",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "(usually the mob) (mainly US) the Mafia, or a group of organized criminals",
+          "vi": "giới xã hội đen, băng đảng tội phạm",
+          "ex": [
+            {
+              "en": "He was said to have links to the mob.",
+              "vi": "Người ta đồn hắn có quan hệ với giới xã hội đen."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "mob rule",
+          "def": "a situation in which a crowd, not the law or the government, controls what happens",
+          "vi": "tình trạng đám đông làm luật",
+          "ex": "Without the police, the town fell into mob rule."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "mobbed, mobbed, mobbing",
+      "senses": [
+        {
+          "gw": "SURROUND",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "if a crowd mobs someone, they gather around them in a noisy, excited way, often to see or touch them",
+          "vi": "bu quanh, vây kín",
+          "ex": [
+            {
+              "en": "The footballer was mobbed by fans at the airport.",
+              "vi": "Cầu thủ bị người hâm mộ vây kín ở sân bay."
+            },
+            {
+              "en": "Shoppers mobbed the store on the first day of the sale.",
+              "vi": "Khách mua sắm đổ xô đến cửa hàng ngày đầu giảm giá."
+            }
+          ],
+          "pat": [
+            "be mobbed by sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mobster (n)"
+  ],
+  "syn": [
+    "crowd",
+    "horde",
+    "gang"
+  ],
+  "opp": [],
+  "note": "mob khác crowd: crowd chỉ đám đông nói chung, còn mob thường là đám đông giận dữ, mất kiểm soát."
+}
