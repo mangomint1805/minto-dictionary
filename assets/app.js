@@ -10,7 +10,7 @@
   function S(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var CAP = /^(january|february|march|april|may|june|july|august|september|october|november|december|monday|tuesday|wednesday|thursday|friday|saturday|sunday|english|british|american|german|french|chinese|japanese|vietnamese|england|china|japan|america|europe|european|asia|asian|africa|african|christmas|internet)$/;
-  function disp(w, d) { if (w === 'china' && d) return 'China / china'; if (w === 'may' || w === 'march') return w; return CAP.test(w) ? w.charAt(0).toUpperCase() + w.slice(1) : w; }
+  function disp(w, d) { if (w === 'china' && d) return 'China / china'; if (w === 'may' || w === 'march') return w; if (/ /.test(w)) w = w.replace(/(^| )i(?=[ ']|$)/g, '$1I'); return CAP.test(w) ? w.charAt(0).toUpperCase() + w.slice(1) : w; }
   /* tô chỗ đọc khác giữa các loại từ (graduate: /ˈɡrædʒ.u.ət/ ↔ /ˈɡrædʒ.u.eɪt/) */
   function ipaHtml(ipa, others) {
     var raw = String(ipa || ''), core = raw.replace(/^\/|\/$/g, ''), A = core.split('.'), M = A.map(function (x) { return x.split('').map(function () { return 0; }); });

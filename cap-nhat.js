@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11-kenh-dot9', date: '11/12/2026', title: 'Thêm 286 thành ngữ và cách nói', items: [
+    'Thêm 286 thành ngữ và cách nói hay gặp, như a piece of cake, after all, all of a sudden, according to, apart from, as soon as, as well as, around the clock, actions speak louder than words.',
+    'Mỗi mục có nghĩa, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.',
+    'Chữ "I" trong cụm như as far as I\'m concerned giờ được viết hoa đúng.'
+  ] },
   { id: '2026-12-11-kenh-dot8', date: '11/12/2026', title: 'Đủ phrasal verb, bắt đầu có trang thành ngữ', items: [
     'Thêm 227 phrasal verb nữa, như take off, take up, turn down, turn up, work out, wake up, show up, sort out, throw away.',
     'Bắt đầu có trang riêng cho thành ngữ và cách nói, như a blessing in disguise, a can of worms, a breath of fresh air, a dead end, a bolt from the blue.',
