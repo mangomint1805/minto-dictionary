@@ -1,0 +1,95 @@
+{
+  "w": "proxy",
+  "uk": "/ˈprɒk.si/",
+  "us": "/ˈprɑːk.si/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: proxies",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "permission for one person to act or vote for another person, or the person who has this permission",
+          "vi": "sự ủy quyền; người được ủy quyền",
+          "ex": [
+            {
+              "en": "If you cannot attend the meeting, you can vote by proxy.",
+              "vi": "Nếu không thể dự họp, bạn có thể bỏ phiếu qua người được ủy quyền."
+            },
+            {
+              "en": "Her lawyer acted as her proxy while she was abroad.",
+              "vi": "Luật sư của cô ấy làm người đại diện khi cô ấy ở nước ngoài."
+            },
+            {
+              "en": "Shareholders must return the proxy form by 5 May.",
+              "vi": "Cổ đông phải gửi lại mẫu ủy quyền trước ngày 5 tháng 5."
+            }
+          ],
+          "pat": [
+            "by proxy",
+            "act as sb's proxy"
+          ],
+          "col": [
+            {
+              "t": "proxy + danh từ",
+              "w": [
+                "vote",
+                "form",
+                "voting"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEASURE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "something that is used to represent or measure something else that cannot be measured directly",
+          "vi": "thước đo thay thế, chỉ số đại diện",
+          "ex": [
+            {
+              "en": "Sales figures are often used as a proxy for customer satisfaction.",
+              "vi": "Doanh số thường được dùng làm thước đo thay thế cho mức độ hài lòng của khách hàng."
+            },
+            {
+              "en": "Income is a rough proxy for living standards.",
+              "vi": "Thu nhập là một chỉ số tương đối cho mức sống."
+            }
+          ],
+          "pat": [
+            "a proxy for sth"
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a computer or program that connects your device to the internet through another server, for example for security",
+          "vi": "máy chủ proxy, máy chủ trung gian",
+          "ex": [
+            {
+              "en": "You may need to change your proxy settings to access the website.",
+              "vi": "Bạn có thể cần đổi cài đặt proxy để vào trang web."
+            },
+            {
+              "en": "The office network uses a proxy server.",
+              "vi": "Mạng văn phòng dùng máy chủ proxy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "representative",
+    "deputy",
+    "substitute",
+    "indicator"
+  ],
+  "opp": [],
+  "note": "Trong TOEIC (thông báo họp cổ đông), \"vote by proxy\" = bỏ phiếu thông qua người được ủy quyền. \"proxy war\" = chiến tranh ủy nhiệm."
+}

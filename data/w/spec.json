@@ -1,0 +1,78 @@
+{
+  "w": "spec",
+  "uk": "/spek/",
+  "us": "/spek/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: specs",
+      "senses": [
+        {
+          "gw": "DETAILS",
+          "lv": "C1",
+          "gram": "[C usually plural]",
+          "def": "a detailed description of the features, size, parts, etc. of something such as a machine, product or building (short for 'specification')",
+          "vi": "thông số kỹ thuật, quy cách",
+          "ex": [
+            {
+              "en": "Before you buy a laptop, compare the specs carefully.",
+              "vi": "Trước khi mua laptop, hãy so sánh kỹ thông số kỹ thuật."
+            },
+            {
+              "en": "The new phone has impressive specs for its price.",
+              "vi": "Chiếc điện thoại mới có thông số ấn tượng so với giá tiền."
+            },
+            {
+              "en": "The parts were not made to spec, so we sent them back.",
+              "vi": "Các linh kiện không được làm đúng quy cách nên chúng tôi đã gửi trả lại."
+            }
+          ],
+          "pat": [
+            "the specs of/for sth",
+            "(made) to spec"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + specs",
+              "w": [
+                "technical",
+                "full",
+                "high",
+                "low"
+              ]
+            },
+            {
+              "t": "Động từ + specs",
+              "w": [
+                "check",
+                "compare",
+                "meet"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on spec",
+          "def": "done without being asked or paid in advance, hoping that it will be bought or accepted later",
+          "vi": "làm trước (không có đơn đặt hàng), gửi thử",
+          "ex": "She wrote the article on spec and sent it to several magazines."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "specification (n)",
+    "specify (v)",
+    "specific (adj)"
+  ],
+  "syn": [
+    "specification",
+    "details",
+    "requirements"
+  ],
+  "opp": [],
+  "note": "spec là cách nói ngắn, thân mật của specification; thường dùng số nhiều \"specs\" khi nói về máy móc, điện thoại, máy tính."
+}
