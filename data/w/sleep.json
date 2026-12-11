@@ -1,0 +1,183 @@
+{
+  "w": "sleep",
+  "uk": "/sliːp/",
+  "us": "/sliːp/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "slept, slept, sleeping",
+      "senses": [
+        {
+          "gw": "REST",
+          "lv": "A1",
+          "gram": "[I]",
+          "def": "to rest with your eyes closed and your mind not conscious",
+          "vi": "ngủ",
+          "ex": [
+            {
+              "en": "I usually sleep for seven hours.",
+              "vi": "Tôi thường ngủ bảy tiếng."
+            },
+            {
+              "en": "Did you sleep well?",
+              "vi": "Bạn ngủ ngon không?"
+            },
+            {
+              "en": "The baby is sleeping – please be quiet.",
+              "vi": "Em bé đang ngủ – làm ơn giữ yên lặng."
+            }
+          ],
+          "col": [
+            {
+              "t": "sleep + trạng từ",
+              "w": [
+                "well",
+                "badly",
+                "soundly",
+                "deeply",
+                "late"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HAVE BEDS",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to have enough beds for a number of people",
+          "vi": "đủ chỗ ngủ cho",
+          "ex": [
+            {
+              "en": "The tent sleeps four people.",
+              "vi": "Lều này đủ chỗ ngủ cho bốn người."
+            },
+            {
+              "en": "The holiday house sleeps up to eight.",
+              "vi": "Căn nhà nghỉ dưỡng đủ chỗ ngủ cho tối đa tám người."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "sleep in",
+          "def": "to sleep later than usual in the morning",
+          "vi": "ngủ nướng",
+          "ex": "I like to sleep in on Sundays."
+        },
+        {
+          "p": "sleep on it",
+          "def": "to wait until the next day before making a decision",
+          "vi": "để mai tính, suy nghĩ thêm",
+          "ex": "Don't decide now – sleep on it."
+        },
+        {
+          "p": "sleep over",
+          "def": "to stay the night at someone else's home",
+          "vi": "ngủ lại nhà người khác",
+          "ex": "Can my friend sleep over tonight?"
+        },
+        {
+          "p": "not sleep a wink",
+          "def": "to not sleep at all",
+          "vi": "không chợp mắt được chút nào",
+          "ex": "I didn't sleep a wink last night."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "REST",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the natural state of resting when your eyes are closed",
+          "vi": "giấc ngủ",
+          "ex": [
+            {
+              "en": "You need to get some sleep.",
+              "vi": "Bạn cần ngủ một chút."
+            },
+            {
+              "en": "I didn't get much sleep last night.",
+              "vi": "Đêm qua tôi ngủ được ít lắm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + sleep",
+              "w": [
+                "get",
+                "need",
+                "lose",
+                "go to",
+                "fall asleep"
+              ]
+            },
+            {
+              "t": "Tính từ + sleep",
+              "w": [
+                "deep",
+                "good",
+                "enough",
+                "little"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERIOD",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "a period of sleeping",
+          "vi": "giấc ngủ (một lần)",
+          "ex": [
+            {
+              "en": "I'll feel better after a good night's sleep.",
+              "vi": "Ngủ một giấc ngon tôi sẽ thấy khỏe hơn."
+            },
+            {
+              "en": "The baby had a short sleep after lunch.",
+              "vi": "Em bé ngủ một giấc ngắn sau bữa trưa."
+            }
+          ],
+          "pat": [
+            "have a sleep",
+            "a good night's sleep"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "go to sleep",
+          "def": "to start sleeping",
+          "vi": "đi vào giấc ngủ",
+          "ex": "I went to sleep at midnight."
+        },
+        {
+          "p": "put sth to sleep",
+          "def": "to kill an animal kindly because it is very ill or old",
+          "vi": "cho (thú vật) chết nhân đạo",
+          "ex": "We had to put our old dog to sleep."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "asleep (adj)",
+    "sleepy (adj)",
+    "sleepless (adj)",
+    "sleeper (n)"
+  ],
+  "syn": [
+    "rest",
+    "nap",
+    "doze"
+  ],
+  "opp": [
+    "wake"
+  ],
+  "note": "Phân biệt: go to bed = lên giường đi ngủ; go to sleep/fall asleep = bắt đầu ngủ. Asleep chỉ đứng sau động từ: \"The baby is asleep\" (KHÔNG \"an asleep baby\" → \"a sleeping baby\")."
+}

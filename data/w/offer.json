@@ -1,0 +1,217 @@
+{
+  "w": "offer",
+  "uk": "/ˈɒf.ər/",
+  "us": "/ˈɑː.fɚ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "offered, offered, offering",
+      "senses": [
+        {
+          "gw": "ASK IF WANTED",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to ask someone if they would like to have something",
+          "vi": "mời, đưa (cho ai cái gì)",
+          "ex": [
+            {
+              "en": "She offered me a cup of tea.",
+              "vi": "Cô ấy mời tôi một tách trà."
+            },
+            {
+              "en": "They offered him the job.",
+              "vi": "Họ đề nghị nhận anh ấy vào làm."
+            }
+          ],
+          "pat": [
+            "offer sb sth",
+            "offer sth to sb"
+          ]
+        },
+        {
+          "gw": "SAY YOU WILL DO",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to say that you are willing to do something for someone",
+          "vi": "xung phong, đề nghị (làm gì giúp ai)",
+          "ex": [
+            {
+              "en": "He offered to drive me home.",
+              "vi": "Anh ấy đề nghị chở tôi về nhà."
+            },
+            {
+              "en": "I offered to help, but she said no.",
+              "vi": "Tôi ngỏ ý giúp nhưng cô ấy từ chối."
+            }
+          ],
+          "pat": [
+            "offer to do sth"
+          ]
+        },
+        {
+          "gw": "PROVIDE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to provide or give something, such as a service or chance",
+          "vi": "cung cấp, mang lại",
+          "ex": [
+            {
+              "en": "The hotel offers free Wi-Fi.",
+              "vi": "Khách sạn cung cấp Wi-Fi miễn phí."
+            },
+            {
+              "en": "The course offers students a chance to study abroad.",
+              "vi": "Khóa học mang đến cho sinh viên cơ hội du học."
+            }
+          ],
+          "pat": [
+            "offer sth",
+            "offer sb sth"
+          ],
+          "col": [
+            {
+              "t": "offer + danh từ",
+              "w": [
+                "a service",
+                "a chance",
+                "advice",
+                "support",
+                "a discount"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to say how much you will pay for something",
+          "vi": "trả giá, đề nghị mức giá",
+          "ex": [
+            {
+              "en": "They offered £200,000 for the house.",
+              "vi": "Họ trả giá 200.000 bảng cho căn nhà."
+            },
+            {
+              "en": "He offered me $50 for my old bike.",
+              "vi": "Anh ấy trả 50 đô cho chiếc xe đạp cũ của tôi."
+            }
+          ],
+          "pat": [
+            "offer (sb) sth for sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: offers",
+      "senses": [
+        {
+          "gw": "SUGGESTION",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a statement that you will give someone something or do something for them",
+          "vi": "lời đề nghị, lời mời",
+          "ex": [
+            {
+              "en": "Thanks for your offer of help.",
+              "vi": "Cảm ơn bạn đã ngỏ ý giúp đỡ."
+            },
+            {
+              "en": "She accepted a job offer from a bank.",
+              "vi": "Cô ấy nhận lời mời làm việc của một ngân hàng."
+            }
+          ],
+          "pat": [
+            "offer of sth",
+            "offer to do sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + offer",
+              "w": [
+                "make",
+                "accept",
+                "refuse",
+                "turn down",
+                "consider"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + offer",
+              "w": [
+                "job",
+                "generous",
+                "kind",
+                "final"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHEAP PRICE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a cheaper price or special deal for a short time",
+          "vi": "khuyến mãi, ưu đãi",
+          "ex": [
+            {
+              "en": "There's a special offer on shoes this week.",
+              "vi": "Tuần này giày đang có khuyến mãi đặc biệt."
+            },
+            {
+              "en": "These biscuits are on offer – buy one, get one free.",
+              "vi": "Bánh quy này đang khuyến mãi – mua một tặng một."
+            }
+          ],
+          "pat": [
+            "on offer"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + offer",
+              "w": [
+                "special",
+                "limited",
+                "great",
+                "introductory"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRICE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an amount of money that someone says they will pay",
+          "vi": "mức giá đề nghị",
+          "ex": [
+            {
+              "en": "We've had an offer on our flat.",
+              "vi": "Đã có người trả giá căn hộ của chúng tôi."
+            },
+            {
+              "en": "They made an offer of $300,000 for the house.",
+              "vi": "Họ trả giá 300.000 đô cho căn nhà."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "offering (n)"
+  ],
+  "syn": [
+    "give",
+    "provide",
+    "propose",
+    "volunteer"
+  ],
+  "opp": [
+    "refuse"
+  ],
+  "note": "Offer + to V: \"He offered to help\" (KHÔNG \"offered helping\" hay \"offered me to help\"). Muốn nói mời ai cái gì: offer sb sth (\"offer her a drink\")."
+}

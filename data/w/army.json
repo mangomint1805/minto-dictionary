@@ -1,0 +1,82 @@
+{
+  "w": "army",
+  "uk": "/ˈɑː.mi/",
+  "us": "/ˈɑːr.mi/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: armies",
+      "senses": [
+        {
+          "gw": "SOLDIERS",
+          "lv": "A2",
+          "gram": "[C, + sing/pl verb]",
+          "def": "a large group of soldiers trained to fight on land for a country",
+          "vi": "quân đội, lục quân",
+          "ex": [
+            {
+              "en": "My grandfather was in the army for twenty years.",
+              "vi": "Ông tôi đi lính hai mươi năm."
+            },
+            {
+              "en": "She joined the army when she was eighteen.",
+              "vi": "Cô ấy nhập ngũ năm mười tám tuổi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + army",
+              "w": [
+                "join",
+                "be in",
+                "serve in",
+                "leave",
+                "send in"
+              ]
+            },
+            {
+              "t": "army + danh từ",
+              "w": [
+                "officer",
+                "base",
+                "camp",
+                "uniform"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LARGE GROUP",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a large number of people or things doing the same thing together",
+          "vi": "đội quân, đoàn đông đảo",
+          "ex": [
+            {
+              "en": "An army of volunteers cleaned the beach.",
+              "vi": "Một đội quân tình nguyện viên đã dọn sạch bãi biển."
+            },
+            {
+              "en": "The star was followed by an army of fans.",
+              "vi": "Ngôi sao được cả đoàn người hâm mộ đi theo."
+            }
+          ],
+          "pat": [
+            "an army of sb/sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "armed (adj)",
+    "arms (n)"
+  ],
+  "syn": [
+    "military",
+    "forces"
+  ],
+  "opp": [],
+  "note": "\"Join the army\" = đi lính, nhập ngũ (KHÔNG nói \"go to army\"). Army chỉ lục quân; hải quân là navy, không quân là air force."
+}

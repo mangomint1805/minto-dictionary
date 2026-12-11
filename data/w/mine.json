@@ -1,0 +1,145 @@
+{
+  "w": "mine",
+  "uk": "/maɪn/",
+  "us": "/maɪn/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "BELONGING TO ME",
+          "lv": "A1",
+          "def": "the thing or things belonging to or connected with me",
+          "vi": "của tôi, cái của tôi",
+          "ex": [
+            {
+              "en": "That book is mine.",
+              "vi": "Quyển sách đó là của tôi."
+            },
+            {
+              "en": "Your phone is newer than mine.",
+              "vi": "Điện thoại của bạn mới hơn của tôi."
+            },
+            {
+              "en": "Lan is a friend of mine.",
+              "vi": "Lan là một người bạn của tôi."
+            }
+          ],
+          "pat": [
+            "a friend of mine"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mines",
+      "senses": [
+        {
+          "gw": "HOLE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a deep hole or tunnel where coal, gold, etc. is dug out of the ground",
+          "vi": "mỏ",
+          "ex": [
+            {
+              "en": "His father worked in a coal mine.",
+              "vi": "Bố anh ấy làm ở mỏ than."
+            },
+            {
+              "en": "The gold mine closed in 1990.",
+              "vi": "Mỏ vàng đóng cửa năm 1990."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + mine",
+              "w": [
+                "coal",
+                "gold",
+                "copper",
+                "diamond"
+              ]
+            },
+            {
+              "t": "mine + danh từ",
+              "w": [
+                "worker",
+                "shaft"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BOMB",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a bomb hidden under the ground or in water that explodes when touched",
+          "vi": "mìn, thủy lôi",
+          "ex": [
+            {
+              "en": "Many old mines are still buried in the fields.",
+              "vi": "Nhiều quả mìn cũ vẫn còn nằm dưới ruộng."
+            },
+            {
+              "en": "The area is still full of land mines.",
+              "vi": "Khu vực này vẫn còn đầy mìn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + mine",
+              "w": [
+                "land"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a mine of information",
+          "def": "a person or thing that knows or contains a lot of useful information",
+          "vi": "kho kiến thức",
+          "ex": "My grandmother is a mine of information about our family."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "mined, mined, mining",
+      "senses": [
+        {
+          "gw": "DIG",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to dig coal, gold, etc. out of the ground",
+          "vi": "khai thác mỏ",
+          "ex": [
+            {
+              "en": "They mine copper in this area.",
+              "vi": "Ở vùng này người ta khai thác đồng."
+            },
+            {
+              "en": "People have mined gold here for centuries.",
+              "vi": "Người ta khai thác vàng ở đây từ nhiều thế kỷ."
+            }
+          ],
+          "pat": [
+            "mine (for) sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "miner (n)",
+    "mining (n)",
+    "my (determiner)",
+    "me (pronoun)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Mine thay cho \"my + danh từ\", KHÔNG đặt danh từ sau mine: \"This is mine\" hoặc \"This is my bag\" (KHÔNG \"mine bag\"). \"Một người bạn của tôi\" = a friend of mine (KHÔNG \"a friend of me\")."
+}

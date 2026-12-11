@@ -1,0 +1,181 @@
+{
+  "w": "visit",
+  "uk": "/ˈvɪz.ɪt/",
+  "us": "/ˈvɪz.ɪt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "visited, visited, visiting",
+      "senses": [
+        {
+          "gw": "SEE A PERSON",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to go to see a person and spend time with them",
+          "vi": "thăm (ai)",
+          "ex": [
+            {
+              "en": "We visit my grandparents every Sunday.",
+              "vi": "Chủ nhật nào chúng tôi cũng đi thăm ông bà."
+            },
+            {
+              "en": "She visited her friend in hospital.",
+              "vi": "Cô ấy vào bệnh viện thăm bạn."
+            }
+          ],
+          "pat": [
+            "visit sb"
+          ]
+        },
+        {
+          "gw": "SEE A PLACE",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to go to a place and spend time there",
+          "vi": "tham quan, đến thăm (nơi nào)",
+          "ex": [
+            {
+              "en": "Millions of tourists visit Ha Long Bay every year.",
+              "vi": "Hàng triệu du khách tham quan vịnh Hạ Long mỗi năm."
+            },
+            {
+              "en": "I'd love to visit Japan one day.",
+              "vi": "Tôi rất muốn đến Nhật một ngày nào đó."
+            }
+          ],
+          "col": [
+            {
+              "t": "visit + danh từ",
+              "w": [
+                "a museum",
+                "a country",
+                "a city",
+                "a temple"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WEBSITE",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to look at a website",
+          "vi": "truy cập (trang web)",
+          "ex": [
+            {
+              "en": "For more details, visit our website.",
+              "vi": "Để biết thêm chi tiết, hãy truy cập trang web của chúng tôi."
+            },
+            {
+              "en": "Thousands of people visit the site every day.",
+              "vi": "Hàng nghìn người truy cập trang này mỗi ngày."
+            }
+          ]
+        },
+        {
+          "gw": "PROFESSIONAL",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to go to see a doctor, lawyer, etc. for help",
+          "vi": "đi khám, đến gặp (chuyên gia)",
+          "ex": [
+            {
+              "en": "You should visit the dentist twice a year.",
+              "vi": "Bạn nên đi khám răng mỗi năm hai lần."
+            },
+            {
+              "en": "I visited the doctor about my cough.",
+              "vi": "Tôi đi khám bác sĩ vì bị ho."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "visit with sb",
+          "def": "(US) to spend time talking with someone",
+          "vi": "trò chuyện, thăm hỏi",
+          "ex": "I visited with my neighbours for an hour."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: visits",
+      "senses": [
+        {
+          "gw": "OCCASION",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an occasion when you go to see a person or place",
+          "vi": "chuyến thăm, chuyến đi",
+          "ex": [
+            {
+              "en": "This is my first visit to Hanoi.",
+              "vi": "Đây là lần đầu tôi đến Hà Nội."
+            },
+            {
+              "en": "Why don't you pay us a visit next week?",
+              "vi": "Sao tuần sau bạn không ghé thăm chúng tôi?"
+            }
+          ],
+          "pat": [
+            "visit to sth/sb",
+            "visit from sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + visit",
+              "w": [
+                "pay (sb)",
+                "make",
+                "have",
+                "go on"
+              ]
+            },
+            {
+              "t": "Tính từ + visit",
+              "w": [
+                "short",
+                "brief",
+                "first",
+                "official",
+                "regular"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WEBSITE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an occasion when someone looks at a website",
+          "vi": "lượt truy cập",
+          "ex": [
+            {
+              "en": "The site gets 10,000 visits a day.",
+              "vi": "Trang web nhận 10.000 lượt truy cập mỗi ngày."
+            },
+            {
+              "en": "Visits to our website doubled last month.",
+              "vi": "Lượt truy cập trang web của chúng tôi tăng gấp đôi tháng trước."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "visitor (n)",
+    "visiting (adj)"
+  ],
+  "syn": [
+    "see",
+    "call on",
+    "go to",
+    "trip"
+  ],
+  "opp": [],
+  "note": "Visit có tân ngữ trực tiếp: \"visit Paris\", \"visit my aunt\" (KHÔNG \"visit to Paris\"). Danh từ mới có to: \"a visit TO Paris\"."
+}

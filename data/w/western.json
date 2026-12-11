@@ -1,0 +1,93 @@
+{
+  "w": "western",
+  "uk": "/ˈwes.tən/",
+  "us": "/ˈwes.tɚn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "in or from the west of a place",
+          "vi": "(ở) phía tây",
+          "ex": [
+            {
+              "en": "They live in western Canada.",
+              "vi": "Họ sống ở miền tây Canada."
+            },
+            {
+              "en": "The western part of the island is very dry.",
+              "vi": "Phía tây của hòn đảo rất khô hạn."
+            }
+          ]
+        },
+        {
+          "gw": "CULTURE",
+          "lv": "B1",
+          "def": "connected with the countries of North America and western Europe",
+          "vi": "(thuộc) phương Tây",
+          "ex": [
+            {
+              "en": "Many young people like Western food.",
+              "vi": "Nhiều bạn trẻ thích đồ ăn Tây."
+            },
+            {
+              "en": "Western culture is very different from ours.",
+              "vi": "Văn hóa phương Tây rất khác văn hóa của chúng ta."
+            }
+          ],
+          "col": [
+            {
+              "t": "Western + danh từ",
+              "w": [
+                "culture",
+                "countries",
+                "food",
+                "values",
+                "medicine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: westerns",
+      "senses": [
+        {
+          "gw": "FILM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a film or story about cowboys in the west of the US in the past",
+          "vi": "phim cao bồi miền Tây",
+          "ex": [
+            {
+              "en": "My grandfather loves watching old westerns.",
+              "vi": "Ông tôi rất thích xem phim cao bồi cũ."
+            },
+            {
+              "en": "Clint Eastwood starred in many westerns.",
+              "vi": "Clint Eastwood đóng vai chính trong nhiều phim cao bồi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "west (n, adj, adv)",
+    "westerner (n)",
+    "westernize (v)"
+  ],
+  "syn": [
+    "occidental"
+  ],
+  "opp": [
+    "eastern"
+  ],
+  "note": "Khi nói về phương Tây (văn hóa, chính trị) thường viết hoa: Western countries, the West. \"Đồ Tây\" = Western food (KHÔNG \"west food\")."
+}

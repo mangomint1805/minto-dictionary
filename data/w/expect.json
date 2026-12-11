@@ -1,0 +1,140 @@
+{
+  "w": "expect",
+  "uk": "/ɪkˈspekt/",
+  "us": "/ɪkˈspekt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "expected, expected, expecting",
+      "senses": [
+        {
+          "gw": "THINK",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to think that something will happen",
+          "vi": "mong đợi, nghĩ là sẽ, dự kiến",
+          "ex": [
+            {
+              "en": "I expect it will rain later.",
+              "vi": "Tôi nghĩ lát nữa trời sẽ mưa."
+            },
+            {
+              "en": "The exam was easier than I expected.",
+              "vi": "Bài thi dễ hơn tôi tưởng."
+            },
+            {
+              "en": "Prices are expected to rise.",
+              "vi": "Giá cả được dự đoán sẽ tăng."
+            }
+          ],
+          "pat": [
+            "expect to do sth",
+            "expect (that)…",
+            "expect sb/sth to do sth",
+            "be expected to do sth"
+          ]
+        },
+        {
+          "gw": "WAIT FOR",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to be waiting for someone or something to arrive",
+          "vi": "chờ, đợi (ai/cái gì đến)",
+          "ex": [
+            {
+              "en": "I'm expecting a phone call from my boss.",
+              "vi": "Tôi đang chờ cuộc gọi của sếp."
+            },
+            {
+              "en": "We're expecting guests this evening.",
+              "vi": "Tối nay chúng tôi có khách."
+            }
+          ],
+          "col": [
+            {
+              "t": "expect + danh từ",
+              "w": [
+                "a call",
+                "a visitor",
+                "a parcel",
+                "a letter",
+                "guests"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEMAND",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to think that someone should do something, or that you should get something",
+          "vi": "yêu cầu, đòi hỏi",
+          "ex": [
+            {
+              "en": "Teachers expect students to do their homework.",
+              "vi": "Giáo viên yêu cầu học sinh làm bài tập về nhà."
+            },
+            {
+              "en": "Don't expect too much from him.",
+              "vi": "Đừng kỳ vọng quá nhiều vào anh ấy."
+            }
+          ],
+          "pat": [
+            "expect sb to do sth",
+            "expect sth from/of sb"
+          ]
+        },
+        {
+          "gw": "SUPPOSE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "(informal, mainly UK) to think that something is probably true",
+          "vi": "cho rằng, chắc là",
+          "ex": [
+            {
+              "en": "I expect you're tired after the trip.",
+              "vi": "Chắc bạn mệt sau chuyến đi."
+            },
+            {
+              "en": "\"Will she come?\" \"I expect so.\"",
+              "vi": "\"Cô ấy có đến không?\" \"Chắc là có.\""
+            }
+          ],
+          "pat": [
+            "I expect so/not",
+            "I expect (that)…"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be expecting (a baby)",
+          "def": "to be pregnant",
+          "vi": "đang mang thai",
+          "ex": "My sister is expecting her second child."
+        },
+        {
+          "p": "as expected",
+          "def": "in the way that people thought would happen",
+          "vi": "như dự kiến",
+          "ex": "As expected, the team won easily."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "expectation (n)",
+    "expected (adj)",
+    "unexpected (adj)",
+    "expectant (adj)"
+  ],
+  "syn": [
+    "anticipate",
+    "predict",
+    "await",
+    "suppose"
+  ],
+  "opp": [],
+  "note": "Phân biệt expect (nghĩ là sẽ xảy ra), hope (mong điều tốt) và wait for (chờ). \"Tôi đang chờ xe buýt\" = I'm waiting for the bus (KHÔNG \"expecting the bus\"). \"Tôi mong gặp bạn\" = I look forward to seeing you."
+}

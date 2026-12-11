@@ -1,0 +1,135 @@
+{
+  "w": "goal",
+  "uk": "/ɡəʊl/",
+  "us": "/ɡoʊl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: goals",
+      "senses": [
+        {
+          "gw": "POINT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a point scored in football and some other sports when the ball goes into the net",
+          "vi": "bàn thắng",
+          "ex": [
+            {
+              "en": "Messi scored two goals in the first half.",
+              "vi": "Messi ghi hai bàn trong hiệp một."
+            },
+            {
+              "en": "They won by three goals to one.",
+              "vi": "Họ thắng với tỉ số ba – một."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + goal",
+              "w": [
+                "score",
+                "get",
+                "concede",
+                "miss",
+                "save"
+              ]
+            },
+            {
+              "t": "Tính từ + goal",
+              "w": [
+                "winning",
+                "late",
+                "own",
+                "brilliant"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AIM",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "something you want to achieve and work hard for",
+          "vi": "mục tiêu",
+          "ex": [
+            {
+              "en": "My goal is to get 7.0 in IELTS.",
+              "vi": "Mục tiêu của tôi là đạt 7.0 IELTS."
+            },
+            {
+              "en": "It's important to set realistic goals.",
+              "vi": "Đặt mục tiêu thực tế là điều quan trọng."
+            }
+          ],
+          "pat": [
+            "goal of doing sth",
+            "goal is to do sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + goal",
+              "w": [
+                "set",
+                "achieve",
+                "reach",
+                "have",
+                "work towards"
+              ]
+            },
+            {
+              "t": "Tính từ + goal",
+              "w": [
+                "main",
+                "long-term",
+                "realistic",
+                "common",
+                "ultimate"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NET",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the frame with a net that players try to get the ball into",
+          "vi": "khung thành, cầu môn",
+          "ex": [
+            {
+              "en": "He kicked the ball towards the goal.",
+              "vi": "Anh ấy sút bóng về phía khung thành."
+            },
+            {
+              "en": "Who's playing in goal today?",
+              "vi": "Hôm nay ai bắt gôn?"
+            }
+          ],
+          "pat": [
+            "in goal"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "own goal",
+          "def": "a goal a player scores by mistake for the other team; also, an action that hurts yourself",
+          "vi": "bàn phản lưới nhà; tự hại mình",
+          "ex": "The match was decided by an own goal."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "goalkeeper (n)",
+    "goalless (adj)"
+  ],
+  "syn": [
+    "aim",
+    "target",
+    "objective",
+    "purpose"
+  ],
+  "opp": [],
+  "note": "Mục tiêu: dùng achieve/reach a goal (KHÔNG \"do a goal\"). Bàn thắng: score a goal (KHÔNG \"make a goal\" hay \"shoot a goal\")."
+}

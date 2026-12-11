@@ -1,0 +1,154 @@
+{
+  "w": "text",
+  "uk": "/tekst/",
+  "us": "/tekst/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: texts",
+      "senses": [
+        {
+          "gw": "WRITING",
+          "lv": "A1",
+          "gram": "[C or U]",
+          "def": "the written words in a book, magazine, etc., not the pictures; or a piece of writing",
+          "vi": "văn bản, bài đọc, đoạn văn",
+          "ex": [
+            {
+              "en": "Read the text and answer the questions.",
+              "vi": "Đọc bài đọc và trả lời câu hỏi."
+            },
+            {
+              "en": "The book has more pictures than text.",
+              "vi": "Cuốn sách có nhiều tranh hơn chữ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + text",
+              "w": [
+                "read",
+                "write",
+                "translate",
+                "edit"
+              ]
+            },
+            {
+              "t": "Tính từ + text",
+              "w": [
+                "short",
+                "long",
+                "original",
+                "full"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MESSAGE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a written message sent from one mobile phone to another",
+          "vi": "tin nhắn",
+          "ex": [
+            {
+              "en": "I'll send you a text when I arrive.",
+              "vi": "Đến nơi tôi sẽ nhắn tin cho bạn."
+            },
+            {
+              "en": "Did you get my text?",
+              "vi": "Bạn nhận được tin nhắn của tôi chưa?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + text",
+              "w": [
+                "send",
+                "get",
+                "receive",
+                "reply to",
+                "read"
+              ]
+            },
+            {
+              "t": "text + danh từ",
+              "w": [
+                "message"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BOOK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a book or piece of writing that is studied, e.g. at school",
+          "vi": "tác phẩm, văn bản (để học)",
+          "ex": [
+            {
+              "en": "We are studying two set texts this term.",
+              "vi": "Học kỳ này chúng tôi học hai tác phẩm bắt buộc."
+            },
+            {
+              "en": "Shakespeare's plays are important texts for students.",
+              "vi": "Kịch của Shakespeare là những tác phẩm quan trọng với học sinh."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + text",
+              "w": [
+                "set",
+                "religious",
+                "literary",
+                "legal"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "texted, texted, texting",
+      "senses": [
+        {
+          "gw": "SEND MESSAGE",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to send a written message to someone's mobile phone",
+          "vi": "nhắn tin",
+          "ex": [
+            {
+              "en": "Text me when you get home.",
+              "vi": "Về đến nhà thì nhắn tin cho tôi nhé."
+            },
+            {
+              "en": "She texted me the address.",
+              "vi": "Cô ấy nhắn địa chỉ cho tôi."
+            }
+          ],
+          "pat": [
+            "text sb",
+            "text sb sth",
+            "text sth to sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "textbook (n)",
+    "texting (n)",
+    "textual (adj)"
+  ],
+  "syn": [
+    "message",
+    "passage",
+    "writing"
+  ],
+  "opp": [],
+  "note": "\"Nhắn tin cho ai\" = text sb (KHÔNG \"text to sb\"): \"I'll text you later\". Quá khứ: texted /ˈtek.stɪd/."
+}

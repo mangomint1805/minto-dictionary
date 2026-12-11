@@ -1,0 +1,134 @@
+{
+  "w": "total",
+  "uk": "/ˈtəʊ.təl/",
+  "us": "/ˈtoʊ.t̬əl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "AMOUNT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the number or amount you get when you add several numbers together",
+          "vi": "tổng, tổng số",
+          "ex": [
+            {
+              "en": "A total of 200 people came to the event.",
+              "vi": "Tổng cộng 200 người đến dự sự kiện."
+            },
+            {
+              "en": "We spent 3 million dong in total.",
+              "vi": "Chúng tôi tiêu tổng cộng 3 triệu đồng."
+            }
+          ],
+          "pat": [
+            "a total of + number",
+            "in total"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + total",
+              "w": [
+                "grand",
+                "running",
+                "combined"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "INCLUDING ALL",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "including everything",
+          "vi": "tổng (cộng)",
+          "ex": [
+            {
+              "en": "What's the total cost of the trip?",
+              "vi": "Tổng chi phí chuyến đi là bao nhiêu?"
+            }
+          ],
+          "col": [
+            {
+              "t": "total + danh từ",
+              "w": [
+                "cost",
+                "number",
+                "amount",
+                "population"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPLETE",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "complete; very great",
+          "vi": "hoàn toàn",
+          "ex": [
+            {
+              "en": "The party was a total disaster.",
+              "vi": "Bữa tiệc là một thảm hoạ hoàn toàn."
+            },
+            {
+              "en": "There was total silence in the room.",
+              "vi": "Căn phòng im lặng tuyệt đối."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "totalled, totalled, totalling (US totaled, totaling)",
+      "senses": [
+        {
+          "gw": "ADD UP TO",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to add up to a particular amount",
+          "vi": "lên tới, tổng cộng là",
+          "ex": [
+            {
+              "en": "Sales totalled $1 million last year.",
+              "vi": "Doanh số năm ngoái đạt tổng cộng 1 triệu đô."
+            }
+          ]
+        },
+        {
+          "gw": "DESTROY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to damage a car so badly that it cannot be repaired (US, informal)",
+          "vi": "phá nát (xe)",
+          "ex": [
+            {
+              "en": "He totaled his dad's car.",
+              "vi": "Cậu ta làm nát xe của bố."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "totally (adv)"
+  ],
+  "syn": [
+    "sum",
+    "whole",
+    "complete"
+  ],
+  "opp": [
+    "partial"
+  ],
+  "note": "a total of + danh từ số nhiều → động từ số nhiều: \"A total of 50 students were there.\" \"Tổng cộng\" ở cuối câu = in total."
+}

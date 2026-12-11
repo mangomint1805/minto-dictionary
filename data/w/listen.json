@@ -1,0 +1,153 @@
+{
+  "w": "listen",
+  "uk": "/ˈlɪs.ən/",
+  "us": "/ˈlɪs.ən/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "listened, listened, listening",
+      "senses": [
+        {
+          "gw": "HEAR",
+          "lv": "A1",
+          "gram": "[I]",
+          "def": "to pay attention to a sound or to what someone is saying",
+          "vi": "nghe, lắng nghe",
+          "ex": [
+            {
+              "en": "I like listening to music while I cook.",
+              "vi": "Tôi thích nghe nhạc khi nấu ăn."
+            },
+            {
+              "en": "Listen carefully and answer the questions.",
+              "vi": "Nghe kỹ và trả lời các câu hỏi."
+            },
+            {
+              "en": "Are you listening to me?",
+              "vi": "Bạn có đang nghe tôi nói không đấy?"
+            }
+          ],
+          "pat": [
+            "listen to sb/sth",
+            "listen to sb do/doing sth",
+            "listen for sth"
+          ],
+          "col": [
+            {
+              "t": "listen + trạng từ",
+              "w": [
+                "carefully",
+                "closely",
+                "hard",
+                "quietly"
+              ]
+            },
+            {
+              "t": "listen to + danh từ",
+              "w": [
+                "music",
+                "the radio",
+                "a podcast",
+                "the news"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TAKE ADVICE",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to accept advice or believe what someone tells you",
+          "vi": "nghe lời, nghe theo",
+          "ex": [
+            {
+              "en": "I told him not to go, but he wouldn't listen.",
+              "vi": "Tôi bảo anh ấy đừng đi nhưng anh ấy không nghe."
+            },
+            {
+              "en": "You should listen to your parents.",
+              "vi": "Con nên nghe lời bố mẹ."
+            }
+          ],
+          "pat": [
+            "listen to sb/sth"
+          ]
+        },
+        {
+          "gw": "ATTENTION",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "used to make people pay attention to what you are going to say",
+          "vi": "nghe này (gây chú ý)",
+          "ex": [
+            {
+              "en": "Listen, I need to tell you something.",
+              "vi": "Nghe này, tôi cần nói với bạn chuyện này."
+            },
+            {
+              "en": "Listen, why don't we go out for dinner?",
+              "vi": "Nghe này, sao mình không ra ngoài ăn tối nhỉ?"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "listen in",
+          "def": "to secretly listen to a conversation",
+          "vi": "nghe lén",
+          "ex": "Someone was listening in on our call."
+        },
+        {
+          "p": "listen out for sth",
+          "def": "(UK) to try to hear a particular sound",
+          "vi": "để ý nghe (âm thanh gì)",
+          "ex": "Listen out for the doorbell, please."
+        },
+        {
+          "p": "listen up",
+          "def": "(informal, US) used to tell people to listen carefully",
+          "vi": "nghe đây, chú ý",
+          "ex": "Okay, listen up, everyone!"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ACT OF LISTENING",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "(informal, UK) an act of listening to something",
+          "vi": "sự nghe thử",
+          "ex": [
+            {
+              "en": "Have a listen to this song.",
+              "vi": "Nghe thử bài hát này xem."
+            },
+            {
+              "en": "Give it a listen – I think you'll like it.",
+              "vi": "Nghe thử đi – chắc bạn sẽ thích."
+            }
+          ],
+          "pat": [
+            "have/take a listen (to sth)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "listener (n)"
+  ],
+  "syn": [
+    "hear",
+    "pay attention"
+  ],
+  "opp": [
+    "ignore"
+  ],
+  "note": "Listen KHÔNG có tân ngữ trực tiếp: \"listen TO music\" (KHÔNG \"listen music\"). Phân biệt: listen = chủ động lắng nghe; hear = âm thanh tự lọt vào tai (\"I heard a noise\")."
+}

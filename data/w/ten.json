@@ -1,0 +1,78 @@
+{
+  "w": "ten",
+  "uk": "/ten/",
+  "us": "/ten/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "number",
+      "senses": [
+        {
+          "gw": "NUMBER",
+          "lv": "A1",
+          "def": "the number 10",
+          "vi": "mười",
+          "ex": [
+            {
+              "en": "There are ten students in my class.",
+              "vi": "Lớp tôi có mười học sinh."
+            },
+            {
+              "en": "I'll see you at ten o'clock.",
+              "vi": "Hẹn gặp bạn lúc mười giờ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "ten to one",
+          "def": "very likely",
+          "vi": "mười phần chắc chín",
+          "ex": "Ten to one he'll be late again."
+        },
+        {
+          "p": "tens of thousands/millions",
+          "def": "a very large number",
+          "vi": "hàng chục nghìn/triệu",
+          "ex": "Tens of thousands of people came to watch."
+        },
+        {
+          "p": "ten out of ten",
+          "def": "used to praise something that is perfect",
+          "vi": "mười điểm, hoàn hảo",
+          "ex": "Ten out of ten for effort!"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a piece of paper money worth ten pounds or dollars",
+          "vi": "tờ mười (bảng/đô)",
+          "ex": [
+            {
+              "en": "Can you change a ten?",
+              "vi": "Bạn đổi giúp tờ mười đô được không?"
+            },
+            {
+              "en": "I paid with a ten and got some change back.",
+              "vi": "Tôi trả bằng tờ mười và được thối lại tiền lẻ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tenth (number)",
+    "teen (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Làm tính từ ghép trước danh từ không thêm s: \"a ten-minute walk\" (KHÔNG \"a ten-minutes walk\"). Phân biệt \"tens of\" (hàng chục) và \"ten\" (đúng mười)."
+}

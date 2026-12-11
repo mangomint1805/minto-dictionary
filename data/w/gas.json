@@ -1,0 +1,178 @@
+{
+  "w": "gas",
+  "uk": "/ɡæs/",
+  "us": "/ɡæs/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: gases hoặc gasses",
+      "senses": [
+        {
+          "gw": "FUEL",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "a substance like air that burns easily and is used for heating and cooking",
+          "vi": "khí đốt, ga",
+          "ex": [
+            {
+              "en": "We cook with gas.",
+              "vi": "Chúng tôi nấu bằng bếp ga."
+            },
+            {
+              "en": "Can you smell gas?",
+              "vi": "Bạn có ngửi thấy mùi ga không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "gas + danh từ",
+              "w": [
+                "cooker",
+                "stove",
+                "bill",
+                "heating",
+                "leak"
+              ]
+            },
+            {
+              "t": "Tính từ + gas",
+              "w": [
+                "natural",
+                "cooking"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PETROL",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "(US) a liquid fuel used in cars (UK: petrol)",
+          "vi": "xăng",
+          "ex": [
+            {
+              "en": "We need to stop for gas.",
+              "vi": "Mình cần dừng đổ xăng."
+            },
+            {
+              "en": "Gas prices went up again.",
+              "vi": "Giá xăng lại tăng."
+            }
+          ],
+          "col": [
+            {
+              "t": "gas + danh từ",
+              "w": [
+                "station",
+                "prices",
+                "tank",
+                "pump"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUBSTANCE",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a substance that is not a solid or liquid, like air",
+          "vi": "khí, chất khí",
+          "ex": [
+            {
+              "en": "Oxygen is a gas.",
+              "vi": "Oxy là một chất khí."
+            },
+            {
+              "en": "Cars produce harmful gases.",
+              "vi": "Ô tô thải ra khí độc hại."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + gas",
+              "w": [
+                "poisonous",
+                "toxic",
+                "harmful",
+                "greenhouse"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STOMACH",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "(US) air in the stomach that makes you feel uncomfortable (UK: wind)",
+          "vi": "đầy hơi",
+          "ex": [
+            {
+              "en": "Beans give me gas.",
+              "vi": "Ăn đậu làm tôi bị đầy hơi."
+            },
+            {
+              "en": "Fizzy drinks can cause gas.",
+              "vi": "Nước có ga có thể gây đầy hơi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "step on the gas",
+          "def": "(US, informal) to drive faster; to hurry",
+          "vi": "tăng tốc, nhanh lên",
+          "ex": "Step on the gas or we'll be late!"
+        },
+        {
+          "p": "greenhouse gas",
+          "def": "a gas that traps heat and causes global warming",
+          "vi": "khí nhà kính",
+          "ex": "We must reduce greenhouse gas emissions."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "gassed, gassed, gassing",
+      "senses": [
+        {
+          "gw": "POISON",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to kill or hurt someone with poisonous gas",
+          "vi": "đầu độc bằng khí",
+          "ex": [
+            {
+              "en": "Many soldiers were gassed during the war.",
+              "vi": "Nhiều binh lính bị trúng khí độc trong chiến tranh."
+            },
+            {
+              "en": "The film shows soldiers being gassed.",
+              "vi": "Bộ phim cho thấy cảnh binh lính bị trúng khí độc."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "gas up",
+          "def": "(US) to fill a car with fuel",
+          "vi": "đổ đầy xăng",
+          "ex": "Let's gas up before the long drive."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gaseous (adj)"
+  ],
+  "syn": [
+    "fuel",
+    "petrol",
+    "vapour"
+  ],
+  "opp": [],
+  "note": "Anh-Mỹ: gas = xăng (gas station = cây xăng); Anh-Anh: petrol (petrol station). Ở Việt Nam, \"bình ga\" là gas bottle/gas cylinder."
+}

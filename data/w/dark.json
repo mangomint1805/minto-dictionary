@@ -1,0 +1,199 @@
+{
+  "w": "dark",
+  "uk": "/dɑːk/",
+  "us": "/dɑːrk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "darker, darkest",
+      "senses": [
+        {
+          "gw": "NO LIGHT",
+          "lv": "A1",
+          "def": "with little or no light",
+          "vi": "tối",
+          "ex": [
+            {
+              "en": "It gets dark very early in winter.",
+              "vi": "Mùa đông trời tối rất sớm."
+            },
+            {
+              "en": "The room was dark and cold.",
+              "vi": "Căn phòng tối và lạnh."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + dark",
+              "w": [
+                "get",
+                "go",
+                "grow",
+                "be"
+              ]
+            },
+            {
+              "t": "Trạng từ + dark",
+              "w": [
+                "completely",
+                "very",
+                "almost",
+                "pitch"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COLOUR",
+          "lv": "A2",
+          "def": "close to black in colour, not light or pale",
+          "vi": "(màu) đậm, sẫm",
+          "ex": [
+            {
+              "en": "He was wearing a dark blue suit.",
+              "vi": "Anh ấy mặc bộ vest màu xanh đậm."
+            },
+            {
+              "en": "She has long dark hair.",
+              "vi": "Cô ấy có mái tóc dài sẫm màu."
+            }
+          ],
+          "col": [
+            {
+              "t": "dark + danh từ",
+              "w": [
+                "blue",
+                "green",
+                "hair",
+                "eyes",
+                "clothes"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SKIN",
+          "lv": "B1",
+          "def": "(of skin) brown or black",
+          "vi": "(da) ngăm",
+          "ex": [
+            {
+              "en": "He has dark skin and brown eyes.",
+              "vi": "Anh ấy có làn da ngăm và mắt nâu."
+            },
+            {
+              "en": "People with dark skin can still get sunburnt.",
+              "vi": "Người da ngăm vẫn có thể bị cháy nắng."
+            }
+          ]
+        },
+        {
+          "gw": "SAD/EVIL",
+          "lv": "B2",
+          "def": "sad, frightening, or connected with evil",
+          "vi": "u ám, đen tối",
+          "ex": [
+            {
+              "en": "The film has a dark ending.",
+              "vi": "Bộ phim có cái kết u ám."
+            },
+            {
+              "en": "Those were the darkest days of the war.",
+              "vi": "Đó là những ngày đen tối nhất của chiến tranh."
+            }
+          ],
+          "col": [
+            {
+              "t": "dark + danh từ",
+              "w": [
+                "days",
+                "side",
+                "secret",
+                "humour",
+                "thoughts"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NO LIGHT",
+          "lv": "A2",
+          "gram": "[S]",
+          "def": "the state of having no light",
+          "vi": "bóng tối",
+          "ex": [
+            {
+              "en": "My little sister is afraid of the dark.",
+              "vi": "Em gái tôi sợ bóng tối."
+            },
+            {
+              "en": "We sat in the dark waiting for the power to come back.",
+              "vi": "Chúng tôi ngồi trong bóng tối chờ có điện lại."
+            }
+          ],
+          "pat": [
+            "in the dark",
+            "afraid of the dark"
+          ]
+        },
+        {
+          "gw": "NIGHT",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the time in the evening when the sun has gone down",
+          "vi": "lúc trời tối",
+          "ex": [
+            {
+              "en": "Make sure you're home before dark.",
+              "vi": "Nhớ về nhà trước khi trời tối."
+            },
+            {
+              "en": "Don't go out alone after dark.",
+              "vi": "Đừng ra ngoài một mình khi trời đã tối."
+            }
+          ],
+          "pat": [
+            "before dark",
+            "after dark"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in the dark",
+          "def": "not knowing about something that others know",
+          "vi": "không được biết, mù tịt",
+          "ex": "They kept us in the dark about the changes."
+        },
+        {
+          "p": "a shot in the dark",
+          "def": "a guess made with very little information",
+          "vi": "đoán mò",
+          "ex": "My answer was just a shot in the dark."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "darkness (n)",
+    "darken (v)",
+    "darkly (adv)"
+  ],
+  "syn": [
+    "dim",
+    "black",
+    "gloomy"
+  ],
+  "opp": [
+    "light",
+    "bright",
+    "pale"
+  ],
+  "note": "\"Trời tối\" = It's dark / It gets dark (KHÔNG \"The sky is dark\" khi chỉ muốn nói đã tối). Trước dark dùng \"before dark\" không có the; còn \"afraid of the dark\" phải có the."
+}

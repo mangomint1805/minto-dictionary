@@ -1,0 +1,159 @@
+{
+  "w": "access",
+  "uk": "/ˈæk.ses/",
+  "us": "/ˈæk.ses/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "RIGHT TO USE",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the right or chance to use something or see someone",
+          "vi": "quyền/khả năng sử dụng, tiếp cận",
+          "ex": [
+            {
+              "en": "All students have access to the library.",
+              "vi": "Tất cả sinh viên đều được sử dụng thư viện."
+            },
+            {
+              "en": "Many villages still have no access to clean water.",
+              "vi": "Nhiều làng vẫn chưa có nước sạch để dùng."
+            },
+            {
+              "en": "You need a password to get access to the file.",
+              "vi": "Bạn cần mật khẩu để mở được tệp này."
+            }
+          ],
+          "pat": [
+            "access to sth/sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + access",
+              "w": [
+                "have",
+                "gain",
+                "get",
+                "give sb",
+                "deny sb"
+              ]
+            },
+            {
+              "t": "Tính từ + access",
+              "w": [
+                "easy",
+                "free",
+                "full",
+                "limited",
+                "direct"
+              ]
+            },
+            {
+              "t": "Danh từ + access",
+              "w": [
+                "internet",
+                "online",
+                "public"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WAY IN",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the way of entering or reaching a place",
+          "vi": "lối vào, đường vào",
+          "ex": [
+            {
+              "en": "The only access to the house is through the garden.",
+              "vi": "Lối vào duy nhất của ngôi nhà là qua khu vườn."
+            },
+            {
+              "en": "The hotel has easy access to the beach.",
+              "vi": "Từ khách sạn ra biển rất thuận tiện."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + access",
+              "w": [
+                "easy",
+                "wheelchair",
+                "road",
+                "disabled"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "accessed, accessed, accessing",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to find or open information, especially on a computer",
+          "vi": "truy cập",
+          "ex": [
+            {
+              "en": "You can access your account from any device.",
+              "vi": "Bạn có thể truy cập tài khoản từ bất kỳ thiết bị nào."
+            },
+            {
+              "en": "Someone accessed the system without permission.",
+              "vi": "Có người đã truy cập hệ thống trái phép."
+            }
+          ],
+          "col": [
+            {
+              "t": "access + danh từ",
+              "w": [
+                "the internet",
+                "a website",
+                "data",
+                "information",
+                "an account"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REACH",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to be able to enter or reach a place",
+          "vi": "vào, đến được (nơi nào)",
+          "ex": [
+            {
+              "en": "The island can only be accessed by boat.",
+              "vi": "Chỉ có thể đến hòn đảo bằng thuyền."
+            },
+            {
+              "en": "The cave is difficult to access in the rainy season.",
+              "vi": "Mùa mưa rất khó vào được hang."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "accessible (adj)",
+    "inaccessible (adj)",
+    "accessibility (n)"
+  ],
+  "syn": [
+    "entry",
+    "admission",
+    "entrance"
+  ],
+  "opp": [],
+  "note": "Danh từ: have access TO sth (KHÔNG \"access of\"). Động từ access có tân ngữ trực tiếp: \"access the website\" (KHÔNG \"access to the website\")."
+}

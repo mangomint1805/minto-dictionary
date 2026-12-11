@@ -1,0 +1,168 @@
+{
+  "w": "store",
+  "uk": "/stɔːr/",
+  "us": "/stɔːr/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: stores",
+      "senses": [
+        {
+          "gw": "SHOP",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "(mainly US) a shop; (UK) a large shop",
+          "vi": "cửa hàng",
+          "ex": [
+            {
+              "en": "I'm going to the store to buy some milk.",
+              "vi": "Tôi ra cửa hàng mua ít sữa."
+            },
+            {
+              "en": "Harrods is a famous department store in London.",
+              "vi": "Harrods là một cửa hàng bách hóa nổi tiếng ở London."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/tính từ + store",
+              "w": [
+                "department",
+                "grocery",
+                "online",
+                "convenience",
+                "app"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUPPLY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an amount of something kept to be used later",
+          "vi": "kho dự trữ, đồ dự trữ",
+          "ex": [
+            {
+              "en": "We have a store of food for the winter.",
+              "vi": "Chúng tôi dự trữ thức ăn cho mùa đông."
+            },
+            {
+              "en": "She has a great store of funny stories.",
+              "vi": "Cô ấy có cả kho chuyện cười."
+            }
+          ],
+          "pat": [
+            "a store of sth"
+          ]
+        },
+        {
+          "gw": "BUILDING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a place where things are kept",
+          "vi": "nhà kho",
+          "ex": [
+            {
+              "en": "The old furniture is in the store.",
+              "vi": "Đồ đạc cũ để trong nhà kho."
+            },
+            {
+              "en": "The army keeps its weapons in a store.",
+              "vi": "Quân đội cất vũ khí trong kho."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in store (for sb)",
+          "def": "going to happen to someone in the future",
+          "vi": "đang chờ đợi (ai) phía trước",
+          "ex": "There's a big surprise in store for you."
+        },
+        {
+          "p": "set great store by sth",
+          "def": "to think that something is very important",
+          "vi": "rất coi trọng",
+          "ex": "My parents set great store by good manners."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "stored, stored, storing",
+      "senses": [
+        {
+          "gw": "KEEP",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to put or keep things in a place until you need them",
+          "vi": "cất giữ, bảo quản",
+          "ex": [
+            {
+              "en": "Store the cake in a cool place.",
+              "vi": "Bảo quản bánh ở nơi thoáng mát."
+            },
+            {
+              "en": "We store our winter clothes in the attic.",
+              "vi": "Chúng tôi cất quần áo mùa đông trên gác mái."
+            }
+          ],
+          "pat": [
+            "store sth in sth",
+            "store sth away"
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to keep information on a computer",
+          "vi": "lưu trữ (dữ liệu)",
+          "ex": [
+            {
+              "en": "All your photos are stored in the cloud.",
+              "vi": "Toàn bộ ảnh của bạn được lưu trên đám mây."
+            },
+            {
+              "en": "The phone can store thousands of songs.",
+              "vi": "Điện thoại có thể lưu hàng nghìn bài hát."
+            }
+          ],
+          "col": [
+            {
+              "t": "store + danh từ",
+              "w": [
+                "data",
+                "information",
+                "files"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "store sth up",
+          "def": "to keep something to use later; or to keep feelings inside",
+          "vi": "tích trữ; dồn nén (cảm xúc)",
+          "ex": "You're storing up problems for later."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "storage (n)",
+    "storeroom (n)"
+  ],
+  "syn": [
+    "shop",
+    "supply",
+    "keep",
+    "save"
+  ],
+  "opp": [],
+  "note": "Anh-Mỹ dùng store cho mọi cửa hàng; Anh-Anh dùng shop, còn store thường chỉ cửa hàng lớn (department store)."
+}

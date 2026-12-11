@@ -1,0 +1,155 @@
+{
+  "w": "limit",
+  "uk": "/ˈlɪm.ɪt/",
+  "us": "/ˈlɪm.ɪt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: limits",
+      "senses": [
+        {
+          "gw": "MOST ALLOWED",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the largest or smallest amount of something that is allowed",
+          "vi": "giới hạn, hạn mức",
+          "ex": [
+            {
+              "en": "The speed limit here is 50 km/h.",
+              "vi": "Tốc độ tối đa ở đây là 50 km/h."
+            },
+            {
+              "en": "There's a time limit of two hours for the test.",
+              "vi": "Bài thi giới hạn thời gian hai tiếng."
+            }
+          ],
+          "pat": [
+            "limit on/to sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + limit",
+              "w": [
+                "speed",
+                "time",
+                "age",
+                "weight",
+                "credit"
+              ]
+            },
+            {
+              "t": "Động từ + limit",
+              "w": [
+                "set",
+                "impose",
+                "exceed",
+                "go over",
+                "reach"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GREATEST AMOUNT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the greatest amount or level of something that is possible",
+          "vi": "giới hạn (khả năng)",
+          "ex": [
+            {
+              "en": "There's a limit to how much I can help.",
+              "vi": "Tôi chỉ giúp được đến mức nào đó thôi."
+            },
+            {
+              "en": "I've reached the limit of my patience.",
+              "vi": "Tôi hết kiên nhẫn rồi."
+            }
+          ],
+          "pat": [
+            "a limit to sth",
+            "know your limits"
+          ]
+        },
+        {
+          "gw": "EDGE",
+          "lv": "C1",
+          "gram": "[C usually pl]",
+          "def": "the outer edge of an area",
+          "vi": "ranh giới",
+          "ex": [
+            {
+              "en": "They live just outside the city limits.",
+              "vi": "Họ sống ngay bên ngoài ranh giới thành phố."
+            },
+            {
+              "en": "Cars must slow down within the city limits.",
+              "vi": "Ô tô phải giảm tốc trong phạm vi thành phố."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "off limits",
+          "def": "not allowed to be entered or used",
+          "vi": "cấm vào, cấm đụng tới",
+          "ex": "This room is off limits to students."
+        },
+        {
+          "p": "within limits",
+          "def": "to a reasonable degree",
+          "vi": "trong chừng mực",
+          "ex": "You can wear what you like, within limits."
+        },
+        {
+          "p": "the sky's the limit",
+          "def": "there is no limit to what can be achieved",
+          "vi": "không gì là không thể",
+          "ex": "With your talent, the sky's the limit."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "limited, limited, limiting",
+      "senses": [
+        {
+          "gw": "CONTROL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to stop something from becoming larger or more than a certain amount",
+          "vi": "hạn chế, giới hạn",
+          "ex": [
+            {
+              "en": "Try to limit the amount of sugar you eat.",
+              "vi": "Hãy cố hạn chế lượng đường bạn ăn."
+            },
+            {
+              "en": "Each customer is limited to two tickets.",
+              "vi": "Mỗi khách hàng chỉ được mua tối đa hai vé."
+            }
+          ],
+          "pat": [
+            "limit sth to sth",
+            "limit yourself to sth",
+            "be limited to sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "limited (adj)",
+    "limitation (n)",
+    "unlimited (adj)"
+  ],
+  "syn": [
+    "restriction",
+    "maximum",
+    "boundary",
+    "restrict"
+  ],
+  "opp": [],
+  "note": "Danh từ đi với giới từ ON khi nói về quy định: \"a limit on spending\"; với TO khi nói mức tối đa: \"There's a limit to my patience\"."
+}

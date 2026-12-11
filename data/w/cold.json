@@ -1,0 +1,194 @@
+{
+  "w": "cold",
+  "uk": "/kəʊld/",
+  "us": "/koʊld/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "colder, coldest",
+      "senses": [
+        {
+          "gw": "LOW TEMPERATURE",
+          "lv": "A1",
+          "def": "having a low temperature",
+          "vi": "lạnh",
+          "ex": [
+            {
+              "en": "It's very cold today.",
+              "vi": "Hôm nay trời rất lạnh."
+            },
+            {
+              "en": "I'm cold – can you close the window?",
+              "vi": "Tôi lạnh – bạn đóng cửa sổ được không?"
+            },
+            {
+              "en": "Would you like a cold drink?",
+              "vi": "Bạn uống gì lạnh không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + cold",
+              "w": [
+                "be",
+                "feel",
+                "get",
+                "go",
+                "turn"
+              ]
+            },
+            {
+              "t": "Trạng từ + cold",
+              "w": [
+                "very",
+                "freezing",
+                "bitterly",
+                "icy"
+              ]
+            },
+            {
+              "t": "cold + danh từ",
+              "w": [
+                "weather",
+                "water",
+                "wind",
+                "drink",
+                "winter"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FOOD",
+          "lv": "A2",
+          "def": "(of food) not heated or cooked, or no longer hot",
+          "vi": "nguội",
+          "ex": [
+            {
+              "en": "Eat your soup before it gets cold.",
+              "vi": "Ăn súp đi kẻo nguội."
+            },
+            {
+              "en": "We had cold chicken for lunch.",
+              "vi": "Bữa trưa chúng tôi ăn gà nguội."
+            }
+          ]
+        },
+        {
+          "gw": "UNFRIENDLY",
+          "lv": "B1",
+          "def": "not friendly or kind; showing no emotion",
+          "vi": "lạnh lùng, lạnh nhạt",
+          "ex": [
+            {
+              "en": "She gave me a cold look.",
+              "vi": "Cô ấy nhìn tôi lạnh lùng."
+            },
+            {
+              "en": "He was cold towards his family.",
+              "vi": "Anh ấy lạnh nhạt với gia đình."
+            }
+          ],
+          "pat": [
+            "cold towards sb"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "get/have cold feet",
+          "def": "to suddenly feel too nervous to do something you planned",
+          "vi": "chùn bước, đâm sợ",
+          "ex": "He got cold feet just before the wedding."
+        },
+        {
+          "p": "in cold blood",
+          "def": "in a cruel way, without emotion",
+          "vi": "máu lạnh, nhẫn tâm",
+          "ex": "He was killed in cold blood."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: colds",
+      "senses": [
+        {
+          "gw": "ILLNESS",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a common illness that makes you sneeze and gives you a sore throat",
+          "vi": "cảm lạnh",
+          "ex": [
+            {
+              "en": "I've got a cold.",
+              "vi": "Tôi bị cảm."
+            },
+            {
+              "en": "Wear a coat or you'll catch a cold.",
+              "vi": "Mặc áo khoác vào kẻo cảm lạnh đấy."
+            }
+          ],
+          "pat": [
+            "have (got) a cold",
+            "catch a cold"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cold",
+              "w": [
+                "bad",
+                "heavy",
+                "common"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LOW TEMPERATURE",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "cold weather or low temperatures",
+          "vi": "cái lạnh, thời tiết lạnh",
+          "ex": [
+            {
+              "en": "Come in out of the cold.",
+              "vi": "Vào trong đi, ngoài này lạnh."
+            },
+            {
+              "en": "Old people suffer in the cold.",
+              "vi": "Người già chịu khổ vì cái lạnh."
+            }
+          ],
+          "pat": [
+            "in the cold"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "leave sb out in the cold",
+          "def": "to not include someone in a group or activity",
+          "vi": "gạt ai ra rìa",
+          "ex": "The new plan left small businesses out in the cold."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "coldly (adv)",
+    "coldness (n)"
+  ],
+  "syn": [
+    "chilly",
+    "cool",
+    "freezing",
+    "unfriendly"
+  ],
+  "opp": [
+    "hot",
+    "warm"
+  ],
+  "note": "\"Tôi bị cảm\" = I have a cold / I've got a cold (cần mạo từ a; KHÔNG \"I have cold\"). \"Tôi thấy lạnh\" = I'm cold (KHÔNG \"I have cold\")."
+}

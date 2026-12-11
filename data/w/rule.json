@@ -1,0 +1,219 @@
+{
+  "w": "rule",
+  "uk": "/ruːl/",
+  "us": "/ruːl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rules",
+      "senses": [
+        {
+          "gw": "INSTRUCTION",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an official instruction that says what you must or must not do",
+          "vi": "quy định, luật lệ, nội quy",
+          "ex": [
+            {
+              "en": "You have to follow the school rules.",
+              "vi": "Bạn phải tuân theo nội quy của trường."
+            },
+            {
+              "en": "Can you explain the rules of the game?",
+              "vi": "Bạn giải thích luật chơi được không?"
+            },
+            {
+              "en": "It's against the rules to use phones in the exam.",
+              "vi": "Dùng điện thoại trong phòng thi là trái quy định."
+            }
+          ],
+          "pat": [
+            "rules of sth",
+            "against the rules",
+            "a rule that…"
+          ],
+          "col": [
+            {
+              "t": "Động từ + rule",
+              "w": [
+                "follow",
+                "obey",
+                "break",
+                "make",
+                "change"
+              ]
+            },
+            {
+              "t": "Tính từ + rule",
+              "w": [
+                "strict",
+                "simple",
+                "basic",
+                "golden",
+                "unwritten"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GRAMMAR",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a statement that explains how something, especially a language, works",
+          "vi": "quy tắc",
+          "ex": [
+            {
+              "en": "Learn the rules for using the present perfect.",
+              "vi": "Hãy học quy tắc dùng thì hiện tại hoàn thành."
+            },
+            {
+              "en": "There are exceptions to every rule.",
+              "vi": "Quy tắc nào cũng có ngoại lệ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + rule",
+              "w": [
+                "grammar",
+                "spelling",
+                "general"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "USUAL SITUATION",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "what is normal or usually happens",
+          "vi": "thường lệ, điều bình thường",
+          "ex": [
+            {
+              "en": "As a rule, I go to bed before eleven.",
+              "vi": "Thường thì tôi đi ngủ trước mười một giờ."
+            },
+            {
+              "en": "Long working hours are the rule rather than the exception here.",
+              "vi": "Ở đây làm việc nhiều giờ là chuyện bình thường chứ không phải ngoại lệ."
+            }
+          ],
+          "pat": [
+            "as a rule"
+          ]
+        },
+        {
+          "gw": "CONTROL",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the power or control that a government or king has over a country",
+          "vi": "sự cai trị, thống trị",
+          "ex": [
+            {
+              "en": "The country was under French rule for many years.",
+              "vi": "Đất nước này nằm dưới sự cai trị của Pháp nhiều năm."
+            },
+            {
+              "en": "The country gained independence after years of colonial rule.",
+              "vi": "Đất nước giành độc lập sau nhiều năm bị đô hộ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + rule",
+              "w": [
+                "colonial",
+                "military",
+                "foreign",
+                "British"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "rule of thumb",
+          "def": "a simple and practical way of doing or judging something",
+          "vi": "quy tắc kinh nghiệm, ước lượng nhanh",
+          "ex": "As a rule of thumb, drink two litres of water a day."
+        },
+        {
+          "p": "bend the rules",
+          "def": "to allow something that is not usually allowed",
+          "vi": "linh động, nới lỏng quy định",
+          "ex": "Can't you bend the rules just this once?"
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "ruled, ruled, ruling",
+      "senses": [
+        {
+          "gw": "CONTROL",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to have official power over a country and its people",
+          "vi": "cai trị, trị vì",
+          "ex": [
+            {
+              "en": "The king ruled the country for forty years.",
+              "vi": "Nhà vua trị vì đất nước suốt bốn mươi năm."
+            },
+            {
+              "en": "The emperor ruled over a huge empire.",
+              "vi": "Hoàng đế cai trị một đế chế rộng lớn."
+            }
+          ],
+          "pat": [
+            "rule (over) sth"
+          ]
+        },
+        {
+          "gw": "DECIDE",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to make an official decision, especially in a court",
+          "vi": "phán quyết",
+          "ex": [
+            {
+              "en": "The judge ruled that the contract was illegal.",
+              "vi": "Thẩm phán phán quyết rằng hợp đồng là bất hợp pháp."
+            },
+            {
+              "en": "The court ruled in favour of the workers.",
+              "vi": "Tòa phán quyết có lợi cho công nhân."
+            }
+          ],
+          "pat": [
+            "rule that…",
+            "rule on sth",
+            "rule in favour of/against sb"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "rule sth/sb out",
+          "def": "to decide that something is not possible or someone is not suitable",
+          "vi": "loại trừ, gạt bỏ",
+          "ex": "The police have not ruled out murder."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ruler (n)",
+    "ruling (n, adj)",
+    "unruly (adj)"
+  ],
+  "syn": [
+    "regulation",
+    "law",
+    "principle"
+  ],
+  "opp": [],
+  "note": "Vi phạm quy định là \"break the rules\" (KHÔNG \"violate rules\" trong văn nói thường), tuân thủ là \"follow/obey the rules\". Luật chơi là \"the rules of the game\", không phải \"the law of the game\"."
+}

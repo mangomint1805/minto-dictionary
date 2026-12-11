@@ -1,0 +1,179 @@
+{
+  "w": "school",
+  "uk": "/skuːl/",
+  "us": "/skuːl/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PLACE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a place where children go to learn",
+          "vi": "trường học",
+          "ex": [
+            {
+              "en": "My school is near the park.",
+              "vi": "Trường tôi ở gần công viên."
+            },
+            {
+              "en": "There are 800 students in this school.",
+              "vi": "Trường này có 800 học sinh."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + school",
+              "w": [
+                "primary",
+                "secondary",
+                "high",
+                "private",
+                "state",
+                "international"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TIME AT SCHOOL",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "the time spent at school, or the activity of going to school",
+          "vi": "việc đi học, giờ học",
+          "ex": [
+            {
+              "en": "What time does school start?",
+              "vi": "Mấy giờ vào học?"
+            },
+            {
+              "en": "We play football after school.",
+              "vi": "Chúng tôi đá bóng sau giờ học."
+            }
+          ],
+          "pat": [
+            "go to school",
+            "at school",
+            "after/before school",
+            "start/leave school"
+          ]
+        },
+        {
+          "gw": "COLLEGE",
+          "lv": "A2",
+          "gram": "[C or U]",
+          "def": "a place where people learn a particular skill; (US) a college or university",
+          "vi": "trường (dạy nghề, chuyên ngành); đại học (Anh-Mỹ)",
+          "ex": [
+            {
+              "en": "She goes to a language school in the evening.",
+              "vi": "Buổi tối cô ấy học ở một trung tâm ngoại ngữ."
+            },
+            {
+              "en": "Where did you go to school? — Harvard.",
+              "vi": "Bạn học đại học ở đâu? — Harvard."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + school",
+              "w": [
+                "language",
+                "driving",
+                "art",
+                "business",
+                "medical",
+                "law"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PEOPLE",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "all the students and teachers in a school",
+          "vi": "toàn trường",
+          "ex": [
+            {
+              "en": "The whole school came to watch the match.",
+              "vi": "Cả trường đến xem trận đấu."
+            },
+            {
+              "en": "The head spoke to the whole school.",
+              "vi": "Thầy hiệu trưởng phát biểu trước toàn trường."
+            }
+          ]
+        },
+        {
+          "gw": "GROUP OF FISH",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a large group of fish or sea animals swimming together",
+          "vi": "đàn (cá)",
+          "ex": [
+            {
+              "en": "We saw a school of dolphins.",
+              "vi": "Chúng tôi thấy một đàn cá heo."
+            },
+            {
+              "en": "A school of fish swam past the boat.",
+              "vi": "Một đàn cá bơi qua thuyền."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "school of thought",
+          "def": "a particular way of thinking about something",
+          "vi": "trường phái tư tưởng",
+          "ex": "There are two schools of thought about this."
+        },
+        {
+          "p": "old school",
+          "def": "traditional or old-fashioned",
+          "vi": "kiểu cũ, truyền thống",
+          "ex": "My teacher is very old school."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "schooled, schooled, schooling",
+      "senses": [
+        {
+          "gw": "TEACH",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to train or teach someone",
+          "vi": "dạy, rèn luyện",
+          "ex": [
+            {
+              "en": "The children were schooled at home.",
+              "vi": "Bọn trẻ được học tại nhà."
+            },
+            {
+              "en": "He was schooled in good manners.",
+              "vi": "Anh ấy được dạy dỗ phép lịch sự."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "schooling (n)",
+    "schoolchild (n)",
+    "scholar (n)"
+  ],
+  "syn": [
+    "academy",
+    "college",
+    "institute"
+  ],
+  "opp": [],
+  "note": "go to school / at school KHÔNG có “the” khi nói việc đi học. Có “the” khi nói toà nhà: Mum went to the school to meet my teacher. “Tan học” là after school, KHÔNG “after the school”."
+}

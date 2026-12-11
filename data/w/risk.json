@@ -1,0 +1,198 @@
+{
+  "w": "risk",
+  "uk": "/rɪsk/",
+  "us": "/rɪsk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: risks",
+      "senses": [
+        {
+          "gw": "DANGER",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the possibility that something bad will happen",
+          "vi": "rủi ro, nguy cơ",
+          "ex": [
+            {
+              "en": "Smoking increases the risk of heart disease.",
+              "vi": "Hút thuốc làm tăng nguy cơ mắc bệnh tim."
+            },
+            {
+              "en": "There's a risk that the flight will be cancelled.",
+              "vi": "Có nguy cơ chuyến bay bị hủy."
+            },
+            {
+              "en": "Is there any risk of infection?",
+              "vi": "Có nguy cơ nhiễm trùng không?"
+            }
+          ],
+          "pat": [
+            "risk of (doing) sth",
+            "risk that…",
+            "at risk (of sth)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + risk",
+              "w": [
+                "take",
+                "run",
+                "reduce",
+                "increase",
+                "pose"
+              ]
+            },
+            {
+              "t": "Tính từ + risk",
+              "w": [
+                "high",
+                "low",
+                "serious",
+                "health",
+                "real"
+              ]
+            },
+            {
+              "t": "risk + danh từ",
+              "w": [
+                "factor",
+                "assessment"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DANGEROUS ACTION",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "something that might have a bad result",
+          "vi": "việc mạo hiểm",
+          "ex": [
+            {
+              "en": "Starting a business is a big risk.",
+              "vi": "Khởi nghiệp là một việc mạo hiểm lớn."
+            },
+            {
+              "en": "I don't want to take any risks.",
+              "vi": "Tôi không muốn mạo hiểm gì cả."
+            }
+          ],
+          "pat": [
+            "take a risk"
+          ]
+        },
+        {
+          "gw": "PERSON/THING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "someone or something that may cause danger or harm",
+          "vi": "mối nguy",
+          "ex": [
+            {
+              "en": "Old wires are a fire risk.",
+              "vi": "Dây điện cũ là mối nguy cháy nổ."
+            },
+            {
+              "en": "Wet floors are a safety risk.",
+              "vi": "Sàn ướt là mối nguy về an toàn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + risk",
+              "w": [
+                "fire",
+                "health",
+                "security"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at your own risk",
+          "def": "you will be responsible if something bad happens",
+          "vi": "tự chịu rủi ro",
+          "ex": "Swimming here is at your own risk."
+        },
+        {
+          "p": "at risk",
+          "def": "in a dangerous situation",
+          "vi": "gặp nguy hiểm, có nguy cơ",
+          "ex": "These animals are at risk of dying out."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "risked, risked, risking",
+      "senses": [
+        {
+          "gw": "DO DANGEROUS THING",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to do something although something bad might happen",
+          "vi": "liều, mạo hiểm (làm gì)",
+          "ex": [
+            {
+              "en": "I'm not going to risk driving in this snow.",
+              "vi": "Tôi không dám liều lái xe trong trời tuyết thế này."
+            },
+            {
+              "en": "We left early so we didn't risk being late.",
+              "vi": "Chúng tôi đi sớm để không bị trễ."
+            }
+          ],
+          "pat": [
+            "risk doing sth",
+            "risk sth"
+          ]
+        },
+        {
+          "gw": "PUT IN DANGER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to put something important in a situation where it could be lost or damaged",
+          "vi": "đánh liều, đặt (cái gì) vào nguy hiểm",
+          "ex": [
+            {
+              "en": "He risked his life to save the child.",
+              "vi": "Anh ấy liều mạng cứu đứa trẻ."
+            },
+            {
+              "en": "Don't risk your job for this.",
+              "vi": "Đừng đánh cược công việc vì chuyện này."
+            }
+          ],
+          "col": [
+            {
+              "t": "risk + danh từ",
+              "w": [
+                "your life",
+                "your health",
+                "your job",
+                "everything"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "risky (adj)"
+  ],
+  "syn": [
+    "danger",
+    "chance",
+    "threat",
+    "gamble"
+  ],
+  "opp": [
+    "safety"
+  ],
+  "note": "Động từ risk đi với V-ing: \"risk losing\" (KHÔNG \"risk to lose\"). \"Chấp nhận rủi ro\" = take a risk (KHÔNG \"accept a risk\" trong văn nói)."
+}

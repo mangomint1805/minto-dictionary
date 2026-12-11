@@ -1,0 +1,89 @@
+{
+  "w": "district",
+  "uk": "/ˈdɪs.trɪkt/",
+  "us": "/ˈdɪs.trɪkt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: districts",
+      "senses": [
+        {
+          "gw": "AREA",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an area of a town or country, often with a special feature",
+          "vi": "khu, khu vực",
+          "ex": [
+            {
+              "en": "They live in a quiet district of the city.",
+              "vi": "Họ sống ở một khu yên tĩnh của thành phố."
+            },
+            {
+              "en": "This is the main shopping district.",
+              "vi": "Đây là khu mua sắm chính."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + district",
+              "w": [
+                "business",
+                "shopping",
+                "financial",
+                "residential",
+                "rural"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "OFFICIAL AREA",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an area of a country or city that has official borders and its own local government",
+          "vi": "quận, huyện",
+          "ex": [
+            {
+              "en": "I work in District 1, Ho Chi Minh City.",
+              "vi": "Tôi làm việc ở Quận 1, TP. Hồ Chí Minh."
+            },
+            {
+              "en": "Each district has its own hospital.",
+              "vi": "Mỗi huyện có bệnh viện riêng."
+            }
+          ],
+          "col": [
+            {
+              "t": "district + danh từ",
+              "w": [
+                "council",
+                "court",
+                "office",
+                "hospital"
+              ]
+            },
+            {
+              "t": "Tính từ + district",
+              "w": [
+                "local",
+                "urban",
+                "central",
+                "electoral"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "area",
+    "region",
+    "zone",
+    "neighbourhood"
+  ],
+  "opp": [],
+  "note": "Địa chỉ ở Việt Nam: quận/huyện dịch là district, phường/xã là ward/commune. Viết \"District 3\" (KHÔNG \"3 District\")."
+}

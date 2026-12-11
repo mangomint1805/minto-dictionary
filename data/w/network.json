@@ -1,0 +1,177 @@
+{
+  "w": "network",
+  "uk": "/ˈnet.wɜːk/",
+  "us": "/ˈnet.wɝːk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: networks",
+      "senses": [
+        {
+          "gw": "SYSTEM",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a large system of connected roads, lines, pipes, etc.",
+          "vi": "mạng lưới",
+          "ex": [
+            {
+              "en": "The city has a good bus network.",
+              "vi": "Thành phố có mạng lưới xe buýt tốt."
+            },
+            {
+              "en": "The country's road network needs improving.",
+              "vi": "Mạng lưới đường bộ của cả nước cần được cải thiện."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + network",
+              "w": [
+                "road",
+                "rail",
+                "transport",
+                "phone"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTERS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a set of computers or devices connected so that they can share information",
+          "vi": "mạng (máy tính)",
+          "ex": [
+            {
+              "en": "I can't connect to the network.",
+              "vi": "Tôi không kết nối được vào mạng."
+            },
+            {
+              "en": "Our office network is very slow today.",
+              "vi": "Hôm nay mạng ở văn phòng rất chậm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + network",
+              "w": [
+                "connect to",
+                "join",
+                "access"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + network",
+              "w": [
+                "wireless",
+                "computer",
+                "mobile",
+                "social"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PEOPLE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a group of people who know each other or work together",
+          "vi": "mạng lưới (quan hệ)",
+          "ex": [
+            {
+              "en": "She has a wide network of friends.",
+              "vi": "Cô ấy có mạng lưới bạn bè rộng."
+            },
+            {
+              "en": "Parents set up a support network for each other.",
+              "vi": "Các phụ huynh lập một mạng lưới hỗ trợ lẫn nhau."
+            }
+          ],
+          "pat": [
+            "a network of sb/sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + network",
+              "w": [
+                "wide",
+                "large",
+                "support",
+                "social",
+                "business"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TV/RADIO",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a group of television or radio stations in different places that broadcast the same programmes",
+          "vi": "mạng lưới truyền hình/phát thanh",
+          "ex": [
+            {
+              "en": "The show is on a major TV network.",
+              "vi": "Chương trình phát trên một kênh truyền hình lớn."
+            },
+            {
+              "en": "The interview will be shown on all networks.",
+              "vi": "Cuộc phỏng vấn sẽ được phát trên tất cả các kênh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "networked, networked, networking",
+      "senses": [
+        {
+          "gw": "MEET PEOPLE",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to meet and talk to people who may be useful for your work",
+          "vi": "giao lưu, mở rộng quan hệ",
+          "ex": [
+            {
+              "en": "Conferences are a good place to network.",
+              "vi": "Hội nghị là nơi tốt để mở rộng quan hệ."
+            },
+            {
+              "en": "He spent the evening networking with clients.",
+              "vi": "Anh ấy dành cả buổi tối giao lưu với khách hàng."
+            }
+          ]
+        },
+        {
+          "gw": "CONNECT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to connect computers so they can share information",
+          "vi": "nối mạng",
+          "ex": [
+            {
+              "en": "All the computers in the school are networked.",
+              "vi": "Tất cả máy tính trong trường đều được nối mạng."
+            },
+            {
+              "en": "The printers are networked to every office.",
+              "vi": "Máy in được nối mạng tới mọi văn phòng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "networking (n)"
+  ],
+  "syn": [
+    "system",
+    "web",
+    "grid"
+  ],
+  "opp": [],
+  "note": "\"Mạng xã hội\" = social network (trang web) hoặc social media (nói chung). \"Mất mạng/không có sóng\" thường nói \"I've got no signal\" hoặc \"no internet\", ít khi nói \"no network\"."
+}

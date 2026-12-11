@@ -1,0 +1,137 @@
+{
+  "w": "spend",
+  "uk": "/spend/",
+  "us": "/spend/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "spent, spent, spending",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to give money to pay for things",
+          "vi": "tiêu, chi (tiền)",
+          "ex": [
+            {
+              "en": "How much did you spend on your holiday?",
+              "vi": "Bạn tiêu bao nhiêu tiền cho kỳ nghỉ?"
+            },
+            {
+              "en": "She spends a lot of money on clothes.",
+              "vi": "Cô ấy tiêu nhiều tiền vào quần áo."
+            }
+          ],
+          "pat": [
+            "spend sth on sth",
+            "spend sth on doing sth"
+          ],
+          "col": [
+            {
+              "t": "spend + danh từ",
+              "w": [
+                "money",
+                "a fortune",
+                "a lot",
+                "millions"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TIME",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to use time doing something or being somewhere",
+          "vi": "dành, trải qua (thời gian)",
+          "ex": [
+            {
+              "en": "I spent the weekend at my grandparents' house.",
+              "vi": "Tôi đã ở nhà ông bà cả cuối tuần."
+            },
+            {
+              "en": "He spends hours playing video games.",
+              "vi": "Cậu ấy dành hàng giờ chơi điện tử."
+            },
+            {
+              "en": "We spent two weeks in Thailand.",
+              "vi": "Chúng tôi đã ở Thái Lan hai tuần."
+            }
+          ],
+          "pat": [
+            "spend time doing sth",
+            "spend time with sb",
+            "spend time on sth"
+          ],
+          "col": [
+            {
+              "t": "spend + danh từ",
+              "w": [
+                "time",
+                "the day",
+                "the night",
+                "the weekend",
+                "hours"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "USE ENERGY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to use energy or effort",
+          "vi": "tiêu hao (sức lực)",
+          "ex": [
+            {
+              "en": "Don't spend all your energy at the start of the race.",
+              "vi": "Đừng dồn hết sức ngay đầu cuộc đua."
+            },
+            {
+              "en": "He spent all his strength trying to open the door.",
+              "vi": "Anh ấy dùng hết sức để mở cánh cửa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "(UK, informal) the amount of money spent on something",
+          "vi": "khoản chi",
+          "ex": [
+            {
+              "en": "The government's annual spend on health is rising.",
+              "vi": "Khoản chi hằng năm của chính phủ cho y tế đang tăng."
+            },
+            {
+              "en": "The average spend per customer is £30.",
+              "vi": "Mỗi khách hàng chi trung bình 30 bảng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "spending (n)",
+    "spender (n)"
+  ],
+  "syn": [
+    "pay",
+    "use",
+    "pass"
+  ],
+  "opp": [
+    "save",
+    "earn"
+  ],
+  "note": "Spend time + V-ing: \"I spend two hours studying\" (KHÔNG \"spend two hours to study\"). Tiêu tiền VÀO cái gì: spend money ON sth (KHÔNG \"spend for\")."
+}

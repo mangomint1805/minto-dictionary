@@ -1,0 +1,192 @@
+{
+  "w": "feel",
+  "uk": "/fiːl/",
+  "us": "/fiːl/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "felt, felt, feeling",
+      "senses": [
+        {
+          "gw": "EXPERIENCE",
+          "lv": "A1",
+          "gram": "[L]",
+          "def": "to experience an emotion or a physical feeling",
+          "vi": "cảm thấy",
+          "ex": [
+            {
+              "en": "I feel tired today.",
+              "vi": "Hôm nay tôi thấy mệt."
+            },
+            {
+              "en": "She felt sad when her friend left.",
+              "vi": "Cô ấy thấy buồn khi bạn đi."
+            }
+          ],
+          "pat": [
+            "feel + adjective",
+            "feel like + noun/clause",
+            "feel as if/as though …"
+          ]
+        },
+        {
+          "gw": "OPINION",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to think or have an opinion about something",
+          "vi": "nghĩ, cho rằng",
+          "ex": [
+            {
+              "en": "I feel (that) we should wait.",
+              "vi": "Tôi nghĩ chúng ta nên đợi."
+            },
+            {
+              "en": "How do you feel about the new teacher?",
+              "vi": "Bạn thấy thầy giáo mới thế nào?"
+            }
+          ],
+          "pat": [
+            "feel (that) …",
+            "feel about sth",
+            "feel it is + adjective + to do sth"
+          ]
+        },
+        {
+          "gw": "TOUCH",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to touch something to find out what it is like",
+          "vi": "sờ, chạm",
+          "ex": [
+            {
+              "en": "Feel this fabric — it's so soft.",
+              "vi": "Sờ thử vải này xem — mềm lắm."
+            },
+            {
+              "en": "The doctor felt my forehead.",
+              "vi": "Bác sĩ sờ trán tôi."
+            }
+          ]
+        },
+        {
+          "gw": "SEEM",
+          "lv": "A2",
+          "gram": "[L]",
+          "def": "to seem or give a particular feeling when touched or experienced",
+          "vi": "có cảm giác (khi sờ, khi trải qua)",
+          "ex": [
+            {
+              "en": "The water feels cold.",
+              "vi": "Nước có cảm giác lạnh."
+            },
+            {
+              "en": "It feels strange to be back home.",
+              "vi": "Về nhà thấy lạ lạ."
+            }
+          ]
+        },
+        {
+          "gw": "NOTICE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to notice something touching you or happening to your body",
+          "vi": "cảm nhận thấy",
+          "ex": [
+            {
+              "en": "I felt something on my leg.",
+              "vi": "Tôi thấy có gì đó trên chân."
+            },
+            {
+              "en": "Did you feel the earthquake?",
+              "vi": "Bạn có cảm nhận được trận động đất không?"
+            }
+          ],
+          "pat": [
+            "feel sb/sth do/doing sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "feel like sth/doing sth",
+          "def": "to want to have or do something",
+          "vi": "muốn, thèm (làm gì)",
+          "ex": "I feel like going for a swim."
+        },
+        {
+          "p": "feel free (to do sth)",
+          "def": "used to tell someone they can do something",
+          "vi": "cứ tự nhiên",
+          "ex": "Feel free to ask questions."
+        },
+        {
+          "p": "feel at home",
+          "def": "to feel relaxed and comfortable",
+          "vi": "thấy thoải mái như ở nhà",
+          "ex": "They made me feel at home."
+        },
+        {
+          "p": "feel sorry for sb",
+          "def": "to feel sad for someone who has a problem",
+          "vi": "thấy thương, tội nghiệp ai",
+          "ex": "I feel sorry for him."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "TOUCH",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "the way something feels when you touch it",
+          "vi": "cảm giác (khi sờ)",
+          "ex": [
+            {
+              "en": "I love the feel of silk.",
+              "vi": "Tôi thích cảm giác khi chạm vào lụa."
+            },
+            {
+              "en": "The phone has a nice feel to it.",
+              "vi": "Điện thoại cầm rất đầm tay."
+            }
+          ]
+        },
+        {
+          "gw": "ATMOSPHERE",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "the general character or atmosphere of a place or situation",
+          "vi": "không khí, cảm giác chung",
+          "ex": [
+            {
+              "en": "The café has a really relaxed feel.",
+              "vi": "Quán cà phê có không khí rất thư giãn."
+            },
+            {
+              "en": "It takes time to get a feel for a new job.",
+              "vi": "Cần thời gian để quen với công việc mới."
+            }
+          ],
+          "pat": [
+            "get a feel for sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "feeling (n)",
+    "feelings (n)"
+  ],
+  "syn": [
+    "sense",
+    "experience",
+    "touch",
+    "think"
+  ],
+  "opp": [],
+  "note": "feel + tính từ: I feel happy (KHÔNG “I feel happily”, KHÔNG “I am feeling myself happy”). feel like + V-ing/danh từ = muốn: I feel like a coffee. Đừng nhầm felt (quá khứ của feel) với fell (quá khứ của fall)."
+}
