@@ -1,0 +1,76 @@
+{
+  "w": "antiviral",
+  "uk": "/ˌæn.tiˈvaɪə.rəl/",
+  "us": "/ˌæn.t̬iˈvaɪ.rəl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MEDICINE",
+          "lv": "C2",
+          "def": "used to treat illnesses caused by a virus, or able to stop a virus from spreading",
+          "vi": "kháng virus, chống virus",
+          "ex": [
+            {
+              "en": "Doctors gave her antiviral drugs for the flu.",
+              "vi": "Bác sĩ cho cô ấy dùng thuốc kháng virus để trị cúm."
+            },
+            {
+              "en": "Scientists are testing a new antiviral treatment.",
+              "vi": "Các nhà khoa học đang thử nghiệm một phương pháp điều trị kháng virus mới."
+            },
+            {
+              "en": "Some plants have natural antiviral properties.",
+              "vi": "Một số loài cây có đặc tính kháng virus tự nhiên."
+            }
+          ],
+          "col": [
+            {
+              "t": "antiviral + danh từ",
+              "w": [
+                "drug",
+                "medicine",
+                "treatment",
+                "properties"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: antivirals",
+      "senses": [
+        {
+          "gw": "MEDICINE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a drug that is used to treat an illness caused by a virus",
+          "vi": "thuốc kháng virus",
+          "ex": [
+            {
+              "en": "Antivirals work best if you take them early.",
+              "vi": "Thuốc kháng virus hiệu quả nhất nếu uống sớm."
+            },
+            {
+              "en": "Antibiotics don't work on viruses, so you may need an antiviral.",
+              "vi": "Kháng sinh không có tác dụng với virus nên có thể bạn cần thuốc kháng virus."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "virus (n)",
+    "viral (adj)",
+    "antibiotic (n)",
+    "antivirus (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Đừng nhầm antiviral (thuốc kháng virus) với antibiotic (kháng sinh, trị vi khuẩn). Phần mềm diệt virus máy tính thường gọi là antivirus software."
+}

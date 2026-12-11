@@ -1,0 +1,97 @@
+{
+  "w": "validation",
+  "uk": "/ˌvæl.ɪˈdeɪ.ʃən/",
+  "us": "/ˌvæl.əˈdeɪ.ʃən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "PROOF",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the act of checking or proving that something is correct, true or acceptable",
+          "vi": "sự xác nhận, sự kiểm chứng, sự xác thực",
+          "ex": [
+            {
+              "en": "The new test still needs validation before it can be used in hospitals.",
+              "vi": "Phương pháp xét nghiệm mới vẫn cần được kiểm chứng trước khi dùng ở bệnh viện."
+            },
+            {
+              "en": "The form checks your email address as part of data validation.",
+              "vi": "Biểu mẫu kiểm tra địa chỉ email của bạn trong bước xác thực dữ liệu."
+            },
+            {
+              "en": "Please keep your ticket for validation at the exit.",
+              "vi": "Vui lòng giữ vé để xác nhận ở lối ra."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + validation",
+              "w": [
+                "data",
+                "data input",
+                "ticket"
+              ]
+            },
+            {
+              "t": "validation + of",
+              "w": [
+                "results",
+                "a method",
+                "a model"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FEELING ACCEPTED",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the feeling that other people accept and value you or your ideas",
+          "vi": "sự công nhận, sự thừa nhận (từ người khác)",
+          "ex": [
+            {
+              "en": "Many teenagers look for validation on social media.",
+              "vi": "Nhiều thanh thiếu niên tìm kiếm sự công nhận trên mạng xã hội."
+            },
+            {
+              "en": "She didn't need anyone's validation to feel proud of her work.",
+              "vi": "Cô ấy không cần ai công nhận mới thấy tự hào về công việc của mình."
+            }
+          ],
+          "pat": [
+            "validation from sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + validation",
+              "w": [
+                "seek",
+                "look for",
+                "need",
+                "get"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "validate (v)",
+    "valid (adj)",
+    "validity (n)",
+    "invalid (adj)"
+  ],
+  "syn": [
+    "confirmation",
+    "verification",
+    "approval",
+    "recognition"
+  ],
+  "opp": []
+}
