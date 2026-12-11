@@ -1,0 +1,84 @@
+{
+  "w": "synchronize",
+  "uk": "/ˈsɪŋ.krə.naɪz/",
+  "us": "/ˈsɪŋ.krə.naɪz/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "synchronized, synchronized, synchronizing",
+      "senses": [
+        {
+          "gw": "SAME TIME",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to make things happen at exactly the same time or speed, or to happen in this way",
+          "vi": "đồng bộ, làm cho khớp thời gian / diễn ra cùng lúc",
+          "ex": [
+            {
+              "en": "The dancers synchronized their movements perfectly.",
+              "vi": "Các vũ công thực hiện động tác đồng đều một cách hoàn hảo."
+            },
+            {
+              "en": "Let's synchronize our watches before the meeting starts.",
+              "vi": "Chúng ta hãy chỉnh đồng hồ cho khớp nhau trước khi cuộc họp bắt đầu."
+            },
+            {
+              "en": "The sound doesn't synchronize with the picture in this video.",
+              "vi": "Âm thanh trong video này không khớp với hình."
+            }
+          ],
+          "pat": [
+            "synchronize sth with sth",
+            "synchronize with sth"
+          ]
+        },
+        {
+          "gw": "DEVICES",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to make the information on two or more computers, phones, etc. the same",
+          "vi": "đồng bộ hóa (dữ liệu giữa các thiết bị)",
+          "ex": [
+            {
+              "en": "My phone synchronizes my contacts with my laptop automatically.",
+              "vi": "Điện thoại tự động đồng bộ danh bạ với máy tính xách tay của tôi."
+            },
+            {
+              "en": "You need to synchronize the app before you can see the new files.",
+              "vi": "Bạn cần đồng bộ ứng dụng trước khi xem được các tệp mới."
+            }
+          ],
+          "pat": [
+            "synchronize sth with sth",
+            "synchronize sth across devices"
+          ],
+          "col": [
+            {
+              "t": "synchronize + danh từ",
+              "w": [
+                "data",
+                "files",
+                "contacts",
+                "calendars",
+                "devices"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "synchronization (n)",
+    "synchronized (adj)",
+    "sync (v, n)"
+  ],
+  "syn": [
+    "coordinate",
+    "sync",
+    "match"
+  ],
+  "opp": [],
+  "note": "Anh-Anh viết synchronise. Trong công nghệ người ta hay nói gọn là sync (/sɪŋk/): sync your phone with your laptop."
+}

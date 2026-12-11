@@ -1,0 +1,97 @@
+{
+  "w": "elective",
+  "uk": "/ɪˈlek.tɪv/",
+  "us": "/ɪˈlek.tɪv/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: electives",
+      "senses": [
+        {
+          "gw": "OPTIONAL SUBJECT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a subject that a student chooses to study, not one that everyone must take",
+          "vi": "môn tự chọn",
+          "ex": [
+            {
+              "en": "I took photography as an elective in my final year.",
+              "vi": "Năm cuối tôi chọn môn nhiếp ảnh làm môn tự chọn."
+            },
+            {
+              "en": "The school offers electives such as music, drama and coding.",
+              "vi": "Trường có các môn tự chọn như âm nhạc, kịch và lập trình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + elective",
+              "w": [
+                "take",
+                "choose",
+                "offer"
+              ]
+            },
+            {
+              "t": "Tính từ + elective",
+              "w": [
+                "popular",
+                "optional",
+                "free"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MEDICAL",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "an elective operation is one that a patient chooses to have, because it is not urgent",
+          "vi": "(phẫu thuật) không khẩn cấp, theo lựa chọn của bệnh nhân",
+          "ex": [
+            {
+              "en": "Some elective surgery was delayed because the hospital was full.",
+              "vi": "Một số ca phẫu thuật không khẩn cấp bị hoãn vì bệnh viện đã kín chỗ."
+            },
+            {
+              "en": "Cosmetic surgery is usually elective.",
+              "vi": "Phẫu thuật thẩm mỹ thường là do người bệnh tự chọn."
+            }
+          ]
+        },
+        {
+          "gw": "CHOSEN",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "chosen by a person, not required",
+          "vi": "tự chọn, không bắt buộc",
+          "ex": [
+            {
+              "en": "She signed up for an elective course in economics.",
+              "vi": "Cô ấy đăng ký một khóa tự chọn về kinh tế học."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "elect (v)",
+    "election (n)"
+  ],
+  "syn": [
+    "optional subject",
+    "option"
+  ],
+  "opp": [
+    "compulsory subject",
+    "required course"
+  ],
+  "note": "Anh-Mỹ hay nói \"an elective\" (môn tự chọn); Anh-Anh hay nói \"an optional subject\" hoặc \"an option\". \"Elective surgery\" KHÔNG có nghĩa là phẫu thuật bầu cử, mà là ca mổ không gấp."
+}

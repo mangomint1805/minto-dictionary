@@ -1,0 +1,60 @@
+{
+  "w": "decrypt",
+  "uk": "/diːˈkrɪpt/",
+  "us": "/diːˈkrɪpt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "decrypted, decrypted, decrypting",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to change information that has been put into a secret code back into a form that can be read",
+          "vi": "giải mã (dữ liệu được mã hóa)",
+          "ex": [
+            {
+              "en": "You need a password to decrypt the file.",
+              "vi": "Bạn cần mật khẩu để giải mã tệp."
+            },
+            {
+              "en": "The hackers could not decrypt the customer data.",
+              "vi": "Tin tặc không thể giải mã dữ liệu khách hàng."
+            },
+            {
+              "en": "Messages are decrypted only on the receiver's phone.",
+              "vi": "Tin nhắn chỉ được giải mã trên điện thoại của người nhận."
+            }
+          ],
+          "col": [
+            {
+              "t": "decrypt + danh từ",
+              "w": [
+                "data",
+                "file",
+                "message",
+                "password"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decryption (n)",
+    "encrypt (v)",
+    "encryption (n)"
+  ],
+  "syn": [
+    "decode",
+    "decipher"
+  ],
+  "opp": [
+    "encrypt",
+    "encode"
+  ],
+  "note": "decrypt thường dùng cho dữ liệu máy tính được mã hóa (encrypted); decode rộng hơn, dùng cho cả mật mã, tín hiệu và điều khó hiểu."
+}

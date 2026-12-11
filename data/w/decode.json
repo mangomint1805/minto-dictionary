@@ -1,0 +1,90 @@
+{
+  "w": "decode",
+  "uk": "/diːˈkəʊd/",
+  "us": "/diːˈkoʊd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "decoded, decoded, decoding",
+      "senses": [
+        {
+          "gw": "SECRET MESSAGE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to change a message written in a secret code into ordinary language so that it can be read",
+          "vi": "giải mã",
+          "ex": [
+            {
+              "en": "The soldiers worked for weeks to decode the enemy's messages.",
+              "vi": "Những người lính làm việc nhiều tuần để giải mã tin nhắn của địch."
+            },
+            {
+              "en": "Only the receiver has the key to decode the message.",
+              "vi": "Chỉ người nhận mới có chìa khóa để giải mã tin nhắn."
+            }
+          ],
+          "col": [
+            {
+              "t": "decode + danh từ",
+              "w": [
+                "message",
+                "signal",
+                "data",
+                "code"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UNDERSTAND",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to understand the meaning of something that is not clear or easy to understand",
+          "vi": "hiểu ra, giải nghĩa (điều khó hiểu)",
+          "ex": [
+            {
+              "en": "It took me a while to decode my doctor's handwriting.",
+              "vi": "Tôi mất một lúc mới đọc ra được chữ viết của bác sĩ."
+            },
+            {
+              "en": "Teachers help children decode new words by sounding them out.",
+              "vi": "Giáo viên giúp trẻ đọc ra từ mới bằng cách đánh vần từng âm."
+            },
+            {
+              "en": "Can you decode what the boss meant in that email?",
+              "vi": "Bạn hiểu được ý sếp trong email đó không?"
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to change electronic signals or data into a form that can be seen, heard or used",
+          "vi": "giải mã (tín hiệu, dữ liệu)",
+          "ex": [
+            {
+              "en": "The TV box decodes the satellite signal.",
+              "vi": "Đầu thu giải mã tín hiệu vệ tinh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "code (n)",
+    "decoder (n)",
+    "encode (v)"
+  ],
+  "syn": [
+    "decipher",
+    "decrypt",
+    "interpret"
+  ],
+  "opp": [
+    "encode",
+    "encrypt"
+  ]
+}

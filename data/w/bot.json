@@ -1,0 +1,90 @@
+{
+  "w": "bot",
+  "uk": "/bɒt/",
+  "us": "/bɑːt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bots",
+      "senses": [
+        {
+          "gw": "COMPUTER PROGRAM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a computer program that does a job automatically, for example answering questions or searching the internet",
+          "vi": "chương trình tự động, bot",
+          "ex": [
+            {
+              "en": "I asked the customer service bot about my order.",
+              "vi": "Tôi đã hỏi bot chăm sóc khách hàng về đơn hàng của mình."
+            },
+            {
+              "en": "Many of those social media accounts are bots, not real people.",
+              "vi": "Nhiều tài khoản mạng xã hội đó là bot, không phải người thật."
+            },
+            {
+              "en": "The website uses a test to stop bots from creating accounts.",
+              "vi": "Trang web dùng một bài kiểm tra để chặn bot tạo tài khoản."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + bot",
+              "w": [
+                "chat",
+                "spam",
+                "fake",
+                "automated",
+                "AI"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ROBOT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an informal short form of robot",
+          "vi": "người máy, robot (cách nói thân mật)",
+          "ex": [
+            {
+              "en": "The factory now uses bots to pack the boxes.",
+              "vi": "Nhà máy giờ dùng robot để đóng thùng."
+            },
+            {
+              "en": "My little brother built a small bot for the science fair.",
+              "vi": "Em trai tôi chế một con robot nhỏ cho hội chợ khoa học."
+            }
+          ]
+        },
+        {
+          "gw": "IN A GAME",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a player in a computer game that is controlled by the computer, not by a person",
+          "vi": "người chơi máy, bot (trong game)",
+          "ex": [
+            {
+              "en": "We didn't have enough players, so we added two bots.",
+              "vi": "Chúng tôi không đủ người chơi nên thêm hai bot."
+            },
+            {
+              "en": "Practise against bots before you play online.",
+              "vi": "Hãy luyện tập với máy trước khi chơi trực tuyến."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "robot (n)",
+    "chatbot (n)"
+  ],
+  "syn": [
+    "robot",
+    "program"
+  ],
+  "opp": []
+}

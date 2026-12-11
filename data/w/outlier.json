@@ -1,0 +1,56 @@
+{
+  "w": "outlier",
+  "uk": "/ˈaʊtˌlaɪ.ər/",
+  "us": "/ˈaʊtˌlaɪ.ɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: outliers",
+      "senses": [
+        {
+          "gw": "DIFFERENT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person, thing or result that is very different from the others in the same group",
+          "vi": "trường hợp ngoại lệ, cá biệt",
+          "ex": [
+            {
+              "en": "Most stores lost money; this one was an outlier.",
+              "vi": "Hầu hết cửa hàng bị lỗ; cửa hàng này là trường hợp cá biệt."
+            },
+            {
+              "en": "She has always been an outlier in her very traditional family.",
+              "vi": "Cô ấy luôn khác biệt trong gia đình rất truyền thống của mình."
+            }
+          ]
+        },
+        {
+          "gw": "IN NUMBERS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a number or result in a set of data that is much higher or lower than the rest",
+          "vi": "giá trị ngoại lai (trong thống kê)",
+          "ex": [
+            {
+              "en": "We removed two outliers before analysing the data.",
+              "vi": "Chúng tôi loại hai giá trị ngoại lai trước khi phân tích dữ liệu."
+            },
+            {
+              "en": "One very high score was an outlier and affected the average.",
+              "vi": "Một điểm số rất cao là giá trị ngoại lai và làm lệch điểm trung bình."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "exception",
+    "anomaly"
+  ],
+  "opp": [
+    "norm"
+  ]
+}

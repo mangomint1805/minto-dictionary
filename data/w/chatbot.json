@@ -1,0 +1,65 @@
+{
+  "w": "chatbot",
+  "uk": "/ˈtʃæt.bɒt/",
+  "us": "/ˈtʃæt.bɑːt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: chatbots",
+      "senses": [
+        {
+          "gw": "COMPUTER PROGRAM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a computer program that can have a conversation with people by answering their written or spoken questions",
+          "vi": "chatbot, phần mềm trò chuyện tự động",
+          "ex": [
+            {
+              "en": "The bank's website uses a chatbot to answer simple questions.",
+              "vi": "Trang web của ngân hàng dùng chatbot để trả lời các câu hỏi đơn giản."
+            },
+            {
+              "en": "Many students now ask an AI chatbot to explain grammar.",
+              "vi": "Nhiều học sinh bây giờ nhờ chatbot AI giải thích ngữ pháp."
+            },
+            {
+              "en": "If the chatbot can't help, you can talk to a real person.",
+              "vi": "Nếu chatbot không giúp được, bạn có thể nói chuyện với nhân viên thật."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + chatbot",
+              "w": [
+                "use",
+                "ask",
+                "build",
+                "train",
+                "talk to"
+              ]
+            },
+            {
+              "t": "Tính từ + chatbot",
+              "w": [
+                "AI",
+                "online",
+                "customer service"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "chat (v)",
+    "chat (n)",
+    "bot (n)"
+  ],
+  "syn": [
+    "bot",
+    "virtual assistant"
+  ],
+  "opp": []
+}

@@ -1,0 +1,78 @@
+{
+  "w": "synthesize",
+  "uk": "/ˈsɪn.θə.saɪz/",
+  "us": "/ˈsɪn.θə.saɪz/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "synthesized, synthesized, synthesizing",
+      "senses": [
+        {
+          "gw": "COMBINE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put different ideas or pieces of information together to make something new or complete",
+          "vi": "tổng hợp (ý tưởng, thông tin)",
+          "ex": [
+            {
+              "en": "Good students can synthesize information from several sources.",
+              "vi": "Học sinh giỏi biết tổng hợp thông tin từ nhiều nguồn."
+            },
+            {
+              "en": "The report synthesizes the results of twenty studies.",
+              "vi": "Bản báo cáo tổng hợp kết quả của hai mươi nghiên cứu."
+            },
+            {
+              "en": "In this task, you need to synthesize the two passages.",
+              "vi": "Ở bài này, bạn cần tổng hợp hai đoạn văn."
+            }
+          ],
+          "col": [
+            {
+              "t": "synthesize + danh từ",
+              "w": [
+                "information",
+                "ideas",
+                "data",
+                "findings",
+                "research"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHEMISTRY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make a substance by combining simpler chemicals, often to copy a natural one",
+          "vi": "tổng hợp (hoá học)",
+          "ex": [
+            {
+              "en": "Scientists have synthesized a new drug in the lab.",
+              "vi": "Các nhà khoa học đã tổng hợp được một loại thuốc mới trong phòng thí nghiệm."
+            },
+            {
+              "en": "Plants synthesize sugar using sunlight.",
+              "vi": "Thực vật tổng hợp đường nhờ ánh sáng mặt trời."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "synthesis (n)",
+    "synthetic (adj)",
+    "synthesizer (n)"
+  ],
+  "syn": [
+    "combine",
+    "integrate",
+    "produce"
+  ],
+  "opp": [
+    "analyse"
+  ],
+  "note": "Anh-Anh hay viết synthesise, Anh-Mỹ viết synthesize. Trong IELTS/TOEIC, \"synthesize information\" = gom nhiều nguồn lại thành một ý chung, khác với \"summarize\" (tóm tắt một nguồn)."
+}

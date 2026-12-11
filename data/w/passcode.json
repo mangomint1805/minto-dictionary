@@ -1,0 +1,58 @@
+{
+  "w": "passcode",
+  "uk": "/ˈpɑːs.kəʊd/",
+  "us": "/ˈpæs.koʊd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: passcodes",
+      "senses": [
+        {
+          "gw": "NUMBERS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a secret number or set of characters that you must enter to use a phone, computer, account, etc.",
+          "vi": "mã khóa, mã bảo mật (thường là dãy số)",
+          "ex": [
+            {
+              "en": "Enter your six-digit passcode to unlock the phone.",
+              "vi": "Nhập mã khóa sáu chữ số để mở khóa điện thoại."
+            },
+            {
+              "en": "Never share your bank passcode with anyone.",
+              "vi": "Đừng bao giờ chia sẻ mã bảo mật ngân hàng với bất kỳ ai."
+            },
+            {
+              "en": "I forgot my passcode and had to reset it.",
+              "vi": "Tôi quên mã khóa nên phải cài lại."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + passcode",
+              "w": [
+                "enter",
+                "set",
+                "change",
+                "forget",
+                "reset"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "password (n)",
+    "code (n)"
+  ],
+  "syn": [
+    "password",
+    "PIN",
+    "code"
+  ],
+  "opp": [],
+  "note": "passcode thường là dãy số (mở điện thoại); password là mật khẩu có thể gồm chữ và số; PIN là mã số thẻ ngân hàng."
+}

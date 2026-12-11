@@ -1,0 +1,60 @@
+{
+  "w": "disinfect",
+  "uk": "/ˌdɪs.ɪnˈfekt/",
+  "us": "/ˌdɪs.ɪnˈfekt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "disinfected, disinfected, disinfecting",
+      "senses": [
+        {
+          "gw": "KILL BACTERIA",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to clean something with a chemical that kills bacteria and viruses",
+          "vi": "khử trùng, sát trùng",
+          "ex": [
+            {
+              "en": "The nurse disinfected the cut before putting on a plaster.",
+              "vi": "Y tá sát trùng vết cắt trước khi dán băng."
+            },
+            {
+              "en": "All tables are disinfected after each customer leaves.",
+              "vi": "Tất cả các bàn đều được khử trùng sau khi mỗi khách rời đi."
+            },
+            {
+              "en": "Use hot water to disinfect the baby's bottles.",
+              "vi": "Dùng nước nóng để khử trùng bình sữa của em bé."
+            }
+          ],
+          "col": [
+            {
+              "t": "disinfect + danh từ",
+              "w": [
+                "surfaces",
+                "a wound",
+                "equipment",
+                "hands"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "disinfectant (n)",
+    "disinfection (n)",
+    "infect (v)"
+  ],
+  "syn": [
+    "sterilize",
+    "sanitize",
+    "clean"
+  ],
+  "opp": [
+    "infect",
+    "contaminate"
+  ]
+}

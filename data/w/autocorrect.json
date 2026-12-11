@@ -1,0 +1,80 @@
+{
+  "w": "autocorrect",
+  "uk": "/ˈɔː.təʊ.kə.rekt/",
+  "us": "/ˈɑː.t̬oʊ.kə.rekt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a feature on a phone or computer that automatically changes words that it thinks you have spelled wrongly",
+          "vi": "chức năng tự sửa lỗi chính tả",
+          "ex": [
+            {
+              "en": "Autocorrect changed my message into something strange.",
+              "vi": "Chức năng tự sửa lỗi đã biến tin nhắn của tôi thành một câu kỳ lạ."
+            },
+            {
+              "en": "I turned off autocorrect because it kept changing Vietnamese names.",
+              "vi": "Tôi đã tắt chức năng tự sửa vì nó cứ đổi tên tiếng Việt."
+            },
+            {
+              "en": "Sorry, that was autocorrect, not me!",
+              "vi": "Xin lỗi, đó là do máy tự sửa chứ không phải tôi!"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + autocorrect",
+              "w": [
+                "turn off",
+                "turn on",
+                "disable",
+                "blame"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "autocorrected, autocorrected, autocorrecting",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "if a phone or computer autocorrects a word, it changes it automatically because it thinks it is spelled wrongly",
+          "vi": "tự động sửa (chữ)",
+          "ex": [
+            {
+              "en": "My phone autocorrected \"meeting\" to \"meting\".",
+              "vi": "Điện thoại tự sửa chữ \"meeting\" thành \"meting\"."
+            },
+            {
+              "en": "The word was autocorrected before I could stop it.",
+              "vi": "Chữ đó bị tự sửa trước khi tôi kịp ngăn."
+            }
+          ],
+          "pat": [
+            "autocorrect sth to/into sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "correct (v)",
+    "correct (adj)",
+    "correction (n)"
+  ],
+  "syn": [
+    "autocorrection"
+  ],
+  "opp": []
+}

@@ -1,0 +1,83 @@
+{
+  "w": "simulation",
+  "uk": "/ˌsɪm.jəˈleɪ.ʃən/",
+  "us": "/ˌsɪm.jəˈleɪ.ʃən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: simulations",
+      "senses": [
+        {
+          "gw": "MODEL",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a model of a real situation or process, often made on a computer, used to study it or to train people",
+          "vi": "sự mô phỏng, bài mô phỏng",
+          "ex": [
+            {
+              "en": "Pilots practise emergency landings in a flight simulation.",
+              "vi": "Phi công tập hạ cánh khẩn cấp trong một bài mô phỏng bay."
+            },
+            {
+              "en": "The engineers ran a computer simulation of the earthquake.",
+              "vi": "Các kỹ sư chạy mô phỏng trận động đất bằng máy tính."
+            },
+            {
+              "en": "The course uses business simulations to teach management skills.",
+              "vi": "Khóa học dùng các bài mô phỏng kinh doanh để dạy kỹ năng quản lý."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + simulation",
+              "w": [
+                "computer",
+                "flight",
+                "realistic",
+                "business"
+              ]
+            },
+            {
+              "t": "Động từ + simulation",
+              "w": [
+                "run",
+                "carry out",
+                "create",
+                "use"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COPYING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the act of pretending or copying the appearance of something",
+          "vi": "sự giả vờ, sự giả lập",
+          "ex": [
+            {
+              "en": "The game is a simulation of city life.",
+              "vi": "Trò chơi giả lập cuộc sống thành phố."
+            },
+            {
+              "en": "Their sadness looked real, not a simulation.",
+              "vi": "Nỗi buồn của họ trông thật, không phải giả vờ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "simulate (v)",
+    "simulator (n)",
+    "simulated (adj)"
+  ],
+  "syn": [
+    "model",
+    "imitation",
+    "reproduction"
+  ],
+  "opp": []
+}

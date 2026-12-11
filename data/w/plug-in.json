@@ -1,0 +1,75 @@
+{
+  "w": "plug-in",
+  "uk": "/ˈplʌɡ.ɪn/",
+  "us": "/ˈplʌɡ.ɪn/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: plug-ins",
+      "senses": [
+        {
+          "gw": "SOFTWARE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small computer program that you add to a larger program to give it extra features",
+          "vi": "phần mềm bổ trợ, tiện ích mở rộng (plug-in)",
+          "ex": [
+            {
+              "en": "You need to install a plug-in to watch this video.",
+              "vi": "Bạn cần cài một plug-in để xem video này."
+            },
+            {
+              "en": "This browser plug-in blocks pop-up ads.",
+              "vi": "Plug-in trình duyệt này chặn quảng cáo bật lên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + plug-in",
+              "w": [
+                "install",
+                "download",
+                "update",
+                "disable"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ELECTRIC",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "able to be connected to the electricity supply with a plug",
+          "vi": "cắm điện được, loại cắm điện",
+          "ex": [
+            {
+              "en": "We bought a plug-in heater for the bedroom.",
+              "vi": "Chúng tôi mua một máy sưởi cắm điện cho phòng ngủ."
+            },
+            {
+              "en": "Plug-in hybrid cars can run on electricity or petrol.",
+              "vi": "Xe hybrid cắm điện có thể chạy bằng điện hoặc xăng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "plug (n)",
+    "plug (v)",
+    "plug in (phrasal verb)"
+  ],
+  "syn": [
+    "add-on",
+    "extension"
+  ],
+  "opp": [],
+  "note": "Danh từ viết plug-in hoặc plugin; còn cụm động từ \"cắm điện\" viết rời: plug in (Plug in the charger.)."
+}

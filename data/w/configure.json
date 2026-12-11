@@ -1,0 +1,86 @@
+{
+  "w": "configure",
+  "uk": "/kənˈfɪɡ.ər/",
+  "us": "/kənˈfɪɡ.jɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "configured, configured, configuring",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to set up a computer, program or device so that it works in the way you need",
+          "vi": "cấu hình, thiết lập (máy tính, phần mềm)",
+          "ex": [
+            {
+              "en": "The IT team will configure your laptop before your first day.",
+              "vi": "Bộ phận IT sẽ cài đặt cấu hình máy tính xách tay cho bạn trước ngày đầu đi làm."
+            },
+            {
+              "en": "You need to configure the printer to work with the new network.",
+              "vi": "Bạn cần thiết lập máy in để hoạt động với mạng mới."
+            },
+            {
+              "en": "The software can be configured to send daily reports.",
+              "vi": "Phần mềm có thể được cấu hình để gửi báo cáo hằng ngày."
+            }
+          ],
+          "pat": [
+            "configure sth to do sth",
+            "configure sth for sth"
+          ],
+          "col": [
+            {
+              "t": "configure + danh từ",
+              "w": [
+                "settings",
+                "software",
+                "network",
+                "server",
+                "device"
+              ]
+            },
+            {
+              "t": "Trạng từ + configure",
+              "w": [
+                "correctly",
+                "properly",
+                "automatically"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ARRANGE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to arrange the parts of something in a particular way",
+          "vi": "sắp xếp, bố trí",
+          "ex": [
+            {
+              "en": "The seats can be configured for meetings or for training sessions.",
+              "vi": "Ghế có thể được bố trí cho cuộc họp hoặc buổi đào tạo."
+            },
+            {
+              "en": "The room was configured to hold 200 people.",
+              "vi": "Căn phòng được bố trí để chứa 200 người."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "configuration (n)"
+  ],
+  "syn": [
+    "set up",
+    "arrange",
+    "customize"
+  ],
+  "opp": [],
+  "note": "Phát âm Anh-Mỹ có âm /j/: /kənˈfɪɡ.jɚ/. Trong giao tiếp văn phòng, set up phổ biến hơn configure."
+}

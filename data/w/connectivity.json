@@ -1,0 +1,83 @@
+{
+  "w": "connectivity",
+  "uk": "/ˌkɒn.ekˈtɪv.ə.ti/",
+  "us": "/ˌkɑː.nekˈtɪv.ə.t̬i/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the ability of a computer, phone or other device to connect to the internet or to other devices",
+          "vi": "khả năng kết nối",
+          "ex": [
+            {
+              "en": "The hotel offers free Wi-Fi, but connectivity is poor in some rooms.",
+              "vi": "Khách sạn có Wi-Fi miễn phí nhưng kết nối ở một số phòng rất yếu."
+            },
+            {
+              "en": "The new laptop has Bluetooth and 5G connectivity.",
+              "vi": "Máy tính xách tay mới có khả năng kết nối Bluetooth và 5G."
+            },
+            {
+              "en": "Internet connectivity in rural areas is still a problem.",
+              "vi": "Kết nối internet ở vùng nông thôn vẫn còn là một vấn đề."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + connectivity",
+              "w": [
+                "internet",
+                "wireless",
+                "mobile",
+                "network",
+                "poor",
+                "fast"
+              ]
+            },
+            {
+              "t": "Động từ + connectivity",
+              "w": [
+                "improve",
+                "provide",
+                "lose"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LINKS",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the state of being connected or linked to other places or people",
+          "vi": "sự kết nối, sự liên kết",
+          "ex": [
+            {
+              "en": "The new bridge will improve connectivity between the two districts.",
+              "vi": "Cây cầu mới sẽ cải thiện sự kết nối giữa hai quận."
+            },
+            {
+              "en": "Good transport connectivity attracts investors to the area.",
+              "vi": "Giao thông kết nối tốt thu hút nhà đầu tư đến khu vực này."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "connect (v)",
+    "connection (n)",
+    "connected (adj)"
+  ],
+  "syn": [
+    "connection",
+    "access"
+  ],
+  "opp": []
+}

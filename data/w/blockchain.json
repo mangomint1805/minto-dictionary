@@ -1,0 +1,53 @@
+{
+  "w": "blockchain",
+  "uk": "/ˈblɒk.tʃeɪn/",
+  "us": "/ˈblɑːk.tʃeɪn/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: blockchains",
+      "senses": [
+        {
+          "gw": "TECHNOLOGY",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a system for recording information, especially about cryptocurrency payments, in which copies of the same record are kept on many computers so that it is very hard to change",
+          "vi": "chuỗi khối, công nghệ blockchain",
+          "ex": [
+            {
+              "en": "Bitcoin uses blockchain technology to record every payment.",
+              "vi": "Bitcoin dùng công nghệ chuỗi khối để ghi lại mọi giao dịch."
+            },
+            {
+              "en": "Some banks are testing blockchain to make transfers faster.",
+              "vi": "Một số ngân hàng đang thử nghiệm blockchain để chuyển tiền nhanh hơn."
+            },
+            {
+              "en": "Once data is added to the blockchain, it cannot easily be changed.",
+              "vi": "Một khi dữ liệu được ghi vào chuỗi khối, nó không thể dễ dàng bị thay đổi."
+            }
+          ],
+          "col": [
+            {
+              "t": "blockchain + danh từ",
+              "w": [
+                "technology",
+                "platform",
+                "network",
+                "company"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cryptocurrency (n)"
+  ],
+  "syn": [
+    "distributed ledger"
+  ],
+  "opp": []
+}

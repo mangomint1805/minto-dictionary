@@ -1,0 +1,69 @@
+{
+  "w": "disinformation",
+  "uk": "/ˌdɪs.ɪn.fəˈmeɪ.ʃən/",
+  "us": "/ˌdɪs.ɪn.fɚˈmeɪ.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "FALSE INFORMATION",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "false information that is spread on purpose to trick people, often by a government or a group",
+          "vi": "thông tin sai lệch cố ý, tin giả (nhằm đánh lừa)",
+          "ex": [
+            {
+              "en": "The government was accused of spreading disinformation before the election.",
+              "vi": "Chính phủ bị cáo buộc tung tin sai lệch trước cuộc bầu cử."
+            },
+            {
+              "en": "Social media companies are trying to stop disinformation.",
+              "vi": "Các công ty mạng xã hội đang cố ngăn chặn tin giả."
+            },
+            {
+              "en": "The report described a deliberate disinformation campaign.",
+              "vi": "Bản báo cáo mô tả một chiến dịch tung tin sai lệch có chủ đích."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + disinformation",
+              "w": [
+                "spread",
+                "fight",
+                "tackle",
+                "counter"
+              ]
+            },
+            {
+              "t": "disinformation + danh từ",
+              "w": [
+                "campaign",
+                "war",
+                "tactics"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "information (n)",
+    "misinformation (n)",
+    "inform (v)"
+  ],
+  "syn": [
+    "fake news",
+    "propaganda",
+    "misinformation"
+  ],
+  "opp": [
+    "fact",
+    "truth"
+  ],
+  "note": "disinformation = tin sai lan truyền CỐ Ý để lừa; misinformation = tin sai nói chung, có thể do nhầm lẫn. Cả hai đều không đếm được: KHÔNG nói \"a disinformation\"."
+}

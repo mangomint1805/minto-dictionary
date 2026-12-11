@@ -1,0 +1,89 @@
+{
+  "w": "unzip",
+  "uk": "/ʌnˈzɪp/",
+  "us": "/ʌnˈzɪp/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "unzipped, unzipped, unzipping",
+      "senses": [
+        {
+          "gw": "OPEN",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to open something by pulling its zip",
+          "vi": "kéo khóa (mở), mở khóa kéo",
+          "ex": [
+            {
+              "en": "He unzipped his bag and took out his passport.",
+              "vi": "Anh ấy kéo khóa túi và lấy hộ chiếu ra."
+            },
+            {
+              "en": "Unzip your jacket if you feel too hot.",
+              "vi": "Kéo khóa áo khoác ra nếu bạn thấy quá nóng."
+            },
+            {
+              "en": "The tent was unzipped and empty.",
+              "vi": "Cái lều đã được mở khóa kéo và không có ai bên trong."
+            }
+          ],
+          "col": [
+            {
+              "t": "unzip + danh từ",
+              "w": [
+                "bag",
+                "jacket",
+                "case",
+                "tent",
+                "pocket"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make a compressed computer file return to its normal size so that you can use it",
+          "vi": "giải nén (tệp)",
+          "ex": [
+            {
+              "en": "Download the folder and unzip it before you open the files.",
+              "vi": "Tải thư mục về và giải nén trước khi mở các tệp."
+            },
+            {
+              "en": "I can't unzip this file on my phone.",
+              "vi": "Tôi không giải nén được tệp này trên điện thoại."
+            }
+          ],
+          "col": [
+            {
+              "t": "unzip + danh từ",
+              "w": [
+                "file",
+                "folder",
+                "archive"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "zip (n)",
+    "zip (v)",
+    "zipper (n)"
+  ],
+  "syn": [
+    "open",
+    "extract",
+    "decompress"
+  ],
+  "opp": [
+    "zip",
+    "zip up",
+    "compress"
+  ]
+}

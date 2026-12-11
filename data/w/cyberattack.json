@@ -1,0 +1,70 @@
+{
+  "w": "cyberattack",
+  "uk": "/ˈsaɪ.bər.ə.tæk/",
+  "us": "/ˈsaɪ.bɚ.ə.tæk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cyberattacks",
+      "senses": [
+        {
+          "gw": "COMPUTER CRIME",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an attempt to damage, steal information from or stop a computer system or network, usually through the internet",
+          "vi": "cuộc tấn công mạng",
+          "ex": [
+            {
+              "en": "The company's website was shut down after a cyberattack.",
+              "vi": "Trang web của công ty bị ngừng hoạt động sau một cuộc tấn công mạng."
+            },
+            {
+              "en": "Banks spend millions protecting themselves against cyberattacks.",
+              "vi": "Các ngân hàng chi hàng triệu đô để tự bảo vệ trước các cuộc tấn công mạng."
+            },
+            {
+              "en": "Staff are trained to recognize the signs of a cyberattack.",
+              "vi": "Nhân viên được đào tạo để nhận ra dấu hiệu của một cuộc tấn công mạng."
+            }
+          ],
+          "pat": [
+            "a cyberattack on/against sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + cyberattack",
+              "w": [
+                "launch",
+                "carry out",
+                "suffer",
+                "prevent",
+                "defend against"
+              ]
+            },
+            {
+              "t": "Tính từ + cyberattack",
+              "w": [
+                "major",
+                "serious",
+                "large-scale"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cyber (adj)",
+    "cybercrime (n)",
+    "cybersecurity (n)",
+    "attack (n)"
+  ],
+  "syn": [
+    "hack",
+    "cybercrime"
+  ],
+  "opp": [],
+  "note": "Cũng viết là cyber attack hoặc cyber-attack (Anh-Anh). Giới từ đi kèm là on/against: a cyberattack on a bank."
+}
