@@ -11,6 +11,23 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var CAP = /^(january|february|march|april|may|june|july|august|september|october|november|december|monday|tuesday|wednesday|thursday|friday|saturday|sunday|english|british|american|german|french|chinese|japanese|vietnamese|england|china|japan|america|europe|european|asia|asian|africa|african|christmas|internet)$/;
   function disp(w, d) { if (w === 'china' && d) return 'China / china'; if (w === 'may' || w === 'march') return w; return CAP.test(w) ? w.charAt(0).toUpperCase() + w.slice(1) : w; }
+  /* tô chỗ đọc khác giữa các loại từ (graduate: /ˈɡrædʒ.u.ət/ ↔ /ˈɡrædʒ.u.eɪt/) */
+  function ipaHtml(ipa, others) {
+    var raw = String(ipa || ''), core = raw.replace(/^\/|\/$/g, ''), A = core.split('.'), M = A.map(function (x) { return x.split('').map(function () { return 0; }); });
+    (others || []).forEach(function (o) {
+      o = String(o || '').replace(/^\/|\/$/g, ''); if (!o || o === core) return;
+      var B = o.split('.');
+      A.forEach(function (a, i) {
+        var j = A.length === B.length ? i : B.length - (A.length - i), b = j >= 0 ? B[j] : '';
+        if (a === b) return;
+        var p = 0, q = 0; while (p < a.length && p < b.length && a[p] === b[p]) p++;
+        while (q < a.length - p && q < b.length - p && a[a.length - 1 - q] === b[b.length - 1 - q]) q++;
+        for (var k = p; k < a.length - q; k++) M[i][k] = 1;
+      });
+    });
+    var out = A.map(function (a, i) { var h = '', on = 0; a.split('').forEach(function (c, k) { if (M[i][k] && !on) { h += '<mark>'; on = 1; } if (!M[i][k] && on) { h += '</mark>'; on = 0; } h += esc(c); }); return h + (on ? '</mark>' : ''); }).join('.');
+    return /^\//.test(raw) ? '/' + out + '/' : out;
+  }
   function link(w) { return '?w=' + encodeURIComponent(w); }
   function toast(m) { var t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = m; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 2200); }
   function norm(s) { return String(s || '').toLowerCase().trim().replace(/\s+/g, ' '); }
@@ -48,7 +65,7 @@
     if (BASIC) { var L = lemma(q); if (L !== q && (HAS[L] || BASIC.e[L])) add(L, '← ' + q, !!HAS[L]); BASIC.keys.forEach(function (k) { if (out.length < 10 && k.indexOf(q) === 0) add(k, (BASIC.e[k][1][0] || ['', []])[1].slice(0, 2).join(', '), !!HAS[k]); }); }
     if (out.length < 10 && (vn || out.length < 3)) { var dq = deaccent(q); RICH.forEach(function (r) { if (deaccent(r[3].toLowerCase()).indexOf(dq) >= 0) add(r[0], r[3], 1); }); }
     LIST = out;
-    sug.innerHTML = out.map(function (o, i) { return '<li role="option" id="sg' + i + '" data-w="' + esc(o[0]) + '"><b>' + esc(disp(o[0])) + '</b>' + (o[2] ? '<span class="full">đầy đủ</span>' : '') + '<small>' + esc(o[1]) + '</small></li>'; }).join('');
+    sug.innerHTML = out.map(function (o, i) { return '<li role="option" id="sg' + i + '" data-w="' + esc(o[0]) + '"><b>' + esc(disp(o[0])) + '</b>' + (o[2] ? '<span class="full" title="Có đủ nghĩa, ví dụ, cấu trúc và từ đi kèm">có ví dụ</span>' : '') + '<small>' + esc(o[1]) + '</small></li>'; }).join('');
     sug.hidden = !out.length;
   }
   if (inp) {
@@ -67,7 +84,14 @@
   function paintSel() { [].forEach.call(sug.children, function (li, i) { li.setAttribute('aria-selected', String(i === SEL)); }); if (SEL >= 0) inp.setAttribute('aria-activedescendant', 'sg' + SEL); }
 
   function go(w) { sug.hidden = true; inp.blur(); history.pushState(null, '', link(w)); route(); window.scrollTo(0, 0); }
-  window.addEventListener('popstate', route);
+  var LAST = location.search;
+  window.addEventListener('popstate', function () { if (location.search === LAST) return; route(); });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-jump]'); if (!a) return;
+    var el = document.getElementById(a.getAttribute('data-jump')); if (!el) return;
+    e.preventDefault(); el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+  });
   document.addEventListener('click', function (e) { var a = e.target.closest('a[href^="?w="]'); if (a && !e.metaKey && !e.ctrlKey) { e.preventDefault(); go(decodeURIComponent(a.getAttribute('href').slice(3))); } });
 
   /* ---------- flashcard (dùng chung với web TOEIC/IELTS) ---------- */
@@ -96,16 +120,17 @@
   function words(list) { return (list || []).map(function (x) { var w = x.replace(/\s*\(.*\)\s*$/, '').trim(); return HAS[w.toLowerCase()] ? '<a href="' + link(w.toLowerCase()) + '">' + esc(x) + '</a>' : '<span style="margin-right:8px">' + esc(x) + '</span>'; }).join(' '); }
   function renderRich(d) {
     var saved = !!cards()[d.w];
+    function alts(rg) { return [d[rg]].concat(d.entries.map(function (e) { return e[rg] || d[rg]; })); }
     var h = '<article><header class="head"><h1>' + esc(disp(d.w, 1)) + '</h1><div class="prons">' +
-      '<span class="pron"><span class="rg">UK</span><button class="say uk" type="button" data-say="' + esc(d.w) + '" data-rg="uk" aria-label="Nghe giọng Anh">🔊</button><span class="ipa">' + esc(d.uk) + '</span></span>' +
-      '<span class="pron"><span class="rg">US</span><button class="say" type="button" data-say="' + esc(d.w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">🔊</button><span class="ipa">' + esc(d.us) + '</span></span>' +
+      '<span class="pron"><span class="rg">UK</span><button class="say uk" type="button" data-say="' + esc(d.w) + '" data-rg="uk" aria-label="Nghe giọng Anh">🔊</button><span class="ipa">' + ipaHtml(d.uk, alts('uk')) + '</span></span>' +
+      '<span class="pron"><span class="rg">US</span><button class="say" type="button" data-say="' + esc(d.w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">🔊</button><span class="ipa">' + ipaHtml(d.us, alts('us')) + '</span></span>' +
       '<span class="lvl ' + esc(d.lv) + '" title="Bậc CEFR">' + esc(d.lv) + '</span></div>' +
       '<div class="tools"><button class="btn' + (saved ? ' on' : '') + '" type="button" id="sv">' + (saved ? '★ Đã lưu' : '☆ Lưu flashcard') + '</button><a class="btn" href="https://mangomint1805.github.io/cam/flashcards.html">🃏 Ôn flashcard</a></div>' +
-      (d.entries.length > 1 ? '<nav class="posnav" aria-label="Từ loại">' + d.entries.map(function (e, i) { return '<a href="#p' + i + '">' + esc(e.pos) + '</a>'; }).join('') + '</nav>' : '') + '</header>';
+      (d.entries.length > 1 ? '<nav class="posnav" aria-label="Từ loại">' + d.entries.map(function (e, i) { return '<a href="#p' + i + '" data-jump="p' + i + '">' + esc(e.pos) + (d.entries.filter(function (x) { return x.pos === e.pos; }).length > 1 ? ' (' + esc(e.senses[0].gw.toLowerCase()) + ')' : '') + '</a>'; }).join('') + '</nav>' : '') + '</header>';
     var multi = d.entries.some(function (e) { return e.uk; });
     d.entries.forEach(function (e, i) {
       h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(disp(d.w)) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + (e.forms ? '<span class="forms">' + esc(e.forms) + '</span>' : '') + '</div>';
-      if (multi) h += '<div class="prons epron">' + ['uk', 'us'].map(function (rg) { return '<span class="pron"><span class="rg">' + rg.toUpperCase() + '</span><button class="say' + (rg === 'uk' ? ' uk' : '') + '" type="button" data-say="' + esc(e.uk ? d.w + '~' + i : d.w) + '" data-rg="' + rg + '" aria-label="Nghe ' + esc(e.pos) + (rg === 'uk' ? ' giọng Anh' : ' giọng Mỹ') + '">🔊</button><span class="ipa">' + esc(e[rg] || d[rg]) + '</span></span>'; }).join('') + '</div>';
+      if (multi) h += '<div class="prons epron">' + ['uk', 'us'].map(function (rg) { return '<span class="pron"><span class="rg">' + rg.toUpperCase() + '</span><button class="say' + (rg === 'uk' ? ' uk' : '') + '" type="button" data-say="' + esc(e.uk ? d.w + '~' + i : d.w) + '" data-rg="' + rg + '" aria-label="Nghe ' + esc(e.pos) + (rg === 'uk' ? ' giọng Anh' : ' giọng Mỹ') + '">🔊</button><span class="ipa">' + ipaHtml(e[rg] || d[rg], alts(rg)) + '</span></span>'; }).join('') + '</div>';
       h += e.senses.map(function (s, j) { return senseHtml(s, j, e.senses.length); }).join('');
       if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { return '<div class="phr"><b>' + esc(p.p) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
       h += '</section>';
@@ -122,7 +147,7 @@
   function renderBasic(w, b) {
     var POS = b[1];
     main.innerHTML = '<article><header class="head"><h1>' + esc(w) + '</h1><div class="prons"><span class="pron"><button class="say uk" type="button" data-say="' + esc(w) + '" data-rg="uk" aria-label="Nghe giọng Anh">🔊</button><span class="rg">UK</span></span><span class="pron"><button class="say" type="button" data-say="' + esc(w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">🔊</button><span class="rg">US</span></span><span class="ipa">' + esc(b[0]) + '</span></div></header>' +
-      '<div class="basic">' + POS.map(function (p) { return '<p><em>' + esc(p[0]) + '</em> — ' + esc(p[1].join('; ')) + '</p>'; }).join('') + '</div><p class="muted">Từ này mới có nghĩa ngắn gọn (từ điển rút gọn). Các từ có nhãn <b>đầy đủ</b> khi tìm sẽ có từng tầng nghĩa, ví dụ, cấu trúc và từ đi kèm.</p></article>';
+      '<div class="basic">' + POS.map(function (p) { return '<p><em>' + esc(p[0]) + '</em> — ' + esc(p[1].join('; ')) + '</p>'; }).join('') + '</div><p class="muted">Từ này hiện mới có nghĩa ngắn gọn, chưa có ví dụ. Khi gõ tìm, từ nào có nhãn <b>có ví dụ</b> là có đủ từng nghĩa, ví dụ kèm dịch, cấu trúc và từ hay đi kèm.</p></article>';
   }
   function renderMissing(w) {
     main.innerHTML = '<div class="basic"><p><b>' + esc(w) + '</b> chưa có trong từ điển.</p><p class="muted">Kiểm tra lại chính tả, hoặc thử dạng gốc của từ (ví dụ: went → go, children → child).</p></div>';
@@ -146,7 +171,7 @@
     if (inp) inp.value = '';
     var day = Math.floor((Date.now() + 7 * 3600e3) / 864e5), wod = RICH.length ? RICH[(day * 7919) % RICH.length] : null;
     var rec = J('md.recent', []), C = cards(), saved = Object.keys(C).filter(function (k) { return C[k].src === 'Minto Dictionary'; }).slice(-30).reverse();
-    var h = '<section class="hero"><h1>Từ điển Anh–Việt cho người học</h1><p>Mỗi từ có đủ các tầng nghĩa, ví dụ kèm bản dịch, cấu trúc câu (đi với to V hay V-ing…), từ hay đi kèm, họ từ và lỗi người Việt hay mắc. ' + RICH.length + ' từ có mục đầy đủ, hơn 8.000 từ có nghĩa ngắn gọn.</p></section>';
+    var h = '<section class="hero"><h1>Từ điển Anh–Việt cho người học</h1><p>Mỗi từ có đủ các tầng nghĩa, ví dụ kèm bản dịch, cấu trúc câu (đi với to V hay V-ing…), từ hay đi kèm, họ từ và lỗi người Việt hay mắc. ' + RICH.length.toLocaleString('vi-VN') + ' từ thông dụng có đủ nghĩa, ví dụ và cấu trúc; hơn 8.000 từ khác có nghĩa ngắn gọn.</p></section>';
     if (wod) h += '<section class="sec"><h2>Từ của hôm nay</h2><div class="wod"><a class="w" href="' + link(wod[0]) + '">' + esc(wod[0]) + '</a> <span class="lvl ' + wod[1] + '">' + wod[1] + '</span><p style="margin:4px 0 0"><em>' + esc(wod[2]) + '</em> — ' + esc(wod[3]) + '</p></div></section>';
     if (rec.length) h += '<section class="sec"><h2>Vừa tra</h2><div class="chips">' + rec.slice(0, 12).map(function (w) { return '<a href="' + link(w) + '">' + esc(w) + '</a>'; }).join('') + '</div></section>';
     if (saved.length) h += '<section class="sec"><h2>Đã lưu flashcard</h2><div class="chips">' + saved.map(function (w) { return '<a href="' + link(w) + '">★ ' + esc(w) + '</a>'; }).join('') + '</div></section>';
@@ -160,6 +185,6 @@
     lv('A1');
   }
 
-  function route() { var w = new URLSearchParams(location.search).get('w'); if (w) showWord(w); else showHome(); }
+  function route() { LAST = location.search; var w = new URLSearchParams(location.search).get('w'); if (w) showWord(w); else showHome(); }
   route();
 })();

@@ -1,5 +1,11 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11d', date: '11/12/2026', title: 'Giao diện mới, tô màu chỗ đọc khác', items: [
+    'Từ điển đổi sang giao diện giống web IELTS và TOEIC, có thanh menu để chuyển nhanh sang luyện đề, Aptis và flashcard.',
+    'Bấm vào loại từ (noun, verb, adjective…) ở đầu trang là nhảy thẳng xuống phần nghĩa của loại từ đó.',
+    'Từ nào đọc khác nhau theo loại từ thì chỗ khác được tô vàng trong phiên âm, ví dụ graduate: danh từ /…ət/, động từ /…eɪt/.',
+    'Nhãn "có ví dụ" khi gõ tìm cho biết từ đó có đủ nghĩa, ví dụ kèm dịch và cấu trúc.'
+  ] },
   { id: '2026-12-11c', date: '11/12/2026', title: 'Phát âm riêng cho từng loại từ', items: [
     'Hơn 60 từ đọc khác nhau tuỳ loại từ (record, present, permit, increase, use, live, close…) giờ có phiên âm và nút nghe riêng ngay dưới từng loại từ, giống Cambridge.',
     'Từ cùng loại nhưng khác nghĩa, khác cách đọc được tách riêng: tear (nước mắt) /tɪə/ và tear (chỗ rách) /teə/, bow (cái nơ) /bəʊ/, row (cãi nhau) /raʊ/.'
