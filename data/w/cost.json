@@ -1,0 +1,188 @@
+{
+  "w": "cost",
+  "uk": "/kɒst/",
+  "us": "/kɑːst/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "A2",
+          "gram": "[C or U]",
+          "def": "the amount of money needed to buy, do or make something",
+          "vi": "giá, chi phí",
+          "ex": [
+            {
+              "en": "The cost of living in big cities is very high.",
+              "vi": "Chi phí sinh hoạt ở các thành phố lớn rất cao."
+            },
+            {
+              "en": "We'll pay the cost of your travel.",
+              "vi": "Chúng tôi sẽ trả chi phí đi lại cho bạn."
+            }
+          ],
+          "pat": [
+            "the cost of sth",
+            "at a cost of + money"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cost",
+              "w": [
+                "high",
+                "low",
+                "total",
+                "extra",
+                "full"
+              ]
+            },
+            {
+              "t": "Động từ + cost",
+              "w": [
+                "cover",
+                "reduce",
+                "cut",
+                "increase",
+                "pay"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BUSINESS",
+          "lv": "B2",
+          "gram": "costs [plural]",
+          "def": "the money that a business or person must spend regularly",
+          "vi": "chi phí (vận hành)",
+          "ex": [
+            {
+              "en": "The company needs to cut costs.",
+              "vi": "Công ty cần cắt giảm chi phí."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + costs",
+              "w": [
+                "running",
+                "rising",
+                "legal",
+                "labour"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LOSS",
+          "lv": "B2",
+          "gram": "[S or U]",
+          "def": "something that you lose or give up in order to get something else",
+          "vi": "cái giá (phải trả)",
+          "ex": [
+            {
+              "en": "He finished the project, but at the cost of his health.",
+              "vi": "Anh ấy hoàn thành dự án nhưng phải trả giá bằng sức khoẻ."
+            }
+          ],
+          "pat": [
+            "at the cost of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at all costs",
+          "def": "whatever happens or whatever you have to do",
+          "vi": "bằng mọi giá",
+          "ex": "We must win this game at all costs."
+        },
+        {
+          "p": "cost of living",
+          "def": "the amount of money people need for basic things",
+          "vi": "chi phí sinh hoạt",
+          "ex": "The cost of living keeps rising."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "cost, cost, costing",
+      "senses": [
+        {
+          "gw": "PRICE",
+          "lv": "A1",
+          "gram": "[T]",
+          "def": "to have a particular price",
+          "vi": "có giá, tốn (tiền)",
+          "ex": [
+            {
+              "en": "How much does this bag cost?",
+              "vi": "Cái túi này giá bao nhiêu?"
+            },
+            {
+              "en": "The tickets cost me 500,000 dong.",
+              "vi": "Vé tốn của tôi 500.000 đồng."
+            },
+            {
+              "en": "It costs a lot to study abroad.",
+              "vi": "Đi du học tốn rất nhiều tiền."
+            }
+          ],
+          "pat": [
+            "cost (sb) + money",
+            "it costs (sb) + money + to do sth"
+          ]
+        },
+        {
+          "gw": "LOSE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make someone lose something",
+          "vi": "khiến ai mất (cái gì)",
+          "ex": [
+            {
+              "en": "One mistake cost him his job.",
+              "vi": "Một sai lầm đã khiến anh ấy mất việc."
+            }
+          ],
+          "pat": [
+            "cost sb sth"
+          ]
+        },
+        {
+          "gw": "CALCULATE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to calculate how much something will cost (past: costed)",
+          "vi": "tính chi phí, dự toán",
+          "ex": [
+            {
+              "en": "The project has been costed at two million dollars.",
+              "vi": "Dự án được dự toán hai triệu đô."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "cost an arm and a leg",
+          "def": "to be very expensive",
+          "vi": "đắt cắt cổ",
+          "ex": "That phone cost an arm and a leg."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "costly (adj)"
+  ],
+  "syn": [
+    "price",
+    "expense",
+    "charge"
+  ],
+  "opp": [],
+  "note": "Quá khứ của cost là cost: \"It cost me 2 million\" (KHÔNG \"costed\", trừ nghĩa dự toán). Hỏi giá: \"How much does it cost?\" (KHÔNG \"How much is it cost?\"). cost không dùng ở bị động với nghĩa \"có giá\"."
+}

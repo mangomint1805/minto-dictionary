@@ -1,0 +1,161 @@
+{
+  "w": "guess",
+  "uk": "/ɡes/",
+  "us": "/ɡes/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "guessed, guessed, guessing",
+      "senses": [
+        {
+          "gw": "TRY TO ANSWER",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to give an answer or opinion about something without having all the facts",
+          "vi": "đoán",
+          "ex": [
+            {
+              "en": "Guess how old she is.",
+              "vi": "Đoán xem cô ấy bao nhiêu tuổi."
+            },
+            {
+              "en": "If you don't know the answer, just guess.",
+              "vi": "Nếu không biết đáp án thì cứ đoán."
+            }
+          ],
+          "pat": [
+            "guess (that)…",
+            "guess what/who/how…",
+            "guess at sth"
+          ]
+        },
+        {
+          "gw": "BE RIGHT",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to find the correct answer by guessing",
+          "vi": "đoán đúng, đoán ra",
+          "ex": [
+            {
+              "en": "You'll never guess who I saw today!",
+              "vi": "Bạn sẽ không bao giờ đoán được hôm nay tôi gặp ai đâu!"
+            },
+            {
+              "en": "I guessed she was his sister.",
+              "vi": "Tôi đoán ra cô ấy là em gái anh ấy."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + guess",
+              "w": [
+                "correctly",
+                "rightly",
+                "wrongly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "THINK",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "(informal, especially Anh-Mỹ) to think or suppose something",
+          "vi": "chắc là, tôi nghĩ là",
+          "ex": [
+            {
+              "en": "I guess you're right.",
+              "vi": "Chắc bạn nói đúng."
+            },
+            {
+              "en": "\"Are you coming?\" \"I guess so.\"",
+              "vi": "\"Bạn có đến không?\" \"Chắc là có.\""
+            }
+          ],
+          "pat": [
+            "I guess (that)…",
+            "I guess so/not"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "guess what?",
+          "def": "used before telling someone surprising news",
+          "vi": "đoán xem nào!",
+          "ex": "Guess what? I got the job!"
+        },
+        {
+          "p": "keep sb guessing",
+          "def": "to not tell someone what will happen",
+          "vi": "làm ai phải đoán già đoán non",
+          "ex": "The ending keeps you guessing."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: guesses",
+      "senses": [
+        {
+          "gw": "ATTEMPT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an attempt to give the right answer when you are not sure",
+          "vi": "sự phỏng đoán",
+          "ex": [
+            {
+              "en": "Have a guess – where am I?",
+              "vi": "Đoán thử xem – tôi đang ở đâu?"
+            },
+            {
+              "en": "My guess is that he's about 40.",
+              "vi": "Tôi đoán ông ấy khoảng 40 tuổi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + guess",
+              "w": [
+                "have (Anh-Anh)",
+                "take (Anh-Mỹ)",
+                "make"
+              ]
+            },
+            {
+              "t": "Tính từ + guess",
+              "w": [
+                "good",
+                "wild",
+                "lucky",
+                "rough",
+                "educated"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "your guess is as good as mine",
+          "def": "I don't know either",
+          "vi": "tôi cũng chịu, không biết",
+          "ex": "\"Where's Nam?\" \"Your guess is as good as mine.\""
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "guesswork (n)"
+  ],
+  "syn": [
+    "estimate",
+    "suppose",
+    "imagine"
+  ],
+  "opp": [
+    "know"
+  ],
+  "note": "Chữ u trong guess không đọc: /ɡes/. \"have/make a guess\", không nói \"do a guess\". \"I guess\" rất thân mật, trong bài viết trang trọng nên dùng \"I think / I suppose\"."
+}

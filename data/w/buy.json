@@ -1,0 +1,130 @@
+{
+  "w": "buy",
+  "uk": "/baɪ/",
+  "us": "/baɪ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bought, bought, buying",
+      "senses": [
+        {
+          "gw": "PAY FOR",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to get something by paying money for it",
+          "vi": "mua",
+          "ex": [
+            {
+              "en": "I bought a new phone yesterday.",
+              "vi": "Hôm qua tôi mua điện thoại mới."
+            },
+            {
+              "en": "Can I buy you a coffee?",
+              "vi": "Tôi mời bạn ly cà phê nhé?"
+            },
+            {
+              "en": "She bought the bike from a friend for two million dong.",
+              "vi": "Cô ấy mua chiếc xe đạp từ một người bạn với giá hai triệu đồng."
+            }
+          ],
+          "pat": [
+            "buy sb sth",
+            "buy sth for sb",
+            "buy sth from sb",
+            "buy sth for + giá tiền"
+          ],
+          "col": [
+            {
+              "t": "buy + trạng từ",
+              "w": [
+                "online",
+                "cheaply",
+                "second-hand",
+                "in bulk"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BELIEVE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to believe that something is true (informal)",
+          "vi": "tin (lời ai)",
+          "ex": [
+            {
+              "en": "He said the dog ate his homework, but I didn't buy it.",
+              "vi": "Cậu ấy bảo con chó ăn mất bài tập, nhưng tôi không tin."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "buy time",
+          "def": "to delay something so you have more time",
+          "vi": "câu giờ, kéo dài thời gian",
+          "ex": "He asked a question just to buy time."
+        },
+        {
+          "p": "buy into sth",
+          "def": "to believe in an idea",
+          "vi": "tin vào",
+          "ex": "I don't buy into the idea that money brings happiness."
+        },
+        {
+          "p": "buy sb out",
+          "def": "to pay someone for their share of a business",
+          "vi": "mua lại phần của ai",
+          "ex": "She bought out her business partner."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PURCHASE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "something that you buy",
+          "vi": "món hàng mua được",
+          "ex": [
+            {
+              "en": "This jacket was a good buy.",
+              "vi": "Cái áo khoác này mua hời."
+            },
+            {
+              "en": "Second-hand books are often the best buy.",
+              "vi": "Sách cũ thường là món mua đáng tiền nhất."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + buy",
+              "w": [
+                "good",
+                "great",
+                "best",
+                "bad"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "buyer (n)"
+  ],
+  "syn": [
+    "purchase",
+    "get",
+    "pay for"
+  ],
+  "opp": [
+    "sell"
+  ],
+  "note": "Quá khứ là \"bought\" /bɔːt/, KHÔNG phải \"buyed\" ❌. Đừng nhầm bought (mua) với brought (mang). \"mua cho ai\": buy sb sth hoặc buy sth for sb."
+}

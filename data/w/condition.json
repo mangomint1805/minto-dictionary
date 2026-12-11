@@ -1,0 +1,184 @@
+{
+  "w": "condition",
+  "uk": "/kənˈdɪʃ.ən/",
+  "us": "/kənˈdɪʃ.ən/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: conditions",
+      "senses": [
+        {
+          "gw": "STATE",
+          "lv": "B1",
+          "gram": "[S or U]",
+          "def": "the physical state of something or someone",
+          "vi": "tình trạng, trạng thái",
+          "ex": [
+            {
+              "en": "The car is old but in good condition.",
+              "vi": "Chiếc xe cũ nhưng còn tốt."
+            },
+            {
+              "en": "The patient is in a serious condition.",
+              "vi": "Bệnh nhân đang trong tình trạng nguy kịch."
+            }
+          ],
+          "pat": [
+            "in good/bad/poor condition",
+            "in no condition to do sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + condition",
+              "w": [
+                "good",
+                "excellent",
+                "poor",
+                "bad",
+                "serious",
+                "stable"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SITUATION",
+          "lv": "B1",
+          "gram": "[plural]",
+          "def": "the situation in which people live or work, or the weather in a place",
+          "vi": "điều kiện (sống, làm việc, thời tiết)",
+          "ex": [
+            {
+              "en": "The workers want better working conditions.",
+              "vi": "Công nhân muốn có điều kiện làm việc tốt hơn."
+            },
+            {
+              "en": "Weather conditions are perfect for sailing.",
+              "vi": "Điều kiện thời tiết lý tưởng để đi thuyền buồm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + conditions",
+              "w": [
+                "living",
+                "working",
+                "weather",
+                "poor",
+                "difficult",
+                "ideal"
+              ]
+            },
+            {
+              "t": "Động từ + conditions",
+              "w": [
+                "improve",
+                "create"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RULE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "something that must happen or be agreed before something else can happen",
+          "vi": "điều kiện",
+          "ex": [
+            {
+              "en": "One condition of the job is that you can drive.",
+              "vi": "Một điều kiện của công việc là bạn biết lái xe."
+            },
+            {
+              "en": "I'll lend you the money on condition that you pay it back next week.",
+              "vi": "Tôi cho bạn mượn tiền với điều kiện tuần sau bạn trả."
+            }
+          ],
+          "pat": [
+            "on condition that…",
+            "a condition of sth",
+            "conditions for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + condition",
+              "w": [
+                "meet",
+                "set",
+                "accept",
+                "agree to"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ILLNESS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an illness or medical problem that you have for a long time",
+          "vi": "bệnh (mãn tính)",
+          "ex": [
+            {
+              "en": "She has a heart condition.",
+              "vi": "Bà ấy bị bệnh tim."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + condition",
+              "w": [
+                "heart",
+                "skin",
+                "medical",
+                "rare",
+                "serious"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "out of condition",
+          "def": "not physically fit",
+          "vi": "không khỏe, thể lực kém",
+          "ex": "I'm out of condition – I can't run anymore."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "conditioned, conditioned, conditioning",
+      "senses": [
+        {
+          "gw": "INFLUENCE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make someone behave in a particular way by training them over time",
+          "vi": "tác động, rèn (thành thói quen)",
+          "ex": [
+            {
+              "en": "We are conditioned to think that thin is beautiful.",
+              "vi": "Chúng ta bị định hướng để nghĩ rằng gầy là đẹp."
+            }
+          ],
+          "pat": [
+            "condition sb to do sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "conditional (adj)",
+    "conditioner (n)"
+  ],
+  "syn": [
+    "state",
+    "situation",
+    "requirement"
+  ],
+  "opp": [],
+  "note": "'Hoàn cảnh/điều kiện sống' dùng số nhiều: living conditions (KHÔNG 'living condition'). 'Với điều kiện là' = on condition that (KHÔNG 'with condition that')."
+}

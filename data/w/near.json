@@ -1,0 +1,193 @@
+{
+  "w": "near",
+  "uk": "/nɪər/",
+  "us": "/nɪr/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "NOT FAR",
+          "lv": "A1",
+          "def": "only a short distance from a place",
+          "vi": "gần",
+          "ex": [
+            {
+              "en": "We live near the station.",
+              "vi": "Chúng tôi sống gần nhà ga."
+            },
+            {
+              "en": "Is there a bank near here?",
+              "vi": "Gần đây có ngân hàng không?"
+            }
+          ],
+          "pat": [
+            "near sth",
+            "near to sth"
+          ]
+        },
+        {
+          "gw": "TIME",
+          "lv": "B1",
+          "def": "close to a point in time",
+          "vi": "gần, sắp đến (thời điểm)",
+          "ex": [
+            {
+              "en": "We'll decide nearer the time.",
+              "vi": "Gần đến lúc rồi ta sẽ quyết định."
+            },
+            {
+              "en": "I always feel tired near the end of the week.",
+              "vi": "Gần cuối tuần là tôi luôn thấy mệt."
+            }
+          ]
+        },
+        {
+          "gw": "ALMOST",
+          "lv": "B2",
+          "def": "close to a particular state or amount",
+          "vi": "gần như, sắp",
+          "ex": [
+            {
+              "en": "The new bridge is near completion.",
+              "vi": "Cây cầu mới sắp hoàn thành."
+            },
+            {
+              "en": "She was near tears when she heard the news.",
+              "vi": "Cô ấy suýt khóc khi nghe tin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "forms": "nearer, nearest",
+      "senses": [
+        {
+          "gw": "NOT FAR",
+          "lv": "A2",
+          "def": "a short distance away",
+          "vi": "ở gần, đến gần",
+          "ex": [
+            {
+              "en": "My grandparents live quite near.",
+              "vi": "Ông bà tôi sống khá gần."
+            },
+            {
+              "en": "Come a bit nearer so you can see.",
+              "vi": "Lại gần chút nữa để nhìn cho rõ."
+            }
+          ]
+        },
+        {
+          "gw": "SOON",
+          "lv": "B2",
+          "def": "soon in time",
+          "vi": "sắp đến",
+          "ex": [
+            {
+              "en": "The exams are drawing near.",
+              "vi": "Kỳ thi đang đến gần."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "nowhere near",
+          "def": "not at all; far from",
+          "vi": "còn lâu mới, không hề gần",
+          "ex": "We're nowhere near finished."
+        },
+        {
+          "p": "near enough",
+          "def": "almost, but not exactly",
+          "vi": "gần như, xấp xỉ",
+          "ex": "It's ten o'clock, near enough."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "nearer, nearest",
+      "senses": [
+        {
+          "gw": "CLOSE",
+          "lv": "A2",
+          "def": "not far away in distance or time",
+          "vi": "gần",
+          "ex": [
+            {
+              "en": "Where's the nearest petrol station?",
+              "vi": "Trạm xăng gần nhất ở đâu?"
+            },
+            {
+              "en": "We'll meet again in the near future.",
+              "vi": "Chúng ta sẽ gặp lại trong tương lai gần."
+            }
+          ]
+        },
+        {
+          "gw": "ALMOST",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "almost being or happening",
+          "vi": "suýt, gần như",
+          "ex": [
+            {
+              "en": "The trip was a near disaster.",
+              "vi": "Chuyến đi suýt thì thành thảm hoạ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in the near future",
+          "def": "quite soon",
+          "vi": "trong tương lai gần",
+          "ex": "Prices will go up in the near future."
+        },
+        {
+          "p": "a near miss",
+          "def": "a situation where an accident almost happens",
+          "vi": "một phen suýt va chạm",
+          "ex": "Two planes had a near miss over the airport."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "neared, neared, nearing",
+      "senses": [
+        {
+          "gw": "COME CLOSER",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to come close to something in distance or time",
+          "vi": "đến gần, sắp tới",
+          "ex": [
+            {
+              "en": "The work is nearing completion.",
+              "vi": "Công việc sắp hoàn thành."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "nearly (adv)",
+    "nearby (adj, adv)"
+  ],
+  "syn": [
+    "close"
+  ],
+  "opp": [
+    "far",
+    "distant"
+  ],
+  "note": "Không nói \"near of my house\" → near my house (hoặc near to my house). Phân biệt near (gần về khoảng cách) và nearly (= almost, gần như): \"I nearly missed the bus\". So sánh: nearest, không nói \"most near\"."
+}

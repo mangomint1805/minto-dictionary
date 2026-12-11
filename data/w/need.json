@@ -1,0 +1,199 @@
+{
+  "w": "need",
+  "uk": "/niːd/",
+  "us": "/niːd/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "needed, needed, needing",
+      "senses": [
+        {
+          "gw": "MUST HAVE",
+          "lv": "A1",
+          "gram": "[T]",
+          "def": "to have to have something because it is necessary",
+          "vi": "cần",
+          "ex": [
+            {
+              "en": "I need a new laptop for school.",
+              "vi": "Tôi cần một chiếc laptop mới để đi học."
+            },
+            {
+              "en": "Plants need water and light.",
+              "vi": "Cây cần nước và ánh sáng."
+            }
+          ],
+          "pat": [
+            "need sth",
+            "need sth for sth"
+          ]
+        },
+        {
+          "gw": "MUST DO",
+          "lv": "A1",
+          "gram": "[T]",
+          "def": "to have to do something because it is necessary",
+          "vi": "cần (làm gì), phải",
+          "ex": [
+            {
+              "en": "You need to finish this by Friday.",
+              "vi": "Bạn cần hoàn thành việc này trước thứ Sáu."
+            },
+            {
+              "en": "You don't need to bring anything.",
+              "vi": "Bạn không cần mang gì cả."
+            }
+          ],
+          "pat": [
+            "need to do sth",
+            "don't need to do sth",
+            "need sb to do sth"
+          ]
+        },
+        {
+          "gw": "SHOULD BE DONE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "used to say that something should have something done to it",
+          "vi": "cần được (làm gì)",
+          "ex": [
+            {
+              "en": "The car needs washing.",
+              "vi": "Xe cần được rửa rồi."
+            },
+            {
+              "en": "My bike needs to be repaired.",
+              "vi": "Xe đạp của tôi cần sửa."
+            }
+          ],
+          "pat": [
+            "sth needs doing",
+            "sth needs to be done"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "modal verb",
+      "senses": [
+        {
+          "gw": "NECESSARY",
+          "lv": "B2",
+          "def": "used mainly in negatives and questions to say whether something is necessary (mainly UK, formal)",
+          "vi": "cần (dạng trợ động từ)",
+          "ex": [
+            {
+              "en": "You needn't worry about me.",
+              "vi": "Bạn không cần lo cho tôi."
+            },
+            {
+              "en": "Need I say more?",
+              "vi": "Tôi có cần nói thêm không?"
+            }
+          ],
+          "pat": [
+            "needn't do sth",
+            "needn't have done sth (đã làm nhưng hoá ra không cần)"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NECESSARY",
+          "lv": "B1",
+          "gram": "[S or U]",
+          "def": "a situation in which something is necessary",
+          "vi": "sự cần thiết",
+          "ex": [
+            {
+              "en": "There's no need to shout.",
+              "vi": "Không cần phải la lên."
+            },
+            {
+              "en": "There is a need for more teachers.",
+              "vi": "Đang cần thêm giáo viên."
+            }
+          ],
+          "pat": [
+            "there's no need to do sth",
+            "need for sth",
+            "if need be"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + need",
+              "w": [
+                "urgent",
+                "growing",
+                "real",
+                "basic"
+              ]
+            },
+            {
+              "t": "Động từ + need",
+              "w": [
+                "meet",
+                "feel",
+                "see",
+                "reduce"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WHAT IS NEEDED",
+          "lv": "B2",
+          "gram": "[C usually plural]",
+          "def": "the things a person must have",
+          "vi": "nhu cầu",
+          "ex": [
+            {
+              "en": "The school tries to meet every child's needs.",
+              "vi": "Nhà trường cố đáp ứng nhu cầu của từng em."
+            },
+            {
+              "en": "Food and shelter are basic needs.",
+              "vi": "Thức ăn và chỗ ở là nhu cầu cơ bản."
+            }
+          ]
+        },
+        {
+          "gw": "DIFFICULTY",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a situation when someone has no money, food or help",
+          "vi": "cảnh khó khăn, túng thiếu",
+          "ex": [
+            {
+              "en": "We should help people in need.",
+              "vi": "Chúng ta nên giúp người gặp khó khăn."
+            },
+            {
+              "en": "A friend in need is a friend indeed.",
+              "vi": "Hoạn nạn mới biết bạn hiền."
+            }
+          ],
+          "pat": [
+            "in need (of sth)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "needy (adj)",
+    "needless (adj)",
+    "unnecessary (adj)"
+  ],
+  "syn": [
+    "require",
+    "must",
+    "necessity"
+  ],
+  "opp": [],
+  "note": "Phân biệt don't need to (không cần — không bắt buộc) và mustn't (cấm, không được). Sau “need” động từ chính cần “to”: I need to go (KHÔNG “I need go”), trừ khi dùng như trợ động từ: You needn't go."
+}

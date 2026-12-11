@@ -1,0 +1,136 @@
+{
+  "w": "speed",
+  "uk": "/spiːd/",
+  "us": "/spiːd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "HOW FAST",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "how fast something moves or happens",
+          "vi": "tốc độ",
+          "ex": [
+            {
+              "en": "The car was travelling at a speed of 100 km/h.",
+              "vi": "Xe đang chạy với tốc độ 100 km/giờ."
+            },
+            {
+              "en": "My internet speed is very slow today.",
+              "vi": "Hôm nay tốc độ mạng của tôi rất chậm."
+            }
+          ],
+          "pat": [
+            "at a speed of…",
+            "at (full/top) speed"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + speed",
+              "w": [
+                "high",
+                "top",
+                "full",
+                "average",
+                "low"
+              ]
+            },
+            {
+              "t": "Động từ + speed",
+              "w": [
+                "increase",
+                "reduce",
+                "pick up",
+                "gain"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FAST MOVEMENT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the fact of being very fast",
+          "vi": "sự nhanh chóng",
+          "ex": [
+            {
+              "en": "She was surprised by the speed of his reply.",
+              "vi": "Cô ấy ngạc nhiên vì anh trả lời nhanh thế."
+            },
+            {
+              "en": "The train gathered speed.",
+              "vi": "Đoàn tàu tăng tốc."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "speed limit",
+          "def": "the fastest speed you are allowed to drive on a road",
+          "vi": "giới hạn tốc độ",
+          "ex": "The speed limit here is 50."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "sped hoặc speeded, sped hoặc speeded, speeding",
+      "senses": [
+        {
+          "gw": "MOVE FAST",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to move or go somewhere very fast",
+          "vi": "lao nhanh, phóng",
+          "ex": [
+            {
+              "en": "An ambulance sped past us.",
+              "vi": "Một chiếc xe cứu thương lao vút qua chúng tôi."
+            }
+          ],
+          "pat": [
+            "speed + giới từ (past, along, away)"
+          ]
+        },
+        {
+          "gw": "DRIVE TOO FAST",
+          "lv": "C1",
+          "gram": "[I] usually continuous",
+          "def": "to drive faster than the law allows",
+          "vi": "chạy quá tốc độ",
+          "ex": [
+            {
+              "en": "He was stopped by the police for speeding.",
+              "vi": "Anh ấy bị cảnh sát dừng vì chạy quá tốc độ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "speed (sth) up",
+          "def": "to move or happen faster, or to make something do this",
+          "vi": "tăng tốc, đẩy nhanh",
+          "ex": "We need to speed up the process."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "speedy (adj)",
+    "speeding (n)"
+  ],
+  "syn": [
+    "pace",
+    "rate",
+    "velocity"
+  ],
+  "opp": [
+    "slowness"
+  ],
+  "note": "Quá khứ của speed có hai dạng: sped (hay dùng khi nói 'lao nhanh') và speeded; với 'speed up' cả speeded up và sped up đều gặp. 'Tăng tốc độ' = increase/pick up speed (KHÔNG 'up speed')."
+}

@@ -1,0 +1,143 @@
+{
+  "w": "enough",
+  "uk": "/ɪˈnʌf/",
+  "us": "/ɪˈnʌf/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "determiner",
+      "senses": [
+        {
+          "gw": "AS MUCH AS NEEDED",
+          "lv": "A1",
+          "def": "as much or as many as you need or want",
+          "vi": "đủ",
+          "ex": [
+            {
+              "en": "We don't have enough chairs.",
+              "vi": "Chúng ta không có đủ ghế."
+            },
+            {
+              "en": "Is there enough food for everyone?",
+              "vi": "Có đủ đồ ăn cho mọi người không?"
+            }
+          ],
+          "pat": [
+            "enough + noun",
+            "enough sth for sb",
+            "enough sth to do sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "AS MUCH AS NEEDED",
+          "lv": "A2",
+          "def": "as much as you need",
+          "vi": "đủ (số lượng cần)",
+          "ex": [
+            {
+              "en": "Have you had enough to eat?",
+              "vi": "Anh ăn đủ chưa?"
+            },
+            {
+              "en": "Five is enough.",
+              "vi": "Năm cái là đủ rồi."
+            }
+          ],
+          "pat": [
+            "enough of sth",
+            "enough to do sth"
+          ]
+        },
+        {
+          "gw": "TOO MUCH",
+          "lv": "B1",
+          "def": "used to say that you want something unpleasant to stop",
+          "vi": "đủ rồi, quá đủ",
+          "ex": [
+            {
+              "en": "I've had enough of your excuses!",
+              "vi": "Tôi chịu đủ mấy lời bào chữa của anh rồi!"
+            },
+            {
+              "en": "That's enough! Stop arguing.",
+              "vi": "Đủ rồi! Thôi cãi nhau đi."
+            }
+          ],
+          "pat": [
+            "have had enough (of sth/sb)"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "TO THE NECESSARY DEGREE",
+          "lv": "A1",
+          "def": "to the necessary degree; as much as needed",
+          "vi": "đủ (đứng sau tính từ, trạng từ)",
+          "ex": [
+            {
+              "en": "Are you old enough to drive?",
+              "vi": "Em đủ tuổi lái xe chưa?"
+            },
+            {
+              "en": "She didn't run fast enough.",
+              "vi": "Cô ấy chạy không đủ nhanh."
+            }
+          ],
+          "pat": [
+            "adj/adv + enough",
+            "adj + enough + to do sth",
+            "adj + enough + for sb"
+          ]
+        },
+        {
+          "gw": "FAIRLY",
+          "lv": "B2",
+          "def": "fairly, but not very",
+          "vi": "khá, tương đối",
+          "ex": [
+            {
+              "en": "The hotel was nice enough, but the food was bad.",
+              "vi": "Khách sạn cũng khá ổn, nhưng đồ ăn tệ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "fair enough",
+          "def": "used to say something is reasonable",
+          "vi": "cũng được, hợp lý",
+          "ex": "\"I can't come today.\" \"Fair enough.\""
+        },
+        {
+          "p": "strangely/funnily enough",
+          "def": "used to say something is surprising",
+          "vi": "lạ thay, buồn cười là",
+          "ex": "Funnily enough, I was just thinking about you."
+        },
+        {
+          "p": "sure enough",
+          "def": "as expected",
+          "vi": "quả nhiên",
+          "ex": "I said it would rain, and sure enough, it did."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "sufficient",
+    "plenty"
+  ],
+  "opp": [],
+  "note": "Vị trí quan trọng: enough đứng TRƯỚC danh từ (enough money) nhưng đứng SAU tính từ/trạng từ (old enough, fast enough). KHÔNG nói \"enough old\"."
+}

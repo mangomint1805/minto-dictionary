@@ -1,0 +1,205 @@
+{
+  "w": "home",
+  "uk": "/həʊm/",
+  "us": "/hoʊm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WHERE YOU LIVE",
+          "lv": "A1",
+          "gram": "[C or U]",
+          "def": "the house, flat, etc. where you live, especially with your family",
+          "vi": "nhà, tổ ấm",
+          "ex": [
+            {
+              "en": "I stayed at home all weekend.",
+              "vi": "Tôi ở nhà cả cuối tuần."
+            },
+            {
+              "en": "They have a beautiful home by the lake.",
+              "vi": "Họ có ngôi nhà đẹp bên hồ."
+            }
+          ],
+          "pat": [
+            "at home",
+            "leave home",
+            "feel at home"
+          ],
+          "col": [
+            {
+              "t": "Động từ + home",
+              "w": [
+                "leave",
+                "build",
+                "buy",
+                "make sth your",
+                "work from"
+              ]
+            },
+            {
+              "t": "Tính từ + home",
+              "w": [
+                "family",
+                "new",
+                "happy",
+                "comfortable"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ORIGIN",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the place where you come from or feel you belong",
+          "vi": "quê nhà, quê hương",
+          "ex": [
+            {
+              "en": "I've lived in Saigon for years, but Hue is still home.",
+              "vi": "Tôi sống ở Sài Gòn nhiều năm, nhưng Huế vẫn là quê nhà."
+            },
+            {
+              "en": "Vietnam is home to many rare animals.",
+              "vi": "Việt Nam là nơi sinh sống của nhiều loài động vật quý hiếm."
+            }
+          ],
+          "pat": [
+            "be home to sth"
+          ]
+        },
+        {
+          "gw": "CARE CENTRE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a place where people or animals who need care live",
+          "vi": "trại, nhà (dưỡng lão…)",
+          "ex": [
+            {
+              "en": "My grandmother lives in a care home.",
+              "vi": "Bà tôi sống ở viện dưỡng lão."
+            },
+            {
+              "en": "We got our cat from a home for lost animals.",
+              "vi": "Chúng tôi nhận nuôi mèo từ trại cứu hộ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "make yourself at home",
+          "def": "said to a guest to make them feel relaxed",
+          "vi": "cứ tự nhiên như ở nhà",
+          "ex": "Come in and make yourself at home."
+        },
+        {
+          "p": "home sweet home",
+          "def": "said when you are happy to be back home",
+          "vi": "nhà mình vẫn là nhất",
+          "ex": "After a long trip — home sweet home!"
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "TO HOME",
+          "lv": "A1",
+          "def": "to or at the place where you live",
+          "vi": "về nhà, ở nhà",
+          "ex": [
+            {
+              "en": "What time did you get home?",
+              "vi": "Mấy giờ bạn về đến nhà?"
+            },
+            {
+              "en": "I'm going home now.",
+              "vi": "Giờ tôi về nhà đây."
+            }
+          ],
+          "pat": [
+            "go/come/get/arrive home (KHÔNG có “to”)"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "OF HOME",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "connected with your home or your own country",
+          "vi": "tại nhà; trong nước; sân nhà",
+          "ex": [
+            {
+              "en": "Can I have your home address?",
+              "vi": "Cho tôi xin địa chỉ nhà bạn."
+            },
+            {
+              "en": "The home team won 2–0.",
+              "vi": "Đội chủ nhà thắng 2–0."
+            }
+          ],
+          "col": [
+            {
+              "t": "home + danh từ",
+              "w": [
+                "address",
+                "town",
+                "country",
+                "team",
+                "game",
+                "page"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "homed, homed, homing",
+      "senses": [
+        {
+          "gw": "FIND",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to move directly towards a target",
+          "vi": "nhắm thẳng tới, tập trung vào",
+          "ex": [
+            {
+              "en": "The bird homed in on the fish.",
+              "vi": "Con chim lao thẳng vào con cá."
+            },
+            {
+              "en": "Scientists are homing in on a cure.",
+              "vi": "Các nhà khoa học đang tiến gần đến phương thuốc chữa trị."
+            }
+          ],
+          "pat": [
+            "home in on sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "homeless (adj)",
+    "homely (adj)",
+    "homesick (adj)",
+    "homework (n)"
+  ],
+  "syn": [
+    "house",
+    "residence",
+    "hometown"
+  ],
+  "opp": [],
+  "note": "go home / get home / come home — KHÔNG có “to” (KHÔNG nói “go to home”). Nhưng nói go to my house. house = ngôi nhà (toà nhà); home = nơi mình sống, tổ ấm."
+}

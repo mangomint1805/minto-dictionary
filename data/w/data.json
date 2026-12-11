@@ -1,0 +1,101 @@
+{
+  "w": "data",
+  "uk": "/ˈdeɪ.tə/",
+  "us": "/ˈdeɪ.t̬ə/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "INFORMATION",
+          "lv": "B1",
+          "gram": "[U or plural]",
+          "def": "facts or information, especially numbers, used to find out things or make decisions",
+          "vi": "dữ liệu, số liệu",
+          "ex": [
+            {
+              "en": "We collected data from 500 students.",
+              "vi": "Chúng tôi thu thập dữ liệu từ 500 học sinh."
+            },
+            {
+              "en": "The data shows that sales have increased.",
+              "vi": "Số liệu cho thấy doanh số đã tăng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + data",
+              "w": [
+                "collect",
+                "analyse",
+                "gather",
+                "store",
+                "share",
+                "use"
+              ]
+            },
+            {
+              "t": "Tính từ + data",
+              "w": [
+                "personal",
+                "accurate",
+                "raw",
+                "available",
+                "reliable"
+              ]
+            },
+            {
+              "t": "data + danh từ",
+              "w": [
+                "analysis",
+                "collection",
+                "protection",
+                "entry"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "information stored on a computer or sent over a network",
+          "vi": "dữ liệu (máy tính), dung lượng mạng",
+          "ex": [
+            {
+              "en": "I've used all my mobile data this month.",
+              "vi": "Tháng này tôi dùng hết dung lượng 4G rồi."
+            },
+            {
+              "en": "Back up your data regularly.",
+              "vi": "Hãy sao lưu dữ liệu thường xuyên."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + data",
+              "w": [
+                "mobile",
+                "personal",
+                "user"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "database (n)",
+    "datum (n, số ít – trang trọng)"
+  ],
+  "syn": [
+    "information",
+    "facts",
+    "figures",
+    "statistics"
+  ],
+  "opp": [],
+  "note": "\"data\" là danh từ không đếm được trong văn thông thường: \"The data shows…\", \"much data\". Trong văn khoa học có thể coi là số nhiều: \"The data show…\". KHÔNG nói \"a data\" hay \"datas\" ❌. Phát âm Anh-Mỹ có thể là /ˈdæt̬.ə/."
+}

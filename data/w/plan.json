@@ -1,0 +1,190 @@
+{
+  "w": "plan",
+  "uk": "/plæn/",
+  "us": "/plæn/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ARRANGEMENT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a set of decisions about how to do something in the future",
+          "vi": "kế hoạch, dự định",
+          "ex": [
+            {
+              "en": "What are your plans for the weekend?",
+              "vi": "Cuối tuần này bạn có dự định gì?"
+            },
+            {
+              "en": "The plan is to leave early and avoid the traffic.",
+              "vi": "Kế hoạch là đi sớm để tránh kẹt xe."
+            }
+          ],
+          "pat": [
+            "plan to do sth",
+            "plan for sth",
+            "plan of action"
+          ],
+          "col": [
+            {
+              "t": "Động từ + plan",
+              "w": [
+                "make",
+                "have",
+                "change",
+                "cancel",
+                "carry out",
+                "come up with"
+              ]
+            },
+            {
+              "t": "Tính từ + plan",
+              "w": [
+                "detailed",
+                "long-term",
+                "business",
+                "backup",
+                "original"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DRAWING",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a drawing that shows how a building, room or area is arranged, as seen from above",
+          "vi": "bản vẽ, sơ đồ",
+          "ex": [
+            {
+              "en": "The architect showed us the plans for the new library.",
+              "vi": "Kiến trúc sư cho chúng tôi xem bản vẽ thư viện mới."
+            },
+            {
+              "en": "Can you draw a floor plan of your flat?",
+              "vi": "Bạn vẽ sơ đồ mặt bằng căn hộ được không?"
+            }
+          ]
+        },
+        {
+          "gw": "PAYMENT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an arrangement for paying money regularly for a service or for the future",
+          "vi": "gói (cước, bảo hiểm…)",
+          "ex": [
+            {
+              "en": "I switched to a cheaper phone plan.",
+              "vi": "Tôi đã đổi sang gói cước điện thoại rẻ hơn."
+            },
+            {
+              "en": "Does your job offer a pension plan?",
+              "vi": "Công việc của bạn có chế độ lương hưu không?"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "go according to plan",
+          "def": "to happen in the way that was intended",
+          "vi": "diễn ra đúng kế hoạch",
+          "ex": "Nothing went according to plan that day."
+        },
+        {
+          "p": "plan B",
+          "def": "a second plan to use if the first one fails",
+          "vi": "phương án dự phòng",
+          "ex": "If it rains, we need a plan B."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "planned, planned, planning",
+      "senses": [
+        {
+          "gw": "DECIDE",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to think about and decide what you are going to do or how to do it",
+          "vi": "lên kế hoạch, dự định",
+          "ex": [
+            {
+              "en": "We're planning a trip to Da Lat.",
+              "vi": "Chúng tôi đang lên kế hoạch đi Đà Lạt."
+            },
+            {
+              "en": "I plan to study abroad next year.",
+              "vi": "Tôi dự định đi du học vào năm sau."
+            },
+            {
+              "en": "Are you planning on staying long?",
+              "vi": "Bạn định ở lâu không?"
+            }
+          ],
+          "pat": [
+            "plan sth",
+            "plan to do sth",
+            "plan on doing sth",
+            "plan for sth",
+            "plan what/how/where…"
+          ],
+          "col": [
+            {
+              "t": "plan + trạng từ",
+              "w": [
+                "carefully",
+                "ahead",
+                "in advance"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DESIGN",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to decide how something such as a building or town will be built or arranged",
+          "vi": "thiết kế, quy hoạch",
+          "ex": [
+            {
+              "en": "The new town was carefully planned.",
+              "vi": "Khu đô thị mới được quy hoạch cẩn thận."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "plan ahead",
+          "def": "to make plans before something happens",
+          "vi": "tính trước, lên kế hoạch trước",
+          "ex": "If you plan ahead, the holiday will be cheaper."
+        },
+        {
+          "p": "plan sth out",
+          "def": "to plan something in detail",
+          "vi": "lên kế hoạch chi tiết",
+          "ex": "Let's plan out our revision for the exam."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "planning (n)",
+    "planner (n)",
+    "planned (adj)",
+    "unplanned (adj)"
+  ],
+  "syn": [
+    "scheme",
+    "arrangement",
+    "intend"
+  ],
+  "opp": [],
+  "note": "Không nói \"I plan going…\" → I plan to go hoặc I'm planning on going. Nhớ gấp đôi chữ n: planned, planning."
+}

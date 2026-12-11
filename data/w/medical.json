@@ -1,0 +1,73 @@
+{
+  "w": "medical",
+  "uk": "/ˈmed.ɪ.kəl/",
+  "us": "/ˈmed.ɪ.kəl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CONNECTED WITH MEDICINE",
+          "lv": "B1",
+          "def": "connected with medicine and the treatment of illness and injury",
+          "vi": "(thuộc) y tế, y khoa",
+          "ex": [
+            {
+              "en": "She's a medical student.",
+              "vi": "Cô ấy là sinh viên y."
+            },
+            {
+              "en": "He needs urgent medical treatment.",
+              "vi": "Anh ấy cần được điều trị y tế khẩn cấp."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "treatment",
+                "care",
+                "help",
+                "condition",
+                "school",
+                "student",
+                "records"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: medicals",
+      "senses": [
+        {
+          "gw": "EXAMINATION",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(Anh-Anh) an examination of your body by a doctor to check your health",
+          "vi": "cuộc khám sức khoẻ",
+          "ex": [
+            {
+              "en": "You have to pass a medical before you start the job.",
+              "vi": "Bạn phải khám sức khoẻ đạt trước khi đi làm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "medicine (n)",
+    "medically (adv)",
+    "medication (n)"
+  ],
+  "syn": [
+    "clinical",
+    "health"
+  ],
+  "opp": [],
+  "note": "medical là tính từ; thuốc là medicine/medication. Nói \"medical check-up\" (khám sức khoẻ tổng quát), không nói \"health check medical\"."
+}

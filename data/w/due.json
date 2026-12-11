@@ -1,0 +1,141 @@
+{
+  "w": "due",
+  "uk": "/dʒuː/",
+  "us": "/duː/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "EXPECTED",
+          "lv": "B1",
+          "gram": "not before noun",
+          "def": "expected to happen or arrive at a particular time",
+          "vi": "dự kiến, theo kế hoạch",
+          "ex": [
+            {
+              "en": "The train is due at 10:30.",
+              "vi": "Tàu dự kiến đến lúc 10 giờ 30."
+            },
+            {
+              "en": "The baby is due next month.",
+              "vi": "Em bé dự sinh vào tháng sau."
+            },
+            {
+              "en": "My essay is due on Friday.",
+              "vi": "Hạn nộp bài luận của tôi là thứ Sáu."
+            }
+          ],
+          "pat": [
+            "be due to do sth",
+            "be due + thời gian"
+          ]
+        },
+        {
+          "gw": "BECAUSE OF",
+          "lv": "B2",
+          "def": "because of something",
+          "vi": "do, bởi vì",
+          "ex": [
+            {
+              "en": "The flight was cancelled due to bad weather.",
+              "vi": "Chuyến bay bị hủy do thời tiết xấu."
+            },
+            {
+              "en": "His success is due to hard work.",
+              "vi": "Thành công của anh ấy là nhờ chăm chỉ."
+            }
+          ],
+          "pat": [
+            "due to sth"
+          ]
+        },
+        {
+          "gw": "OWED",
+          "lv": "B2",
+          "def": "owed as a debt or a right",
+          "vi": "phải trả, đáng được hưởng",
+          "ex": [
+            {
+              "en": "The rent is due on the first of the month.",
+              "vi": "Tiền thuê nhà phải trả vào ngày mùng một hằng tháng."
+            },
+            {
+              "en": "I'm due a pay rise.",
+              "vi": "Tôi đáng được tăng lương rồi."
+            }
+          ],
+          "pat": [
+            "be due (to sb)"
+          ]
+        },
+        {
+          "gw": "SUITABLE",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "suitable or correct for a situation",
+          "vi": "thích đáng",
+          "ex": [
+            {
+              "en": "He was driving without due care.",
+              "vi": "Anh ta lái xe thiếu cẩn trọng cần thiết."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in due course",
+          "def": "at a suitable time in the future",
+          "vi": "vào thời điểm thích hợp",
+          "ex": "You will receive your results in due course."
+        },
+        {
+          "p": "with all due respect",
+          "def": "used before politely disagreeing",
+          "vi": "với tất cả sự tôn trọng",
+          "ex": "With all due respect, I think you're wrong."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PAYMENT",
+          "lv": "C1",
+          "gram": "[plural]",
+          "def": "money you pay to be a member of an organization",
+          "vi": "hội phí",
+          "ex": [
+            {
+              "en": "Members pay their dues every year.",
+              "vi": "Hội viên đóng hội phí hằng năm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "give sb their due",
+          "def": "to admit someone's good qualities",
+          "vi": "công nhận công lao của ai",
+          "ex": "To give him his due, he worked very hard."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "duly (adv)",
+    "overdue (adj)",
+    "undue (adj)"
+  ],
+  "syn": [
+    "expected",
+    "owed",
+    "because of"
+  ],
+  "opp": [],
+  "note": "\"due to\" + danh từ (due to the rain), KHÔNG + mệnh đề: \"due to it rained\" ❌ → \"because it rained\". \"be due to do sth\" = dự kiến làm: The meeting is due to start at 9."
+}

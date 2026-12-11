@@ -1,0 +1,114 @@
+{
+  "w": "evidence",
+  "uk": "/ˈev.ɪ.dəns/",
+  "us": "/ˈev.ə.dəns/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PROOF",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "facts or signs that show something is true",
+          "vi": "bằng chứng, chứng cứ",
+          "ex": [
+            {
+              "en": "There is no evidence that the drug is harmful.",
+              "vi": "Không có bằng chứng cho thấy thuốc này có hại."
+            },
+            {
+              "en": "Scientists have found new evidence of life on Mars.",
+              "vi": "Các nhà khoa học tìm thấy bằng chứng mới về sự sống trên sao Hoả."
+            }
+          ],
+          "pat": [
+            "evidence of/for sth",
+            "evidence that…"
+          ],
+          "col": [
+            {
+              "t": "Động từ + evidence",
+              "w": [
+                "find",
+                "provide",
+                "have",
+                "show",
+                "collect"
+              ]
+            },
+            {
+              "t": "Tính từ + evidence",
+              "w": [
+                "clear",
+                "strong",
+                "scientific",
+                "little",
+                "new"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COURT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "information used in a court of law to prove something",
+          "vi": "chứng cứ (trước toà)",
+          "ex": [
+            {
+              "en": "The police didn't have enough evidence to charge him.",
+              "vi": "Cảnh sát không có đủ chứng cứ để buộc tội anh ta."
+            },
+            {
+              "en": "She gave evidence at the trial.",
+              "vi": "Cô ấy ra làm chứng tại phiên toà."
+            }
+          ],
+          "pat": [
+            "give evidence"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be in evidence",
+          "def": "to be present and easy to see",
+          "vi": "hiện diện, dễ thấy",
+          "ex": "Police were very much in evidence on the streets."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "evidenced, evidenced, evidencing",
+      "senses": [
+        {
+          "gw": "SHOW",
+          "lv": "C2",
+          "gram": "[T usually passive]",
+          "def": "to show that something exists or is true (formal)",
+          "vi": "chứng tỏ",
+          "ex": [
+            {
+              "en": "His love of nature is evidenced in his paintings.",
+              "vi": "Tình yêu thiên nhiên của ông thể hiện qua các bức tranh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "evident (adj)",
+    "evidently (adv)"
+  ],
+  "syn": [
+    "proof",
+    "sign",
+    "indication"
+  ],
+  "opp": [],
+  "note": "evidence là danh từ KHÔNG đếm được: nói \"some evidence\", \"a piece of evidence\", KHÔNG nói \"an evidence\" hay \"evidences\"."
+}

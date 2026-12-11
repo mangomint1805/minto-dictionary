@@ -1,0 +1,222 @@
+{
+  "w": "welcome",
+  "uk": "/ˈwel.kəm/",
+  "us": "/ˈwel.kəm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "exclamation",
+      "senses": [
+        {
+          "gw": "GREETING",
+          "lv": "A1",
+          "def": "used to greet someone who has just arrived",
+          "vi": "chào mừng",
+          "ex": [
+            {
+              "en": "Welcome to Hanoi!",
+              "vi": "Chào mừng đến Hà Nội!"
+            },
+            {
+              "en": "Welcome back! How was your trip?",
+              "vi": "Mừng bạn trở về! Chuyến đi thế nào?"
+            },
+            {
+              "en": "Welcome home, darling.",
+              "vi": "Mừng em về nhà, em yêu."
+            }
+          ],
+          "pat": [
+            "Welcome to + nơi chốn",
+            "Welcome back/home"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "you're welcome",
+          "def": "a polite reply when someone thanks you",
+          "vi": "không có gì",
+          "ex": "'Thanks for your help.' 'You're welcome.'"
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "welcomed, welcomed, welcoming",
+      "senses": [
+        {
+          "gw": "GREET",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to meet and be friendly to someone who has just arrived",
+          "vi": "đón chào, tiếp đón",
+          "ex": [
+            {
+              "en": "The family welcomed us with a big meal.",
+              "vi": "Gia đình đón chúng tôi bằng một bữa ăn thịnh soạn."
+            },
+            {
+              "en": "Please welcome our special guest!",
+              "vi": "Xin chào đón vị khách đặc biệt của chúng ta!"
+            }
+          ],
+          "pat": [
+            "welcome sb (to sth)",
+            "welcome sb with sth"
+          ],
+          "col": [
+            {
+              "t": "welcome + trạng từ",
+              "w": [
+                "warmly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BE PLEASED ABOUT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to be pleased about something and want it to happen",
+          "vi": "hoan nghênh, đón nhận",
+          "ex": [
+            {
+              "en": "We welcome your comments.",
+              "vi": "Chúng tôi hoan nghênh ý kiến của bạn."
+            },
+            {
+              "en": "Parents welcomed the new school rules.",
+              "vi": "Phụ huynh hoan nghênh nội quy mới của trường."
+            }
+          ],
+          "col": [
+            {
+              "t": "welcome + danh từ",
+              "w": [
+                "a decision",
+                "news",
+                "ideas",
+                "suggestions",
+                "comments"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WANTED",
+          "lv": "B1",
+          "def": "if someone is welcome, people are pleased they are there",
+          "vi": "được chào đón",
+          "ex": [
+            {
+              "en": "You're always welcome at our house.",
+              "vi": "Nhà chúng tôi lúc nào cũng chào đón bạn."
+            },
+            {
+              "en": "They made me feel very welcome.",
+              "vi": "Họ làm tôi cảm thấy rất được chào đón."
+            }
+          ],
+          "pat": [
+            "make sb (feel) welcome",
+            "be welcome (at/in sth)"
+          ]
+        },
+        {
+          "gw": "PLEASANT",
+          "lv": "B2",
+          "def": "pleasant because it is needed or wanted",
+          "vi": "đáng hoan nghênh, dễ chịu",
+          "ex": [
+            {
+              "en": "The rain was a welcome change after the heat.",
+              "vi": "Cơn mưa là sự thay đổi dễ chịu sau đợt nắng nóng."
+            }
+          ],
+          "col": [
+            {
+              "t": "welcome + danh từ",
+              "w": [
+                "change",
+                "news",
+                "break",
+                "relief"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ALLOWED",
+          "lv": "B1",
+          "gram": "not before noun",
+          "def": "allowed to do or take something if you want",
+          "vi": "cứ tự nhiên (làm gì)",
+          "ex": [
+            {
+              "en": "You're welcome to use my bike.",
+              "vi": "Bạn cứ tự nhiên dùng xe đạp của tôi."
+            }
+          ],
+          "pat": [
+            "be welcome to do sth",
+            "be welcome to sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "GREETING",
+          "lv": "B1",
+          "gram": "[C usually singular]",
+          "def": "the way that people greet someone who arrives",
+          "vi": "sự đón tiếp",
+          "ex": [
+            {
+              "en": "We got a warm welcome from the villagers.",
+              "vi": "Chúng tôi được dân làng đón tiếp nồng hậu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + welcome",
+              "w": [
+                "warm",
+                "friendly",
+                "big",
+                "cold"
+              ]
+            },
+            {
+              "t": "Động từ + welcome",
+              "w": [
+                "give sb",
+                "receive",
+                "get"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "welcoming (adj)"
+  ],
+  "syn": [
+    "greet (v)",
+    "receive (v)"
+  ],
+  "opp": [
+    "unwelcome (adj)"
+  ],
+  "note": "Lỗi rất hay gặp: 'Welcome you to Vietnam' ✗ → 'Welcome to Vietnam' ✓. 'You're welcome' là câu đáp lời cảm ơn, KHÔNG dùng để chào khách. Viết welcome với MỘT chữ l."
+}

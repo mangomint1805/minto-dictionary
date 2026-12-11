@@ -1,0 +1,220 @@
+{
+  "w": "answer",
+  "uk": "/ˈɑːn.sər/",
+  "us": "/ˈæn.sɚ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: answers",
+      "senses": [
+        {
+          "gw": "REPLY",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "something you say or write when someone asks you a question",
+          "vi": "câu trả lời",
+          "ex": [
+            {
+              "en": "I asked her a question but she didn't give me an answer.",
+              "vi": "Tôi hỏi cô ấy nhưng cô ấy không trả lời."
+            },
+            {
+              "en": "The answer to your question is yes.",
+              "vi": "Câu trả lời cho câu hỏi của bạn là có."
+            }
+          ],
+          "pat": [
+            "answer to sth",
+            "in answer to sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + answer",
+              "w": [
+                "give",
+                "get",
+                "know",
+                "wait for"
+              ]
+            },
+            {
+              "t": "Tính từ + answer",
+              "w": [
+                "right",
+                "wrong",
+                "short",
+                "honest",
+                "clear"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN A TEST",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "the correct information that is needed in a test or exercise",
+          "vi": "đáp án",
+          "ex": [
+            {
+              "en": "Write your answers on the sheet.",
+              "vi": "Viết đáp án vào phiếu."
+            },
+            {
+              "en": "The answers are at the back of the book.",
+              "vi": "Đáp án ở cuối sách."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + answer",
+              "w": [
+                "correct",
+                "right",
+                "wrong"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SOLUTION",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a way of solving a problem",
+          "vi": "giải pháp, lời giải",
+          "ex": [
+            {
+              "en": "There's no easy answer to this problem.",
+              "vi": "Không có giải pháp dễ dàng cho vấn đề này."
+            },
+            {
+              "en": "More money isn't always the answer.",
+              "vi": "Thêm tiền không phải lúc nào cũng là giải pháp."
+            }
+          ],
+          "pat": [
+            "the answer to sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + answer",
+              "w": [
+                "easy",
+                "simple",
+                "perfect",
+                "obvious"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "answered, answered, answering",
+      "senses": [
+        {
+          "gw": "REPLY",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to say or write something when someone asks you a question",
+          "vi": "trả lời",
+          "ex": [
+            {
+              "en": "Please answer the question.",
+              "vi": "Hãy trả lời câu hỏi."
+            },
+            {
+              "en": "I asked him twice but he didn't answer.",
+              "vi": "Tôi hỏi hai lần mà anh ấy không trả lời."
+            }
+          ],
+          "pat": [
+            "answer sb",
+            "answer sth",
+            "answer that…"
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "a question",
+                "a letter",
+                "an email",
+                "a call"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PHONE/DOOR",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to pick up the phone when it rings or open the door when someone knocks",
+          "vi": "nghe (điện thoại), ra mở (cửa)",
+          "ex": [
+            {
+              "en": "Can you answer the phone, please?",
+              "vi": "Bạn nghe điện thoại giúp nhé?"
+            },
+            {
+              "en": "Nobody answered the door.",
+              "vi": "Không ai ra mở cửa."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "the phone",
+                "the door",
+                "a call"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEAL WITH",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to deal with a problem or criticism, or be suitable for a need",
+          "vi": "đáp ứng, giải đáp",
+          "ex": [
+            {
+              "en": "The new system answers our needs.",
+              "vi": "Hệ thống mới đáp ứng nhu cầu của chúng tôi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "answer back",
+          "def": "to reply rudely to someone in authority",
+          "vi": "cãi lại",
+          "ex": "Don't answer back to your teacher!"
+        },
+        {
+          "p": "answer for sth",
+          "def": "to be responsible for something bad",
+          "vi": "chịu trách nhiệm về",
+          "ex": "You'll have to answer for this mess."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "answerable (adj)"
+  ],
+  "syn": [
+    "reply",
+    "response",
+    "solution"
+  ],
+  "opp": [
+    "question",
+    "ask"
+  ],
+  "note": "answer là ngoại động từ: nói \"answer the question\", KHÔNG nói \"answer to the question\". Nhưng với danh từ: \"the answer TO the question\". Chữ w trong answer là âm câm."
+}

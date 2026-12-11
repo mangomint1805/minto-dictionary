@@ -1,0 +1,227 @@
+{
+  "w": "last",
+  "uk": "/lɑːst/",
+  "us": "/læst/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "determiner",
+      "senses": [
+        {
+          "gw": "MOST RECENT",
+          "lv": "A1",
+          "def": "the most recent, or the one before this one",
+          "vi": "trước, vừa qua",
+          "ex": [
+            {
+              "en": "I saw her last week.",
+              "vi": "Tôi gặp cô ấy tuần trước."
+            },
+            {
+              "en": "Did you go out last night?",
+              "vi": "Tối qua bạn có đi chơi không?"
+            }
+          ],
+          "pat": [
+            "last night/week/month/year (KHÔNG có “the”, KHÔNG có “in”)"
+          ]
+        },
+        {
+          "gw": "FINAL",
+          "lv": "A1",
+          "def": "coming at the end, after all the others",
+          "vi": "cuối cùng",
+          "ex": [
+            {
+              "en": "December is the last month of the year.",
+              "vi": "Tháng Mười Hai là tháng cuối cùng của năm."
+            },
+            {
+              "en": "We caught the last bus home.",
+              "vi": "Chúng tôi bắt chuyến xe buýt cuối cùng về nhà."
+            }
+          ],
+          "pat": [
+            "the last + noun + to do sth"
+          ]
+        },
+        {
+          "gw": "REMAINING",
+          "lv": "A2",
+          "def": "only remaining",
+          "vi": "còn lại cuối cùng",
+          "ex": [
+            {
+              "en": "Can I have the last piece of cake?",
+              "vi": "Cho mình miếng bánh cuối được không?"
+            },
+            {
+              "en": "That's my last chance.",
+              "vi": "Đó là cơ hội cuối cùng của tôi."
+            }
+          ]
+        },
+        {
+          "gw": "LEAST LIKELY",
+          "lv": "B2",
+          "def": "the least expected or suitable",
+          "vi": "(người/việc) không ai ngờ nhất",
+          "ex": [
+            {
+              "en": "She's the last person I'd ask for help.",
+              "vi": "Cô ấy là người cuối cùng tôi muốn nhờ giúp."
+            },
+            {
+              "en": "The last thing I want is to upset you.",
+              "vi": "Điều tôi không muốn nhất là làm bạn buồn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "AFTER OTHERS",
+          "lv": "A2",
+          "def": "after everyone or everything else",
+          "vi": "sau cùng, cuối cùng",
+          "ex": [
+            {
+              "en": "He finished last in the race.",
+              "vi": "Anh ấy về cuối trong cuộc đua."
+            },
+            {
+              "en": "Add the salt last.",
+              "vi": "Cho muối vào sau cùng."
+            }
+          ]
+        },
+        {
+          "gw": "MOST RECENTLY",
+          "lv": "B1",
+          "def": "most recently",
+          "vi": "lần gần nhất",
+          "ex": [
+            {
+              "en": "When did you last see him?",
+              "vi": "Lần cuối bạn gặp anh ấy là khi nào?"
+            },
+            {
+              "en": "I last went to the dentist two years ago.",
+              "vi": "Lần gần nhất tôi đi nha sĩ là hai năm trước."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at last",
+          "def": "finally, after a long time",
+          "vi": "cuối cùng thì",
+          "ex": "At last, the rain stopped."
+        },
+        {
+          "p": "last but not least",
+          "def": "used to introduce the final person or thing, which is just as important",
+          "vi": "cuối cùng nhưng không kém phần quan trọng",
+          "ex": "Last but not least, thank you to my parents."
+        },
+        {
+          "p": "the last minute",
+          "def": "the latest possible time",
+          "vi": "phút chót",
+          "ex": "He always does his homework at the last minute."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FINAL ONE",
+          "lv": "B1",
+          "gram": "the last [S]",
+          "def": "the final person or thing, or the only one left",
+          "vi": "người/cái cuối cùng",
+          "ex": [
+            {
+              "en": "She was the last to leave.",
+              "vi": "Cô ấy là người về cuối cùng."
+            },
+            {
+              "en": "That's the last of the milk.",
+              "vi": "Đó là chỗ sữa cuối cùng."
+            }
+          ],
+          "pat": [
+            "the last to do sth",
+            "the last of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "lasted, lasted, lasting",
+      "senses": [
+        {
+          "gw": "CONTINUE",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to continue for a period of time",
+          "vi": "kéo dài",
+          "ex": [
+            {
+              "en": "The film lasts two hours.",
+              "vi": "Bộ phim dài hai tiếng."
+            },
+            {
+              "en": "The good weather won't last.",
+              "vi": "Thời tiết đẹp sẽ không kéo dài đâu."
+            }
+          ],
+          "pat": [
+            "last (for) + time"
+          ]
+        },
+        {
+          "gw": "BE ENOUGH",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to be enough for someone for a period of time; to stay in good condition",
+          "vi": "đủ dùng; bền",
+          "ex": [
+            {
+              "en": "This money will last me a week.",
+              "vi": "Số tiền này đủ cho tôi tiêu một tuần."
+            },
+            {
+              "en": "These shoes are made to last.",
+              "vi": "Đôi giày này được làm rất bền."
+            }
+          ],
+          "pat": [
+            "last (sb) + time"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lastly (adv)",
+    "lasting (adj)",
+    "everlasting (adj)"
+  ],
+  "syn": [
+    "final",
+    "previous",
+    "continue"
+  ],
+  "opp": [
+    "first",
+    "next"
+  ],
+  "note": "Nói last week / last year (KHÔNG “the last week”, KHÔNG “in last year”). the last week = bảy ngày vừa qua — nghĩa khác. Phân biệt at last (cuối cùng thì — sau chờ đợi) và finally / lastly (cuối cùng — liệt kê)."
+}

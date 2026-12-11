@@ -1,0 +1,115 @@
+{
+  "w": "health",
+  "uk": "/helθ/",
+  "us": "/helθ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CONDITION OF BODY",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the condition of your body or mind, and how well or ill you are",
+          "vi": "sức khỏe",
+          "ex": [
+            {
+              "en": "Smoking is bad for your health.",
+              "vi": "Hút thuốc có hại cho sức khỏe."
+            },
+            {
+              "en": "My grandmother is in good health.",
+              "vi": "Bà tôi khỏe mạnh."
+            }
+          ],
+          "pat": [
+            "in good/poor health"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + health",
+              "w": [
+                "good",
+                "poor",
+                "mental",
+                "physical",
+                "public"
+              ]
+            },
+            {
+              "t": "Động từ + health",
+              "w": [
+                "improve",
+                "damage",
+                "affect",
+                "protect"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SERVICE",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the activity of providing medical care",
+          "vi": "y tế, chăm sóc sức khỏe",
+          "ex": [
+            {
+              "en": "She works in health care.",
+              "vi": "Cô ấy làm trong ngành y tế."
+            }
+          ],
+          "col": [
+            {
+              "t": "health + danh từ",
+              "w": [
+                "care",
+                "service",
+                "insurance",
+                "centre",
+                "problem"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUCCESS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "how successful something is, especially an economy or organization",
+          "vi": "tình trạng (kinh tế, tổ chức)",
+          "ex": [
+            {
+              "en": "the health of the economy",
+              "vi": "tình trạng sức khỏe của nền kinh tế"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "to your health",
+          "def": "said before drinking to wish someone good health",
+          "vi": "chúc sức khỏe",
+          "ex": "Cheers — to your health!"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "healthy (adj)",
+    "unhealthy (adj)",
+    "healthily (adv)",
+    "heal (v)"
+  ],
+  "syn": [
+    "fitness",
+    "wellbeing"
+  ],
+  "opp": [
+    "illness",
+    "sickness"
+  ],
+  "note": "Health là danh từ (sức khỏe), healthy là tính từ (khỏe mạnh): Vegetables are good for your health / Vegetables are healthy. KHÔNG nói \"I am health\"."
+}

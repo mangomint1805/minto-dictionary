@@ -1,0 +1,207 @@
+{
+  "w": "well",
+  "uk": "/wel/",
+  "us": "/wel/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adverb",
+      "forms": "better, best",
+      "senses": [
+        {
+          "gw": "IN A GOOD WAY",
+          "lv": "A1",
+          "def": "in a good or successful way",
+          "vi": "tốt, giỏi, hay",
+          "ex": [
+            {
+              "en": "She speaks English very well.",
+              "vi": "Cô ấy nói tiếng Anh rất giỏi."
+            },
+            {
+              "en": "Did you sleep well?",
+              "vi": "Bạn ngủ ngon không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + well",
+              "w": [
+                "very",
+                "really",
+                "quite",
+                "extremely",
+                "pretty"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPLETELY",
+          "lv": "A2",
+          "def": "completely or to a great degree",
+          "vi": "rõ, kỹ, hoàn toàn",
+          "ex": [
+            {
+              "en": "I know him well.",
+              "vi": "Tôi biết rõ anh ấy."
+            },
+            {
+              "en": "Mix the eggs and flour well.",
+              "vi": "Trộn đều trứng và bột."
+            }
+          ]
+        },
+        {
+          "gw": "VERY",
+          "lv": "B1",
+          "def": "very much; by a large amount",
+          "vi": "rất, hẳn",
+          "ex": [
+            {
+              "en": "The film was well worth watching.",
+              "vi": "Bộ phim rất đáng xem."
+            },
+            {
+              "en": "She arrived well before the start.",
+              "vi": "Cô ấy đến sớm hơn giờ bắt đầu khá lâu."
+            }
+          ],
+          "pat": [
+            "well + above/below/before/after",
+            "well worth (doing) sth"
+          ]
+        },
+        {
+          "gw": "PROBABLY",
+          "lv": "B2",
+          "def": "used with may, might or could to show something is likely",
+          "vi": "rất có thể",
+          "ex": [
+            {
+              "en": "You may well be right.",
+              "vi": "Có thể bạn nói đúng đấy."
+            },
+            {
+              "en": "It could well rain later.",
+              "vi": "Lát nữa rất có thể trời mưa."
+            }
+          ],
+          "pat": [
+            "may/might/could well do sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "as well",
+          "def": "also",
+          "vi": "cũng",
+          "ex": "I'd like a coffee and a cake as well."
+        },
+        {
+          "p": "as well as",
+          "def": "in addition to",
+          "vi": "cũng như, ngoài ra còn",
+          "ex": "She speaks French as well as English."
+        },
+        {
+          "p": "well done!",
+          "def": "said to praise someone",
+          "vi": "Làm tốt lắm!",
+          "ex": "You passed? Well done!"
+        },
+        {
+          "p": "might as well",
+          "def": "used to say something is the best thing to do because there is no better choice",
+          "vi": "chi bằng, cũng nên",
+          "ex": "The bus isn't coming — we might as well walk."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "better, best",
+      "senses": [
+        {
+          "gw": "HEALTHY",
+          "lv": "A1",
+          "gram": "not before noun",
+          "def": "healthy; not ill",
+          "vi": "khoẻ",
+          "ex": [
+            {
+              "en": "“How are you?” “Very well, thanks.”",
+              "vi": "“Bạn khoẻ không?” “Khoẻ lắm, cảm ơn.”"
+            },
+            {
+              "en": "I don't feel well today.",
+              "vi": "Hôm nay tôi thấy không khoẻ."
+            }
+          ],
+          "pat": [
+            "feel/look/get well"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "exclamation",
+      "senses": [
+        {
+          "gw": "PAUSE",
+          "lv": "A2",
+          "def": "used to pause, to start speaking, or to show surprise or doubt",
+          "vi": "à, ừm, chà",
+          "ex": [
+            {
+              "en": "Well, I think we should go now.",
+              "vi": "À, tôi nghĩ chúng ta nên đi thôi."
+            },
+            {
+              "en": "Well, well! Look who's here!",
+              "vi": "Chà chà! Xem ai đến này!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WATER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a deep hole in the ground from which people get water or oil",
+          "vi": "giếng",
+          "ex": [
+            {
+              "en": "The village gets its water from a well.",
+              "vi": "Làng lấy nước từ giếng."
+            },
+            {
+              "en": "They are drilling a new oil well.",
+              "vi": "Họ đang khoan một giếng dầu mới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wellness (n)",
+    "well-known (adj)",
+    "well-paid (adj)"
+  ],
+  "syn": [
+    "skilfully",
+    "healthy",
+    "thoroughly"
+  ],
+  "opp": [
+    "badly",
+    "ill"
+  ],
+  "note": "well là trạng từ của good: He plays well (KHÔNG “plays good”). Nhưng với nghĩa sức khoẻ, well là tính từ: I'm well. as well thường đứng cuối câu, còn also đứng trước động từ chính."
+}

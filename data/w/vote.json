@@ -1,0 +1,166 @@
+{
+  "w": "vote",
+  "uk": "/vəʊt/",
+  "us": "/voʊt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "voted, voted, voting",
+      "senses": [
+        {
+          "gw": "CHOOSE",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to show your choice officially in an election or meeting, for example by marking a paper or raising your hand",
+          "vi": "bỏ phiếu, bầu",
+          "ex": [
+            {
+              "en": "Who did you vote for?",
+              "vi": "Bạn đã bầu cho ai?"
+            },
+            {
+              "en": "Most people voted against the plan.",
+              "vi": "Phần lớn mọi người bỏ phiếu phản đối kế hoạch."
+            }
+          ],
+          "pat": [
+            "vote for sb/sth",
+            "vote against sb/sth",
+            "vote on sth",
+            "vote to do sth",
+            "vote (that)…"
+          ]
+        },
+        {
+          "gw": "CHOOSE AS BEST",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to choose someone or something as the best in a public poll",
+          "vi": "bình chọn",
+          "ex": [
+            {
+              "en": "She was voted best actress.",
+              "vi": "Cô ấy được bình chọn là nữ diễn viên xuất sắc nhất."
+            }
+          ],
+          "pat": [
+            "be voted + noun/adj"
+          ]
+        },
+        {
+          "gw": "SUGGEST",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to suggest something (informal)",
+          "vi": "đề nghị (thân mật)",
+          "ex": [
+            {
+              "en": "I vote we go to the beach.",
+              "vi": "Mình đề nghị đi biển đi."
+            }
+          ],
+          "pat": [
+            "vote (that)…"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "vote sb in/out",
+          "def": "to choose / remove someone from a position by voting",
+          "vi": "bầu lên / bỏ phiếu bãi nhiệm",
+          "ex": "The mayor was voted out last year."
+        },
+        {
+          "p": "vote with your feet",
+          "def": "to show you don't like something by leaving or not using it",
+          "vi": "phản đối bằng cách bỏ đi",
+          "ex": "Customers voted with their feet and went elsewhere."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CHOICE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a choice that someone makes in an election or meeting",
+          "vi": "lá phiếu, phiếu bầu",
+          "ex": [
+            {
+              "en": "She won by 200 votes.",
+              "vi": "Cô ấy thắng với cách biệt 200 phiếu."
+            },
+            {
+              "en": "Every vote counts.",
+              "vi": "Mỗi lá phiếu đều quan trọng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + vote",
+              "w": [
+                "cast",
+                "get",
+                "win",
+                "lose",
+                "count"
+              ]
+            },
+            {
+              "t": "Tính từ + vote",
+              "w": [
+                "majority",
+                "popular",
+                "final"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DECISION",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a way of deciding something by asking people to vote",
+          "vi": "cuộc bỏ phiếu, biểu quyết",
+          "ex": [
+            {
+              "en": "Let's have a vote on it.",
+              "vi": "Chúng ta biểu quyết việc này đi."
+            }
+          ],
+          "pat": [
+            "have/take/hold a vote on sth",
+            "put sth to the vote"
+          ]
+        },
+        {
+          "gw": "RIGHT",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "the right to vote",
+          "vi": "quyền bầu cử",
+          "ex": [
+            {
+              "en": "Women got the vote in 1918 in Britain.",
+              "vi": "Phụ nữ Anh có quyền bầu cử vào năm 1918."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "voter (noun)",
+    "voting (noun)"
+  ],
+  "syn": [
+    "elect",
+    "ballot"
+  ],
+  "opp": [],
+  "note": "Bầu cho ai: \"vote FOR sb\" (KHÔNG \"vote sb\" theo nghĩa bỏ phiếu ủng hộ). Biểu quyết về việc gì: \"vote ON sth\"."
+}

@@ -1,0 +1,92 @@
+{
+  "w": "movie",
+  "uk": "/ˈmuː.vi/",
+  "us": "/ˈmuː.vi/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: movies",
+      "senses": [
+        {
+          "gw": "FILM",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "(especially Anh-Mỹ) a story shown in moving pictures on a screen, in a cinema or on TV",
+          "vi": "phim, bộ phim",
+          "ex": [
+            {
+              "en": "Let's watch a movie tonight.",
+              "vi": "Tối nay xem phim đi."
+            },
+            {
+              "en": "It's one of my favourite movies.",
+              "vi": "Đó là một trong những phim tôi thích nhất."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + movie",
+              "w": [
+                "watch",
+                "see",
+                "make",
+                "direct",
+                "star in"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + movie",
+              "w": [
+                "horror",
+                "action",
+                "good",
+                "new",
+                "animated"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CINEMA",
+          "lv": "A2",
+          "gram": "the movies [plural]",
+          "def": "(Anh-Mỹ) the cinema",
+          "vi": "rạp chiếu phim",
+          "ex": [
+            {
+              "en": "We went to the movies on Saturday.",
+              "vi": "Thứ Bảy chúng tôi đi xem phim ở rạp."
+            }
+          ],
+          "pat": [
+            "go to the movies"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "movie star",
+          "def": "a famous film actor or actress",
+          "vi": "ngôi sao điện ảnh",
+          "ex": "She dreamed of becoming a movie star."
+        },
+        {
+          "p": "movie theater",
+          "def": "(Anh-Mỹ) a cinema",
+          "vi": "rạp chiếu phim",
+          "ex": "The movie theater is next to the mall."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "moviegoer (n)"
+  ],
+  "syn": [
+    "film",
+    "picture"
+  ],
+  "opp": [],
+  "note": "movie (Anh-Mỹ) = film (Anh-Anh). Nói \"watch a movie\" ở nhà/TV, \"see a movie\" ở rạp. Rạp phim: \"the movies / movie theater\" (Mỹ), \"the cinema\" (Anh)."
+}

@@ -1,0 +1,141 @@
+{
+  "w": "original",
+  "uk": "/əˈrɪdʒ.ən.əl/",
+  "us": "/əˈrɪdʒ.ən.əl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FIRST",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "existing at the beginning, before any changes",
+          "vi": "ban đầu, gốc",
+          "ex": [
+            {
+              "en": "The original plan was to go by train.",
+              "vi": "Kế hoạch ban đầu là đi tàu."
+            },
+            {
+              "en": "The house still has its original windows.",
+              "vi": "Ngôi nhà vẫn giữ những ô cửa sổ nguyên bản."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "plan",
+                "idea",
+                "version",
+                "owner",
+                "price"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NEW AND DIFFERENT",
+          "lv": "B1",
+          "def": "new, interesting and different from anything else",
+          "vi": "độc đáo, sáng tạo",
+          "ex": [
+            {
+              "en": "That's a very original idea.",
+              "vi": "Đó là một ý tưởng rất độc đáo."
+            },
+            {
+              "en": "She's one of the most original writers today.",
+              "vi": "Cô ấy là một trong những nhà văn sáng tạo nhất hiện nay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + original",
+              "w": [
+                "highly",
+                "truly",
+                "completely"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT COPIED",
+          "lv": "B2",
+          "def": "real, not a copy",
+          "vi": "nguyên bản, bản gốc",
+          "ex": [
+            {
+              "en": "Is this an original painting by Bui Xuan Phai?",
+              "vi": "Đây có phải bức tranh gốc của Bùi Xuân Phái không?"
+            },
+            {
+              "en": "Please bring your original documents.",
+              "vi": "Vui lòng mang theo giấy tờ bản gốc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: originals",
+      "senses": [
+        {
+          "gw": "NOT A COPY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a piece of work or document that is not a copy",
+          "vi": "bản gốc",
+          "ex": [
+            {
+              "en": "Keep the original and give me a copy.",
+              "vi": "Giữ bản gốc và đưa tôi bản sao."
+            },
+            {
+              "en": "The original is in a museum in Paris.",
+              "vi": "Bản gốc nằm trong một bảo tàng ở Paris."
+            }
+          ]
+        },
+        {
+          "gw": "LANGUAGE",
+          "lv": "B2",
+          "gram": "the original [S]",
+          "def": "the language a book or film was first written or made in",
+          "vi": "nguyên tác",
+          "ex": [
+            {
+              "en": "I read the novel in the original.",
+              "vi": "Tôi đọc tiểu thuyết bằng nguyên tác."
+            }
+          ],
+          "pat": [
+            "in the original"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "origin (n)",
+    "originally (adv)",
+    "originality (n)",
+    "originate (v)"
+  ],
+  "syn": [
+    "first",
+    "initial",
+    "creative",
+    "authentic"
+  ],
+  "opp": [
+    "copy",
+    "fake",
+    "unoriginal"
+  ],
+  "note": "originally nghĩa là \"lúc đầu, vốn là\" (I'm originally from Hue = Tôi gốc Huế), không phải \"một cách độc đáo\"."
+}

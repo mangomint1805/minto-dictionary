@@ -1,0 +1,220 @@
+{
+  "w": "sense",
+  "uk": "/sens/",
+  "us": "/sens/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: senses",
+      "senses": [
+        {
+          "gw": "ABILITY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "one of the five natural abilities of seeing, hearing, smelling, tasting and touching",
+          "vi": "giác quan",
+          "ex": [
+            {
+              "en": "Dogs have a very good sense of smell.",
+              "vi": "Chó có khứu giác rất tốt."
+            },
+            {
+              "en": "Humans have five senses.",
+              "vi": "Con người có năm giác quan."
+            }
+          ],
+          "pat": [
+            "sense of smell/taste/touch/sight/hearing"
+          ]
+        },
+        {
+          "gw": "FEELING",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "a feeling about something",
+          "vi": "cảm giác",
+          "ex": [
+            {
+              "en": "I had a sense that something was wrong.",
+              "vi": "Tôi có cảm giác có gì đó không ổn."
+            },
+            {
+              "en": "Finishing the race gave me a great sense of achievement.",
+              "vi": "Hoàn thành cuộc đua cho tôi cảm giác thành tựu lớn."
+            }
+          ],
+          "pat": [
+            "a sense of sth",
+            "a sense that…"
+          ],
+          "col": [
+            {
+              "t": "Cụm thường gặp",
+              "w": [
+                "sense of achievement",
+                "sense of relief",
+                "sense of security",
+                "sense of belonging"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UNDERSTANDING",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "an ability to understand or judge something",
+          "vi": "khả năng cảm nhận, óc (hài hước, phương hướng…)",
+          "ex": [
+            {
+              "en": "She has a great sense of humour.",
+              "vi": "Cô ấy rất có khiếu hài hước."
+            },
+            {
+              "en": "I have no sense of direction.",
+              "vi": "Tôi không có khả năng định hướng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Cụm thường gặp",
+              "w": [
+                "sense of humour",
+                "sense of direction",
+                "sense of responsibility",
+                "sense of style"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GOOD JUDGEMENT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "good judgement, especially about practical things",
+          "vi": "sự khôn ngoan, lý trí",
+          "ex": [
+            {
+              "en": "Nobody with any sense would go out in this storm.",
+              "vi": "Người có chút đầu óc sẽ không ra ngoài trong cơn bão này."
+            },
+            {
+              "en": "He had the sense to call the police.",
+              "vi": "Anh ấy đủ khôn ngoan để gọi cảnh sát."
+            }
+          ],
+          "pat": [
+            "have the sense to do sth"
+          ],
+          "col": [
+            {
+              "t": "Cụm thường gặp",
+              "w": [
+                "common sense",
+                "good sense"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEANING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "one of the meanings of a word or phrase",
+          "vi": "nghĩa",
+          "ex": [
+            {
+              "en": "This word has several senses.",
+              "vi": "Từ này có nhiều nghĩa."
+            },
+            {
+              "en": "I'm using the word in its broadest sense.",
+              "vi": "Tôi dùng từ này theo nghĩa rộng nhất."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + sense",
+              "w": [
+                "literal",
+                "broad",
+                "narrow",
+                "true"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "make sense",
+          "def": "to have a clear meaning or be a sensible thing to do",
+          "vi": "hợp lý, có nghĩa, dễ hiểu",
+          "ex": "This sentence doesn't make sense."
+        },
+        {
+          "p": "make sense of sth",
+          "def": "to understand something difficult",
+          "vi": "hiểu được",
+          "ex": "I can't make sense of these instructions."
+        },
+        {
+          "p": "in a sense",
+          "def": "in one way, but not completely",
+          "vi": "ở một khía cạnh nào đó",
+          "ex": "In a sense, we were both right."
+        },
+        {
+          "p": "come to your senses",
+          "def": "to start thinking sensibly again",
+          "vi": "tỉnh ngộ, tỉnh ra",
+          "ex": "He finally came to his senses and apologized."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "sensed, sensed, sensing",
+      "senses": [
+        {
+          "gw": "FEEL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to feel or understand something without being told",
+          "vi": "cảm nhận được, linh cảm",
+          "ex": [
+            {
+              "en": "She sensed that he was unhappy.",
+              "vi": "Cô ấy cảm nhận được anh ấy không vui."
+            },
+            {
+              "en": "Animals can sense danger.",
+              "vi": "Động vật có thể cảm nhận nguy hiểm."
+            }
+          ],
+          "pat": [
+            "sense sth",
+            "sense that…",
+            "sense sb doing sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sensible (adj)",
+    "sensitive (adj)",
+    "senseless (adj)",
+    "sensation (n)"
+  ],
+  "syn": [
+    "feeling",
+    "meaning",
+    "judgement"
+  ],
+  "opp": [
+    "nonsense"
+  ],
+  "note": "\"make sense\" (hợp lý) – không nói \"have sense\". sensible = biết điều, hợp lý; sensitive = nhạy cảm. Hai từ này người Việt rất hay nhầm."
+}

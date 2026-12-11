@@ -1,0 +1,100 @@
+{
+  "w": "west",
+  "uk": "/west/",
+  "us": "/west/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "lv": "A2",
+          "gram": "[U or S]",
+          "def": "the direction where the sun goes down in the evening",
+          "vi": "hướng tây, phía tây",
+          "ex": [
+            {
+              "en": "The sun sets in the west.",
+              "vi": "Mặt trời lặn ở hướng tây."
+            },
+            {
+              "en": "The village is about 20 km to the west of Hanoi.",
+              "vi": "Ngôi làng cách Hà Nội khoảng 20 km về phía tây."
+            }
+          ],
+          "pat": [
+            "in the west of sth",
+            "to the west of sth"
+          ]
+        },
+        {
+          "gw": "EUROPE AND AMERICA",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "the West: the countries of North America and western Europe",
+          "vi": "phương Tây",
+          "ex": [
+            {
+              "en": "Many young people move to the West to study.",
+              "vi": "Nhiều bạn trẻ sang phương Tây du học."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PART",
+          "lv": "A2",
+          "gram": "only before noun",
+          "def": "in or from the west",
+          "vi": "(phía) tây",
+          "ex": [
+            {
+              "en": "We stayed on the west coast.",
+              "vi": "Chúng tôi ở bờ biển phía tây."
+            },
+            {
+              "en": "A cold west wind was blowing.",
+              "vi": "Một cơn gió tây lạnh đang thổi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "TOWARDS",
+          "lv": "A2",
+          "def": "towards the west",
+          "vi": "về phía tây",
+          "ex": [
+            {
+              "en": "We drove west for two hours.",
+              "vi": "Chúng tôi lái xe về phía tây suốt hai tiếng."
+            },
+            {
+              "en": "Our bedroom faces west.",
+              "vi": "Phòng ngủ của chúng tôi quay về hướng tây."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "western (adj)",
+    "westward(s) (adv)",
+    "westerner (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "east"
+  ],
+  "note": "in the west of Vietnam = ở phía tây (bên trong) Việt Nam; to the west of Hanoi = về phía tây (bên ngoài) Hà Nội. \"West wind\" là gió thổi TỪ hướng tây."
+}

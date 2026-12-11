@@ -1,0 +1,145 @@
+{
+  "w": "send",
+  "uk": "/send/",
+  "us": "/send/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "sent, sent, sending",
+      "senses": [
+        {
+          "gw": "BY POST/EMAIL",
+          "lv": "A1",
+          "gram": "[T]",
+          "def": "to make a letter, message or parcel go somewhere by post, email, etc.",
+          "vi": "gửi",
+          "ex": [
+            {
+              "en": "I'll send you an email tomorrow.",
+              "vi": "Mai tôi sẽ gửi email cho bạn."
+            },
+            {
+              "en": "She sent a letter to her grandparents.",
+              "vi": "Cô ấy gửi thư cho ông bà."
+            }
+          ],
+          "pat": [
+            "send sb sth",
+            "send sth to sb"
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "an email",
+                "a message",
+                "a letter",
+                "a parcel",
+                "money"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MAKE SB GO",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to make someone go somewhere",
+          "vi": "cử, gửi (ai đi đâu)",
+          "ex": [
+            {
+              "en": "They sent their son to a school in Australia.",
+              "vi": "Họ cho con trai đi học ở Úc."
+            },
+            {
+              "en": "The teacher sent him home because he was ill.",
+              "vi": "Thầy giáo cho cậu ấy về nhà vì bị ốm."
+            }
+          ],
+          "pat": [
+            "send sb to sth",
+            "send sb to do sth",
+            "send sb home"
+          ]
+        },
+        {
+          "gw": "CAUSE TO MOVE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to cause something or someone to move quickly in a particular direction",
+          "vi": "làm (văng, bay…)",
+          "ex": [
+            {
+              "en": "The explosion sent glass flying everywhere.",
+              "vi": "Vụ nổ làm kính văng khắp nơi."
+            }
+          ],
+          "pat": [
+            "send sb/sth doing sth"
+          ]
+        },
+        {
+          "gw": "MAKE SB FEEL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to cause someone to be in a particular state",
+          "vi": "khiến ai (trở nên…)",
+          "ex": [
+            {
+              "en": "That music always sends me to sleep.",
+              "vi": "Bản nhạc đó luôn làm tôi buồn ngủ."
+            },
+            {
+              "en": "The news sent prices higher.",
+              "vi": "Tin tức đẩy giá lên cao."
+            }
+          ],
+          "pat": [
+            "send sb to sleep",
+            "send sb mad/crazy"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "send back",
+          "def": "to return something because it is wrong or damaged",
+          "vi": "gửi trả lại",
+          "ex": "I sent the shoes back because they were too big."
+        },
+        {
+          "p": "send for sb",
+          "def": "to ask someone to come",
+          "vi": "cho gọi, cho mời",
+          "ex": "We sent for a doctor."
+        },
+        {
+          "p": "send off",
+          "def": "(Anh-Anh) to post something; to order a player to leave the field",
+          "vi": "gửi đi; đuổi khỏi sân",
+          "ex": "He was sent off for a bad foul."
+        },
+        {
+          "p": "send out",
+          "def": "to send something to many people",
+          "vi": "gửi đi hàng loạt",
+          "ex": "We sent out 200 invitations."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sender (n)"
+  ],
+  "syn": [
+    "post",
+    "mail",
+    "dispatch"
+  ],
+  "opp": [
+    "receive",
+    "get"
+  ],
+  "note": "Hai cấu trúc: \"send sb sth\" hoặc \"send sth TO sb\" (không nói \"send to sb sth\"). Quá khứ là sent (không nói \"sended\")."
+}

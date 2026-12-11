@@ -1,0 +1,134 @@
+{
+  "w": "red",
+  "uk": "/red/",
+  "us": "/red/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "redder, reddest",
+      "senses": [
+        {
+          "gw": "COLOUR",
+          "lv": "A1",
+          "def": "having the colour of blood",
+          "vi": "đỏ",
+          "ex": [
+            {
+              "en": "She was wearing a red dress.",
+              "vi": "Cô ấy mặc váy đỏ."
+            },
+            {
+              "en": "Stop when the light is red.",
+              "vi": "Dừng lại khi đèn đỏ."
+            }
+          ]
+        },
+        {
+          "gw": "HAIR",
+          "lv": "A2",
+          "def": "(of hair) orange-brown",
+          "vi": "(tóc) hung đỏ",
+          "ex": [
+            {
+              "en": "He has red hair and freckles.",
+              "vi": "Cậu ấy có tóc đỏ hung và tàn nhang."
+            }
+          ]
+        },
+        {
+          "gw": "FACE",
+          "lv": "B1",
+          "def": "(of a face) pink because you are embarrassed or angry",
+          "vi": "đỏ mặt",
+          "ex": [
+            {
+              "en": "He went red when she smiled at him.",
+              "vi": "Cậu ấy đỏ mặt khi cô ấy cười với cậu."
+            },
+            {
+              "en": "Her eyes were red from crying.",
+              "vi": "Mắt cô ấy đỏ hoe vì khóc."
+            }
+          ],
+          "pat": [
+            "go/turn red"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "red tape",
+          "def": "official rules that seem unnecessary and slow things down",
+          "vi": "thủ tục hành chính rườm rà",
+          "ex": "We had to deal with a lot of red tape to get a visa."
+        },
+        {
+          "p": "catch sb red-handed",
+          "def": "to catch someone while they are doing something wrong",
+          "vi": "bắt quả tang",
+          "ex": "The thief was caught red-handed."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COLOUR",
+          "lv": "A1",
+          "gram": "[C or U]",
+          "def": "the colour of blood",
+          "vi": "màu đỏ",
+          "ex": [
+            {
+              "en": "Red is my favourite colour.",
+              "vi": "Màu đỏ là màu yêu thích của tôi."
+            },
+            {
+              "en": "The room was decorated in reds and golds.",
+              "vi": "Căn phòng được trang trí bằng các tông đỏ và vàng."
+            }
+          ]
+        },
+        {
+          "gw": "WINE",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "red wine",
+          "vi": "rượu vang đỏ",
+          "ex": [
+            {
+              "en": "Would you like a glass of red?",
+              "vi": "Bạn uống một ly vang đỏ nhé?"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in the red",
+          "def": "owing money to a bank",
+          "vi": "bị âm tiền, thua lỗ",
+          "ex": "My bank account is in the red again."
+        },
+        {
+          "p": "see red",
+          "def": "to become very angry",
+          "vi": "nổi giận",
+          "ex": "When he insulted my family, I saw red."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "redden (v)",
+    "reddish (adj)"
+  ],
+  "syn": [
+    "scarlet",
+    "crimson"
+  ],
+  "opp": [],
+  "note": "\"đỏ mặt\" = go red / turn red / blush – KHÔNG nói \"red face\" như động từ. \"in the red\" (thua lỗ) trái nghĩa với \"in the black\" (có lãi)."
+}

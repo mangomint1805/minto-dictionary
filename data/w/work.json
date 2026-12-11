@@ -1,0 +1,284 @@
+{
+  "w": "work",
+  "uk": "/wɜːk/",
+  "us": "/wɝːk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "worked, worked, working",
+      "senses": [
+        {
+          "gw": "JOB",
+          "lv": "A1",
+          "gram": "[I]",
+          "def": "to have a job; to do a job for money",
+          "vi": "làm việc, đi làm",
+          "ex": [
+            {
+              "en": "My sister works in a hospital.",
+              "vi": "Chị tôi làm việc ở bệnh viện."
+            },
+            {
+              "en": "He works for a big company.",
+              "vi": "Anh ấy làm cho một công ty lớn."
+            }
+          ],
+          "pat": [
+            "work as sth (làm nghề gì)",
+            "work for sb/a company",
+            "work in/at a place",
+            "work on sth"
+          ]
+        },
+        {
+          "gw": "EFFORT",
+          "lv": "A1",
+          "gram": "[I]",
+          "def": "to do something that needs effort",
+          "vi": "làm việc, học tập chăm chỉ",
+          "ex": [
+            {
+              "en": "If you work hard, you'll pass.",
+              "vi": "Nếu bạn chăm chỉ, bạn sẽ đỗ."
+            },
+            {
+              "en": "I'm working on my essay.",
+              "vi": "Tôi đang làm bài luận."
+            }
+          ],
+          "col": [
+            {
+              "t": "work + trạng từ",
+              "w": [
+                "hard",
+                "late",
+                "together",
+                "closely",
+                "full-time",
+                "part-time"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "OPERATE",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "(of a machine) to operate correctly",
+          "vi": "hoạt động, chạy",
+          "ex": [
+            {
+              "en": "The lift isn't working.",
+              "vi": "Thang máy không hoạt động."
+            },
+            {
+              "en": "How does this machine work?",
+              "vi": "Máy này hoạt động thế nào?"
+            }
+          ]
+        },
+        {
+          "gw": "SUCCEED",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to be successful or have the result you want",
+          "vi": "hiệu quả, thành công",
+          "ex": [
+            {
+              "en": "The medicine didn't work.",
+              "vi": "Thuốc không có tác dụng."
+            },
+            {
+              "en": "Your plan will never work.",
+              "vi": "Kế hoạch của bạn sẽ không thành đâu."
+            }
+          ]
+        },
+        {
+          "gw": "USE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make a machine operate; to make someone work",
+          "vi": "vận hành, sử dụng (máy); bắt làm việc",
+          "ex": [
+            {
+              "en": "Do you know how to work the coffee machine?",
+              "vi": "Bạn biết dùng máy pha cà phê không?"
+            },
+            {
+              "en": "The coach works the players very hard.",
+              "vi": "Huấn luyện viên bắt cầu thủ tập rất nặng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "work out",
+          "def": "to do exercise to make your body strong",
+          "vi": "tập thể dục",
+          "ex": "I work out at the gym three times a week."
+        },
+        {
+          "p": "work sth out",
+          "def": "to find the answer to something; to understand",
+          "vi": "tìm ra, giải ra",
+          "ex": "I can't work out this maths problem."
+        },
+        {
+          "p": "work out (well/badly)",
+          "def": "to happen or develop in a particular way",
+          "vi": "diễn ra, kết thúc (tốt/xấu)",
+          "ex": "Don't worry — everything will work out."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "JOB",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "a job, or the place where you do your job",
+          "vi": "công việc; nơi làm việc",
+          "ex": [
+            {
+              "en": "I start work at eight.",
+              "vi": "Tôi bắt đầu làm lúc tám giờ."
+            },
+            {
+              "en": "She's still at work.",
+              "vi": "Cô ấy vẫn đang ở chỗ làm."
+            }
+          ],
+          "pat": [
+            "at work",
+            "go to work",
+            "after/before work",
+            "out of work (thất nghiệp)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + work",
+              "w": [
+                "start",
+                "finish",
+                "look for",
+                "find",
+                "go to",
+                "leave"
+              ]
+            },
+            {
+              "t": "Tính từ + work",
+              "w": [
+                "full-time",
+                "part-time",
+                "paid",
+                "voluntary"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EFFORT",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "activity that needs effort, or the things you have done or made",
+          "vi": "việc, bài làm, công sức",
+          "ex": [
+            {
+              "en": "I have a lot of work to do today.",
+              "vi": "Hôm nay tôi có nhiều việc phải làm."
+            },
+            {
+              "en": "The teacher was pleased with my work.",
+              "vi": "Cô giáo hài lòng với bài làm của tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + work",
+              "w": [
+                "hard",
+                "good",
+                "excellent",
+                "careful"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ART",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "something made by an artist, writer or musician",
+          "vi": "tác phẩm",
+          "ex": [
+            {
+              "en": "This is one of Van Gogh's most famous works.",
+              "vi": "Đây là một trong những tác phẩm nổi tiếng nhất của Van Gogh."
+            },
+            {
+              "en": "The museum has works by local artists.",
+              "vi": "Bảo tàng có tác phẩm của các nghệ sĩ địa phương."
+            }
+          ],
+          "pat": [
+            "a work of art"
+          ]
+        },
+        {
+          "gw": "BUILDING",
+          "lv": "B2",
+          "gram": "[plural]",
+          "def": "building or repair activity",
+          "vi": "công trình (đang làm)",
+          "ex": [
+            {
+              "en": "There are road works on the bridge.",
+              "vi": "Trên cầu đang làm đường."
+            },
+            {
+              "en": "The works will take six months.",
+              "vi": "Công trình sẽ kéo dài sáu tháng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "get to work",
+          "def": "to start doing something",
+          "vi": "bắt tay vào làm",
+          "ex": "Let's get to work."
+        },
+        {
+          "p": "in work / out of work",
+          "def": "having / not having a job",
+          "vi": "có việc / thất nghiệp",
+          "ex": "He's been out of work since March."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "worker (n)",
+    "working (adj)",
+    "workable (adj)",
+    "workplace (n)"
+  ],
+  "syn": [
+    "job",
+    "labour",
+    "operate",
+    "function"
+  ],
+  "opp": [
+    "rest",
+    "play"
+  ],
+  "note": "work (công việc) là danh từ KHÔNG đếm được: a lot of work (KHÔNG “a work”, “many works”). Muốn đếm dùng a job. works (số nhiều) chỉ nghĩa “tác phẩm” hoặc “công trình”."
+}

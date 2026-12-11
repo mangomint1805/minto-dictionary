@@ -1,0 +1,129 @@
+{
+  "w": "friend",
+  "uk": "/frend/",
+  "us": "/frend/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: friends",
+      "senses": [
+        {
+          "gw": "PERSON YOU LIKE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a person you know well and like, who is not part of your family",
+          "vi": "bạn, bạn bè",
+          "ex": [
+            {
+              "en": "She's my best friend.",
+              "vi": "Cô ấy là bạn thân nhất của tôi."
+            },
+            {
+              "en": "I'm going out with friends tonight.",
+              "vi": "Tối nay tôi đi chơi với bạn bè."
+            }
+          ],
+          "pat": [
+            "a friend of mine/yours…",
+            "be friends with sb"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + friend",
+              "w": [
+                "best",
+                "close",
+                "good",
+                "old",
+                "childhood"
+              ]
+            },
+            {
+              "t": "Động từ + friend",
+              "w": [
+                "make",
+                "have",
+                "become",
+                "meet"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUPPORTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "someone who supports an organization or idea",
+          "vi": "người ủng hộ",
+          "ex": [
+            {
+              "en": "She's a friend of the environment.",
+              "vi": "Cô ấy là người bảo vệ môi trường."
+            }
+          ]
+        },
+        {
+          "gw": "ON SOCIAL MEDIA",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "someone you are connected to on a social media website",
+          "vi": "bạn (trên mạng xã hội)",
+          "ex": [
+            {
+              "en": "I have 500 friends on Facebook.",
+              "vi": "Tôi có 500 bạn trên Facebook."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "make friends (with sb)",
+          "def": "to start a friendship",
+          "vi": "kết bạn",
+          "ex": "It's easy to make friends at university."
+        },
+        {
+          "p": "a friend in need is a friend indeed",
+          "def": "a true friend helps you when you need it",
+          "vi": "hoạn nạn mới biết bạn hiền",
+          "ex": "He helped me — a friend in need is a friend indeed."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "friended, friended, friending",
+      "senses": [
+        {
+          "gw": "SOCIAL MEDIA",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to add someone as a friend on a social media website",
+          "vi": "kết bạn (trên mạng)",
+          "ex": [
+            {
+              "en": "He friended me on Facebook.",
+              "vi": "Anh ấy kết bạn với tôi trên Facebook."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "friendly (adj)",
+    "friendship (n)",
+    "unfriendly (adj)",
+    "befriend (v)"
+  ],
+  "syn": [
+    "mate (Anh-Anh)",
+    "buddy (Anh-Mỹ)"
+  ],
+  "opp": [
+    "enemy"
+  ],
+  "note": "\"Kết bạn\" = make friends (luôn số nhiều): I made friends with her (KHÔNG nói \"make friend\" hay \"make a friend with\"). \"Một người bạn của tôi\" = a friend of mine (KHÔNG nói \"a friend of me\")."
+}

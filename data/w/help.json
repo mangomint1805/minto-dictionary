@@ -1,0 +1,209 @@
+{
+  "w": "help",
+  "uk": "/help/",
+  "us": "/help/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "helped, helped, helping",
+      "senses": [
+        {
+          "gw": "MAKE EASIER",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to make it easier for someone to do something",
+          "vi": "giúp, giúp đỡ",
+          "ex": [
+            {
+              "en": "Can you help me with my homework?",
+              "vi": "Bạn giúp mình làm bài tập được không?"
+            },
+            {
+              "en": "He helped me (to) carry the boxes.",
+              "vi": "Anh ấy giúp tôi khiêng mấy cái hộp."
+            }
+          ],
+          "pat": [
+            "help sb (to) do sth",
+            "help sb with sth",
+            "help (to) do sth"
+          ]
+        },
+        {
+          "gw": "IMPROVE",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to make a situation better or easier",
+          "vi": "giúp ích, có tác dụng",
+          "ex": [
+            {
+              "en": "Drinking water helps if you have a headache.",
+              "vi": "Uống nước giúp ích khi bạn đau đầu."
+            },
+            {
+              "en": "Crying won't help.",
+              "vi": "Khóc cũng chẳng giải quyết được gì."
+            }
+          ]
+        },
+        {
+          "gw": "SERVE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to take food or drink for yourself; to serve",
+          "vi": "tự lấy (đồ ăn), cứ tự nhiên",
+          "ex": [
+            {
+              "en": "Help yourself to some cake.",
+              "vi": "Cứ tự nhiên lấy bánh nhé."
+            },
+            {
+              "en": "Please help yourselves.",
+              "vi": "Mọi người cứ tự nhiên."
+            }
+          ],
+          "pat": [
+            "help yourself (to sth)"
+          ]
+        },
+        {
+          "gw": "AVOID",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "can't help = to be unable to stop yourself doing something",
+          "vi": "không nhịn được, không thể không",
+          "ex": [
+            {
+              "en": "I couldn't help laughing.",
+              "vi": "Tôi không nhịn được cười."
+            },
+            {
+              "en": "I can't help it if he's angry.",
+              "vi": "Anh ta giận thì tôi cũng chịu thôi."
+            }
+          ],
+          "pat": [
+            "can't/couldn't help doing sth",
+            "can't help it"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "help (sb) out",
+          "def": "to help someone, especially in a difficult situation",
+          "vi": "giúp một tay",
+          "ex": "My parents helped me out when I lost my job."
+        },
+        {
+          "p": "Can I help you?",
+          "def": "said by shop staff to offer help",
+          "vi": "Tôi giúp gì được cho anh/chị?",
+          "ex": "Good morning. Can I help you?"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SUPPORT",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the act of helping someone, or the things you do to help",
+          "vi": "sự giúp đỡ",
+          "ex": [
+            {
+              "en": "Thanks for your help.",
+              "vi": "Cảm ơn bạn đã giúp."
+            },
+            {
+              "en": "Do you need any help?",
+              "vi": "Bạn có cần giúp gì không?"
+            }
+          ],
+          "pat": [
+            "help with sth",
+            "with the help of sb/sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + help",
+              "w": [
+                "need",
+                "ask for",
+                "get",
+                "offer",
+                "give",
+                "call for"
+              ]
+            },
+            {
+              "t": "Tính từ + help",
+              "w": [
+                "professional",
+                "medical",
+                "financial",
+                "great"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "USEFUL",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "someone or something that is useful",
+          "vi": "sự trợ giúp hữu ích",
+          "ex": [
+            {
+              "en": "You've been a great help.",
+              "vi": "Bạn đã giúp tôi rất nhiều."
+            },
+            {
+              "en": "The map wasn't much help.",
+              "vi": "Tấm bản đồ chẳng giúp được mấy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "exclamation",
+      "senses": [
+        {
+          "gw": "DANGER",
+          "lv": "A2",
+          "def": "shouted when you are in danger",
+          "vi": "Cứu (tôi) với!",
+          "ex": [
+            {
+              "en": "Help! I can't swim!",
+              "vi": "Cứu với! Tôi không biết bơi!"
+            },
+            {
+              "en": "Someone shouted “Help!”",
+              "vi": "Có ai đó hét lên “Cứu với!”"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "helpful (adj)",
+    "helpless (adj)",
+    "helper (n)",
+    "helping (n)"
+  ],
+  "syn": [
+    "assist",
+    "aid",
+    "support"
+  ],
+  "opp": [
+    "hinder"
+  ],
+  "note": "help là danh từ không đếm được: a lot of help (KHÔNG “a help” khi nói chung, KHÔNG “helps”). help sb do sth hoặc help sb to do sth đều đúng — KHÔNG nói “help sb doing sth”."
+}

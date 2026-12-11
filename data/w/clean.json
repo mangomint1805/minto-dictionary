@@ -1,0 +1,235 @@
+{
+  "w": "clean",
+  "uk": "/kliːn/",
+  "us": "/kliːn/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "cleaner, cleanest",
+      "senses": [
+        {
+          "gw": "NOT DIRTY",
+          "lv": "A1",
+          "def": "not dirty",
+          "vi": "sạch",
+          "ex": [
+            {
+              "en": "Are your hands clean?",
+              "vi": "Tay con sạch chưa?"
+            },
+            {
+              "en": "Keep your room clean and tidy.",
+              "vi": "Giữ phòng sạch sẽ gọn gàng nhé."
+            },
+            {
+              "en": "We need clean water to live.",
+              "vi": "Chúng ta cần nước sạch để sống."
+            }
+          ],
+          "col": [
+            {
+              "t": "clean + danh từ",
+              "w": [
+                "water",
+                "air",
+                "clothes",
+                "hands",
+                "towel"
+              ]
+            },
+            {
+              "t": "Động từ + clean",
+              "w": [
+                "keep",
+                "wipe",
+                "wash sth"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NEW / UNUSED",
+          "lv": "A2",
+          "def": "not used yet",
+          "vi": "mới, chưa dùng",
+          "ex": [
+            {
+              "en": "Start on a clean page.",
+              "vi": "Bắt đầu sang một trang giấy mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "clean + danh từ",
+              "w": [
+                "sheet of paper",
+                "page",
+                "plate"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NO CRIME",
+          "lv": "B2",
+          "def": "showing that you have not done anything illegal",
+          "vi": "trong sạch, không tiền án",
+          "ex": [
+            {
+              "en": "He has a clean driving licence.",
+              "vi": "Anh ấy có bằng lái không bị phạt lần nào."
+            }
+          ],
+          "col": [
+            {
+              "t": "clean + danh từ",
+              "w": [
+                "record",
+                "licence",
+                "criminal record"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT HARMFUL",
+          "lv": "B2",
+          "def": "not causing pollution",
+          "vi": "sạch (không gây ô nhiễm)",
+          "ex": [
+            {
+              "en": "Solar power is a clean source of energy.",
+              "vi": "Năng lượng mặt trời là nguồn năng lượng sạch."
+            }
+          ],
+          "col": [
+            {
+              "t": "clean + danh từ",
+              "w": [
+                "energy",
+                "fuel",
+                "technology"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FAIR",
+          "lv": "B2",
+          "def": "fair and following the rules",
+          "vi": "sạch, đẹp (thi đấu)",
+          "ex": [
+            {
+              "en": "It was a clean game with no fouls.",
+              "vi": "Đó là trận đấu đẹp, không có lỗi nào."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "come clean",
+          "def": "to tell the truth about something you have kept secret",
+          "vi": "thú nhận",
+          "ex": "He finally came clean about the money."
+        },
+        {
+          "p": "a clean slate",
+          "def": "a chance to start again without past mistakes",
+          "vi": "cơ hội làm lại từ đầu",
+          "ex": "The new job gave her a clean slate."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "cleaned, cleaned, cleaning",
+      "senses": [
+        {
+          "gw": "REMOVE DIRT",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to remove the dirt from something",
+          "vi": "lau chùi, dọn dẹp, làm sạch",
+          "ex": [
+            {
+              "en": "I clean my room every Saturday.",
+              "vi": "Thứ Bảy nào tôi cũng dọn phòng."
+            },
+            {
+              "en": "Don't forget to clean your teeth.",
+              "vi": "Đừng quên đánh răng nhé."
+            }
+          ],
+          "pat": [
+            "clean sth",
+            "clean sth with sth"
+          ],
+          "col": [
+            {
+              "t": "clean + danh từ",
+              "w": [
+                "the house",
+                "the floor",
+                "the windows",
+                "your teeth",
+                "the car"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "clean (sth) up",
+          "def": "to make a place clean and tidy",
+          "vi": "dọn dẹp sạch sẽ",
+          "ex": "Let's clean up after the party."
+        },
+        {
+          "p": "clean sth out",
+          "def": "to clean the inside of something completely",
+          "vi": "dọn sạch bên trong",
+          "ex": "I cleaned out the fridge."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ACT OF CLEANING",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "an act of cleaning something (mainly UK)",
+          "vi": "sự lau chùi, sự dọn dẹp",
+          "ex": [
+            {
+              "en": "The kitchen needs a good clean.",
+              "vi": "Bếp cần được dọn dẹp kỹ."
+            }
+          ],
+          "pat": [
+            "give sth a clean"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cleaner (n)",
+    "cleaning (n)",
+    "cleanliness (n)",
+    "cleanly (adv)"
+  ],
+  "syn": [
+    "tidy",
+    "wash (v)",
+    "pure"
+  ],
+  "opp": [
+    "dirty"
+  ],
+  "note": "'Dọn phòng' = clean (up) the room / tidy the room. 'Đánh răng' = brush/clean your teeth (KHÔNG 'wash your teeth'). Clean = làm sạch bụi bẩn, tidy = xếp gọn gàng."
+}

@@ -1,0 +1,104 @@
+{
+  "w": "provide",
+  "uk": "/prəˈvaɪd/",
+  "us": "/prəˈvaɪd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "provided, provided, providing",
+      "senses": [
+        {
+          "gw": "GIVE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to give someone something they need or want, or make it available",
+          "vi": "cung cấp",
+          "ex": [
+            {
+              "en": "The hotel provides free breakfast.",
+              "vi": "Khách sạn cung cấp bữa sáng miễn phí."
+            },
+            {
+              "en": "The school provides students with laptops.",
+              "vi": "Nhà trường cấp laptop cho học sinh."
+            },
+            {
+              "en": "We provide support to new staff.",
+              "vi": "Chúng tôi hỗ trợ nhân viên mới."
+            }
+          ],
+          "pat": [
+            "provide sth for sb",
+            "provide sb with sth",
+            "provide sth to sb"
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "information",
+                "support",
+                "service",
+                "help",
+                "food",
+                "evidence"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SAY IN LAW",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(of a law or agreement) to say that something will or must happen",
+          "vi": "quy định",
+          "ex": [
+            {
+              "en": "The contract provides that rent is paid monthly.",
+              "vi": "Hợp đồng quy định tiền thuê trả hàng tháng."
+            }
+          ],
+          "pat": [
+            "provide that…"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "provide for sb",
+          "def": "to give someone the money and things they need to live",
+          "vi": "chu cấp, nuôi",
+          "ex": "He works hard to provide for his family."
+        },
+        {
+          "p": "provide for sth",
+          "def": "to plan for something that might happen",
+          "vi": "dự phòng cho",
+          "ex": "The budget provides for a rise in prices."
+        },
+        {
+          "p": "provided/providing (that)",
+          "def": "only if",
+          "vi": "miễn là, với điều kiện",
+          "ex": "You can go out provided that you finish your homework."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "provider (n)",
+    "provision (n)",
+    "provided (conj)"
+  ],
+  "syn": [
+    "supply",
+    "give",
+    "offer"
+  ],
+  "opp": [
+    "withhold",
+    "take"
+  ],
+  "note": "Hai cấu trúc: \"provide sb WITH sth\" hoặc \"provide sth FOR/TO sb\". KHÔNG nói \"provide sb sth\" (sai), cũng không nói \"provide sth sb\"."
+}

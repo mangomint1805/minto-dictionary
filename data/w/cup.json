@@ -1,0 +1,131 @@
+{
+  "w": "cup",
+  "uk": "/kʌp/",
+  "us": "/kʌp/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CONTAINER",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a small round container with a handle, used for drinking hot drinks",
+          "vi": "tách, chén, cốc",
+          "ex": [
+            {
+              "en": "Would you like a cup of tea?",
+              "vi": "Bạn uống một tách trà nhé?"
+            },
+            {
+              "en": "She put the cups on the table.",
+              "vi": "Cô ấy đặt mấy cái tách lên bàn."
+            }
+          ],
+          "pat": [
+            "a cup of sth"
+          ],
+          "col": [
+            {
+              "t": "cup of + danh từ",
+              "w": [
+                "tea",
+                "coffee",
+                "hot chocolate"
+              ]
+            },
+            {
+              "t": "Động từ + cup",
+              "w": [
+                "have",
+                "make",
+                "pour",
+                "drink"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRIZE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a large metal cup given as a prize in a competition, or the competition itself",
+          "vi": "cúp; giải đấu (cúp)",
+          "ex": [
+            {
+              "en": "Who won the World Cup in 2022?",
+              "vi": "Ai vô địch World Cup năm 2022?"
+            },
+            {
+              "en": "The team lifted the cup after the final.",
+              "vi": "Đội bóng nâng cúp sau trận chung kết."
+            }
+          ]
+        },
+        {
+          "gw": "MEASUREMENT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a unit used to measure food in cooking, about 240 ml",
+          "vi": "cốc (đơn vị đo trong nấu ăn)",
+          "ex": [
+            {
+              "en": "Add two cups of flour.",
+              "vi": "Thêm hai cốc bột mì."
+            }
+          ]
+        },
+        {
+          "gw": "SHAPE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "something shaped like a cup",
+          "vi": "vật hình chén; cúp áo ngực",
+          "ex": [
+            {
+              "en": "an egg cup",
+              "vi": "cái đế đựng trứng"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "not my cup of tea",
+          "def": "not something I like or am interested in",
+          "vi": "không phải sở thích của tôi",
+          "ex": "Horror films are not my cup of tea."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "cupped, cupped, cupping",
+      "senses": [
+        {
+          "gw": "HANDS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make your hands into a round shape, or to hold something in this way",
+          "vi": "khum tay; nâng bằng hai tay",
+          "ex": [
+            {
+              "en": "She cupped his face in her hands.",
+              "vi": "Cô ấy nâng khuôn mặt anh bằng hai tay."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cupboard (noun)",
+    "cupful (noun)"
+  ],
+  "syn": [
+    "mug"
+  ],
+  "opp": [],
+  "note": "Phân biệt: cup (tách có quai, uống đồ nóng) – glass (cốc thuỷ tinh, đồ lạnh) – mug (cốc to có quai)."
+}

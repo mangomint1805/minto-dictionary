@@ -1,0 +1,219 @@
+{
+  "w": "live",
+  "uk": "/lɪv/, /laɪv/",
+  "us": "/lɪv/, /laɪv/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "lived, lived, living",
+      "senses": [
+        {
+          "gw": "HAVE HOME",
+          "lv": "A1",
+          "gram": "[I]",
+          "def": "to have your home in a particular place",
+          "vi": "sống, ở",
+          "ex": [
+            {
+              "en": "I live in Ho Chi Minh City.",
+              "vi": "Tôi sống ở Thành phố Hồ Chí Minh."
+            },
+            {
+              "en": "She lives with her parents.",
+              "vi": "Cô ấy sống với bố mẹ."
+            }
+          ],
+          "pat": [
+            "live in/at/near…",
+            "live with sb"
+          ]
+        },
+        {
+          "gw": "BE ALIVE",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to be alive or stay alive",
+          "vi": "sống, còn sống",
+          "ex": [
+            {
+              "en": "My grandfather lived to 95.",
+              "vi": "Ông tôi sống tới 95 tuổi."
+            },
+            {
+              "en": "Plants can't live without water.",
+              "vi": "Cây không sống được nếu thiếu nước."
+            }
+          ],
+          "pat": [
+            "live to (age)",
+            "live for (time)"
+          ]
+        },
+        {
+          "gw": "WAY OF LIFE",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to have a particular type of life",
+          "vi": "sống (theo cách nào đó)",
+          "ex": [
+            {
+              "en": "They live a simple life in the countryside.",
+              "vi": "Họ sống cuộc đời giản dị ở quê."
+            },
+            {
+              "en": "He lived happily with his family.",
+              "vi": "Ông ấy sống hạnh phúc với gia đình."
+            }
+          ],
+          "pat": [
+            "live a … life"
+          ],
+          "col": [
+            {
+              "t": "live + trạng từ",
+              "w": [
+                "happily",
+                "simply",
+                "comfortably",
+                "alone"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to have enough money to pay for the things you need",
+          "vi": "sống bằng, kiếm sống",
+          "ex": [
+            {
+              "en": "It's hard to live on a student's income.",
+              "vi": "Sống bằng thu nhập sinh viên thật khó."
+            }
+          ],
+          "pat": [
+            "live on sth",
+            "live off sth/sb"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "live on sth",
+          "def": "to eat only a particular food; to have a certain amount of money to buy things",
+          "vi": "sống nhờ vào",
+          "ex": "She lives on bread and coffee."
+        },
+        {
+          "p": "live up to sth",
+          "def": "to be as good as people expected",
+          "vi": "đáp ứng được (kỳ vọng)",
+          "ex": "The film didn't live up to my expectations."
+        },
+        {
+          "p": "live with sth",
+          "def": "to accept a difficult situation",
+          "vi": "chấp nhận, sống chung với",
+          "ex": "You just have to live with it."
+        },
+        {
+          "p": "live together",
+          "def": "to share a home as a couple",
+          "vi": "sống chung",
+          "ex": "They lived together before they got married."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT RECORDED",
+          "lv": "B1",
+          "def": "happening or broadcast at the same time as it is done, not recorded",
+          "vi": "trực tiếp",
+          "ex": [
+            {
+              "en": "We watched the match live on TV.",
+              "vi": "Chúng tôi xem trận đấu truyền hình trực tiếp."
+            },
+            {
+              "en": "The band plays live music every Friday.",
+              "vi": "Ban nhạc chơi nhạc sống mỗi tối thứ Sáu."
+            }
+          ],
+          "col": [
+            {
+              "t": "live + danh từ",
+              "w": [
+                "music",
+                "broadcast",
+                "show",
+                "performance",
+                "stream"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ALIVE",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "alive, not dead",
+          "vi": "sống, còn sống",
+          "ex": [
+            {
+              "en": "The shop sells live fish.",
+              "vi": "Cửa hàng bán cá sống."
+            }
+          ]
+        },
+        {
+          "gw": "ELECTRICITY",
+          "lv": "C1",
+          "def": "carrying electricity",
+          "vi": "có điện",
+          "ex": [
+            {
+              "en": "Don't touch that wire — it's live.",
+              "vi": "Đừng chạm vào dây đó, có điện đấy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "AS IT HAPPENS",
+          "lv": "B1",
+          "def": "broadcast at the same time as it happens",
+          "vi": "(phát) trực tiếp",
+          "ex": [
+            {
+              "en": "The concert will be shown live.",
+              "vi": "Buổi hòa nhạc sẽ được phát trực tiếp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "life (n)",
+    "living (n, adj)",
+    "alive (adj)",
+    "lively (adj)"
+  ],
+  "syn": [
+    "reside",
+    "exist"
+  ],
+  "opp": [
+    "die"
+  ],
+  "note": "Động từ đọc /lɪv/, tính từ (live music, live show) đọc /laɪv/. Nói \"I live in Hanoi\" — dùng thì hiện tại đơn, KHÔNG nói \"I am live in Hanoi\"."
+}

@@ -1,0 +1,181 @@
+{
+  "w": "bill",
+  "uk": "/bɪl/",
+  "us": "/bɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bills",
+      "senses": [
+        {
+          "gw": "PAYMENT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a piece of paper that shows how much you must pay for something",
+          "vi": "hoá đơn",
+          "ex": [
+            {
+              "en": "Can we have the bill, please?",
+              "vi": "Cho chúng tôi xin hoá đơn."
+            },
+            {
+              "en": "I forgot to pay the electricity bill.",
+              "vi": "Tôi quên trả tiền điện."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bill",
+              "w": [
+                "pay",
+                "get",
+                "split",
+                "receive"
+              ]
+            },
+            {
+              "t": "Danh từ + bill",
+              "w": [
+                "phone",
+                "electricity",
+                "water",
+                "gas",
+                "hospital"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "(Anh-Mỹ) a piece of paper money",
+          "vi": "tờ tiền, giấy bạc",
+          "ex": [
+            {
+              "en": "He paid with a twenty-dollar bill.",
+              "vi": "Anh ấy trả bằng tờ hai mươi đô."
+            }
+          ],
+          "pat": [
+            "a ten-dollar bill"
+          ]
+        },
+        {
+          "gw": "LAW",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a written plan for a new law, which is discussed in parliament",
+          "vi": "dự luật",
+          "ex": [
+            {
+              "en": "Parliament passed the bill last week.",
+              "vi": "Quốc hội đã thông qua dự luật tuần trước."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bill",
+              "w": [
+                "pass",
+                "introduce",
+                "approve",
+                "reject"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BIRD",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a bird's beak",
+          "vi": "mỏ chim",
+          "ex": [
+            {
+              "en": "The bird held a fish in its bill.",
+              "vi": "Con chim ngậm một con cá trong mỏ."
+            }
+          ]
+        },
+        {
+          "gw": "PROGRAMME",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a list of performers in a show",
+          "vi": "chương trình (biểu diễn)",
+          "ex": [
+            {
+              "en": "Who's top of the bill tonight?",
+              "vi": "Tối nay ai là nghệ sĩ chính?"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "foot the bill",
+          "def": "to pay for something, often something expensive",
+          "vi": "trả tiền, gánh chi phí",
+          "ex": "Who's going to foot the bill?"
+        },
+        {
+          "p": "fit/fill the bill",
+          "def": "to be suitable for a need",
+          "vi": "đáp ứng đúng yêu cầu",
+          "ex": "This small car fits the bill perfectly."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "billed, billed, billing",
+      "senses": [
+        {
+          "gw": "ASK FOR PAYMENT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to send someone a bill asking them to pay",
+          "vi": "gửi hoá đơn, tính tiền",
+          "ex": [
+            {
+              "en": "The hotel billed me for two nights.",
+              "vi": "Khách sạn tính tiền tôi hai đêm."
+            }
+          ],
+          "pat": [
+            "bill sb for sth"
+          ]
+        },
+        {
+          "gw": "ADVERTISE",
+          "lv": "C1",
+          "gram": "[T usually passive]",
+          "def": "to describe or advertise someone or something in a particular way",
+          "vi": "quảng cáo là, được giới thiệu là",
+          "ex": [
+            {
+              "en": "The film is billed as the best comedy of the year.",
+              "vi": "Bộ phim được quảng cáo là phim hài hay nhất năm."
+            }
+          ],
+          "pat": [
+            "be billed as sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "billing (n)"
+  ],
+  "syn": [
+    "check (Anh-Mỹ)",
+    "invoice",
+    "note (Anh-Anh)",
+    "law"
+  ],
+  "opp": [],
+  "note": "Ở nhà hàng, người Anh nói \"the bill\", người Mỹ nói \"the check\". Tờ tiền: \"bill\" (Mỹ), \"note\" (Anh)."
+}

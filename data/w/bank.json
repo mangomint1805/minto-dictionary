@@ -1,0 +1,175 @@
+{
+  "w": "bank",
+  "uk": "/bæŋk/",
+  "us": "/bæŋk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: banks",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "an organization or building where people keep their money, borrow money, etc.",
+          "vi": "ngân hàng",
+          "ex": [
+            {
+              "en": "I need to go to the bank to get some cash.",
+              "vi": "Tôi cần ra ngân hàng rút ít tiền mặt."
+            },
+            {
+              "en": "She works for a big bank.",
+              "vi": "Cô ấy làm cho một ngân hàng lớn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Cụm thường gặp",
+              "w": [
+                "bank account",
+                "bank card",
+                "bank loan",
+                "bank transfer"
+              ]
+            },
+            {
+              "t": "Động từ + bank",
+              "w": [
+                "go to",
+                "borrow from",
+                "put money in"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RIVER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the land along the side of a river or lake",
+          "vi": "bờ (sông, hồ)",
+          "ex": [
+            {
+              "en": "We had a picnic on the bank of the river.",
+              "vi": "Chúng tôi đi picnic bên bờ sông."
+            },
+            {
+              "en": "The river burst its banks after the storm.",
+              "vi": "Sông tràn bờ sau cơn bão."
+            }
+          ],
+          "pat": [
+            "on the bank(s) of sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + bank",
+              "w": [
+                "river",
+                "west",
+                "east"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STORE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a place where something is stored to be used later",
+          "vi": "ngân hàng (máu, dữ liệu…), kho",
+          "ex": [
+            {
+              "en": "He gives blood to the blood bank every year.",
+              "vi": "Năm nào anh ấy cũng hiến máu cho ngân hàng máu."
+            },
+            {
+              "en": "The school has a question bank for tests.",
+              "vi": "Trường có ngân hàng câu hỏi cho các bài kiểm tra."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + bank",
+              "w": [
+                "blood",
+                "food",
+                "data",
+                "question"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ROW",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a row of similar things, such as machines",
+          "vi": "dãy, hàng",
+          "ex": [
+            {
+              "en": "There's a bank of computers in the library.",
+              "vi": "Trong thư viện có một dãy máy tính."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "break the bank",
+          "def": "to cost too much money",
+          "vi": "tốn quá nhiều tiền",
+          "ex": "A short trip won't break the bank."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "banked, banked, banking",
+      "senses": [
+        {
+          "gw": "KEEP MONEY",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to keep your money in a particular bank, or to put money in a bank",
+          "vi": "gửi tiền (vào ngân hàng)",
+          "ex": [
+            {
+              "en": "Who do you bank with?",
+              "vi": "Bạn dùng ngân hàng nào?"
+            },
+            {
+              "en": "She banked the cheque yesterday.",
+              "vi": "Hôm qua cô ấy đã gửi tấm séc vào ngân hàng."
+            }
+          ],
+          "pat": [
+            "bank with sb",
+            "bank sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "bank on sb/sth",
+          "def": "to depend on someone or something",
+          "vi": "trông cậy vào",
+          "ex": "Don't bank on getting a pay rise this year."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "banker (n)",
+    "banking (n)",
+    "bankrupt (adj)"
+  ],
+  "syn": [
+    "shore",
+    "store"
+  ],
+  "opp": [],
+  "note": "Bờ sông là \"bank\", còn bờ biển là \"coast/shore/beach\". \"bank on sth\" (trông cậy vào) là phrasal verb hay gặp trong văn nói."
+}

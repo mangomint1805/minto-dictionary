@@ -1,0 +1,187 @@
+{
+  "w": "code",
+  "uk": "/kəʊd/",
+  "us": "/koʊd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "instructions written in a computer language",
+          "vi": "mã (lập trình), code",
+          "ex": [
+            {
+              "en": "She writes code for an app.",
+              "vi": "Cô ấy viết code cho một ứng dụng."
+            },
+            {
+              "en": "There is a bug in the code.",
+              "vi": "Có một lỗi trong mã."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + code",
+              "w": [
+                "write",
+                "test",
+                "fix"
+              ]
+            },
+            {
+              "t": "Tính từ + code",
+              "w": [
+                "computer",
+                "source"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NUMBERS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a set of numbers or letters used to identify something or to get access",
+          "vi": "mã (số)",
+          "ex": [
+            {
+              "en": "Enter the code to unlock the door.",
+              "vi": "Nhập mã để mở khoá cửa."
+            },
+            {
+              "en": "What's the area code for Hanoi?",
+              "vi": "Mã vùng Hà Nội là gì?"
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + code",
+              "w": [
+                "area",
+                "post",
+                "zip (US)",
+                "discount",
+                "QR",
+                "security"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SECRET",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a system of words, letters or signs used to send secret messages",
+          "vi": "mật mã",
+          "ex": [
+            {
+              "en": "The message was written in code.",
+              "vi": "Tin nhắn được viết bằng mật mã."
+            },
+            {
+              "en": "They broke the enemy's code.",
+              "vi": "Họ đã giải được mật mã của địch."
+            }
+          ],
+          "pat": [
+            "in code"
+          ],
+          "col": [
+            {
+              "t": "Động từ + code",
+              "w": [
+                "break",
+                "crack",
+                "use"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RULES",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a set of rules about how people should behave or how something must be done",
+          "vi": "bộ quy tắc, quy định",
+          "ex": [
+            {
+              "en": "The school has a strict dress code.",
+              "vi": "Trường có quy định trang phục nghiêm ngặt."
+            },
+            {
+              "en": "a code of conduct",
+              "vi": "bộ quy tắc ứng xử"
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + code",
+              "w": [
+                "dress",
+                "building",
+                "highway"
+              ]
+            },
+            {
+              "t": "code of + danh từ",
+              "w": [
+                "conduct",
+                "practice",
+                "ethics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "coded, coded, coding",
+      "senses": [
+        {
+          "gw": "PROGRAM",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to write a computer program",
+          "vi": "lập trình, viết code",
+          "ex": [
+            {
+              "en": "He learned to code when he was twelve.",
+              "vi": "Cậu ấy học lập trình từ năm mười hai tuổi."
+            }
+          ]
+        },
+        {
+          "gw": "MARK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to mark something with a code so that it can be identified",
+          "vi": "mã hoá, đánh mã",
+          "ex": [
+            {
+              "en": "The files are colour-coded.",
+              "vi": "Các tập hồ sơ được đánh mã bằng màu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "coding (noun)",
+    "coder (noun)",
+    "decode (v)",
+    "encode (v)"
+  ],
+  "syn": [
+    "password",
+    "rules",
+    "program"
+  ],
+  "opp": [],
+  "note": "\"Code\" (lập trình) là danh từ không đếm được: \"write some code\" (KHÔNG \"write a code\" khi nói chung). \"Mã giảm giá\" = discount/promo code."
+}

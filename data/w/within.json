@@ -1,0 +1,104 @@
+{
+  "w": "within",
+  "uk": "/wɪˈðɪn/",
+  "us": "/wɪˈðɪn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "TIME",
+          "lv": "B1",
+          "def": "before a particular period of time has passed",
+          "vi": "trong vòng",
+          "ex": [
+            {
+              "en": "Please reply within three days.",
+              "vi": "Vui lòng trả lời trong vòng ba ngày."
+            },
+            {
+              "en": "He finished the work within an hour.",
+              "vi": "Anh ấy làm xong trong vòng một giờ."
+            }
+          ]
+        },
+        {
+          "gw": "DISTANCE",
+          "lv": "B1",
+          "def": "less than a particular distance from something",
+          "vi": "trong phạm vi, cách không quá",
+          "ex": [
+            {
+              "en": "The hotel is within walking distance of the beach.",
+              "vi": "Khách sạn cách bãi biển một quãng đi bộ."
+            },
+            {
+              "en": "We live within 5 km of the city centre.",
+              "vi": "Chúng tôi sống cách trung tâm không quá 5 km."
+            }
+          ],
+          "pat": [
+            "within (distance) of sth",
+            "within walking distance"
+          ]
+        },
+        {
+          "gw": "LIMITS",
+          "lv": "B2",
+          "def": "not outside the limits of something",
+          "vi": "trong giới hạn, trong khuôn khổ",
+          "ex": [
+            {
+              "en": "Try to stay within your budget.",
+              "vi": "Cố gắng chi tiêu trong ngân sách."
+            },
+            {
+              "en": "That's within the rules.",
+              "vi": "Điều đó nằm trong quy định."
+            }
+          ]
+        },
+        {
+          "gw": "INSIDE",
+          "lv": "C1",
+          "def": "inside a group, area or organization",
+          "vi": "bên trong, trong nội bộ",
+          "ex": [
+            {
+              "en": "There are problems within the company.",
+              "vi": "Có vấn đề trong nội bộ công ty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "INSIDE",
+          "lv": "C1",
+          "def": "inside (formal)",
+          "vi": "bên trong",
+          "ex": [
+            {
+              "en": "Apply within.",
+              "vi": "Liên hệ bên trong."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "inside",
+    "in"
+  ],
+  "opp": [
+    "outside",
+    "beyond"
+  ],
+  "note": "Phân biệt: \"within two days\" = trong vòng hai ngày (không quá hai ngày); \"in two days\" = hai ngày nữa (sau hai ngày). The parcel will arrive within 3 days ≠ in 3 days."
+}

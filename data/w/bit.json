@@ -1,0 +1,109 @@
+{
+  "w": "bit",
+  "uk": "/bɪt/",
+  "us": "/bɪt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bits",
+      "senses": [
+        {
+          "gw": "A LITTLE",
+          "lv": "A1",
+          "gram": "[S]",
+          "def": "a small amount; slightly (used in 'a bit')",
+          "vi": "một chút, hơi",
+          "ex": [
+            {
+              "en": "I'm a bit tired today.",
+              "vi": "Hôm nay tôi hơi mệt."
+            },
+            {
+              "en": "Can you speak a bit more slowly?",
+              "vi": "Bạn nói chậm hơn một chút được không?"
+            },
+            {
+              "en": "Wait a bit – I'm nearly ready.",
+              "vi": "Đợi chút nhé – mình sắp xong rồi."
+            }
+          ],
+          "pat": [
+            "a bit + tính từ/trạng từ",
+            "a bit of + danh từ không đếm được",
+            "a bit more/less"
+          ]
+        },
+        {
+          "gw": "SMALL PIECE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a small piece or part of something",
+          "vi": "mẩu, miếng, phần nhỏ",
+          "ex": [
+            {
+              "en": "There were bits of paper all over the floor.",
+              "vi": "Có những mẩu giấy vương khắp sàn."
+            },
+            {
+              "en": "The best bit of the film is the ending.",
+              "vi": "Đoạn hay nhất của bộ phim là đoạn kết."
+            }
+          ],
+          "pat": [
+            "a bit of sth"
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the smallest unit of information that a computer uses",
+          "vi": "bit (đơn vị thông tin)",
+          "ex": [
+            {
+              "en": "A byte is made up of eight bits.",
+              "vi": "Một byte gồm tám bit."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "bit by bit",
+          "def": "slowly, in small amounts",
+          "vi": "từng chút một",
+          "ex": "Bit by bit, my English improved."
+        },
+        {
+          "p": "quite a bit",
+          "def": "a fairly large amount",
+          "vi": "khá nhiều",
+          "ex": "She earns quite a bit of money."
+        },
+        {
+          "p": "not a bit",
+          "def": "not at all",
+          "vi": "chẳng chút nào",
+          "ex": "I'm not a bit hungry."
+        },
+        {
+          "p": "do your bit",
+          "def": "to do your share of the work",
+          "vi": "góp phần, làm phần việc của mình",
+          "ex": "We should all do our bit to protect the environment."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bite (v)"
+  ],
+  "syn": [
+    "a little",
+    "piece",
+    "slightly"
+  ],
+  "opp": [],
+  "note": "\"bit\" cũng là quá khứ của \"bite\" (cắn): The dog bit me. Với danh từ, nhớ có \"of\": a bit of time ✅, a bit time ❌. Nhưng với tính từ thì không: a bit cold ✅."
+}

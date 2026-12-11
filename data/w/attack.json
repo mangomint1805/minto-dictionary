@@ -1,0 +1,201 @@
+{
+  "w": "attack",
+  "uk": "/əˈtæk/",
+  "us": "/əˈtæk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "VIOLENCE",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a violent act to hurt someone or damage something",
+          "vi": "cuộc tấn công",
+          "ex": [
+            {
+              "en": "There was an attack on a police station last night.",
+              "vi": "Đêm qua có một vụ tấn công đồn cảnh sát."
+            },
+            {
+              "en": "The city came under attack.",
+              "vi": "Thành phố bị tấn công."
+            }
+          ],
+          "pat": [
+            "an attack on sb/sth",
+            "under attack"
+          ],
+          "col": [
+            {
+              "t": "Động từ + attack",
+              "w": [
+                "launch",
+                "carry out",
+                "survive"
+              ]
+            },
+            {
+              "t": "Tính từ + attack",
+              "w": [
+                "terrorist",
+                "violent",
+                "surprise",
+                "military"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CRITICISM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "strong criticism",
+          "vi": "sự chỉ trích, công kích",
+          "ex": [
+            {
+              "en": "The minister made a fierce attack on the plan.",
+              "vi": "Bộ trưởng chỉ trích gay gắt kế hoạch."
+            }
+          ],
+          "pat": [
+            "an attack on sb/sth"
+          ]
+        },
+        {
+          "gw": "ILLNESS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a sudden short period of illness or strong feeling",
+          "vi": "cơn (bệnh, hoảng loạn)",
+          "ex": [
+            {
+              "en": "He had a heart attack.",
+              "vi": "Ông ấy bị đau tim."
+            },
+            {
+              "en": "She suffers from panic attacks.",
+              "vi": "Cô ấy hay lên cơn hoảng loạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + attack",
+              "w": [
+                "heart",
+                "asthma",
+                "panic",
+                "anxiety"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN SPORT",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "an attempt to score a goal or point, or the players who do this",
+          "vi": "tấn công, hàng công",
+          "ex": [
+            {
+              "en": "The team needs a stronger attack.",
+              "vi": "Đội cần hàng công mạnh hơn."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an attempt to damage a computer system",
+          "vi": "tấn công mạng",
+          "ex": [
+            {
+              "en": "The bank was hit by a cyber attack.",
+              "vi": "Ngân hàng bị tấn công mạng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "attacked, attacked, attacking",
+      "senses": [
+        {
+          "gw": "BE VIOLENT",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to try to hurt or defeat someone or something using violence",
+          "vi": "tấn công",
+          "ex": [
+            {
+              "en": "A dog attacked the boy.",
+              "vi": "Một con chó tấn công cậu bé."
+            },
+            {
+              "en": "The army attacked at dawn.",
+              "vi": "Quân đội tấn công lúc rạng sáng."
+            }
+          ]
+        },
+        {
+          "gw": "CRITICIZE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to criticize someone or something strongly",
+          "vi": "chỉ trích, công kích",
+          "ex": [
+            {
+              "en": "The newspaper attacked the government's policy.",
+              "vi": "Tờ báo chỉ trích chính sách của chính phủ."
+            }
+          ],
+          "pat": [
+            "attack sb/sth for sth/doing sth"
+          ]
+        },
+        {
+          "gw": "DAMAGE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "(of a disease, chemical, etc.) to damage something",
+          "vi": "tấn công, phá huỷ (bệnh, hoá chất)",
+          "ex": [
+            {
+              "en": "The virus attacks the immune system.",
+              "vi": "Vi-rút tấn công hệ miễn dịch."
+            }
+          ]
+        },
+        {
+          "gw": "IN SPORT",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to try to score goals or points",
+          "vi": "tấn công",
+          "ex": [
+            {
+              "en": "Our team attacked for most of the second half.",
+              "vi": "Đội chúng tôi tấn công gần như suốt hiệp hai."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "attacker (noun)"
+  ],
+  "syn": [
+    "assault",
+    "strike",
+    "criticize"
+  ],
+  "opp": [
+    "defend",
+    "defence"
+  ],
+  "note": "Danh từ đi với giới từ ON: \"an attack on the city\" (KHÔNG \"an attack to\"). Động từ không cần giới từ: \"attack the city\" (KHÔNG \"attack to the city\")."
+}

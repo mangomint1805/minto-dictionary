@@ -1,0 +1,186 @@
+{
+  "w": "race",
+  "uk": "/reɪs/",
+  "us": "/reɪs/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPETITION",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a competition to find out who or what is the fastest",
+          "vi": "cuộc đua, cuộc thi chạy",
+          "ex": [
+            {
+              "en": "He won the 100-metre race.",
+              "vi": "Anh ấy thắng cuộc chạy 100 mét."
+            },
+            {
+              "en": "Let's have a race to the tree.",
+              "vi": "Thi chạy đến cái cây nhé."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + race",
+              "w": [
+                "win",
+                "lose",
+                "run",
+                "finish",
+                "enter"
+              ]
+            },
+            {
+              "t": "Tính từ + race",
+              "w": [
+                "horse",
+                "car",
+                "boat",
+                "close"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PEOPLE",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a group of people with the same physical features, such as skin colour",
+          "vi": "chủng tộc",
+          "ex": [
+            {
+              "en": "People of all races are welcome.",
+              "vi": "Người thuộc mọi chủng tộc đều được chào đón."
+            },
+            {
+              "en": "It's wrong to judge people by race.",
+              "vi": "Đánh giá người khác theo chủng tộc là sai."
+            }
+          ],
+          "col": [
+            {
+              "t": "race + danh từ",
+              "w": [
+                "relations"
+              ]
+            },
+            {
+              "t": "Tính từ + race",
+              "w": [
+                "human",
+                "mixed"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPETITION FOR POWER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a situation in which people compete to win power or achieve something first",
+          "vi": "cuộc đua, cuộc chạy đua",
+          "ex": [
+            {
+              "en": "the race for the White House",
+              "vi": "cuộc đua vào Nhà Trắng"
+            },
+            {
+              "en": "Scientists are in a race to find a cure.",
+              "vi": "Các nhà khoa học đang chạy đua tìm phương thuốc chữa trị."
+            }
+          ],
+          "pat": [
+            "the race for sth",
+            "a race to do sth"
+          ],
+          "col": [
+            {
+              "t": "danh từ + race",
+              "w": [
+                "arms",
+                "space",
+                "presidential"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a race against time",
+          "def": "a situation in which something must be done very quickly",
+          "vi": "cuộc chạy đua với thời gian",
+          "ex": "Finding the missing child was a race against time."
+        },
+        {
+          "p": "the rat race",
+          "def": "the stressful competition in modern working life",
+          "vi": "vòng xoáy cơm áo",
+          "ex": "He left the rat race and moved to the countryside."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "raced, raced, racing",
+      "senses": [
+        {
+          "gw": "COMPETE",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to compete in a race",
+          "vi": "đua, thi chạy",
+          "ex": [
+            {
+              "en": "I'll race you to the car!",
+              "vi": "Thi xem ai chạy ra xe trước nào!"
+            },
+            {
+              "en": "He races motorbikes.",
+              "vi": "Anh ấy đua mô tô."
+            }
+          ],
+          "pat": [
+            "race against sb",
+            "race sb"
+          ]
+        },
+        {
+          "gw": "HURRY",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to move or do something very quickly",
+          "vi": "chạy vội, lao đi",
+          "ex": [
+            {
+              "en": "She raced to the hospital.",
+              "vi": "Cô ấy vội vã chạy đến bệnh viện."
+            },
+            {
+              "en": "My heart was racing.",
+              "vi": "Tim tôi đập thình thịch."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "racing (noun)",
+    "racial (adj)",
+    "racism (noun)",
+    "racist (noun, adj)"
+  ],
+  "syn": [
+    "competition",
+    "contest",
+    "ethnicity",
+    "rush"
+  ],
+  "opp": [],
+  "note": "\"Chủng tộc\" = race; \"dân tộc\" (nhóm văn hoá) thường dịch là ethnic group, không phải race."
+}

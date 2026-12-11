@@ -1,0 +1,118 @@
+{
+  "w": "road",
+  "uk": "/rəʊd/",
+  "us": "/roʊd/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FOR VEHICLES",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a long, hard surface built for vehicles to travel on",
+          "vi": "đường, con đường",
+          "ex": [
+            {
+              "en": "Be careful when you cross the road.",
+              "vi": "Cẩn thận khi sang đường."
+            },
+            {
+              "en": "The road to the village is very narrow.",
+              "vi": "Đường vào làng rất hẹp."
+            },
+            {
+              "en": "They live at 25 Tran Phu Road.",
+              "vi": "Họ sống ở số 25 đường Trần Phú."
+            }
+          ],
+          "pat": [
+            "the road to (a place)",
+            "on/along the road"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + road",
+              "w": [
+                "main",
+                "busy",
+                "quiet",
+                "narrow",
+                "country",
+                "coast"
+              ]
+            },
+            {
+              "t": "Động từ + road",
+              "w": [
+                "cross",
+                "block",
+                "close",
+                "build"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WAY",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "a way of achieving something",
+          "vi": "con đường (dẫn tới)",
+          "ex": [
+            {
+              "en": "Hard work is the road to success.",
+              "vi": "Chăm chỉ là con đường dẫn tới thành công."
+            },
+            {
+              "en": "She's on the road to recovery.",
+              "vi": "Cô ấy đang dần hồi phục."
+            }
+          ],
+          "pat": [
+            "the road to sth",
+            "on the road to sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "by road",
+          "def": "travelling in a car, bus or lorry",
+          "vi": "bằng đường bộ",
+          "ex": "It's quicker by road than by train."
+        },
+        {
+          "p": "on the road",
+          "def": "travelling, especially for a long time",
+          "vi": "đang đi đường; đi lưu diễn",
+          "ex": "The band will be on the road for six months."
+        },
+        {
+          "p": "down the road",
+          "def": "a little further along the same road; in the future",
+          "vi": "ở cuối đường; sau này",
+          "ex": "There's a café just down the road."
+        },
+        {
+          "p": "hit the road",
+          "def": "to start a journey (informal)",
+          "vi": "lên đường",
+          "ex": "It's late – let's hit the road."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "roadside (n)",
+    "roadworks (n)"
+  ],
+  "syn": [
+    "street",
+    "route",
+    "way"
+  ],
+  "opp": [],
+  "note": "road là đường nói chung (cả ngoài thành phố); street là phố trong thành phố có nhà hai bên. \"Đi bằng đường bộ\" = by road (KHÔNG \"by the road\")."
+}

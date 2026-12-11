@@ -1,0 +1,164 @@
+{
+  "w": "ask",
+  "uk": "/ɑːsk/",
+  "us": "/æsk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "asked, asked, asking",
+      "senses": [
+        {
+          "gw": "QUESTION",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to say or write something to get information",
+          "vi": "hỏi",
+          "ex": [
+            {
+              "en": "Can I ask you a question?",
+              "vi": "Tôi hỏi bạn một câu được không?"
+            },
+            {
+              "en": "She asked me where I lived.",
+              "vi": "Cô ấy hỏi tôi sống ở đâu."
+            },
+            {
+              "en": "\"Are you OK?\" he asked.",
+              "vi": "\"Bạn ổn chứ?\" anh ấy hỏi."
+            }
+          ],
+          "pat": [
+            "ask sb sth",
+            "ask (sb) about sth",
+            "ask (sb) wh-/if/whether…"
+          ]
+        },
+        {
+          "gw": "REQUEST",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to say you want someone to do or give you something",
+          "vi": "nhờ, yêu cầu, xin",
+          "ex": [
+            {
+              "en": "I asked my brother to help me.",
+              "vi": "Tôi nhờ anh trai giúp."
+            },
+            {
+              "en": "If you need anything, just ask.",
+              "vi": "Cần gì cứ nói nhé."
+            },
+            {
+              "en": "He asked for a glass of water.",
+              "vi": "Anh ấy xin một ly nước."
+            }
+          ],
+          "pat": [
+            "ask sb to do sth",
+            "ask for sth",
+            "ask sb for sth",
+            "ask to do sth",
+            "ask that…"
+          ]
+        },
+        {
+          "gw": "PERMISSION",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to say that you want to do something and need permission",
+          "vi": "xin phép",
+          "ex": [
+            {
+              "en": "Did you ask permission to leave early?",
+              "vi": "Bạn đã xin phép về sớm chưa?"
+            },
+            {
+              "en": "Can I ask to borrow your car?",
+              "vi": "Tôi xin mượn xe anh được không?"
+            }
+          ],
+          "pat": [
+            "ask permission",
+            "ask to do sth",
+            "ask if/whether you can…"
+          ]
+        },
+        {
+          "gw": "INVITE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to invite someone",
+          "vi": "mời",
+          "ex": [
+            {
+              "en": "She asked me to her birthday party.",
+              "vi": "Cô ấy mời tôi đến tiệc sinh nhật."
+            },
+            {
+              "en": "He asked her out for dinner.",
+              "vi": "Anh ấy rủ cô ấy đi ăn tối."
+            }
+          ],
+          "pat": [
+            "ask sb to sth",
+            "ask sb out"
+          ]
+        },
+        {
+          "gw": "PRICE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to want a particular amount of money for something you are selling",
+          "vi": "đòi giá, hét giá",
+          "ex": [
+            {
+              "en": "How much are they asking for the house?",
+              "vi": "Họ đòi bao nhiêu cho căn nhà?"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "ask for it",
+          "def": "to behave in a way that makes something bad likely",
+          "vi": "tự chuốc lấy",
+          "ex": "He was rude to the referee – he was asking for it."
+        },
+        {
+          "p": "ask sb out",
+          "def": "to invite someone on a date",
+          "vi": "mời ai đi chơi (hẹn hò)",
+          "ex": "He finally asked her out."
+        },
+        {
+          "p": "ask around",
+          "def": "to ask several people for information",
+          "vi": "hỏi han khắp nơi",
+          "ex": "I'll ask around and see if anyone has a spare room."
+        },
+        {
+          "p": "if you ask me",
+          "def": "in my opinion",
+          "vi": "theo tôi thì",
+          "ex": "If you ask me, the film was too long."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "asking (n)"
+  ],
+  "syn": [
+    "enquire",
+    "question",
+    "request",
+    "invite"
+  ],
+  "opp": [
+    "answer",
+    "reply"
+  ],
+  "note": "Lỗi hay gặp: \"ask to sb\" ❌ → \"ask sb\" (She asked me…). \"xin cái gì\" = ask FOR sth (ask for help), nhưng \"hỏi giá/hỏi đường\" thì dùng: ask the price / ask the way. Câu hỏi gián tiếp không đảo ngữ: She asked where I lived (KHÔNG \"where did I live\" ❌)."
+}

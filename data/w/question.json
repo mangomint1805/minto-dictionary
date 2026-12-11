@@ -1,0 +1,166 @@
+{
+  "w": "question",
+  "uk": "/ˈkwes.tʃən/",
+  "us": "/ˈkwes.tʃən/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: questions",
+      "senses": [
+        {
+          "gw": "ASKING",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a sentence or phrase used to ask for information",
+          "vi": "câu hỏi",
+          "ex": [
+            {
+              "en": "Can I ask you a question?",
+              "vi": "Tôi hỏi bạn một câu được không?"
+            },
+            {
+              "en": "Please answer all the questions.",
+              "vi": "Vui lòng trả lời tất cả các câu hỏi."
+            }
+          ],
+          "pat": [
+            "a question about sth",
+            "ask sb a question"
+          ],
+          "col": [
+            {
+              "t": "Động từ + question",
+              "w": [
+                "ask",
+                "answer",
+                "reply to",
+                "raise",
+                "have"
+              ]
+            },
+            {
+              "t": "Tính từ + question",
+              "w": [
+                "difficult",
+                "easy",
+                "simple",
+                "good",
+                "stupid"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PROBLEM",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a matter or problem that needs to be discussed or dealt with",
+          "vi": "vấn đề",
+          "ex": [
+            {
+              "en": "It's a question of money.",
+              "vi": "Đó là vấn đề tiền bạc."
+            },
+            {
+              "en": "The question is, can we finish on time?",
+              "vi": "Vấn đề là chúng ta có xong kịp không?"
+            }
+          ],
+          "pat": [
+            "a question of sth"
+          ]
+        },
+        {
+          "gw": "DOUBT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "doubt about something",
+          "vi": "sự nghi ngờ",
+          "ex": [
+            {
+              "en": "There's no question that she is the best player.",
+              "vi": "Không nghi ngờ gì cô ấy là cầu thủ giỏi nhất."
+            },
+            {
+              "en": "His honesty has never been in question.",
+              "vi": "Sự trung thực của anh ấy chưa bao giờ bị nghi ngờ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "out of the question",
+          "def": "impossible or not allowed",
+          "vi": "không thể được",
+          "ex": "Going out tonight is out of the question."
+        },
+        {
+          "p": "in question",
+          "def": "being talked about",
+          "vi": "đang được nói đến",
+          "ex": "On the night in question, he was at home."
+        },
+        {
+          "p": "without question",
+          "def": "certainly",
+          "vi": "chắc chắn, không nghi ngờ",
+          "ex": "She is, without question, the best teacher here."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "questioned, questioned, questioning",
+      "senses": [
+        {
+          "gw": "ASK",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to ask someone questions officially",
+          "vi": "thẩm vấn, hỏi",
+          "ex": [
+            {
+              "en": "Police questioned two men about the robbery.",
+              "vi": "Cảnh sát thẩm vấn hai người đàn ông về vụ cướp."
+            }
+          ],
+          "pat": [
+            "question sb about sth"
+          ]
+        },
+        {
+          "gw": "DOUBT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to have or express doubts about something",
+          "vi": "nghi ngờ, đặt câu hỏi về",
+          "ex": [
+            {
+              "en": "Nobody questioned his decision.",
+              "vi": "Không ai nghi ngờ quyết định của ông ấy."
+            }
+          ],
+          "pat": [
+            "question whether…"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "questionable (adj)",
+    "questionnaire (n)"
+  ],
+  "syn": [
+    "query",
+    "issue",
+    "matter",
+    "doubt"
+  ],
+  "opp": [
+    "answer"
+  ],
+  "note": "\"đặt câu hỏi\" = ASK a question – KHÔNG nói \"make a question\" ❌ hay \"ask a question to sb\" (nên nói \"ask sb a question\")."
+}

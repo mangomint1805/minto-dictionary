@@ -1,0 +1,180 @@
+{
+  "w": "market",
+  "uk": "/ˈmɑː.kɪt/",
+  "us": "/ˈmɑːr.kɪt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PLACE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a place, often outdoors, where people buy and sell food and other goods",
+          "vi": "chợ",
+          "ex": [
+            {
+              "en": "My mum buys fresh vegetables at the market every morning.",
+              "vi": "Mẹ tôi mua rau tươi ở chợ mỗi sáng."
+            },
+            {
+              "en": "There's a great night market near our hotel.",
+              "vi": "Gần khách sạn có một chợ đêm rất hay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + market",
+              "w": [
+                "go to",
+                "shop at",
+                "run (a stall at)"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + market",
+              "w": [
+                "local",
+                "street",
+                "night",
+                "flea",
+                "fish",
+                "farmers'"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BUYERS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a country, area or group of people that buys a particular product",
+          "vi": "thị trường (nơi tiêu thụ)",
+          "ex": [
+            {
+              "en": "The company wants to break into the Japanese market.",
+              "vi": "Công ty muốn thâm nhập thị trường Nhật Bản."
+            },
+            {
+              "en": "There's a huge market for cheap smartphones.",
+              "vi": "Điện thoại thông minh giá rẻ có thị trường rất lớn."
+            }
+          ],
+          "pat": [
+            "market for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + market",
+              "w": [
+                "enter",
+                "break into",
+                "dominate",
+                "expand into",
+                "flood"
+              ]
+            },
+            {
+              "t": "Tính từ + market",
+              "w": [
+                "domestic",
+                "global",
+                "international",
+                "overseas",
+                "growing"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TRADE",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "the business of buying and selling a particular kind of thing",
+          "vi": "thị trường (mua bán một loại hàng)",
+          "ex": [
+            {
+              "en": "The housing market is very slow this year.",
+              "vi": "Thị trường nhà đất năm nay rất trầm lắng."
+            },
+            {
+              "en": "Young graduates are entering a difficult job market.",
+              "vi": "Sinh viên mới ra trường đang bước vào một thị trường việc làm khó khăn."
+            }
+          ]
+        },
+        {
+          "gw": "STOCK MARKET",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the stock market, where shares in companies are bought and sold",
+          "vi": "thị trường chứng khoán",
+          "ex": [
+            {
+              "en": "The market fell sharply after the news.",
+              "vi": "Thị trường chứng khoán giảm mạnh sau tin đó."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on the market",
+          "def": "available for people to buy",
+          "vi": "đang được rao bán, có mặt trên thị trường",
+          "ex": "Their house has been on the market for months."
+        },
+        {
+          "p": "in the market for sth",
+          "def": "wanting to buy something",
+          "vi": "đang muốn mua cái gì",
+          "ex": "Are you in the market for a new laptop?"
+        },
+        {
+          "p": "black market",
+          "def": "illegal buying and selling",
+          "vi": "chợ đen",
+          "ex": "He bought the tickets on the black market."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "marketed, marketed, marketing",
+      "senses": [
+        {
+          "gw": "SELL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to try to make people buy a product, for example by advertising",
+          "vi": "tiếp thị, quảng bá (sản phẩm)",
+          "ex": [
+            {
+              "en": "The drink is marketed at teenagers.",
+              "vi": "Loại nước này được tiếp thị nhắm vào thanh thiếu niên."
+            },
+            {
+              "en": "They market the phone as a camera for travellers.",
+              "vi": "Họ quảng bá chiếc điện thoại như một máy ảnh cho dân du lịch."
+            }
+          ],
+          "pat": [
+            "market sth to/at sb",
+            "market sth as sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "marketing (n)",
+    "supermarket (n)",
+    "marketable (adj)"
+  ],
+  "syn": [
+    "trade"
+  ],
+  "opp": [],
+  "note": "\"Đi chợ\" là go to the market / go shopping, không nói \"go to market\" thiếu the (trừ cụm bring a product to market). Phân biệt market (chợ, thị trường) và supermarket (siêu thị)."
+}

@@ -1,0 +1,166 @@
+{
+  "w": "try",
+  "uk": "/traɪ/",
+  "us": "/traɪ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "tried, tried, trying",
+      "senses": [
+        {
+          "gw": "ATTEMPT",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to make an effort to do something",
+          "vi": "cố gắng, thử (làm gì)",
+          "ex": [
+            {
+              "en": "I tried to call you, but you didn't answer.",
+              "vi": "Tôi cố gọi cho anh mà anh không nghe."
+            },
+            {
+              "en": "Try not to be late.",
+              "vi": "Cố đừng đến muộn nhé."
+            }
+          ],
+          "pat": [
+            "try to do sth",
+            "try and do sth (informal)",
+            "try not to do sth",
+            "try hard"
+          ]
+        },
+        {
+          "gw": "TEST",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to do or use something to find out if it is good, useful or works",
+          "vi": "thử",
+          "ex": [
+            {
+              "en": "Have you tried the new café?",
+              "vi": "Anh thử quán cà phê mới chưa?"
+            },
+            {
+              "en": "Try adding a little salt.",
+              "vi": "Thử thêm chút muối xem."
+            }
+          ],
+          "pat": [
+            "try sth",
+            "try doing sth"
+          ]
+        },
+        {
+          "gw": "FOOD",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to taste food or drink to see if you like it",
+          "vi": "nếm thử, ăn thử",
+          "ex": [
+            {
+              "en": "You should try the pho here.",
+              "vi": "Anh nên ăn thử phở ở đây."
+            }
+          ]
+        },
+        {
+          "gw": "LAW",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to examine a person accused of a crime in a court of law",
+          "vi": "xét xử",
+          "ex": [
+            {
+              "en": "He was tried for murder.",
+              "vi": "Hắn bị xét xử tội giết người."
+            }
+          ],
+          "pat": [
+            "try sb for sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "try on",
+          "def": "to put on clothes to see if they fit",
+          "vi": "mặc thử",
+          "ex": "Can I try these jeans on?"
+        },
+        {
+          "p": "try out",
+          "def": "to test something to see if it works",
+          "vi": "dùng thử",
+          "ex": "We're trying out a new app."
+        },
+        {
+          "p": "try your best/hardest",
+          "def": "to make as much effort as possible",
+          "vi": "cố gắng hết sức",
+          "ex": "Just try your best."
+        },
+        {
+          "p": "try your hand at sth",
+          "def": "to try a new activity",
+          "vi": "thử sức với",
+          "ex": "I'd like to try my hand at painting."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tries",
+      "senses": [
+        {
+          "gw": "ATTEMPT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an attempt to do something",
+          "vi": "sự thử, lần thử",
+          "ex": [
+            {
+              "en": "I'll give it a try.",
+              "vi": "Tôi sẽ thử xem."
+            },
+            {
+              "en": "She passed the test on her second try.",
+              "vi": "Cô ấy đậu bài thi ở lần thử thứ hai."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + try",
+              "w": [
+                "give sth",
+                "have",
+                "be worth"
+              ]
+            },
+            {
+              "t": "Tính từ + try",
+              "w": [
+                "first",
+                "second",
+                "good",
+                "nice"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "trial (n)",
+    "trying (adj)"
+  ],
+  "syn": [
+    "attempt",
+    "test",
+    "taste"
+  ],
+  "opp": [],
+  "note": "Phân biệt: try to do sth = cố gắng làm (việc khó); try doing sth = thử làm (xem có hiệu quả không). I tried to open the window (cố mà không mở được) / Try opening the window (thử mở cửa sổ xem sao)."
+}

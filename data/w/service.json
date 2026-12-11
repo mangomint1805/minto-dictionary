@@ -1,0 +1,205 @@
+{
+  "w": "service",
+  "uk": "/ˈsɜː.vɪs/",
+  "us": "/ˈsɝː.vɪs/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: services",
+      "senses": [
+        {
+          "gw": "SHOP/RESTAURANT",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the help and attention that customers receive in a shop, hotel or restaurant",
+          "vi": "sự phục vụ",
+          "ex": [
+            {
+              "en": "The food was good, but the service was slow.",
+              "vi": "Đồ ăn ngon nhưng phục vụ chậm."
+            },
+            {
+              "en": "Service is included in the bill.",
+              "vi": "Phí phục vụ đã tính vào hóa đơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + service",
+              "w": [
+                "good",
+                "excellent",
+                "poor",
+                "slow",
+                "friendly"
+              ]
+            },
+            {
+              "t": "service + danh từ",
+              "w": [
+                "charge",
+                "industry"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SYSTEM",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a system or organization that provides something people need, such as transport or health care",
+          "vi": "dịch vụ",
+          "ex": [
+            {
+              "en": "The bus service is very good here.",
+              "vi": "Dịch vụ xe buýt ở đây rất tốt."
+            },
+            {
+              "en": "We offer a free delivery service.",
+              "vi": "Chúng tôi có dịch vụ giao hàng miễn phí."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + service",
+              "w": [
+                "provide",
+                "offer",
+                "use",
+                "improve"
+              ]
+            },
+            {
+              "t": "Danh từ/Tính từ + service",
+              "w": [
+                "bus",
+                "health",
+                "postal",
+                "public",
+                "customer"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WORK",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the work you do for an organization, or for a long period",
+          "vi": "sự phục vụ, thời gian công tác",
+          "ex": [
+            {
+              "en": "He retired after 30 years of service.",
+              "vi": "Ông nghỉ hưu sau 30 năm công tác."
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an examination of a machine to check it works well",
+          "vi": "bảo dưỡng",
+          "ex": [
+            {
+              "en": "My car is due for a service.",
+              "vi": "Xe tôi đến kỳ bảo dưỡng rồi."
+            }
+          ]
+        },
+        {
+          "gw": "CEREMONY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a formal religious ceremony",
+          "vi": "buổi lễ",
+          "ex": [
+            {
+              "en": "We attended a church service.",
+              "vi": "Chúng tôi dự buổi lễ nhà thờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + service",
+              "w": [
+                "church",
+                "memorial",
+                "funeral",
+                "wedding"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TENNIS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the act of hitting the ball to start a point in tennis",
+          "vi": "quả giao bóng",
+          "ex": [
+            {
+              "en": "She has a powerful service.",
+              "vi": "Cô ấy giao bóng rất mạnh."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at your service",
+          "def": "ready to help you",
+          "vi": "sẵn sàng phục vụ",
+          "ex": "If you need anything, I'm at your service."
+        },
+        {
+          "p": "in service / out of service",
+          "def": "working / not working",
+          "vi": "đang hoạt động / ngưng hoạt động",
+          "ex": "This lift is out of service."
+        },
+        {
+          "p": "the services",
+          "def": "the army, navy and air force",
+          "vi": "quân đội",
+          "ex": "He joined the services at 18."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "serviced, serviced, servicing",
+      "senses": [
+        {
+          "gw": "REPAIR",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to examine and repair a machine",
+          "vi": "bảo dưỡng, bảo trì",
+          "ex": [
+            {
+              "en": "I need to get my motorbike serviced.",
+              "vi": "Tôi cần đi bảo dưỡng xe máy."
+            }
+          ],
+          "pat": [
+            "have/get sth serviced"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "serve (v)",
+    "server (n)",
+    "servant (n)"
+  ],
+  "syn": [
+    "help",
+    "assistance",
+    "maintenance"
+  ],
+  "opp": [],
+  "note": "\"Customer service\" = chăm sóc khách hàng. \"Service\" (sự phục vụ) không đếm được: \"The service is good\" (KHÔNG nói \"The services are good\" khi nói về nhà hàng)."
+}

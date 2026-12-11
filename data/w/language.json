@@ -1,0 +1,135 @@
+{
+  "w": "language",
+  "uk": "/ˈlæŋ.ɡwɪdʒ/",
+  "us": "/ˈlæŋ.ɡwɪdʒ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMMUNICATION",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a system of words and grammar used by the people of a particular country or area",
+          "vi": "ngôn ngữ, tiếng",
+          "ex": [
+            {
+              "en": "How many languages do you speak?",
+              "vi": "Bạn nói được mấy thứ tiếng?"
+            },
+            {
+              "en": "English is an international language.",
+              "vi": "Tiếng Anh là ngôn ngữ quốc tế."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + language",
+              "w": [
+                "speak",
+                "learn",
+                "study",
+                "master",
+                "use"
+              ]
+            },
+            {
+              "t": "Tính từ + language",
+              "w": [
+                "foreign",
+                "first",
+                "native",
+                "second",
+                "official"
+              ]
+            },
+            {
+              "t": "language + danh từ",
+              "w": [
+                "skills",
+                "learning",
+                "barrier",
+                "school"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WORDS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the words and style that someone uses",
+          "vi": "ngôn từ, lời lẽ",
+          "ex": [
+            {
+              "en": "The book is written in simple language.",
+              "vi": "Cuốn sách được viết bằng ngôn từ đơn giản."
+            },
+            {
+              "en": "Watch your language! There are children here.",
+              "vi": "Ăn nói cẩn thận! Có trẻ con ở đây."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + language",
+              "w": [
+                "simple",
+                "bad",
+                "strong",
+                "formal",
+                "spoken",
+                "written"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SYSTEM OF SIGNS",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a system of signs, movements or symbols used to communicate",
+          "vi": "ngôn ngữ (ký hiệu, cơ thể, lập trình)",
+          "ex": [
+            {
+              "en": "Body language can tell you a lot.",
+              "vi": "Ngôn ngữ cơ thể có thể cho bạn biết nhiều điều."
+            },
+            {
+              "en": "Python is a popular programming language.",
+              "vi": "Python là ngôn ngữ lập trình phổ biến."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + language",
+              "w": [
+                "body",
+                "sign",
+                "programming"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "speak the same language",
+          "def": "to have similar ideas and understand each other well",
+          "vi": "hợp ý, cùng tiếng nói",
+          "ex": "We get on well because we speak the same language."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "linguistic (adj)",
+    "linguist (noun)"
+  ],
+  "syn": [
+    "tongue"
+  ],
+  "opp": [],
+  "note": "\"Tiếng mẹ đẻ\" = first language / native language / mother tongue. Nói \"speak English\" (KHÔNG \"speak English language\" hay \"speak in English language\")."
+}

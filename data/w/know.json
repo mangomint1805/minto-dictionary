@@ -1,0 +1,188 @@
+{
+  "w": "know",
+  "uk": "/nəʊ/",
+  "us": "/noʊ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "knew, known, knowing",
+      "senses": [
+        {
+          "gw": "HAVE INFORMATION",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to have information about something in your mind",
+          "vi": "biết",
+          "ex": [
+            {
+              "en": "Do you know where the post office is?",
+              "vi": "Bạn có biết bưu điện ở đâu không?"
+            },
+            {
+              "en": "I didn't know that you could speak French.",
+              "vi": "Tôi không biết là bạn nói được tiếng Pháp."
+            }
+          ],
+          "pat": [
+            "know (that) …",
+            "know wh- (where/what/why/how …)",
+            "know about sth",
+            "know sth"
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "A1",
+          "gram": "[T]",
+          "def": "to have met someone and be familiar with them",
+          "vi": "quen, biết (ai)",
+          "ex": [
+            {
+              "en": "I've known Minh since we were kids.",
+              "vi": "Tôi quen Minh từ hồi còn bé."
+            },
+            {
+              "en": "Do you know anyone in this town?",
+              "vi": "Bạn có quen ai ở thị trấn này không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + know",
+              "w": [
+                "well",
+                "personally",
+                "hardly",
+                "barely"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BE FAMILIAR",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to be familiar with a place, a thing or an experience",
+          "vi": "rành, biết rõ",
+          "ex": [
+            {
+              "en": "I know this area very well.",
+              "vi": "Tôi rất rành khu này."
+            },
+            {
+              "en": "Do you know the song “Happy Birthday”?",
+              "vi": "Bạn có biết bài “Happy Birthday” không?"
+            }
+          ]
+        },
+        {
+          "gw": "SKILL",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to have learned how to do something or speak a language",
+          "vi": "biết (làm gì), biết (ngôn ngữ)",
+          "ex": [
+            {
+              "en": "Do you know how to swim?",
+              "vi": "Bạn có biết bơi không?"
+            },
+            {
+              "en": "She knows three languages.",
+              "vi": "Cô ấy biết ba thứ tiếng."
+            }
+          ],
+          "pat": [
+            "know how to do sth"
+          ]
+        },
+        {
+          "gw": "BE CERTAIN",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to be certain about something",
+          "vi": "chắc chắn, biết chắc",
+          "ex": [
+            {
+              "en": "I just knew something was wrong.",
+              "vi": "Tôi biết chắc là có chuyện gì đó không ổn."
+            },
+            {
+              "en": "I don't know if I can come.",
+              "vi": "Tôi chưa chắc có đến được không."
+            }
+          ],
+          "pat": [
+            "know if/whether …"
+          ]
+        },
+        {
+          "gw": "RECOGNIZE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to recognize someone or something",
+          "vi": "nhận ra",
+          "ex": [
+            {
+              "en": "I'd know her voice anywhere.",
+              "vi": "Giọng cô ấy thì ở đâu tôi cũng nhận ra."
+            },
+            {
+              "en": "He is known as the father of modern art.",
+              "vi": "Ông được biết đến là cha đẻ của nghệ thuật hiện đại."
+            }
+          ],
+          "pat": [
+            "be known as sth",
+            "be known for sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "let sb know",
+          "def": "to tell someone something",
+          "vi": "báo cho ai biết",
+          "ex": "Let me know when you arrive."
+        },
+        {
+          "p": "get to know sb",
+          "def": "to spend time with someone and learn what they are like",
+          "vi": "làm quen, dần hiểu ai",
+          "ex": "It takes time to get to know new classmates."
+        },
+        {
+          "p": "as far as I know",
+          "def": "used to say that you think something is true but are not sure",
+          "vi": "theo tôi được biết",
+          "ex": "As far as I know, the shop opens at nine."
+        },
+        {
+          "p": "you know",
+          "def": "used in speaking to fill a pause or check that someone understands",
+          "vi": "bạn biết đấy",
+          "ex": "It's, you know, a bit expensive."
+        },
+        {
+          "p": "you never know",
+          "def": "said when something might happen, although it seems unlikely",
+          "vi": "biết đâu đấy",
+          "ex": "Buy a ticket — you never know, you might win!"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "knowledge (n)",
+    "knowledgeable (adj)",
+    "known (adj)",
+    "unknown (adj)"
+  ],
+  "syn": [
+    "understand",
+    "realize",
+    "recognize"
+  ],
+  "opp": [],
+  "note": "know thường KHÔNG dùng ở thì tiếp diễn: I know (KHÔNG “I am knowing”). Nói know how to swim (KHÔNG “know to swim”). meet = gặp lần đầu; get to know = làm quen dần; know = đã quen."
+}

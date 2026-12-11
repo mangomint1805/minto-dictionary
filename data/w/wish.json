@@ -1,0 +1,199 @@
+{
+  "w": "wish",
+  "uk": "/wɪʃ/",
+  "us": "/wɪʃ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "wished, wished, wishing",
+      "senses": [
+        {
+          "gw": "WANT SOMETHING IMPOSSIBLE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to want something to be true although you know it is not true or is unlikely",
+          "vi": "ước (điều không có thật)",
+          "ex": [
+            {
+              "en": "I wish I had more free time.",
+              "vi": "Ước gì tôi có nhiều thời gian rảnh hơn."
+            },
+            {
+              "en": "She wishes she hadn't said that.",
+              "vi": "Cô ấy ước mình đã không nói điều đó."
+            },
+            {
+              "en": "I wish it would stop raining.",
+              "vi": "Ước gì trời tạnh mưa."
+            }
+          ],
+          "pat": [
+            "wish (that) + quá khứ đơn (hiện tại)",
+            "wish (that) + quá khứ hoàn thành (quá khứ)",
+            "wish sb/sth would do sth"
+          ]
+        },
+        {
+          "gw": "HOPE FOR SB",
+          "lv": "A2",
+          "gram": "[+ two objects]",
+          "def": "to say that you hope someone will be happy, lucky, etc.",
+          "vi": "chúc",
+          "ex": [
+            {
+              "en": "We wish you a merry Christmas!",
+              "vi": "Chúc bạn Giáng sinh vui vẻ!"
+            },
+            {
+              "en": "Wish me luck – I have an interview today.",
+              "vi": "Chúc tôi may mắn nhé – hôm nay tôi đi phỏng vấn."
+            }
+          ],
+          "pat": [
+            "wish sb sth (wish sb luck/happiness)",
+            "wish sb well"
+          ]
+        },
+        {
+          "gw": "WANT",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to want to do something (formal)",
+          "vi": "muốn, mong (trang trọng)",
+          "ex": [
+            {
+              "en": "I wish to speak to the manager.",
+              "vi": "Tôi muốn nói chuyện với quản lý."
+            },
+            {
+              "en": "You may leave if you wish.",
+              "vi": "Bạn có thể về nếu muốn."
+            }
+          ],
+          "pat": [
+            "wish to do sth",
+            "if you wish"
+          ]
+        },
+        {
+          "gw": "MAGIC",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to hope for something, often secretly or with magic",
+          "vi": "ước, cầu ước",
+          "ex": [
+            {
+              "en": "Close your eyes and wish.",
+              "vi": "Nhắm mắt lại và ước đi."
+            },
+            {
+              "en": "He wished for a new bike.",
+              "vi": "Cậu bé ước có chiếc xe đạp mới."
+            }
+          ],
+          "pat": [
+            "wish for sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: wishes",
+      "senses": [
+        {
+          "gw": "WANT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a feeling of wanting to do or have something",
+          "vi": "mong muốn, nguyện vọng",
+          "ex": [
+            {
+              "en": "It was her wish to be buried at home.",
+              "vi": "Đó là nguyện vọng của bà được chôn ở quê nhà."
+            },
+            {
+              "en": "We must respect his wishes.",
+              "vi": "Chúng ta phải tôn trọng mong muốn của ông ấy."
+            }
+          ],
+          "pat": [
+            "wish to do sth",
+            "against sb's wishes"
+          ]
+        },
+        {
+          "gw": "MAGIC",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a hope that something will happen, often by magic",
+          "vi": "điều ước",
+          "ex": [
+            {
+              "en": "Make a wish and blow out the candles.",
+              "vi": "Ước một điều rồi thổi nến đi."
+            },
+            {
+              "en": "I hope your wish comes true.",
+              "vi": "Mong điều ước của bạn thành hiện thực."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + wish",
+              "w": [
+                "make",
+                "get",
+                "grant"
+              ]
+            },
+            {
+              "t": "wish + động từ",
+              "w": [
+                "come true"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GREETING",
+          "lv": "A2",
+          "gram": "wishes [plural]",
+          "def": "a message saying you hope someone will be happy or well",
+          "vi": "lời chúc",
+          "ex": [
+            {
+              "en": "Best wishes, Lan.",
+              "vi": "Thân chúc, Lan."
+            },
+            {
+              "en": "Please give my best wishes to your parents.",
+              "vi": "Cho tôi gửi lời chúc tốt đẹp đến bố mẹ bạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + wishes",
+              "w": [
+                "best",
+                "good",
+                "warm"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wishful (adj)"
+  ],
+  "syn": [
+    "want",
+    "hope",
+    "desire"
+  ],
+  "opp": [],
+  "note": "wish khác hope: hope dùng cho điều có thể xảy ra (I hope you pass), wish cho điều khó/không thể xảy ra (I wish I were taller). Sau wish lùi thì: \"I wish I knew\" (không nói \"I wish I know\"). Văn trang trọng dùng \"I wish I were\" cho mọi ngôi."
+}

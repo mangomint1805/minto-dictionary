@@ -1,0 +1,225 @@
+{
+  "w": "key",
+  "uk": "/kiː/",
+  "us": "/kiː/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FOR LOCK",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a small piece of metal with a special shape that you use to open or lock a door, start a car, etc.",
+          "vi": "chìa khoá",
+          "ex": [
+            {
+              "en": "I can't find my car keys.",
+              "vi": "Tôi không tìm thấy chìa khoá xe."
+            },
+            {
+              "en": "She turned the key and opened the door.",
+              "vi": "Cô ấy vặn chìa và mở cửa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + key",
+              "w": [
+                "lose",
+                "find",
+                "turn",
+                "leave",
+                "have a copy of"
+              ]
+            },
+            {
+              "t": "key + danh từ",
+              "w": [
+                "ring",
+                "chain",
+                "card"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON KEYBOARD",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "one of the buttons on a keyboard, phone, or piano",
+          "vi": "phím (bàn phím, đàn)",
+          "ex": [
+            {
+              "en": "Press any key to continue.",
+              "vi": "Nhấn phím bất kỳ để tiếp tục."
+            },
+            {
+              "en": "The space key is broken.",
+              "vi": "Phím cách bị hỏng rồi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + key",
+              "w": [
+                "press",
+                "hit",
+                "hold down"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MOST IMPORTANT",
+          "lv": "B1",
+          "gram": "[C usually singular]",
+          "def": "the most important thing you need to do or have in order to achieve something",
+          "vi": "chìa khoá, bí quyết",
+          "ex": [
+            {
+              "en": "Practice is the key to learning a language.",
+              "vi": "Luyện tập là chìa khoá để học ngoại ngữ."
+            },
+            {
+              "en": "The key to success is hard work.",
+              "vi": "Bí quyết thành công là làm việc chăm chỉ."
+            }
+          ],
+          "pat": [
+            "the key to sth/doing sth"
+          ]
+        },
+        {
+          "gw": "ANSWERS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a list of the correct answers to exercises or questions",
+          "vi": "đáp án",
+          "ex": [
+            {
+              "en": "Check your answers with the key at the back of the book.",
+              "vi": "Kiểm tra câu trả lời với đáp án ở cuối sách."
+            }
+          ],
+          "pat": [
+            "answer key"
+          ]
+        },
+        {
+          "gw": "ON MAP",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a list that explains the symbols or colours used on a map or chart",
+          "vi": "chú giải, bảng chú thích",
+          "ex": [
+            {
+              "en": "Look at the key to see what the blue lines mean.",
+              "vi": "Xem phần chú giải để biết các đường màu xanh nghĩa là gì."
+            }
+          ]
+        },
+        {
+          "gw": "IN MUSIC",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a set of musical notes based on one main note",
+          "vi": "giọng (âm nhạc)",
+          "ex": [
+            {
+              "en": "The song is in the key of C.",
+              "vi": "Bài hát ở giọng Đô."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "under lock and key",
+          "def": "kept in a locked place",
+          "vi": "được khoá kỹ",
+          "ex": "The documents are kept under lock and key."
+        },
+        {
+          "p": "key in sth",
+          "def": "to type information into a computer",
+          "vi": "nhập (dữ liệu)",
+          "ex": "Key in your password."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IMPORTANT",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "very important and having a big effect on other things",
+          "vi": "then chốt, chủ chốt, quan trọng",
+          "ex": [
+            {
+              "en": "She played a key role in the project.",
+              "vi": "Cô ấy đóng vai trò then chốt trong dự án."
+            },
+            {
+              "en": "Education is a key issue in this election.",
+              "vi": "Giáo dục là vấn đề chủ chốt trong cuộc bầu cử này."
+            }
+          ],
+          "col": [
+            {
+              "t": "key + danh từ",
+              "w": [
+                "role",
+                "factor",
+                "issue",
+                "point",
+                "player",
+                "skill"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "keyed, keyed, keying",
+      "senses": [
+        {
+          "gw": "TYPE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to put information into a computer using a keyboard",
+          "vi": "nhập (bằng bàn phím)",
+          "ex": [
+            {
+              "en": "Key your name into the box.",
+              "vi": "Nhập tên bạn vào ô."
+            }
+          ],
+          "pat": [
+            "key sth in",
+            "key sth into sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "keyboard (noun)",
+    "keyhole (noun)",
+    "keyword (noun)"
+  ],
+  "syn": [
+    "crucial",
+    "essential",
+    "main"
+  ],
+  "opp": [
+    "minor"
+  ],
+  "note": "\"The key to\" + danh từ / V-ing (to là giới từ): the key to success, the key to learning English — KHÔNG \"the key to learn\"."
+}

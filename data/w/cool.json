@@ -1,0 +1,190 @@
+{
+  "w": "cool",
+  "uk": "/kuːl/",
+  "us": "/kuːl/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "cooler, coolest",
+      "senses": [
+        {
+          "gw": "COLD",
+          "lv": "A2",
+          "def": "a little cold, often in a pleasant way",
+          "vi": "mát, mát mẻ",
+          "ex": [
+            {
+              "en": "It's a cool evening – take a jacket.",
+              "vi": "Tối nay trời mát – mang áo khoác đi."
+            },
+            {
+              "en": "Keep the medicine in a cool, dry place.",
+              "vi": "Bảo quản thuốc nơi khô ráo, thoáng mát."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "weather",
+                "breeze",
+                "water",
+                "drink",
+                "evening"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GOOD",
+          "lv": "A1",
+          "def": "(informal) fashionable, attractive or very good",
+          "vi": "ngầu, sành điệu, tuyệt",
+          "ex": [
+            {
+              "en": "Your new shoes are really cool.",
+              "vi": "Giày mới của bạn ngầu thật."
+            },
+            {
+              "en": "He thinks he's so cool.",
+              "vi": "Cậu ta tưởng mình ngầu lắm."
+            }
+          ]
+        },
+        {
+          "gw": "AGREEING",
+          "lv": "A2",
+          "def": "(informal) used to say that you agree or that something is OK",
+          "vi": "được, ổn, không sao",
+          "ex": [
+            {
+              "en": "\"Can we meet at 7?\" \"Cool.\"",
+              "vi": "\"Gặp lúc 7 giờ nhé?\" \"Ok.\""
+            },
+            {
+              "en": "Are you cool with that?",
+              "vi": "Bạn thấy vậy được không?"
+            }
+          ],
+          "pat": [
+            "be cool with sth"
+          ]
+        },
+        {
+          "gw": "CALM",
+          "lv": "B1",
+          "def": "calm and not worried or excited",
+          "vi": "bình tĩnh",
+          "ex": [
+            {
+              "en": "Stay cool and don't panic.",
+              "vi": "Giữ bình tĩnh, đừng hoảng."
+            },
+            {
+              "en": "She remained cool under pressure.",
+              "vi": "Cô ấy vẫn bình tĩnh khi bị áp lực."
+            }
+          ],
+          "pat": [
+            "keep/stay cool"
+          ]
+        },
+        {
+          "gw": "UNFRIENDLY",
+          "lv": "B2",
+          "def": "not friendly or interested",
+          "vi": "lạnh nhạt",
+          "ex": [
+            {
+              "en": "She gave me a cool reception.",
+              "vi": "Cô ấy tiếp đón tôi lạnh nhạt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "cooled, cooled, cooling",
+      "senses": [
+        {
+          "gw": "BECOME COLDER",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to become less hot, or to make something less hot",
+          "vi": "làm nguội, làm mát; nguội đi",
+          "ex": [
+            {
+              "en": "Let the cake cool before you cut it.",
+              "vi": "Để bánh nguội rồi hẵng cắt."
+            },
+            {
+              "en": "A fan cooled the room.",
+              "vi": "Quạt làm mát căn phòng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "cool down / cool off",
+          "def": "to become less hot; to become calm after being angry",
+          "vi": "nguội đi, mát lại; bình tĩnh lại",
+          "ex": "Wait until he cools down before you talk to him."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CALM",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the ability to stay calm",
+          "vi": "sự bình tĩnh",
+          "ex": [
+            {
+              "en": "He lost his cool and started shouting.",
+              "vi": "Anh ta mất bình tĩnh và bắt đầu la hét."
+            }
+          ],
+          "pat": [
+            "keep/lose your cool"
+          ]
+        },
+        {
+          "gw": "TEMPERATURE",
+          "lv": "B2",
+          "gram": "the cool [S]",
+          "def": "a pleasant, cold temperature",
+          "vi": "sự mát mẻ, khí mát",
+          "ex": [
+            {
+              "en": "We sat in the cool of the evening.",
+              "vi": "Chúng tôi ngồi hóng mát buổi tối."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "coolness (n)",
+    "cooler (n)",
+    "coolly (adv)"
+  ],
+  "syn": [
+    "chilly",
+    "calm",
+    "great",
+    "fashionable"
+  ],
+  "opp": [
+    "warm",
+    "hot",
+    "uncool"
+  ],
+  "note": "cool (mát, dễ chịu) khác cold (lạnh, khó chịu). Nghĩa \"ngầu\" chỉ dùng trong văn nói thân mật, không nên dùng trong bài viết học thuật."
+}

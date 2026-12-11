@@ -1,0 +1,128 @@
+{
+  "w": "room",
+  "uk": "/ruːm/",
+  "us": "/ruːm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rooms",
+      "senses": [
+        {
+          "gw": "PART OF BUILDING",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a part of a building with walls, a floor and a ceiling",
+          "vi": "phòng, căn phòng",
+          "ex": [
+            {
+              "en": "Our flat has three rooms.",
+              "vi": "Căn hộ của chúng tôi có ba phòng."
+            },
+            {
+              "en": "I'd like to book a double room for two nights.",
+              "vi": "Tôi muốn đặt một phòng đôi trong hai đêm."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + room",
+              "w": [
+                "living",
+                "dining",
+                "meeting",
+                "class",
+                "waiting"
+              ]
+            },
+            {
+              "t": "Tính từ + room",
+              "w": [
+                "single",
+                "double",
+                "spare",
+                "empty"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPACE",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "empty space that can be used",
+          "vi": "chỗ, khoảng trống",
+          "ex": [
+            {
+              "en": "Is there room for one more person in the car?",
+              "vi": "Trong xe còn chỗ cho một người nữa không?"
+            },
+            {
+              "en": "This table takes up too much room.",
+              "vi": "Cái bàn này chiếm quá nhiều chỗ."
+            }
+          ],
+          "pat": [
+            "room for sb/sth",
+            "room to do sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + room",
+              "w": [
+                "make",
+                "have",
+                "leave",
+                "take up"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "POSSIBILITY",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the chance for something to happen",
+          "vi": "cơ hội, chỗ (để cải thiện…)",
+          "ex": [
+            {
+              "en": "There is still room for improvement.",
+              "vi": "Vẫn còn chỗ để cải thiện."
+            },
+            {
+              "en": "The rules leave no room for mistakes.",
+              "vi": "Luật lệ không cho phép sai sót."
+            }
+          ],
+          "pat": [
+            "room for sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "make room (for sb/sth)",
+          "def": "to move so there is space for someone or something",
+          "vi": "dọn chỗ, nhường chỗ",
+          "ex": "Can you make room for my bag?"
+        },
+        {
+          "p": "room for manoeuvre",
+          "def": "the chance to change your plans or decisions",
+          "vi": "đường lùi, không gian xoay xở",
+          "ex": "We don't have much room for manoeuvre."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "roomy (adj)",
+    "roommate (n)"
+  ],
+  "syn": [
+    "space",
+    "chamber"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"chỗ trống\" thì \"room\" KHÔNG đếm được: \"There isn't enough room\" (không nói \"a room\" ❌). Nghĩa \"căn phòng\" thì đếm được: two rooms."
+}

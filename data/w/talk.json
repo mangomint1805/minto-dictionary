@@ -1,0 +1,218 @@
+{
+  "w": "talk",
+  "uk": "/tɔːk/",
+  "us": "/tɑːk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "talked, talked, talking",
+      "senses": [
+        {
+          "gw": "SPEAK",
+          "lv": "A1",
+          "gram": "[I]",
+          "def": "to say things to someone; to have a conversation",
+          "vi": "nói chuyện, trò chuyện",
+          "ex": [
+            {
+              "en": "We talked for hours.",
+              "vi": "Chúng tôi nói chuyện hàng giờ liền."
+            },
+            {
+              "en": "Can I talk to you for a minute?",
+              "vi": "Tôi nói chuyện với anh một chút được không?"
+            }
+          ],
+          "pat": [
+            "talk to/with sb",
+            "talk about sth",
+            "talk (to sb) about sth"
+          ]
+        },
+        {
+          "gw": "DISCUSS",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to discuss something serious, often formally",
+          "vi": "bàn bạc, thảo luận",
+          "ex": [
+            {
+              "en": "We need to talk.",
+              "vi": "Chúng ta cần nói chuyện nghiêm túc."
+            },
+            {
+              "en": "The two sides are talking about a deal.",
+              "vi": "Hai bên đang bàn về một thỏa thuận."
+            }
+          ],
+          "pat": [
+            "talk about sth",
+            "talk business/politics"
+          ]
+        },
+        {
+          "gw": "GIVE INFORMATION",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to give secret information, often unwillingly",
+          "vi": "khai ra",
+          "ex": [
+            {
+              "en": "The police made him talk.",
+              "vi": "Cảnh sát buộc hắn phải khai."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "talk sb into/out of (doing) sth",
+          "def": "to persuade someone to do or not do something",
+          "vi": "thuyết phục ai làm/thôi làm gì",
+          "ex": "She talked me into buying the dress."
+        },
+        {
+          "p": "talk back",
+          "def": "to answer rudely",
+          "vi": "cãi lại",
+          "ex": "Don't talk back to your teacher!"
+        },
+        {
+          "p": "talk over",
+          "def": "to discuss something carefully",
+          "vi": "bàn kỹ",
+          "ex": "Let's talk it over tonight."
+        },
+        {
+          "p": "talking of sth",
+          "def": "used to start talking about something related (Anh-Anh)",
+          "vi": "nhân tiện nói về",
+          "ex": "Talking of food, are you hungry?"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: talks",
+      "senses": [
+        {
+          "gw": "CONVERSATION",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a conversation between two or more people",
+          "vi": "cuộc nói chuyện",
+          "ex": [
+            {
+              "en": "I had a long talk with my dad.",
+              "vi": "Tôi đã có một cuộc nói chuyện dài với bố."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + talk",
+              "w": [
+                "have"
+              ]
+            },
+            {
+              "t": "Tính từ + talk",
+              "w": [
+                "long",
+                "serious",
+                "friendly",
+                "heart-to-heart"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPEECH",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a speech to a group of people about a particular subject",
+          "vi": "bài nói, buổi thuyết trình",
+          "ex": [
+            {
+              "en": "She gave a talk on climate change.",
+              "vi": "Cô ấy có một bài nói về biến đổi khí hậu."
+            }
+          ],
+          "pat": [
+            "a talk on/about sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + talk",
+              "w": [
+                "give",
+                "attend",
+                "listen to"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DISCUSSIONS",
+          "lv": "B2",
+          "gram": "talks [plural]",
+          "def": "formal discussions between groups or countries",
+          "vi": "cuộc đàm phán",
+          "ex": [
+            {
+              "en": "Peace talks will begin next week.",
+              "vi": "Đàm phán hòa bình sẽ bắt đầu tuần tới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + talks",
+              "w": [
+                "peace",
+                "trade",
+                "formal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WORDS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "words or speech without action, or gossip",
+          "vi": "lời nói suông; tin đồn",
+          "ex": [
+            {
+              "en": "It's all talk — he'll never do it.",
+              "vi": "Toàn nói suông thôi, anh ta không bao giờ làm đâu."
+            },
+            {
+              "en": "There's talk of a new manager.",
+              "vi": "Có tin đồn về quản lý mới."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "small talk",
+          "def": "polite conversation about unimportant things",
+          "vi": "chuyện phiếm xã giao",
+          "ex": "We made small talk about the weather."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "talkative (adj)",
+    "talker (n)"
+  ],
+  "syn": [
+    "speak",
+    "chat",
+    "discuss",
+    "speech"
+  ],
+  "opp": [],
+  "note": "Phân biệt talk/speak/say/tell: talk TO/WITH sb ABOUT sth (trò chuyện); speak + ngôn ngữ (speak English, KHÔNG nói \"talk English\"); say + lời nói; tell + người nghe."
+}

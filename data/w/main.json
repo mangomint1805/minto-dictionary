@@ -1,0 +1,103 @@
+{
+  "w": "main",
+  "uk": "/meɪn/",
+  "us": "/meɪn/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MOST IMPORTANT",
+          "lv": "A2",
+          "gram": "only before noun",
+          "def": "largest or most important",
+          "vi": "chính, chủ yếu",
+          "ex": [
+            {
+              "en": "The main reason I came here is to learn English.",
+              "vi": "Lý do chính tôi đến đây là để học tiếng Anh."
+            },
+            {
+              "en": "We had fish for the main course.",
+              "vi": "Món chính là cá."
+            }
+          ],
+          "col": [
+            {
+              "t": "main + danh từ",
+              "w": [
+                "reason",
+                "problem",
+                "road",
+                "course",
+                "entrance",
+                "idea",
+                "character"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "main course",
+          "def": "the largest part of a meal",
+          "vi": "món chính",
+          "ex": "What would you like for your main course?"
+        },
+        {
+          "p": "in the main",
+          "def": "generally; mostly",
+          "vi": "nhìn chung",
+          "ex": "In the main, the students did well."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PIPE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a large pipe or wire that carries water, gas or electricity to buildings",
+          "vi": "đường ống chính, đường dây chính",
+          "ex": [
+            {
+              "en": "A water main burst and flooded the street.",
+              "vi": "Một đường ống nước chính bị vỡ làm ngập phố."
+            }
+          ]
+        },
+        {
+          "gw": "ELECTRICITY",
+          "lv": "B2",
+          "gram": "the mains [plural]",
+          "def": "the place where water, gas or electricity enters a building, or the supply itself (UK)",
+          "vi": "nguồn điện lưới, hệ thống cấp chính",
+          "ex": [
+            {
+              "en": "Turn the power off at the mains.",
+              "vi": "Ngắt điện ở cầu dao tổng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mainly (adv)",
+    "mainstream (n, adj)"
+  ],
+  "syn": [
+    "chief",
+    "principal",
+    "major",
+    "primary"
+  ],
+  "opp": [
+    "minor"
+  ],
+  "note": "main chỉ đứng TRƯỚC danh từ: \"the main problem\" (KHÔNG \"the problem is main\"). \"Ý chính\" = main idea; \"món chính\" = main course."
+}

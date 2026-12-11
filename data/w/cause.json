@@ -1,0 +1,173 @@
+{
+  "w": "cause",
+  "uk": "/kɔːz/",
+  "us": "/kɑːz/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: causes",
+      "senses": [
+        {
+          "gw": "REASON",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person, event or thing that makes something happen",
+          "vi": "nguyên nhân",
+          "ex": [
+            {
+              "en": "Police are trying to find the cause of the accident.",
+              "vi": "Cảnh sát đang tìm nguyên nhân vụ tai nạn."
+            },
+            {
+              "en": "Smoking is a major cause of cancer.",
+              "vi": "Hút thuốc là nguyên nhân chính gây ung thư."
+            }
+          ],
+          "pat": [
+            "the cause of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cause",
+              "w": [
+                "main",
+                "major",
+                "common",
+                "root",
+                "underlying"
+              ]
+            },
+            {
+              "t": "Động từ + cause",
+              "w": [
+                "find",
+                "identify",
+                "investigate",
+                "determine"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "JUSTIFICATION",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a reason for feeling something or behaving in a particular way",
+          "vi": "lý do (chính đáng)",
+          "ex": [
+            {
+              "en": "There's no cause for worry.",
+              "vi": "Không có lý do gì để lo lắng."
+            },
+            {
+              "en": "You have good cause to complain.",
+              "vi": "Bạn có lý do chính đáng để phàn nàn."
+            }
+          ],
+          "pat": [
+            "cause for sth",
+            "cause to do sth"
+          ]
+        },
+        {
+          "gw": "AIM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an idea or aim that a group of people support",
+          "vi": "lý tưởng, mục đích (cao cả)",
+          "ex": [
+            {
+              "en": "They raised money for a good cause.",
+              "vi": "Họ quyên tiền cho một mục đích tốt đẹp."
+            },
+            {
+              "en": "She fought for the cause of women's rights.",
+              "vi": "Bà đấu tranh vì quyền phụ nữ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cause",
+              "w": [
+                "good",
+                "worthy",
+                "charitable",
+                "lost"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a lost cause",
+          "def": "something that has no chance of success",
+          "vi": "việc vô vọng",
+          "ex": "Trying to teach my dad to use TikTok is a lost cause."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "caused, caused, causing",
+      "senses": [
+        {
+          "gw": "MAKE HAPPEN",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to make something happen, especially something bad",
+          "vi": "gây ra",
+          "ex": [
+            {
+              "en": "The storm caused serious damage.",
+              "vi": "Cơn bão gây thiệt hại nghiêm trọng."
+            },
+            {
+              "en": "I'm sorry for causing you so much trouble.",
+              "vi": "Xin lỗi vì đã gây cho bạn nhiều phiền phức."
+            },
+            {
+              "en": "The heat caused the road to crack.",
+              "vi": "Cái nóng làm mặt đường nứt ra."
+            }
+          ],
+          "pat": [
+            "cause sth",
+            "cause sb sth",
+            "cause sth for sb",
+            "cause sb/sth to do sth"
+          ],
+          "col": [
+            {
+              "t": "cause + danh từ",
+              "w": [
+                "damage",
+                "problems",
+                "trouble",
+                "an accident",
+                "death",
+                "delay"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "causal (adj)",
+    "because (conj)"
+  ],
+  "syn": [
+    "reason",
+    "source",
+    "bring about",
+    "lead to"
+  ],
+  "opp": [
+    "effect",
+    "result"
+  ],
+  "note": "Phân biệt: cause OF (nguyên nhân của) và reason FOR (lý do cho). \"cause\" + to do: \"It caused me to fall\" ✅, không nói \"It caused me fall\" ❌ (khác với make sb do)."
+}

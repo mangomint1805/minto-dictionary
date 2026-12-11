@@ -1,0 +1,141 @@
+{
+  "w": "hope",
+  "uk": "/həʊp/",
+  "us": "/hoʊp/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hoped, hoped, hoping",
+      "senses": [
+        {
+          "gw": "WANT",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to want something to happen or be true and think that it is possible",
+          "vi": "hy vọng, mong",
+          "ex": [
+            {
+              "en": "I hope you feel better soon.",
+              "vi": "Mong anh sớm khỏe."
+            },
+            {
+              "en": "We're hoping to visit Japan next year.",
+              "vi": "Chúng tôi đang hy vọng năm sau đi Nhật."
+            }
+          ],
+          "pat": [
+            "hope (that)…",
+            "hope to do sth",
+            "hope for sth",
+            "I hope so / I hope not"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "hope for the best",
+          "def": "to hope that things will go well",
+          "vi": "mong điều tốt đẹp nhất",
+          "ex": "We can only hope for the best."
+        },
+        {
+          "p": "I hope so / I hope not",
+          "def": "used to answer a question",
+          "vi": "mong là vậy / mong là không",
+          "ex": "\"Will it rain?\" \"I hope not.\""
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hopes",
+      "senses": [
+        {
+          "gw": "FEELING",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the feeling of wanting something to happen and thinking that it might",
+          "vi": "hy vọng, niềm hy vọng",
+          "ex": [
+            {
+              "en": "There's still hope.",
+              "vi": "Vẫn còn hy vọng."
+            },
+            {
+              "en": "Don't give up hope.",
+              "vi": "Đừng từ bỏ hy vọng."
+            }
+          ],
+          "pat": [
+            "hope of (doing) sth",
+            "hope that…",
+            "in the hope that/of…"
+          ],
+          "col": [
+            {
+              "t": "Động từ + hope",
+              "w": [
+                "have",
+                "give up",
+                "lose",
+                "raise",
+                "give"
+              ]
+            },
+            {
+              "t": "Tính từ + hope",
+              "w": [
+                "great",
+                "high",
+                "little",
+                "false",
+                "last"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SOMEONE/SOMETHING",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "someone or something that may help you get what you want",
+          "vi": "niềm hy vọng (người, vật)",
+          "ex": [
+            {
+              "en": "You're my last hope.",
+              "vi": "Anh là hy vọng cuối cùng của tôi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "pin your hopes on sb/sth",
+          "def": "to depend on someone or something for success",
+          "vi": "đặt hết hy vọng vào",
+          "ex": "The team is pinning its hopes on the new striker."
+        },
+        {
+          "p": "not have a hope (in hell)",
+          "def": "to have no chance (informal)",
+          "vi": "không có cửa",
+          "ex": "He doesn't have a hope of winning."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hopeful (adj)",
+    "hopeless (adj)",
+    "hopefully (adv)"
+  ],
+  "syn": [
+    "wish",
+    "expect"
+  ],
+  "opp": [
+    "despair"
+  ],
+  "note": "Phân biệt hope và wish: hope = điều có thể xảy ra (I hope you pass = mong bạn đậu); wish = điều khó/không thể (I wish I were taller). Sau \"I hope\" thường dùng hiện tại hoặc will: I hope it doesn't rain."
+}

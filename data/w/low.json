@@ -1,0 +1,207 @@
+{
+  "w": "low",
+  "uk": "/ləʊ/",
+  "us": "/loʊ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "lower, lowest",
+      "senses": [
+        {
+          "gw": "NOT HIGH",
+          "lv": "A2",
+          "def": "close to the ground; not tall",
+          "vi": "thấp",
+          "ex": [
+            {
+              "en": "The ceiling is very low.",
+              "vi": "Trần nhà rất thấp."
+            },
+            {
+              "en": "There's a low wall around the garden.",
+              "vi": "Có một bức tường thấp quanh vườn."
+            }
+          ]
+        },
+        {
+          "gw": "LEVEL/AMOUNT",
+          "lv": "B1",
+          "def": "below the usual level or amount",
+          "vi": "thấp, ít",
+          "ex": [
+            {
+              "en": "Prices are very low at this market.",
+              "vi": "Giá ở chợ này rất thấp."
+            },
+            {
+              "en": "Cook the soup on a low heat.",
+              "vi": "Nấu súp ở lửa nhỏ."
+            },
+            {
+              "en": "This yoghurt is low in sugar.",
+              "vi": "Sữa chua này ít đường."
+            }
+          ],
+          "pat": [
+            "low in sth"
+          ],
+          "col": [
+            {
+              "t": "low + danh từ",
+              "w": [
+                "price",
+                "income",
+                "cost",
+                "temperature",
+                "level",
+                "salary"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "QUALITY",
+          "lv": "B1",
+          "def": "bad or below the usual standard",
+          "vi": "kém, thấp",
+          "ex": [
+            {
+              "en": "Students with low grades will need extra help.",
+              "vi": "Học sinh điểm thấp sẽ cần hỗ trợ thêm."
+            },
+            {
+              "en": "The goods were of low quality.",
+              "vi": "Hàng hóa chất lượng kém."
+            }
+          ],
+          "col": [
+            {
+              "t": "low + danh từ",
+              "w": [
+                "quality",
+                "standard",
+                "grade",
+                "score"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SOUND",
+          "lv": "B1",
+          "def": "quiet or deep",
+          "vi": "nhỏ, trầm (âm thanh)",
+          "ex": [
+            {
+              "en": "He spoke in a low voice.",
+              "vi": "Anh ấy nói nhỏ."
+            },
+            {
+              "en": "Turn the volume down low.",
+              "vi": "Vặn nhỏ âm lượng xuống."
+            }
+          ]
+        },
+        {
+          "gw": "UNHAPPY",
+          "lv": "B2",
+          "def": "sad and without energy",
+          "vi": "buồn, chán nản",
+          "ex": [
+            {
+              "en": "She's been feeling a bit low since she lost her job.",
+              "vi": "Cô ấy hơi buồn chán từ khi mất việc."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "run low (on sth)",
+          "def": "to have only a small amount left",
+          "vi": "sắp hết",
+          "ex": "We're running low on petrol."
+        },
+        {
+          "p": "keep a low profile",
+          "def": "to avoid attracting attention",
+          "vi": "sống kín tiếng",
+          "ex": "After the scandal, he kept a low profile."
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "NOT HIGH",
+          "lv": "B1",
+          "def": "in or to a low position or level",
+          "vi": "thấp",
+          "ex": [
+            {
+              "en": "The plane flew low over the village.",
+              "vi": "Máy bay bay thấp qua ngôi làng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LEVEL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a low level or point",
+          "vi": "mức thấp",
+          "ex": [
+            {
+              "en": "The temperature fell to a low of –5°C.",
+              "vi": "Nhiệt độ xuống mức thấp nhất –5°C."
+            },
+            {
+              "en": "Sales hit a record low.",
+              "vi": "Doanh số chạm mức thấp kỷ lục."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + low",
+              "w": [
+                "record",
+                "all-time",
+                "new"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "highs and lows",
+          "def": "good times and bad times",
+          "vi": "thăng trầm",
+          "ex": "Every relationship has its highs and lows."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lower (v)",
+    "lowly (adj)"
+  ],
+  "syn": [
+    "short",
+    "small",
+    "quiet",
+    "down"
+  ],
+  "opp": [
+    "high",
+    "tall"
+  ],
+  "note": "Người thì dùng \"short\" (thấp), KHÔNG dùng \"low\" ❌: He is short. \"low\" dùng cho vật, giá cả, mức độ, âm thanh: a low price, a low voice."
+}

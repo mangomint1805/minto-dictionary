@@ -1,0 +1,131 @@
+{
+  "w": "less",
+  "uk": "/les/",
+  "us": "/les/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "determiner",
+      "senses": [
+        {
+          "gw": "SMALLER AMOUNT",
+          "lv": "A2",
+          "def": "a smaller amount of something (used with uncountable nouns)",
+          "vi": "ít hơn",
+          "ex": [
+            {
+              "en": "I'm trying to eat less sugar.",
+              "vi": "Tôi đang cố ăn ít đường hơn."
+            },
+            {
+              "en": "It takes less time by train.",
+              "vi": "Đi tàu thì tốn ít thời gian hơn."
+            }
+          ],
+          "pat": [
+            "less + uncountable noun",
+            "less sth than sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "SMALLER AMOUNT",
+          "lv": "B1",
+          "def": "a smaller amount",
+          "vi": "lượng ít hơn",
+          "ex": [
+            {
+              "en": "He earns less than his wife.",
+              "vi": "Anh ấy kiếm ít hơn vợ."
+            },
+            {
+              "en": "I paid less than $10.",
+              "vi": "Tôi trả chưa tới 10 đô."
+            }
+          ],
+          "pat": [
+            "less than…",
+            "less of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "NOT AS MUCH",
+          "lv": "A2",
+          "def": "to a smaller degree; not as much",
+          "vi": "ít hơn, kém hơn",
+          "ex": [
+            {
+              "en": "This shirt is less expensive.",
+              "vi": "Chiếc áo này rẻ hơn."
+            },
+            {
+              "en": "I go out less now that I have a baby.",
+              "vi": "Từ khi có con, tôi ít ra ngoài hơn."
+            }
+          ],
+          "pat": [
+            "less + adj/adv (than…)"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "less and less",
+          "def": "gradually smaller in amount",
+          "vi": "càng ngày càng ít",
+          "ex": "I see him less and less."
+        },
+        {
+          "p": "no less than",
+          "def": "used to say an amount is surprisingly large",
+          "vi": "không dưới, tới tận",
+          "ex": "No less than 500 people came."
+        },
+        {
+          "p": "more or less",
+          "def": "almost; approximately",
+          "vi": "gần như, xấp xỉ",
+          "ex": "The work is more or less finished."
+        }
+      ]
+    },
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "MINUS",
+          "lv": "B2",
+          "def": "minus; without",
+          "vi": "trừ đi",
+          "ex": [
+            {
+              "en": "The price is $100, less a 10% discount.",
+              "vi": "Giá 100 đô, trừ đi 10% giảm giá."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lessen (v)",
+    "lesser (adj)",
+    "-less (hậu tố)"
+  ],
+  "syn": [
+    "fewer"
+  ],
+  "opp": [
+    "more"
+  ],
+  "note": "Dùng less với danh từ không đếm được (less water, less money); dùng fewer với danh từ đếm được số nhiều (fewer people, fewer cars). Trong giao tiếp, nhiều người bản xứ vẫn nói \"less people\" nhưng bài thi nên dùng \"fewer\"."
+}

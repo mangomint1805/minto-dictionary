@@ -1,0 +1,242 @@
+{
+  "w": "test",
+  "uk": "/test/",
+  "us": "/test/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tests",
+      "senses": [
+        {
+          "gw": "EXAM",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a set of questions or practical activities to find out what someone knows or can do",
+          "vi": "bài kiểm tra, bài thi",
+          "ex": [
+            {
+              "en": "We have an English test tomorrow.",
+              "vi": "Ngày mai chúng tôi có bài kiểm tra tiếng Anh."
+            },
+            {
+              "en": "She passed her driving test first time.",
+              "vi": "Cô ấy đậu kỳ thi lái xe ngay lần đầu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + test",
+              "w": [
+                "take",
+                "do",
+                "pass",
+                "fail",
+                "sit (Anh-Anh)",
+                "give"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + test",
+              "w": [
+                "driving",
+                "placement",
+                "listening",
+                "difficult",
+                "practice"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEDICAL",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a short medical check on part of your body",
+          "vi": "xét nghiệm, kiểm tra (y tế)",
+          "ex": [
+            {
+              "en": "The doctor wants me to have a blood test.",
+              "vi": "Bác sĩ muốn tôi xét nghiệm máu."
+            },
+            {
+              "en": "Her eye test showed she needs glasses.",
+              "vi": "Kiểm tra mắt cho thấy cô ấy cần đeo kính."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + test",
+              "w": [
+                "blood",
+                "eye",
+                "pregnancy",
+                "DNA",
+                "hearing"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TRYING SOMETHING",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an act of using something to find out whether it works or is safe",
+          "vi": "sự thử nghiệm",
+          "ex": [
+            {
+              "en": "They did safety tests on the new car.",
+              "vi": "Họ thử nghiệm độ an toàn cho mẫu xe mới."
+            },
+            {
+              "en": "Nuclear tests are banned in many countries.",
+              "vi": "Thử hạt nhân bị cấm ở nhiều nước."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + test",
+              "w": [
+                "carry out",
+                "run",
+                "do",
+                "conduct"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DIFFICULT SITUATION",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a difficult situation that shows how strong or good someone or something is",
+          "vi": "phép thử, thử thách",
+          "ex": [
+            {
+              "en": "The match will be a real test for the team.",
+              "vi": "Trận đấu sẽ là thử thách thực sự cho đội."
+            },
+            {
+              "en": "Hard times are a test of friendship.",
+              "vi": "Lúc khó khăn là phép thử của tình bạn."
+            }
+          ],
+          "pat": [
+            "a test of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "put sth to the test",
+          "def": "to find out how good something is by using it",
+          "vi": "đem ra thử thách",
+          "ex": "This trip will put our new tent to the test."
+        },
+        {
+          "p": "stand the test of time",
+          "def": "to remain popular or useful for a long time",
+          "vi": "vượt qua thử thách của thời gian",
+          "ex": "Her songs have stood the test of time."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "tested, tested, testing",
+      "senses": [
+        {
+          "gw": "CHECK KNOWLEDGE",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to give someone questions to find out what they know",
+          "vi": "kiểm tra",
+          "ex": [
+            {
+              "en": "Can you test me on these words?",
+              "vi": "Bạn kiểm tra mình mấy từ này được không?"
+            },
+            {
+              "en": "The teacher tested us on grammar.",
+              "vi": "Cô giáo kiểm tra chúng tôi phần ngữ pháp."
+            }
+          ],
+          "pat": [
+            "test sb on sth"
+          ]
+        },
+        {
+          "gw": "TRY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to use something to find out whether it works or how good it is",
+          "vi": "thử, thử nghiệm",
+          "ex": [
+            {
+              "en": "Test the water before you get in.",
+              "vi": "Thử nước trước khi xuống."
+            },
+            {
+              "en": "These products are not tested on animals.",
+              "vi": "Những sản phẩm này không thử nghiệm trên động vật."
+            }
+          ],
+          "pat": [
+            "test sth on sb/sth",
+            "test sth for sth"
+          ]
+        },
+        {
+          "gw": "MEDICAL",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to examine part of someone's body or blood to find out if they have an illness",
+          "vi": "xét nghiệm",
+          "ex": [
+            {
+              "en": "He was tested for the virus.",
+              "vi": "Anh ấy được xét nghiệm virus."
+            }
+          ],
+          "pat": [
+            "test sb for sth",
+            "test positive/negative"
+          ]
+        },
+        {
+          "gw": "BE DIFFICULT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to be difficult and need a lot of patience or skill",
+          "vi": "thử thách (sức chịu đựng)",
+          "ex": [
+            {
+              "en": "The kids are really testing my patience today.",
+              "vi": "Hôm nay bọn trẻ đúng là thử thách sự kiên nhẫn của tôi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "test drive",
+          "def": "to drive a car before buying it",
+          "vi": "lái thử",
+          "ex": "Can I test drive the car?"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "testing (n)",
+    "tester (n)"
+  ],
+  "syn": [
+    "exam",
+    "examination",
+    "check",
+    "trial"
+  ],
+  "opp": [],
+  "note": "Nói \"take/do a test\" (làm bài kiểm tra), không nói \"make a test\". \"pass a test\" = đậu, \"fail a test\" = trượt."
+}

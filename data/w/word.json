@@ -1,0 +1,198 @@
+{
+  "w": "word",
+  "uk": "/wɜːd/",
+  "us": "/wɝːd/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LANGUAGE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a single unit of language that has a meaning",
+          "vi": "từ",
+          "ex": [
+            {
+              "en": "What's the English word for 'bánh mì'?",
+              "vi": "\"Bánh mì\" tiếng Anh là từ gì?"
+            },
+            {
+              "en": "I learn ten new words every day.",
+              "vi": "Mỗi ngày tôi học mười từ mới."
+            }
+          ],
+          "pat": [
+            "the word for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + word",
+              "w": [
+                "learn",
+                "spell",
+                "pronounce",
+                "use",
+                "look up"
+              ]
+            },
+            {
+              "t": "Tính từ + word",
+              "w": [
+                "new",
+                "difficult",
+                "long",
+                "key",
+                "exact"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SHORT TALK",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "a short conversation or a few words",
+          "vi": "vài lời, nói chuyện ngắn",
+          "ex": [
+            {
+              "en": "Can I have a word with you after class?",
+              "vi": "Sau giờ học tôi nói chuyện với em một chút được không?"
+            },
+            {
+              "en": "He left without a word.",
+              "vi": "Anh ấy bỏ đi không nói một lời."
+            }
+          ],
+          "pat": [
+            "have a word (with sb)"
+          ]
+        },
+        {
+          "gw": "PROMISE",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "a promise",
+          "vi": "lời hứa",
+          "ex": [
+            {
+              "en": "I give you my word – I won't tell anyone.",
+              "vi": "Tôi hứa với bạn là sẽ không nói với ai."
+            },
+            {
+              "en": "She always keeps her word.",
+              "vi": "Cô ấy luôn giữ lời."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + word",
+              "w": [
+                "give sb",
+                "keep",
+                "break",
+                "go back on"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SONG",
+          "lv": "B1",
+          "gram": "words [plural]",
+          "def": "the words of a song",
+          "vi": "lời bài hát",
+          "ex": [
+            {
+              "en": "I can't remember the words of this song.",
+              "vi": "Tôi không nhớ lời bài hát này."
+            }
+          ]
+        },
+        {
+          "gw": "NEWS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "news or a message",
+          "vi": "tin, tin tức",
+          "ex": [
+            {
+              "en": "Is there any word from the hospital?",
+              "vi": "Có tin gì từ bệnh viện chưa?"
+            },
+            {
+              "en": "Word got around that the shop was closing.",
+              "vi": "Tin cửa hàng sắp đóng cửa lan ra khắp nơi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + word",
+              "w": [
+                "spread",
+                "get",
+                "send"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in other words",
+          "def": "used to say something in a different, simpler way",
+          "vi": "nói cách khác",
+          "ex": "He's 'between jobs' – in other words, unemployed."
+        },
+        {
+          "p": "word for word",
+          "def": "using exactly the same words",
+          "vi": "từng chữ một",
+          "ex": "Don't translate it word for word."
+        },
+        {
+          "p": "take sb's word for it",
+          "def": "to believe what someone says",
+          "vi": "tin lời ai",
+          "ex": "You don't have to take my word for it – ask him."
+        },
+        {
+          "p": "word of mouth",
+          "def": "people telling each other",
+          "vi": "truyền miệng",
+          "ex": "The restaurant became popular by word of mouth."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "worded, worded, wording",
+      "senses": [
+        {
+          "gw": "EXPRESS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to choose the words to express something",
+          "vi": "diễn đạt, chọn lời",
+          "ex": [
+            {
+              "en": "The letter was carefully worded.",
+              "vi": "Lá thư được viết lời lẽ cẩn thận."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wording (n)",
+    "wordy (adj)"
+  ],
+  "syn": [
+    "term",
+    "promise"
+  ],
+  "opp": [],
+  "note": "\"Nói chuyện riêng với ai\" = have a word with sb. \"Giữ lời\" = keep your word (số ít, KHÔNG \"keep your words\"). Nói \"in other words\", không nói \"in another word\"."
+}

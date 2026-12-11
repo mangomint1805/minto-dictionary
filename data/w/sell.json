@@ -1,0 +1,139 @@
+{
+  "w": "sell",
+  "uk": "/sel/",
+  "us": "/sel/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "sold, sold, selling",
+      "senses": [
+        {
+          "gw": "GIVE FOR MONEY",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to give something to someone who pays you money for it",
+          "vi": "bán",
+          "ex": [
+            {
+              "en": "I sold my old bike to a friend.",
+              "vi": "Tôi bán chiếc xe đạp cũ cho một người bạn."
+            },
+            {
+              "en": "She sold me her laptop for 5 million dong.",
+              "vi": "Cô ấy bán cho tôi chiếc laptop giá 5 triệu đồng."
+            },
+            {
+              "en": "They decided to sell the house.",
+              "vi": "Họ quyết định bán căn nhà."
+            }
+          ],
+          "pat": [
+            "sell sth to sb",
+            "sell sb sth",
+            "sell sth for + giá tiền"
+          ]
+        },
+        {
+          "gw": "OFFER IN A SHOP",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to have things available for people to buy",
+          "vi": "bán, có bán",
+          "ex": [
+            {
+              "en": "Does this shop sell batteries?",
+              "vi": "Cửa hàng này có bán pin không?"
+            },
+            {
+              "en": "The market sells fresh fish every morning.",
+              "vi": "Chợ bán cá tươi mỗi sáng."
+            }
+          ]
+        },
+        {
+          "gw": "BE BOUGHT",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to be bought in a particular amount or at a particular price",
+          "vi": "bán được, bán chạy",
+          "ex": [
+            {
+              "en": "His new book is selling well.",
+              "vi": "Cuốn sách mới của anh ấy bán rất chạy."
+            },
+            {
+              "en": "These phones sell for about $500.",
+              "vi": "Những chiếc điện thoại này có giá khoảng 500 đô."
+            }
+          ],
+          "pat": [
+            "sell well/badly",
+            "sell for/at + giá tiền"
+          ],
+          "col": [
+            {
+              "t": "sell + trạng từ",
+              "w": [
+                "well",
+                "badly",
+                "quickly",
+                "fast"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSUADE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to persuade someone that an idea or plan is good",
+          "vi": "thuyết phục (ai chấp nhận ý tưởng)",
+          "ex": [
+            {
+              "en": "We need to sell the idea to the boss.",
+              "vi": "Chúng ta cần thuyết phục sếp chấp nhận ý tưởng."
+            }
+          ],
+          "pat": [
+            "sell sth to sb",
+            "sell sb on sth (Anh-Mỹ)"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "sell out",
+          "def": "to sell all of something so that there is none left",
+          "vi": "bán hết, hết vé",
+          "ex": "The concert tickets sold out in ten minutes."
+        },
+        {
+          "p": "be sold out",
+          "def": "to have no more of something available",
+          "vi": "đã bán hết",
+          "ex": "Sorry, we're sold out of bread."
+        },
+        {
+          "p": "sell sth off",
+          "def": "to sell something cheaply because you want to get rid of it",
+          "vi": "bán tống, bán rẻ",
+          "ex": "The shop is selling off old stock."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "seller (n)",
+    "sale (n)",
+    "bestseller (n)"
+  ],
+  "syn": [
+    "offer",
+    "trade"
+  ],
+  "opp": [
+    "buy"
+  ],
+  "note": "Hai cấu trúc: sell sb sth = sell sth TO sb (KHÔNG 'sell sth for sb' khi muốn nói 'bán cho ai' – 'for' đi với giá tiền: sell it for $10). 'Bán chạy' = sell well."
+}

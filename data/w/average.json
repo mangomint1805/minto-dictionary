@@ -1,0 +1,176 @@
+{
+  "w": "average",
+  "uk": "/ˈæv.ər.ɪdʒ/",
+  "us": "/ˈæv.ɚ.ɪdʒ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "USUAL",
+          "lv": "A2",
+          "def": "usual or ordinary; typical of most people or things",
+          "vi": "bình thường, trung bình, điển hình",
+          "ex": [
+            {
+              "en": "The average person sleeps about seven hours a night.",
+              "vi": "Người bình thường ngủ khoảng bảy tiếng mỗi đêm."
+            },
+            {
+              "en": "It was just an average day.",
+              "vi": "Đó chỉ là một ngày bình thường."
+            }
+          ]
+        },
+        {
+          "gw": "MATHS",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "calculated by adding several amounts and dividing the total by the number of amounts",
+          "vi": "trung bình (số học)",
+          "ex": [
+            {
+              "en": "The average age of the students is 20.",
+              "vi": "Độ tuổi trung bình của học viên là 20."
+            },
+            {
+              "en": "Average temperatures are rising.",
+              "vi": "Nhiệt độ trung bình đang tăng."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "age",
+                "income",
+                "salary",
+                "temperature",
+                "speed"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT VERY GOOD",
+          "lv": "B1",
+          "def": "not very good or bad; just OK",
+          "vi": "tầm tầm, bình thường",
+          "ex": [
+            {
+              "en": "The food was only average.",
+              "vi": "Đồ ăn chỉ tầm tầm."
+            },
+            {
+              "en": "He's an average student.",
+              "vi": "Cậu ấy là học sinh trung bình."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the number you get when you add several amounts and divide the total by the number of amounts",
+          "vi": "số trung bình",
+          "ex": [
+            {
+              "en": "The average of 3, 5 and 7 is 5.",
+              "vi": "Trung bình của 3, 5 và 7 là 5."
+            }
+          ],
+          "pat": [
+            "the average of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + average",
+              "w": [
+                "calculate",
+                "work out"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "USUAL LEVEL",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the usual level or amount",
+          "vi": "mức trung bình",
+          "ex": [
+            {
+              "en": "Her grades are above average.",
+              "vi": "Điểm của cô ấy trên trung bình."
+            },
+            {
+              "en": "Rainfall this year was below average.",
+              "vi": "Lượng mưa năm nay dưới mức trung bình."
+            }
+          ],
+          "pat": [
+            "above/below average",
+            "the national average"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on average",
+          "def": "usually, or calculated as an average",
+          "vi": "tính trung bình",
+          "ex": "On average, I spend 2 hours a day on my phone."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "averaged, averaged, averaging",
+      "senses": [
+        {
+          "gw": "BE AS AN AVERAGE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to have or reach a particular amount as an average",
+          "vi": "đạt trung bình",
+          "ex": [
+            {
+              "en": "The bus averages 40 kilometres an hour.",
+              "vi": "Xe buýt chạy trung bình 40 km/giờ."
+            },
+            {
+              "en": "We average about 100 customers a day.",
+              "vi": "Trung bình mỗi ngày chúng tôi có khoảng 100 khách."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "average out",
+          "def": "to reach an average level over a period",
+          "vi": "tính ra trung bình",
+          "ex": "Our costs average out at 3 million a month."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "typical",
+    "ordinary",
+    "normal",
+    "mean"
+  ],
+  "opp": [
+    "exceptional",
+    "unusual"
+  ],
+  "note": "Nói \"ON average\" (không nói \"in average\"); \"above/below average\" (không có \"the\")."
+}

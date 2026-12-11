@@ -1,0 +1,204 @@
+{
+  "w": "short",
+  "uk": "/ʃɔːt/",
+  "us": "/ʃɔːrt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "shorter, shortest",
+      "senses": [
+        {
+          "gw": "LENGTH",
+          "lv": "A1",
+          "def": "small in length or distance",
+          "vi": "ngắn",
+          "ex": [
+            {
+              "en": "She has short black hair.",
+              "vi": "Cô ấy có mái tóc đen ngắn."
+            },
+            {
+              "en": "It's only a short walk to the beach.",
+              "vi": "Đi bộ ra biển chỉ một đoạn ngắn."
+            }
+          ]
+        },
+        {
+          "gw": "HEIGHT",
+          "lv": "A1",
+          "def": "not tall",
+          "vi": "thấp, lùn",
+          "ex": [
+            {
+              "en": "He's quite short for a basketball player.",
+              "vi": "Với một cầu thủ bóng rổ thì anh ấy khá thấp."
+            }
+          ]
+        },
+        {
+          "gw": "TIME",
+          "lv": "A1",
+          "def": "lasting only a little time",
+          "vi": "ngắn (thời gian)",
+          "ex": [
+            {
+              "en": "We had a short break after lunch.",
+              "vi": "Chúng tôi nghỉ giải lao ngắn sau bữa trưa."
+            },
+            {
+              "en": "Life is too short to worry.",
+              "vi": "Đời ngắn lắm, lo làm gì."
+            }
+          ],
+          "col": [
+            {
+              "t": "short + danh từ",
+              "w": [
+                "break",
+                "time",
+                "trip",
+                "story",
+                "visit",
+                "film"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT ENOUGH",
+          "lv": "B1",
+          "gram": "not before noun",
+          "def": "not having enough of something",
+          "vi": "thiếu",
+          "ex": [
+            {
+              "en": "I'm a bit short of money this month.",
+              "vi": "Tháng này tôi hơi thiếu tiền."
+            },
+            {
+              "en": "We're two players short.",
+              "vi": "Chúng ta thiếu hai cầu thủ."
+            }
+          ],
+          "pat": [
+            "short of sth",
+            "be + số lượng + short"
+          ]
+        },
+        {
+          "gw": "NAME",
+          "lv": "B1",
+          "def": "used as a shorter form of a name or word",
+          "vi": "viết tắt, gọi tắt",
+          "ex": [
+            {
+              "en": "\"Info\" is short for \"information\".",
+              "vi": "\"Info\" là dạng rút gọn của \"information\"."
+            }
+          ],
+          "pat": [
+            "be short for sth"
+          ]
+        },
+        {
+          "gw": "RUDE",
+          "lv": "C1",
+          "gram": "not before noun",
+          "def": "speaking to someone quickly and rudely",
+          "vi": "cộc lốc, cụt lủn",
+          "ex": [
+            {
+              "en": "Sorry I was short with you earlier.",
+              "vi": "Xin lỗi lúc nãy tôi nói cộc với bạn."
+            }
+          ],
+          "pat": [
+            "short with sb"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in short",
+          "def": "in a few words",
+          "vi": "tóm lại",
+          "ex": "In short, the trip was a disaster."
+        },
+        {
+          "p": "run short (of sth)",
+          "def": "to not have enough of something left",
+          "vi": "cạn, sắp hết",
+          "ex": "We're running short of time."
+        },
+        {
+          "p": "for short",
+          "def": "as a shorter name",
+          "vi": "gọi tắt",
+          "ex": "His name is Nguyen Van Anh, but we call him Anh for short."
+        },
+        {
+          "p": "short of doing sth",
+          "def": "without doing something",
+          "vi": "trừ phi, ngoại trừ việc",
+          "ex": "Short of moving house, there's no way to avoid the noise."
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "SUDDENLY",
+          "lv": "B2",
+          "def": "suddenly, before the expected time",
+          "vi": "đột ngột (dừng)",
+          "ex": [
+            {
+              "en": "The meeting was cut short because of the fire alarm.",
+              "vi": "Cuộc họp bị cắt ngang vì chuông báo cháy."
+            }
+          ],
+          "pat": [
+            "cut sth short",
+            "stop short"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FILM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a short film",
+          "vi": "phim ngắn",
+          "ex": [
+            {
+              "en": "She made a short about her village.",
+              "vi": "Cô ấy làm một phim ngắn về làng mình."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shorten (v)",
+    "shortly (adv)",
+    "shortage (n)",
+    "shorts (n)"
+  ],
+  "syn": [
+    "brief",
+    "little",
+    "small"
+  ],
+  "opp": [
+    "long",
+    "tall"
+  ],
+  "note": "Người thấp dùng \"short\", không dùng \"low\" ❌. \"thiếu cái gì\" = short OF sth (short of money). \"shortly\" nghĩa là \"sắp, chẳng bao lâu nữa\", không phải \"một cách ngắn\"."
+}

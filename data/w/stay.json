@@ -1,0 +1,167 @@
+{
+  "w": "stay",
+  "uk": "/steɪ/",
+  "us": "/steɪ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "stayed, stayed, staying",
+      "senses": [
+        {
+          "gw": "NOT LEAVE",
+          "lv": "A1",
+          "gram": "[I]",
+          "def": "to continue to be in a place and not leave",
+          "vi": "ở lại",
+          "ex": [
+            {
+              "en": "I'm staying at home tonight.",
+              "vi": "Tối nay tôi ở nhà."
+            },
+            {
+              "en": "Can you stay for dinner?",
+              "vi": "Bạn ở lại ăn tối được không?"
+            }
+          ],
+          "pat": [
+            "stay at/in + nơi chốn",
+            "stay for sth",
+            "stay to do sth"
+          ]
+        },
+        {
+          "gw": "VISIT",
+          "lv": "A1",
+          "gram": "[I]",
+          "def": "to live in a place for a short time as a visitor",
+          "vi": "ở, lưu trú (tạm thời)",
+          "ex": [
+            {
+              "en": "We stayed in a small hotel near the beach.",
+              "vi": "Chúng tôi ở một khách sạn nhỏ gần biển."
+            },
+            {
+              "en": "I'm staying with my aunt for a week.",
+              "vi": "Tôi ở nhà dì một tuần."
+            }
+          ],
+          "pat": [
+            "stay at/in + khách sạn, thành phố",
+            "stay with sb"
+          ]
+        },
+        {
+          "gw": "CONTINUE",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to continue to be in a particular state",
+          "vi": "giữ, vẫn (ở trạng thái)",
+          "ex": [
+            {
+              "en": "Try to stay calm.",
+              "vi": "Cố giữ bình tĩnh."
+            },
+            {
+              "en": "The shop stays open until midnight.",
+              "vi": "Cửa hàng mở đến nửa đêm."
+            },
+            {
+              "en": "Let's stay in touch.",
+              "vi": "Giữ liên lạc nhé."
+            }
+          ],
+          "pat": [
+            "stay + tính từ"
+          ],
+          "col": [
+            {
+              "t": "stay + tính từ/cụm",
+              "w": [
+                "calm",
+                "healthy",
+                "awake",
+                "open",
+                "in touch",
+                "fit"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "stay up",
+          "def": "to go to bed later than usual",
+          "vi": "thức khuya",
+          "ex": "I stayed up late to finish my essay."
+        },
+        {
+          "p": "stay in",
+          "def": "to stay at home",
+          "vi": "ở nhà (không ra ngoài)",
+          "ex": "Let's stay in and watch a movie."
+        },
+        {
+          "p": "stay out",
+          "def": "to not come home, especially late at night",
+          "vi": "ở ngoài, đi chơi khuya",
+          "ex": "Don't stay out too late."
+        },
+        {
+          "p": "stay away from sb/sth",
+          "def": "to not go near someone or something",
+          "vi": "tránh xa",
+          "ex": "Stay away from the edge."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: stays",
+      "senses": [
+        {
+          "gw": "VISIT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a period of time that you spend somewhere",
+          "vi": "thời gian lưu trú, kỳ ở lại",
+          "ex": [
+            {
+              "en": "Enjoy your stay in Hoi An!",
+              "vi": "Chúc bạn có kỳ lưu trú vui vẻ ở Hội An!"
+            },
+            {
+              "en": "We had a two-night stay at the resort.",
+              "vi": "Chúng tôi nghỉ hai đêm ở khu nghỉ dưỡng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + stay",
+              "w": [
+                "short",
+                "long",
+                "pleasant",
+                "overnight"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "stayer (n)"
+  ],
+  "syn": [
+    "remain",
+    "live",
+    "visit"
+  ],
+  "opp": [
+    "leave",
+    "go"
+  ],
+  "note": "\"ở khách sạn\" = stay AT/IN a hotel; \"ở nhà ai\" = stay WITH sb. Phân biệt: stay (ở tạm thời) và live (sống lâu dài): I live in Hanoi but I'm staying in Da Lat this week."
+}

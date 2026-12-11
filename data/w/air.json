@@ -1,0 +1,182 @@
+{
+  "w": "air",
+  "uk": "/eər/",
+  "us": "/er/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "GAS",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the mixture of gases around the earth that we breathe",
+          "vi": "không khí",
+          "ex": [
+            {
+              "en": "Let's go outside and get some fresh air.",
+              "vi": "Ra ngoài hít thở không khí trong lành đi."
+            },
+            {
+              "en": "Air pollution is a serious problem in big cities.",
+              "vi": "Ô nhiễm không khí là vấn đề nghiêm trọng ở các thành phố lớn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + air",
+              "w": [
+                "fresh",
+                "clean",
+                "cool",
+                "polluted",
+                "warm"
+              ]
+            },
+            {
+              "t": "air + danh từ",
+              "w": [
+                "pollution",
+                "quality",
+                "conditioning",
+                "pressure"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SKY",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "the space above the ground",
+          "vi": "không trung, trên không",
+          "ex": [
+            {
+              "en": "He threw the ball high into the air.",
+              "vi": "Cậu ấy ném quả bóng lên cao."
+            },
+            {
+              "en": "Birds were flying in the air.",
+              "vi": "Chim đang bay trên không."
+            }
+          ],
+          "pat": [
+            "in/into/through the air"
+          ]
+        },
+        {
+          "gw": "TRAVEL",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "travel by plane",
+          "vi": "đường hàng không, máy bay",
+          "ex": [
+            {
+              "en": "It's quicker to travel by air.",
+              "vi": "Đi máy bay thì nhanh hơn."
+            },
+            {
+              "en": "Air travel has become cheaper.",
+              "vi": "Đi lại bằng máy bay đã rẻ hơn."
+            }
+          ],
+          "pat": [
+            "by air"
+          ],
+          "col": [
+            {
+              "t": "air + danh từ",
+              "w": [
+                "travel",
+                "ticket",
+                "fare",
+                "line"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FEELING",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a particular quality or feeling that a person or place seems to have",
+          "vi": "vẻ, bầu không khí",
+          "ex": [
+            {
+              "en": "She had an air of confidence.",
+              "vi": "Cô ấy toát lên vẻ tự tin."
+            }
+          ],
+          "pat": [
+            "an air of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on air",
+          "def": "broadcasting on radio or TV",
+          "vi": "đang phát sóng",
+          "ex": "The show goes on air at 8 p.m."
+        },
+        {
+          "p": "up in the air",
+          "def": "not yet decided",
+          "vi": "chưa quyết định, còn bỏ ngỏ",
+          "ex": "Our holiday plans are still up in the air."
+        },
+        {
+          "p": "clear the air",
+          "def": "to talk about a problem to end a disagreement",
+          "vi": "nói rõ để giải tỏa căng thẳng",
+          "ex": "We had a long talk to clear the air."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "aired, aired, airing",
+      "senses": [
+        {
+          "gw": "BROADCAST",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to broadcast something on radio or television",
+          "vi": "phát sóng",
+          "ex": [
+            {
+              "en": "The interview will be aired tonight.",
+              "vi": "Cuộc phỏng vấn sẽ được phát sóng tối nay."
+            }
+          ]
+        },
+        {
+          "gw": "OPINION",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to tell people your opinions or complaints",
+          "vi": "bày tỏ (ý kiến)",
+          "ex": [
+            {
+              "en": "Students were invited to air their views.",
+              "vi": "Sinh viên được mời bày tỏ quan điểm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "airy (adj)",
+    "airline (n)",
+    "airport (n)",
+    "aircraft (n)"
+  ],
+  "syn": [
+    "atmosphere",
+    "sky"
+  ],
+  "opp": [],
+  "note": "\"air\" (không khí) KHÔNG đếm được: \"fresh air\", không nói \"a fresh air\" ❌. \"bầu không khí\" của buổi tiệc/lớp học thường dùng \"atmosphere\"."
+}

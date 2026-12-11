@@ -1,0 +1,196 @@
+{
+  "w": "post",
+  "uk": "/pəʊst/",
+  "us": "/poʊst/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: posts",
+      "senses": [
+        {
+          "gw": "LETTERS",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "letters and parcels sent and delivered (Anh-Anh; Anh-Mỹ: mail)",
+          "vi": "thư từ, bưu phẩm; bưu điện",
+          "ex": [
+            {
+              "en": "Has the post arrived yet?",
+              "vi": "Thư tới chưa?"
+            },
+            {
+              "en": "I'll send the documents by post.",
+              "vi": "Tôi sẽ gửi giấy tờ qua đường bưu điện."
+            }
+          ],
+          "pat": [
+            "by post",
+            "in the post"
+          ]
+        },
+        {
+          "gw": "ONLINE MESSAGE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a message, photo, etc. that you put on a website or social media",
+          "vi": "bài đăng",
+          "ex": [
+            {
+              "en": "Her latest post got 1,000 likes.",
+              "vi": "Bài đăng mới nhất của cô ấy được 1.000 lượt thích."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + post",
+              "w": [
+                "write",
+                "share",
+                "like",
+                "comment on",
+                "delete"
+              ]
+            },
+            {
+              "t": "Tính từ/Danh từ + post",
+              "w": [
+                "blog",
+                "Facebook",
+                "latest",
+                "recent"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "JOB",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a job in a company or organization (formal)",
+          "vi": "chức vụ, vị trí",
+          "ex": [
+            {
+              "en": "She applied for the post of manager.",
+              "vi": "Cô ấy ứng tuyển vị trí quản lý."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + post",
+              "w": [
+                "apply for",
+                "take up",
+                "hold",
+                "leave"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "POLE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a strong pole fixed in the ground",
+          "vi": "cột, trụ",
+          "ex": [
+            {
+              "en": "The ball hit the post.",
+              "vi": "Bóng đập cột dọc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + post",
+              "w": [
+                "goal",
+                "fence",
+                "lamp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "posted, posted, posting",
+      "senses": [
+        {
+          "gw": "ONLINE",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to put a message, photo, etc. on a website or social media",
+          "vi": "đăng (lên mạng)",
+          "ex": [
+            {
+              "en": "She posted a photo of her cat.",
+              "vi": "Cô ấy đăng ảnh con mèo."
+            },
+            {
+              "en": "Don't post personal information online.",
+              "vi": "Đừng đăng thông tin cá nhân lên mạng."
+            }
+          ],
+          "pat": [
+            "post sth on/online"
+          ]
+        },
+        {
+          "gw": "SEND",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to send a letter or parcel (Anh-Anh; Anh-Mỹ: mail)",
+          "vi": "gửi (thư) qua bưu điện",
+          "ex": [
+            {
+              "en": "Could you post this letter for me?",
+              "vi": "Anh gửi giúp tôi lá thư này được không?"
+            }
+          ],
+          "pat": [
+            "post sth to sb",
+            "post sb sth"
+          ]
+        },
+        {
+          "gw": "JOB",
+          "lv": "C1",
+          "gram": "[T usually passive]",
+          "def": "to send someone to a place to work there",
+          "vi": "điều (đi công tác), bổ nhiệm",
+          "ex": [
+            {
+              "en": "He was posted to Tokyo.",
+              "vi": "Anh ấy được điều đi Tokyo."
+            }
+          ],
+          "pat": [
+            "be posted to (place)"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "keep sb posted",
+          "def": "to keep telling someone the latest news",
+          "vi": "báo tin thường xuyên cho ai",
+          "ex": "Keep me posted on how it goes."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "postal (adj)",
+    "poster (n)",
+    "postman (n)",
+    "postcard (n)"
+  ],
+  "syn": [
+    "mail",
+    "job",
+    "position"
+  ],
+  "opp": [],
+  "note": "Anh-Anh: post/postman/post office; Anh-Mỹ: mail/mailman. Nhưng \"post office\" (bưu điện) dùng cả hai. \"Đăng bài lên Facebook\" = post on Facebook."
+}

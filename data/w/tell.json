@@ -1,0 +1,169 @@
+{
+  "w": "tell",
+  "uk": "/tel/",
+  "us": "/tel/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "told, told, telling",
+      "senses": [
+        {
+          "gw": "GIVE INFORMATION",
+          "lv": "A1",
+          "gram": "[T]",
+          "def": "to give someone information by speaking or writing",
+          "vi": "nói (cho ai biết), kể",
+          "ex": [
+            {
+              "en": "Can you tell me the way to the station?",
+              "vi": "Anh chỉ tôi đường ra ga được không?"
+            },
+            {
+              "en": "She told me that she was tired.",
+              "vi": "Cô ấy nói với tôi là cô ấy mệt."
+            }
+          ],
+          "pat": [
+            "tell sb sth",
+            "tell sth to sb",
+            "tell sb (that)…",
+            "tell sb about sth",
+            "tell sb what/where/how…"
+          ]
+        },
+        {
+          "gw": "STORY",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to say a story, joke, lie, etc. to someone",
+          "vi": "kể (chuyện); nói (dối)",
+          "ex": [
+            {
+              "en": "Grandma told us a story about the war.",
+              "vi": "Bà kể cho chúng tôi nghe chuyện về chiến tranh."
+            },
+            {
+              "en": "Don't tell lies.",
+              "vi": "Đừng nói dối."
+            }
+          ],
+          "col": [
+            {
+              "t": "tell + danh từ",
+              "w": [
+                "a story",
+                "a joke",
+                "a lie",
+                "the truth",
+                "a secret"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ORDER",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to order or advise someone to do something",
+          "vi": "bảo, ra lệnh (ai làm gì)",
+          "ex": [
+            {
+              "en": "The doctor told me to rest.",
+              "vi": "Bác sĩ bảo tôi nghỉ ngơi."
+            },
+            {
+              "en": "I told you not to touch it!",
+              "vi": "Tôi đã bảo đừng chạm vào nó mà!"
+            }
+          ],
+          "pat": [
+            "tell sb to do sth",
+            "tell sb not to do sth"
+          ]
+        },
+        {
+          "gw": "KNOW",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to know or recognize something from what you see or hear",
+          "vi": "nhận ra, biết",
+          "ex": [
+            {
+              "en": "I could tell she was nervous.",
+              "vi": "Tôi có thể nhận ra cô ấy đang lo."
+            },
+            {
+              "en": "It's hard to tell the difference between the twins.",
+              "vi": "Khó mà phân biệt cặp song sinh."
+            }
+          ],
+          "pat": [
+            "can/could tell (that)…",
+            "tell the difference (between A and B)",
+            "tell A from B"
+          ]
+        },
+        {
+          "gw": "HAVE EFFECT",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to have a bad effect, especially after a long time",
+          "vi": "ảnh hưởng, lộ rõ (tác hại)",
+          "ex": [
+            {
+              "en": "The stress is starting to tell on her.",
+              "vi": "Căng thẳng bắt đầu ảnh hưởng tới cô ấy."
+            }
+          ],
+          "pat": [
+            "tell on sb"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "tell sb off",
+          "def": "to speak angrily to someone because they did something wrong",
+          "vi": "mắng, la",
+          "ex": "The teacher told him off for being late."
+        },
+        {
+          "p": "tell on sb",
+          "def": "to tell an adult that another child did something wrong (informal)",
+          "vi": "mách",
+          "ex": "Don't tell on me!"
+        },
+        {
+          "p": "I told you so",
+          "def": "used to say you were right",
+          "vi": "đã bảo mà",
+          "ex": "I told you so — it was a bad idea."
+        },
+        {
+          "p": "you never can tell",
+          "def": "you cannot be certain",
+          "vi": "ai mà biết được",
+          "ex": "It might rain tomorrow — you never can tell."
+        },
+        {
+          "p": "to tell (you) the truth",
+          "def": "used to say something honestly",
+          "vi": "nói thật là",
+          "ex": "To tell you the truth, I don't like him."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "teller (n)",
+    "telling (adj)"
+  ],
+  "syn": [
+    "inform",
+    "say",
+    "order"
+  ],
+  "opp": [],
+  "note": "Phân biệt say/tell: \"tell\" luôn cần người nghe ngay sau nó (tell me, tell her); \"say\" thì không (say something, say that…). KHÔNG nói \"He said me\" → \"He told me\" hoặc \"He said to me\". Nhưng: tell a story/lie/joke/the truth không cần người nghe."
+}

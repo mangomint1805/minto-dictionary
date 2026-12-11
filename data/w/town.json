@@ -1,0 +1,106 @@
+{
+  "w": "town",
+  "uk": "/taʊn/",
+  "us": "/taʊn/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PLACE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a place where people live and work, bigger than a village but smaller than a city",
+          "vi": "thị trấn, thị xã",
+          "ex": [
+            {
+              "en": "I grew up in a small town by the sea.",
+              "vi": "Tôi lớn lên ở một thị trấn nhỏ ven biển."
+            },
+            {
+              "en": "Sa Pa is a popular mountain town.",
+              "vi": "Sa Pa là một thị trấn vùng núi nổi tiếng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + town",
+              "w": [
+                "small",
+                "little",
+                "home",
+                "market",
+                "seaside",
+                "busy"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CENTRE",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the main area of a town or city, where the shops are",
+          "vi": "trung tâm, phố (khu mua sắm)",
+          "ex": [
+            {
+              "en": "I'm going into town to buy some clothes.",
+              "vi": "Tôi lên phố mua ít quần áo."
+            },
+            {
+              "en": "Let's meet in town.",
+              "vi": "Gặp nhau ở trung tâm nhé."
+            }
+          ]
+        },
+        {
+          "gw": "PEOPLE",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "all the people who live in a town",
+          "vi": "người dân (cả) thị trấn",
+          "ex": [
+            {
+              "en": "The whole town came to watch the festival.",
+              "vi": "Cả thị trấn kéo đến xem lễ hội."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "go to town (on sth)",
+          "def": "to spend a lot of money or effort on something",
+          "vi": "chơi lớn, chi mạnh tay",
+          "ex": "They really went to town on the wedding."
+        },
+        {
+          "p": "out on the town",
+          "def": "going out to enjoy yourself in the evening",
+          "vi": "đi chơi đêm",
+          "ex": "We had a night out on the town."
+        },
+        {
+          "p": "the talk of the town",
+          "def": "something that everyone is talking about",
+          "vi": "chuyện cả phố bàn tán",
+          "ex": "Her new restaurant is the talk of the town."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hometown (n)",
+    "township (n)",
+    "townhouse (n)"
+  ],
+  "syn": [
+    "city",
+    "village"
+  ],
+  "opp": [
+    "countryside"
+  ],
+  "note": "\"Ra phố, lên trung tâm\" = go into town / go to town (không có \"the\"). town nhỏ hơn city. \"Quê (nơi mình lớn lên)\" = hometown."
+}

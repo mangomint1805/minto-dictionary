@@ -1,0 +1,173 @@
+{
+  "w": "say",
+  "uk": "/seɪ/",
+  "us": "/seɪ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "said /sed/, said, saying; ngôi 3 số ít: says /sez/",
+      "senses": [
+        {
+          "gw": "SPEAK",
+          "lv": "A1",
+          "gram": "[T]",
+          "def": "to speak words",
+          "vi": "nói",
+          "ex": [
+            {
+              "en": "“Hello,” she said.",
+              "vi": "“Xin chào,” cô ấy nói."
+            },
+            {
+              "en": "He said (that) he was tired.",
+              "vi": "Anh ấy nói là anh ấy mệt."
+            }
+          ],
+          "pat": [
+            "say sth (to sb)",
+            "say (that) …",
+            "say wh- …",
+            "say hello/goodbye/sorry/thank you"
+          ]
+        },
+        {
+          "gw": "GIVE INFORMATION",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "(of a sign, a piece of writing, a clock, etc.) to give information",
+          "vi": "ghi, viết, cho biết",
+          "ex": [
+            {
+              "en": "The sign says “No parking”.",
+              "vi": "Biển ghi “Cấm đỗ xe”."
+            },
+            {
+              "en": "What time does your watch say?",
+              "vi": "Đồng hồ bạn chỉ mấy giờ?"
+            }
+          ]
+        },
+        {
+          "gw": "OPINION",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to give your opinion or express a thought",
+          "vi": "cho rằng, nói rằng",
+          "ex": [
+            {
+              "en": "I'd say she's about thirty.",
+              "vi": "Tôi đoán cô ấy khoảng ba mươi tuổi."
+            },
+            {
+              "en": "It's hard to say who will win.",
+              "vi": "Khó mà nói ai sẽ thắng."
+            }
+          ]
+        },
+        {
+          "gw": "PEOPLE BELIEVE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "used to report what people generally believe",
+          "vi": "người ta nói, nghe nói",
+          "ex": [
+            {
+              "en": "They say this restaurant is the best in town.",
+              "vi": "Người ta nói nhà hàng này ngon nhất phố."
+            },
+            {
+              "en": "He is said to be very rich.",
+              "vi": "Nghe nói ông ta rất giàu."
+            }
+          ],
+          "pat": [
+            "they say (that) …",
+            "sb is said to do/be sth",
+            "it is said that …"
+          ]
+        },
+        {
+          "gw": "IMAGINE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "used to suggest an example or imagine a situation",
+          "vi": "giả sử, chẳng hạn",
+          "ex": [
+            {
+              "en": "Let's meet at, say, seven o'clock?",
+              "vi": "Mình gặp lúc, chẳng hạn, bảy giờ nhé?"
+            },
+            {
+              "en": "Say you lost your job — what would you do?",
+              "vi": "Giả sử bạn mất việc — bạn sẽ làm gì?"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "that is to say",
+          "def": "used to explain more exactly what you mean",
+          "vi": "nghĩa là",
+          "ex": "The shop is closed at weekends, that is to say, on Saturdays and Sundays."
+        },
+        {
+          "p": "to say the least",
+          "def": "used to say that something is worse than you are describing",
+          "vi": "nói nhẹ nhất thì",
+          "ex": "The hotel was dirty, to say the least."
+        },
+        {
+          "p": "needless to say",
+          "def": "as you would expect",
+          "vi": "khỏi phải nói",
+          "ex": "Needless to say, he was late again."
+        },
+        {
+          "p": "You can say that again!",
+          "def": "used to strongly agree",
+          "vi": "Chuẩn luôn!",
+          "ex": "“It's hot today.” “You can say that again!”"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "OPINION",
+          "lv": "B2",
+          "gram": "[S or U]",
+          "def": "the right to give your opinion and influence a decision",
+          "vi": "quyền phát biểu, tiếng nói",
+          "ex": [
+            {
+              "en": "Students should have a say in the school rules.",
+              "vi": "Học sinh nên có tiếng nói trong nội quy trường."
+            },
+            {
+              "en": "I had no say in the matter.",
+              "vi": "Tôi chẳng có quyền ý kiến gì trong chuyện đó."
+            }
+          ],
+          "pat": [
+            "have a say in sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "saying (n)",
+    "unsaid (adj)"
+  ],
+  "syn": [
+    "state",
+    "mention",
+    "tell",
+    "remark"
+  ],
+  "opp": [],
+  "note": "say vs tell: say sth (TO sb) — He said to me… (KHÔNG “He said me”); tell + người: He told me… Dùng tell với a story, a lie, the truth, a joke; dùng say với hello, sorry, a word."
+}

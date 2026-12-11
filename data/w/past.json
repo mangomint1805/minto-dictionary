@@ -1,0 +1,190 @@
+{
+  "w": "past",
+  "uk": "/pɑːst/",
+  "us": "/pæst/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BEFORE NOW",
+          "lv": "A2",
+          "gram": "[S]",
+          "def": "the time before the present",
+          "vi": "quá khứ, thời trước",
+          "ex": [
+            {
+              "en": "In the past, people travelled by horse.",
+              "vi": "Ngày xưa người ta đi lại bằng ngựa."
+            },
+            {
+              "en": "Let's forget the past and start again.",
+              "vi": "Hãy quên quá khứ và bắt đầu lại."
+            }
+          ],
+          "pat": [
+            "in the past"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + past",
+              "w": [
+                "recent",
+                "distant",
+                "colonial"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIFE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the things that someone has done in their life before now",
+          "vi": "quá khứ (của ai)",
+          "ex": [
+            {
+              "en": "He never talks about his past.",
+              "vi": "Anh ấy không bao giờ nói về quá khứ của mình."
+            }
+          ]
+        },
+        {
+          "gw": "GRAMMAR",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "the form of a verb used for actions in the past",
+          "vi": "thì quá khứ",
+          "ex": [
+            {
+              "en": "\"Went\" is the past of \"go\".",
+              "vi": "\"Went\" là dạng quá khứ của \"go\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BEFORE",
+          "lv": "A2",
+          "def": "having happened or existed before now",
+          "vi": "đã qua, trước đây",
+          "ex": [
+            {
+              "en": "I've learned a lot from my past mistakes.",
+              "vi": "Tôi đã học được nhiều từ những sai lầm trước đây."
+            }
+          ]
+        },
+        {
+          "gw": "RECENT",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "used to refer to a period of time until now",
+          "vi": "vừa qua",
+          "ex": [
+            {
+              "en": "It's rained a lot over the past few days.",
+              "vi": "Mấy ngày vừa qua mưa nhiều."
+            },
+            {
+              "en": "Prices have risen in the past year.",
+              "vi": "Giá cả đã tăng trong năm qua."
+            }
+          ],
+          "col": [
+            {
+              "t": "past + danh từ",
+              "w": [
+                "few days",
+                "week",
+                "year",
+                "decade",
+                "month"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "TIME",
+          "lv": "A1",
+          "def": "after a particular time",
+          "vi": "quá, hơn (giờ)",
+          "ex": [
+            {
+              "en": "It's ten past six.",
+              "vi": "Bây giờ là sáu giờ mười."
+            },
+            {
+              "en": "It's already past midnight.",
+              "vi": "Đã quá nửa đêm rồi."
+            }
+          ]
+        },
+        {
+          "gw": "FURTHER THAN",
+          "lv": "A2",
+          "def": "further than something; up to and beyond",
+          "vi": "qua, đi ngang qua",
+          "ex": [
+            {
+              "en": "Go past the bank and turn right.",
+              "vi": "Đi qua ngân hàng rồi rẽ phải."
+            },
+            {
+              "en": "She walked past me without saying hello.",
+              "vi": "Cô ấy đi ngang qua tôi mà không chào."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "past it",
+          "def": "too old to do something (informal)",
+          "vi": "già rồi, hết thời",
+          "ex": "My uncle says he's past it for football."
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "GO BY",
+          "lv": "B1",
+          "def": "going by something",
+          "vi": "ngang qua",
+          "ex": [
+            {
+              "en": "A bus went past without stopping.",
+              "vi": "Một chiếc xe buýt chạy ngang qua không dừng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pass (v)"
+  ],
+  "syn": [
+    "former",
+    "previous",
+    "beyond"
+  ],
+  "opp": [
+    "future",
+    "present"
+  ],
+  "note": "Đừng nhầm past với passed: \"passed\" là quá khứ của động từ pass (She passed the exam / A car passed me); \"past\" là giới từ/tính từ/danh từ (A car went past me). Giờ: \"ten past six\" = 6:10 (Anh-Mỹ hay nói \"ten after six\")."
+}

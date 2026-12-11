@@ -1,0 +1,116 @@
+{
+  "w": "door",
+  "uk": "/dɔːr/",
+  "us": "/dɔːr/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ENTRANCE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a flat piece of wood, glass, etc. that you open and close to go into or out of a building, room or vehicle",
+          "vi": "cửa, cửa ra vào",
+          "ex": [
+            {
+              "en": "Please close the door.",
+              "vi": "Vui lòng đóng cửa."
+            },
+            {
+              "en": "Someone is knocking at the door.",
+              "vi": "Có ai đang gõ cửa."
+            }
+          ],
+          "pat": [
+            "at the door",
+            "through the door"
+          ],
+          "col": [
+            {
+              "t": "Động từ + door",
+              "w": [
+                "open",
+                "close",
+                "shut",
+                "lock",
+                "knock on/at",
+                "slam"
+              ]
+            },
+            {
+              "t": "Tính từ + door",
+              "w": [
+                "front",
+                "back",
+                "main",
+                "sliding",
+                "glass"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HOUSE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "used to talk about a house or building in relation to others",
+          "vi": "nhà (hàng xóm)",
+          "ex": [
+            {
+              "en": "They live two doors down from us.",
+              "vi": "Họ sống cách nhà chúng tôi hai căn."
+            },
+            {
+              "en": "My best friend lives next door.",
+              "vi": "Bạn thân tôi sống ngay nhà bên cạnh."
+            }
+          ],
+          "pat": [
+            "next door",
+            "two doors down/away"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "answer the door",
+          "def": "to open the door to see who has come",
+          "vi": "ra mở cửa",
+          "ex": "Can you answer the door? I'm busy."
+        },
+        {
+          "p": "door to door",
+          "def": "going from one house to the next",
+          "vi": "từ nhà này sang nhà khác; tận nơi",
+          "ex": "They sell books door to door."
+        },
+        {
+          "p": "behind closed doors",
+          "def": "in private, without the public knowing",
+          "vi": "kín, bí mật",
+          "ex": "The talks took place behind closed doors."
+        },
+        {
+          "p": "open the door to sth",
+          "def": "to make it possible for something to happen",
+          "vi": "mở ra cơ hội cho",
+          "ex": "A degree can open the door to better jobs."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "doorway (noun)",
+    "doorbell (noun)",
+    "indoors (adv)",
+    "outdoors (adv)"
+  ],
+  "syn": [
+    "entrance",
+    "gate"
+  ],
+  "opp": [],
+  "note": "Phân biệt: door (cửa ra vào) – window (cửa sổ) – gate (cổng). \"Ở cửa\" = \"at the door\" (KHÔNG \"in the door\")."
+}

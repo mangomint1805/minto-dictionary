@@ -1,0 +1,189 @@
+{
+  "w": "link",
+  "uk": "/lɪŋk/",
+  "us": "/lɪŋk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: links",
+      "senses": [
+        {
+          "gw": "CONNECTION",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a connection between two or more people, things or ideas",
+          "vi": "mối liên hệ, mối liên kết",
+          "ex": [
+            {
+              "en": "Scientists found a link between sleep and memory.",
+              "vi": "Các nhà khoa học tìm thấy mối liên hệ giữa giấc ngủ và trí nhớ."
+            },
+            {
+              "en": "The two countries have strong trade links.",
+              "vi": "Hai nước có quan hệ thương mại chặt chẽ."
+            }
+          ],
+          "pat": [
+            "a link between A and B",
+            "a link with sth",
+            "a link to sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + link",
+              "w": [
+                "find",
+                "show",
+                "establish",
+                "have",
+                "break"
+              ]
+            },
+            {
+              "t": "Tính từ + link",
+              "w": [
+                "close",
+                "direct",
+                "strong",
+                "clear"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INTERNET",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a word or picture on a website or in a message that you click to go to another page",
+          "vi": "đường liên kết, đường link",
+          "ex": [
+            {
+              "en": "Click on the link below to sign up.",
+              "vi": "Nhấp vào đường link bên dưới để đăng ký."
+            },
+            {
+              "en": "Can you send me the link to the video?",
+              "vi": "Bạn gửi mình link video được không?"
+            }
+          ],
+          "pat": [
+            "a link to sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + link",
+              "w": [
+                "click (on)",
+                "send",
+                "share",
+                "copy",
+                "open"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TRANSPORT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a road, railway, etc. that connects two places",
+          "vi": "tuyến (giao thông) nối liền",
+          "ex": [
+            {
+              "en": "There's a fast rail link between the two cities.",
+              "vi": "Có tuyến đường sắt nhanh nối hai thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + link",
+              "w": [
+                "rail",
+                "road",
+                "transport",
+                "air"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHAIN",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "one ring of a chain",
+          "vi": "mắt xích",
+          "ex": [
+            {
+              "en": "One weak link can break the whole chain.",
+              "vi": "Một mắt xích yếu có thể làm đứt cả sợi xích."
+            }
+          ],
+          "pat": [
+            "the weak link"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "linked, linked, linking",
+      "senses": [
+        {
+          "gw": "CONNECT",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to make or show a connection between two or more things",
+          "vi": "liên kết, liên quan, nối",
+          "ex": [
+            {
+              "en": "Smoking is closely linked to lung cancer.",
+              "vi": "Hút thuốc có liên quan mật thiết đến ung thư phổi."
+            },
+            {
+              "en": "The bridge links the two parts of the city.",
+              "vi": "Cây cầu nối liền hai phần thành phố."
+            },
+            {
+              "en": "Link your bank account to the app.",
+              "vi": "Liên kết tài khoản ngân hàng với ứng dụng."
+            }
+          ],
+          "pat": [
+            "link A to/with B",
+            "be linked to/with sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + link",
+              "w": [
+                "closely",
+                "directly",
+                "strongly"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "link up",
+          "def": "to connect or join with someone or something",
+          "vi": "kết nối, hợp tác",
+          "ex": "The two companies linked up last year."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "linked (adj)",
+    "linkage (n)"
+  ],
+  "syn": [
+    "connection",
+    "relationship",
+    "connect (v)"
+  ],
+  "opp": [],
+  "note": "Khi nói 'có liên quan đến' dùng bị động: 'be linked TO/WITH sth' (KHÔNG 'link to' ở dạng chủ động khi chủ ngữ là sự việc)."
+}

@@ -1,0 +1,87 @@
+{
+  "w": "national",
+  "uk": "/ˈnæʃ.ən.əl/",
+  "us": "/ˈnæʃ.ən.əl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WHOLE COUNTRY",
+          "lv": "A2",
+          "def": "relating to or typical of a whole country and its people",
+          "vi": "(thuộc) quốc gia, toàn quốc",
+          "ex": [
+            {
+              "en": "Football is the national sport of Brazil.",
+              "vi": "Bóng đá là môn thể thao quốc gia của Brazil."
+            },
+            {
+              "en": "The story was on the national news.",
+              "vi": "Câu chuyện được đưa lên bản tin cả nước."
+            }
+          ],
+          "col": [
+            {
+              "t": "national + danh từ",
+              "w": [
+                "anthem",
+                "flag",
+                "park",
+                "holiday",
+                "team"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GOVERNMENT",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "relating to the government of a country, not a local area",
+          "vi": "(thuộc) nhà nước, trung ương",
+          "ex": [
+            {
+              "en": "National elections are held every five years.",
+              "vi": "Bầu cử toàn quốc diễn ra năm năm một lần."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CITIZEN",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a citizen of a particular country",
+          "vi": "công dân (của một nước)",
+          "ex": [
+            {
+              "en": "Three Vietnamese nationals were on board.",
+              "vi": "Có ba công dân Việt Nam trên máy bay."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "nation (n)",
+    "nationality (n)",
+    "nationally (adv)",
+    "nationalism (n)"
+  ],
+  "syn": [
+    "state",
+    "countrywide"
+  ],
+  "opp": [
+    "local",
+    "international"
+  ],
+  "note": "Phân biệt: national (thuộc quốc gia) – nationality (quốc tịch) – nation (quốc gia, dân tộc). Hỏi quốc tịch: \"What's your nationality?\" (KHÔNG nói \"What's your national?\")."
+}

@@ -1,0 +1,125 @@
+{
+  "w": "bed",
+  "uk": "/bed/",
+  "us": "/bed/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FURNITURE",
+          "lv": "A1",
+          "gram": "[C or U]",
+          "def": "a piece of furniture that you sleep on",
+          "vi": "giường",
+          "ex": [
+            {
+              "en": "What time do you go to bed?",
+              "vi": "Bạn đi ngủ lúc mấy giờ?"
+            },
+            {
+              "en": "The hotel room has two single beds.",
+              "vi": "Phòng khách sạn có hai giường đơn."
+            },
+            {
+              "en": "He's still in bed.",
+              "vi": "Anh ấy vẫn còn nằm trên giường."
+            }
+          ],
+          "pat": [
+            "go to bed",
+            "in bed",
+            "get out of bed",
+            "make the bed"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + bed",
+              "w": [
+                "single",
+                "double",
+                "twin",
+                "king-size",
+                "comfortable"
+              ]
+            },
+            {
+              "t": "Động từ + bed",
+              "w": [
+                "make",
+                "go to",
+                "get into",
+                "get out of"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BOTTOM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the ground at the bottom of the sea, a river, or a lake",
+          "vi": "đáy (sông, biển)",
+          "ex": [
+            {
+              "en": "The boat sank to the sea bed.",
+              "vi": "Con thuyền chìm xuống đáy biển."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + bed",
+              "w": [
+                "river",
+                "sea",
+                "lake"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GARDEN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an area of ground used for growing flowers or plants",
+          "vi": "luống (hoa)",
+          "ex": [
+            {
+              "en": "She planted roses in the flower bed.",
+              "vi": "Cô ấy trồng hoa hồng trong luống hoa."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "get out of bed on the wrong side",
+          "def": "to be in a bad mood all day",
+          "vi": "tâm trạng khó chịu cả ngày",
+          "ex": "Did you get out of bed on the wrong side this morning?"
+        },
+        {
+          "p": "bed and breakfast (B&B)",
+          "def": "a small hotel or private house where you pay for a room and breakfast",
+          "vi": "nhà nghỉ có bữa sáng",
+          "ex": "We stayed at a lovely B&B."
+        },
+        {
+          "p": "a bed of roses",
+          "def": "an easy and pleasant situation",
+          "vi": "cuộc sống êm đềm",
+          "ex": "Life isn't always a bed of roses."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bedroom (noun)",
+    "bedtime (noun)",
+    "bedside (noun)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Không dùng \"the\" trong các cụm cố định: \"go to bed\", \"in bed\", \"stay in bed\" (KHÔNG \"go to the bed\"). \"Dọn giường\" = make the bed."
+}

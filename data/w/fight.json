@@ -1,0 +1,246 @@
+{
+  "w": "fight",
+  "uk": "/faɪt/",
+  "us": "/faɪt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "fought /fɔːt/ (US /fɑːt/), fought, fighting",
+      "senses": [
+        {
+          "gw": "HIT",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to use physical force to try to hurt someone or win against them",
+          "vi": "đánh nhau",
+          "ex": [
+            {
+              "en": "Two boys were fighting in the playground.",
+              "vi": "Hai cậu bé đang đánh nhau ở sân chơi."
+            },
+            {
+              "en": "My cats always fight with each other.",
+              "vi": "Hai con mèo nhà tôi suốt ngày đánh nhau."
+            }
+          ],
+          "pat": [
+            "fight (with) sb",
+            "fight over sth"
+          ]
+        },
+        {
+          "gw": "IN A WAR",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to take part in a war or battle",
+          "vi": "chiến đấu, đánh (trận)",
+          "ex": [
+            {
+              "en": "His grandfather fought in the war.",
+              "vi": "Ông của anh ấy từng chiến đấu trong chiến tranh."
+            }
+          ],
+          "pat": [
+            "fight (against) sb",
+            "fight for sth",
+            "fight a war/battle"
+          ]
+        },
+        {
+          "gw": "TRY HARD",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to try very hard to get, achieve or stop something",
+          "vi": "đấu tranh, chống lại",
+          "ex": [
+            {
+              "en": "They are fighting for equal pay.",
+              "vi": "Họ đang đấu tranh đòi trả lương bình đẳng."
+            },
+            {
+              "en": "The city is fighting crime.",
+              "vi": "Thành phố đang chống tội phạm."
+            }
+          ],
+          "pat": [
+            "fight for sth",
+            "fight against sth",
+            "fight to do sth"
+          ],
+          "col": [
+            {
+              "t": "fight + danh từ",
+              "w": [
+                "crime",
+                "disease",
+                "poverty",
+                "corruption",
+                "fire"
+              ]
+            },
+            {
+              "t": "fight for + danh từ",
+              "w": [
+                "rights",
+                "freedom",
+                "justice",
+                "survival"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ARGUE",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to argue",
+          "vi": "cãi nhau",
+          "ex": [
+            {
+              "en": "My parents never fight about money.",
+              "vi": "Bố mẹ tôi không bao giờ cãi nhau vì tiền."
+            }
+          ],
+          "pat": [
+            "fight with sb",
+            "fight about/over sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "fight back",
+          "def": "to defend yourself when someone attacks you",
+          "vi": "đánh trả, chống trả",
+          "ex": "If someone hits you, fight back!"
+        },
+        {
+          "p": "fight sth off",
+          "def": "to stop an illness or attack",
+          "vi": "chống lại, đẩy lùi",
+          "ex": "Vitamin C helps your body fight off colds."
+        },
+        {
+          "p": "fight for your life",
+          "def": "to try very hard to stay alive",
+          "vi": "giành giật sự sống",
+          "ex": "He is in hospital fighting for his life."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "HITTING",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a situation in which people try to hurt each other with their hands or weapons",
+          "vi": "trận đánh nhau, vụ ẩu đả",
+          "ex": [
+            {
+              "en": "He got into a fight at school.",
+              "vi": "Cậu ấy dính vào một vụ đánh nhau ở trường."
+            },
+            {
+              "en": "The police broke up the fight.",
+              "vi": "Cảnh sát giải tán vụ ẩu đả."
+            }
+          ],
+          "pat": [
+            "a fight with/between sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + fight",
+              "w": [
+                "get into",
+                "have",
+                "start",
+                "break up"
+              ]
+            },
+            {
+              "t": "Tính từ + fight",
+              "w": [
+                "big",
+                "street",
+                "fair"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EFFORT",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "a determined effort to achieve or stop something",
+          "vi": "cuộc đấu tranh, cuộc chiến",
+          "ex": [
+            {
+              "en": "the fight against cancer",
+              "vi": "cuộc chiến chống ung thư"
+            },
+            {
+              "en": "Their fight for justice lasted ten years.",
+              "vi": "Cuộc đấu tranh đòi công lý của họ kéo dài mười năm."
+            }
+          ],
+          "pat": [
+            "the fight against/for sth"
+          ]
+        },
+        {
+          "gw": "ARGUMENT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an argument",
+          "vi": "cuộc cãi vã",
+          "ex": [
+            {
+              "en": "I had a fight with my boyfriend last night.",
+              "vi": "Tối qua tôi cãi nhau với bạn trai."
+            }
+          ],
+          "pat": [
+            "a fight with sb about/over sth"
+          ]
+        },
+        {
+          "gw": "SPORT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a boxing match",
+          "vi": "trận đấu (quyền anh)",
+          "ex": [
+            {
+              "en": "Who won the fight?",
+              "vi": "Ai thắng trận đấu?"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "put up a fight",
+          "def": "to try hard to defend yourself or to win",
+          "vi": "kháng cự, chống trả quyết liệt",
+          "ex": "The team lost, but they put up a good fight."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fighter (n)",
+    "fighting (n)"
+  ],
+  "syn": [
+    "battle",
+    "struggle",
+    "argue",
+    "quarrel"
+  ],
+  "opp": [],
+  "note": "Quá khứ: fought /fɔːt/ (KHÔNG \"fighted\"). fight with sb thường là đánh nhau/cãi nhau VỚI ai. Anh-Mỹ hay dùng fight với nghĩa cãi nhau; Anh-Anh thường dùng argue hoặc have a row."
+}

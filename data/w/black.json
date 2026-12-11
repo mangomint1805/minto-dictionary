@@ -1,0 +1,160 @@
+{
+  "w": "black",
+  "uk": "/blæk/",
+  "us": "/blæk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "blacker, blackest",
+      "senses": [
+        {
+          "gw": "COLOUR",
+          "lv": "A1",
+          "def": "having the darkest colour, like coal or the night sky",
+          "vi": "đen",
+          "ex": [
+            {
+              "en": "She has long black hair.",
+              "vi": "Cô ấy có mái tóc đen dài."
+            },
+            {
+              "en": "He was wearing a black jacket.",
+              "vi": "Anh ấy mặc áo khoác đen."
+            }
+          ]
+        },
+        {
+          "gw": "PEOPLE",
+          "lv": "A2",
+          "def": "having dark skin, especially from an African background",
+          "vi": "(người) da đen",
+          "ex": [
+            {
+              "en": "Martin Luther King was a famous black leader.",
+              "vi": "Martin Luther King là một nhà lãnh đạo da đen nổi tiếng."
+            }
+          ]
+        },
+        {
+          "gw": "DRINK",
+          "lv": "A2",
+          "def": "(of coffee or tea) without milk",
+          "vi": "(cà phê) đen, không sữa",
+          "ex": [
+            {
+              "en": "I take my coffee black.",
+              "vi": "Tôi uống cà phê đen."
+            }
+          ]
+        },
+        {
+          "gw": "DARK",
+          "lv": "B1",
+          "def": "very dark, without light",
+          "vi": "tối đen",
+          "ex": [
+            {
+              "en": "The sky was black.",
+              "vi": "Bầu trời tối đen."
+            }
+          ]
+        },
+        {
+          "gw": "BAD",
+          "lv": "B2",
+          "def": "very sad or without hope; or (of humour) funny about unpleasant things",
+          "vi": "đen tối, ảm đạm; (hài) đen",
+          "ex": [
+            {
+              "en": "It was a black day for the company.",
+              "vi": "Đó là một ngày đen tối của công ty."
+            },
+            {
+              "en": "The film is full of black humour.",
+              "vi": "Bộ phim đầy chất hài đen."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "black and white",
+          "def": "not in colour; or very clear and simple",
+          "vi": "đen trắng; rạch ròi",
+          "ex": "an old black-and-white film"
+        },
+        {
+          "p": "black market",
+          "def": "illegal buying and selling",
+          "vi": "chợ đen",
+          "ex": "He bought dollars on the black market."
+        },
+        {
+          "p": "black eye",
+          "def": "a dark area around the eye after being hit",
+          "vi": "mắt bầm tím",
+          "ex": "He got a black eye in the fight."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COLOUR",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "the darkest colour, like coal or the night sky",
+          "vi": "màu đen",
+          "ex": [
+            {
+              "en": "She was dressed in black.",
+              "vi": "Cô ấy mặc đồ đen."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in the black",
+          "def": "having money in your bank account; making a profit",
+          "vi": "có lãi",
+          "ex": "The company is back in the black."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "blacked, blacked, blacking",
+      "senses": [
+        {
+          "gw": "FAINT",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "black out: to suddenly become unconscious",
+          "vi": "ngất xỉu",
+          "ex": [
+            {
+              "en": "He blacked out from the pain.",
+              "vi": "Anh ấy ngất đi vì đau."
+            }
+          ],
+          "pat": [
+            "black out"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "blacken (v)",
+    "blackness (n)",
+    "blackout (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "white"
+  ],
+  "note": "Cà phê đen = black coffee. \"Black tea\" là trà đen (hồng trà), không phải \"trà không đường\"."
+}

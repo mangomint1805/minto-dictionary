@@ -1,0 +1,87 @@
+{
+  "w": "car",
+  "uk": "/kɑːr/",
+  "us": "/kɑːr/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cars",
+      "senses": [
+        {
+          "gw": "VEHICLE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a road vehicle with an engine and four wheels that carries a small number of people",
+          "vi": "xe hơi, ô tô",
+          "ex": [
+            {
+              "en": "Can you drive a car?",
+              "vi": "Bạn biết lái ô tô không?"
+            },
+            {
+              "en": "We went there by car.",
+              "vi": "Chúng tôi đi đến đó bằng ô tô."
+            }
+          ],
+          "pat": [
+            "by car",
+            "in the car"
+          ],
+          "col": [
+            {
+              "t": "Động từ + car",
+              "w": [
+                "drive",
+                "park",
+                "get into",
+                "get out of",
+                "rent",
+                "hire"
+              ]
+            },
+            {
+              "t": "car + danh từ",
+              "w": [
+                "park",
+                "accident",
+                "key",
+                "rental"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TRAIN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a part of a train for carrying passengers (Anh-Mỹ)",
+          "vi": "toa (tàu)",
+          "ex": [
+            {
+              "en": "the dining car",
+              "vi": "toa ăn"
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + car",
+              "w": [
+                "dining",
+                "sleeping",
+                "buffet"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "automobile (Anh-Mỹ)",
+    "vehicle"
+  ],
+  "opp": [],
+  "note": "\"Đi bằng ô tô\" = by car (KHÔNG có \"a\"/\"the\"). Nhưng \"in my car\", \"in the car\". Lên/xuống xe hơi: get into / get out of a car (KHÔNG dùng get on/off như xe buýt)."
+}

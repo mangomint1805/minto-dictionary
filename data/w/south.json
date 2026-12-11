@@ -1,0 +1,107 @@
+{
+  "w": "south",
+  "uk": "/saʊθ/",
+  "us": "/saʊθ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "the direction on your right when you face the rising sun",
+          "vi": "phía nam, hướng nam",
+          "ex": [
+            {
+              "en": "The wind is coming from the south.",
+              "vi": "Gió đang thổi từ hướng nam."
+            },
+            {
+              "en": "Da Lat is to the south of Nha Trang.",
+              "vi": "Đà Lạt nằm ở phía nam Nha Trang."
+            }
+          ],
+          "pat": [
+            "in/to the south of sth"
+          ]
+        },
+        {
+          "gw": "AREA",
+          "lv": "A2",
+          "gram": "[S]",
+          "def": "the southern part of a country or area",
+          "vi": "miền Nam",
+          "ex": [
+            {
+              "en": "She grew up in the south of Vietnam.",
+              "vi": "Cô ấy lớn lên ở miền Nam Việt Nam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "lv": "A2",
+          "gram": "only before noun",
+          "def": "in or from the south",
+          "vi": "(thuộc) phía nam",
+          "ex": [
+            {
+              "en": "We stayed on the south coast.",
+              "vi": "Chúng tôi ở trên bờ biển phía nam."
+            },
+            {
+              "en": "A cold south wind was blowing.",
+              "vi": "Một cơn gió nam lạnh đang thổi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "lv": "A2",
+          "def": "towards the south",
+          "vi": "về phía nam",
+          "ex": [
+            {
+              "en": "The birds fly south in winter.",
+              "vi": "Chim bay về phương nam vào mùa đông."
+            },
+            {
+              "en": "The house faces south.",
+              "vi": "Ngôi nhà quay mặt về hướng nam."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "go south",
+          "def": "to become worse or fail (informal)",
+          "vi": "đi xuống, trở nên tệ",
+          "ex": "The company's profits went south last year."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "southern (adj)",
+    "southerner (n)",
+    "southward (adv)"
+  ],
+  "syn": [],
+  "opp": [
+    "north"
+  ],
+  "note": "\"in the south of\" = ở phía nam BÊN TRONG một vùng; \"to the south of\" = ở phía nam, BÊN NGOÀI vùng đó. Tên vùng viết hoa: South America, the South."
+}

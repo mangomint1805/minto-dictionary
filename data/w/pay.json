@@ -1,0 +1,207 @@
+{
+  "w": "pay",
+  "uk": "/peɪ/",
+  "us": "/peɪ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "paid, paid, paying",
+      "senses": [
+        {
+          "gw": "GIVE MONEY",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to give money to someone for something you buy or for work they do",
+          "vi": "trả tiền, thanh toán",
+          "ex": [
+            {
+              "en": "How much did you pay for that phone?",
+              "vi": "Bạn mua cái điện thoại đó bao nhiêu tiền?"
+            },
+            {
+              "en": "Can I pay by card?",
+              "vi": "Tôi trả bằng thẻ được không?"
+            },
+            {
+              "en": "They pay me $15 an hour.",
+              "vi": "Họ trả tôi 15 đô một giờ."
+            }
+          ],
+          "pat": [
+            "pay for sth",
+            "pay sb sth",
+            "pay (sth) by card/in cash",
+            "pay sb to do sth"
+          ],
+          "col": [
+            {
+              "t": "pay + danh từ",
+              "w": [
+                "the bill",
+                "rent",
+                "tax",
+                "a fine",
+                "fees"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BILL/DEBT",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to give someone the money that you owe them",
+          "vi": "trả (nợ, hóa đơn)",
+          "ex": [
+            {
+              "en": "I have to pay the electricity bill this week.",
+              "vi": "Tuần này tôi phải trả tiền điện."
+            },
+            {
+              "en": "He finally paid back the money he borrowed.",
+              "vi": "Cuối cùng anh ấy cũng trả lại số tiền đã vay."
+            }
+          ]
+        },
+        {
+          "gw": "BE WORTH IT",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to be a good idea or bring advantages",
+          "vi": "có lợi, đáng",
+          "ex": [
+            {
+              "en": "Crime doesn't pay.",
+              "vi": "Phạm tội chẳng được lợi gì."
+            },
+            {
+              "en": "It pays to book your tickets early.",
+              "vi": "Đặt vé sớm thì có lợi."
+            }
+          ],
+          "pat": [
+            "it pays to do sth"
+          ]
+        },
+        {
+          "gw": "SUFFER",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to suffer because of something you did",
+          "vi": "trả giá",
+          "ex": [
+            {
+              "en": "He made a mistake, and now he is paying for it.",
+              "vi": "Anh ta đã sai lầm và giờ đang phải trả giá."
+            }
+          ],
+          "pat": [
+            "pay for sth"
+          ]
+        },
+        {
+          "gw": "GIVE ATTENTION",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "used with some nouns to mean you give someone attention, a visit, etc.",
+          "vi": "dành (sự chú ý), đến (thăm)…",
+          "ex": [
+            {
+              "en": "Please pay attention to the teacher.",
+              "vi": "Hãy chú ý nghe cô giáo."
+            },
+            {
+              "en": "We paid a visit to my grandparents.",
+              "vi": "Chúng tôi đến thăm ông bà."
+            },
+            {
+              "en": "He paid her a lovely compliment.",
+              "vi": "Anh ấy dành cho cô ấy một lời khen dễ thương."
+            }
+          ],
+          "pat": [
+            "pay attention to sth/sb",
+            "pay sb a visit",
+            "pay sb a compliment"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "pay back",
+          "def": "to return money that you borrowed",
+          "vi": "trả lại tiền",
+          "ex": "I'll pay you back next week."
+        },
+        {
+          "p": "pay off",
+          "def": "to finish paying a debt; to be successful after hard work",
+          "vi": "trả hết nợ; được đền đáp",
+          "ex": "All her hard work finally paid off."
+        },
+        {
+          "p": "pay sb back (for sth)",
+          "def": "to punish someone for something they did to you",
+          "vi": "trả đũa",
+          "ex": "I'll pay him back for that joke!"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the money you get for your work",
+          "vi": "tiền lương",
+          "ex": [
+            {
+              "en": "The pay is good, but the hours are long.",
+              "vi": "Lương thì tốt nhưng giờ làm dài."
+            },
+            {
+              "en": "Workers are asking for a pay rise.",
+              "vi": "Công nhân đang đòi tăng lương."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + pay",
+              "w": [
+                "good",
+                "low",
+                "high",
+                "equal",
+                "sick"
+              ]
+            },
+            {
+              "t": "pay + danh từ",
+              "w": [
+                "pay rise (Anh-Anh)",
+                "pay raise (Anh-Mỹ)",
+                "pay cut",
+                "pay day"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "payment (n)",
+    "payable (adj)",
+    "payee (n)"
+  ],
+  "syn": [
+    "salary",
+    "wage",
+    "spend"
+  ],
+  "opp": [],
+  "note": "Lỗi hay gặp: \"pay the dinner\" ❌ → \"pay FOR the dinner\" (trả tiền cho món gì). Nhưng \"pay the bill/rent/tax\" không có \"for\". Quá khứ là \"paid\", không phải \"payed\" ❌."
+}

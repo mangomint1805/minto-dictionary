@@ -1,0 +1,105 @@
+{
+  "w": "video",
+  "uk": "/ˈvɪd.i.əʊ/",
+  "us": "/ˈvɪd.i.oʊ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: videos",
+      "senses": [
+        {
+          "gw": "RECORDING",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a recording of moving pictures and sound, especially one you watch online",
+          "vi": "video, đoạn phim",
+          "ex": [
+            {
+              "en": "I watched a funny video on YouTube.",
+              "vi": "Tôi xem một video hài trên YouTube."
+            },
+            {
+              "en": "She made a video of the wedding.",
+              "vi": "Cô ấy quay video đám cưới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + video",
+              "w": [
+                "watch",
+                "make",
+                "record",
+                "upload",
+                "post",
+                "share"
+              ]
+            },
+            {
+              "t": "Tính từ/Danh từ + video",
+              "w": [
+                "music",
+                "short",
+                "online",
+                "funny",
+                "viral"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TECHNOLOGY",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the system of recording and showing moving pictures",
+          "vi": "video (hình thức quay)",
+          "ex": [
+            {
+              "en": "The match was recorded on video.",
+              "vi": "Trận đấu được quay lại."
+            }
+          ],
+          "col": [
+            {
+              "t": "video + danh từ",
+              "w": [
+                "call",
+                "game",
+                "camera",
+                "clip"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "videoed, videoed, videoing",
+      "senses": [
+        {
+          "gw": "RECORD",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to record something with a video camera (Anh-Anh)",
+          "vi": "quay phim",
+          "ex": [
+            {
+              "en": "We videoed the concert.",
+              "vi": "Chúng tôi quay lại buổi hòa nhạc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "film",
+    "clip",
+    "recording"
+  ],
+  "opp": [],
+  "note": "\"Gọi video\" = make a video call / video-call someone. \"Quay video\" = film / record a video."
+}

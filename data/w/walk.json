@@ -1,0 +1,201 @@
+{
+  "w": "walk",
+  "uk": "/wɔːk/",
+  "us": "/wɑːk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "walked, walked, walking",
+      "senses": [
+        {
+          "gw": "MOVE ON FOOT",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to move along by putting one foot in front of the other",
+          "vi": "đi bộ",
+          "ex": [
+            {
+              "en": "I walk to school every day.",
+              "vi": "Ngày nào tôi cũng đi bộ đến trường."
+            },
+            {
+              "en": "We walked five kilometres.",
+              "vi": "Chúng tôi đi bộ năm cây số."
+            }
+          ],
+          "pat": [
+            "walk to/from/along… sth",
+            "walk + distance"
+          ],
+          "col": [
+            {
+              "t": "walk + trạng từ",
+              "w": [
+                "slowly",
+                "quickly",
+                "fast",
+                "home",
+                "away"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GO WITH",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to go somewhere on foot with someone, especially to make sure they are safe",
+          "vi": "đi bộ cùng, đưa (ai) về",
+          "ex": [
+            {
+              "en": "I'll walk you home.",
+              "vi": "Để tôi đưa bạn về nhà."
+            }
+          ],
+          "pat": [
+            "walk sb home/to sth"
+          ]
+        },
+        {
+          "gw": "ANIMAL",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to take an animal for a walk",
+          "vi": "dắt (chó) đi dạo",
+          "ex": [
+            {
+              "en": "She walks her dog twice a day.",
+              "vi": "Cô ấy dắt chó đi dạo hai lần một ngày."
+            }
+          ]
+        },
+        {
+          "gw": "LEAVE",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to leave a job or situation suddenly because you are unhappy (informal)",
+          "vi": "bỏ đi, bỏ việc",
+          "ex": [
+            {
+              "en": "If they don't pay me more, I'll walk.",
+              "vi": "Nếu họ không trả thêm, tôi sẽ nghỉ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "walk out",
+          "def": "to leave a place suddenly because you are angry; to stop working as a protest",
+          "vi": "bỏ ra ngoài; đình công",
+          "ex": "He walked out of the meeting."
+        },
+        {
+          "p": "walk out on sb",
+          "def": "to suddenly leave your husband, wife, partner",
+          "vi": "bỏ rơi (vợ/chồng, người yêu)",
+          "ex": "She walked out on her husband."
+        },
+        {
+          "p": "walk sb through sth",
+          "def": "to explain something to someone step by step",
+          "vi": "hướng dẫn từng bước",
+          "ex": "Let me walk you through the process."
+        },
+        {
+          "p": "walk away (from sth)",
+          "def": "to leave a difficult situation instead of dealing with it",
+          "vi": "bỏ đi, rút lui",
+          "ex": "You can't just walk away from your problems."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "JOURNEY ON FOOT",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a journey on foot, especially for pleasure or exercise",
+          "vi": "cuộc đi bộ, đi dạo",
+          "ex": [
+            {
+              "en": "Let's go for a walk in the park.",
+              "vi": "Đi dạo trong công viên đi."
+            },
+            {
+              "en": "It's a ten-minute walk to the station.",
+              "vi": "Đi bộ mười phút là đến ga."
+            }
+          ],
+          "pat": [
+            "go for a walk",
+            "take/have a walk",
+            "a … walk from sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + walk",
+              "w": [
+                "long",
+                "short",
+                "five-minute",
+                "gentle"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PATH",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a path or route for walking",
+          "vi": "đường đi bộ",
+          "ex": [
+            {
+              "en": "There are many beautiful walks around the lake.",
+              "vi": "Có nhiều cung đường đi bộ đẹp quanh hồ."
+            }
+          ]
+        },
+        {
+          "gw": "WAY OF WALKING",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "the way someone walks",
+          "vi": "dáng đi",
+          "ex": [
+            {
+              "en": "I recognized him by his walk.",
+              "vi": "Tôi nhận ra anh ấy nhờ dáng đi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "people from all walks of life",
+          "def": "people of different jobs and social positions",
+          "vi": "mọi tầng lớp xã hội",
+          "ex": "The club has members from all walks of life."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "walker (noun)",
+    "walking (noun)"
+  ],
+  "syn": [
+    "stroll",
+    "hike",
+    "march"
+  ],
+  "opp": [
+    "run",
+    "ride"
+  ],
+  "note": "Lỗi hay gặp: \"go to school by walk\" → phải là \"walk to school\" hoặc \"go to school on foot\". \"Đi dạo\" = go for a walk / take a walk."
+}

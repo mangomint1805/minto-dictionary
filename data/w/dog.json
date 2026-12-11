@@ -1,0 +1,108 @@
+{
+  "w": "dog",
+  "uk": "/dɒɡ/",
+  "us": "/dɑːɡ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "an animal with four legs and a tail, often kept as a pet or used for guarding buildings",
+          "vi": "con chó",
+          "ex": [
+            {
+              "en": "I take my dog for a walk every evening.",
+              "vi": "Tôi dắt chó đi dạo mỗi tối."
+            },
+            {
+              "en": "The dog started barking at the postman.",
+              "vi": "Con chó bắt đầu sủa người đưa thư."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + dog",
+              "w": [
+                "walk",
+                "feed",
+                "keep",
+                "have",
+                "train"
+              ]
+            },
+            {
+              "t": "dog + động từ",
+              "w": [
+                "bark",
+                "bite",
+                "wag its tail"
+              ]
+            },
+            {
+              "t": "Tính từ + dog",
+              "w": [
+                "pet",
+                "stray",
+                "guard",
+                "guide"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "it's raining cats and dogs",
+          "def": "it is raining very heavily",
+          "vi": "mưa như trút nước",
+          "ex": "Take an umbrella – it's raining cats and dogs."
+        },
+        {
+          "p": "a dog's life",
+          "def": "a very unhappy and difficult life",
+          "vi": "cuộc sống khổ cực",
+          "ex": "Working 12 hours a day is a dog's life."
+        },
+        {
+          "p": "dog-eat-dog",
+          "def": "used to describe a situation where people will do anything to succeed",
+          "vi": "cạnh tranh khốc liệt",
+          "ex": "It's a dog-eat-dog world."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "dogged, dogged, dogging",
+      "senses": [
+        {
+          "gw": "CAUSE PROBLEMS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to cause problems for someone or something over a long time",
+          "vi": "đeo bám, ám (rắc rối)",
+          "ex": [
+            {
+              "en": "His career was dogged by injury.",
+              "vi": "Sự nghiệp của anh ấy bị chấn thương đeo bám."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "doggy (noun)",
+    "dogged (adj)",
+    "puppy (noun)"
+  ],
+  "syn": [
+    "hound"
+  ],
+  "opp": [],
+  "note": "Chó con = puppy. \"Dắt chó đi dạo\" = walk the dog / take the dog for a walk."
+}

@@ -1,0 +1,192 @@
+{
+  "w": "field",
+  "uk": "/fiːld/",
+  "us": "/fiːld/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LAND",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an area of land used for growing crops or keeping animals",
+          "vi": "cánh đồng, ruộng",
+          "ex": [
+            {
+              "en": "Cows were eating grass in the field.",
+              "vi": "Bò đang gặm cỏ trên cánh đồng."
+            },
+            {
+              "en": "Farmers are working in the rice fields.",
+              "vi": "Nông dân đang làm việc trên ruộng lúa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/tính từ + field",
+              "w": [
+                "rice",
+                "wheat",
+                "open",
+                "green"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPORT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an area of grass where sports are played",
+          "vi": "sân (thể thao)",
+          "ex": [
+            {
+              "en": "The players ran onto the field.",
+              "vi": "Các cầu thủ chạy ra sân."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + field",
+              "w": [
+                "football",
+                "playing",
+                "baseball",
+                "sports"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUBJECT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an area of study or activity",
+          "vi": "lĩnh vực, ngành",
+          "ex": [
+            {
+              "en": "She's an expert in the field of medicine.",
+              "vi": "Bà ấy là chuyên gia trong lĩnh vực y học."
+            },
+            {
+              "en": "What field do you work in?",
+              "vi": "Bạn làm việc trong lĩnh vực nào?"
+            }
+          ],
+          "pat": [
+            "in the field of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + field",
+              "w": [
+                "medical",
+                "scientific",
+                "related",
+                "chosen"
+              ]
+            },
+            {
+              "t": "Động từ + field",
+              "w": [
+                "work in",
+                "lead",
+                "enter"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NATURAL RESOURCE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an area where oil, gas or coal is found",
+          "vi": "mỏ (dầu, khí)",
+          "ex": [
+            {
+              "en": "They discovered a new oil field off the coast.",
+              "vi": "Họ phát hiện một mỏ dầu mới ngoài khơi."
+            }
+          ]
+        },
+        {
+          "gw": "FORM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a space on a form or computer screen where you put one piece of information",
+          "vi": "ô, trường (thông tin)",
+          "ex": [
+            {
+              "en": "Please fill in all the required fields.",
+              "vi": "Vui lòng điền đầy đủ các ô bắt buộc."
+            }
+          ]
+        },
+        {
+          "gw": "REAL WORLD",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "the field: real conditions outside an office or laboratory",
+          "vi": "thực địa",
+          "ex": [
+            {
+              "en": "The researchers spent six months in the field.",
+              "vi": "Các nhà nghiên cứu ở thực địa sáu tháng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "field trip",
+          "def": "a visit made by students to learn about something outside school",
+          "vi": "chuyến đi thực tế, dã ngoại",
+          "ex": "We went on a field trip to the museum."
+        },
+        {
+          "p": "a level playing field",
+          "def": "a situation where everyone has the same chance",
+          "vi": "sân chơi bình đẳng",
+          "ex": "The new rules create a level playing field."
+        },
+        {
+          "p": "have a field day",
+          "def": "to enjoy yourself a lot, often by criticizing someone",
+          "vi": "được dịp hả hê",
+          "ex": "The newspapers had a field day with the story."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "fielded, fielded, fielding",
+      "senses": [
+        {
+          "gw": "ANSWER",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to answer or deal with questions, calls, etc.",
+          "vi": "trả lời, xử lý (câu hỏi)",
+          "ex": [
+            {
+              "en": "The minister fielded questions from journalists.",
+              "vi": "Bộ trưởng trả lời câu hỏi của các nhà báo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fielder (n)"
+  ],
+  "syn": [
+    "area",
+    "sphere",
+    "domain"
+  ],
+  "opp": [],
+  "note": "\"Trong lĩnh vực…\" = in the field of… (KHÔNG \"on the field of\"). Sân bóng đá: Anh-Mỹ dùng field, Anh-Anh thường dùng pitch."
+}

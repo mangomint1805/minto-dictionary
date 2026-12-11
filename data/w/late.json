@@ -1,0 +1,162 @@
+{
+  "w": "late",
+  "uk": "/leɪt/",
+  "us": "/leɪt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "later, latest",
+      "senses": [
+        {
+          "gw": "AFTER EXPECTED TIME",
+          "lv": "A1",
+          "def": "happening or arriving after the planned or usual time",
+          "vi": "muộn, trễ",
+          "ex": [
+            {
+              "en": "Sorry I'm late.",
+              "vi": "Xin lỗi tôi đến muộn."
+            },
+            {
+              "en": "The train was 20 minutes late.",
+              "vi": "Tàu trễ 20 phút."
+            }
+          ],
+          "pat": [
+            "late for sth",
+            "be late (in) doing sth"
+          ]
+        },
+        {
+          "gw": "NEAR THE END",
+          "lv": "A2",
+          "def": "near the end of a period of time",
+          "vi": "cuối (giai đoạn), muộn",
+          "ex": [
+            {
+              "en": "It was late at night.",
+              "vi": "Lúc đó đã khuya."
+            },
+            {
+              "en": "She's in her late twenties.",
+              "vi": "Cô ấy gần ba mươi tuổi."
+            }
+          ],
+          "col": [
+            {
+              "t": "late + danh từ",
+              "w": [
+                "afternoon",
+                "evening",
+                "night",
+                "summer",
+                "1990s"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEAD",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "no longer alive",
+          "vi": "quá cố, đã mất",
+          "ex": [
+            {
+              "en": "Her late husband was a doctor.",
+              "vi": "Người chồng quá cố của bà là bác sĩ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "better late than never",
+          "def": "it is better to do something late than not do it",
+          "vi": "muộn còn hơn không",
+          "ex": "You finally finished? Better late than never!"
+        },
+        {
+          "p": "of late",
+          "def": "recently (formal)",
+          "vi": "gần đây",
+          "ex": "I haven't seen him of late."
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "forms": "later, latest",
+      "senses": [
+        {
+          "gw": "AFTER EXPECTED TIME",
+          "lv": "A2",
+          "def": "after the planned or usual time",
+          "vi": "muộn, trễ",
+          "ex": [
+            {
+              "en": "He arrived late again.",
+              "vi": "Anh ta lại đến muộn."
+            },
+            {
+              "en": "I got up late this morning.",
+              "vi": "Sáng nay tôi dậy muộn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + late",
+              "w": [
+                "arrive",
+                "start",
+                "stay up",
+                "work",
+                "get up"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NEAR THE END",
+          "lv": "B1",
+          "def": "near the end of a period",
+          "vi": "vào cuối, muộn",
+          "ex": [
+            {
+              "en": "We stayed up late.",
+              "vi": "Chúng tôi thức khuya."
+            },
+            {
+              "en": "The film was made late in his life.",
+              "vi": "Bộ phim được làm vào cuối đời ông ấy."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "too late",
+          "def": "after the time when you can do something useful",
+          "vi": "quá muộn",
+          "ex": "It's too late to change your answer."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lately (adv)",
+    "later (adv)",
+    "latest (adj)",
+    "lateness (n)"
+  ],
+  "syn": [
+    "delayed",
+    "overdue"
+  ],
+  "opp": [
+    "early",
+    "on time"
+  ],
+  "note": "\"Late\" (trạng từ) = muộn; \"lately\" lại là từ khác, nghĩa là \"gần đây\": I've been busy lately. Nói \"late for school/work\" (KHÔNG nói \"late to school\" trong Anh-Anh chuẩn)."
+}

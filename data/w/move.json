@@ -1,0 +1,227 @@
+{
+  "w": "move",
+  "uk": "/muːv/",
+  "us": "/muːv/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "moved, moved, moving",
+      "senses": [
+        {
+          "gw": "CHANGE POSITION",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to change position, or to make something change position",
+          "vi": "di chuyển, dịch chuyển",
+          "ex": [
+            {
+              "en": "Can you move your car, please?",
+              "vi": "Anh dời xe đi giúp được không?"
+            },
+            {
+              "en": "Don't move! Stay where you are.",
+              "vi": "Đừng nhúc nhích! Đứng yên đó."
+            },
+            {
+              "en": "The traffic was moving very slowly.",
+              "vi": "Xe cộ di chuyển rất chậm."
+            }
+          ],
+          "pat": [
+            "move sth (to/from…)"
+          ]
+        },
+        {
+          "gw": "NEW HOME",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to go to live or work in a different place",
+          "vi": "chuyển nhà, chuyển đến",
+          "ex": [
+            {
+              "en": "We moved to Da Nang last year.",
+              "vi": "Năm ngoái chúng tôi chuyển vào Đà Nẵng."
+            },
+            {
+              "en": "When are you moving house?",
+              "vi": "Khi nào bạn chuyển nhà?"
+            }
+          ],
+          "pat": [
+            "move to sth",
+            "move house (Anh-Anh)",
+            "move in/out"
+          ]
+        },
+        {
+          "gw": "PROGRESS",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to make progress or change",
+          "vi": "tiến triển, chuyển biến",
+          "ex": [
+            {
+              "en": "Things are moving fast in the tech world.",
+              "vi": "Mọi thứ đang thay đổi nhanh trong giới công nghệ."
+            },
+            {
+              "en": "It's time to move on to the next topic.",
+              "vi": "Đến lúc chuyển sang chủ đề tiếp theo."
+            }
+          ]
+        },
+        {
+          "gw": "FEELINGS",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make someone feel strong emotions, especially sadness or sympathy",
+          "vi": "làm xúc động, làm cảm động",
+          "ex": [
+            {
+              "en": "I was deeply moved by her story.",
+              "vi": "Tôi rất xúc động trước câu chuyện của cô ấy."
+            }
+          ],
+          "pat": [
+            "be moved by sth"
+          ]
+        },
+        {
+          "gw": "CHANGE PLAN",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to change the time or order of something",
+          "vi": "dời, chuyển (lịch)",
+          "ex": [
+            {
+              "en": "The meeting has been moved to Thursday.",
+              "vi": "Cuộc họp đã được dời sang thứ Năm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "move in",
+          "def": "to start living in a new home",
+          "vi": "dọn đến ở",
+          "ex": "Our new neighbours moved in yesterday."
+        },
+        {
+          "p": "move out",
+          "def": "to leave your home to live somewhere else",
+          "vi": "dọn đi",
+          "ex": "She moved out of her parents' house at 22."
+        },
+        {
+          "p": "move on",
+          "def": "to start a new activity or stop thinking about the past",
+          "vi": "bước tiếp, chuyển sang",
+          "ex": "It's time to forget him and move on."
+        },
+        {
+          "p": "get a move on",
+          "def": "to hurry (informal)",
+          "vi": "nhanh lên",
+          "ex": "Get a move on or we'll be late!"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: moves",
+      "senses": [
+        {
+          "gw": "ACTION",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "something you do to achieve a result",
+          "vi": "bước đi, động thái",
+          "ex": [
+            {
+              "en": "Leaving that job was a smart move.",
+              "vi": "Bỏ công việc đó là một nước đi khôn ngoan."
+            },
+            {
+              "en": "The move to online classes saved money.",
+              "vi": "Việc chuyển sang học trực tuyến giúp tiết kiệm chi phí."
+            }
+          ],
+          "pat": [
+            "a move to do sth",
+            "a move towards sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + move",
+              "w": [
+                "smart",
+                "bold",
+                "good",
+                "wise",
+                "clever"
+              ]
+            },
+            {
+              "t": "Động từ + move",
+              "w": [
+                "make"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NEW HOME",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "when you go to live or work in a new place",
+          "vi": "việc chuyển nhà",
+          "ex": [
+            {
+              "en": "The move to the city was hard for the children.",
+              "vi": "Việc chuyển lên thành phố khá vất vả với bọn trẻ."
+            }
+          ]
+        },
+        {
+          "gw": "GAME",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a change of position of a piece in a board game",
+          "vi": "nước đi",
+          "ex": [
+            {
+              "en": "It's your move.",
+              "vi": "Đến lượt bạn đi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on the move",
+          "def": "travelling from place to place",
+          "vi": "di chuyển liên tục",
+          "ex": "With her job, she's always on the move."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "movement (n)",
+    "moving (adj)",
+    "movable (adj)"
+  ],
+  "syn": [
+    "shift",
+    "transfer",
+    "relocate",
+    "step"
+  ],
+  "opp": [
+    "stay",
+    "stop"
+  ],
+  "note": "\"chuyển nhà\" = move house (Anh-Anh) hoặc move (Anh-Mỹ) – KHÔNG nói \"change house\" ❌. \"moving\" (cảm động) ≠ \"moved\" (bị cảm động): a moving film / I was moved."
+}

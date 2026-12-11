@@ -1,0 +1,281 @@
+{
+  "w": "time",
+  "uk": "/taɪm/",
+  "us": "/taɪm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: times",
+      "senses": [
+        {
+          "gw": "CLOCK",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "a particular hour and minute shown on a clock",
+          "vi": "giờ (trên đồng hồ)",
+          "ex": [
+            {
+              "en": "What time is it?",
+              "vi": "Mấy giờ rồi?"
+            },
+            {
+              "en": "Can you tell me the time, please?",
+              "vi": "Bạn cho tôi biết mấy giờ được không?"
+            }
+          ],
+          "pat": [
+            "What time …?",
+            "it's time to do sth",
+            "it's time for sth"
+          ]
+        },
+        {
+          "gw": "AMOUNT",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "the minutes, hours, days, etc. that you have or use for something",
+          "vi": "thời gian",
+          "ex": [
+            {
+              "en": "I don't have much time today.",
+              "vi": "Hôm nay tôi không có nhiều thời gian."
+            },
+            {
+              "en": "We spent a lot of time on this project.",
+              "vi": "Chúng tôi đã dành nhiều thời gian cho dự án này."
+            }
+          ],
+          "pat": [
+            "have time to do sth",
+            "spend time doing sth",
+            "take time"
+          ],
+          "col": [
+            {
+              "t": "Động từ + time",
+              "w": [
+                "spend",
+                "save",
+                "waste",
+                "have",
+                "need",
+                "find"
+              ]
+            },
+            {
+              "t": "Tính từ + time",
+              "w": [
+                "free",
+                "spare",
+                "enough",
+                "plenty of",
+                "a long"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "OCCASION",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "one occasion when something happens",
+          "vi": "lần",
+          "ex": [
+            {
+              "en": "This is my first time in London.",
+              "vi": "Đây là lần đầu tôi đến London."
+            },
+            {
+              "en": "I've told you three times already!",
+              "vi": "Tôi đã nói với bạn ba lần rồi!"
+            }
+          ],
+          "pat": [
+            "the first/last time (that) …",
+            "every time …",
+            "how many times"
+          ]
+        },
+        {
+          "gw": "POINT IN TIME",
+          "lv": "A2",
+          "gram": "[C or U]",
+          "def": "a particular moment or part of a day, year, etc.",
+          "vi": "lúc, thời điểm",
+          "ex": [
+            {
+              "en": "At that time I was living in Hanoi.",
+              "vi": "Lúc đó tôi đang sống ở Hà Nội."
+            },
+            {
+              "en": "By the time we arrived, the film had started.",
+              "vi": "Lúc chúng tôi đến thì phim đã bắt đầu."
+            }
+          ],
+          "pat": [
+            "at that time",
+            "by the time …",
+            "at the same time"
+          ]
+        },
+        {
+          "gw": "EXPERIENCE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a period of time that you experience in a particular way",
+          "vi": "khoảng thời gian (vui, buồn…)",
+          "ex": [
+            {
+              "en": "We had a great time at the beach.",
+              "vi": "Chúng tôi đã có khoảng thời gian rất vui ở bãi biển."
+            },
+            {
+              "en": "She's going through a difficult time.",
+              "vi": "Cô ấy đang trải qua giai đoạn khó khăn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + time",
+              "w": [
+                "good",
+                "great",
+                "hard",
+                "difficult",
+                "lovely"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HISTORY",
+          "lv": "B1",
+          "gram": "[C usually plural]",
+          "def": "a period in history",
+          "vi": "thời, thời đại",
+          "ex": [
+            {
+              "en": "In ancient times, people travelled on foot.",
+              "vi": "Thời xưa, người ta đi bộ."
+            },
+            {
+              "en": "Times have changed since I was young.",
+              "vi": "Thời thế đã thay đổi so với hồi tôi còn trẻ."
+            }
+          ]
+        },
+        {
+          "gw": "MULTIPLY",
+          "lv": "A2",
+          "gram": "[plural]",
+          "def": "used to compare sizes or amounts, or to multiply numbers",
+          "vi": "lần (so sánh, phép nhân)",
+          "ex": [
+            {
+              "en": "Her house is three times bigger than mine.",
+              "vi": "Nhà cô ấy to gấp ba lần nhà tôi."
+            },
+            {
+              "en": "Two times four is eight.",
+              "vi": "Hai nhân bốn bằng tám."
+            }
+          ],
+          "pat": [
+            "three times as big as sth",
+            "two times bigger than sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on time",
+          "def": "at the planned time, not late",
+          "vi": "đúng giờ",
+          "ex": "The train arrived on time."
+        },
+        {
+          "p": "in time",
+          "def": "early enough",
+          "vi": "kịp lúc",
+          "ex": "We got there just in time for dinner."
+        },
+        {
+          "p": "from time to time",
+          "def": "sometimes, but not often",
+          "vi": "thỉnh thoảng",
+          "ex": "I still see him from time to time."
+        },
+        {
+          "p": "take your time",
+          "def": "do something slowly, without hurrying",
+          "vi": "cứ từ từ",
+          "ex": "There's no rush — take your time."
+        },
+        {
+          "p": "kill time",
+          "def": "do something while you are waiting",
+          "vi": "giết thời gian",
+          "ex": "I read a magazine to kill time at the airport."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "timed, timed, timing",
+      "senses": [
+        {
+          "gw": "MEASURE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to measure how long something takes",
+          "vi": "bấm giờ, tính thời gian",
+          "ex": [
+            {
+              "en": "The coach timed each runner.",
+              "vi": "Huấn luyện viên bấm giờ từng vận động viên."
+            },
+            {
+              "en": "Time yourself when you do the reading test.",
+              "vi": "Hãy tự bấm giờ khi làm bài đọc."
+            }
+          ]
+        },
+        {
+          "gw": "CHOOSE WHEN",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to plan or choose the moment when something happens",
+          "vi": "chọn thời điểm",
+          "ex": [
+            {
+              "en": "The announcement was perfectly timed.",
+              "vi": "Thông báo được đưa ra đúng thời điểm."
+            },
+            {
+              "en": "They timed their visit to avoid the crowds.",
+              "vi": "Họ chọn lúc đến thăm để tránh đông người."
+            }
+          ],
+          "pat": [
+            "time sth (well/badly)",
+            "be timed to do sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "timing (n)",
+    "timer (n)",
+    "timely (adj)",
+    "timeless (adj)"
+  ],
+  "syn": [
+    "period",
+    "moment",
+    "occasion"
+  ],
+  "opp": [],
+  "note": "“Thời gian” là danh từ không đếm được: How much time? (KHÔNG nói “How many time?”). “Lần” thì đếm được: How many times? Phân biệt on time (đúng giờ) và in time (kịp lúc, trước khi quá muộn)."
+}

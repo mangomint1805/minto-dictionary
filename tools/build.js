@@ -1,7 +1,8 @@
 // node tools/build.js → data/index.js (danh sách từ có mục đầy đủ) + data/basic.js (từ điển rút gọn en_vn_dic, MIT)
 const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..');
 const D = path.join(R, 'data/w'), rich = [];
-for (const f of fs.readdirSync(D).filter(f => f.endsWith('.json')).sort()) {
+const ONLY = process.env.ONLY ? new Set(fs.readFileSync(process.env.ONLY, 'utf8').split('\n').filter(Boolean)) : null;
+for (const f of fs.readdirSync(D).filter(f => f.endsWith('.json') && (!ONLY || ONLY.has(f))).sort()) {
   const d = JSON.parse(fs.readFileSync(path.join(D, f), 'utf8'));
   const vi = d.entries.map(e => e.senses[0].vi).filter((v, i, a) => a.indexOf(v) === i).slice(0, 3).join('; ');
   rich.push([d.w, d.lv, d.entries.map(e => e.pos).join(', '), vi]);

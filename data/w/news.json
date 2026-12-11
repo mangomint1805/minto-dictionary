@@ -1,0 +1,114 @@
+{
+  "w": "news",
+  "uk": "/njuːz/",
+  "us": "/nuːz/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NEW INFORMATION",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "new information about something that has happened recently",
+          "vi": "tin tức, tin",
+          "ex": [
+            {
+              "en": "I have some good news!",
+              "vi": "Tôi có tin vui đây!"
+            },
+            {
+              "en": "Have you heard the news about Mai?",
+              "vi": "Anh nghe tin về Mai chưa?"
+            }
+          ],
+          "pat": [
+            "news about/of sth",
+            "a piece of news"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + news",
+              "w": [
+                "good",
+                "bad",
+                "great",
+                "latest",
+                "sad"
+              ]
+            },
+            {
+              "t": "Động từ + news",
+              "w": [
+                "hear",
+                "get",
+                "break",
+                "share"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON TV/RADIO",
+          "lv": "A1",
+          "gram": "the news [S]",
+          "def": "a programme on TV or radio that gives reports about recent events",
+          "vi": "bản tin, chương trình thời sự",
+          "ex": [
+            {
+              "en": "I watch the news every evening.",
+              "vi": "Tôi xem thời sự mỗi tối."
+            },
+            {
+              "en": "It was on the news last night.",
+              "vi": "Tối qua chuyện đó lên thời sự."
+            }
+          ],
+          "col": [
+            {
+              "t": "news + danh từ",
+              "w": [
+                "report",
+                "story",
+                "website",
+                "channel"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "break the news (to sb)",
+          "def": "to tell someone about something bad",
+          "vi": "báo tin (xấu)",
+          "ex": "Who's going to break the news to her?"
+        },
+        {
+          "p": "no news is good news",
+          "def": "if you hear nothing, nothing bad has happened",
+          "vi": "không có tin gì tức là tin tốt",
+          "ex": "Don't worry — no news is good news."
+        },
+        {
+          "p": "be news to sb",
+          "def": "to be something someone did not know",
+          "vi": "giờ mới biết",
+          "ex": "She's leaving? That's news to me."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "newspaper (n)",
+    "newsletter (n)",
+    "new (adj)"
+  ],
+  "syn": [
+    "information",
+    "report"
+  ],
+  "opp": [],
+  "note": "News là danh từ KHÔNG đếm được, dù kết thúc bằng \"s\": The news IS good (KHÔNG nói \"the news are\"). Một tin = a piece of news (KHÔNG nói \"a news\")."
+}

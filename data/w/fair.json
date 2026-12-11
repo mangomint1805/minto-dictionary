@@ -1,0 +1,221 @@
+{
+  "w": "fair",
+  "uk": "/feər/",
+  "us": "/fer/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "fairer, fairest",
+      "senses": [
+        {
+          "gw": "EQUAL / RIGHT",
+          "lv": "A2",
+          "def": "treating people equally or in a way that is right",
+          "vi": "công bằng",
+          "ex": [
+            {
+              "en": "It's not fair! He got more cake than me.",
+              "vi": "Không công bằng! Anh ấy được nhiều bánh hơn em."
+            },
+            {
+              "en": "The teacher is always fair to everyone.",
+              "vi": "Cô giáo luôn công bằng với mọi người."
+            },
+            {
+              "en": "Everyone deserves a fair chance.",
+              "vi": "Ai cũng xứng đáng có một cơ hội công bằng."
+            }
+          ],
+          "pat": [
+            "fair to/on sb",
+            "it's (not) fair to do sth",
+            "it's (not) fair that…"
+          ],
+          "col": [
+            {
+              "t": "fair + danh từ",
+              "w": [
+                "trial",
+                "price",
+                "share",
+                "deal",
+                "chance"
+              ]
+            },
+            {
+              "t": "trạng từ + fair",
+              "w": [
+                "perfectly",
+                "totally",
+                "very"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REASONABLE",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "quite large or quite good; reasonable",
+          "vi": "kha khá, tương đối",
+          "ex": [
+            {
+              "en": "We still have a fair amount of work to do.",
+              "vi": "Chúng ta vẫn còn kha khá việc phải làm."
+            },
+            {
+              "en": "I have a fair idea of what he wants.",
+              "vi": "Tôi khá hiểu anh ấy muốn gì."
+            }
+          ],
+          "col": [
+            {
+              "t": "fair + danh từ",
+              "w": [
+                "amount",
+                "number",
+                "idea",
+                "chance"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HAIR / SKIN",
+          "lv": "B1",
+          "def": "(of hair) light in colour; (of skin) pale",
+          "vi": "(tóc) vàng nhạt; (da) trắng",
+          "ex": [
+            {
+              "en": "She has fair hair and blue eyes.",
+              "vi": "Cô ấy có tóc vàng nhạt và mắt xanh."
+            },
+            {
+              "en": "People with fair skin burn easily in the sun.",
+              "vi": "Người da trắng dễ bị cháy nắng."
+            }
+          ],
+          "col": [
+            {
+              "t": "fair + danh từ",
+              "w": [
+                "hair",
+                "skin"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WEATHER",
+          "lv": "C1",
+          "def": "(of weather) dry and not too cloudy",
+          "vi": "(thời tiết) đẹp, quang đãng",
+          "ex": [
+            {
+              "en": "Tomorrow will be fair and warm.",
+              "vi": "Ngày mai trời quang và ấm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "fair enough",
+          "def": "used to say that something is reasonable (informal)",
+          "vi": "cũng được, hợp lý đấy",
+          "ex": "'I can't come today.' 'Fair enough.'"
+        },
+        {
+          "p": "to be fair",
+          "def": "used to add something that makes a criticism less strong",
+          "vi": "nói cho công bằng thì",
+          "ex": "To be fair, he did try his best."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fairs",
+      "senses": [
+        {
+          "gw": "EVENT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a large event where people or companies show and sell their products or give information",
+          "vi": "hội chợ, triển lãm",
+          "ex": [
+            {
+              "en": "We went to a job fair at the university.",
+              "vi": "Chúng tôi đi hội chợ việc làm ở trường đại học."
+            },
+            {
+              "en": "The book fair opens on Saturday.",
+              "vi": "Hội sách khai mạc vào thứ Bảy."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + fair",
+              "w": [
+                "book",
+                "job",
+                "trade",
+                "craft",
+                "food"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FUNFAIR",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an outdoor event with rides and games (mainly UK)",
+          "vi": "hội chợ vui chơi",
+          "ex": [
+            {
+              "en": "The kids loved the rides at the fair.",
+              "vi": "Bọn trẻ thích mê các trò chơi ở hội chợ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "BY THE RULES",
+          "lv": "B2",
+          "def": "in a fair and honest way",
+          "vi": "đàng hoàng, đúng luật",
+          "ex": [
+            {
+              "en": "We won, but we didn't play fair.",
+              "vi": "Chúng tôi thắng, nhưng chơi không đẹp."
+            }
+          ],
+          "pat": [
+            "play fair"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fairly (adv)",
+    "fairness (n)",
+    "unfair (adj)"
+  ],
+  "syn": [
+    "just",
+    "reasonable",
+    "equal"
+  ],
+  "opp": [
+    "unfair",
+    "dark (hair)"
+  ],
+  "note": "'Fair' (công bằng) khác 'fare' (giá vé), phát âm giống nhau. Câu cảm thán trẻ con hay dùng: 'That's not fair!'."
+}

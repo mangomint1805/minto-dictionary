@@ -1,0 +1,209 @@
+{
+  "w": "press",
+  "uk": "/pres/",
+  "us": "/pres/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "pressed, pressed, pressing",
+      "senses": [
+        {
+          "gw": "PUSH",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to push something firmly, especially a button or switch",
+          "vi": "nhấn, ấn, bấm",
+          "ex": [
+            {
+              "en": "Press the red button to start.",
+              "vi": "Nhấn nút đỏ để bắt đầu."
+            },
+            {
+              "en": "He pressed his face against the window.",
+              "vi": "Cậu bé áp mặt vào cửa kính."
+            }
+          ],
+          "pat": [
+            "press sth",
+            "press on/against sth"
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "a button",
+                "a key",
+                "the bell",
+                "Enter"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSUADE",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to try hard to make someone do something",
+          "vi": "thúc giục, ép, gây sức ép",
+          "ex": [
+            {
+              "en": "They pressed him to accept the offer.",
+              "vi": "Họ thúc giục anh ấy nhận lời đề nghị."
+            },
+            {
+              "en": "Journalists pressed for more information.",
+              "vi": "Các nhà báo gây sức ép đòi thêm thông tin."
+            }
+          ],
+          "pat": [
+            "press sb to do sth",
+            "press sb for sth",
+            "press for sth"
+          ]
+        },
+        {
+          "gw": "MAKE FLAT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make clothes smooth by ironing them; to push something to make it flat",
+          "vi": "là, ủi; ép",
+          "ex": [
+            {
+              "en": "I need to press my shirt.",
+              "vi": "Tôi cần là áo sơ mi."
+            },
+            {
+              "en": "She pressed flowers between the pages of a book.",
+              "vi": "Cô ấy ép hoa vào giữa trang sách."
+            }
+          ]
+        },
+        {
+          "gw": "SQUEEZE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to squeeze something to get juice or oil out of it",
+          "vi": "ép (lấy nước)",
+          "ex": [
+            {
+              "en": "Grapes are pressed to make wine.",
+              "vi": "Nho được ép để làm rượu."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "press on",
+          "def": "to continue doing something in a determined way",
+          "vi": "tiếp tục (bất chấp khó khăn)",
+          "ex": "We decided to press on despite the rain."
+        },
+        {
+          "p": "be pressed for time",
+          "def": "to not have enough time",
+          "vi": "bị gấp thời gian",
+          "ex": "Sorry, I'm a bit pressed for time."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NEWSPAPERS",
+          "lv": "B1",
+          "gram": "the press [S, + sing/pl verb]",
+          "def": "newspapers and magazines, and the journalists who write for them",
+          "vi": "báo chí, giới báo chí",
+          "ex": [
+            {
+              "en": "The press has been very critical of the new law.",
+              "vi": "Báo chí chỉ trích mạnh mẽ luật mới."
+            },
+            {
+              "en": "She refused to talk to the press.",
+              "vi": "Cô ấy từ chối nói chuyện với báo chí."
+            }
+          ],
+          "col": [
+            {
+              "t": "Cụm thường gặp",
+              "w": [
+                "press conference",
+                "press release",
+                "freedom of the press",
+                "the local/national press"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REPORTS",
+          "lv": "B2",
+          "gram": "[S or U]",
+          "def": "the opinions about someone or something in newspapers or on TV",
+          "vi": "sự đánh giá của báo chí",
+          "ex": [
+            {
+              "en": "The film got a good press.",
+              "vi": "Bộ phim được báo chí khen ngợi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + press",
+              "w": [
+                "good",
+                "bad",
+                "positive",
+                "negative"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PUSH",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an act of pushing something",
+          "vi": "sự nhấn, sự ấn",
+          "ex": [
+            {
+              "en": "Give the button a press.",
+              "vi": "Nhấn nút một cái."
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a machine for printing books or newspapers; a company that publishes books",
+          "vi": "máy in; nhà xuất bản",
+          "ex": [
+            {
+              "en": "She works for a university press.",
+              "vi": "Cô ấy làm cho một nhà xuất bản đại học."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pressure (n)",
+    "pressing (adj)"
+  ],
+  "syn": [
+    "push",
+    "media",
+    "journalists"
+  ],
+  "opp": [
+    "release",
+    "pull"
+  ],
+  "note": "\"the press\" (báo chí) đi với \"the\". Nhấn nút: \"press the button\", không cần giới từ (KHÔNG nói \"press on the button\" trong văn chuẩn)."
+}

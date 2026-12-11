@@ -1,0 +1,131 @@
+{
+  "w": "page",
+  "uk": "/peɪdʒ/",
+  "us": "/peɪdʒ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PAPER",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "one side of a sheet of paper in a book, magazine, etc., or the sheet itself",
+          "vi": "trang (sách, báo)",
+          "ex": [
+            {
+              "en": "Open your books at page 25.",
+              "vi": "Mở sách trang 25."
+            },
+            {
+              "en": "The answer is on the next page.",
+              "vi": "Câu trả lời ở trang tiếp theo."
+            }
+          ],
+          "pat": [
+            "on page 10",
+            "at page 10 (Anh-Anh)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + page",
+              "w": [
+                "turn",
+                "open at",
+                "read",
+                "tear out"
+              ]
+            },
+            {
+              "t": "Tính từ + page",
+              "w": [
+                "front",
+                "back",
+                "next",
+                "blank"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INTERNET",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a part of a website that you can see on a screen at one time",
+          "vi": "trang web",
+          "ex": [
+            {
+              "en": "Click here to go back to the home page.",
+              "vi": "Bấm vào đây để quay lại trang chủ."
+            },
+            {
+              "en": "The page is loading very slowly.",
+              "vi": "Trang đang tải rất chậm."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + page",
+              "w": [
+                "home",
+                "web",
+                "Facebook",
+                "login"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be on the same page",
+          "def": "to agree or understand something in the same way",
+          "vi": "cùng quan điểm, hiểu ý nhau",
+          "ex": "Let's make sure we're all on the same page."
+        },
+        {
+          "p": "turn the page",
+          "def": "to start a new period after a difficult time",
+          "vi": "sang trang mới",
+          "ex": "After the divorce, she was ready to turn the page."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "paged, paged, paging",
+      "senses": [
+        {
+          "gw": "CALL",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to call someone by using a speaker in a public place or a small electronic device",
+          "vi": "gọi (qua loa, máy nhắn tin)",
+          "ex": [
+            {
+              "en": "Please page Dr Smith to the emergency room.",
+              "vi": "Vui lòng gọi bác sĩ Smith đến phòng cấp cứu."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "page through sth",
+          "def": "to turn the pages of a book quickly without reading carefully",
+          "vi": "lật qua",
+          "ex": "She paged through a magazine."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pager (noun)"
+  ],
+  "syn": [
+    "sheet"
+  ],
+  "opp": [],
+  "note": "Nói \"on page 5\" (ở trang 5), KHÔNG \"in page 5\"."
+}
