@@ -1,0 +1,126 @@
+{
+  "w": "mood",
+  "uk": "/muːd/",
+  "us": "/muːd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: moods",
+      "senses": [
+        {
+          "gw": "FEELING",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the way you feel at a particular time, for example happy or angry",
+          "vi": "tâm trạng",
+          "ex": [
+            {
+              "en": "You're in a good mood today!",
+              "vi": "Hôm nay anh có tâm trạng tốt nhỉ!"
+            },
+            {
+              "en": "His mood changed when he heard the news.",
+              "vi": "Tâm trạng anh ấy thay đổi khi nghe tin."
+            }
+          ],
+          "pat": [
+            "be in a good/bad mood",
+            "be in the mood for sth",
+            "be in the mood to do sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + mood",
+              "w": [
+                "good",
+                "bad",
+                "happy",
+                "foul",
+                "relaxed"
+              ]
+            },
+            {
+              "t": "Động từ + mood",
+              "w": [
+                "lift",
+                "improve",
+                "spoil",
+                "ruin"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ANGRY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a time when someone is angry or unfriendly",
+          "vi": "cơn bực bội, lúc cáu kỉnh",
+          "ex": [
+            {
+              "en": "Don't talk to Dad now – he's in one of his moods.",
+              "vi": "Đừng nói chuyện với bố lúc này – bố đang cáu đấy."
+            },
+            {
+              "en": "She's been in a mood all morning.",
+              "vi": "Cô ấy cáu kỉnh suốt cả buổi sáng."
+            }
+          ]
+        },
+        {
+          "gw": "ATMOSPHERE",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "the general feeling among a group of people or in a place",
+          "vi": "không khí, tâm lý chung",
+          "ex": [
+            {
+              "en": "The mood in the office was very positive.",
+              "vi": "Không khí trong văn phòng rất tích cực."
+            },
+            {
+              "en": "The film has a dark, serious mood.",
+              "vi": "Bộ phim mang không khí u tối, nghiêm trọng."
+            }
+          ],
+          "col": [
+            {
+              "t": "mood + of",
+              "w": [
+                "the public",
+                "the country",
+                "the meeting"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "not in the mood",
+          "def": "not wanting to do something",
+          "vi": "không có hứng",
+          "ex": "I'm not in the mood for a party tonight."
+        },
+        {
+          "p": "mood swing",
+          "def": "a sudden change from one feeling to another",
+          "vi": "tâm trạng thất thường",
+          "ex": "Lack of sleep can cause mood swings."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "moody (adj)",
+    "moodily (adv)"
+  ],
+  "syn": [
+    "feeling",
+    "temper",
+    "atmosphere"
+  ],
+  "opp": [],
+  "note": "\"I'm in the mood for pizza\" = Tôi đang thèm/muốn ăn pizza. Không nói \"I have a good mood\" → \"I'm in a good mood\"."
+}

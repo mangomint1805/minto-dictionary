@@ -1,0 +1,193 @@
+{
+  "w": "bid",
+  "uk": "/bɪd/",
+  "us": "/bɪd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bids",
+      "senses": [
+        {
+          "gw": "ATTEMPT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an attempt to get or achieve something",
+          "vi": "nỗ lực, cố gắng (để đạt được điều gì)",
+          "ex": [
+            {
+              "en": "The city made a bid to host the Olympic Games.",
+              "vi": "Thành phố đã nỗ lực xin đăng cai Thế vận hội."
+            },
+            {
+              "en": "In a bid to save money, they stopped eating out.",
+              "vi": "Để cố tiết kiệm tiền, họ thôi ăn ngoài."
+            }
+          ],
+          "pat": [
+            "a bid to do sth",
+            "a bid for sth",
+            "in a bid to do sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + bid",
+              "w": [
+                "make",
+                "launch",
+                "fail in",
+                "succeed in"
+              ]
+            },
+            {
+              "t": "Tính từ + bid",
+              "w": [
+                "desperate",
+                "failed",
+                "successful",
+                "last-minute"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "OFFER TO BUY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an offer to pay a particular amount of money for something, especially at an auction",
+          "vi": "sự trả giá (trong cuộc đấu giá)",
+          "ex": [
+            {
+              "en": "The highest bid for the painting was $2 million.",
+              "vi": "Mức trả giá cao nhất cho bức tranh là 2 triệu đô la."
+            },
+            {
+              "en": "He placed a bid on an old guitar online.",
+              "vi": "Anh ấy đặt giá cho một cây đàn guitar cũ trên mạng."
+            }
+          ],
+          "pat": [
+            "a bid for/on sth",
+            "a bid of + số tiền"
+          ],
+          "col": [
+            {
+              "t": "Động từ + bid",
+              "w": [
+                "make",
+                "place",
+                "accept",
+                "reject",
+                "raise"
+              ]
+            },
+            {
+              "t": "Tính từ + bid",
+              "w": [
+                "high",
+                "low",
+                "opening",
+                "winning"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FOR WORK",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an offer to do a job for a particular price",
+          "vi": "hồ sơ dự thầu, giá dự thầu",
+          "ex": [
+            {
+              "en": "Three companies submitted bids to build the bridge.",
+              "vi": "Ba công ty đã nộp hồ sơ dự thầu xây cây cầu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bid",
+              "w": [
+                "submit",
+                "put in",
+                "win",
+                "accept"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bid, bid, bidding",
+      "senses": [
+        {
+          "gw": "OFFER MONEY",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to offer to pay a particular amount of money for something",
+          "vi": "trả giá, ra giá (đấu giá)",
+          "ex": [
+            {
+              "en": "She bid $500 for the old clock.",
+              "vi": "Bà ấy trả giá 500 đô cho chiếc đồng hồ cổ."
+            },
+            {
+              "en": "Several people were bidding for the house.",
+              "vi": "Có vài người đang trả giá mua căn nhà."
+            }
+          ],
+          "pat": [
+            "bid (số tiền) for/on sth"
+          ]
+        },
+        {
+          "gw": "TRY TO GET",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to try to get a contract or win something by competing with others",
+          "vi": "đấu thầu, cạnh tranh để giành",
+          "ex": [
+            {
+              "en": "Four firms are bidding for the contract.",
+              "vi": "Bốn công ty đang đấu thầu hợp đồng này."
+            }
+          ],
+          "pat": [
+            "bid for sth",
+            "bid to do sth"
+          ]
+        },
+        {
+          "gw": "SAY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "(formal, old-fashioned; past tense bade, past participle bidden) to say a greeting to someone",
+          "vi": "chào, chúc (trang trọng)",
+          "ex": [
+            {
+              "en": "It's time to bid farewell to our friends.",
+              "vi": "Đã đến lúc chào tạm biệt bạn bè."
+            }
+          ],
+          "pat": [
+            "bid sb farewell/goodbye",
+            "bid farewell to sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bidder (n)",
+    "bidding (n)"
+  ],
+  "syn": [
+    "attempt",
+    "offer",
+    "tender"
+  ],
+  "opp": [],
+  "note": "Dạng quá khứ thông thường: bid – bid (KHÔNG thêm -ed). \"In a bid to do sth\" là cách viết báo chí rất hay gặp, nghĩa giống \"in an attempt to do sth\"."
+}

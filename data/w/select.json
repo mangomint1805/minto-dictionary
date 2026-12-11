@@ -1,0 +1,81 @@
+{
+  "w": "select",
+  "uk": "/sɪˈlekt/",
+  "us": "/səˈlekt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "selected, selected, selecting",
+      "senses": [
+        {
+          "gw": "CHOOSE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to choose someone or something carefully",
+          "vi": "chọn, lựa chọn",
+          "ex": [
+            {
+              "en": "She was selected to play for the national team.",
+              "vi": "Cô ấy được chọn vào đội tuyển quốc gia."
+            },
+            {
+              "en": "Select the answer you think is correct.",
+              "vi": "Chọn đáp án bạn cho là đúng."
+            }
+          ],
+          "pat": [
+            "select sb/sth (from/for sth)",
+            "select sb to do sth"
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to choose an item on a computer screen by clicking on it",
+          "vi": "chọn (trên máy tính)",
+          "ex": [
+            {
+              "en": "Select the file and press Delete.",
+              "vi": "Chọn tập tin rồi nhấn Delete."
+            },
+            {
+              "en": "Select 'Save As' from the menu.",
+              "vi": "Chọn 'Save As' từ menu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SPECIAL",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "(formal) of very high quality; chosen for a few people",
+          "vi": "chọn lọc, tuyển chọn",
+          "ex": [
+            {
+              "en": "The course is open to a select group of students.",
+              "vi": "Khóa học dành cho một nhóm học sinh được tuyển chọn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "selection (n)",
+    "selective (adj)"
+  ],
+  "syn": [
+    "choose",
+    "pick",
+    "opt for"
+  ],
+  "opp": [],
+  "note": "select trang trọng hơn choose, hay dùng trong hướng dẫn, đề thi và giao diện máy tính."
+}

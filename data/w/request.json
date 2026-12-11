@@ -1,0 +1,131 @@
+{
+  "w": "request",
+  "uk": "/rɪˈkwest/",
+  "us": "/rɪˈkwest/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: requests",
+      "senses": [
+        {
+          "gw": "ASKING",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the act of politely or officially asking for something",
+          "vi": "lời đề nghị, yêu cầu",
+          "ex": [
+            {
+              "en": "We received a request for more information.",
+              "vi": "Chúng tôi nhận được yêu cầu cung cấp thêm thông tin."
+            },
+            {
+              "en": "The documents are available on request.",
+              "vi": "Tài liệu được cung cấp khi có yêu cầu."
+            },
+            {
+              "en": "She made a request to leave early.",
+              "vi": "Cô ấy xin phép về sớm."
+            }
+          ],
+          "pat": [
+            "a request for sth",
+            "a request to do sth",
+            "at sb's request",
+            "on request"
+          ],
+          "col": [
+            {
+              "t": "Động từ + request",
+              "w": [
+                "make",
+                "send",
+                "receive",
+                "refuse",
+                "accept"
+              ]
+            },
+            {
+              "t": "Tính từ + request",
+              "w": [
+                "formal",
+                "special",
+                "simple",
+                "reasonable"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SONG",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a song that someone asks to be played on the radio or at a party",
+          "vi": "bài hát được yêu cầu",
+          "ex": [
+            {
+              "en": "The DJ played all our requests.",
+              "vi": "DJ đã bật tất cả bài chúng tôi yêu cầu."
+            },
+            {
+              "en": "Any requests?",
+              "vi": "Có ai muốn nghe bài gì không?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "requested, requested, requesting",
+      "senses": [
+        {
+          "gw": "ASK FOR",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "(formal) to politely or officially ask for something",
+          "vi": "yêu cầu, đề nghị (trang trọng)",
+          "ex": [
+            {
+              "en": "Passengers are requested to turn off their phones.",
+              "vi": "Hành khách được yêu cầu tắt điện thoại."
+            },
+            {
+              "en": "I requested a room with a view.",
+              "vi": "Tôi đã yêu cầu một phòng có view đẹp."
+            },
+            {
+              "en": "He requested that the meeting be delayed.",
+              "vi": "Ông ấy đề nghị hoãn cuộc họp."
+            }
+          ],
+          "pat": [
+            "request sth (from sb)",
+            "request sb to do sth",
+            "request that sb (should) do sth"
+          ],
+          "col": [
+            {
+              "t": "request + danh từ",
+              "w": [
+                "information",
+                "help",
+                "permission",
+                "a meeting",
+                "a refund"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "ask for",
+    "demand",
+    "appeal"
+  ],
+  "opp": [],
+  "note": "Động từ 'request' KHÔNG có 'for': request information ✓, request for information ✗ (danh từ mới có 'for': a request for information)."
+}

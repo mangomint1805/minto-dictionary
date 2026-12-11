@@ -1,0 +1,101 @@
+{
+  "w": "initial",
+  "uk": "/ɪˈnɪʃ.əl/",
+  "us": "/ɪˈnɪʃ.əl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FIRST",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "happening at the beginning; first",
+          "vi": "ban đầu, đầu tiên",
+          "ex": [
+            {
+              "en": "My initial reaction was to say no.",
+              "vi": "Phản ứng ban đầu của tôi là từ chối."
+            },
+            {
+              "en": "The initial cost is high, but it saves money later.",
+              "vi": "Chi phí ban đầu cao nhưng về sau tiết kiệm được tiền."
+            }
+          ],
+          "col": [
+            {
+              "t": "initial + danh từ",
+              "w": [
+                "reaction",
+                "stage",
+                "cost",
+                "response",
+                "impression"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: initials",
+      "senses": [
+        {
+          "gw": "LETTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the first letter of a name, especially when used to represent a person's name",
+          "vi": "chữ cái đầu (của tên)",
+          "ex": [
+            {
+              "en": "Write your initials at the bottom of each page.",
+              "vi": "Ký tắt tên ở cuối mỗi trang."
+            },
+            {
+              "en": "His initials are J.K.",
+              "vi": "Tên viết tắt của anh ấy là J.K."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "initialled, initialled, initialling (Anh-Mỹ: initialed, initialing)",
+      "senses": [
+        {
+          "gw": "SIGN",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to write your initials on a document to show you agree with it",
+          "vi": "ký tắt",
+          "ex": [
+            {
+              "en": "Please initial each page of the contract.",
+              "vi": "Vui lòng ký tắt vào từng trang hợp đồng."
+            },
+            {
+              "en": "The manager initialled the changes.",
+              "vi": "Quản lý ký tắt xác nhận các thay đổi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "initially (adv)",
+    "initiate (v)",
+    "initiative (n)"
+  ],
+  "syn": [
+    "first",
+    "early",
+    "opening"
+  ],
+  "opp": [
+    "final"
+  ]
+}

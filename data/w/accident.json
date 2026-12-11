@@ -1,0 +1,101 @@
+{
+  "w": "accident",
+  "uk": "/ˈæk.sɪ.dənt/",
+  "us": "/ˈæk.sə.dənt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: accidents",
+      "senses": [
+        {
+          "gw": "CAUSING INJURY",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "something bad that happens unexpectedly and hurts people or damages things",
+          "vi": "tai nạn",
+          "ex": [
+            {
+              "en": "He was injured in a car accident.",
+              "vi": "Anh ấy bị thương trong một vụ tai nạn ô tô."
+            },
+            {
+              "en": "Most accidents happen at home.",
+              "vi": "Phần lớn tai nạn xảy ra ở nhà."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + accident",
+              "w": [
+                "have",
+                "cause",
+                "prevent",
+                "be involved in",
+                "survive"
+              ]
+            },
+            {
+              "t": "Tính từ/Danh từ + accident",
+              "w": [
+                "serious",
+                "fatal",
+                "minor",
+                "road",
+                "traffic"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BY CHANCE",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "something that happens without being planned or intended",
+          "vi": "sự tình cờ, ngẫu nhiên",
+          "ex": [
+            {
+              "en": "I found the restaurant by accident.",
+              "vi": "Tôi tình cờ tìm ra nhà hàng đó."
+            },
+            {
+              "en": "Sorry, I broke the cup – it was an accident.",
+              "vi": "Xin lỗi, tôi làm vỡ cái cốc – tôi không cố ý."
+            }
+          ],
+          "pat": [
+            "by accident"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "accidents will happen",
+          "def": "said to make someone feel better after a small mistake",
+          "vi": "sai sót là chuyện thường",
+          "ex": "Don't worry about the stain – accidents will happen."
+        },
+        {
+          "p": "an accident waiting to happen",
+          "def": "a situation that is likely to cause an accident",
+          "vi": "mối nguy rình rập",
+          "ex": "That broken stair is an accident waiting to happen."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "accidental (adj)",
+    "accidentally (adv)"
+  ],
+  "syn": [
+    "crash",
+    "collision",
+    "chance"
+  ],
+  "opp": [
+    "intention",
+    "design"
+  ],
+  "note": "\"Gặp tai nạn\" = have an accident / be in an accident (✗ meet an accident). by accident (tình cờ) ≠ on purpose (cố ý)."
+}

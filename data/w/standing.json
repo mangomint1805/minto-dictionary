@@ -1,0 +1,161 @@
+{
+  "w": "standing",
+  "uk": "/ˈstæn.dɪŋ/",
+  "us": "/ˈstæn.dɪŋ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không có số nhiều",
+      "senses": [
+        {
+          "gw": "REPUTATION",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "someone's position or reputation in a group or society",
+          "vi": "địa vị, danh tiếng, uy tín",
+          "ex": [
+            {
+              "en": "The scandal damaged his standing in the community.",
+              "vi": "Vụ bê bối làm tổn hại uy tín của ông ấy trong cộng đồng."
+            },
+            {
+              "en": "She is a lawyer of high standing.",
+              "vi": "Bà ấy là một luật sư có uy tín cao."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + standing",
+              "w": [
+                "high",
+                "social",
+                "international",
+                "financial"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TIME",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the period of time something has existed",
+          "vi": "thời gian tồn tại",
+          "ex": [
+            {
+              "en": "a friendship of long standing",
+              "vi": "tình bạn lâu năm"
+            },
+            {
+              "en": "an agreement of twenty years' standing",
+              "vi": "một thỏa thuận đã có hai mươi năm"
+            }
+          ],
+          "pat": [
+            "of long standing"
+          ]
+        },
+        {
+          "gw": "POSITION IN LIST",
+          "lv": "C1",
+          "gram": "[plural]",
+          "def": "a list showing the positions of teams or players in a competition",
+          "vi": "bảng xếp hạng",
+          "ex": [
+            {
+              "en": "The team is top of the standings.",
+              "vi": "Đội bóng đứng đầu bảng xếp hạng."
+            },
+            {
+              "en": "Check the latest standings online.",
+              "vi": "Xem bảng xếp hạng mới nhất trên mạng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PERMANENT",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "permanently existing or used regularly",
+          "vi": "thường trực, cố định, lâu dài",
+          "ex": [
+            {
+              "en": "a standing committee",
+              "vi": "ủy ban thường trực"
+            },
+            {
+              "en": "I have a standing order to pay my rent.",
+              "vi": "Tôi có lệnh chuyển khoản định kỳ để trả tiền thuê nhà."
+            },
+            {
+              "en": "It's a standing joke in our family.",
+              "vi": "Đó là chuyện đùa quen thuộc trong nhà tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "standing + danh từ",
+              "w": [
+                "committee",
+                "order",
+                "invitation",
+                "army",
+                "joke"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON FEET",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "done while standing up",
+          "vi": "đứng (khi làm)",
+          "ex": [
+            {
+              "en": "The singer received a standing ovation.",
+              "vi": "Ca sĩ được khán giả đứng dậy vỗ tay nhiệt liệt."
+            },
+            {
+              "en": "a standing start",
+              "vi": "xuất phát đứng"
+            }
+          ]
+        },
+        {
+          "gw": "NOT MOVING",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "not moving or flowing",
+          "vi": "tù đọng, đứng yên",
+          "ex": [
+            {
+              "en": "Mosquitoes breed in standing water.",
+              "vi": "Muỗi sinh sản trong nước đọng."
+            },
+            {
+              "en": "standing traffic",
+              "vi": "xe cộ đứng im"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "stand (v)"
+  ],
+  "syn": [
+    "status",
+    "reputation",
+    "permanent"
+  ],
+  "opp": [],
+  "note": "standing ovation = khán giả đứng dậy vỗ tay. 'Nước đọng' = standing water (rất hay gặp trong bài về sốt xuất huyết)."
+}

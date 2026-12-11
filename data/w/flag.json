@@ -1,0 +1,114 @@
+{
+  "w": "flag",
+  "uk": "/flæɡ/",
+  "us": "/flæɡ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: flags",
+      "senses": [
+        {
+          "gw": "CLOTH",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a piece of cloth with a coloured pattern that represents a country or organization, or is used as a signal",
+          "vi": "lá cờ",
+          "ex": [
+            {
+              "en": "The Vietnamese flag is red with a yellow star.",
+              "vi": "Cờ Việt Nam màu đỏ có ngôi sao vàng."
+            },
+            {
+              "en": "Flags were flying from every building.",
+              "vi": "Cờ tung bay trên mọi tòa nhà."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + flag",
+              "w": [
+                "raise",
+                "fly",
+                "wave",
+                "lower"
+              ]
+            },
+            {
+              "t": "Tính từ + flag",
+              "w": [
+                "national",
+                "red",
+                "white",
+                "pirate"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "flagged, flagged, flagging",
+      "senses": [
+        {
+          "gw": "MARK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put a mark on something so that it can be found easily",
+          "vi": "đánh dấu",
+          "ex": [
+            {
+              "en": "I've flagged the important emails.",
+              "vi": "Tôi đã đánh dấu các email quan trọng."
+            },
+            {
+              "en": "The system flags any unusual payments.",
+              "vi": "Hệ thống gắn cờ mọi khoản thanh toán bất thường."
+            }
+          ]
+        },
+        {
+          "gw": "GET TIRED",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to become tired or weaker",
+          "vi": "yếu đi, giảm sút",
+          "ex": [
+            {
+              "en": "By the end of the day, I was flagging.",
+              "vi": "Đến cuối ngày thì tôi đuối sức."
+            },
+            {
+              "en": "Interest in the project began to flag.",
+              "vi": "Sự quan tâm đến dự án bắt đầu giảm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "flag sth up",
+          "def": "(UK) to draw attention to a problem",
+          "vi": "nêu ra, lưu ý",
+          "ex": "The report flagged up several safety issues."
+        },
+        {
+          "p": "flag down sth/sb",
+          "def": "to wave at a car to make it stop",
+          "vi": "vẫy (xe) dừng lại",
+          "ex": "We flagged down a taxi."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "flagpole (n)"
+  ],
+  "syn": [
+    "banner",
+    "mark"
+  ],
+  "opp": [],
+  "note": "'national flag' = quốc kỳ. 'red flag' còn có nghĩa bóng = dấu hiệu cảnh báo."
+}

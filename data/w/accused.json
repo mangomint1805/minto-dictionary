@@ -1,0 +1,63 @@
+{
+  "w": "accused",
+  "uk": "/əˈkjuːzd/",
+  "us": "/əˈkjuːzd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: the accused (không đổi)",
+      "senses": [
+        {
+          "gw": "IN COURT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(the accused) the person or people who are being charged with a crime in a court",
+          "vi": "bị cáo",
+          "ex": [
+            {
+              "en": "The accused was found not guilty.",
+              "vi": "Bị cáo được tuyên vô tội."
+            },
+            {
+              "en": "The accused denied all the charges.",
+              "vi": "Bị cáo phủ nhận mọi cáo buộc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CHARGED",
+          "lv": "C1",
+          "def": "said to have done something wrong or illegal",
+          "vi": "bị buộc tội, bị cáo buộc",
+          "ex": [
+            {
+              "en": "The accused man was taken to the police station.",
+              "vi": "Người đàn ông bị buộc tội được đưa về đồn cảnh sát."
+            }
+          ],
+          "pat": [
+            "be accused of sth/doing sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "accuse (v)",
+    "accusation (n)",
+    "accuser (n)"
+  ],
+  "syn": [
+    "defendant"
+  ],
+  "opp": [
+    "plaintiff"
+  ],
+  "note": "Cấu trúc với giới từ of: She was accused of stealing (KHÔNG dùng \"accused for\")."
+}

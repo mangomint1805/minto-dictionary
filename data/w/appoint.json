@@ -1,0 +1,91 @@
+{
+  "w": "appoint",
+  "uk": "/əˈpɔɪnt/",
+  "us": "/əˈpɔɪnt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "appointed, appointed, appointing",
+      "senses": [
+        {
+          "gw": "CHOOSE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to choose someone officially for a job or responsibility",
+          "vi": "bổ nhiệm, chỉ định",
+          "ex": [
+            {
+              "en": "She was appointed head of the department.",
+              "vi": "Cô ấy được bổ nhiệm làm trưởng khoa."
+            },
+            {
+              "en": "The company has appointed a new manager.",
+              "vi": "Công ty đã bổ nhiệm một giám đốc mới."
+            },
+            {
+              "en": "He was appointed to lead the team.",
+              "vi": "Anh ấy được chỉ định dẫn dắt đội."
+            }
+          ],
+          "pat": [
+            "appoint sb (as) sth",
+            "appoint sb to sth",
+            "appoint sb to do sth"
+          ],
+          "col": [
+            {
+              "t": "appoint + danh từ",
+              "w": [
+                "a manager",
+                "a director",
+                "a committee",
+                "a judge"
+              ]
+            },
+            {
+              "t": "trạng từ + appoint",
+              "w": [
+                "newly",
+                "recently",
+                "officially"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ARRANGE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to decide or arrange a time or place for something, formally",
+          "vi": "ấn định (thời gian, địa điểm)",
+          "ex": [
+            {
+              "en": "We met at the appointed time.",
+              "vi": "Chúng tôi gặp nhau vào giờ đã hẹn."
+            },
+            {
+              "en": "A date for the trial has been appointed.",
+              "vi": "Ngày xét xử đã được ấn định."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "appointment (n)",
+    "appointed (adj)",
+    "disappoint (v)"
+  ],
+  "syn": [
+    "name",
+    "nominate",
+    "choose"
+  ],
+  "opp": [
+    "dismiss",
+    "fire"
+  ],
+  "note": "appoint sb (as) manager: KHÔNG dùng 'the' trước chức danh duy nhất (appoint her THE manager ✗)."
+}

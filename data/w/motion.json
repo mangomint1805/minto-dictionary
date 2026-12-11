@@ -1,0 +1,150 @@
+{
+  "w": "motion",
+  "uk": "/ˈməʊ.ʃən/",
+  "us": "/ˈmoʊ.ʃən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: motions",
+      "senses": [
+        {
+          "gw": "MOVEMENT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the act or process of moving, or a way of moving",
+          "vi": "sự chuyển động",
+          "ex": [
+            {
+              "en": "The motion of the boat made me feel sick.",
+              "vi": "Sự chòng chành của con thuyền làm tôi say sóng."
+            },
+            {
+              "en": "Do not open the door while the train is in motion.",
+              "vi": "Không được mở cửa khi tàu đang chạy."
+            }
+          ],
+          "pat": [
+            "in motion"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + motion",
+              "w": [
+                "constant",
+                "slow",
+                "forward",
+                "circular"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SIGNAL",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a single movement of the hand or head, often to communicate something",
+          "vi": "cử chỉ, động tác",
+          "ex": [
+            {
+              "en": "He made a motion with his hand for us to sit down.",
+              "vi": "Anh ấy ra hiệu bằng tay bảo chúng tôi ngồi xuống."
+            },
+            {
+              "en": "With a quick motion, she closed the box.",
+              "vi": "Với một động tác nhanh, cô ấy đóng chiếc hộp lại."
+            }
+          ]
+        },
+        {
+          "gw": "SUGGESTION",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a formal suggestion that is discussed and voted on at a meeting",
+          "vi": "kiến nghị, đề xuất (để biểu quyết)",
+          "ex": [
+            {
+              "en": "The motion was passed by 20 votes to 5.",
+              "vi": "Kiến nghị được thông qua với 20 phiếu thuận, 5 phiếu chống."
+            },
+            {
+              "en": "She proposed a motion to change the rules.",
+              "vi": "Cô ấy đưa ra kiến nghị thay đổi quy định."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + motion",
+              "w": [
+                "propose",
+                "pass",
+                "reject",
+                "vote on",
+                "support"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "slow motion",
+          "def": "when a film is shown more slowly than real life",
+          "vi": "quay chậm",
+          "ex": "They showed the goal again in slow motion."
+        },
+        {
+          "p": "go through the motions",
+          "def": "to do something without real effort or interest",
+          "vi": "làm chiếu lệ",
+          "ex": "He's just going through the motions at work."
+        },
+        {
+          "p": "set sth in motion",
+          "def": "to start a process",
+          "vi": "khởi động, bắt đầu",
+          "ex": "The new law set changes in motion."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "motioned, motioned, motioning",
+      "senses": [
+        {
+          "gw": "SIGNAL",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to signal to someone with a movement of your hand or head",
+          "vi": "ra hiệu",
+          "ex": [
+            {
+              "en": "She motioned me to come in.",
+              "vi": "Cô ấy ra hiệu cho tôi vào."
+            },
+            {
+              "en": "He motioned for silence.",
+              "vi": "Anh ấy ra hiệu im lặng."
+            }
+          ],
+          "pat": [
+            "motion (for) sb to do sth",
+            "motion to sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "motionless (adj)",
+    "motivate (v)"
+  ],
+  "syn": [
+    "movement",
+    "gesture",
+    "proposal"
+  ],
+  "opp": [
+    "stillness"
+  ]
+}

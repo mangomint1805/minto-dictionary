@@ -1,0 +1,147 @@
+{
+  "w": "empty",
+  "uk": "/ˈemp.ti/",
+  "us": "/ˈemp.ti/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "emptier, emptiest",
+      "senses": [
+        {
+          "gw": "NOTHING INSIDE",
+          "lv": "A2",
+          "def": "containing nothing",
+          "vi": "trống, rỗng",
+          "ex": [
+            {
+              "en": "The fridge is almost empty.",
+              "vi": "Tủ lạnh gần như trống trơn."
+            },
+            {
+              "en": "There was an empty bottle on the table.",
+              "vi": "Có một chai rỗng trên bàn."
+            },
+            {
+              "en": "Don't drink on an empty stomach.",
+              "vi": "Đừng uống rượu khi bụng đói."
+            }
+          ],
+          "pat": [
+            "empty of sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + empty",
+              "w": [
+                "completely",
+                "almost",
+                "half",
+                "totally"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NO PEOPLE",
+          "lv": "A2",
+          "def": "with no people",
+          "vi": "vắng vẻ, không có người",
+          "ex": [
+            {
+              "en": "The streets were empty at night.",
+              "vi": "Ban đêm đường phố vắng tanh."
+            },
+            {
+              "en": "The house has been empty for months.",
+              "vi": "Ngôi nhà bỏ trống mấy tháng nay."
+            }
+          ]
+        },
+        {
+          "gw": "NO MEANING",
+          "lv": "B2",
+          "def": "having no meaning, value or purpose",
+          "vi": "trống rỗng, suông",
+          "ex": [
+            {
+              "en": "His promises were just empty words.",
+              "vi": "Lời hứa của anh ta chỉ là những lời nói suông."
+            },
+            {
+              "en": "She felt empty after he left.",
+              "vi": "Cô ấy cảm thấy trống rỗng sau khi anh ấy ra đi."
+            }
+          ],
+          "col": [
+            {
+              "t": "empty + danh từ",
+              "w": [
+                "promise",
+                "words",
+                "threat",
+                "feeling"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "emptied, emptied, emptying",
+      "senses": [
+        {
+          "gw": "REMOVE CONTENTS",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to remove everything from inside a container or place",
+          "vi": "dọn sạch, đổ hết ra",
+          "ex": [
+            {
+              "en": "Could you empty the bin, please?",
+              "vi": "Bạn đổ thùng rác giúp mình được không?"
+            },
+            {
+              "en": "He emptied his pockets onto the table.",
+              "vi": "Anh ấy dốc hết đồ trong túi ra bàn."
+            }
+          ],
+          "pat": [
+            "empty sth (out)",
+            "empty sth into/onto sth"
+          ]
+        },
+        {
+          "gw": "BECOME EMPTY",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to become empty",
+          "vi": "trở nên vắng/trống",
+          "ex": [
+            {
+              "en": "The room emptied quickly after the class.",
+              "vi": "Căn phòng vắng hẳn ngay sau buổi học."
+            },
+            {
+              "en": "The stadium began to empty.",
+              "vi": "Sân vận động bắt đầu vãn người."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "emptiness (n)"
+  ],
+  "syn": [
+    "vacant",
+    "bare",
+    "hollow"
+  ],
+  "opp": [
+    "full"
+  ],
+  "note": "empty (rỗng, không có gì bên trong) vs free (còn trống để dùng): 'Is this seat free?' tự nhiên hơn 'Is this seat empty?' khi hỏi chỗ ngồi."
+}

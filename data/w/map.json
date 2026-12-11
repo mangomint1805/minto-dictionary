@@ -1,0 +1,115 @@
+{
+  "w": "map",
+  "uk": "/mæp/",
+  "us": "/mæp/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: maps",
+      "senses": [
+        {
+          "gw": "DRAWING",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a drawing of an area showing roads, rivers, cities, etc.",
+          "vi": "bản đồ",
+          "ex": [
+            {
+              "en": "Can you show me where we are on the map?",
+              "vi": "Bạn chỉ cho tôi chúng ta đang ở đâu trên bản đồ được không?"
+            },
+            {
+              "en": "I'll use the map on my phone.",
+              "vi": "Tôi sẽ dùng bản đồ trên điện thoại."
+            },
+            {
+              "en": "We bought a map of the city.",
+              "vi": "Chúng tôi mua một tấm bản đồ thành phố."
+            }
+          ],
+          "pat": [
+            "a map of sth",
+            "on the map"
+          ],
+          "col": [
+            {
+              "t": "Động từ + map",
+              "w": [
+                "read",
+                "look at",
+                "check",
+                "draw",
+                "follow"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + map",
+              "w": [
+                "road",
+                "street",
+                "world",
+                "detailed"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "put sth on the map",
+          "def": "to make a place or thing famous",
+          "vi": "làm cho nổi tiếng",
+          "ex": "The film festival put the town on the map."
+        },
+        {
+          "p": "wipe sth off the map",
+          "def": "to destroy a place completely",
+          "vi": "xoá sổ hoàn toàn",
+          "ex": "The village was wiped off the map by the flood."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "mapped, mapped, mapping",
+      "senses": [
+        {
+          "gw": "MAKE A MAP",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make a map of an area",
+          "vi": "vẽ bản đồ, lập bản đồ",
+          "ex": [
+            {
+              "en": "The area was first mapped in the 1800s.",
+              "vi": "Khu vực này lần đầu được vẽ bản đồ vào những năm 1800."
+            },
+            {
+              "en": "Scientists are mapping the ocean floor.",
+              "vi": "Các nhà khoa học đang lập bản đồ đáy đại dương."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "map sth out",
+          "def": "to plan something in detail",
+          "vi": "vạch ra, lên kế hoạch chi tiết",
+          "ex": "She has mapped out her whole career."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mapping (n)"
+  ],
+  "syn": [
+    "plan",
+    "chart",
+    "atlas (tập bản đồ)"
+  ],
+  "opp": [],
+  "note": "Trên bản đồ là 'ON the map' (KHÔNG 'in the map'). 'atlas' = tập bản đồ (sách)."
+}

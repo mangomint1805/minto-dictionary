@@ -1,0 +1,104 @@
+{
+  "w": "locate",
+  "uk": "/ləʊˈkeɪt/",
+  "us": "/ˈloʊ.keɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "located, located, locating",
+      "senses": [
+        {
+          "gw": "FIND",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to find or discover the exact position of something",
+          "vi": "tìm ra vị trí, xác định chỗ",
+          "ex": [
+            {
+              "en": "Rescuers located the missing climbers.",
+              "vi": "Đội cứu hộ đã xác định được vị trí những người leo núi mất tích."
+            },
+            {
+              "en": "The app can locate your phone if you lose it.",
+              "vi": "Ứng dụng có thể định vị điện thoại nếu bạn làm mất."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + locate",
+              "w": [
+                "quickly",
+                "easily",
+                "finally",
+                "successfully"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BE IN PLACE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to be in a particular place (usually passive)",
+          "vi": "nằm ở, tọa lạc tại",
+          "ex": [
+            {
+              "en": "The hotel is located in the city centre.",
+              "vi": "Khách sạn nằm ở trung tâm thành phố."
+            },
+            {
+              "en": "Our office is conveniently located near the station.",
+              "vi": "Văn phòng chúng tôi nằm ở vị trí thuận tiện gần ga."
+            }
+          ],
+          "pat": [
+            "be located in/at/near…"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + located",
+              "w": [
+                "centrally",
+                "conveniently",
+                "ideally",
+                "perfectly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PUT IN PLACE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put or build something in a particular place",
+          "vi": "đặt (cơ sở) ở, xây ở",
+          "ex": [
+            {
+              "en": "The company located its factory near the port.",
+              "vi": "Công ty đặt nhà máy gần cảng."
+            },
+            {
+              "en": "They decided to locate the new school in the north of the city.",
+              "vi": "Họ quyết định xây trường mới ở phía bắc thành phố."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "location (n)",
+    "local (adj)"
+  ],
+  "syn": [
+    "find",
+    "discover",
+    "place",
+    "situate"
+  ],
+  "opp": [
+    "lose"
+  ],
+  "note": "Nói về vị trí: 'The shop is located in…' (bị động). KHÔNG nói 'The shop locates in…'."
+}

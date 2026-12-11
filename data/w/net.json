@@ -1,0 +1,166 @@
+{
+  "w": "net",
+  "uk": "/net/",
+  "us": "/net/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: nets",
+      "senses": [
+        {
+          "gw": "MATERIAL",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "material made of threads or wires with spaces between them, or something made of this",
+          "vi": "lưới",
+          "ex": [
+            {
+              "en": "The fishermen pulled in their nets.",
+              "vi": "Ngư dân kéo lưới lên."
+            },
+            {
+              "en": "We sleep under a mosquito net.",
+              "vi": "Chúng tôi ngủ trong mùng (màn)."
+            },
+            {
+              "en": "The ball hit the back of the net.",
+              "vi": "Quả bóng chạm lưới."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + net",
+              "w": [
+                "fishing",
+                "mosquito",
+                "safety",
+                "tennis"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INTERNET",
+          "lv": "B1",
+          "gram": "the Net [S]",
+          "def": "(informal) the internet",
+          "vi": "mạng Internet (thân mật)",
+          "ex": [
+            {
+              "en": "I found the answer on the Net.",
+              "vi": "Tôi tìm được câu trả lời trên mạng."
+            },
+            {
+              "en": "Kids spend hours surfing the Net.",
+              "vi": "Trẻ em dành hàng giờ lướt mạng."
+            }
+          ],
+          "pat": [
+            "on the Net",
+            "surf the Net"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "slip through the net",
+          "def": "to not be caught or noticed by a system",
+          "vi": "lọt lưới, bị bỏ sót",
+          "ex": "Some students slip through the net and get no help."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FINAL AMOUNT",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "(of an amount) remaining after costs, tax, etc. have been taken away",
+          "vi": "thực, ròng (sau khi trừ)",
+          "ex": [
+            {
+              "en": "Their net profit was $2 million.",
+              "vi": "Lợi nhuận ròng của họ là 2 triệu đô."
+            },
+            {
+              "en": "What's your net income after tax?",
+              "vi": "Thu nhập thực của bạn sau thuế là bao nhiêu?"
+            },
+            {
+              "en": "The net weight of the box is 500 grams.",
+              "vi": "Khối lượng tịnh của hộp là 500 gam."
+            }
+          ],
+          "col": [
+            {
+              "t": "net + danh từ",
+              "w": [
+                "profit",
+                "income",
+                "loss",
+                "weight",
+                "result"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "netted, netted, netting",
+      "senses": [
+        {
+          "gw": "EARN",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to earn or get an amount of money as profit",
+          "vi": "thu về (lợi nhuận ròng)",
+          "ex": [
+            {
+              "en": "The sale netted them $50,000.",
+              "vi": "Thương vụ mang về cho họ 50.000 đô."
+            },
+            {
+              "en": "He netted a large profit.",
+              "vi": "Anh ấy thu được khoản lợi nhuận lớn."
+            }
+          ]
+        },
+        {
+          "gw": "CATCH/SCORE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to catch something in a net, or to score a goal",
+          "vi": "bắt bằng lưới; ghi bàn",
+          "ex": [
+            {
+              "en": "They netted a huge fish.",
+              "vi": "Họ bắt được một con cá rất to."
+            },
+            {
+              "en": "He netted his tenth goal of the season.",
+              "vi": "Anh ấy ghi bàn thắng thứ mười của mùa giải."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "network (n)",
+    "netting (n)"
+  ],
+  "syn": [
+    "mesh",
+    "internet",
+    "final"
+  ],
+  "opp": [
+    "gross (adj)"
+  ],
+  "note": "net (ròng, sau khi trừ) ≠ gross (gộp, trước khi trừ). 'net weight' = khối lượng tịnh (ghi trên bao bì)."
+}

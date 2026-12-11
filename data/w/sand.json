@@ -1,0 +1,96 @@
+{
+  "w": "sand",
+  "uk": "/sænd/",
+  "us": "/sænd/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "GROUND",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "a substance of very small grains of rock, found on beaches and in deserts",
+          "vi": "cát",
+          "ex": [
+            {
+              "en": "The children played in the sand all day.",
+              "vi": "Bọn trẻ chơi cát cả ngày."
+            },
+            {
+              "en": "The sand was too hot to walk on.",
+              "vi": "Cát nóng quá không đi được."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + sand",
+              "w": [
+                "white",
+                "fine",
+                "golden",
+                "wet",
+                "hot"
+              ]
+            },
+            {
+              "t": "sand + danh từ",
+              "w": [
+                "castle",
+                "dune",
+                "storm"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BEACH",
+          "lv": "B2",
+          "gram": "sands [plural]",
+          "def": "a large area of sand",
+          "vi": "bãi cát",
+          "ex": [
+            {
+              "en": "They walked along the golden sands.",
+              "vi": "Họ đi dạo dọc bãi cát vàng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "bury your head in the sand",
+          "def": "to ignore a problem and hope it goes away",
+          "vi": "làm ngơ trước vấn đề (như đà điểu rúc đầu xuống cát)",
+          "ex": "You can't bury your head in the sand about your debts."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "sanded, sanded, sanding",
+      "senses": [
+        {
+          "gw": "MAKE SMOOTH",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make a surface smooth by rubbing it with sandpaper",
+          "vi": "chà nhám",
+          "ex": [
+            {
+              "en": "Sand the door before you paint it.",
+              "vi": "Chà nhám cánh cửa trước khi sơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sandy (adj)",
+    "sandpaper (n)"
+  ],
+  "syn": [],
+  "opp": []
+}

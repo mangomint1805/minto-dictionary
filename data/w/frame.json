@@ -1,0 +1,189 @@
+{
+  "w": "frame",
+  "uk": "/freɪm/",
+  "us": "/freɪm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: frames",
+      "senses": [
+        {
+          "gw": "BORDER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a strong border that holds a picture, window or door in place",
+          "vi": "khung (ảnh, cửa)",
+          "ex": [
+            {
+              "en": "She put the photo in a silver frame.",
+              "vi": "Cô ấy lồng ảnh vào khung bạc."
+            },
+            {
+              "en": "The window frame needs painting.",
+              "vi": "Khung cửa sổ cần sơn lại."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + frame",
+              "w": [
+                "photo",
+                "picture",
+                "window",
+                "door"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STRUCTURE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the main structure of a building, vehicle or piece of furniture that other parts are added to",
+          "vi": "khung, sườn",
+          "ex": [
+            {
+              "en": "The bike has a light metal frame.",
+              "vi": "Xe đạp có khung kim loại nhẹ."
+            },
+            {
+              "en": "The house has a wooden frame.",
+              "vi": "Ngôi nhà có khung bằng gỗ."
+            }
+          ]
+        },
+        {
+          "gw": "GLASSES",
+          "lv": "B2",
+          "gram": "[C usually plural]",
+          "def": "the plastic or metal part of glasses that holds the lenses",
+          "vi": "gọng kính",
+          "ex": [
+            {
+              "en": "I need new frames for my glasses.",
+              "vi": "Tôi cần gọng kính mới."
+            },
+            {
+              "en": "She wears glasses with thick black frames.",
+              "vi": "Cô ấy đeo kính gọng đen dày."
+            }
+          ]
+        },
+        {
+          "gw": "BODY",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "the shape and size of someone's body",
+          "vi": "vóc dáng",
+          "ex": [
+            {
+              "en": "He has a large frame.",
+              "vi": "Anh ấy có vóc người to lớn."
+            },
+            {
+              "en": "Her small frame shook with cold.",
+              "vi": "Thân hình nhỏ bé của cô ấy run lên vì lạnh."
+            }
+          ]
+        },
+        {
+          "gw": "FILM",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "one of the single pictures that make up a film",
+          "vi": "khung hình",
+          "ex": [
+            {
+              "en": "The camera shoots 60 frames per second.",
+              "vi": "Máy quay ghi 60 khung hình mỗi giây."
+            },
+            {
+              "en": "Look at this frame carefully.",
+              "vi": "Hãy nhìn kỹ khung hình này."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "frame of mind",
+          "def": "the way someone feels at a particular time",
+          "vi": "tâm trạng",
+          "ex": "I'm not in the right frame of mind to study now."
+        },
+        {
+          "p": "time frame",
+          "def": "the period of time in which something must happen",
+          "vi": "khung thời gian",
+          "ex": "We need to finish within a short time frame."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "framed, framed, framing",
+      "senses": [
+        {
+          "gw": "PUT IN BORDER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to put a picture in a frame",
+          "vi": "đóng khung",
+          "ex": [
+            {
+              "en": "I'm going to frame this photo.",
+              "vi": "Tôi sẽ đóng khung bức ảnh này."
+            },
+            {
+              "en": "Her certificate is framed on the wall.",
+              "vi": "Giấy chứng nhận của cô ấy được đóng khung treo tường."
+            }
+          ]
+        },
+        {
+          "gw": "EXPRESS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to express something in a particular way",
+          "vi": "diễn đạt, đặt (câu hỏi)",
+          "ex": [
+            {
+              "en": "Be careful how you frame the question.",
+              "vi": "Cẩn thận cách bạn đặt câu hỏi."
+            },
+            {
+              "en": "The rules were framed to protect children.",
+              "vi": "Các quy định được soạn ra để bảo vệ trẻ em."
+            }
+          ]
+        },
+        {
+          "gw": "FALSE CRIME",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make someone seem guilty of a crime they did not do",
+          "vi": "gài bẫy, đổ tội",
+          "ex": [
+            {
+              "en": "He says he was framed.",
+              "vi": "Anh ta nói mình bị gài bẫy."
+            },
+            {
+              "en": "Someone framed her for the theft.",
+              "vi": "Có người đổ tội trộm cho cô ấy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "framework (n)"
+  ],
+  "syn": [
+    "border",
+    "structure"
+  ],
+  "opp": []
+}

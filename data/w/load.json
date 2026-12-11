@@ -1,0 +1,180 @@
+{
+  "w": "load",
+  "uk": "/ləʊd/",
+  "us": "/loʊd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: loads",
+      "senses": [
+        {
+          "gw": "AMOUNT CARRIED",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the amount of something that can be carried at one time, especially by a vehicle",
+          "vi": "hàng chở, mẻ",
+          "ex": [
+            {
+              "en": "The truck was carrying a heavy load.",
+              "vi": "Xe tải chở một khối hàng nặng."
+            },
+            {
+              "en": "I've got three loads of washing to do.",
+              "vi": "Tôi phải giặt ba mẻ đồ."
+            }
+          ],
+          "pat": [
+            "a load of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + load",
+              "w": [
+                "heavy",
+                "light",
+                "full"
+              ]
+            },
+            {
+              "t": "Động từ + load",
+              "w": [
+                "carry",
+                "take",
+                "drop"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "A LOT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(informal, a load / loads) a lot",
+          "vi": "rất nhiều",
+          "ex": [
+            {
+              "en": "We've got loads of time.",
+              "vi": "Chúng ta còn rất nhiều thời gian."
+            },
+            {
+              "en": "There were loads of people at the party.",
+              "vi": "Có cả đống người ở bữa tiệc."
+            }
+          ],
+          "pat": [
+            "loads of sth",
+            "a load of sth"
+          ]
+        },
+        {
+          "gw": "WORK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the amount of work that someone has to do",
+          "vi": "khối lượng (công việc)",
+          "ex": [
+            {
+              "en": "Teachers often have a heavy load.",
+              "vi": "Giáo viên có khối lượng công việc nặng."
+            },
+            {
+              "en": "We need to spread the load more evenly.",
+              "vi": "Chúng ta cần chia đều công việc hơn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a load of rubbish",
+          "def": "(UK, informal) something that is very bad or untrue",
+          "vi": "toàn chuyện vớ vẩn",
+          "ex": "That film was a load of rubbish."
+        },
+        {
+          "p": "take a load off your mind",
+          "def": "to stop worrying",
+          "vi": "trút được gánh nặng",
+          "ex": "Finishing the exam took a load off my mind."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "loaded, loaded, loading",
+      "senses": [
+        {
+          "gw": "PUT ON",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to put a lot of things into a vehicle or machine",
+          "vi": "chất (hàng), xếp lên",
+          "ex": [
+            {
+              "en": "We loaded the car with our bags.",
+              "vi": "Chúng tôi chất hành lý lên xe."
+            },
+            {
+              "en": "They loaded the boxes onto the truck.",
+              "vi": "Họ chất các thùng hàng lên xe tải."
+            }
+          ],
+          "pat": [
+            "load sth into/onto sth",
+            "load sth with sth"
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to put information or a program into a computer, or to appear on a screen",
+          "vi": "tải (trang, chương trình)",
+          "ex": [
+            {
+              "en": "The page is taking ages to load.",
+              "vi": "Trang tải lâu quá."
+            },
+            {
+              "en": "Load the software onto your laptop.",
+              "vi": "Hãy cài phần mềm lên máy tính xách tay."
+            }
+          ]
+        },
+        {
+          "gw": "GUN/CAMERA",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put bullets into a gun or film into a camera",
+          "vi": "nạp (đạn, phim)",
+          "ex": [
+            {
+              "en": "He loaded the gun.",
+              "vi": "Anh ta nạp đạn vào súng."
+            },
+            {
+              "en": "Do you know how to load this camera?",
+              "vi": "Bạn có biết lắp phim vào máy ảnh này không?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "loaded (adj)",
+    "unload (v)",
+    "workload (n)",
+    "download (v)"
+  ],
+  "syn": [
+    "cargo",
+    "burden",
+    "fill"
+  ],
+  "opp": [
+    "unload"
+  ],
+  "note": "'loads of' (thân mật) = a lot of. Đừng nhầm load /ləʊd/ với lord /lɔːd/ hay road."
+}

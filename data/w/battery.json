@@ -1,0 +1,89 @@
+{
+  "w": "battery",
+  "uk": "/ˈbæt.ər.i/",
+  "us": "/ˈbæt̬.ɚ.i/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: batteries",
+      "senses": [
+        {
+          "gw": "POWER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an object that provides electricity for things like phones, toys and cars",
+          "vi": "pin, ắc quy",
+          "ex": [
+            {
+              "en": "My phone battery is almost dead.",
+              "vi": "Pin điện thoại tôi sắp hết."
+            },
+            {
+              "en": "This toy needs two batteries.",
+              "vi": "Đồ chơi này cần hai viên pin."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + battery",
+              "w": [
+                "charge",
+                "change",
+                "replace",
+                "run out"
+              ]
+            },
+            {
+              "t": "Tính từ + battery",
+              "w": [
+                "flat (Anh-Anh)",
+                "dead",
+                "rechargeable",
+                "low"
+              ]
+            },
+            {
+              "t": "battery + danh từ",
+              "w": [
+                "life",
+                "charger",
+                "power"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MANY THINGS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a large number of similar things",
+          "vi": "loạt, hàng loạt",
+          "ex": [
+            {
+              "en": "Patients have to do a battery of tests.",
+              "vi": "Bệnh nhân phải làm cả loạt xét nghiệm."
+            }
+          ],
+          "pat": [
+            "a battery of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "recharge your batteries",
+          "def": "to rest and get your energy back",
+          "vi": "nạp lại năng lượng, nghỉ ngơi",
+          "ex": "A holiday will help you recharge your batteries."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "cell"
+  ],
+  "opp": [],
+  "note": "'Điện thoại hết pin' = My phone is dead / My battery is flat (Anh-Anh). 'Sạc pin' = charge."
+}

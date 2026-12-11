@@ -1,0 +1,175 @@
+{
+  "w": "cry",
+  "uk": "/kraɪ/",
+  "us": "/kraɪ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "cried, cried, crying",
+      "senses": [
+        {
+          "gw": "TEARS",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to produce tears from your eyes because you are sad, hurt or very happy",
+          "vi": "khóc",
+          "ex": [
+            {
+              "en": "The baby is crying again.",
+              "vi": "Em bé lại khóc rồi."
+            },
+            {
+              "en": "She cried when she heard the news.",
+              "vi": "Cô ấy đã khóc khi nghe tin."
+            },
+            {
+              "en": "I laughed so much I cried.",
+              "vi": "Tôi cười đến chảy nước mắt."
+            }
+          ],
+          "pat": [
+            "cry about/over sth",
+            "cry for sb/sth",
+            "cry with sth (pain, joy)"
+          ],
+          "col": [
+            {
+              "t": "cry + trạng từ",
+              "w": [
+                "loudly",
+                "quietly",
+                "bitterly",
+                "all night"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SHOUT",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to shout or call out loudly",
+          "vi": "kêu lên, hét lên",
+          "ex": [
+            {
+              "en": "\"Help!\" she cried.",
+              "vi": "\"Cứu với!\" cô ấy kêu lên."
+            },
+            {
+              "en": "He cried out in pain.",
+              "vi": "Anh ấy kêu lên vì đau."
+            }
+          ],
+          "pat": [
+            "cry out (for sth)"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "cry out for sth",
+          "def": "to need something very much",
+          "vi": "rất cần",
+          "ex": "The old house is crying out for repairs."
+        },
+        {
+          "p": "cry your eyes out",
+          "def": "to cry a lot for a long time",
+          "vi": "khóc hết nước mắt",
+          "ex": "She cried her eyes out after the film."
+        },
+        {
+          "p": "it's no use crying over spilt milk",
+          "def": "there is no point being upset about something that cannot be changed",
+          "vi": "chuyện đã rồi thì đừng tiếc",
+          "ex": "I know you failed, but it's no use crying over spilt milk."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cries",
+      "senses": [
+        {
+          "gw": "SHOUT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a loud sound made to express a feeling, or a shout",
+          "vi": "tiếng kêu, tiếng la",
+          "ex": [
+            {
+              "en": "We heard a cry for help.",
+              "vi": "Chúng tôi nghe thấy tiếng kêu cứu."
+            },
+            {
+              "en": "She gave a cry of surprise.",
+              "vi": "Cô ấy thốt lên một tiếng ngạc nhiên."
+            }
+          ],
+          "pat": [
+            "a cry of sth (pain, joy)",
+            "a cry for help"
+          ]
+        },
+        {
+          "gw": "TEARS",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "a time when you cry",
+          "vi": "trận khóc",
+          "ex": [
+            {
+              "en": "Sometimes a good cry makes you feel better.",
+              "vi": "Đôi khi khóc một trận cho đã sẽ thấy nhẹ lòng hơn."
+            },
+            {
+              "en": "She had a little cry in her room.",
+              "vi": "Cô ấy khóc một chút trong phòng."
+            }
+          ],
+          "pat": [
+            "have a cry"
+          ]
+        },
+        {
+          "gw": "ANIMAL",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the sound that a bird or animal makes",
+          "vi": "tiếng kêu (của chim, thú)",
+          "ex": [
+            {
+              "en": "We heard the cry of an owl.",
+              "vi": "Chúng tôi nghe tiếng cú kêu."
+            },
+            {
+              "en": "The birds' cries filled the air.",
+              "vi": "Tiếng chim kêu vang khắp không trung."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a far cry from sth",
+          "def": "very different from something",
+          "vi": "khác xa",
+          "ex": "This hotel is a far cry from the one we stayed in last year."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "crying (n)"
+  ],
+  "syn": [
+    "weep",
+    "sob",
+    "shout"
+  ],
+  "opp": [
+    "laugh"
+  ],
+  "note": "cry thường = khóc; 'shout' mới là la hét thông thường. 'cry for sth' = khóc đòi; 'cry about sth' = khóc vì chuyện gì."
+}

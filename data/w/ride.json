@@ -1,0 +1,192 @@
+{
+  "w": "ride",
+  "uk": "/raɪd/",
+  "us": "/raɪd/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "rode, ridden, riding",
+      "senses": [
+        {
+          "gw": "BIKE/HORSE",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to sit on a bicycle, motorbike or horse and control it as it moves",
+          "vi": "đi (xe đạp, xe máy), cưỡi (ngựa)",
+          "ex": [
+            {
+              "en": "Can you ride a bike?",
+              "vi": "Bạn biết đi xe đạp không?"
+            },
+            {
+              "en": "I ride my motorbike to work every day.",
+              "vi": "Tôi đi xe máy đi làm mỗi ngày."
+            },
+            {
+              "en": "She learned to ride a horse in Mongolia.",
+              "vi": "Cô ấy học cưỡi ngựa ở Mông Cổ."
+            }
+          ],
+          "pat": [
+            "ride a bike/horse",
+            "ride to sw"
+          ],
+          "col": [
+            {
+              "t": "ride + danh từ",
+              "w": [
+                "a bike",
+                "a motorbike",
+                "a horse",
+                "a scooter"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN VEHICLE",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to travel in a vehicle, especially as a passenger",
+          "vi": "đi (xe, tàu) – với tư cách hành khách",
+          "ex": [
+            {
+              "en": "We rode the bus into town.",
+              "vi": "Chúng tôi đi xe buýt vào thị trấn."
+            },
+            {
+              "en": "She rode in the back of the car.",
+              "vi": "Cô ấy ngồi ghế sau xe hơi."
+            }
+          ],
+          "pat": [
+            "ride in/on sth"
+          ]
+        },
+        {
+          "gw": "WAVES",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to move on water or air in a smooth way",
+          "vi": "lướt (sóng), trôi theo",
+          "ex": [
+            {
+              "en": "Surfers were riding the waves.",
+              "vi": "Những người lướt ván đang cưỡi sóng."
+            },
+            {
+              "en": "The boat rode the storm.",
+              "vi": "Con thuyền vượt qua cơn bão."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "ride on sth",
+          "def": "to depend on something",
+          "vi": "phụ thuộc vào",
+          "ex": "A lot is riding on this exam."
+        },
+        {
+          "p": "let sth ride",
+          "def": "to allow a situation to continue without doing anything",
+          "vi": "để mặc, kệ nó",
+          "ex": "I decided to let it ride and say nothing."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rides",
+      "senses": [
+        {
+          "gw": "JOURNEY",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a journey on a horse or bicycle, or in a vehicle",
+          "vi": "chuyến đi (bằng xe, ngựa), cuốc xe",
+          "ex": [
+            {
+              "en": "We went for a bike ride by the lake.",
+              "vi": "Chúng tôi đạp xe dạo quanh hồ."
+            },
+            {
+              "en": "Can you give me a ride to the station?",
+              "vi": "Bạn cho tôi đi nhờ ra ga được không?"
+            },
+            {
+              "en": "It's a short taxi ride to the hotel.",
+              "vi": "Đi taxi một đoạn ngắn là tới khách sạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + ride",
+              "w": [
+                "go for",
+                "give sb",
+                "get",
+                "take",
+                "book"
+              ]
+            },
+            {
+              "t": "danh từ + ride",
+              "w": [
+                "bike",
+                "bus",
+                "taxi",
+                "car"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AT FAIR",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a machine at a fair or theme park that people ride for fun",
+          "vi": "trò chơi cảm giác (ở công viên giải trí)",
+          "ex": [
+            {
+              "en": "The kids went on all the rides.",
+              "vi": "Bọn trẻ chơi hết các trò chơi."
+            },
+            {
+              "en": "a roller-coaster ride",
+              "vi": "một lượt tàu lượn siêu tốc"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "take sb for a ride",
+          "def": "to trick or cheat someone",
+          "vi": "lừa ai, cho ai vào tròng",
+          "ex": "The salesman really took us for a ride."
+        },
+        {
+          "p": "a bumpy/rough ride",
+          "def": "a difficult experience",
+          "vi": "quãng thời gian khó khăn",
+          "ex": "The new boss has had a bumpy ride."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rider (n)",
+    "riding (n)"
+  ],
+  "syn": [
+    "travel",
+    "journey",
+    "trip",
+    "lift (UK)"
+  ],
+  "opp": [],
+  "note": "ride dùng cho phương tiện mình ngồi lên trên như xe đạp, xe máy, ngựa; ô tô mình tự lái thì dùng drive. 'Cho đi nhờ' = give sb a ride (Mỹ) / a lift (Anh)."
+}

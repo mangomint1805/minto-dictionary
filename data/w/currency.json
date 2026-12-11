@@ -1,0 +1,106 @@
+{
+  "w": "currency",
+  "uk": "/ˈkʌr.ən.si/",
+  "us": "/ˈkɝː.ən.si/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: currencies",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the system of money that a particular country uses",
+          "vi": "tiền tệ, đơn vị tiền",
+          "ex": [
+            {
+              "en": "The euro is the currency of many European countries.",
+              "vi": "Đồng euro là tiền tệ của nhiều nước châu Âu."
+            },
+            {
+              "en": "You can change your money into local currency at the airport.",
+              "vi": "Bạn có thể đổi tiền sang tiền địa phương ở sân bay."
+            },
+            {
+              "en": "The value of the currency fell sharply last year.",
+              "vi": "Giá trị đồng tiền giảm mạnh vào năm ngoái."
+            }
+          ],
+          "pat": [
+            "currency of a country"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + currency",
+              "w": [
+                "foreign",
+                "local",
+                "national",
+                "strong",
+                "weak",
+                "digital"
+              ]
+            },
+            {
+              "t": "Động từ + currency",
+              "w": [
+                "change",
+                "exchange",
+                "convert",
+                "use"
+              ]
+            },
+            {
+              "t": "currency + danh từ",
+              "w": [
+                "exchange",
+                "market",
+                "rate"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BEING ACCEPTED",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the state of being accepted or used by many people",
+          "vi": "sự phổ biến, sự được chấp nhận rộng rãi",
+          "ex": [
+            {
+              "en": "The idea has gained currency among young people.",
+              "vi": "Ý tưởng này ngày càng phổ biến trong giới trẻ."
+            },
+            {
+              "en": "These words have little currency today.",
+              "vi": "Những từ này ngày nay ít được dùng."
+            }
+          ],
+          "pat": [
+            "gain currency"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "foreign currency",
+          "def": "money of a country that is not your own",
+          "vi": "ngoại tệ",
+          "ex": "Don't forget to buy some foreign currency before your trip."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "currently (adv)",
+    "current (adj)"
+  ],
+  "syn": [
+    "money",
+    "cash"
+  ],
+  "opp": [],
+  "note": "Currency là \"loại tiền/hệ thống tiền\" của một nước, KHÔNG dùng thay cho money khi nói \"tôi không có tiền\" (I have no money, KHÔNG phải I have no currency)."
+}

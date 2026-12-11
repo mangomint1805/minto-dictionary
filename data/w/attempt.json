@@ -1,0 +1,116 @@
+{
+  "w": "attempt",
+  "uk": "/əˈtempt/",
+  "us": "/əˈtempt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: attempts",
+      "senses": [
+        {
+          "gw": "TRY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an act of trying to do something, especially something difficult",
+          "vi": "sự cố gắng, nỗ lực, lần thử",
+          "ex": [
+            {
+              "en": "She passed the driving test at her first attempt.",
+              "vi": "Cô ấy đậu kỳ thi lái xe ngay lần đầu."
+            },
+            {
+              "en": "They made no attempt to help us.",
+              "vi": "Họ chẳng hề cố giúp chúng tôi."
+            },
+            {
+              "en": "All my attempts to contact him failed.",
+              "vi": "Mọi nỗ lực liên lạc với anh ấy của tôi đều thất bại."
+            }
+          ],
+          "pat": [
+            "attempt to do sth",
+            "attempt at sth/doing sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + attempt",
+              "w": [
+                "make",
+                "fail in",
+                "give up"
+              ]
+            },
+            {
+              "t": "Tính từ + attempt",
+              "w": [
+                "first",
+                "second",
+                "final",
+                "failed",
+                "successful",
+                "desperate"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ATTACK",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an act of trying to kill someone",
+          "vi": "vụ mưu sát",
+          "ex": [
+            {
+              "en": "There was an attempt on the president's life.",
+              "vi": "Đã có một vụ mưu sát tổng thống."
+            },
+            {
+              "en": "He survived an assassination attempt.",
+              "vi": "Ông ấy sống sót sau một vụ ám sát hụt."
+            }
+          ],
+          "pat": [
+            "an attempt on sb's life"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "attempted, attempted, attempting",
+      "senses": [
+        {
+          "gw": "TRY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to try to do something, especially something difficult",
+          "vi": "cố gắng, thử làm",
+          "ex": [
+            {
+              "en": "He attempted to climb the mountain alone.",
+              "vi": "Anh ấy cố leo núi một mình."
+            },
+            {
+              "en": "Don't attempt this without help.",
+              "vi": "Đừng thử làm việc này mà không có người giúp."
+            }
+          ],
+          "pat": [
+            "attempt to do sth",
+            "attempt sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "attempted (adj)"
+  ],
+  "syn": [
+    "try",
+    "effort"
+  ],
+  "opp": [],
+  "note": "attempt trang trọng hơn try. 'Ngay lần đầu' = at the first attempt (Anh-Anh) / on the first attempt (Anh-Mỹ). 'Attempted murder' = tội giết người bất thành."
+}

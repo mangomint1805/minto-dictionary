@@ -1,0 +1,131 @@
+{
+  "w": "clock",
+  "uk": "/klɒk/",
+  "us": "/klɑːk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: clocks",
+      "senses": [
+        {
+          "gw": "TIME",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a device that shows what time it is, usually on a wall or a table",
+          "vi": "đồng hồ (treo tường, để bàn)",
+          "ex": [
+            {
+              "en": "The clock on the wall says ten past three.",
+              "vi": "Đồng hồ trên tường chỉ ba giờ mười."
+            },
+            {
+              "en": "I set my alarm clock for six.",
+              "vi": "Tôi đặt đồng hồ báo thức lúc sáu giờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + clock",
+              "w": [
+                "alarm",
+                "wall",
+                "digital",
+                "kitchen"
+              ]
+            },
+            {
+              "t": "Động từ + clock",
+              "w": [
+                "set",
+                "look at",
+                "wind"
+              ]
+            },
+            {
+              "t": "clock + động từ",
+              "w": [
+                "strike",
+                "tick",
+                "say"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN A VEHICLE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a device in a vehicle that shows how far it has travelled",
+          "vi": "đồng hồ đo quãng đường",
+          "ex": [
+            {
+              "en": "The car has 50,000 miles on the clock.",
+              "vi": "Chiếc xe đã chạy 50.000 dặm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "around/round the clock",
+          "def": "all day and all night",
+          "vi": "suốt ngày đêm",
+          "ex": "Doctors worked round the clock to save him."
+        },
+        {
+          "p": "against the clock",
+          "def": "trying to do something before a certain time",
+          "vi": "chạy đua với thời gian",
+          "ex": "We're racing against the clock to finish the project."
+        },
+        {
+          "p": "turn/put the clock back",
+          "def": "to return to an earlier time or situation",
+          "vi": "quay ngược thời gian",
+          "ex": "I wish I could turn the clock back."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "clocked, clocked, clocking",
+      "senses": [
+        {
+          "gw": "MEASURE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to record a speed or time, or to reach a particular speed or time",
+          "vi": "đạt (tốc độ, thành tích)",
+          "ex": [
+            {
+              "en": "She clocked 10.9 seconds in the 100 metres.",
+              "vi": "Cô ấy đạt 10,9 giây ở cự ly 100 mét."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "clock in/on",
+          "def": "to record the time you arrive at work",
+          "vi": "bấm giờ vào làm",
+          "ex": "We have to clock in before 8 a.m."
+        },
+        {
+          "p": "clock out/off",
+          "def": "to record the time you leave work",
+          "vi": "bấm giờ tan làm",
+          "ex": "I clock off at five."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "clockwise (adv, adj)",
+    "o'clock (adv)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "clock = đồng hồ treo tường/để bàn; watch = đồng hồ đeo tay."
+}

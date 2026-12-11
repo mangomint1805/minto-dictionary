@@ -1,0 +1,137 @@
+{
+  "w": "cook",
+  "uk": "/kʊk/",
+  "us": "/kʊk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "cooks, cooked, cooking",
+      "senses": [
+        {
+          "gw": "MAKE FOOD",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to prepare food by heating it",
+          "vi": "nấu ăn, nấu",
+          "ex": [
+            {
+              "en": "My dad cooks dinner every Sunday.",
+              "vi": "Bố tôi nấu bữa tối mỗi Chủ nhật."
+            },
+            {
+              "en": "Can you cook?",
+              "vi": "Bạn có biết nấu ăn không?"
+            },
+            {
+              "en": "She cooked us a delicious meal.",
+              "vi": "Cô ấy nấu cho chúng tôi một bữa ăn ngon."
+            }
+          ],
+          "pat": [
+            "cook sth",
+            "cook sb sth",
+            "cook sth for sb"
+          ],
+          "col": [
+            {
+              "t": "cook + danh từ",
+              "w": [
+                "dinner",
+                "a meal",
+                "rice",
+                "food"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BE HEATED",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "(of food) to be heated until it is ready to eat",
+          "vi": "(thức ăn) chín, được nấu",
+          "ex": [
+            {
+              "en": "The rice takes 20 minutes to cook.",
+              "vi": "Cơm mất 20 phút mới chín."
+            },
+            {
+              "en": "Let the soup cook slowly.",
+              "vi": "Để súp ninh từ từ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "cook sth up",
+          "def": "to invent a story or plan, often to trick someone",
+          "vi": "bịa ra, dựng chuyện",
+          "ex": "He cooked up an excuse for being late."
+        },
+        {
+          "p": "cook the books",
+          "def": "to change financial records dishonestly",
+          "vi": "làm giả sổ sách",
+          "ex": "The manager was caught cooking the books."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cooks",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "someone who prepares and cooks food",
+          "vi": "người nấu ăn, đầu bếp",
+          "ex": [
+            {
+              "en": "My mum is a great cook.",
+              "vi": "Mẹ tôi nấu ăn rất ngon."
+            },
+            {
+              "en": "He works as a cook in a restaurant.",
+              "vi": "Anh ấy làm đầu bếp trong một nhà hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cook",
+              "w": [
+                "good",
+                "great",
+                "bad",
+                "terrible"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "too many cooks spoil the broth",
+          "def": "if too many people try to do one job, the result will be bad",
+          "vi": "lắm thầy thối ma",
+          "ex": "Let's keep the team small – too many cooks spoil the broth."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cooker (n)",
+    "cooking (n)",
+    "cooked (adj)",
+    "cookery (n)"
+  ],
+  "syn": [
+    "make",
+    "prepare",
+    "chef"
+  ],
+  "opp": [],
+  "note": "Lỗi hay gặp: \"cooker\" là cái bếp/nồi nấu, KHÔNG phải người nấu. Người nấu ăn = cook; đầu bếp chuyên nghiệp = chef. \"He is a good cook\" = anh ấy nấu ăn ngon."
+}

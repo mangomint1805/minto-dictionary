@@ -1,0 +1,129 @@
+{
+  "w": "threat",
+  "uk": "/θret/",
+  "us": "/θret/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: threats",
+      "senses": [
+        {
+          "gw": "WARNING",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a statement that someone will hurt you or cause problems if you do not do what they want",
+          "vi": "lời đe dọa",
+          "ex": [
+            {
+              "en": "He made threats against his neighbour.",
+              "vi": "Hắn đã đe dọa người hàng xóm."
+            },
+            {
+              "en": "She received a death threat.",
+              "vi": "Cô ấy nhận được lời đe dọa giết."
+            }
+          ],
+          "pat": [
+            "a threat to do sth",
+            "a threat against sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + threat",
+              "w": [
+                "make",
+                "receive",
+                "carry out",
+                "ignore"
+              ]
+            },
+            {
+              "t": "Tính từ + threat",
+              "w": [
+                "empty",
+                "serious",
+                "death"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DANGER",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "someone or something that may cause harm or damage",
+          "vi": "mối đe dọa, hiểm họa",
+          "ex": [
+            {
+              "en": "Pollution is a serious threat to wildlife.",
+              "vi": "Ô nhiễm là mối đe dọa nghiêm trọng với động vật hoang dã."
+            },
+            {
+              "en": "He is not a threat to anyone.",
+              "vi": "Anh ta không đe dọa ai cả."
+            }
+          ],
+          "pat": [
+            "a threat to sb/sth",
+            "pose a threat"
+          ],
+          "col": [
+            {
+              "t": "Động từ + threat",
+              "w": [
+                "pose",
+                "face",
+                "reduce",
+                "remove"
+              ]
+            },
+            {
+              "t": "Tính từ + threat",
+              "w": [
+                "serious",
+                "real",
+                "major",
+                "growing"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "POSSIBILITY",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "the possibility that something bad will happen",
+          "vi": "nguy cơ",
+          "ex": [
+            {
+              "en": "There is a threat of rain this afternoon.",
+              "vi": "Chiều nay có nguy cơ mưa."
+            },
+            {
+              "en": "Thousands of jobs are under threat.",
+              "vi": "Hàng nghìn việc làm đang bị đe dọa."
+            }
+          ],
+          "pat": [
+            "the threat of sth",
+            "under threat"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "threaten (v)",
+    "threatening (adj)"
+  ],
+  "syn": [
+    "danger",
+    "risk",
+    "menace"
+  ],
+  "opp": [
+    "safety"
+  ],
+  "note": "threat (danh từ) vs threaten (động từ): 'He threatened me' (KHÔNG 'He threat me'). 'pose a threat to sb' = gây ra mối đe dọa."
+}

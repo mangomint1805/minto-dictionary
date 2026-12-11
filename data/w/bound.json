@@ -1,0 +1,133 @@
+{
+  "w": "bound",
+  "uk": "/baʊnd/",
+  "us": "/baʊnd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CERTAIN",
+          "lv": "B2",
+          "gram": "not before noun",
+          "def": "certain or very likely to happen",
+          "vi": "chắc chắn (sẽ)",
+          "ex": [
+            {
+              "en": "It's bound to rain this afternoon.",
+              "vi": "Chiều nay chắc chắn sẽ mưa."
+            },
+            {
+              "en": "You're bound to feel nervous before an exam.",
+              "vi": "Trước kỳ thi, bạn hẳn sẽ thấy hồi hộp."
+            }
+          ],
+          "pat": [
+            "be bound to do sth"
+          ]
+        },
+        {
+          "gw": "TRAVELLING",
+          "lv": "B2",
+          "gram": "not before noun",
+          "def": "going to a particular place",
+          "vi": "đi tới, hướng về",
+          "ex": [
+            {
+              "en": "The plane was bound for Tokyo.",
+              "vi": "Máy bay đang bay đến Tokyo."
+            },
+            {
+              "en": "a Hanoi-bound train",
+              "vi": "chuyến tàu đi Hà Nội"
+            }
+          ],
+          "pat": [
+            "be bound for somewhere",
+            "-bound"
+          ]
+        },
+        {
+          "gw": "MUST",
+          "lv": "C1",
+          "gram": "not before noun",
+          "def": "having a moral or legal duty to do something",
+          "vi": "có nghĩa vụ, buộc phải",
+          "ex": [
+            {
+              "en": "You are bound by law to wear a seatbelt.",
+              "vi": "Theo luật bạn buộc phải thắt dây an toàn."
+            }
+          ],
+          "pat": [
+            "be bound to do sth",
+            "be bound by sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "bound up with sth",
+          "def": "closely connected with something",
+          "vi": "gắn chặt với",
+          "ex": "Her happiness is bound up with her family."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bounded, bounded, bounding",
+      "senses": [
+        {
+          "gw": "JUMP",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to move quickly with large jumping steps",
+          "vi": "nhảy vọt, chạy nhảy",
+          "ex": [
+            {
+              "en": "The dog came bounding towards us.",
+              "vi": "Con chó chạy nhảy về phía chúng tôi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bounds",
+      "senses": [
+        {
+          "gw": "LIMIT",
+          "lv": "C1",
+          "gram": "[plural]",
+          "def": "(bounds) the limits of what is possible or allowed",
+          "vi": "giới hạn",
+          "ex": [
+            {
+              "en": "Her joy knew no bounds.",
+              "vi": "Niềm vui của cô ấy không bờ bến."
+            },
+            {
+              "en": "The beach is out of bounds after dark.",
+              "vi": "Sau khi trời tối, bãi biển cấm vào."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bind (v)",
+    "boundary (n)",
+    "boundless (adj)"
+  ],
+  "syn": [
+    "certain",
+    "sure",
+    "heading for"
+  ],
+  "opp": [],
+  "note": "Bound cũng là quá khứ/phân từ của bind (buộc, ràng buộc). \"Be bound to do sth\" (chắc chắn sẽ) khác \"be bound for\" (đang đi tới)."
+}

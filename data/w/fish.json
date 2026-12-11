@@ -1,0 +1,168 @@
+{
+  "w": "fish",
+  "uk": "/fɪʃ/",
+  "us": "/fɪʃ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fish (đôi khi fishes khi nói nhiều loài)",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "an animal that lives in water, breathes through gills and swims using fins",
+          "vi": "con cá",
+          "ex": [
+            {
+              "en": "There are lots of fish in the lake.",
+              "vi": "Trong hồ có rất nhiều cá."
+            },
+            {
+              "en": "He caught a big fish.",
+              "vi": "Anh ấy bắt được một con cá to."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + fish",
+              "w": [
+                "catch",
+                "keep",
+                "feed"
+              ]
+            },
+            {
+              "t": "Tính từ/Danh từ + fish",
+              "w": [
+                "tropical",
+                "freshwater",
+                "sea",
+                "gold"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FOOD",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "the flesh of a fish eaten as food",
+          "vi": "cá (món ăn), thịt cá",
+          "ex": [
+            {
+              "en": "We had fish for dinner.",
+              "vi": "Bữa tối chúng tôi ăn cá."
+            },
+            {
+              "en": "Grilled fish is very popular in Vietnam.",
+              "vi": "Cá nướng rất phổ biến ở Việt Nam."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fish",
+              "w": [
+                "fresh",
+                "fried",
+                "grilled",
+                "raw",
+                "dried"
+              ]
+            },
+            {
+              "t": "Fish + danh từ",
+              "w": [
+                "sauce",
+                "market",
+                "soup"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "like a fish out of water",
+          "def": "uncomfortable in a new situation",
+          "vi": "lạc lõng như cá lên bờ",
+          "ex": "I felt like a fish out of water at the party."
+        },
+        {
+          "p": "there are plenty more fish in the sea",
+          "def": "there are many other people you could have a relationship with",
+          "vi": "đầy người khác (an ủi khi chia tay)",
+          "ex": "Don't cry – there are plenty more fish in the sea."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "fished, fished, fishing",
+      "senses": [
+        {
+          "gw": "CATCH FISH",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to try to catch fish",
+          "vi": "câu cá, đánh cá",
+          "ex": [
+            {
+              "en": "My grandfather likes to fish in the river.",
+              "vi": "Ông tôi thích câu cá ở sông."
+            },
+            {
+              "en": "They go fishing every weekend.",
+              "vi": "Cuối tuần nào họ cũng đi câu cá."
+            }
+          ],
+          "pat": [
+            "go fishing",
+            "fish for sth"
+          ]
+        },
+        {
+          "gw": "SEARCH",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to search for something with your hands, often in a bag or pocket",
+          "vi": "lục, mò (tìm)",
+          "ex": [
+            {
+              "en": "She fished in her bag for her keys.",
+              "vi": "Cô ấy lục túi tìm chìa khoá."
+            }
+          ],
+          "pat": [
+            "fish (around) in sth for sth"
+          ]
+        },
+        {
+          "gw": "TRY TO GET",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to try to get information or praise without asking directly",
+          "vi": "dò hỏi, câu (lời khen)",
+          "ex": [
+            {
+              "en": "I think she's fishing for compliments.",
+              "vi": "Tôi nghĩ cô ấy đang muốn được khen."
+            }
+          ],
+          "pat": [
+            "fish for sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fishing (n)",
+    "fisherman (n)",
+    "fishy (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Số nhiều thường vẫn là fish: \"three fish\" (KHÔNG nói \"three fishes\" trong văn thông thường). Khi là món ăn thì không đếm được: \"I'd like some fish\". \"nước mắm\" = fish sauce."
+}

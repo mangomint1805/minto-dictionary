@@ -1,0 +1,126 @@
+{
+  "w": "tag",
+  "uk": "/tæɡ/",
+  "us": "/tæɡ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tags",
+      "senses": [
+        {
+          "gw": "LABEL",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a small piece of paper, plastic or cloth attached to something, giving information about it",
+          "vi": "nhãn, thẻ (ghi giá, tên…)",
+          "ex": [
+            {
+              "en": "I cut the price tag off the shirt.",
+              "vi": "Tôi cắt mác giá trên áo sơ mi."
+            },
+            {
+              "en": "Every bag must have a name tag.",
+              "vi": "Mỗi túi phải có thẻ ghi tên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + tag",
+              "w": [
+                "price",
+                "name",
+                "luggage",
+                "security"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ONLINE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a word or name added to a post, photo, etc. online to show what it is about or who is in it",
+          "vi": "thẻ (gắn trên mạng), tag",
+          "ex": [
+            {
+              "en": "Add a few tags so people can find your video.",
+              "vi": "Thêm vài thẻ để mọi người tìm được video của bạn."
+            },
+            {
+              "en": "She removed the tag from the photo.",
+              "vi": "Cô ấy gỡ tag khỏi bức ảnh."
+            }
+          ]
+        },
+        {
+          "gw": "GAME",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a children's game in which one child chases the others and tries to touch one of them",
+          "vi": "trò đuổi bắt",
+          "ex": [
+            {
+              "en": "The kids were playing tag in the park.",
+              "vi": "Bọn trẻ đang chơi đuổi bắt trong công viên."
+            }
+          ]
+        },
+        {
+          "gw": "GRAMMAR",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a short phrase such as \"isn't it?\" added to the end of a sentence (question tag)",
+          "vi": "câu hỏi đuôi",
+          "ex": [
+            {
+              "en": "\"You're coming, aren't you?\" – \"aren't you\" is a question tag.",
+              "vi": "\"You're coming, aren't you?\" – \"aren't you\" là câu hỏi đuôi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "tagged, tagged, tagging",
+      "senses": [
+        {
+          "gw": "ADD A LABEL",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to put a tag on something, or to name someone in a photo or post online",
+          "vi": "gắn nhãn; gắn thẻ, tag (ai đó)",
+          "ex": [
+            {
+              "en": "She tagged me in a photo from the party.",
+              "vi": "Cô ấy tag tôi vào một bức ảnh ở bữa tiệc."
+            },
+            {
+              "en": "All the items were tagged with prices.",
+              "vi": "Tất cả các món hàng đều được gắn giá."
+            }
+          ],
+          "pat": [
+            "tag sb in sth",
+            "tag sth with sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "tag along",
+          "def": "to go somewhere with someone, often when you were not invited",
+          "vi": "đi theo, bám theo",
+          "ex": "Do you mind if I tag along?"
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "label",
+    "ticket"
+  ],
+  "opp": []
+}

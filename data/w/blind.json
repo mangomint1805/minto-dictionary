@@ -1,0 +1,159 @@
+{
+  "w": "blind",
+  "uk": "/blaɪnd/",
+  "us": "/blaɪnd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "blinder, blindest",
+      "senses": [
+        {
+          "gw": "CANNOT SEE",
+          "lv": "B1",
+          "def": "not able to see",
+          "vi": "mù",
+          "ex": [
+            {
+              "en": "He was born blind.",
+              "vi": "Anh ấy bị mù bẩm sinh."
+            },
+            {
+              "en": "She went blind in her sixties.",
+              "vi": "Bà ấy bị mù năm ngoài sáu mươi."
+            }
+          ],
+          "pat": [
+            "go blind",
+            "be blind in one eye"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + blind",
+              "w": [
+                "completely",
+                "partially",
+                "totally"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT NOTICING",
+          "lv": "B2",
+          "gram": "not before noun",
+          "def": "not noticing or not wanting to notice something",
+          "vi": "không thấy, làm ngơ",
+          "ex": [
+            {
+              "en": "He is blind to her faults.",
+              "vi": "Anh ấy không nhìn thấy khuyết điểm của cô ấy."
+            }
+          ],
+          "pat": [
+            "be blind to sth"
+          ]
+        },
+        {
+          "gw": "WITHOUT THOUGHT",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "not based on reason or thought",
+          "vi": "mù quáng",
+          "ex": [
+            {
+              "en": "They followed him with blind obedience.",
+              "vi": "Họ đi theo ông ta một cách mù quáng."
+            },
+            {
+              "en": "She was in a blind panic.",
+              "vi": "Cô ấy hoảng loạn không còn biết gì."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "turn a blind eye",
+          "def": "to pretend not to see something wrong",
+          "vi": "nhắm mắt làm ngơ",
+          "ex": "The teacher turned a blind eye to the noise."
+        },
+        {
+          "p": "blind date",
+          "def": "a meeting with someone you have never met, arranged by friends for romance",
+          "vi": "buổi hẹn hò giấu mặt",
+          "ex": "My friend set me up on a blind date."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: blinds",
+      "senses": [
+        {
+          "gw": "WINDOW",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a cover for a window that you pull down or open",
+          "vi": "rèm cuốn, mành",
+          "ex": [
+            {
+              "en": "Could you pull down the blinds?",
+              "vi": "Bạn kéo mành xuống được không?"
+            }
+          ]
+        },
+        {
+          "gw": "PEOPLE",
+          "lv": "B1",
+          "gram": "[plural]",
+          "def": "the blind: people who cannot see",
+          "vi": "người mù",
+          "ex": [
+            {
+              "en": "This is a school for the blind.",
+              "vi": "Đây là trường dành cho người khiếm thị."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "blinded, blinded, blinding",
+      "senses": [
+        {
+          "gw": "MAKE BLIND",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make someone unable to see, for a short time or permanently",
+          "vi": "làm lóa mắt, làm mù",
+          "ex": [
+            {
+              "en": "I was blinded by the car's headlights.",
+              "vi": "Tôi bị lóa mắt vì đèn pha ô tô."
+            },
+            {
+              "en": "Love blinded her to the truth.",
+              "vi": "Tình yêu làm cô ấy không nhìn ra sự thật."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "blindness (n)",
+    "blindly (adv)",
+    "blinding (adj)"
+  ],
+  "syn": [
+    "sightless",
+    "visually impaired"
+  ],
+  "opp": [
+    "sighted"
+  ],
+  "note": "Lịch sự hơn: visually impaired (khiếm thị). 'the blind' luôn đi với động từ số nhiều."
+}

@@ -1,0 +1,120 @@
+{
+  "w": "criminal",
+  "uk": "/ˈkrɪm.ɪ.nəl/",
+  "us": "/ˈkrɪm.ə.nəl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: criminals",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "someone who has committed a crime",
+          "vi": "tội phạm, kẻ phạm tội",
+          "ex": [
+            {
+              "en": "The police caught the criminals after a long chase.",
+              "vi": "Cảnh sát bắt được bọn tội phạm sau một cuộc rượt đuổi dài."
+            },
+            {
+              "en": "He's a dangerous criminal.",
+              "vi": "Hắn là một tên tội phạm nguy hiểm."
+            },
+            {
+              "en": "Most criminals are caught in the end.",
+              "vi": "Phần lớn tội phạm cuối cùng đều bị bắt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + criminal",
+              "w": [
+                "dangerous",
+                "violent",
+                "convicted",
+                "known",
+                "career"
+              ]
+            },
+            {
+              "t": "Động từ + criminal",
+              "w": [
+                "catch",
+                "arrest",
+                "punish",
+                "track down"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ABOUT CRIME",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "connected with crime or with the laws about crime",
+          "vi": "(thuộc) hình sự, tội phạm",
+          "ex": [
+            {
+              "en": "He has no criminal record.",
+              "vi": "Anh ấy không có tiền án tiền sự."
+            },
+            {
+              "en": "Stealing is a criminal offence.",
+              "vi": "Ăn cắp là hành vi phạm tội hình sự."
+            }
+          ],
+          "col": [
+            {
+              "t": "criminal + danh từ",
+              "w": [
+                "record",
+                "offence",
+                "activity",
+                "case",
+                "law",
+                "investigation"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WRONG",
+          "lv": "B2",
+          "def": "very bad, wrong or unfair",
+          "vi": "quá tệ, đáng lên án (không phải nghĩa pháp lý)",
+          "ex": [
+            {
+              "en": "It's criminal to waste so much food.",
+              "vi": "Lãng phí nhiều thức ăn như vậy thật đáng lên án."
+            },
+            {
+              "en": "The price of tickets is criminal.",
+              "vi": "Giá vé đắt cắt cổ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "crime (n)",
+    "criminally (adv)",
+    "criminology (n)",
+    "criminalize (v)"
+  ],
+  "syn": [
+    "offender",
+    "lawbreaker",
+    "illegal (adj)"
+  ],
+  "opp": [],
+  "note": "'crime' = tội ác/hành vi phạm tội; 'criminal' = người phạm tội. 'criminal record' = tiền án."
+}

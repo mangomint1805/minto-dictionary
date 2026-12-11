@@ -1,0 +1,128 @@
+{
+  "w": "guest",
+  "uk": "/ɡest/",
+  "us": "/ɡest/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: guests",
+      "senses": [
+        {
+          "gw": "VISITOR",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "someone who is invited to visit you or to an event",
+          "vi": "khách (được mời)",
+          "ex": [
+            {
+              "en": "We have guests coming for dinner.",
+              "vi": "Chúng tôi có khách đến ăn tối."
+            },
+            {
+              "en": "There were 200 guests at the wedding.",
+              "vi": "Đám cưới có 200 khách."
+            },
+            {
+              "en": "You're my guest – I'll pay.",
+              "vi": "Bạn là khách của tôi – để tôi trả."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + guest",
+              "w": [
+                "invite",
+                "welcome",
+                "have",
+                "entertain"
+              ]
+            },
+            {
+              "t": "Tính từ + guest",
+              "w": [
+                "special",
+                "honoured",
+                "invited",
+                "dinner",
+                "wedding"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HOTEL",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "someone staying in a hotel",
+          "vi": "khách (trọ)",
+          "ex": [
+            {
+              "en": "The hotel has a pool for guests.",
+              "vi": "Khách sạn có hồ bơi cho khách."
+            },
+            {
+              "en": "Guests must check out by noon.",
+              "vi": "Khách phải trả phòng trước buổi trưa."
+            }
+          ],
+          "col": [
+            {
+              "t": "guest + danh từ",
+              "w": [
+                "room",
+                "house",
+                "list"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON A SHOW",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a famous person who appears on a TV or radio show or performs at an event",
+          "vi": "khách mời",
+          "ex": [
+            {
+              "en": "Our guest tonight is a famous singer.",
+              "vi": "Khách mời tối nay là một ca sĩ nổi tiếng."
+            },
+            {
+              "en": "She was a guest on the talk show.",
+              "vi": "Cô ấy là khách mời của chương trình trò chuyện."
+            }
+          ],
+          "col": [
+            {
+              "t": "guest + danh từ",
+              "w": [
+                "star",
+                "speaker",
+                "appearance"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be my guest",
+          "def": "used to give someone permission to do something",
+          "vi": "cứ tự nhiên",
+          "ex": "\"Can I use your phone?\" \"Be my guest.\""
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "guesthouse (n)"
+  ],
+  "syn": [
+    "visitor"
+  ],
+  "opp": [
+    "host"
+  ],
+  "note": "guest (khách được mời / khách khách sạn) vs customer (khách mua hàng) vs client (khách dịch vụ chuyên môn)."
+}

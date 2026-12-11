@@ -1,0 +1,137 @@
+{
+  "w": "commission",
+  "uk": "/kəˈmɪʃ.ən/",
+  "us": "/kəˈmɪʃ.ən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: commissions",
+      "senses": [
+        {
+          "gw": "GROUP",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an official group of people who are responsible for controlling or finding out about something",
+          "vi": "uỷ ban, hội đồng",
+          "ex": [
+            {
+              "en": "A commission was set up to investigate the accident.",
+              "vi": "Một uỷ ban được thành lập để điều tra vụ tai nạn."
+            },
+            {
+              "en": "the European Commission",
+              "vi": "Uỷ ban châu Âu"
+            }
+          ],
+          "pat": [
+            "a commission on/into sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + commission",
+              "w": [
+                "set up",
+                "establish",
+                "appoint",
+                "head"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PAYMENT",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "money paid to someone for selling something, often a percentage of the price",
+          "vi": "tiền hoa hồng",
+          "ex": [
+            {
+              "en": "She gets 10% commission on every car she sells.",
+              "vi": "Cô ấy được 10% hoa hồng cho mỗi chiếc xe bán được."
+            },
+            {
+              "en": "He works on commission.",
+              "vi": "Anh ấy làm việc ăn hoa hồng."
+            }
+          ],
+          "pat": [
+            "commission on sth",
+            "on commission"
+          ],
+          "col": [
+            {
+              "t": "Động từ + commission",
+              "w": [
+                "earn",
+                "get",
+                "pay",
+                "charge",
+                "take"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REQUEST FOR WORK",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a formal request to an artist, writer, etc. to produce a piece of work",
+          "vi": "đơn đặt hàng (tác phẩm)",
+          "ex": [
+            {
+              "en": "The artist received a commission to paint the mayor.",
+              "vi": "Hoạ sĩ nhận được đơn đặt vẽ chân dung ngài thị trưởng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "out of commission",
+          "def": "not working, or not able to be used",
+          "vi": "hỏng, không dùng được",
+          "ex": "The lift is out of commission again."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "commissioned, commissioned, commissioning",
+      "senses": [
+        {
+          "gw": "ASK FOR WORK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to formally ask someone to produce something for you",
+          "vi": "đặt làm, uỷ thác",
+          "ex": [
+            {
+              "en": "The city commissioned a statue of the poet.",
+              "vi": "Thành phố đặt làm một bức tượng nhà thơ."
+            },
+            {
+              "en": "The report was commissioned by the government.",
+              "vi": "Bản báo cáo được chính phủ đặt làm."
+            }
+          ],
+          "pat": [
+            "commission sb to do sth",
+            "commission sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "commissioner (n)"
+  ],
+  "syn": [
+    "committee",
+    "fee",
+    "percentage",
+    "order"
+  ],
+  "opp": [],
+  "note": "\"tiền hoa hồng\" = commission (KHÔNG phải \"rose money\"). \"get a commission ON each sale\" dùng giới từ on."
+}

@@ -1,0 +1,137 @@
+{
+  "w": "detail",
+  "uk": "/ˈdiː.teɪl/",
+  "us": "/ˈdiː.teɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: details",
+      "senses": [
+        {
+          "gw": "FACT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a single piece of information or fact about something",
+          "vi": "chi tiết",
+          "ex": [
+            {
+              "en": "Tell me every detail of what happened.",
+              "vi": "Kể cho tôi từng chi tiết chuyện đã xảy ra."
+            },
+            {
+              "en": "I can't remember the exact details.",
+              "vi": "Tôi không nhớ chính xác các chi tiết."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + detail",
+              "w": [
+                "small",
+                "minor",
+                "important",
+                "technical",
+                "exact",
+                "full"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INFORMATION",
+          "lv": "A2",
+          "gram": "[plural]",
+          "def": "information about something or someone, such as a name, address or phone number",
+          "vi": "thông tin (cá nhân, liên hệ)",
+          "ex": [
+            {
+              "en": "Please fill in your personal details.",
+              "vi": "Vui lòng điền thông tin cá nhân."
+            },
+            {
+              "en": "Leave your contact details and we'll call you.",
+              "vi": "Để lại thông tin liên hệ, chúng tôi sẽ gọi lại."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + details",
+              "w": [
+                "personal",
+                "contact",
+                "bank",
+                "further",
+                "full"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ALL THE FACTS",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "all the small facts and information about something",
+          "vi": "sự tỉ mỉ, chi tiết",
+          "ex": [
+            {
+              "en": "We'll discuss the plan in more detail tomorrow.",
+              "vi": "Ngày mai chúng ta sẽ bàn kế hoạch chi tiết hơn."
+            },
+            {
+              "en": "She has a great eye for detail.",
+              "vi": "Cô ấy rất tinh ý với các chi tiết nhỏ."
+            }
+          ],
+          "pat": [
+            "in detail",
+            "in more/great detail",
+            "attention to detail",
+            "an eye for detail"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "go into detail",
+          "def": "to explain something completely",
+          "vi": "đi sâu vào chi tiết",
+          "ex": "I won't go into detail now."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "detailed, detailed, detailing",
+      "senses": [
+        {
+          "gw": "DESCRIBE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to describe something completely, giving all the facts",
+          "vi": "trình bày chi tiết",
+          "ex": [
+            {
+              "en": "The report details the costs of the project.",
+              "vi": "Báo cáo trình bày chi tiết chi phí dự án."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "detailed (adj)"
+  ],
+  "syn": [
+    "fact",
+    "point",
+    "information",
+    "particular"
+  ],
+  "opp": [
+    "outline",
+    "summary"
+  ],
+  "note": "\"in detail\" (KHÔNG có \"a\"/\"the\"): \"Explain it in detail.\" Thông tin cá nhân = personal details (số nhiều)."
+}

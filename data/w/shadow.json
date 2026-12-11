@@ -1,0 +1,127 @@
+{
+  "w": "shadow",
+  "uk": "/ˈʃæd.əʊ/",
+  "us": "/ˈʃæd.oʊ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shadows",
+      "senses": [
+        {
+          "gw": "DARK SHAPE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a dark shape on a surface that is made when something blocks the light",
+          "vi": "cái bóng",
+          "ex": [
+            {
+              "en": "The tree cast a long shadow across the grass.",
+              "vi": "Cái cây đổ bóng dài trên bãi cỏ."
+            },
+            {
+              "en": "In the evening our shadows get longer.",
+              "vi": "Buổi chiều bóng chúng ta dài ra."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + shadow",
+              "w": [
+                "cast",
+                "throw"
+              ]
+            },
+            {
+              "t": "Tính từ + shadow",
+              "w": [
+                "long",
+                "dark",
+                "deep"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DARKNESS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "an area of darkness where light has been blocked",
+          "vi": "bóng tối, chỗ râm",
+          "ex": [
+            {
+              "en": "Her face was in shadow.",
+              "vi": "Khuôn mặt cô ấy khuất trong bóng tối."
+            },
+            {
+              "en": "He waited in the shadows.",
+              "vi": "Anh ta chờ trong bóng tối."
+            }
+          ]
+        },
+        {
+          "gw": "SAD FEELING",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a feeling of sadness or worry that spoils a happy time",
+          "vi": "bóng đen, nỗi u ám",
+          "ex": [
+            {
+              "en": "The accident cast a shadow over the celebrations.",
+              "vi": "Vụ tai nạn phủ bóng đen lên buổi lễ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "beyond/without a shadow of a doubt",
+          "def": "completely certain",
+          "vi": "chắc chắn không chút nghi ngờ",
+          "ex": "She is, without a shadow of a doubt, the best student in the class."
+        },
+        {
+          "p": "in the shadow of sb/sth",
+          "def": "less noticed because someone or something else is more famous or important",
+          "vi": "bị lu mờ bởi, sống dưới cái bóng của",
+          "ex": "He grew up in the shadow of his famous brother."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "shadowed, shadowed, shadowing",
+      "senses": [
+        {
+          "gw": "FOLLOW",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to follow someone closely, often secretly, or to work with someone to learn their job",
+          "vi": "bám theo; theo sát để học việc",
+          "ex": [
+            {
+              "en": "The police shadowed him for weeks.",
+              "vi": "Cảnh sát bám theo hắn nhiều tuần."
+            },
+            {
+              "en": "New staff shadow an experienced colleague for a week.",
+              "vi": "Nhân viên mới theo sát một đồng nghiệp lâu năm trong một tuần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shadowy (adj)",
+    "shade (n)"
+  ],
+  "syn": [
+    "shade",
+    "darkness"
+  ],
+  "opp": [
+    "light"
+  ],
+  "note": "Phân biệt: shadow = cái bóng có hình dạng (bóng người, bóng cây); shade = chỗ râm mát: sit in the shade (KHÔNG nói \"sit in the shadow\" khi muốn tránh nắng)."
+}

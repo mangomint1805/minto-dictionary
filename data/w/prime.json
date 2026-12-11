@@ -1,0 +1,143 @@
+{
+  "w": "prime",
+  "uk": "/praɪm/",
+  "us": "/praɪm/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MAIN",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "main or most important",
+          "vi": "chính, hàng đầu",
+          "ex": [
+            {
+              "en": "Smoking is a prime cause of heart disease.",
+              "vi": "Hút thuốc là nguyên nhân chính gây bệnh tim."
+            },
+            {
+              "en": "He is the prime suspect.",
+              "vi": "Hắn là nghi phạm chính."
+            }
+          ],
+          "col": [
+            {
+              "t": "prime + danh từ",
+              "w": [
+                "cause",
+                "example",
+                "suspect",
+                "target",
+                "concern"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BEST",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "of the best quality",
+          "vi": "tốt nhất, hảo hạng",
+          "ex": [
+            {
+              "en": "The hotel is in a prime location.",
+              "vi": "Khách sạn ở vị trí đắc địa."
+            },
+            {
+              "en": "prime beef",
+              "vi": "thịt bò hảo hạng"
+            }
+          ]
+        },
+        {
+          "gw": "TYPICAL",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "a prime example is a very typical one",
+          "vi": "điển hình",
+          "ex": [
+            {
+              "en": "This building is a prime example of French architecture.",
+              "vi": "Tòa nhà này là ví dụ điển hình của kiến trúc Pháp."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "prime minister",
+          "def": "the leader of the government in some countries",
+          "vi": "thủ tướng",
+          "ex": "The Prime Minister gave a speech."
+        },
+        {
+          "p": "prime time",
+          "def": "the time in the evening when most people watch TV",
+          "vi": "giờ vàng",
+          "ex": "The show is on at prime time."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BEST TIME",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "the period in your life when you are most successful, strong or healthy",
+          "vi": "thời kỳ đỉnh cao, độ sung sức nhất",
+          "ex": [
+            {
+              "en": "She was in her prime in her thirties.",
+              "vi": "Cô ấy ở thời kỳ đỉnh cao ở tuổi ba mươi."
+            },
+            {
+              "en": "At 35, the player is past his prime.",
+              "vi": "Ở tuổi 35, cầu thủ đã qua thời đỉnh cao."
+            }
+          ],
+          "pat": [
+            "in your prime",
+            "past your prime"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "primed, primed, priming",
+      "senses": [
+        {
+          "gw": "PREPARE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to prepare someone for a situation",
+          "vi": "chuẩn bị trước (cho ai)",
+          "ex": [
+            {
+              "en": "She had been primed for the interview.",
+              "vi": "Cô ấy đã được chuẩn bị kỹ cho buổi phỏng vấn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "primary (adj)",
+    "primarily (adv)"
+  ],
+  "syn": [
+    "main",
+    "chief",
+    "principal",
+    "top"
+  ],
+  "opp": [],
+  "note": "\"Prime number\" = số nguyên tố (2, 3, 5, 7…)."
+}

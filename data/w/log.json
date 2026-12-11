@@ -1,0 +1,127 @@
+{
+  "w": "log",
+  "uk": "/lɒɡ/",
+  "us": "/lɑːɡ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: logs",
+      "senses": [
+        {
+          "gw": "WOOD",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a thick piece of a tree trunk or branch, often used for burning",
+          "vi": "khúc gỗ, súc gỗ",
+          "ex": [
+            {
+              "en": "He put another log on the fire.",
+              "vi": "Anh ấy bỏ thêm một khúc gỗ vào lửa."
+            },
+            {
+              "en": "We sat on a log by the river.",
+              "vi": "Chúng tôi ngồi trên khúc gỗ cạnh sông."
+            }
+          ],
+          "col": [
+            {
+              "t": "log + danh từ",
+              "w": [
+                "fire",
+                "cabin",
+                "pile"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RECORD",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a full written record of events, for example on a journey or in a computer system",
+          "vi": "nhật ký, sổ ghi chép",
+          "ex": [
+            {
+              "en": "The captain kept a log of the voyage.",
+              "vi": "Thuyền trưởng ghi nhật ký chuyến hải trình."
+            },
+            {
+              "en": "Check the error log to see what went wrong.",
+              "vi": "Kiểm tra nhật ký lỗi để xem sai ở đâu."
+            }
+          ],
+          "pat": [
+            "a log of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + log",
+              "w": [
+                "keep",
+                "check",
+                "update"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "sleep like a log",
+          "def": "to sleep very well",
+          "vi": "ngủ say như chết",
+          "ex": "I was so tired I slept like a log."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "logged, logged, logging",
+      "senses": [
+        {
+          "gw": "RECORD",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to write down officially what happens",
+          "vi": "ghi lại, ghi chép",
+          "ex": [
+            {
+              "en": "All calls are logged by the system.",
+              "vi": "Mọi cuộc gọi đều được hệ thống ghi lại."
+            },
+            {
+              "en": "She logs every kilometre she runs.",
+              "vi": "Cô ấy ghi lại từng ki-lô-mét mình chạy."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "log in/on",
+          "def": "to enter your name and password to start using a computer system or website",
+          "vi": "đăng nhập",
+          "ex": "Log in with your email and password."
+        },
+        {
+          "p": "log out/off",
+          "def": "to finish using a computer system or website",
+          "vi": "đăng xuất",
+          "ex": "Don't forget to log out on a shared computer."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "logging (n)",
+    "login (n)",
+    "logbook (n)"
+  ],
+  "syn": [
+    "record",
+    "diary"
+  ],
+  "opp": [],
+  "note": "Log in (động từ, 2 chữ) ≠ login (danh từ: your login details). Tương tự log out / logout."
+}

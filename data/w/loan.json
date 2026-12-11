@@ -1,0 +1,107 @@
+{
+  "w": "loan",
+  "uk": "/ləʊn/",
+  "us": "/loʊn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: loans",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an amount of money that you borrow, especially from a bank",
+          "vi": "khoản vay",
+          "ex": [
+            {
+              "en": "They took out a loan to buy a house.",
+              "vi": "Họ vay tiền để mua nhà."
+            },
+            {
+              "en": "He is still paying back his student loan.",
+              "vi": "Anh ấy vẫn đang trả khoản vay sinh viên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + loan",
+              "w": [
+                "take out",
+                "get",
+                "apply for",
+                "pay back",
+                "repay"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + loan",
+              "w": [
+                "bank",
+                "student",
+                "home",
+                "personal",
+                "interest-free"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LENDING",
+          "lv": "B2",
+          "gram": "[U, S]",
+          "def": "the act of lending something",
+          "vi": "sự cho mượn",
+          "ex": [
+            {
+              "en": "These paintings are on loan from a museum in Paris.",
+              "vi": "Những bức tranh này được mượn từ một bảo tàng ở Paris."
+            },
+            {
+              "en": "Thanks for the loan of your car.",
+              "vi": "Cảm ơn đã cho mượn xe."
+            }
+          ],
+          "pat": [
+            "on loan (from/to sb)",
+            "the loan of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "loaned, loaned, loaning",
+      "senses": [
+        {
+          "gw": "LEND",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to lend something, especially money",
+          "vi": "cho vay, cho mượn",
+          "ex": [
+            {
+              "en": "The bank loaned us the money.",
+              "vi": "Ngân hàng cho chúng tôi vay tiền."
+            }
+          ],
+          "pat": [
+            "loan sb sth",
+            "loan sth to sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "credit",
+    "advance",
+    "lend"
+  ],
+  "opp": [
+    "borrow"
+  ],
+  "note": "Vay: take out a loan / borrow money. Cho vay: lend / loan (loan làm động từ phổ biến ở Anh-Mỹ)."
+}

@@ -1,0 +1,144 @@
+{
+  "w": "brief",
+  "uk": "/briːf/",
+  "us": "/briːf/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "briefer, briefest",
+      "senses": [
+        {
+          "gw": "SHORT TIME",
+          "lv": "B1",
+          "def": "lasting only a short time",
+          "vi": "ngắn ngủi, chốc lát",
+          "ex": [
+            {
+              "en": "We had a brief conversation.",
+              "vi": "Chúng tôi trò chuyện chốc lát."
+            },
+            {
+              "en": "There will be a brief pause.",
+              "vi": "Sẽ có một quãng nghỉ ngắn."
+            }
+          ],
+          "col": [
+            {
+              "t": "brief + danh từ",
+              "w": [
+                "visit",
+                "moment",
+                "period",
+                "pause",
+                "stay"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FEW WORDS",
+          "lv": "B2",
+          "def": "using few words",
+          "vi": "ngắn gọn, vắn tắt",
+          "ex": [
+            {
+              "en": "Please keep your answers brief.",
+              "vi": "Hãy trả lời ngắn gọn."
+            },
+            {
+              "en": "Here is a brief summary of the report.",
+              "vi": "Đây là bản tóm tắt ngắn của báo cáo."
+            }
+          ],
+          "col": [
+            {
+              "t": "brief + danh từ",
+              "w": [
+                "summary",
+                "description",
+                "introduction",
+                "statement"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in brief",
+          "def": "in a few words",
+          "vi": "tóm lại, nói vắn tắt",
+          "ex": "In brief, the project was a success."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: briefs",
+      "senses": [
+        {
+          "gw": "INSTRUCTIONS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "instructions that explain what a job involves",
+          "vi": "bản hướng dẫn công việc, yêu cầu nhiệm vụ",
+          "ex": [
+            {
+              "en": "The designer was given a clear brief.",
+              "vi": "Nhà thiết kế được giao bản yêu cầu rõ ràng."
+            }
+          ]
+        },
+        {
+          "gw": "UNDERWEAR",
+          "lv": "B2",
+          "gram": "[plural]",
+          "def": "briefs: underwear worn on the bottom",
+          "vi": "quần lót (sịp)",
+          "ex": [
+            {
+              "en": "a pair of cotton briefs",
+              "vi": "một chiếc quần lót cotton"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "briefed, briefed, briefing",
+      "senses": [
+        {
+          "gw": "GIVE INFORMATION",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to give someone the information they need about a situation",
+          "vi": "thông báo, cung cấp thông tin tóm tắt",
+          "ex": [
+            {
+              "en": "The manager briefed us on the new plan.",
+              "vi": "Quản lý thông báo cho chúng tôi về kế hoạch mới."
+            }
+          ],
+          "pat": [
+            "brief sb on/about sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "briefly (adv)",
+    "briefing (n)"
+  ],
+  "syn": [
+    "short",
+    "quick",
+    "concise"
+  ],
+  "opp": [
+    "long",
+    "lengthy"
+  ]
+}

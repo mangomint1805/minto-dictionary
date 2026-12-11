@@ -1,0 +1,119 @@
+{
+  "w": "rent",
+  "uk": "/rent/",
+  "us": "/rent/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PAYMENT",
+          "lv": "A2",
+          "gram": "[C or U]",
+          "def": "the money that you pay regularly to use a room, house, etc. that belongs to someone else",
+          "vi": "tiền thuê (nhà)",
+          "ex": [
+            {
+              "en": "The rent is 5 million dong a month.",
+              "vi": "Tiền thuê là 5 triệu đồng một tháng."
+            },
+            {
+              "en": "He can't pay his rent this month.",
+              "vi": "Tháng này anh ấy không trả nổi tiền nhà."
+            },
+            {
+              "en": "Rents in the city centre are very high.",
+              "vi": "Giá thuê nhà ở trung tâm thành phố rất cao."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + rent",
+              "w": [
+                "pay",
+                "raise",
+                "owe",
+                "charge"
+              ]
+            },
+            {
+              "t": "Tính từ + rent",
+              "w": [
+                "high",
+                "low",
+                "monthly",
+                "weekly"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "for rent",
+          "def": "available to be rented",
+          "vi": "cho thuê",
+          "ex": "There's a flat for rent on the second floor."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "rented, rented, renting",
+      "senses": [
+        {
+          "gw": "PAY TO USE",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to pay money to someone so that you can use something that belongs to them",
+          "vi": "thuê",
+          "ex": [
+            {
+              "en": "We rented a car for the weekend.",
+              "vi": "Chúng tôi thuê một chiếc ô tô cho cuối tuần."
+            },
+            {
+              "en": "She rents a small flat near the university.",
+              "vi": "Cô ấy thuê một căn hộ nhỏ gần trường đại học."
+            }
+          ],
+          "pat": [
+            "rent sth (from sb)"
+          ]
+        },
+        {
+          "gw": "LET SB USE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to allow someone to use something that you own if they pay you",
+          "vi": "cho thuê",
+          "ex": [
+            {
+              "en": "He rents rooms to students.",
+              "vi": "Ông ấy cho sinh viên thuê phòng."
+            },
+            {
+              "en": "They rent out their house in the summer.",
+              "vi": "Họ cho thuê nhà vào mùa hè."
+            }
+          ],
+          "pat": [
+            "rent sth (out) to sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rental (n, adj)",
+    "renter (n)"
+  ],
+  "syn": [
+    "hire",
+    "lease",
+    "let"
+  ],
+  "opp": [],
+  "note": "rent sth FROM sb (thuê) ↔ rent sth (out) TO sb (cho thuê). Anh-Anh: thuê xe/đồ ngắn ngày thường dùng 'hire'; cho thuê nhà dùng 'let'."
+}

@@ -1,0 +1,102 @@
+{
+  "w": "location",
+  "uk": "/ləʊˈkeɪ.ʃən/",
+  "us": "/loʊˈkeɪ.ʃən/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: locations",
+      "senses": [
+        {
+          "gw": "PLACE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a place or position",
+          "vi": "vị trí, địa điểm",
+          "ex": [
+            {
+              "en": "The hotel is in a great location near the beach.",
+              "vi": "Khách sạn ở vị trí tuyệt vời gần bãi biển."
+            },
+            {
+              "en": "Please send me your location.",
+              "vi": "Hãy gửi cho tôi vị trí của bạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + location",
+              "w": [
+                "good",
+                "perfect",
+                "central",
+                "convenient",
+                "exact",
+                "secret"
+              ]
+            },
+            {
+              "t": "Động từ + location",
+              "w": [
+                "find",
+                "choose",
+                "share",
+                "move to"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FILM",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a place away from a studio where part of a film is made",
+          "vi": "ngoại cảnh, địa điểm quay",
+          "ex": [
+            {
+              "en": "The film was shot on location in Ha Long Bay.",
+              "vi": "Bộ phim được quay ngoại cảnh tại vịnh Hạ Long."
+            },
+            {
+              "en": "They're looking for locations for the new series.",
+              "vi": "Họ đang tìm địa điểm quay cho loạt phim mới."
+            }
+          ],
+          "pat": [
+            "on location"
+          ]
+        },
+        {
+          "gw": "FINDING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the act of finding where something is",
+          "vi": "sự định vị, sự xác định vị trí",
+          "ex": [
+            {
+              "en": "The location of the missing ship took several days.",
+              "vi": "Việc xác định vị trí con tàu mất tích mất vài ngày."
+            },
+            {
+              "en": "Turn on location services on your phone.",
+              "vi": "Bật dịch vụ định vị trên điện thoại."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "locate (v)",
+    "local (adj)"
+  ],
+  "syn": [
+    "place",
+    "position",
+    "site",
+    "spot"
+  ],
+  "opp": [],
+  "note": "'Vị trí thuận lợi' = a convenient/good location. 'Chia sẻ vị trí' = share your location."
+}

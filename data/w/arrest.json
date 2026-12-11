@@ -1,0 +1,130 @@
+{
+  "w": "arrest",
+  "uk": "/əˈrest/",
+  "us": "/əˈrest/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "arrests, arrested, arresting",
+      "senses": [
+        {
+          "gw": "POLICE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "(of the police) to take someone to a police station because they believe the person has done something illegal",
+          "vi": "bắt giữ",
+          "ex": [
+            {
+              "en": "The police arrested him for drink-driving.",
+              "vi": "Cảnh sát bắt giữ anh ta vì lái xe say rượu."
+            },
+            {
+              "en": "Two men were arrested after the robbery.",
+              "vi": "Hai người đàn ông bị bắt sau vụ cướp."
+            },
+            {
+              "en": "She was arrested on suspicion of theft.",
+              "vi": "Cô ta bị bắt vì nghi trộm cắp."
+            }
+          ],
+          "pat": [
+            "arrest sb for sth",
+            "be arrested on suspicion of sth"
+          ]
+        },
+        {
+          "gw": "STOP",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to stop or slow down a process",
+          "vi": "ngăn chặn, kìm hãm",
+          "ex": [
+            {
+              "en": "The drug can arrest the spread of the disease.",
+              "vi": "Thuốc có thể ngăn chặn sự lây lan của bệnh."
+            },
+            {
+              "en": "Efforts to arrest the decline have failed.",
+              "vi": "Các nỗ lực kìm hãm sự suy giảm đã thất bại."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: arrests",
+      "senses": [
+        {
+          "gw": "POLICE",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the act of arresting someone",
+          "vi": "sự bắt giữ",
+          "ex": [
+            {
+              "en": "Police made three arrests.",
+              "vi": "Cảnh sát đã bắt giữ ba người."
+            },
+            {
+              "en": "He is under arrest.",
+              "vi": "Anh ta đang bị bắt giữ."
+            }
+          ],
+          "pat": [
+            "under arrest"
+          ],
+          "col": [
+            {
+              "t": "Động từ + arrest",
+              "w": [
+                "make",
+                "avoid",
+                "resist"
+              ]
+            },
+            {
+              "t": "Tính từ + arrest",
+              "w": [
+                "house",
+                "sudden"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HEART",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a sudden stop of the heart",
+          "vi": "sự ngừng (tim)",
+          "ex": [
+            {
+              "en": "He died of cardiac arrest.",
+              "vi": "Ông ấy qua đời vì ngừng tim."
+            },
+            {
+              "en": "She went into cardiac arrest during surgery.",
+              "vi": "Cô ấy bị ngừng tim trong lúc phẫu thuật."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "arresting (adj)"
+  ],
+  "syn": [
+    "detain",
+    "catch",
+    "seize",
+    "capture"
+  ],
+  "opp": [
+    "release",
+    "free"
+  ],
+  "note": "Lỗi hay gặp: arrest sb FOR + tội (arrested for stealing), KHÔNG \"arrested because of stealing\" trong văn trang trọng. \"You're under arrest!\" = Anh đã bị bắt!"
+}

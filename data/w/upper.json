@@ -1,0 +1,157 @@
+{
+  "w": "upper",
+  "uk": "/ˈʌp.ər/",
+  "us": "/ˈʌp.ɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "HIGHER POSITION",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "at a higher position or level than something else",
+          "vi": "trên, phía trên",
+          "ex": [
+            {
+              "en": "She broke her upper arm.",
+              "vi": "Cô ấy bị gãy phần trên cánh tay."
+            },
+            {
+              "en": "The upper floors have a view of the lake.",
+              "vi": "Các tầng trên nhìn ra hồ."
+            }
+          ],
+          "col": [
+            {
+              "t": "upper + danh từ",
+              "w": [
+                "floor",
+                "lip",
+                "body",
+                "arm",
+                "deck"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RANK",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "higher in rank or status",
+          "vi": "cao cấp, thượng lưu",
+          "ex": [
+            {
+              "en": "She comes from an upper-class family.",
+              "vi": "Cô ấy xuất thân từ gia đình thượng lưu."
+            },
+            {
+              "en": "He is in the upper management.",
+              "vi": "Ông ấy thuộc ban quản lý cấp cao."
+            }
+          ],
+          "col": [
+            {
+              "t": "upper + danh từ",
+              "w": [
+                "class",
+                "management",
+                "school",
+                "house"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIMIT",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "(of a limit) highest",
+          "vi": "(giới hạn) trên, tối đa",
+          "ex": [
+            {
+              "en": "There is an upper age limit of 35.",
+              "vi": "Giới hạn tuổi tối đa là 35."
+            },
+            {
+              "en": "Prices are near the upper end of the range.",
+              "vi": "Giá gần mức trần của khung."
+            }
+          ],
+          "pat": [
+            "upper limit"
+          ]
+        },
+        {
+          "gw": "PLACE",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "(of a place) further from the sea or further north",
+          "vi": "thượng (vùng), thượng nguồn",
+          "ex": [
+            {
+              "en": "They live in the upper part of the valley.",
+              "vi": "Họ sống ở phần thượng thung lũng."
+            },
+            {
+              "en": "The upper Mekong flows through China.",
+              "vi": "Thượng nguồn sông Mê Kông chảy qua Trung Quốc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: uppers",
+      "senses": [
+        {
+          "gw": "SHOE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the top part of a shoe that covers the foot",
+          "vi": "mũ giày (phần trên của giày)",
+          "ex": [
+            {
+              "en": "The shoes have leather uppers.",
+              "vi": "Đôi giày có phần trên bằng da."
+            },
+            {
+              "en": "The upper is made of canvas.",
+              "vi": "Phần trên làm bằng vải bạt."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "have/get the upper hand",
+          "def": "to have more power or control than someone else",
+          "vi": "chiếm thế thượng phong",
+          "ex": "Our team got the upper hand in the second half."
+        },
+        {
+          "p": "upper case",
+          "def": "capital letters",
+          "vi": "chữ in hoa",
+          "ex": "Write your name in upper case."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "up (adv)",
+    "uppermost (adj)"
+  ],
+  "syn": [
+    "higher",
+    "top",
+    "superior"
+  ],
+  "opp": [
+    "lower"
+  ],
+  "note": "upper chỉ đứng TRƯỚC danh từ: the upper floor (✗ the floor is upper → dùng higher)."
+}

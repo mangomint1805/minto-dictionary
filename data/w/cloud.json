@@ -1,0 +1,148 @@
+{
+  "w": "cloud",
+  "uk": "/klaʊd/",
+  "us": "/klaʊd/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: clouds",
+      "senses": [
+        {
+          "gw": "IN SKY",
+          "lv": "A2",
+          "gram": "[C or U]",
+          "def": "a white or grey mass in the sky made of very small drops of water",
+          "vi": "mây, đám mây",
+          "ex": [
+            {
+              "en": "There wasn't a cloud in the sky.",
+              "vi": "Trên trời không một gợn mây."
+            },
+            {
+              "en": "Dark clouds mean it's going to rain.",
+              "vi": "Mây đen kéo đến nghĩa là trời sắp mưa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cloud",
+              "w": [
+                "dark",
+                "black",
+                "white",
+                "thick",
+                "low"
+              ]
+            },
+            {
+              "t": "Cloud + động từ",
+              "w": [
+                "gather",
+                "cover",
+                "clear",
+                "pass"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "(the cloud) computer services and storage that you use over the internet",
+          "vi": "đám mây, điện toán đám mây",
+          "ex": [
+            {
+              "en": "All my photos are stored in the cloud.",
+              "vi": "Tất cả ảnh của tôi được lưu trên đám mây."
+            }
+          ],
+          "col": [
+            {
+              "t": "Cloud + danh từ",
+              "w": [
+                "storage",
+                "computing",
+                "service"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MASS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a mass of smoke, dust, etc. in the air",
+          "vi": "đám (khói, bụi)",
+          "ex": [
+            {
+              "en": "A cloud of smoke rose from the fire.",
+              "vi": "Một đám khói bốc lên từ đám cháy."
+            }
+          ],
+          "pat": [
+            "a cloud of smoke/dust"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "every cloud has a silver lining",
+          "def": "there is something good in every bad situation",
+          "vi": "trong cái rủi có cái may",
+          "ex": "Losing that job was hard, but every cloud has a silver lining."
+        },
+        {
+          "p": "on cloud nine",
+          "def": "extremely happy",
+          "vi": "sướng như lên tiên",
+          "ex": "She's been on cloud nine since she passed the exam."
+        },
+        {
+          "p": "under a cloud",
+          "def": "suspected of having done something wrong",
+          "vi": "bị nghi ngờ, mang tiếng",
+          "ex": "He left the company under a cloud."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "clouded, clouded, clouding",
+      "senses": [
+        {
+          "gw": "CONFUSE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make someone confused or less able to think clearly",
+          "vi": "làm mờ (lý trí), làm rối",
+          "ex": [
+            {
+              "en": "Don't let your feelings cloud your judgement.",
+              "vi": "Đừng để cảm xúc làm mờ khả năng phán đoán của bạn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "cloud over",
+          "def": "(of the sky) to become covered with clouds",
+          "vi": "trời kéo mây, u ám",
+          "ex": "It clouded over in the afternoon."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cloudy (adj)",
+    "cloudless (adj)"
+  ],
+  "syn": [
+    "mist",
+    "haze"
+  ],
+  "opp": [],
+  "note": "Tính từ là cloudy (nhiều mây): It's cloudy today. KHÔNG nói \"It's cloud today\"."
+}

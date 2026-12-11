@@ -1,0 +1,107 @@
+{
+  "w": "machine",
+  "uk": "/məˈʃiːn/",
+  "us": "/məˈʃiːn/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: machines",
+      "senses": [
+        {
+          "gw": "EQUIPMENT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a piece of equipment with moving parts that uses power to do a particular job",
+          "vi": "máy, máy móc",
+          "ex": [
+            {
+              "en": "Can you show me how to use this machine?",
+              "vi": "Bạn chỉ tôi cách dùng cái máy này được không?"
+            },
+            {
+              "en": "I put the clothes in the washing machine.",
+              "vi": "Tôi cho quần áo vào máy giặt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + machine",
+              "w": [
+                "washing",
+                "coffee",
+                "vending",
+                "ticket",
+                "sewing",
+                "cash"
+              ]
+            },
+            {
+              "t": "Động từ + machine",
+              "w": [
+                "use",
+                "operate",
+                "turn on",
+                "switch off",
+                "repair"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SYSTEM",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a group of people or a system that controls an organization",
+          "vi": "bộ máy",
+          "ex": [
+            {
+              "en": "The party's political machine helped him win.",
+              "vi": "Bộ máy chính trị của đảng đã giúp ông ta thắng cử."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "machine learning",
+          "def": "a type of artificial intelligence in which computers learn from data",
+          "vi": "học máy",
+          "ex": "Machine learning is used in many apps."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "machined, machined, machining",
+      "senses": [
+        {
+          "gw": "MAKE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to cut or shape something using a machine",
+          "vi": "gia công bằng máy",
+          "ex": [
+            {
+              "en": "The parts are machined in the factory.",
+              "vi": "Các bộ phận được gia công tại nhà máy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "machinery (n)",
+    "mechanic (n)",
+    "mechanical (adj)"
+  ],
+  "syn": [
+    "device",
+    "appliance",
+    "engine",
+    "equipment"
+  ],
+  "opp": [],
+  "note": "machine (đếm được) khác machinery (máy móc nói chung, không đếm được): \"a lot of machinery\" (KHÔNG nói \"machineries\"). Phát âm /məˈʃiːn/, ch đọc như sh."
+}

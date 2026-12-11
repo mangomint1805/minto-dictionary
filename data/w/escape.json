@@ -1,0 +1,200 @@
+{
+  "w": "escape",
+  "uk": "/ɪˈskeɪp/",
+  "us": "/ɪˈskeɪp/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "escapes, escaped, escaping",
+      "senses": [
+        {
+          "gw": "GET AWAY",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to get away from a place where you are being kept or from a dangerous situation",
+          "vi": "trốn thoát, thoát khỏi",
+          "ex": [
+            {
+              "en": "Two prisoners escaped from the jail last night.",
+              "vi": "Hai tù nhân trốn khỏi nhà tù đêm qua."
+            },
+            {
+              "en": "They escaped from the burning building.",
+              "vi": "Họ thoát ra khỏi tòa nhà đang cháy."
+            },
+            {
+              "en": "The bird escaped from its cage.",
+              "vi": "Con chim thoát khỏi lồng."
+            }
+          ],
+          "pat": [
+            "escape from sth/sb",
+            "escape to sth"
+          ]
+        },
+        {
+          "gw": "AVOID",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to avoid something bad or dangerous",
+          "vi": "tránh khỏi, thoát khỏi",
+          "ex": [
+            {
+              "en": "She was lucky to escape injury.",
+              "vi": "Cô ấy may mắn thoát khỏi thương tích."
+            },
+            {
+              "en": "He narrowly escaped death.",
+              "vi": "Anh ấy thoát chết trong gang tấc."
+            },
+            {
+              "en": "Nobody can escape paying taxes.",
+              "vi": "Không ai trốn được việc nộp thuế."
+            }
+          ],
+          "pat": [
+            "escape sth",
+            "escape doing sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + escape",
+              "w": [
+                "narrowly",
+                "barely",
+                "safely"
+              ]
+            },
+            {
+              "t": "escape + danh từ",
+              "w": [
+                "injury",
+                "death",
+                "punishment",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FORGET",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to be forgotten or not noticed by someone",
+          "vi": "bị quên, lọt khỏi (sự chú ý)",
+          "ex": [
+            {
+              "en": "His name escapes me.",
+              "vi": "Tôi không nhớ ra tên anh ấy."
+            },
+            {
+              "en": "Nothing escapes her attention.",
+              "vi": "Không có gì lọt khỏi mắt cô ấy."
+            }
+          ]
+        },
+        {
+          "gw": "LEAK",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(of gas, liquid, etc.) to come out of a container by accident",
+          "vi": "rò rỉ, thoát ra",
+          "ex": [
+            {
+              "en": "Gas was escaping from a broken pipe.",
+              "vi": "Khí ga rò rỉ ra từ đường ống bị vỡ."
+            },
+            {
+              "en": "Steam escaped from the pot.",
+              "vi": "Hơi nước thoát ra từ nồi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: escapes",
+      "senses": [
+        {
+          "gw": "GETTING AWAY",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the act of getting away from a place or a dangerous situation",
+          "vi": "sự trốn thoát",
+          "ex": [
+            {
+              "en": "He made his escape through the window.",
+              "vi": "Hắn trốn thoát qua cửa sổ."
+            },
+            {
+              "en": "We had a lucky escape.",
+              "vi": "Chúng tôi thoát nạn trong may mắn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + escape",
+              "w": [
+                "narrow",
+                "lucky",
+                "daring"
+              ]
+            },
+            {
+              "t": "Động từ + escape",
+              "w": [
+                "make",
+                "plan",
+                "have"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RELAXATION",
+          "lv": "B2",
+          "gram": "[S or U]",
+          "def": "something that helps you forget about your normal life or problems",
+          "vi": "sự thoát ly, giải tỏa",
+          "ex": [
+            {
+              "en": "Reading is my escape from stress.",
+              "vi": "Đọc sách là cách tôi thoát khỏi căng thẳng."
+            },
+            {
+              "en": "The island is the perfect escape from city life.",
+              "vi": "Hòn đảo là nơi lý tưởng để tạm rời xa nhịp sống thành thị."
+            }
+          ],
+          "pat": [
+            "an escape from sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "narrow escape",
+          "def": "a situation in which you only just avoid danger",
+          "vi": "thoát trong gang tấc",
+          "ex": "That was a narrow escape – the car nearly hit us."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "escapee (n)",
+    "escapism (n)"
+  ],
+  "syn": [
+    "flee",
+    "get away",
+    "avoid",
+    "run away"
+  ],
+  "opp": [
+    "capture"
+  ],
+  "note": "Escape + V-ing (escape being punished), KHÔNG \"escape to be punished\". \"escape key\" (phím Esc) trên bàn phím."
+}

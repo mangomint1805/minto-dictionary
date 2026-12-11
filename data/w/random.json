@@ -1,0 +1,88 @@
+{
+  "w": "random",
+  "uk": "/ˈræn.dəm/",
+  "us": "/ˈræn.dəm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BY CHANCE",
+          "lv": "B1",
+          "def": "happening, done or chosen by chance, without any plan or pattern",
+          "vi": "ngẫu nhiên",
+          "ex": [
+            {
+              "en": "The winners were chosen in a random draw.",
+              "vi": "Người thắng được chọn bằng cách bốc thăm ngẫu nhiên."
+            },
+            {
+              "en": "We asked a random sample of 100 students.",
+              "vi": "Chúng tôi hỏi một mẫu ngẫu nhiên gồm 100 sinh viên."
+            }
+          ],
+          "col": [
+            {
+              "t": "random + danh từ",
+              "w": [
+                "sample",
+                "selection",
+                "choice",
+                "order",
+                "number"
+              ]
+            },
+            {
+              "t": "trạng từ + random",
+              "w": [
+                "completely",
+                "totally",
+                "purely"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STRANGE",
+          "lv": "B2",
+          "def": "(informal) strange or unexpected, or not known",
+          "vi": "linh tinh, lạ, không liên quan",
+          "ex": [
+            {
+              "en": "Some random guy started talking to me.",
+              "vi": "Có một gã lạ hoắc bắt chuyện với tôi."
+            },
+            {
+              "en": "That was such a random comment!",
+              "vi": "Câu nói đó thật chẳng đâu vào đâu!"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at random",
+          "def": "by chance, without a plan",
+          "vi": "ngẫu nhiên, tùy ý",
+          "ex": "The teacher picked a student at random."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "randomly (adv)",
+    "randomness (n)",
+    "randomize (v)"
+  ],
+  "syn": [
+    "chance",
+    "arbitrary",
+    "unplanned"
+  ],
+  "opp": [
+    "planned",
+    "deliberate"
+  ],
+  "note": "'at random' (KHÔNG 'in random' / 'by random'). Trong văn nói trẻ 'random' còn mang nghĩa 'lạ, vô duyên'."
+}

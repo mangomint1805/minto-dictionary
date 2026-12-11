@@ -1,0 +1,142 @@
+{
+  "w": "flight",
+  "uk": "/flaɪt/",
+  "us": "/flaɪt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: flights",
+      "senses": [
+        {
+          "gw": "JOURNEY",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a journey in an aircraft, or the aircraft making it",
+          "vi": "chuyến bay",
+          "ex": [
+            {
+              "en": "Our flight to Da Nang was delayed.",
+              "vi": "Chuyến bay đi Đà Nẵng của chúng tôi bị hoãn."
+            },
+            {
+              "en": "It's a two-hour flight from Hanoi to Bangkok.",
+              "vi": "Bay từ Hà Nội đến Bangkok mất hai tiếng."
+            },
+            {
+              "en": "I booked a cheap flight online.",
+              "vi": "Tôi đặt một chuyến bay giá rẻ trên mạng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + flight",
+              "w": [
+                "book",
+                "catch",
+                "miss",
+                "cancel",
+                "delay"
+              ]
+            },
+            {
+              "t": "Tính từ + flight",
+              "w": [
+                "direct",
+                "long",
+                "short",
+                "international",
+                "domestic"
+              ]
+            },
+            {
+              "t": "flight + danh từ",
+              "w": [
+                "attendant",
+                "number",
+                "ticket"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FLYING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the act of flying",
+          "vi": "sự bay, khả năng bay",
+          "ex": [
+            {
+              "en": "Birds are capable of flight.",
+              "vi": "Chim có khả năng bay."
+            },
+            {
+              "en": "We watched the eagle in flight.",
+              "vi": "Chúng tôi ngắm con đại bàng đang bay."
+            }
+          ],
+          "pat": [
+            "in flight"
+          ]
+        },
+        {
+          "gw": "STAIRS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a set of stairs between two floors",
+          "vi": "dãy bậc thang (giữa hai tầng)",
+          "ex": [
+            {
+              "en": "Her office is up two flights of stairs.",
+              "vi": "Văn phòng của cô ấy ở trên hai dãy cầu thang."
+            },
+            {
+              "en": "He fell down a flight of stairs.",
+              "vi": "Anh ấy ngã xuống cả dãy cầu thang."
+            }
+          ],
+          "pat": [
+            "a flight of stairs/steps"
+          ]
+        },
+        {
+          "gw": "ESCAPE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the act of running away from danger",
+          "vi": "sự chạy trốn, sự tháo chạy",
+          "ex": [
+            {
+              "en": "the flight of refugees from the war",
+              "vi": "cuộc chạy trốn chiến tranh của người tị nạn"
+            },
+            {
+              "en": "They took flight when they saw the police.",
+              "vi": "Họ bỏ chạy khi thấy cảnh sát."
+            }
+          ],
+          "pat": [
+            "take flight"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "flight of fancy",
+          "def": "an idea that is imaginative but not practical",
+          "vi": "ý tưởng viển vông",
+          "ex": "His plan to buy an island was just a flight of fancy."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fly (v)"
+  ],
+  "syn": [
+    "journey",
+    "trip"
+  ],
+  "opp": [],
+  "note": "'Bắt kịp chuyến bay' = catch a flight; 'lỡ chuyến bay' = miss a flight. 'Tiếp viên hàng không' = flight attendant."
+}

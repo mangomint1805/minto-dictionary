@@ -1,0 +1,152 @@
+{
+  "w": "sample",
+  "uk": "/ˈsɑːm.pəl/",
+  "us": "/ˈsæm.pəl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: samples",
+      "senses": [
+        {
+          "gw": "TO SHOW",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a small amount of something that shows you what the rest is like",
+          "vi": "mẫu, hàng mẫu",
+          "ex": [
+            {
+              "en": "They gave out free samples of the new shampoo.",
+              "vi": "Họ phát mẫu thử dầu gội mới miễn phí."
+            },
+            {
+              "en": "Can I see a sample of your work?",
+              "vi": "Tôi xem mẫu sản phẩm của bạn được không?"
+            }
+          ],
+          "pat": [
+            "a sample of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + sample",
+              "w": [
+                "free",
+                "random",
+                "representative"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FOR TESTING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small amount of blood, water or other substance taken for testing",
+          "vi": "mẫu xét nghiệm",
+          "ex": [
+            {
+              "en": "The nurse took a blood sample.",
+              "vi": "Y tá lấy mẫu máu."
+            },
+            {
+              "en": "Water samples were sent to the lab.",
+              "vi": "Mẫu nước đã được gửi tới phòng thí nghiệm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + sample",
+              "w": [
+                "take",
+                "provide",
+                "collect",
+                "analyse",
+                "test"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GROUP OF PEOPLE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a group of people chosen from a larger group to give information in a study",
+          "vi": "mẫu khảo sát",
+          "ex": [
+            {
+              "en": "A sample of 500 students answered the survey.",
+              "vi": "Một mẫu gồm 500 học sinh trả lời khảo sát."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + sample",
+              "w": [
+                "large",
+                "small",
+                "random",
+                "representative"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "sampled, sampled, sampling",
+      "senses": [
+        {
+          "gw": "TRY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to try a little of something to see what it is like",
+          "vi": "nếm thử, trải nghiệm thử",
+          "ex": [
+            {
+              "en": "You can sample local dishes at the market.",
+              "vi": "Bạn có thể nếm thử các món địa phương ở chợ."
+            },
+            {
+              "en": "We sampled several wines.",
+              "vi": "Chúng tôi thử vài loại rượu vang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "EXAMPLE",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "used as an example",
+          "vi": "mẫu (để tham khảo)",
+          "ex": [
+            {
+              "en": "Look at the sample answer on page 10.",
+              "vi": "Hãy xem bài làm mẫu ở trang 10."
+            },
+            {
+              "en": "Download a sample test.",
+              "vi": "Tải một đề thi mẫu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sampling (n)",
+    "sampler (n)"
+  ],
+  "syn": [
+    "specimen",
+    "example",
+    "taste"
+  ],
+  "opp": []
+}

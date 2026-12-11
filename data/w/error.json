@@ -1,0 +1,113 @@
+{
+  "w": "error",
+  "uk": "/ˈer.ər/",
+  "us": "/ˈer.ɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MISTAKE",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a mistake, especially one that causes problems",
+          "vi": "lỗi, sai sót",
+          "ex": [
+            {
+              "en": "There are several spelling errors in your essay.",
+              "vi": "Bài luận của bạn có vài lỗi chính tả."
+            },
+            {
+              "en": "The accident was caused by human error.",
+              "vi": "Tai nạn là do lỗi con người."
+            },
+            {
+              "en": "I made an error in my calculations.",
+              "vi": "Tôi tính toán bị sai."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + error",
+              "w": [
+                "make",
+                "correct",
+                "find",
+                "notice",
+                "contain"
+              ]
+            },
+            {
+              "t": "Tính từ + error",
+              "w": [
+                "serious",
+                "grammatical",
+                "spelling",
+                "human",
+                "technical"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a problem in a computer program, or a message that tells you about this problem",
+          "vi": "lỗi (máy tính)",
+          "ex": [
+            {
+              "en": "I keep getting an error message.",
+              "vi": "Tôi cứ nhận được thông báo lỗi."
+            },
+            {
+              "en": "A 404 error means the page cannot be found.",
+              "vi": "Lỗi 404 nghĩa là không tìm thấy trang."
+            }
+          ],
+          "col": [
+            {
+              "t": "error + danh từ",
+              "w": [
+                "message",
+                "code"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in error",
+          "def": "by mistake",
+          "vi": "do nhầm lẫn",
+          "ex": "The money was sent to your account in error."
+        },
+        {
+          "p": "trial and error",
+          "def": "trying different ways until you find one that works",
+          "vi": "thử và sai",
+          "ex": "I learned to cook by trial and error."
+        },
+        {
+          "p": "see the error of your ways",
+          "def": "to realize that you have been behaving badly",
+          "vi": "nhận ra sai lầm",
+          "ex": "He finally saw the error of his ways."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "err (v)",
+    "erroneous (adj)"
+  ],
+  "syn": [
+    "mistake",
+    "fault",
+    "bug (computer)"
+  ],
+  "opp": [],
+  "note": "Error trang trọng hơn mistake. Nói make an error / make a mistake (KHÔNG “do a mistake”)."
+}

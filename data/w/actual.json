@@ -1,0 +1,81 @@
+{
+  "w": "actual",
+  "uk": "/ˈæk.tʃu.əl/",
+  "us": "/ˈæk.tʃu.əl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "REAL",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "existing in fact; real",
+          "vi": "thực tế, thật sự, đích thực",
+          "ex": [
+            {
+              "en": "The actual cost was much higher than we expected.",
+              "vi": "Chi phí thực tế cao hơn nhiều so với chúng tôi dự tính."
+            },
+            {
+              "en": "Those were his actual words.",
+              "vi": "Đó chính là nguyên văn lời anh ấy."
+            }
+          ],
+          "col": [
+            {
+              "t": "actual + danh từ",
+              "w": [
+                "cost",
+                "number",
+                "size",
+                "words",
+                "fact"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EXACT",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "used to emphasize the most important part of something",
+          "vi": "chính, đúng (phần chính)",
+          "ex": [
+            {
+              "en": "The actual wedding only lasted twenty minutes.",
+              "vi": "Lễ cưới chính thức chỉ kéo dài hai mươi phút."
+            },
+            {
+              "en": "We haven't started the actual work yet.",
+              "vi": "Chúng tôi chưa bắt đầu phần việc chính."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in actual fact",
+          "def": "used to emphasize what is really true, especially when it is surprising",
+          "vi": "thật ra là, trên thực tế",
+          "ex": "In actual fact, the test was quite easy."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "actually (adv)",
+    "actuality (n)"
+  ],
+  "syn": [
+    "real",
+    "true",
+    "genuine"
+  ],
+  "opp": [
+    "imaginary",
+    "theoretical"
+  ],
+  "note": "BẪY: actual = thực tế, KHÔNG có nghĩa 'hiện tại/hiện hành' (current). 'Tình hình hiện tại' = the current situation (KHÔNG 'the actual situation')."
+}

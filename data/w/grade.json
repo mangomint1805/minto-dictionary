@@ -1,0 +1,137 @@
+{
+  "w": "grade",
+  "uk": "/ɡreɪd/",
+  "us": "/ɡreɪd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: grades",
+      "senses": [
+        {
+          "gw": "MARK",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a number or letter that shows how good a student's work is",
+          "vi": "điểm, điểm số",
+          "ex": [
+            {
+              "en": "She got good grades in all her subjects.",
+              "vi": "Cô ấy đạt điểm cao ở mọi môn."
+            },
+            {
+              "en": "What grade did you get in English?",
+              "vi": "Môn tiếng Anh cậu được điểm gì?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + grade",
+              "w": [
+                "get",
+                "receive",
+                "give",
+                "improve"
+              ]
+            },
+            {
+              "t": "Tính từ + grade",
+              "w": [
+                "good",
+                "high",
+                "low",
+                "top",
+                "passing"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SCHOOL YEAR",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "(US) a school class or year that students of a similar age are in",
+          "vi": "lớp (năm học)",
+          "ex": [
+            {
+              "en": "My brother is in fifth grade.",
+              "vi": "Em trai tôi học lớp năm."
+            }
+          ],
+          "pat": [
+            "in the first/fifth grade"
+          ]
+        },
+        {
+          "gw": "LEVEL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a level of quality, size, importance, etc.",
+          "vi": "cấp, hạng, loại",
+          "ex": [
+            {
+              "en": "high-grade steel",
+              "vi": "thép loại tốt"
+            },
+            {
+              "en": "She's on a higher salary grade.",
+              "vi": "Cô ấy ở bậc lương cao hơn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "make the grade",
+          "def": "to be good enough to succeed",
+          "vi": "đạt yêu cầu, đủ tiêu chuẩn",
+          "ex": "Only a few players make the grade."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "graded, graded, grading",
+      "senses": [
+        {
+          "gw": "MARK",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to give a mark to a piece of work or an exam",
+          "vi": "chấm điểm",
+          "ex": [
+            {
+              "en": "The teacher is grading our essays.",
+              "vi": "Cô giáo đang chấm bài luận của chúng tôi."
+            }
+          ]
+        },
+        {
+          "gw": "SORT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to separate things into groups according to quality or size",
+          "vi": "phân loại",
+          "ex": [
+            {
+              "en": "The eggs are graded by size.",
+              "vi": "Trứng được phân loại theo kích cỡ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gradual (adj)",
+    "graduate (v, n)",
+    "upgrade (v)"
+  ],
+  "syn": [
+    "mark",
+    "score",
+    "level"
+  ],
+  "opp": [],
+  "note": "Anh-Anh hay dùng \"mark\" cho điểm bài; Anh-Mỹ dùng \"grade\". Lớp học: Anh-Mỹ \"seventh grade\" = Anh-Anh \"Year 8\" (tùy hệ thống)."
+}

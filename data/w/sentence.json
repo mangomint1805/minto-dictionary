@@ -1,0 +1,127 @@
+{
+  "w": "sentence",
+  "uk": "/ˈsen.təns/",
+  "us": "/ˈsen.təns/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sentences",
+      "senses": [
+        {
+          "gw": "WORDS",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a group of words, usually with a verb, that expresses a complete idea; in writing it starts with a capital letter and ends with a full stop",
+          "vi": "câu (ngữ pháp)",
+          "ex": [
+            {
+              "en": "Read the sentence aloud.",
+              "vi": "Đọc to câu đó lên."
+            },
+            {
+              "en": "Write five sentences about your family.",
+              "vi": "Viết năm câu về gia đình em."
+            },
+            {
+              "en": "A sentence starts with a capital letter.",
+              "vi": "Một câu bắt đầu bằng chữ in hoa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + sentence",
+              "w": [
+                "write",
+                "read",
+                "complete",
+                "translate",
+                "finish"
+              ]
+            },
+            {
+              "t": "Tính từ + sentence",
+              "w": [
+                "short",
+                "long",
+                "simple",
+                "complex"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PUNISHMENT",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a punishment given by a judge in court",
+          "vi": "bản án, án tù",
+          "ex": [
+            {
+              "en": "He is serving a ten-year prison sentence.",
+              "vi": "Hắn đang thụ án tù mười năm."
+            },
+            {
+              "en": "The judge gave her a light sentence.",
+              "vi": "Thẩm phán tuyên cho cô ấy một bản án nhẹ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + sentence",
+              "w": [
+                "serve",
+                "give",
+                "receive",
+                "pass"
+              ]
+            },
+            {
+              "t": "Tính từ + sentence",
+              "w": [
+                "long",
+                "light",
+                "heavy",
+                "life",
+                "death"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "sentenced, sentenced, sentencing",
+      "senses": [
+        {
+          "gw": "PUNISH",
+          "lv": "B2",
+          "gram": "[T often passive]",
+          "def": "to give someone an official punishment in court",
+          "vi": "kết án, tuyên án",
+          "ex": [
+            {
+              "en": "He was sentenced to five years in prison.",
+              "vi": "Hắn bị kết án năm năm tù."
+            },
+            {
+              "en": "The court sentenced her to 200 hours of community service.",
+              "vi": "Tòa tuyên phạt cô ấy 200 giờ lao động công ích."
+            }
+          ],
+          "pat": [
+            "sentence sb to sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "judgement",
+    "penalty"
+  ],
+  "opp": [],
+  "note": "sentence (câu) vs clause (mệnh đề) vs phrase (cụm từ). 'be sentenced TO + hình phạt'."
+}

@@ -1,0 +1,138 @@
+{
+  "w": "ill",
+  "uk": "/ɪl/",
+  "us": "/ɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "worse, worst",
+      "senses": [
+        {
+          "gw": "SICK",
+          "lv": "A2",
+          "gram": "not before noun",
+          "def": "not feeling well; suffering from a disease",
+          "vi": "ốm, bệnh",
+          "ex": [
+            {
+              "en": "She was too ill to go to school.",
+              "vi": "Cô ấy ốm quá không đi học được."
+            },
+            {
+              "en": "He fell ill during the trip.",
+              "vi": "Anh ấy bị ốm trong chuyến đi."
+            }
+          ],
+          "pat": [
+            "be/feel/fall/become ill",
+            "be ill with sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + ill",
+              "w": [
+                "seriously",
+                "critically",
+                "mentally",
+                "very"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BAD",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "bad or harmful",
+          "vi": "xấu, có hại",
+          "ex": [
+            {
+              "en": "Smoking has ill effects on your health.",
+              "vi": "Hút thuốc có hại cho sức khoẻ."
+            },
+            {
+              "en": "I bear him no ill will.",
+              "vi": "Tôi không có ác ý gì với anh ta."
+            }
+          ],
+          "col": [
+            {
+              "t": "ill + danh từ",
+              "w": [
+                "effects",
+                "health",
+                "will",
+                "feeling",
+                "treatment"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "BADLY",
+          "lv": "C1",
+          "def": "badly or not enough",
+          "vi": "kém, tệ, không đủ",
+          "ex": [
+            {
+              "en": "Don't speak ill of other people.",
+              "vi": "Đừng nói xấu người khác."
+            },
+            {
+              "en": "We can ill afford to lose more money.",
+              "vi": "Chúng ta khó mà mất thêm tiền được nữa."
+            }
+          ],
+          "pat": [
+            "speak ill of sb",
+            "can ill afford sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ills",
+      "senses": [
+        {
+          "gw": "PROBLEMS",
+          "lv": "C2",
+          "gram": "[C usually plural]",
+          "def": "problems or bad things",
+          "vi": "những điều tệ hại, tệ nạn",
+          "ex": [
+            {
+              "en": "Poverty is the cause of many social ills.",
+              "vi": "Nghèo đói là nguyên nhân của nhiều tệ nạn xã hội."
+            },
+            {
+              "en": "Money cannot cure all ills.",
+              "vi": "Tiền không thể giải quyết mọi rắc rối."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "illness (n)",
+    "ill-treat (v)",
+    "ill-advised (adj)"
+  ],
+  "syn": [
+    "sick",
+    "unwell",
+    "poorly"
+  ],
+  "opp": [
+    "well",
+    "healthy"
+  ],
+  "note": "ill thường đứng SAU động từ (He is ill); trước danh từ dùng sick: a sick child (không \"an ill child\" trong văn thường)."
+}

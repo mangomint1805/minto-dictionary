@@ -1,0 +1,120 @@
+{
+  "w": "truck",
+  "uk": "/trʌk/",
+  "us": "/trʌk/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: trucks",
+      "senses": [
+        {
+          "gw": "VEHICLE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a large road vehicle for carrying goods",
+          "vi": "xe tải",
+          "ex": [
+            {
+              "en": "A truck was blocking the road.",
+              "vi": "Một chiếc xe tải chắn ngang đường."
+            },
+            {
+              "en": "He works as a truck driver.",
+              "vi": "Anh ấy làm tài xế xe tải."
+            },
+            {
+              "en": "The goods were delivered by truck.",
+              "vi": "Hàng hóa được giao bằng xe tải."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + truck",
+              "w": [
+                "big",
+                "heavy",
+                "delivery",
+                "fire",
+                "garbage (Anh-Mỹ)"
+              ]
+            },
+            {
+              "t": "Động từ + truck",
+              "w": [
+                "drive",
+                "load",
+                "unload"
+              ]
+            },
+            {
+              "t": "truck + danh từ",
+              "w": [
+                "driver",
+                "stop"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TRAIN",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(UK) an open railway vehicle for carrying goods",
+          "vi": "toa chở hàng (không mui)",
+          "ex": [
+            {
+              "en": "The coal was loaded onto trucks.",
+              "vi": "Than được chất lên các toa hàng."
+            },
+            {
+              "en": "The train pulled twenty trucks.",
+              "vi": "Đoàn tàu kéo hai mươi toa hàng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "have/want no truck with sb/sth",
+          "def": "to refuse to deal with or accept someone or something",
+          "vi": "không muốn dính dáng tới",
+          "ex": "I'll have no truck with cheating."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "trucks, trucked, trucking",
+      "senses": [
+        {
+          "gw": "TRANSPORT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(especially US) to take something somewhere by truck",
+          "vi": "chở bằng xe tải",
+          "ex": [
+            {
+              "en": "Food was trucked into the area.",
+              "vi": "Thực phẩm được chở bằng xe tải vào khu vực."
+            },
+            {
+              "en": "They truck vegetables to the city every morning.",
+              "vi": "Mỗi sáng họ chở rau vào thành phố bằng xe tải."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "trucker (n)",
+    "trucking (n)"
+  ],
+  "syn": [
+    "lorry (Anh-Anh)",
+    "van"
+  ],
+  "opp": [],
+  "note": "Anh-Mỹ: truck; Anh-Anh thường dùng lorry. Van là xe tải nhỏ/xe thùng."
+}

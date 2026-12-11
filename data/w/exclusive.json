@@ -1,0 +1,106 @@
+{
+  "w": "exclusive",
+  "uk": "/ɪkˈskluː.sɪv/",
+  "us": "/ɪkˈskluː.sɪv/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "EXPENSIVE",
+          "lv": "B2",
+          "def": "expensive and only available to rich or special people",
+          "vi": "sang trọng, cao cấp, dành riêng cho giới thượng lưu",
+          "ex": [
+            {
+              "en": "They stayed at an exclusive hotel in Paris.",
+              "vi": "Họ ở một khách sạn cao cấp ở Paris."
+            },
+            {
+              "en": "It's a very exclusive club.",
+              "vi": "Đó là một câu lạc bộ rất kén khách."
+            }
+          ]
+        },
+        {
+          "gw": "ONLY ONE",
+          "lv": "B2",
+          "def": "belonging to or used by only one person, group or company",
+          "vi": "độc quyền, riêng",
+          "ex": [
+            {
+              "en": "The newspaper has exclusive rights to the story.",
+              "vi": "Tờ báo có độc quyền đưa tin câu chuyện đó."
+            },
+            {
+              "en": "This offer is exclusive to our members.",
+              "vi": "Ưu đãi này chỉ dành riêng cho hội viên."
+            }
+          ],
+          "pat": [
+            "exclusive to sb/sth"
+          ],
+          "col": [
+            {
+              "t": "exclusive + danh từ",
+              "w": [
+                "rights",
+                "access",
+                "interview",
+                "deal",
+                "offer"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT TOGETHER",
+          "lv": "C2",
+          "def": "two things that cannot both exist or be true at the same time",
+          "vi": "loại trừ nhau",
+          "ex": [
+            {
+              "en": "Work and fun are not mutually exclusive.",
+              "vi": "Làm việc và vui chơi không loại trừ nhau."
+            }
+          ],
+          "pat": [
+            "mutually exclusive"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NEWS STORY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a news story that is reported by only one newspaper or TV channel",
+          "vi": "tin độc quyền, bài phỏng vấn độc quyền",
+          "ex": [
+            {
+              "en": "The magazine ran an exclusive on the singer's wedding.",
+              "vi": "Tạp chí đăng tin độc quyền về đám cưới của ca sĩ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "exclude (v)",
+    "exclusion (n)",
+    "exclusively (adv)"
+  ],
+  "syn": [
+    "select",
+    "luxurious",
+    "sole"
+  ],
+  "opp": [
+    "inclusive"
+  ]
+}

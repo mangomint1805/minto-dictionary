@@ -1,0 +1,88 @@
+{
+  "w": "highway",
+  "uk": "/ˈhaɪ.weɪ/",
+  "us": "/ˈhaɪ.weɪ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: highways",
+      "senses": [
+        {
+          "gw": "BIG ROAD",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(mainly US) a main road, especially one connecting towns or cities",
+          "vi": "đường cao tốc, quốc lộ",
+          "ex": [
+            {
+              "en": "We drove along the highway for three hours.",
+              "vi": "Chúng tôi lái xe trên đường cao tốc ba tiếng."
+            },
+            {
+              "en": "The new highway links Hanoi and Hai Phong.",
+              "vi": "Đường cao tốc mới nối Hà Nội và Hải Phòng."
+            },
+            {
+              "en": "There was an accident on the highway.",
+              "vi": "Có tai nạn trên quốc lộ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + highway",
+              "w": [
+                "busy",
+                "major",
+                "national",
+                "interstate"
+              ]
+            },
+            {
+              "t": "highway + danh từ",
+              "w": [
+                "patrol",
+                "code",
+                "robbery"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PUBLIC ROAD",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(UK, formal) any public road",
+          "vi": "đường công cộng",
+          "ex": [
+            {
+              "en": "It is illegal to block the highway.",
+              "vi": "Chặn đường công cộng là phạm pháp."
+            },
+            {
+              "en": "Learn the Highway Code before your test.",
+              "vi": "Hãy học Luật giao thông đường bộ trước khi thi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "highway robbery",
+          "def": "(informal) a price that is much too high",
+          "vi": "giá cắt cổ",
+          "ex": "$10 for a coffee? That's highway robbery!"
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "motorway",
+    "freeway",
+    "expressway",
+    "road"
+  ],
+  "opp": [],
+  "note": "Anh-Mỹ: highway/freeway; Anh-Anh thường dùng motorway cho đường cao tốc."
+}

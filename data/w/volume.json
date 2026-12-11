@@ -1,0 +1,136 @@
+{
+  "w": "volume",
+  "uk": "/ˈvɒl.juːm/",
+  "us": "/ˈvɑːl.juːm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: volumes",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "how loud a sound is, especially from a TV, radio, etc.",
+          "vi": "âm lượng",
+          "ex": [
+            {
+              "en": "Can you turn the volume down?",
+              "vi": "Bạn vặn nhỏ âm lượng được không?"
+            },
+            {
+              "en": "The music was playing at full volume.",
+              "vi": "Nhạc đang mở hết cỡ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + volume",
+              "w": [
+                "turn up",
+                "turn down",
+                "lower",
+                "increase"
+              ]
+            },
+            {
+              "t": "Tính từ + volume",
+              "w": [
+                "full",
+                "high",
+                "low",
+                "maximum"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AMOUNT",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the amount or number of something",
+          "vi": "khối lượng, lượng",
+          "ex": [
+            {
+              "en": "The volume of traffic has increased.",
+              "vi": "Lưu lượng giao thông đã tăng."
+            },
+            {
+              "en": "We can't deal with this volume of work.",
+              "vi": "Chúng tôi không thể xử lý khối lượng công việc này."
+            }
+          ],
+          "pat": [
+            "the volume of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + volume",
+              "w": [
+                "large",
+                "huge",
+                "high",
+                "sheer",
+                "total"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPACE",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the amount of space that something contains or fills",
+          "vi": "thể tích, dung tích",
+          "ex": [
+            {
+              "en": "What is the volume of this box?",
+              "vi": "Thể tích của chiếc hộp này là bao nhiêu?"
+            },
+            {
+              "en": "The tank has a volume of 50 litres.",
+              "vi": "Bể có dung tích 50 lít."
+            }
+          ]
+        },
+        {
+          "gw": "BOOK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a book, especially one of a set of books",
+          "vi": "tập, quyển (sách trong bộ)",
+          "ex": [
+            {
+              "en": "The encyclopedia has twenty volumes.",
+              "vi": "Bộ bách khoa toàn thư có hai mươi tập."
+            },
+            {
+              "en": "I've only read the first volume.",
+              "vi": "Tôi mới đọc tập một."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "speak volumes",
+          "def": "to show something very clearly without words",
+          "vi": "nói lên rất nhiều",
+          "ex": "Her silence spoke volumes."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "voluminous (adj)"
+  ],
+  "syn": [
+    "loudness",
+    "amount",
+    "quantity",
+    "capacity"
+  ],
+  "opp": [],
+  "note": "Vặn to/nhỏ âm lượng: turn the volume UP/DOWN (KHÔNG nói 'open the volume')."
+}

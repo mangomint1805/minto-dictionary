@@ -1,0 +1,150 @@
+{
+  "w": "traffic",
+  "uk": "/ˈtræf.ɪk/",
+  "us": "/ˈtræf.ɪk/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không có số nhiều",
+      "senses": [
+        {
+          "gw": "VEHICLES",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the cars, buses, etc. that are moving on the roads",
+          "vi": "xe cộ, giao thông",
+          "ex": [
+            {
+              "en": "There's a lot of traffic in Ho Chi Minh City.",
+              "vi": "Ở TP. Hồ Chí Minh có rất nhiều xe cộ."
+            },
+            {
+              "en": "I was stuck in traffic for an hour.",
+              "vi": "Tôi bị kẹt xe một tiếng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + traffic",
+              "w": [
+                "heavy",
+                "light",
+                "busy",
+                "rush-hour"
+              ]
+            },
+            {
+              "t": "traffic + danh từ",
+              "w": [
+                "jam",
+                "lights",
+                "accident",
+                "police",
+                "rules"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ONLINE",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the number of people visiting a website",
+          "vi": "lượng truy cập",
+          "ex": [
+            {
+              "en": "Our website traffic doubled last month.",
+              "vi": "Lượng truy cập trang web của chúng tôi tăng gấp đôi tháng trước."
+            },
+            {
+              "en": "The site gets a lot of traffic from Google.",
+              "vi": "Trang web có nhiều lượt truy cập từ Google."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + traffic",
+              "w": [
+                "web",
+                "internet",
+                "online",
+                "heavy"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PLANES/SHIPS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the movement of ships, trains or aircraft",
+          "vi": "sự đi lại (tàu, máy bay)",
+          "ex": [
+            {
+              "en": "air traffic control",
+              "vi": "kiểm soát không lưu"
+            },
+            {
+              "en": "There is a lot of shipping traffic on the river.",
+              "vi": "Có rất nhiều tàu bè qua lại trên sông."
+            }
+          ]
+        },
+        {
+          "gw": "ILLEGAL TRADE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "illegal trade in something",
+          "vi": "sự buôn lậu, buôn bán trái phép",
+          "ex": [
+            {
+              "en": "the traffic in drugs",
+              "vi": "nạn buôn lậu ma túy"
+            },
+            {
+              "en": "They fight against the traffic in wild animals.",
+              "vi": "Họ đấu tranh chống nạn buôn bán động vật hoang dã."
+            }
+          ],
+          "pat": [
+            "traffic in sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "trafficked, trafficked, trafficking",
+      "senses": [
+        {
+          "gw": "TRADE ILLEGALLY",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to buy and sell goods or people illegally",
+          "vi": "buôn lậu, buôn bán (người, ma túy) trái phép",
+          "ex": [
+            {
+              "en": "He was caught trafficking drugs.",
+              "vi": "Anh ta bị bắt quả tang buôn lậu ma túy."
+            },
+            {
+              "en": "Thousands of women are trafficked every year.",
+              "vi": "Hàng nghìn phụ nữ bị buôn bán mỗi năm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "trafficking (n)",
+    "trafficker (n)"
+  ],
+  "syn": [
+    "vehicles",
+    "congestion"
+  ],
+  "opp": [],
+  "note": "traffic KHÔNG đếm được: 'There is a lot of traffic' (KHÔNG 'many traffics'). 'Kẹt xe' = traffic jam / be stuck in traffic. 'Đèn giao thông' = traffic lights."
+}

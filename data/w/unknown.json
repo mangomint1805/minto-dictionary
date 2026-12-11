@@ -1,0 +1,98 @@
+{
+  "w": "unknown",
+  "uk": "/ʌnˈnəʊn/",
+  "us": "/ʌnˈnoʊn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT KNOWN",
+          "lv": "B1",
+          "def": "not known or not identified",
+          "vi": "không rõ, chưa biết",
+          "ex": [
+            {
+              "en": "The cause of the fire is still unknown.",
+              "vi": "Nguyên nhân vụ cháy vẫn chưa rõ."
+            },
+            {
+              "en": "He died at an unknown date.",
+              "vi": "Ông ấy mất vào một ngày không rõ."
+            }
+          ],
+          "pat": [
+            "unknown to sb"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + unknown",
+              "w": [
+                "largely",
+                "completely",
+                "still",
+                "virtually"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT FAMOUS",
+          "lv": "B2",
+          "def": "not famous",
+          "vi": "vô danh, không tên tuổi",
+          "ex": [
+            {
+              "en": "The film stars an unknown actor.",
+              "vi": "Bộ phim có một diễn viên vô danh đóng chính."
+            },
+            {
+              "en": "She was unknown before she won the prize.",
+              "vi": "Cô ấy chưa có tên tuổi trước khi đoạt giải."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: unknowns",
+      "senses": [
+        {
+          "gw": "UNKNOWN THING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "something that you do not know about",
+          "vi": "điều chưa biết, ẩn số",
+          "ex": [
+            {
+              "en": "There are still too many unknowns.",
+              "vi": "Vẫn còn quá nhiều điều chưa biết."
+            },
+            {
+              "en": "Fear of the unknown is natural.",
+              "vi": "Sợ điều chưa biết là chuyện tự nhiên."
+            }
+          ],
+          "pat": [
+            "the unknown"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "know (v)",
+    "known (adj)"
+  ],
+  "syn": [
+    "unidentified",
+    "obscure",
+    "anonymous"
+  ],
+  "opp": [
+    "known",
+    "famous"
+  ]
+}

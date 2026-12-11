@@ -1,0 +1,113 @@
+{
+  "w": "doctor",
+  "uk": "/ˈdɒk.tər/",
+  "us": "/ˈdɑːk.tɚ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: doctors",
+      "senses": [
+        {
+          "gw": "MEDICAL",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a person whose job is to treat people who are ill or hurt",
+          "vi": "bác sĩ",
+          "ex": [
+            {
+              "en": "You should see a doctor about that cough.",
+              "vi": "Bạn nên đi khám bác sĩ về chứng ho đó."
+            },
+            {
+              "en": "My sister wants to be a doctor.",
+              "vi": "Em gái tôi muốn trở thành bác sĩ."
+            }
+          ],
+          "pat": [
+            "go to the doctor('s)",
+            "see a doctor"
+          ],
+          "col": [
+            {
+              "t": "Động từ + doctor",
+              "w": [
+                "see",
+                "go to",
+                "visit",
+                "call",
+                "ask"
+              ]
+            },
+            {
+              "t": "Tính từ + doctor",
+              "w": [
+                "family",
+                "local",
+                "hospital",
+                "junior"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TITLE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who has the highest university degree (PhD)",
+          "vi": "tiến sĩ",
+          "ex": [
+            {
+              "en": "She's a Doctor of Philosophy.",
+              "vi": "Bà ấy là tiến sĩ."
+            },
+            {
+              "en": "Doctor Nam teaches history.",
+              "vi": "Tiến sĩ Nam dạy môn lịch sử."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "just what the doctor ordered",
+          "def": "exactly what you need",
+          "vi": "đúng thứ đang cần",
+          "ex": "A cold drink – just what the doctor ordered!"
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "doctored, doctored, doctoring",
+      "senses": [
+        {
+          "gw": "CHANGE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to change something, especially in order to deceive people",
+          "vi": "làm giả, sửa (giấy tờ, ảnh)",
+          "ex": [
+            {
+              "en": "The photo had been doctored.",
+              "vi": "Bức ảnh đã bị chỉnh sửa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "doctorate (n)",
+    "doctoral (adj)"
+  ],
+  "syn": [
+    "physician",
+    "GP",
+    "medic"
+  ],
+  "opp": [
+    "patient"
+  ],
+  "note": "\"đi khám bệnh\" = see a doctor / go to the doctor('s). Viết tắt Dr khi đứng trước tên: Dr Lan. \"tiến sĩ\" cũng gọi là Doctor/Dr."
+}

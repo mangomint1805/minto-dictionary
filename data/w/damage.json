@@ -1,0 +1,142 @@
+{
+  "w": "damage",
+  "uk": "/ˈdæm.ɪdʒ/",
+  "us": "/ˈdæm.ɪdʒ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "HARM",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "physical harm that makes something less useful, valuable or healthy",
+          "vi": "sự hư hại, thiệt hại, tổn hại",
+          "ex": [
+            {
+              "en": "The storm caused serious damage to the houses.",
+              "vi": "Cơn bão gây thiệt hại nặng cho nhà cửa."
+            },
+            {
+              "en": "Smoking can cause brain damage.",
+              "vi": "Hút thuốc có thể gây tổn thương não."
+            }
+          ],
+          "pat": [
+            "damage to sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + damage",
+              "w": [
+                "cause",
+                "do",
+                "suffer",
+                "repair",
+                "prevent"
+              ]
+            },
+            {
+              "t": "Tính từ + damage",
+              "w": [
+                "serious",
+                "severe",
+                "permanent",
+                "minor",
+                "environmental"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BAD EFFECT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "harm to someone's reputation, feelings, etc.",
+          "vi": "tổn hại (danh tiếng, tinh thần)",
+          "ex": [
+            {
+              "en": "The scandal did a lot of damage to his career.",
+              "vi": "Vụ bê bối gây tổn hại lớn cho sự nghiệp của ông ta."
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "C1",
+          "gram": "[plural]",
+          "def": "(damages) money that a court orders someone to pay for harm they caused",
+          "vi": "tiền bồi thường thiệt hại",
+          "ex": [
+            {
+              "en": "She was awarded $50,000 in damages.",
+              "vi": "Cô ấy được bồi thường 50.000 đô."
+            }
+          ],
+          "pat": [
+            "pay/claim damages"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the damage is done",
+          "def": "it is too late to stop the bad result",
+          "vi": "chuyện đã rồi",
+          "ex": "I said sorry, but the damage was done."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "damaged, damaged, damaging",
+      "senses": [
+        {
+          "gw": "HARM",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to harm or break something",
+          "vi": "làm hư hại, làm hỏng, gây tổn hại",
+          "ex": [
+            {
+              "en": "The car was badly damaged in the accident.",
+              "vi": "Chiếc xe bị hư hỏng nặng trong vụ tai nạn."
+            },
+            {
+              "en": "Too much sun can damage your skin.",
+              "vi": "Nắng quá nhiều có thể làm hại da."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + damage",
+              "w": [
+                "badly",
+                "seriously",
+                "severely",
+                "slightly",
+                "permanently"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "damaging (adj)",
+    "damaged (adj)"
+  ],
+  "syn": [
+    "harm",
+    "injury",
+    "destruction",
+    "hurt (v)"
+  ],
+  "opp": [
+    "repair",
+    "fix"
+  ],
+  "note": "damage (danh từ, nghĩa thiệt hại) không đếm được: KHÔNG nói \"a damage\" hay \"damages\" (damages = tiền bồi thường). damage dùng cho đồ vật/cơ quan; người bị thương thì dùng injure/hurt."
+}

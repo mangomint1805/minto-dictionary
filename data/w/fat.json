@@ -1,0 +1,174 @@
+{
+  "w": "fat",
+  "uk": "/fæt/",
+  "us": "/fæt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "fatter, fattest",
+      "senses": [
+        {
+          "gw": "PERSON/ANIMAL",
+          "lv": "A1",
+          "def": "having a lot of flesh on the body; weighing too much",
+          "vi": "béo, mập",
+          "ex": [
+            {
+              "en": "My cat is getting fat.",
+              "vi": "Con mèo của tôi đang béo ra."
+            },
+            {
+              "en": "He was a bit fat as a child.",
+              "vi": "Hồi nhỏ anh ấy hơi mập."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + fat",
+              "w": [
+                "get",
+                "become",
+                "look"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "THICK",
+          "lv": "B2",
+          "def": "thick or large",
+          "vi": "dày, to, dày cộp",
+          "ex": [
+            {
+              "en": "a fat book",
+              "vi": "một cuốn sách dày cộp"
+            },
+            {
+              "en": "He was smoking a fat cigar.",
+              "vi": "Ông ta đang hút một điếu xì gà to."
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "(informal) large in amount",
+          "vi": "(tiền) kếch xù, lớn",
+          "ex": [
+            {
+              "en": "She earns a fat salary.",
+              "vi": "Cô ấy kiếm được mức lương kếch xù."
+            },
+            {
+              "en": "a fat profit",
+              "vi": "khoản lợi nhuận lớn"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "fat chance",
+          "def": "(informal) used to say something is very unlikely",
+          "vi": "còn khuya, chẳng đời nào",
+          "ex": "Will he pay me back? Fat chance!"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fats",
+      "senses": [
+        {
+          "gw": "IN BODY",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the soft substance under the skin of people and animals that stores energy",
+          "vi": "mỡ (cơ thể)",
+          "ex": [
+            {
+              "en": "Exercise helps you burn fat.",
+              "vi": "Tập thể dục giúp bạn đốt mỡ."
+            },
+            {
+              "en": "Cut the fat off the meat.",
+              "vi": "Cắt bỏ phần mỡ khỏi miếng thịt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + fat",
+              "w": [
+                "burn",
+                "lose",
+                "cut off"
+              ]
+            },
+            {
+              "t": "danh từ/Tính từ + fat",
+              "w": [
+                "body",
+                "belly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN FOOD",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a substance in food or used in cooking, such as oil or butter",
+          "vi": "chất béo",
+          "ex": [
+            {
+              "en": "This yoghurt is low in fat.",
+              "vi": "Sữa chua này ít chất béo."
+            },
+            {
+              "en": "Try to eat less fat and sugar.",
+              "vi": "Cố gắng ăn ít chất béo và đường."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fat",
+              "w": [
+                "low",
+                "high",
+                "saturated",
+                "animal",
+                "vegetable"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the fat is in the fire",
+          "def": "something has happened that will cause trouble",
+          "vi": "chuyện lớn rồi, sắp có rắc rối",
+          "ex": "Now the fat's in the fire — the boss has found out."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fatty (adj)",
+    "fatten (v)",
+    "fattening (adj)"
+  ],
+  "syn": [
+    "overweight",
+    "plump",
+    "thick"
+  ],
+  "opp": [
+    "thin",
+    "slim",
+    "lean"
+  ],
+  "note": "Nói thẳng ai đó 'fat' là thô lỗ. Lịch sự hơn: a bit overweight, plump, big. 'Ít béo' = low-fat (low-fat milk)."
+}

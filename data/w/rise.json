@@ -1,0 +1,230 @@
+{
+  "w": "rise",
+  "uk": "/raɪz/",
+  "us": "/raɪz/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "rose, risen, rising",
+      "senses": [
+        {
+          "gw": "INCREASE",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to increase in number, amount or level",
+          "vi": "tăng lên",
+          "ex": [
+            {
+              "en": "Prices rose by 5% last year.",
+              "vi": "Giá cả tăng 5% năm ngoái."
+            },
+            {
+              "en": "The temperature will rise to 38 degrees.",
+              "vi": "Nhiệt độ sẽ tăng lên 38 độ."
+            }
+          ],
+          "pat": [
+            "rise by + số lượng",
+            "rise to/from + mức"
+          ],
+          "col": [
+            {
+              "t": "rise + trạng từ",
+              "w": [
+                "sharply",
+                "steadily",
+                "slightly",
+                "dramatically"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GO UP",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to move upwards",
+          "vi": "bay lên, dâng lên",
+          "ex": [
+            {
+              "en": "Smoke rose from the chimney.",
+              "vi": "Khói bốc lên từ ống khói."
+            },
+            {
+              "en": "The water level is rising.",
+              "vi": "Mực nước đang dâng."
+            }
+          ]
+        },
+        {
+          "gw": "SUN/MOON",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "(of the sun or moon) to appear in the sky",
+          "vi": "mọc (mặt trời, mặt trăng)",
+          "ex": [
+            {
+              "en": "The sun rises in the east.",
+              "vi": "Mặt trời mọc ở đằng đông."
+            }
+          ]
+        },
+        {
+          "gw": "STAND",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(formal) to stand up, or to get out of bed",
+          "vi": "đứng dậy, thức dậy",
+          "ex": [
+            {
+              "en": "He rose from his chair to greet us.",
+              "vi": "Ông ấy đứng dậy khỏi ghế để chào chúng tôi."
+            },
+            {
+              "en": "She rises early every morning.",
+              "vi": "Sáng nào bà ấy cũng dậy sớm."
+            }
+          ]
+        },
+        {
+          "gw": "BECOME SUCCESSFUL",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to become more important, successful or powerful",
+          "vi": "thăng tiến, vươn lên",
+          "ex": [
+            {
+              "en": "She rose to become director.",
+              "vi": "Cô ấy thăng tiến lên chức giám đốc."
+            },
+            {
+              "en": "He rose to fame in the 1990s.",
+              "vi": "Anh ấy nổi tiếng vào thập niên 1990."
+            }
+          ],
+          "pat": [
+            "rise to fame/power",
+            "rise to the top"
+          ]
+        },
+        {
+          "gw": "FIGHT",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to start fighting against a government or ruler",
+          "vi": "nổi dậy",
+          "ex": [
+            {
+              "en": "The people rose against the king.",
+              "vi": "Nhân dân nổi dậy chống lại nhà vua."
+            }
+          ],
+          "pat": [
+            "rise up (against sb)"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "rise to the challenge/occasion",
+          "def": "to deal well with a difficult situation",
+          "vi": "đương đầu tốt với thử thách",
+          "ex": "The young team rose to the challenge."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rises",
+      "senses": [
+        {
+          "gw": "INCREASE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an increase in number, amount or level",
+          "vi": "sự tăng",
+          "ex": [
+            {
+              "en": "a sharp rise in prices",
+              "vi": "sự tăng giá mạnh"
+            },
+            {
+              "en": "a rise in unemployment",
+              "vi": "sự gia tăng thất nghiệp"
+            }
+          ],
+          "pat": [
+            "rise in sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + rise",
+              "w": [
+                "sharp",
+                "steady",
+                "slight",
+                "dramatic",
+                "sudden"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PAY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(UK) an increase in pay; (US) raise",
+          "vi": "sự tăng lương",
+          "ex": [
+            {
+              "en": "I got a pay rise this year.",
+              "vi": "Năm nay tôi được tăng lương."
+            }
+          ]
+        },
+        {
+          "gw": "SUCCESS",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "the process of becoming more important or successful",
+          "vi": "sự vươn lên, sự nổi lên",
+          "ex": [
+            {
+              "en": "the rise of social media",
+              "vi": "sự trỗi dậy của mạng xã hội"
+            },
+            {
+              "en": "his rise to power",
+              "vi": "việc ông ta lên nắm quyền"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "give rise to sth",
+          "def": "to cause something",
+          "vi": "gây ra, làm nảy sinh",
+          "ex": "The decision gave rise to many complaints."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rising (adj)",
+    "arise (v)",
+    "sunrise (n)"
+  ],
+  "syn": [
+    "increase",
+    "go up",
+    "climb"
+  ],
+  "opp": [
+    "fall",
+    "drop",
+    "decline"
+  ],
+  "note": "Rise là NỘI động từ (không có tân ngữ): Prices rose. Muốn \"làm tăng\" dùng raise: They raised prices. Bài IELTS Task 1: \"rise sharply\", \"a sharp rise\"."
+}

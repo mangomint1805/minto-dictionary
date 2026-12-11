@@ -1,0 +1,130 @@
+{
+  "w": "mail",
+  "uk": "/meɪl/",
+  "us": "/meɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LETTERS",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "letters and parcels that are sent and delivered by post",
+          "vi": "thư từ, bưu phẩm",
+          "ex": [
+            {
+              "en": "Has the mail arrived yet?",
+              "vi": "Thư đến chưa?"
+            },
+            {
+              "en": "I sent the package by mail.",
+              "vi": "Tôi gửi gói hàng qua đường bưu điện."
+            }
+          ],
+          "pat": [
+            "by mail",
+            "in the mail"
+          ],
+          "col": [
+            {
+              "t": "Động từ + mail",
+              "w": [
+                "get",
+                "receive",
+                "send",
+                "open",
+                "check"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EMAIL",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "email",
+          "vi": "thư điện tử",
+          "ex": [
+            {
+              "en": "Check your mail for the confirmation.",
+              "vi": "Kiểm tra hộp thư để xem xác nhận."
+            },
+            {
+              "en": "I've got lots of junk mail today.",
+              "vi": "Hôm nay tôi nhận cả đống thư rác."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + mail",
+              "w": [
+                "junk",
+                "voice",
+                "e-"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SYSTEM",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the system for sending and delivering letters and parcels",
+          "vi": "hệ thống bưu chính",
+          "ex": [
+            {
+              "en": "The mail is slow during the holidays.",
+              "vi": "Bưu điện giao chậm vào dịp lễ."
+            },
+            {
+              "en": "Your card must have got lost in the mail.",
+              "vi": "Chắc tấm thiệp của bạn bị thất lạc khi gửi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "mailed, mailed, mailing",
+      "senses": [
+        {
+          "gw": "SEND",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "(mainly US) to send a letter or parcel by post, or to send an email",
+          "vi": "gửi thư (qua bưu điện, email)",
+          "ex": [
+            {
+              "en": "I'll mail you the documents tomorrow.",
+              "vi": "Ngày mai tôi sẽ gửi tài liệu cho bạn."
+            },
+            {
+              "en": "Please mail the form to this address.",
+              "vi": "Vui lòng gửi mẫu đơn đến địa chỉ này."
+            }
+          ],
+          "pat": [
+            "mail sb sth",
+            "mail sth to sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mailbox (n)",
+    "mailman (n)",
+    "email (n, v)",
+    "mailing list (n)"
+  ],
+  "syn": [
+    "post",
+    "letters",
+    "send"
+  ],
+  "opp": [],
+  "note": "mail chủ yếu Anh-Mỹ; Anh-Anh hay dùng post. mail là danh từ không đếm được: ✗ \"a mail\" → ✓ a letter / an email."
+}

@@ -1,0 +1,175 @@
+{
+  "w": "kick",
+  "uk": "/kɪk/",
+  "us": "/kɪk/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "kicked, kicked, kicking",
+      "senses": [
+        {
+          "gw": "HIT WITH FOOT",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to hit someone or something with your foot",
+          "vi": "đá",
+          "ex": [
+            {
+              "en": "He kicked the ball into the net.",
+              "vi": "Anh ấy đá bóng vào lưới."
+            },
+            {
+              "en": "Stop kicking your sister!",
+              "vi": "Đừng đá em gái con nữa!"
+            }
+          ],
+          "col": [
+            {
+              "t": "kick + danh từ",
+              "w": [
+                "the ball",
+                "the door",
+                "a goal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MOVE LEGS",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to move your legs strongly, for example when swimming",
+          "vi": "đạp (chân)",
+          "ex": [
+            {
+              "en": "The baby was kicking happily.",
+              "vi": "Em bé đang đạp chân vui vẻ."
+            },
+            {
+              "en": "Kick your legs to swim faster.",
+              "vi": "Đạp chân để bơi nhanh hơn."
+            }
+          ]
+        },
+        {
+          "gw": "STOP HABIT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(informal) to stop a bad habit",
+          "vi": "cai, bỏ (thói quen xấu)",
+          "ex": [
+            {
+              "en": "He finally kicked his smoking habit.",
+              "vi": "Cuối cùng anh ấy cũng bỏ được thuốc lá."
+            },
+            {
+              "en": "It's hard to kick the habit.",
+              "vi": "Bỏ thói quen thì khó lắm."
+            }
+          ],
+          "pat": [
+            "kick the habit"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "kick off",
+          "def": "(of a football match or event) to start",
+          "vi": "bắt đầu, giao bóng",
+          "ex": "The match kicks off at 7 p.m."
+        },
+        {
+          "p": "kick sb out",
+          "def": "to force someone to leave",
+          "vi": "đuổi ai ra",
+          "ex": "He was kicked out of the club."
+        },
+        {
+          "p": "kick in",
+          "def": "to start to have an effect",
+          "vi": "bắt đầu có tác dụng",
+          "ex": "The medicine should kick in soon."
+        },
+        {
+          "p": "kick yourself",
+          "def": "to be annoyed with yourself for a mistake",
+          "vi": "tự trách mình",
+          "ex": "I could kick myself for forgetting her birthday."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: kicks",
+      "senses": [
+        {
+          "gw": "HIT WITH FOOT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a movement of hitting something with your foot",
+          "vi": "cú đá",
+          "ex": [
+            {
+              "en": "He gave the door a kick.",
+              "vi": "Anh ấy đá vào cửa một cái."
+            },
+            {
+              "en": "They won the match with a late penalty kick.",
+              "vi": "Họ thắng trận nhờ quả phạt đền phút cuối."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + kick",
+              "w": [
+                "penalty",
+                "free",
+                "corner"
+              ]
+            },
+            {
+              "t": "Động từ + kick",
+              "w": [
+                "give sth",
+                "take"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EXCITEMENT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(informal) a feeling of excitement and pleasure",
+          "vi": "sự thích thú, cảm giác phấn khích",
+          "ex": [
+            {
+              "en": "He gets a kick out of driving fast.",
+              "vi": "Anh ta thích thú khi lái xe nhanh."
+            },
+            {
+              "en": "She climbs mountains just for kicks.",
+              "vi": "Cô ấy leo núi chỉ cho vui."
+            }
+          ],
+          "pat": [
+            "get a kick out of sth",
+            "for kicks"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "kicker (n)",
+    "kick-off (n)"
+  ],
+  "syn": [
+    "boot",
+    "punt"
+  ],
+  "opp": [],
+  "note": "\"Đá bóng\" (môn thể thao) = play football; kick the ball là hành động đá vào quả bóng."
+}

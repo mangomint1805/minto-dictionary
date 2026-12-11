@@ -1,0 +1,160 @@
+{
+  "w": "drink",
+  "uk": "/drɪŋk/",
+  "us": "/drɪŋk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "drank, drunk, drinking",
+      "senses": [
+        {
+          "gw": "LIQUID",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to take liquid into your mouth and swallow it",
+          "vi": "uống",
+          "ex": [
+            {
+              "en": "You should drink more water.",
+              "vi": "Bạn nên uống nhiều nước hơn."
+            },
+            {
+              "en": "What would you like to drink?",
+              "vi": "Bạn muốn uống gì?"
+            }
+          ],
+          "pat": [
+            "drink sth"
+          ],
+          "col": [
+            {
+              "t": "Drink + danh từ",
+              "w": [
+                "water",
+                "coffee",
+                "tea",
+                "milk",
+                "beer"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ALCOHOL",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to drink alcohol, especially regularly or too much",
+          "vi": "uống rượu bia",
+          "ex": [
+            {
+              "en": "He doesn't drink or smoke.",
+              "vi": "Anh ấy không uống rượu cũng không hút thuốc."
+            },
+            {
+              "en": "Don't drink and drive.",
+              "vi": "Đã uống rượu bia thì không lái xe."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + drink",
+              "w": [
+                "heavily",
+                "a lot",
+                "too much",
+                "socially"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "drink to sb/sth",
+          "def": "to wish someone success, health, etc. before drinking",
+          "vi": "nâng ly chúc mừng",
+          "ex": "Let's drink to the happy couple!"
+        },
+        {
+          "p": "drink up",
+          "def": "to finish your drink",
+          "vi": "uống cạn",
+          "ex": "Drink up – it's time to go."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: drinks",
+      "senses": [
+        {
+          "gw": "LIQUID",
+          "lv": "A1",
+          "gram": "[C or U]",
+          "def": "liquid for drinking, or an amount of liquid that you drink",
+          "vi": "đồ uống, thức uống",
+          "ex": [
+            {
+              "en": "Can I have a drink of water?",
+              "vi": "Cho tôi xin một ly nước nhé?"
+            },
+            {
+              "en": "Food and drink are not allowed in the library.",
+              "vi": "Không được mang đồ ăn thức uống vào thư viện."
+            }
+          ],
+          "pat": [
+            "a drink of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + drink",
+              "w": [
+                "cold",
+                "hot",
+                "soft",
+                "fizzy",
+                "energy"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ALCOHOL",
+          "lv": "A2",
+          "gram": "[C or U]",
+          "def": "alcohol, or a glass of alcohol",
+          "vi": "rượu bia, ly rượu",
+          "ex": [
+            {
+              "en": "Let's go out for a drink after work.",
+              "vi": "Tan làm đi làm vài ly đi."
+            },
+            {
+              "en": "He's had too much to drink.",
+              "vi": "Anh ấy uống quá nhiều rồi."
+            }
+          ],
+          "pat": [
+            "go (out) for a drink",
+            "have a drink"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "drinker (n)",
+    "drunk (adj)",
+    "drinkable (adj)",
+    "drinking (n)"
+  ],
+  "syn": [
+    "beverage",
+    "sip",
+    "swallow"
+  ],
+  "opp": [],
+  "note": "drink – drank – drunk. Tính từ drunk = say rượu. Trong tiếng Anh, \"drink\" không có tân ngữ thường hiểu là uống rượu: \"Does he drink?\" = Anh ấy có nhậu không? Uống thuốc dùng take medicine (KHÔNG nói \"drink medicine\")."
+}

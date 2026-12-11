@@ -1,0 +1,121 @@
+{
+  "w": "ban",
+  "uk": "/bæn/",
+  "us": "/bæn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "banned, banned, banning",
+      "senses": [
+        {
+          "gw": "FORBID",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to officially say that something must not be done, sold or used",
+          "vi": "cấm",
+          "ex": [
+            {
+              "en": "Smoking is banned in all restaurants.",
+              "vi": "Hút thuốc bị cấm ở tất cả nhà hàng."
+            },
+            {
+              "en": "The government banned plastic bags.",
+              "vi": "Chính phủ đã cấm túi ni lông."
+            }
+          ],
+          "pat": [
+            "ban sth",
+            "ban sb from (doing) sth"
+          ],
+          "col": [
+            {
+              "t": "ban + trạng từ",
+              "w": [
+                "completely",
+                "officially"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STOP SB",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to officially say that someone is not allowed to do something or go somewhere",
+          "vi": "cấm (ai làm gì)",
+          "ex": [
+            {
+              "en": "He was banned from driving for a year.",
+              "vi": "Anh ta bị cấm lái xe một năm."
+            },
+            {
+              "en": "The player was banned for three matches.",
+              "vi": "Cầu thủ bị treo giò ba trận."
+            }
+          ],
+          "pat": [
+            "ban sb from (doing) sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "RULE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an official rule that says something is not allowed",
+          "vi": "lệnh cấm",
+          "ex": [
+            {
+              "en": "There is a ban on fireworks in the city.",
+              "vi": "Thành phố có lệnh cấm đốt pháo."
+            },
+            {
+              "en": "The government lifted the ban last month.",
+              "vi": "Chính phủ đã dỡ bỏ lệnh cấm vào tháng trước."
+            }
+          ],
+          "pat": [
+            "a ban on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + ban",
+              "w": [
+                "impose",
+                "introduce",
+                "lift",
+                "break",
+                "support"
+              ]
+            },
+            {
+              "t": "Tính từ + ban",
+              "w": [
+                "total",
+                "complete",
+                "temporary",
+                "outright"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "forbid",
+    "prohibit",
+    "bar"
+  ],
+  "opp": [
+    "allow",
+    "permit"
+  ],
+  "note": "Cấm ai làm gì: ban sb FROM doing sth (KHÔNG “ban sb to do sth”). Lệnh cấm việc gì: a ban ON sth."
+}

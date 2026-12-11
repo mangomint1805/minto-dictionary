@@ -1,0 +1,103 @@
+{
+  "w": "patient",
+  "uk": "/ˈpeɪ.ʃənt/",
+  "us": "/ˈpeɪ.ʃənt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: patients",
+      "senses": [
+        {
+          "gw": "ILL PERSON",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person who is receiving medical care",
+          "vi": "bệnh nhân",
+          "ex": [
+            {
+              "en": "The doctor sees about forty patients a day.",
+              "vi": "Bác sĩ khám khoảng bốn mươi bệnh nhân mỗi ngày."
+            },
+            {
+              "en": "Hospital patients need plenty of rest.",
+              "vi": "Bệnh nhân nằm viện cần nghỉ ngơi nhiều."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + patient",
+              "w": [
+                "cancer",
+                "heart",
+                "elderly",
+                "hospital"
+              ]
+            },
+            {
+              "t": "Động từ + patient",
+              "w": [
+                "treat",
+                "examine",
+                "see",
+                "care for",
+                "admit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CALM",
+          "lv": "B1",
+          "def": "able to wait or deal with problems calmly without becoming annoyed",
+          "vi": "kiên nhẫn, nhẫn nại",
+          "ex": [
+            {
+              "en": "Please be patient – the doctor will see you soon.",
+              "vi": "Xin hãy kiên nhẫn – bác sĩ sẽ khám cho bạn ngay."
+            },
+            {
+              "en": "She's very patient with young children.",
+              "vi": "Cô ấy rất kiên nhẫn với trẻ nhỏ."
+            }
+          ],
+          "pat": [
+            "patient with sb",
+            "be patient"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + patient",
+              "w": [
+                "very",
+                "extremely",
+                "incredibly"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "patience (n)",
+    "patiently (adv)",
+    "impatient (adj)",
+    "outpatient (n)",
+    "inpatient (n)"
+  ],
+  "syn": [
+    "sufferer",
+    "calm",
+    "tolerant"
+  ],
+  "opp": [
+    "impatient"
+  ],
+  "note": "Kiên nhẫn VỚI ai: \"patient WITH sb\" (KHÔNG dùng \"to\"). Danh từ \"sự kiên nhẫn\" là patience: \"lose your patience\" (mất kiên nhẫn)."
+}

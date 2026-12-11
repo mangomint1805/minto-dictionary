@@ -1,0 +1,121 @@
+{
+  "w": "document",
+  "uk": "/ˈdɒk.jə.mənt/",
+  "us": "/ˈdɑː.kjə.mənt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: documents",
+      "senses": [
+        {
+          "gw": "PAPER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a paper or set of papers with official information on it",
+          "vi": "tài liệu, giấy tờ, văn bản",
+          "ex": [
+            {
+              "en": "Please bring your passport and other travel documents.",
+              "vi": "Vui lòng mang hộ chiếu và các giấy tờ đi lại khác."
+            },
+            {
+              "en": "He signed the document without reading it.",
+              "vi": "Anh ta ký văn bản mà không đọc."
+            },
+            {
+              "en": "These documents are confidential.",
+              "vi": "Những tài liệu này là tuyệt mật."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + document",
+              "w": [
+                "official",
+                "legal",
+                "important",
+                "original",
+                "confidential"
+              ]
+            },
+            {
+              "t": "Động từ + document",
+              "w": [
+                "sign",
+                "read",
+                "prepare",
+                "submit",
+                "send"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a piece of text that you write and save on a computer",
+          "vi": "tài liệu, tệp văn bản",
+          "ex": [
+            {
+              "en": "Save the document before you close it.",
+              "vi": "Hãy lưu tài liệu trước khi đóng."
+            },
+            {
+              "en": "I'll send you the Word document by email.",
+              "vi": "Tôi sẽ gửi bạn file Word qua email."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + document",
+              "w": [
+                "open",
+                "save",
+                "edit",
+                "print",
+                "share"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "documents, documented, documenting (đọc /ˈdɒk.jə.ment/)",
+      "senses": [
+        {
+          "gw": "RECORD",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to record the details of something in writing, photos, film, etc.",
+          "vi": "ghi lại, ghi chép, làm tư liệu",
+          "ex": [
+            {
+              "en": "The film documents the life of farmers in the Mekong Delta.",
+              "vi": "Bộ phim ghi lại cuộc sống của nông dân miền Tây."
+            },
+            {
+              "en": "These problems are well documented.",
+              "vi": "Những vấn đề này đã được ghi nhận đầy đủ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "documentary (n, adj)",
+    "documentation (n)"
+  ],
+  "syn": [
+    "paper",
+    "file",
+    "record",
+    "certificate"
+  ],
+  "opp": [],
+  "note": "Document là danh từ đếm được (a document, documents), khác information (không đếm được). Phim tài liệu = documentary."
+}

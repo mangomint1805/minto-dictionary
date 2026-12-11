@@ -1,0 +1,160 @@
+{
+  "w": "counter",
+  "uk": "/ˈkaʊn.tər/",
+  "us": "/ˈkaʊn.t̬ɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "IN SHOP",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a long, flat surface in a shop, bank or café where people are served",
+          "vi": "quầy",
+          "ex": [
+            {
+              "en": "Please pay at the counter.",
+              "vi": "Vui lòng thanh toán tại quầy."
+            },
+            {
+              "en": "The woman behind the counter smiled at me.",
+              "vi": "Người phụ nữ đứng sau quầy mỉm cười với tôi."
+            }
+          ],
+          "pat": [
+            "at/behind the counter"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + counter",
+              "w": [
+                "check-in",
+                "information",
+                "ticket",
+                "cheese",
+                "bar"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN KITCHEN",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(US) a flat surface in a kitchen where you prepare food",
+          "vi": "mặt bếp, kệ bếp",
+          "ex": [
+            {
+              "en": "Leave the dishes on the counter.",
+              "vi": "Để bát đĩa trên mặt bếp nhé."
+            },
+            {
+              "en": "She wiped the kitchen counter.",
+              "vi": "Cô ấy lau mặt bếp."
+            }
+          ]
+        },
+        {
+          "gw": "IN GAME",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small round object used in some board games",
+          "vi": "quân cờ (trò chơi bàn cờ)",
+          "ex": [
+            {
+              "en": "Move your counter forward three spaces.",
+              "vi": "Đi quân của bạn lên ba ô."
+            }
+          ]
+        },
+        {
+          "gw": "DEVICE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a machine or device that counts something",
+          "vi": "máy đếm, bộ đếm",
+          "ex": [
+            {
+              "en": "The website has a visitor counter.",
+              "vi": "Trang web có bộ đếm lượt truy cập."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "over the counter",
+          "def": "bought without a doctor's written order",
+          "vi": "(thuốc) mua không cần đơn",
+          "ex": "You can buy this medicine over the counter."
+        },
+        {
+          "p": "under the counter",
+          "def": "secretly and illegally",
+          "vi": "lén lút, bất hợp pháp",
+          "ex": "They were selling cigarettes under the counter."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "countered, countered, countering",
+      "senses": [
+        {
+          "gw": "REPLY",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to answer or react to something with an opposite opinion or action",
+          "vi": "đáp trả, phản bác",
+          "ex": [
+            {
+              "en": "He countered that the plan was too expensive.",
+              "vi": "Anh ấy phản bác rằng kế hoạch quá tốn kém."
+            },
+            {
+              "en": "The government countered the criticism with new figures.",
+              "vi": "Chính phủ đáp trả lời chỉ trích bằng số liệu mới."
+            }
+          ],
+          "pat": [
+            "counter that…",
+            "counter sth with sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "OPPOSITE",
+          "lv": "C2",
+          "def": "in the opposite direction or in a way that is against something",
+          "vi": "ngược lại, trái với",
+          "ex": [
+            {
+              "en": "His actions run counter to his words.",
+              "vi": "Hành động của anh ta đi ngược với lời nói."
+            }
+          ],
+          "pat": [
+            "run/go counter to sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "count (v)",
+    "counterpart (n)",
+    "countless (adj)"
+  ],
+  "syn": [
+    "desk",
+    "worktop"
+  ],
+  "opp": [],
+  "note": "Thuốc không kê đơn gọi là over-the-counter (OTC) medicine."
+}

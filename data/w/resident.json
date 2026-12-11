@@ -1,0 +1,107 @@
+{
+  "w": "resident",
+  "uk": "/ˈrez.ɪ.dənt/",
+  "us": "/ˈrez.ɪ.dənt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: residents",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person who lives in a particular place",
+          "vi": "cư dân, người dân",
+          "ex": [
+            {
+              "en": "Local residents complained about the noise.",
+              "vi": "Cư dân địa phương phàn nàn về tiếng ồn."
+            },
+            {
+              "en": "The building has over 200 residents.",
+              "vi": "Tòa nhà có hơn 200 cư dân."
+            },
+            {
+              "en": "Parking is for residents only.",
+              "vi": "Chỗ đỗ xe chỉ dành cho cư dân."
+            }
+          ],
+          "pat": [
+            "a resident of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + resident",
+              "w": [
+                "local",
+                "permanent",
+                "long-term",
+                "foreign",
+                "elderly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DOCTOR",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(US) a doctor who is getting special training in a hospital",
+          "vi": "bác sĩ nội trú",
+          "ex": [
+            {
+              "en": "She is a resident at a hospital in Boston.",
+              "vi": "Cô ấy là bác sĩ nội trú ở một bệnh viện tại Boston."
+            },
+            {
+              "en": "The resident checked on the patient.",
+              "vi": "Bác sĩ nội trú đến kiểm tra bệnh nhân."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "LIVING",
+          "lv": "B2",
+          "def": "living or staying in a particular place",
+          "vi": "cư trú, thường trú",
+          "ex": [
+            {
+              "en": "He is now resident in Singapore.",
+              "vi": "Hiện anh ấy cư trú ở Singapore."
+            },
+            {
+              "en": "The hotel has a resident band.",
+              "vi": "Khách sạn có ban nhạc thường trực."
+            }
+          ],
+          "pat": [
+            "be resident in + nơi chốn"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reside (v)",
+    "residence (n)",
+    "residential (adj)"
+  ],
+  "syn": [
+    "inhabitant",
+    "citizen",
+    "local",
+    "occupant"
+  ],
+  "opp": [
+    "visitor",
+    "tourist"
+  ],
+  "note": "Phân biệt: resident (cư dân) – residence (nơi ở, trang trọng) – residential (thuộc khu dân cư: residential area)."
+}

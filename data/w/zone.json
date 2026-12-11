@@ -1,0 +1,122 @@
+{
+  "w": "zone",
+  "uk": "/zəʊn/",
+  "us": "/zoʊn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: zones",
+      "senses": [
+        {
+          "gw": "AREA",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an area that has a particular character or is used for a particular purpose",
+          "vi": "vùng, khu vực",
+          "ex": [
+            {
+              "en": "This is a no-parking zone.",
+              "vi": "Đây là khu vực cấm đỗ xe."
+            },
+            {
+              "en": "The town is in an earthquake zone.",
+              "vi": "Thị trấn nằm trong vùng động đất."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + zone",
+              "w": [
+                "war",
+                "danger",
+                "time",
+                "industrial",
+                "no-parking",
+                "pedestrian"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TIME",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(time zone) one of the areas of the world that has its own time",
+          "vi": "múi giờ",
+          "ex": [
+            {
+              "en": "London and Hanoi are in different time zones.",
+              "vi": "London và Hà Nội ở khác múi giờ."
+            },
+            {
+              "en": "Changing time zones makes me tired.",
+              "vi": "Đổi múi giờ làm tôi mệt."
+            }
+          ],
+          "pat": [
+            "time zone"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "comfort zone",
+          "def": "a situation where you feel safe and relaxed",
+          "vi": "vùng an toàn",
+          "ex": "Try to step out of your comfort zone."
+        },
+        {
+          "p": "in the zone",
+          "def": "completely focused on what you are doing",
+          "vi": "tập trung cao độ, nhập tâm",
+          "ex": "When he plays the piano, he's in the zone."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "zoned, zoned, zoning",
+      "senses": [
+        {
+          "gw": "PLAN LAND",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to officially say that an area will be used for a particular purpose",
+          "vi": "quy hoạch, khoanh vùng",
+          "ex": [
+            {
+              "en": "The land was zoned for housing.",
+              "vi": "Khu đất được quy hoạch làm nhà ở."
+            },
+            {
+              "en": "This area is zoned as industrial.",
+              "vi": "Khu vực này được quy hoạch là khu công nghiệp."
+            }
+          ],
+          "pat": [
+            "be zoned for/as sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "zone out",
+          "def": "(informal) to stop paying attention",
+          "vi": "lơ đãng, thả hồn",
+          "ex": "Sorry, I zoned out for a second – what did you say?"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "zoning (n)"
+  ],
+  "syn": [
+    "area",
+    "region",
+    "district",
+    "sector"
+  ],
+  "opp": []
+}

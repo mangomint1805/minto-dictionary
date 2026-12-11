@@ -1,0 +1,108 @@
+{
+  "w": "motor",
+  "uk": "/ˈməʊ.tər/",
+  "us": "/ˈmoʊ.t̬ɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: motors",
+      "senses": [
+        {
+          "gw": "ENGINE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the part of a machine that uses electricity or fuel to make it move",
+          "vi": "động cơ, mô-tơ",
+          "ex": [
+            {
+              "en": "The fan has a small electric motor.",
+              "vi": "Cái quạt có một mô-tơ điện nhỏ."
+            },
+            {
+              "en": "He switched off the boat's motor.",
+              "vi": "Anh ấy tắt máy thuyền."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + motor",
+              "w": [
+                "electric",
+                "powerful",
+                "small"
+              ]
+            },
+            {
+              "t": "Động từ + motor",
+              "w": [
+                "start",
+                "switch on",
+                "switch off",
+                "turn off"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "VEHICLES",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "connected with cars and other road vehicles",
+          "vi": "(thuộc) xe cơ giới, ô tô",
+          "ex": [
+            {
+              "en": "He works in the motor industry.",
+              "vi": "Anh ấy làm trong ngành ô tô."
+            },
+            {
+              "en": "There was a motor accident on the highway.",
+              "vi": "Có tai nạn xe trên đường cao tốc."
+            }
+          ],
+          "col": [
+            {
+              "t": "motor + danh từ",
+              "w": [
+                "industry",
+                "vehicle",
+                "racing",
+                "show",
+                "insurance"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BODY MOVEMENT",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "connected with movement of the body",
+          "vi": "(thuộc) vận động",
+          "ex": [
+            {
+              "en": "Young children are still developing motor skills.",
+              "vi": "Trẻ nhỏ vẫn đang phát triển kỹ năng vận động."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "motorist (n)",
+    "motorbike (n)",
+    "motorcycle (n)",
+    "motorway (n)"
+  ],
+  "syn": [
+    "engine"
+  ],
+  "opp": [],
+  "note": "motor thường cho máy điện/máy nhỏ; engine cho xe, máy bay. 'Xe máy' là motorbike/motorcycle, không phải 'motor'."
+}

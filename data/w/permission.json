@@ -1,0 +1,95 @@
+{
+  "w": "permission",
+  "uk": "/pəˈmɪʃ.ən/",
+  "us": "/pɚˈmɪʃ.ən/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ALLOW",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the act of allowing someone to do something",
+          "vi": "sự cho phép",
+          "ex": [
+            {
+              "en": "You need permission to park here.",
+              "vi": "Bạn cần được phép mới được đỗ xe ở đây."
+            },
+            {
+              "en": "Did you ask your parents for permission?",
+              "vi": "Con đã xin phép bố mẹ chưa?"
+            },
+            {
+              "en": "He took the photos without permission.",
+              "vi": "Anh ta chụp ảnh mà không xin phép."
+            }
+          ],
+          "pat": [
+            "permission to do sth",
+            "permission for sth",
+            "ask (sb) for permission",
+            "with/without (sb's) permission"
+          ],
+          "col": [
+            {
+              "t": "Động từ + permission",
+              "w": [
+                "ask for",
+                "get",
+                "give",
+                "grant",
+                "refuse",
+                "need"
+              ]
+            },
+            {
+              "t": "Tính từ + permission",
+              "w": [
+                "special",
+                "written",
+                "official",
+                "parental"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DOCUMENT",
+          "lv": "B2",
+          "gram": "[C usually plural]",
+          "def": "an official document that allows you to do something",
+          "vi": "giấy phép",
+          "ex": [
+            {
+              "en": "The builders are still waiting for planning permissions.",
+              "vi": "Bên xây dựng vẫn đang chờ giấy phép xây dựng."
+            },
+            {
+              "en": "You must have the right permissions to use this software.",
+              "vi": "Bạn phải có quyền phù hợp mới dùng được phần mềm này."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "permit (v)",
+    "permit (n)",
+    "permissible (adj)",
+    "permissive (adj)"
+  ],
+  "syn": [
+    "consent",
+    "approval",
+    "authorization"
+  ],
+  "opp": [
+    "ban",
+    "refusal"
+  ],
+  "note": "Permission là danh từ không đếm được: KHÔNG nói 'a permission'. Nói 'ask for permission' / 'get permission'."
+}

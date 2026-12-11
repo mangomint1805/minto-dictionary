@@ -1,0 +1,99 @@
+{
+  "w": "combat",
+  "uk": "/ˈkɒm.bæt/",
+  "us": "/ˈkɑːm.bæt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FIGHTING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "fighting, especially between soldiers in a war",
+          "vi": "chiến đấu, giao tranh",
+          "ex": [
+            {
+              "en": "Many soldiers were killed in combat.",
+              "vi": "Nhiều binh sĩ đã hy sinh khi chiến đấu."
+            },
+            {
+              "en": "He has never seen combat.",
+              "vi": "Anh ấy chưa từng ra trận."
+            }
+          ],
+          "col": [
+            {
+              "t": "combat + danh từ",
+              "w": [
+                "troops",
+                "zone",
+                "mission",
+                "boots",
+                "training"
+              ]
+            },
+            {
+              "t": "Tính từ + combat",
+              "w": [
+                "armed",
+                "close",
+                "hand-to-hand"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "combated/combatted, combated/combatted, combating/combatting",
+      "senses": [
+        {
+          "gw": "TRY TO STOP",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to try to stop something bad from happening or getting worse",
+          "vi": "chống lại, đấu tranh chống, ngăn chặn",
+          "ex": [
+            {
+              "en": "The city is taking new steps to combat air pollution.",
+              "vi": "Thành phố đang có những biện pháp mới để chống ô nhiễm không khí."
+            },
+            {
+              "en": "We need better laws to combat crime.",
+              "vi": "Chúng ta cần luật tốt hơn để chống tội phạm."
+            }
+          ],
+          "pat": [
+            "combat sth"
+          ],
+          "col": [
+            {
+              "t": "combat + danh từ",
+              "w": [
+                "crime",
+                "disease",
+                "pollution",
+                "climate change",
+                "terrorism"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "combatant (n)",
+    "combative (adj)"
+  ],
+  "syn": [
+    "fight",
+    "tackle",
+    "battle"
+  ],
+  "opp": [],
+  "note": "Combat (động từ) là từ trang trọng, hay gặp trong báo chí: combat crime/disease = tackle/fight. Không dùng combat cho việc đánh nhau thường ngày (dùng fight)."
+}

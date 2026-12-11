@@ -1,0 +1,102 @@
+{
+  "w": "appointment",
+  "uk": "/əˈpɔɪnt.mənt/",
+  "us": "/əˈpɔɪnt.mənt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: appointments",
+      "senses": [
+        {
+          "gw": "MEETING",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an arrangement to meet someone at a particular time, often for a professional service",
+          "vi": "cuộc hẹn, lịch hẹn",
+          "ex": [
+            {
+              "en": "I have a dentist's appointment at 3 p.m.",
+              "vi": "Tôi có lịch hẹn nha sĩ lúc 3 giờ chiều."
+            },
+            {
+              "en": "Can I make an appointment with Dr Lan?",
+              "vi": "Tôi có thể đặt lịch hẹn với bác sĩ Lan không?"
+            },
+            {
+              "en": "She missed her appointment.",
+              "vi": "Cô ấy lỡ cuộc hẹn."
+            }
+          ],
+          "pat": [
+            "appointment with sb",
+            "appointment to do sth",
+            "by appointment"
+          ],
+          "col": [
+            {
+              "t": "Động từ + appointment",
+              "w": [
+                "make",
+                "book",
+                "have",
+                "cancel",
+                "miss",
+                "keep"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + appointment",
+              "w": [
+                "doctor's",
+                "dental",
+                "hospital",
+                "urgent"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "JOB",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the act of choosing someone for a job; the job itself",
+          "vi": "sự bổ nhiệm, chức vụ",
+          "ex": [
+            {
+              "en": "The appointment of a new director was announced.",
+              "vi": "Việc bổ nhiệm giám đốc mới đã được công bố."
+            },
+            {
+              "en": "She took up an appointment at the university.",
+              "vi": "Cô ấy nhận một chức vụ ở trường đại học."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + appointment",
+              "w": [
+                "announce",
+                "confirm",
+                "accept",
+                "take up"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "appoint (v)",
+    "appointee (n)",
+    "disappoint (v, khác nghĩa)"
+  ],
+  "syn": [
+    "meeting",
+    "booking",
+    "engagement"
+  ],
+  "opp": [],
+  "note": "Appointment là hẹn công việc/dịch vụ (bác sĩ, ngân hàng). Hẹn hò yêu đương là date; hẹn bạn bè thường nói 'arrange to meet'."
+}

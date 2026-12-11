@@ -1,0 +1,174 @@
+{
+  "w": "mount",
+  "uk": "/maʊnt/",
+  "us": "/maʊnt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "mounted, mounted, mounting",
+      "senses": [
+        {
+          "gw": "ORGANIZE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to organize and start an activity, especially one that needs a lot of planning",
+          "vi": "tổ chức, phát động (chiến dịch, cuộc triển lãm…)",
+          "ex": [
+            {
+              "en": "The group is mounting a campaign to save the old library.",
+              "vi": "Nhóm đang phát động một chiến dịch để cứu thư viện cũ."
+            },
+            {
+              "en": "The museum mounted an exhibition of Vietnamese ceramics.",
+              "vi": "Bảo tàng tổ chức một cuộc triển lãm gốm Việt Nam."
+            }
+          ],
+          "col": [
+            {
+              "t": "Mount + danh từ",
+              "w": [
+                "campaign",
+                "exhibition",
+                "attack",
+                "challenge",
+                "protest"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INCREASE",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to slowly increase in amount or level",
+          "vi": "tăng dần, tích tụ",
+          "ex": [
+            {
+              "en": "Pressure is mounting on the government to act.",
+              "vi": "Áp lực lên chính phủ để hành động đang tăng dần."
+            },
+            {
+              "en": "Our debts kept mounting.",
+              "vi": "Nợ nần của chúng tôi cứ chồng chất thêm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + mount",
+              "w": [
+                "pressure",
+                "tension",
+                "costs",
+                "debts",
+                "concern"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FIX",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to fix something onto a wall, a stand or another object",
+          "vi": "gắn, lắp (lên tường, giá đỡ…)",
+          "ex": [
+            {
+              "en": "The TV is mounted on the wall.",
+              "vi": "Cái TV được gắn lên tường."
+            },
+            {
+              "en": "He mounted a camera on his bike.",
+              "vi": "Anh ấy gắn một chiếc máy quay lên xe đạp."
+            }
+          ],
+          "pat": [
+            "mount sth on/onto sth"
+          ]
+        },
+        {
+          "gw": "GET ON",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to get on a horse or bicycle",
+          "vi": "lên, cưỡi (ngựa, xe đạp)",
+          "ex": [
+            {
+              "en": "She mounted her horse and rode away.",
+              "vi": "Cô ấy lên ngựa và phi đi."
+            }
+          ]
+        },
+        {
+          "gw": "GO UP",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to go up steps or stairs",
+          "vi": "bước lên (bậc thang, bục)",
+          "ex": [
+            {
+              "en": "He slowly mounted the stairs.",
+              "vi": "Anh ấy chậm rãi bước lên cầu thang."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "mount up",
+          "def": "to increase gradually until there is a large amount",
+          "vi": "tăng dần, cộng dồn lại",
+          "ex": "Small costs can quickly mount up."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mounts",
+      "senses": [
+        {
+          "gw": "MOUNTAIN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(Mount) used in the names of mountains",
+          "vi": "núi (dùng trong tên riêng)",
+          "ex": [
+            {
+              "en": "Mount Everest is the highest mountain in the world.",
+              "vi": "Đỉnh Everest là ngọn núi cao nhất thế giới."
+            },
+            {
+              "en": "We climbed Mount Fansipan last summer.",
+              "vi": "Hè năm ngoái chúng tôi leo núi Fansipan."
+            }
+          ]
+        },
+        {
+          "gw": "HOLDER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an object that something is fixed onto so that it stays in place",
+          "vi": "giá đỡ, đế gắn",
+          "ex": [
+            {
+              "en": "I bought a phone mount for my car.",
+              "vi": "Tôi mua một giá đỡ điện thoại cho xe ô tô."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mounted (adj)",
+    "mounting (adj)",
+    "mountain (n)"
+  ],
+  "syn": [
+    "organize",
+    "increase",
+    "climb"
+  ],
+  "opp": [],
+  "note": "Mount trong tên núi viết tắt là Mt (Mt Everest) và đứng TRƯỚC tên: Mount Fuji, KHÔNG nói \"Fuji Mount\"."
+}

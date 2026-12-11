@@ -1,0 +1,135 @@
+{
+  "w": "reply",
+  "uk": "/rɪˈplaɪ/",
+  "us": "/rɪˈplaɪ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "replied, replied, replying",
+      "senses": [
+        {
+          "gw": "ANSWER",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to answer someone, in speech or in writing",
+          "vi": "trả lời, đáp lại",
+          "ex": [
+            {
+              "en": "I emailed her but she hasn't replied yet.",
+              "vi": "Tôi đã email cho cô ấy nhưng cô ấy chưa trả lời."
+            },
+            {
+              "en": "'I'm fine,' he replied.",
+              "vi": "'Tôi ổn,' anh ấy đáp."
+            },
+            {
+              "en": "Please reply to this message as soon as possible.",
+              "vi": "Vui lòng trả lời tin nhắn này càng sớm càng tốt."
+            }
+          ],
+          "pat": [
+            "reply to sb/sth",
+            "reply that…",
+            "reply (+ lời nói trực tiếp)"
+          ],
+          "col": [
+            {
+              "t": "reply + trạng từ",
+              "w": [
+                "quickly",
+                "immediately",
+                "politely",
+                "angrily"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REACT",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to react to something someone does by doing something similar",
+          "vi": "đáp trả (bằng hành động)",
+          "ex": [
+            {
+              "en": "The team replied with two goals in the second half.",
+              "vi": "Đội bóng đáp trả bằng hai bàn thắng trong hiệp hai."
+            },
+            {
+              "en": "The army replied by attacking the town.",
+              "vi": "Quân đội đáp trả bằng cách tấn công thị trấn."
+            }
+          ],
+          "pat": [
+            "reply with sth",
+            "reply by doing sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: replies",
+      "senses": [
+        {
+          "gw": "ANSWER",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "something that you say or write as an answer",
+          "vi": "câu trả lời, thư trả lời",
+          "ex": [
+            {
+              "en": "I've had no reply to my letter.",
+              "vi": "Tôi chưa nhận được thư trả lời nào."
+            },
+            {
+              "en": "She sent a quick reply.",
+              "vi": "Cô ấy gửi một câu trả lời nhanh."
+            },
+            {
+              "en": "In reply to your question, the shop opens at nine.",
+              "vi": "Để trả lời câu hỏi của bạn, cửa hàng mở lúc chín giờ."
+            }
+          ],
+          "pat": [
+            "reply to sth",
+            "in reply (to sth)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + reply",
+              "w": [
+                "get",
+                "receive",
+                "send",
+                "write",
+                "make"
+              ]
+            },
+            {
+              "t": "Tính từ + reply",
+              "w": [
+                "quick",
+                "short",
+                "polite",
+                "immediate",
+                "written"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reply (n)"
+  ],
+  "syn": [
+    "answer",
+    "respond",
+    "response"
+  ],
+  "opp": [],
+  "note": "Lỗi hay gặp: KHÔNG nói 'reply me' / 'reply the email' → phải là reply TO me, reply TO the email. (Nhưng answer không cần to: answer me.)"
+}

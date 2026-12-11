@@ -1,0 +1,80 @@
+{
+  "w": "consumer",
+  "uk": "/kənˈsjuː.mər/",
+  "us": "/kənˈsuː.mɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BUYER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person who buys goods or services for their own use",
+          "vi": "người tiêu dùng",
+          "ex": [
+            {
+              "en": "Consumers are spending less money on clothes this year.",
+              "vi": "Năm nay người tiêu dùng chi ít tiền hơn cho quần áo."
+            },
+            {
+              "en": "The new law protects consumers from false advertising.",
+              "vi": "Luật mới bảo vệ người tiêu dùng khỏi quảng cáo sai sự thật."
+            }
+          ],
+          "col": [
+            {
+              "t": "consumer + danh từ",
+              "w": [
+                "goods",
+                "products",
+                "rights",
+                "spending",
+                "demand"
+              ]
+            },
+            {
+              "t": "Tính từ + consumer",
+              "w": [
+                "young",
+                "online",
+                "ordinary"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "USER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person, country or thing that uses a particular product or resource",
+          "vi": "nước/đối tượng tiêu thụ",
+          "ex": [
+            {
+              "en": "The US is one of the world's biggest consumers of energy.",
+              "vi": "Mỹ là một trong những nước tiêu thụ năng lượng lớn nhất thế giới."
+            }
+          ],
+          "pat": [
+            "a consumer of sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "consume (v)",
+    "consumption (n)",
+    "consumerism (n)"
+  ],
+  "syn": [
+    "customer",
+    "buyer",
+    "user"
+  ],
+  "opp": [
+    "producer"
+  ],
+  "note": "Customer = khách hàng của một cửa hàng/công ty cụ thể; consumer = người tiêu dùng nói chung (trong kinh tế)."
+}

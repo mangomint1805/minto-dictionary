@@ -1,0 +1,103 @@
+{
+  "w": "attend",
+  "uk": "/əˈtend/",
+  "us": "/əˈtend/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "attended, attended, attending",
+      "senses": [
+        {
+          "gw": "BE PRESENT",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to go to an event or a place such as a meeting, class or school",
+          "vi": "tham dự, có mặt; đi học",
+          "ex": [
+            {
+              "en": "Over 200 people attended the wedding.",
+              "vi": "Hơn 200 người dự đám cưới."
+            },
+            {
+              "en": "Which school do your children attend?",
+              "vi": "Con anh chị học trường nào?"
+            },
+            {
+              "en": "Please let us know if you are unable to attend.",
+              "vi": "Vui lòng báo cho chúng tôi nếu bạn không thể tham dự."
+            }
+          ],
+          "col": [
+            {
+              "t": "attend + danh từ",
+              "w": [
+                "a meeting",
+                "a class",
+                "school",
+                "a conference",
+                "a wedding",
+                "a funeral"
+              ]
+            },
+            {
+              "t": "attend + trạng từ",
+              "w": [
+                "regularly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEAL WITH",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to deal with something or give it your attention",
+          "vi": "giải quyết, lo liệu, chú ý đến",
+          "ex": [
+            {
+              "en": "I have some urgent business to attend to.",
+              "vi": "Tôi có chút việc gấp cần giải quyết."
+            },
+            {
+              "en": "Are you being attended to, sir?",
+              "vi": "Đã có ai phục vụ ông chưa ạ?"
+            }
+          ],
+          "pat": [
+            "attend to sb/sth"
+          ]
+        },
+        {
+          "gw": "HELP SICK PERSON",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to take care of someone, especially as a doctor or nurse",
+          "vi": "chăm sóc, điều trị",
+          "ex": [
+            {
+              "en": "She was attended by two doctors.",
+              "vi": "Bà ấy được hai bác sĩ chăm sóc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "attendance (n)",
+    "attendant (n)",
+    "attendee (n)",
+    "attention (n)"
+  ],
+  "syn": [
+    "go to",
+    "be present at",
+    "take part in"
+  ],
+  "opp": [
+    "miss",
+    "skip"
+  ],
+  "note": "Attend + nơi/sự kiện trực tiếp, KHÔNG có giới từ: attend a meeting (KHÔNG “attend to a meeting”, “attend in a class”). Attend to = giải quyết, lo cho."
+}

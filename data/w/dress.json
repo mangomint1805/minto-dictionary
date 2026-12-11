@@ -1,0 +1,190 @@
+{
+  "w": "dress",
+  "uk": "/dres/",
+  "us": "/dres/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dresses",
+      "senses": [
+        {
+          "gw": "CLOTHING",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a piece of clothing for a woman or girl that covers the top of the body and hangs down over the legs",
+          "vi": "váy liền, đầm",
+          "ex": [
+            {
+              "en": "She wore a red dress to the party.",
+              "vi": "Cô ấy mặc chiếc đầm đỏ đến bữa tiệc."
+            },
+            {
+              "en": "That's a beautiful wedding dress.",
+              "vi": "Đó là một chiếc váy cưới đẹp."
+            },
+            {
+              "en": "I need a new dress for the wedding.",
+              "vi": "Tôi cần một chiếc váy mới để đi đám cưới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + dress",
+              "w": [
+                "long",
+                "short",
+                "summer",
+                "evening",
+                "wedding"
+              ]
+            },
+            {
+              "t": "Động từ + dress",
+              "w": [
+                "wear",
+                "put on",
+                "try on"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STYLE",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "clothes of a particular type or for a particular occasion",
+          "vi": "trang phục",
+          "ex": [
+            {
+              "en": "Traditional dress is worn at Tet.",
+              "vi": "Người ta mặc trang phục truyền thống vào dịp Tết."
+            },
+            {
+              "en": "The invitation says 'formal dress'.",
+              "vi": "Thiệp mời ghi 'trang phục trang trọng'."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + dress",
+              "w": [
+                "traditional",
+                "formal",
+                "casual",
+                "national"
+              ]
+            },
+            {
+              "t": "dress + danh từ",
+              "w": [
+                "code",
+                "sense"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "dressed, dressed, dressing",
+      "senses": [
+        {
+          "gw": "PUT ON CLOTHES",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to put clothes on yourself or someone else",
+          "vi": "mặc quần áo",
+          "ex": [
+            {
+              "en": "I got up and dressed quickly.",
+              "vi": "Tôi dậy và mặc quần áo nhanh."
+            },
+            {
+              "en": "She dressed the baby in warm clothes.",
+              "vi": "Cô ấy mặc quần áo ấm cho em bé."
+            }
+          ],
+          "pat": [
+            "get dressed",
+            "dress sb (in sth)"
+          ]
+        },
+        {
+          "gw": "WEAR STYLE",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to wear a particular type of clothes",
+          "vi": "ăn mặc",
+          "ex": [
+            {
+              "en": "He always dresses well.",
+              "vi": "Anh ấy luôn ăn mặc đẹp."
+            },
+            {
+              "en": "You should dress smartly for the interview.",
+              "vi": "Bạn nên ăn mặc chỉnh tề khi đi phỏng vấn."
+            }
+          ],
+          "col": [
+            {
+              "t": "dress + trạng từ",
+              "w": [
+                "well",
+                "smartly",
+                "casually",
+                "formally"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WOUND",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to clean and cover a wound",
+          "vi": "băng bó (vết thương)",
+          "ex": [
+            {
+              "en": "The nurse dressed the cut on his arm.",
+              "vi": "Y tá băng vết cắt trên tay anh ấy."
+            },
+            {
+              "en": "The wound must be dressed every day.",
+              "vi": "Vết thương phải được băng mỗi ngày."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "dress up",
+          "def": "to put on formal clothes, or a costume",
+          "vi": "ăn mặc đẹp; hoá trang",
+          "ex": "The kids dressed up as superheroes."
+        },
+        {
+          "p": "dress down",
+          "def": "to wear more informal clothes than usual",
+          "vi": "ăn mặc giản dị",
+          "ex": "We dress down on Fridays at work."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dressed (adj)",
+    "dressing (n)",
+    "dresser (n)"
+  ],
+  "syn": [
+    "frock",
+    "gown",
+    "clothe (v)"
+  ],
+  "opp": [
+    "undress (v)"
+  ],
+  "note": "'get dressed' = mặc quần áo (hành động); 'wear' = đang mặc (trạng thái); 'put on' + món đồ: put on a coat. KHÔNG nói 'dress a coat'."
+}

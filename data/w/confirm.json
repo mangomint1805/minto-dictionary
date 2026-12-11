@@ -1,0 +1,91 @@
+{
+  "w": "confirm",
+  "uk": "/kənˈfɜːm/",
+  "us": "/kənˈfɝːm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "confirmed, confirmed, confirming",
+      "senses": [
+        {
+          "gw": "MAKE CERTAIN",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to make an arrangement certain, often by phone or in writing",
+          "vi": "xác nhận",
+          "ex": [
+            {
+              "en": "Please confirm your booking by email.",
+              "vi": "Vui lòng xác nhận đặt chỗ qua email."
+            },
+            {
+              "en": "Can you confirm the time of the meeting?",
+              "vi": "Bạn xác nhận giờ họp được không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "confirm + danh từ",
+              "w": [
+                "booking",
+                "reservation",
+                "appointment",
+                "order",
+                "date"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SHOW TRUE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to say or show that something is true",
+          "vi": "chứng thực, khẳng định",
+          "ex": [
+            {
+              "en": "The test results confirmed that she was ill.",
+              "vi": "Kết quả xét nghiệm khẳng định cô ấy bị bệnh."
+            },
+            {
+              "en": "The company has confirmed the news.",
+              "vi": "Công ty đã xác nhận tin đó."
+            }
+          ],
+          "pat": [
+            "confirm (that)…",
+            "confirm sth"
+          ]
+        },
+        {
+          "gw": "MAKE STRONGER",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make a belief or feeling stronger",
+          "vi": "củng cố (niềm tin, nghi ngờ)",
+          "ex": [
+            {
+              "en": "His behaviour confirmed my worst fears.",
+              "vi": "Hành vi của anh ta củng cố nỗi lo sợ tồi tệ nhất của tôi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "confirmation (n)",
+    "confirmed (adj)"
+  ],
+  "syn": [
+    "verify",
+    "prove",
+    "check"
+  ],
+  "opp": [
+    "deny",
+    "cancel"
+  ],
+  "note": "confirm là ngoại động từ: confirm the booking (KHÔNG nói \"confirm about\")."
+}

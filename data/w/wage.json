@@ -1,0 +1,98 @@
+{
+  "w": "wage",
+  "uk": "/weɪdʒ/",
+  "us": "/weɪdʒ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: wages",
+      "senses": [
+        {
+          "gw": "PAY",
+          "lv": "B1",
+          "gram": "[S] or wages [plural]",
+          "def": "an amount of money that you are paid regularly, usually every week, for your work",
+          "vi": "tiền công, tiền lương (thường theo tuần/giờ)",
+          "ex": [
+            {
+              "en": "The minimum wage was raised last year.",
+              "vi": "Mức lương tối thiểu đã được tăng vào năm ngoái."
+            },
+            {
+              "en": "Workers are demanding higher wages.",
+              "vi": "Công nhân đang đòi tăng lương."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + wage",
+              "w": [
+                "minimum",
+                "low",
+                "high",
+                "average",
+                "weekly",
+                "hourly"
+              ]
+            },
+            {
+              "t": "Động từ + wage",
+              "w": [
+                "earn",
+                "pay",
+                "raise",
+                "cut"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "waged, waged, waging",
+      "senses": [
+        {
+          "gw": "FIGHT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to start and continue a war or fight",
+          "vi": "tiến hành (chiến tranh, chiến dịch)",
+          "ex": [
+            {
+              "en": "The country waged war against its neighbour.",
+              "vi": "Nước đó đã gây chiến với nước láng giềng."
+            },
+            {
+              "en": "They are waging a campaign against plastic bags.",
+              "vi": "Họ đang tiến hành chiến dịch chống túi nhựa."
+            }
+          ],
+          "col": [
+            {
+              "t": "wage + danh từ",
+              "w": [
+                "war",
+                "a campaign",
+                "a battle",
+                "a fight"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wage earner (n)"
+  ],
+  "syn": [
+    "salary",
+    "pay",
+    "income",
+    "earnings"
+  ],
+  "opp": [],
+  "note": "Phân biệt: wage = tiền công trả theo giờ/tuần (thường lao động chân tay); salary = lương tháng/năm cố định (nhân viên văn phòng)."
+}

@@ -1,0 +1,180 @@
+{
+  "w": "gain",
+  "uk": "/ɡeɪn/",
+  "us": "/ɡeɪn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "gained, gained, gaining",
+      "senses": [
+        {
+          "gw": "GET",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to get something useful or positive, usually through effort",
+          "vi": "đạt được, giành được, có được",
+          "ex": [
+            {
+              "en": "She gained a lot of experience in her first job.",
+              "vi": "Cô ấy có được nhiều kinh nghiệm ở công việc đầu tiên."
+            },
+            {
+              "en": "You'll gain confidence with practice.",
+              "vi": "Luyện tập nhiều, bạn sẽ tự tin hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "gain + danh từ",
+              "w": [
+                "experience",
+                "confidence",
+                "knowledge",
+                "access",
+                "support",
+                "control"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INCREASE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to increase in weight, speed or value",
+          "vi": "tăng (cân, tốc độ, giá trị)",
+          "ex": [
+            {
+              "en": "I gained three kilos over Tet.",
+              "vi": "Tôi tăng ba cân sau Tết."
+            },
+            {
+              "en": "The car gained speed.",
+              "vi": "Chiếc xe tăng tốc."
+            }
+          ],
+          "col": [
+            {
+              "t": "gain + danh từ",
+              "w": [
+                "weight",
+                "speed",
+                "value",
+                "popularity"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ADVANTAGE",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to get an advantage or benefit from something",
+          "vi": "được lợi",
+          "ex": [
+            {
+              "en": "What do you hope to gain from this course?",
+              "vi": "Bạn mong thu được gì từ khóa học này?"
+            },
+            {
+              "en": "Who gains from the new tax?",
+              "vi": "Ai được lợi từ thuế mới?"
+            }
+          ],
+          "pat": [
+            "gain from sth",
+            "gain sth from sth"
+          ]
+        },
+        {
+          "gw": "CLOCK",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "(of a clock) to go too fast",
+          "vi": "(đồng hồ) chạy nhanh",
+          "ex": [
+            {
+              "en": "My watch gains two minutes a day.",
+              "vi": "Đồng hồ của tôi mỗi ngày chạy nhanh hai phút."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "gain ground",
+          "def": "to become more popular or successful",
+          "vi": "giành được chỗ đứng, phổ biến hơn",
+          "ex": "Electric cars are gaining ground."
+        },
+        {
+          "p": "nothing ventured, nothing gained",
+          "def": "you must take risks to get something",
+          "vi": "không vào hang cọp sao bắt được cọp",
+          "ex": "Ask her out – nothing ventured, nothing gained."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: gains",
+      "senses": [
+        {
+          "gw": "INCREASE",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "an increase in amount, size or weight",
+          "vi": "sự tăng",
+          "ex": [
+            {
+              "en": "weight gain",
+              "vi": "sự tăng cân"
+            },
+            {
+              "en": "a gain of 10% in sales",
+              "vi": "doanh số tăng 10%"
+            }
+          ]
+        },
+        {
+          "gw": "ADVANTAGE",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "an advantage or profit",
+          "vi": "lợi ích, lợi nhuận",
+          "ex": [
+            {
+              "en": "He only thinks of personal gain.",
+              "vi": "Anh ta chỉ nghĩ đến lợi ích cá nhân."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + gain",
+              "w": [
+                "personal",
+                "financial",
+                "short-term"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gainful (adj)"
+  ],
+  "syn": [
+    "obtain",
+    "acquire",
+    "increase",
+    "profit"
+  ],
+  "opp": [
+    "lose",
+    "loss"
+  ],
+  "note": "\"Gain weight\" = tăng cân, \"put on weight\" thân mật hơn. Đối lập: lose weight."
+}
