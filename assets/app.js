@@ -123,6 +123,35 @@
     return h + '</div></div>';
   }
   function words(list) { return (list || []).map(function (x) { var w = x.replace(/\s*\(.*\)\s*$/, '').trim(); return HAS[w.toLowerCase()] ? '<a href="' + link(w.toLowerCase()) + '">' + esc(x) + '</a>' : '<span style="margin-right:8px">' + esc(x) + '</span>'; }).join(' '); }
+  // 💡 Lưu ý: tách thành từng ý, tô chữ tiếng Anh trong ngoặc kép, phiên âm, chữ IN HOA, ✓ / ✗
+  function noteInline(t, w) {
+    var re = /(?<![\p{L}\p{N}])(["“'‘])([^"”“'’‘]{1,80}?)(["”'’])(?![\p{L}])|(\/[^\/\s][^\/]{0,40}\/)|(✓|✗|→)|(?<![\p{L}\-])(\p{Lu}{2,}(?:\s+\p{Lu}+(?![\p{Ll}]))*)(?![\p{L}\-])/gu, out = '', last = 0, m;
+    while ((m = re.exec(t))) {
+      out += hlw(esc(t.slice(last, m.index)), w); last = re.lastIndex;
+      if (m[2] != null) out += '<q class="nq">' + hlw(esc(m[2]), w) + '</q>';
+      else if (m[4]) out += '<span class="ipa">' + esc(m[4]) + '</span>';
+      else if (m[5]) out += '<span class="mk ' + ({ '✓': 'ok', '✗': 'no', '→': 'ar' })[m[5]] + '">' + m[5] + '</span>';
+      else if (m[6]) out += '<strong class="cap">' + esc(m[6]) + '</strong>';
+    }
+    return out + hlw(esc(t.slice(last)), w);
+  }
+  function hlw(h, w) { if (!w || w.length < 2) return h; var r = new RegExp('(^|[^A-Za-z])(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?:s|es|d|ed|ing)?)(?![A-Za-z])', 'gi'); return h.replace(r, '$1<b class="hwi">$2</b>'); }
+  function noteHtml(t, w) {
+    // tách câu: ". " + chữ hoa, hoặc "; " ngoài ngoặc
+    var parts = [], cur = '', depth = 0, q = false;
+    for (var i = 0; i < t.length; i++) {
+      var c = t[i]; cur += c;
+      if (c === '(') depth++; else if (c === ')') depth = Math.max(0, depth - 1); else if (c === '"' || c === '“' || c === '”') q = !q;
+      if (!depth && !q && (c === ';' || c === '.') && t[i + 1] === ' ' && (c === ';' || /[A-ZÀ-ỸĐ"“'‘]/.test(t[i + 2] || ''))) { parts.push(cur.replace(/[;.]$/, '').trim()); cur = ''; }
+    }
+    if (cur.trim()) parts.push(cur.trim().replace(/[;]$/, ''));
+    var li = parts.map(function (x) {
+      var m = x.match(/^([^:"“'(]{2,32}):\s+(.+)$/), lab = '';
+      if (m && !/\//.test(m[1])) { lab = '<span class="nl">' + esc(m[1]) + '</span>'; x = m[2]; }
+      return '<li>' + lab + noteInline(x.charAt(0).toUpperCase() + x.slice(1), w) + '</li>';
+    });
+    return '<aside class="note"><div class="nh">💡 Lưu ý</div>' + (li.length > 1 ? '<ul>' + li.join('') + '</ul>' : '<p>' + li[0].slice(4, -5) + '</p>') + '</aside>';
+  }
   function renderRich(d) {
     var saved = !!cards()[d.w];
     function alts(rg) { return [d[rg]].concat(d.entries.map(function (e) { return e[rg] || d[rg]; })); }
@@ -140,7 +169,7 @@
       if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { return '<div class="phr"><b>' + esc(p.p) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
       h += '</section>';
     });
-    if (d.note) h += '<div class="note"><b>💡 Lưu ý</b>' + esc(d.note) + '</div>';
+    if (d.note) h += noteHtml(d.note, d.w);
     var side = '';
     if (d.fam && d.fam.length) side += '<div class="box"><h3>Họ từ</h3><div class="links">' + words(d.fam) + '</div></div>';
     if (d.syn && d.syn.length) side += '<div class="box"><h3>Từ đồng nghĩa</h3><div class="links">' + words(d.syn) + '</div></div>';
