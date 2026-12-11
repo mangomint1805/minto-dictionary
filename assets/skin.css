@@ -1,0 +1,53 @@
+/* Phong cách Minto English: Xoài (mặc định) · Hành baro (idol) · Thiên thần (y2k) · Băng hoại (scifi). Đi kèm skin.js */
+.skw{position:relative;flex:none}
+.skb{display:flex;align-items:center;gap:7px;min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 13px/1 "IBM Plex Sans",sans-serif;cursor:pointer}
+.skb i{width:18px;height:18px;border-radius:50%;background:conic-gradient(#a8691a 0 25%,#39c5bb 0 50%,#ffb7d5 0 75%,#141d42 0)}
+.skb:hover{border-color:var(--acc)}
+.skp{position:absolute;right:0;top:calc(100% + 8px);z-index:60;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.16);padding:6px;min-width:170px}
+.skp button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:8px 10px;border:0;border-radius:8px;background:none;color:var(--ink);font:600 14.5px/1 "IBM Plex Sans",sans-serif;cursor:pointer;text-align:left}
+.skp button:hover{background:var(--acc-soft)}
+.skp button[aria-pressed=true]{background:var(--acc-soft);color:var(--acc-ink)}
+.skp button[aria-pressed=true]::after{content:"✓";margin-left:auto}
+.skp i{width:22px;height:22px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+@media (max-width:760px){.skw{margin-left:auto}.skb small{display:none}.skb{padding:6px 11px}}
+
+/* --- Hành baro (Miku) --- */
+html[data-skin=idol]{--paper:#f2fbfa;--panel2:#eaf7f5;--line:#cfeae6;--acc:#0e7a73;--acc-soft:#d4f3ef;--acc-ink:#0b6660;--hl:#eaf7f5;--gw:#0b6660;--gw-soft:#d4f3ef;--ok:#0e7a73}
+html[data-skin=idol] body{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath d='M15 8l2 5 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z' fill='%2339c5bb' opacity='.13'/%3E%3Cpath d='M45 38v-10l8-2v10M45 38a3 3 0 1 1-1-1M53 36a3 3 0 1 1-1-1' stroke='%23e12885' stroke-width='1.8' fill='none' opacity='.16'/%3E%3C/svg%3E")}
+html[data-skin=idol] .mnav{border-bottom:3px solid #39c5bb;box-shadow:0 2px 0 #f7a8cf}
+html[data-skin=idol] .mbrand b{font-family:"M PLUS Rounded 1c","IBM Plex Sans",sans-serif;font-weight:800;letter-spacing:0}
+html[data-skin=idol] .mbrand b::after{content:" ♪";color:#e12885;font-size:.8em}
+
+/* --- Thiên thần (KAngel) --- */
+html[data-skin=y2k]{--paper:#fff5fb;--card:#fff;--panel2:#fdf0f7;--line:#f0c9e6;--acc:#c13a7c;--acc-soft:#ffe0f0;--acc-ink:#9b2c66;--hl:#fdf0f7;--gw:#9b2c66;--gw-soft:#ffe0f0}
+html[data-skin=y2k] body{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Crect width='16' height='16' fill='%23e0559a' opacity='.035'/%3E%3Crect x='16' y='16' width='16' height='16' fill='%238b5cf6' opacity='.035'/%3E%3C/svg%3E")}
+html[data-skin=y2k] .mnav{border-bottom:2px solid #d9a6e6;box-shadow:0 3px 0 #ffd1e8}
+html[data-skin=y2k] .mbrand b{font-family:"DotGothic16",monospace;font-weight:400;letter-spacing:.02em}
+html[data-skin=y2k] :is(.sense details.more,.note,.basic,.wod,.test,.qa){border:2px solid #d9a6e6!important;box-shadow:4px 4px 0 #c7a6f0;border-radius:10px}
+
+/* --- Băng hoại (Honkai): nền tối giống các web khác --- */
+html[data-skin=scifi]{color-scheme:dark;--paper:#070d1f;--card:#0f1730;--panel2:#18234a;--line:#24345f;--ink:#e9ecf7;--dim:#9aa6c8;--acc:#f2c14e;--acc-soft:#2e2a3c;--acc-ink:#ffd978;--hl:#141d42;--gw:#ffd978;--gw-soft:#2e2a3c;--ex:#d7dcef;--uk:#ff8a7a;--us:#5fd3ff;--ok:#5fd3ff;--ok-soft:#10324d;--bad:#e0475f;--bad-soft:#3d1826;--acc-ink2:#ffd978}
+html[data-skin=scifi] body{background:radial-gradient(1200px 600px at 85% -10%,rgba(200,50,94,.18),transparent 60%),radial-gradient(900px 500px at -10% 10%,rgba(123,63,228,.18),transparent 60%),#070d1f!important;background-attachment:fixed!important;color:var(--ink)}
+html[data-skin=scifi] .mnav{background:linear-gradient(90deg,rgba(6,11,26,.96),rgba(17,26,58,.96))!important;border-bottom:2px solid #f2c14e!important}
+html[data-skin=scifi] .mbrand{color:#e9ecf7}
+html[data-skin=scifi] .mbrand b{font-family:"Rajdhani","IBM Plex Sans",sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#f2c14e}
+html[data-skin=scifi] .mbrand b::before{content:"◆ ";color:#e0475f}
+html[data-skin=scifi] .mbrand b em{background:rgba(242,193,78,.14)!important;color:#ffd978!important}
+html[data-skin=scifi] .mlinks a{color:#c9d0ea}
+html[data-skin=scifi] .mlinks a:hover{background:rgba(242,193,78,.1);color:#ffd978}
+html[data-skin=scifi] .mlinks a[aria-current=page]{background:rgba(242,193,78,.14);color:#ffd978;box-shadow:inset 0 -2px 0 #f2c14e}
+html[data-skin=scifi] .top{background:rgba(7,13,31,.92)!important;border-color:var(--line)!important}
+html[data-skin=scifi] :is(h1,h2,h3,.head h1,.def,ul.ex .en,.note q,.pos h2){color:var(--ink)}
+html[data-skin=scifi] :is(h1,.sec h2){text-shadow:0 0 18px rgba(242,193,78,.25)}
+html[data-skin=scifi] :is(input,textarea,select,.sbox input,.sug,.pat span,.chips a,.letters button,.btn.alt,.posnav a,.skb,.skp,.say:hover){background-color:var(--card)!important;color:var(--ink)!important;border-color:var(--line)!important}
+html[data-skin=scifi] .sug li:hover,html[data-skin=scifi] .sug li[aria-selected=true]{background:var(--panel2)}
+html[data-skin=scifi] details.more{background:#141d42}
+html[data-skin=scifi] .gw{border-color:var(--line)}
+html[data-skin=scifi] .lvl{background:#f2c14e!important;color:#141d42!important}
+html[data-skin=scifi] :is(.btn:not(.alt),.btn.on,.sbox button,.mode button[aria-pressed=true],.letters button[aria-pressed=true]){background:linear-gradient(180deg,#ffe36b,#ffc21a)!important;border-color:#ffc21a!important;color:#1a1240!important}
+html[data-skin=scifi] .mlinks{background:#0b1226}
+html[data-skin=scifi] :is(.mlinks,.sbox input){border-color:var(--line)}
+@media (max-width:760px){html[data-skin=scifi] .mlinks{background:#0b1226!important;border-top-color:#2e4377!important}}
+html[data-skin=scifi] .mk.ok{color:#5fd3ff!important}
+html[data-skin=idol] .top{background:rgba(242,251,250,.95)!important}
+html[data-skin=y2k] .top{background:rgba(255,245,251,.95)!important}
