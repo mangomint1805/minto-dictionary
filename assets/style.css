@@ -50,6 +50,7 @@ button,input{font:inherit;color:inherit}
 .pos{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 0 4px}
 .pos h2{margin:0;font-size:24px}
 .pos em{font-style:italic;color:var(--dim);font-size:17px}
+.epron{margin:2px 0 10px}
 .pos .forms{font-size:14px;color:var(--dim)}
 .sense{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:12px 0;overflow:hidden}
 .gw{background:var(--gw-soft);color:var(--gw);font-weight:700;font-size:14px;letter-spacing:.04em;padding:6px 14px;display:flex;justify-content:space-between;gap:8px;align-items:center}

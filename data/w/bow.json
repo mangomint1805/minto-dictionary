@@ -95,6 +95,31 @@
           ]
         },
         {
+          "gw": "SHIP",
+          "lv": "C1",
+          "gram": "[C often plural]",
+          "def": "the front part of a ship",
+          "vi": "mũi tàu",
+          "ex": [
+            {
+              "en": "Waves crashed over the bow.",
+              "vi": "Sóng đập qua mũi tàu."
+            },
+            {
+              "en": "We stood at the bows.",
+              "vi": "Chúng tôi đứng ở mũi tàu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "uk": "/bəʊ/",
+      "us": "/boʊ/",
+      "forms": "số nhiều: bows",
+      "senses": [
+        {
           "gw": "KNOT",
           "lv": "B1",
           "gram": "[C]",
@@ -132,23 +157,6 @@
           ],
           "pat": [
             "bow and arrow"
-          ]
-        },
-        {
-          "gw": "SHIP",
-          "lv": "C1",
-          "gram": "[C often plural]",
-          "def": "the front part of a ship",
-          "vi": "mũi tàu",
-          "ex": [
-            {
-              "en": "Waves crashed over the bow.",
-              "vi": "Sóng đập qua mũi tàu."
-            },
-            {
-              "en": "We stood at the bows.",
-              "vi": "Chúng tôi đứng ở mũi tàu."
-            }
           ]
         }
       ]

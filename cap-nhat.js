@@ -1,5 +1,9 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11c', date: '11/12/2026', title: 'Phát âm riêng cho từng loại từ', items: [
+    'Hơn 60 từ đọc khác nhau tuỳ loại từ (record, present, permit, increase, use, live, close…) giờ có phiên âm và nút nghe riêng ngay dưới từng loại từ, giống Cambridge.',
+    'Từ cùng loại nhưng khác nghĩa, khác cách đọc được tách riêng: tear (nước mắt) /tɪə/ và tear (chỗ rách) /teə/, bow (cái nơ) /bəʊ/, row (cãi nhau) /raʊ/.'
+  ] },
   { id: '2026-12-11b', date: '11/12/2026', title: 'Từ điển lên 3.205 từ đầy đủ', items: [
     'Thêm hơn 2.400 từ thông dụng, nâng tổng số lên 3.205 từ có mục đầy đủ: đủ các nghĩa, ví dụ có dịch, cấu trúc đi kèm và từ hay đi kèm.',
     'Gần như mọi từ bạn gặp trong đề TOEIC, IELTS, Aptis đều đã có mục chi tiết, kèm phát âm giọng Anh và giọng Mỹ.',

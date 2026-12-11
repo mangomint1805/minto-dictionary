@@ -32,7 +32,7 @@
   function say(w, rg) {
     var a = new Audio('audio/' + rg + '/' + encodeURIComponent(w) + '.mp3');
     a.play().catch(function () {
-      try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(w); u.lang = rg === 'uk' ? 'en-GB' : 'en-US'; u.rate = 0.85; speechSynthesis.speak(u); } catch (e) { toast('Máy này chưa phát âm được.'); }
+      try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(w.split('~')[0]); u.lang = rg === 'uk' ? 'en-GB' : 'en-US'; u.rate = 0.85; speechSynthesis.speak(u); } catch (e) { toast('Máy này chưa phát âm được.'); }
     });
   }
   document.addEventListener('click', function (e) { var b = e.target.closest('[data-say]'); if (b) say(b.getAttribute('data-say'), b.getAttribute('data-rg')); });
@@ -102,8 +102,10 @@
       '<span class="lvl ' + esc(d.lv) + '" title="Bậc CEFR">' + esc(d.lv) + '</span></div>' +
       '<div class="tools"><button class="btn' + (saved ? ' on' : '') + '" type="button" id="sv">' + (saved ? '★ Đã lưu' : '☆ Lưu flashcard') + '</button><a class="btn" href="https://mangomint1805.github.io/cam/flashcards.html">🃏 Ôn flashcard</a></div>' +
       (d.entries.length > 1 ? '<nav class="posnav" aria-label="Từ loại">' + d.entries.map(function (e, i) { return '<a href="#p' + i + '">' + esc(e.pos) + '</a>'; }).join('') + '</nav>' : '') + '</header>';
+    var multi = d.entries.some(function (e) { return e.uk; });
     d.entries.forEach(function (e, i) {
       h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(disp(d.w)) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + (e.forms ? '<span class="forms">' + esc(e.forms) + '</span>' : '') + '</div>';
+      if (multi) h += '<div class="prons epron">' + ['uk', 'us'].map(function (rg) { return '<span class="pron"><span class="rg">' + rg.toUpperCase() + '</span><button class="say' + (rg === 'uk' ? ' uk' : '') + '" type="button" data-say="' + esc(e.uk ? d.w + '~' + i : d.w) + '" data-rg="' + rg + '" aria-label="Nghe ' + esc(e.pos) + (rg === 'uk' ? ' giọng Anh' : ' giọng Mỹ') + '">🔊</button><span class="ipa">' + esc(e[rg] || d[rg]) + '</span></span>'; }).join('') + '</div>';
       h += e.senses.map(function (s, j) { return senseHtml(s, j, e.senses.length); }).join('');
       if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { return '<div class="phr"><b>' + esc(p.p) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
       h += '</section>';

@@ -15,6 +15,7 @@ for (const f of files) {
   ok(Array.isArray(d.entries) && d.entries.length, 'entries trống');
   (d.entries || []).forEach((e, i) => {
     ok(POS.includes(e.pos), 'pos lạ ' + e.pos);
+    if (e.uk || e.us) ok(/^\/[^\/]+\/$/.test(e.uk || '') && /^\/[^\/]+\/$/.test(e.us || ''), e.pos + ': IPA riêng cần cả uk và us dạng /…/');
     ok(Array.isArray(e.senses) && e.senses.length, e.pos + ': senses trống');
     (e.senses || []).forEach((s, j) => {
       const w = e.pos + ' nghĩa ' + (j + 1);
