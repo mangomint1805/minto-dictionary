@@ -1,0 +1,77 @@
+{
+  "w": "hijack",
+  "uk": "/ˈhaɪ.dʒæk/",
+  "us": "/ˈhaɪ.dʒæk/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hijacked, hijacked, hijacking",
+      "senses": [
+        {
+          "gw": "VEHICLE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to take control of a plane, ship, bus, etc. by force, often to demand something",
+          "vi": "không tặc, cướp (máy bay, tàu, xe)",
+          "ex": [
+            {
+              "en": "The plane was hijacked shortly after take-off.",
+              "vi": "Máy bay bị không tặc ngay sau khi cất cánh."
+            },
+            {
+              "en": "Armed men hijacked a truck carrying medicine.",
+              "vi": "Những kẻ có vũ trang đã cướp một xe tải chở thuốc."
+            }
+          ]
+        },
+        {
+          "gw": "TAKE OVER",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to take control of something, such as a meeting or an idea, and use it for your own purpose",
+          "vi": "chiếm quyền, lợi dụng (để phục vụ mục đích riêng)",
+          "ex": [
+            {
+              "en": "A small group tried to hijack the meeting.",
+              "vi": "Một nhóm nhỏ đã cố chi phối cuộc họp."
+            },
+            {
+              "en": "Hackers hijacked his social media account.",
+              "vi": "Tin tặc đã chiếm quyền tài khoản mạng xã hội của anh ấy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hijacks",
+      "senses": [
+        {
+          "gw": "CRIME",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an occasion when someone takes control of a vehicle by force",
+          "vi": "vụ không tặc, vụ cướp phương tiện",
+          "ex": [
+            {
+              "en": "No one was hurt in the hijack.",
+              "vi": "Không ai bị thương trong vụ không tặc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hijacker (n)",
+    "hijacking (n)"
+  ],
+  "syn": [
+    "seize",
+    "take over",
+    "commandeer"
+  ],
+  "opp": []
+}

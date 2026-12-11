@@ -1,0 +1,77 @@
+{
+  "w": "curfew",
+  "uk": "/ˈkɜː.fjuː/",
+  "us": "/ˈkɝː.fjuː/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: curfews",
+      "senses": [
+        {
+          "gw": "RULE",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a rule that people must stay inside their homes between certain times, usually at night, often during a war or period of trouble",
+          "vi": "lệnh giới nghiêm",
+          "ex": [
+            {
+              "en": "The army imposed a curfew from 10 p.m. to 6 a.m.",
+              "vi": "Quân đội ban hành lệnh giới nghiêm từ 10 giờ tối đến 6 giờ sáng."
+            },
+            {
+              "en": "Anyone found on the streets after curfew will be arrested.",
+              "vi": "Bất kỳ ai bị phát hiện trên đường sau giờ giới nghiêm sẽ bị bắt."
+            },
+            {
+              "en": "The curfew was finally lifted after two weeks.",
+              "vi": "Lệnh giới nghiêm cuối cùng đã được dỡ bỏ sau hai tuần."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + curfew",
+              "w": [
+                "impose",
+                "lift",
+                "break",
+                "enforce",
+                "extend"
+              ]
+            },
+            {
+              "t": "Tính từ + curfew",
+              "w": [
+                "night-time",
+                "strict",
+                "24-hour"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TIME TO BE HOME",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the time by which a child must be home in the evening, set by their parents",
+          "vi": "giờ phải về nhà (bố mẹ quy định)",
+          "ex": [
+            {
+              "en": "My parents gave me an eleven o'clock curfew.",
+              "vi": "Bố mẹ quy định tôi phải về nhà trước 11 giờ."
+            },
+            {
+              "en": "She was grounded for missing her curfew.",
+              "vi": "Cô bé bị cấm túc vì về nhà quá giờ quy định."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "restriction"
+  ],
+  "opp": []
+}

@@ -1,0 +1,133 @@
+{
+  "w": "shuffle",
+  "uk": "/ˈʃʌf.əl/",
+  "us": "/ˈʃʌf.əl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "shuffled, shuffled, shuffling",
+      "senses": [
+        {
+          "gw": "WALK",
+          "lv": "C1",
+          "gram": "[I usually + adv/prep]",
+          "def": "to walk slowly without lifting your feet off the ground",
+          "vi": "lê bước, đi lê chân",
+          "ex": [
+            {
+              "en": "The old man shuffled across the room in his slippers.",
+              "vi": "Ông cụ lê đôi dép đi ngang qua phòng."
+            },
+            {
+              "en": "Tired passengers shuffled towards the exit.",
+              "vi": "Hành khách mệt mỏi lê bước về phía lối ra."
+            }
+          ],
+          "pat": [
+            "shuffle along/across/towards…"
+          ]
+        },
+        {
+          "gw": "CARDS",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to mix a set of playing cards so that they are in a different order",
+          "vi": "xáo (bài)",
+          "ex": [
+            {
+              "en": "Can you shuffle the cards and deal them out?",
+              "vi": "Bạn xáo bài rồi chia ra được không?"
+            },
+            {
+              "en": "It's your turn to shuffle.",
+              "vi": "Đến lượt bạn xáo bài."
+            }
+          ]
+        },
+        {
+          "gw": "MOVE AROUND",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to move things or people into a different order or position",
+          "vi": "sắp xếp lại, xáo trộn",
+          "ex": [
+            {
+              "en": "She shuffled the papers on her desk, looking for the contract.",
+              "vi": "Cô ấy lật qua lật lại xấp giấy trên bàn để tìm bản hợp đồng."
+            },
+            {
+              "en": "The coach shuffled the team after the bad results.",
+              "vi": "Huấn luyện viên xáo trộn đội hình sau những kết quả tệ."
+            }
+          ]
+        },
+        {
+          "gw": "MOVE FEET",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to keep moving your feet or body a little because you are nervous, bored or uncomfortable",
+          "vi": "nhấp nhổm, đứng ngồi không yên",
+          "ex": [
+            {
+              "en": "The students shuffled their feet while they waited for their results.",
+              "vi": "Học sinh cứ nhấp nhổm chân trong lúc chờ kết quả."
+            }
+          ],
+          "pat": [
+            "shuffle your feet"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shuffles",
+      "senses": [
+        {
+          "gw": "MUSIC",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a setting on a music player that plays songs in a random order",
+          "vi": "chế độ phát ngẫu nhiên",
+          "ex": [
+            {
+              "en": "I always listen to my playlist on shuffle.",
+              "vi": "Tôi luôn nghe danh sách nhạc ở chế độ phát ngẫu nhiên."
+            },
+            {
+              "en": "Put it on shuffle so we don't hear the same songs in order.",
+              "vi": "Bật chế độ ngẫu nhiên đi để khỏi nghe các bài theo đúng thứ tự."
+            }
+          ],
+          "pat": [
+            "on shuffle"
+          ]
+        },
+        {
+          "gw": "SLOW WALK",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "a slow way of walking without lifting your feet",
+          "vi": "dáng đi lê chân",
+          "ex": [
+            {
+              "en": "He walked to the door with a tired shuffle.",
+              "vi": "Anh ấy lê bước mệt mỏi ra cửa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reshuffle (v, n)"
+  ],
+  "syn": [
+    "shamble",
+    "mix",
+    "rearrange"
+  ],
+  "opp": [],
+  "note": "shuffle the cards = xáo bài; \"on shuffle\" = phát nhạc ngẫu nhiên. Đổi nhân sự trong chính phủ thường dùng reshuffle (a cabinet reshuffle)."
+}

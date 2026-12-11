@@ -1,0 +1,108 @@
+{
+  "w": "dodge",
+  "uk": "/dɒdʒ/",
+  "us": "/dɑːdʒ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "dodged, dodged, dodging",
+      "senses": [
+        {
+          "gw": "MOVE",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to move quickly to one side to avoid being hit or caught",
+          "vi": "né, tránh (bằng cách nghiêng người, nhảy sang bên)",
+          "ex": [
+            {
+              "en": "He dodged the ball just in time.",
+              "vi": "Anh ấy né được quả bóng vừa kịp lúc."
+            },
+            {
+              "en": "We had to dodge between the cars to cross the road.",
+              "vi": "Chúng tôi phải luồn lách giữa các xe để băng qua đường."
+            },
+            {
+              "en": "The boxer dodged a punch.",
+              "vi": "Võ sĩ né được một cú đấm."
+            }
+          ],
+          "pat": [
+            "dodge sth",
+            "dodge between/through/around sth"
+          ]
+        },
+        {
+          "gw": "AVOID",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to avoid something or someone in a clever or dishonest way, such as a question or a duty",
+          "vi": "né tránh, lẩn tránh (câu hỏi, trách nhiệm, thuế…)",
+          "ex": [
+            {
+              "en": "The minister dodged questions about the budget.",
+              "vi": "Bộ trưởng né tránh các câu hỏi về ngân sách."
+            },
+            {
+              "en": "He was accused of dodging taxes.",
+              "vi": "Ông ta bị cáo buộc trốn thuế."
+            },
+            {
+              "en": "You can't keep dodging your responsibilities.",
+              "vi": "Bạn không thể cứ lẩn tránh trách nhiệm mãi."
+            }
+          ],
+          "col": [
+            {
+              "t": "dodge + danh từ",
+              "w": [
+                "question",
+                "issue",
+                "tax",
+                "responsibility",
+                "military service"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dodges",
+      "senses": [
+        {
+          "gw": "TRICK",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(informal) a clever, often dishonest way of avoiding something such as paying money",
+          "vi": "mánh lới, mẹo né tránh",
+          "ex": [
+            {
+              "en": "The scheme was just a tax dodge.",
+              "vi": "Kế hoạch đó chỉ là một mánh trốn thuế."
+            },
+            {
+              "en": "It's an old dodge to avoid paying the fare.",
+              "vi": "Đó là mánh cũ để khỏi trả tiền vé."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dodgy (adj)",
+    "dodger (n)"
+  ],
+  "syn": [
+    "avoid",
+    "evade",
+    "duck",
+    "sidestep"
+  ],
+  "opp": [
+    "face"
+  ]
+}

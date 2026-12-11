@@ -1,0 +1,78 @@
+{
+  "w": "delve",
+  "uk": "/delv/",
+  "us": "/delv/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "delved, delved, delving",
+      "senses": [
+        {
+          "gw": "EXAMINE",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to look at a subject very carefully to find out more about it",
+          "vi": "đào sâu, tìm hiểu kỹ",
+          "ex": [
+            {
+              "en": "The report delves into the causes of the crisis.",
+              "vi": "Bản báo cáo đi sâu vào các nguyên nhân của cuộc khủng hoảng."
+            },
+            {
+              "en": "Let's not delve too deeply into the details today.",
+              "vi": "Hôm nay chúng ta đừng đi quá sâu vào chi tiết."
+            },
+            {
+              "en": "The course delves into the history of modern art.",
+              "vi": "Khóa học tìm hiểu kỹ về lịch sử nghệ thuật hiện đại."
+            }
+          ],
+          "pat": [
+            "delve into sth",
+            "delve deeper into sth"
+          ],
+          "col": [
+            {
+              "t": "delve + trạng từ",
+              "w": [
+                "deeper",
+                "deeply",
+                "further"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SEARCH",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to put your hand into a bag, box, etc. to look for something",
+          "vi": "lục, lục lọi (túi, hộp…)",
+          "ex": [
+            {
+              "en": "She delved into her handbag for her keys.",
+              "vi": "Cô ấy lục túi xách tìm chìa khóa."
+            },
+            {
+              "en": "He delved in his pocket and found a coin.",
+              "vi": "Anh ấy lục túi quần và tìm thấy một đồng xu."
+            }
+          ],
+          "pat": [
+            "delve in/into sth (for sth)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "explore",
+    "investigate",
+    "dig into",
+    "probe"
+  ],
+  "opp": [],
+  "note": "Luôn đi với into (hoặc in): \"delve into the problem\", không nói \"delve the problem\"."
+}

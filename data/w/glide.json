@@ -1,0 +1,97 @@
+{
+  "w": "glide",
+  "uk": "/ɡlaɪd/",
+  "us": "/ɡlaɪd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "glided, glided, gliding",
+      "senses": [
+        {
+          "gw": "MOVE SMOOTHLY",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to move along smoothly and quietly, without effort",
+          "vi": "lướt, lướt nhẹ",
+          "ex": [
+            {
+              "en": "The boat glided across the calm lake.",
+              "vi": "Con thuyền lướt nhẹ trên mặt hồ phẳng lặng."
+            },
+            {
+              "en": "Dancers glided across the stage.",
+              "vi": "Các vũ công lướt đi trên sân khấu."
+            },
+            {
+              "en": "The new train glides into the station almost silently.",
+              "vi": "Đoàn tàu mới lướt vào ga gần như không một tiếng động."
+            }
+          ],
+          "pat": [
+            "glide across/over/through sth",
+            "glide along/past"
+          ],
+          "col": [
+            {
+              "t": "glide + trạng từ",
+              "w": [
+                "smoothly",
+                "gracefully",
+                "effortlessly",
+                "silently"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FLY",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to fly through the air without using power from an engine or moving the wings",
+          "vi": "bay lượn (không dùng động cơ, không vỗ cánh)",
+          "ex": [
+            {
+              "en": "Eagles glided high above the valley.",
+              "vi": "Những con đại bàng bay lượn trên cao phía trên thung lũng."
+            },
+            {
+              "en": "The plane glided down after the engine failed.",
+              "vi": "Máy bay lượn xuống sau khi động cơ hỏng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MOVEMENT",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "a smooth, quiet movement",
+          "vi": "sự lướt nhẹ",
+          "ex": [
+            {
+              "en": "The car moved forward with a gentle glide.",
+              "vi": "Chiếc xe tiến về phía trước nhẹ nhàng như lướt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "glider (n)",
+    "gliding (n)"
+  ],
+  "syn": [
+    "slide",
+    "float",
+    "sail",
+    "drift"
+  ],
+  "opp": [],
+  "note": "Phân biệt: glide = lướt êm, nhẹ nhàng (có kiểm soát); slide = trượt trên bề mặt (có thể mất kiểm soát)."
+}

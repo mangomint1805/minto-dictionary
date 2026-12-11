@@ -1,0 +1,93 @@
+{
+  "w": "incumbent",
+  "uk": "/ɪnˈkʌm.bənt/",
+  "us": "/ɪnˈkʌm.bənt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: incumbents",
+      "senses": [
+        {
+          "gw": "PERSON IN OFFICE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who has an official position at the present time",
+          "vi": "người đương nhiệm",
+          "ex": [
+            {
+              "en": "The incumbent is expected to win the election easily.",
+              "vi": "Người đương nhiệm được dự đoán sẽ thắng cử dễ dàng."
+            },
+            {
+              "en": "She defeated the incumbent by just 300 votes.",
+              "vi": "Bà ấy đánh bại người đương nhiệm với cách biệt chỉ 300 phiếu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN OFFICE NOW",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "having an official position at the present time",
+          "vi": "đương nhiệm, đang tại chức",
+          "ex": [
+            {
+              "en": "The incumbent president is running for a second term.",
+              "vi": "Tổng thống đương nhiệm đang tranh cử nhiệm kỳ thứ hai."
+            },
+            {
+              "en": "Incumbent companies often find it hard to compete with new start-ups.",
+              "vi": "Các công ty lâu đời đang dẫn đầu thường khó cạnh tranh với các công ty khởi nghiệp mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "incumbent + danh từ",
+              "w": [
+                "president",
+                "mayor",
+                "government",
+                "party",
+                "champion"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DUTY",
+          "lv": "C2",
+          "gram": "not before noun",
+          "def": "formal: if it is incumbent on someone to do something, it is their duty to do it",
+          "vi": "(trang trọng) là trách nhiệm, bổn phận của ai",
+          "ex": [
+            {
+              "en": "It is incumbent on all managers to follow safety rules.",
+              "vi": "Mọi quản lý đều có trách nhiệm tuân thủ quy định an toàn."
+            }
+          ],
+          "pat": [
+            "it is incumbent on/upon sb to do sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "incumbency (n)"
+  ],
+  "syn": [
+    "current",
+    "sitting",
+    "officeholder"
+  ],
+  "opp": [
+    "challenger",
+    "former"
+  ]
+}

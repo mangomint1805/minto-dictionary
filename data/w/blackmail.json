@@ -1,0 +1,89 @@
+{
+  "w": "blackmail",
+  "uk": "/ˈblæk.meɪl/",
+  "us": "/ˈblæk.meɪl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "CRIME",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the crime of getting money from someone or making them do something by threatening to tell their secrets",
+          "vi": "sự tống tiền, sự đe dọa (để ép buộc)",
+          "ex": [
+            {
+              "en": "He was sent to prison for blackmail.",
+              "vi": "Hắn bị bỏ tù vì tội tống tiền."
+            },
+            {
+              "en": "The letter was a clear attempt at blackmail.",
+              "vi": "Lá thư đó rõ ràng là một âm mưu tống tiền."
+            }
+          ]
+        },
+        {
+          "gw": "PRESSURE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the use of threats or unfair pressure to make someone do something",
+          "vi": "sự ép buộc, gây áp lực",
+          "ex": [
+            {
+              "en": "Telling me you'll be sad if I don't come is emotional blackmail!",
+              "vi": "Nói rằng cậu sẽ buồn nếu tớ không đến là đang ép buộc tình cảm đấy!"
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + blackmail",
+              "w": [
+                "emotional",
+                "political",
+                "moral"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "blackmailed, blackmailed, blackmailing",
+      "senses": [
+        {
+          "gw": "THREATEN",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to get money from someone or make them do something by threatening to tell their secrets",
+          "vi": "tống tiền, uy hiếp",
+          "ex": [
+            {
+              "en": "The politician was being blackmailed by a former employee.",
+              "vi": "Chính trị gia đó đang bị một cựu nhân viên tống tiền."
+            },
+            {
+              "en": "They tried to blackmail her into signing the contract.",
+              "vi": "Chúng cố uy hiếp để ép cô ấy ký hợp đồng."
+            }
+          ],
+          "pat": [
+            "blackmail sb into doing sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "blackmailer (n)"
+  ],
+  "syn": [
+    "extortion",
+    "threaten"
+  ],
+  "opp": [],
+  "note": "Cấu trúc hay gặp: blackmail sb INTO doing sth (ép ai làm gì) — không dùng \"blackmail sb to do sth\"."
+}
