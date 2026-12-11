@@ -1,0 +1,138 @@
+{
+  "w": "or",
+  "uk": "/ɔːr/",
+  "us": "/ɔːr/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "conjunction",
+      "senses": [
+        {
+          "gw": "CHOICE",
+          "lv": "A1",
+          "def": "used to join two or more possibilities or choices",
+          "vi": "hay, hoặc",
+          "ex": [
+            {
+              "en": "Would you like tea or coffee?",
+              "vi": "Bạn muốn uống trà hay cà phê?"
+            },
+            {
+              "en": "You can pay by cash or by card.",
+              "vi": "Bạn có thể trả bằng tiền mặt hoặc bằng thẻ."
+            },
+            {
+              "en": "Is the meeting on Monday or Tuesday?",
+              "vi": "Cuộc họp vào thứ Hai hay thứ Ba?"
+            }
+          ],
+          "pat": [
+            "A or B",
+            "either A or B",
+            "whether A or B",
+            "… or not"
+          ]
+        },
+        {
+          "gw": "AFTER NEGATIVE",
+          "lv": "A2",
+          "def": "used instead of 'and' after a negative verb",
+          "vi": "và cũng (không), hay (sau câu phủ định)",
+          "ex": [
+            {
+              "en": "I don't eat meat or fish.",
+              "vi": "Tôi không ăn thịt và cũng không ăn cá."
+            },
+            {
+              "en": "He can't read or write English yet.",
+              "vi": "Anh ấy chưa biết đọc hay viết tiếng Anh."
+            }
+          ]
+        },
+        {
+          "gw": "NUMBERS",
+          "lv": "A2",
+          "def": "used between two numbers to show that you are not sure of the exact number",
+          "vi": "hoặc, chừng, khoảng",
+          "ex": [
+            {
+              "en": "I'll be there in five or ten minutes.",
+              "vi": "Năm mười phút nữa tôi sẽ tới."
+            },
+            {
+              "en": "We go to the gym two or three times a week.",
+              "vi": "Chúng tôi đi tập gym hai ba lần một tuần."
+            }
+          ]
+        },
+        {
+          "gw": "OTHERWISE",
+          "lv": "B1",
+          "def": "used to say what will happen if something is not done",
+          "vi": "nếu không thì, kẻo",
+          "ex": [
+            {
+              "en": "Hurry up, or we'll miss the bus.",
+              "vi": "Nhanh lên, kẻo mình lỡ xe buýt."
+            },
+            {
+              "en": "Save your work often, or you might lose it.",
+              "vi": "Hãy lưu bài thường xuyên, nếu không bạn có thể mất nó."
+            }
+          ],
+          "pat": [
+            "mệnh lệnh + or + mệnh đề hậu quả",
+            "or else"
+          ]
+        },
+        {
+          "gw": "IN OTHER WORDS",
+          "lv": "B2",
+          "def": "used to introduce a word or phrase that explains or corrects what was just said",
+          "vi": "hay, tức là, hay nói đúng hơn",
+          "ex": [
+            {
+              "en": "The course lasts twelve weeks, or about three months.",
+              "vi": "Khóa học kéo dài mười hai tuần, tức là khoảng ba tháng."
+            },
+            {
+              "en": "The meeting is on Friday – or Thursday, I'm not completely sure.",
+              "vi": "Cuộc họp vào thứ Sáu – hay thứ Năm, tôi không chắc lắm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "or so",
+          "def": "used after a number or amount to show that it is not exact",
+          "vi": "khoảng chừng",
+          "ex": "The repair will take an hour or so."
+        },
+        {
+          "p": "or rather",
+          "def": "used to correct something you have just said",
+          "vi": "hay nói đúng hơn",
+          "ex": "I'll call you tomorrow, or rather on Thursday."
+        },
+        {
+          "p": "whether or not",
+          "def": "used to say that something is true in either situation",
+          "vi": "dù có hay không",
+          "ex": "Whether or not you agree, we have to finish by Friday."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "either",
+    "otherwise",
+    "or else"
+  ],
+  "opp": [
+    "and",
+    "nor"
+  ],
+  "note": "Sau động từ phủ định dùng or, không dùng and: \"I don't like tea or coffee\" (không nói \"tea and coffee\"). Với either … or (Part 5 TOEIC), động từ chia theo chủ ngữ GẦN nó nhất: \"Either the manager or the assistants are going to attend.\" or nối hai lựa chọn; nor nối hai phủ định sau neither: \"neither … nor …\"."
+}

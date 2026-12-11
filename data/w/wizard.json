@@ -1,0 +1,79 @@
+{
+  "w": "wizard",
+  "uk": "/ˈwɪz.əd/",
+  "us": "/ˈwɪz.ɚd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: wizards",
+      "senses": [
+        {
+          "gw": "MAGIC",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a man in stories who has magic powers",
+          "vi": "phù thủy (nam), pháp sư",
+          "ex": [
+            {
+              "en": "The wizard turned the prince into a frog.",
+              "vi": "Lão phù thủy biến hoàng tử thành con ếch."
+            },
+            {
+              "en": "Harry Potter is about a young wizard.",
+              "vi": "Harry Potter kể về một cậu bé phù thủy."
+            },
+            {
+              "en": "In the story, an old wizard helps the hero.",
+              "vi": "Trong truyện, một pháp sư già giúp đỡ người anh hùng."
+            }
+          ]
+        },
+        {
+          "gw": "EXPERT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "someone who is extremely good at something (informal)",
+          "vi": "người cực giỏi, thiên tài (về lĩnh vực nào đó)",
+          "ex": [
+            {
+              "en": "She's a wizard with numbers.",
+              "vi": "Cô ấy là thiên tài về con số."
+            },
+            {
+              "en": "Ask Tom to fix it — he's a computer wizard.",
+              "vi": "Nhờ Tom sửa đi — cậu ấy là cao thủ máy tính."
+            }
+          ],
+          "pat": [
+            "a wizard at/with sth"
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a computer program that helps you do a task by asking you questions step by step",
+          "vi": "trình hướng dẫn (cài đặt)",
+          "ex": [
+            {
+              "en": "The setup wizard will guide you through the installation.",
+              "vi": "Trình hướng dẫn cài đặt sẽ chỉ bạn từng bước."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wizardry (n)"
+  ],
+  "syn": [
+    "magician",
+    "sorcerer",
+    "expert",
+    "genius"
+  ],
+  "opp": [],
+  "note": "Wizard thường là phù thủy nam (hoặc pháp sư) trong truyện; phù thủy nữ là witch."
+}

@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11g', date: '11/12/2026', title: 'Thêm các từ nhỏ dùng nhiều nhất', items: [
+    'Thêm mục đầy đủ cho những từ gặp trong hầu như mọi câu: a, an, to, of, in, on, at, by, as, it, he, we, us, I, me, my, no, or, so, if, up.',
+    'Thêm Mr, Mrs, Ms, Dr, TV, etc., oh, hi, bye và khoảng 160 từ khác hay gặp trong các câu ví dụ của từ điển, như accent, forever, puppy, nonsense, revenge, useless.',
+    'Phần ghi chú chỉ rõ các chỗ dễ nhầm: in, on hay at; a hay an; to + động từ nguyên mẫu hay to + V-ing.'
+  ] },
   { id: '2026-12-11-kenh-tuthongdung', date: '11/12/2026', title: 'Thêm 884 từ quen thuộc trong đời sống', items: [
     'Từ điển có thêm 884 từ quen thuộc mà trước đây còn thiếu: đồ dùng trong nhà, món ăn, trái cây, quần áo, gia đình, cơ thể, sức khoẻ, cảm xúc, thể thao… như apple, banana, daughter, tooth, kettle, cardigan, sprain, delighted.',
     'Có thêm các tính từ hay gặp như swollen, stunned, scattered, acclaimed.',

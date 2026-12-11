@@ -1,0 +1,184 @@
+{
+  "w": "flash",
+  "uk": "/flæʃ/",
+  "us": "/flæʃ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "flashed, flashed, flashing",
+      "senses": [
+        {
+          "gw": "SHINE",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to shine brightly for a very short time, or to make a light do this",
+          "vi": "lóe sáng, nhấp nháy; nháy (đèn)",
+          "ex": [
+            {
+              "en": "Lightning flashed across the sky.",
+              "vi": "Tia chớp lóe sáng ngang bầu trời."
+            },
+            {
+              "en": "The driver behind flashed his lights at me.",
+              "vi": "Người lái xe phía sau nháy đèn về phía tôi."
+            },
+            {
+              "en": "A red light flashes when the battery is low.",
+              "vi": "Đèn đỏ nhấp nháy khi pin yếu."
+            }
+          ],
+          "pat": [
+            "flash (sth) at sb"
+          ]
+        },
+        {
+          "gw": "SHOW QUICKLY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to show something to someone quickly",
+          "vi": "giơ ra nhanh, chìa ra",
+          "ex": [
+            {
+              "en": "The man flashed his ID card at the guard.",
+              "vi": "Người đàn ông chìa nhanh thẻ căn cước cho bảo vệ."
+            },
+            {
+              "en": "She flashed a smile at the camera.",
+              "vi": "Cô ấy thoáng nở nụ cười trước ống kính."
+            }
+          ],
+          "pat": [
+            "flash sth at sb"
+          ]
+        },
+        {
+          "gw": "APPEAR QUICKLY",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to appear for a short time on a screen or in your mind",
+          "vi": "hiện lên chớp nhoáng",
+          "ex": [
+            {
+              "en": "A warning message flashed up on the screen.",
+              "vi": "Một thông báo cảnh báo hiện lên trên màn hình."
+            },
+            {
+              "en": "A strange thought flashed through my mind.",
+              "vi": "Một ý nghĩ lạ thoáng qua đầu tôi."
+            }
+          ],
+          "pat": [
+            "flash up/across/through sth"
+          ]
+        },
+        {
+          "gw": "PASS FAST",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to move or pass very quickly",
+          "vi": "vụt qua, trôi vụt qua",
+          "ex": [
+            {
+              "en": "A car flashed past us at high speed.",
+              "vi": "Một chiếc xe vụt qua chúng tôi với tốc độ cao."
+            },
+            {
+              "en": "The holidays just flashed by.",
+              "vi": "Kỳ nghỉ trôi vèo qua."
+            }
+          ],
+          "pat": [
+            "flash by/past"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: flashes",
+      "senses": [
+        {
+          "gw": "LIGHT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a sudden bright light that lasts for a very short time",
+          "vi": "tia sáng lóe lên, ánh chớp",
+          "ex": [
+            {
+              "en": "We saw a flash of lightning in the distance.",
+              "vi": "Chúng tôi thấy một tia chớp ở đằng xa."
+            },
+            {
+              "en": "There was a bright flash, then a loud bang.",
+              "vi": "Có một tia sáng lóe lên, rồi một tiếng nổ lớn."
+            }
+          ]
+        },
+        {
+          "gw": "ON A CAMERA",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a light on a camera that shines brightly when you take a photo in a dark place",
+          "vi": "đèn flash (máy ảnh)",
+          "ex": [
+            {
+              "en": "You can't use flash inside the museum.",
+              "vi": "Bạn không được dùng đèn flash trong bảo tàng."
+            },
+            {
+              "en": "Turn off the flash on your phone.",
+              "vi": "Tắt đèn flash trên điện thoại đi."
+            }
+          ]
+        },
+        {
+          "gw": "SUDDEN FEELING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a sudden, short experience of a feeling or an idea",
+          "vi": "thoáng (cảm xúc), lóe lên (ý tưởng)",
+          "ex": [
+            {
+              "en": "In a flash of anger, she threw the phone on the floor.",
+              "vi": "Trong cơn giận bột phát, cô ấy ném điện thoại xuống sàn."
+            },
+            {
+              "en": "I had a sudden flash of inspiration.",
+              "vi": "Tôi chợt lóe lên một ý tưởng."
+            }
+          ],
+          "pat": [
+            "a flash of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in a flash",
+          "def": "very quickly",
+          "vi": "trong nháy mắt",
+          "ex": "Wait here, I'll be back in a flash."
+        },
+        {
+          "p": "a flash in the pan",
+          "def": "a sudden success that does not last",
+          "vi": "thành công chớp nhoáng",
+          "ex": "His first hit song was just a flash in the pan."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "flashy (adj)",
+    "flashlight (n)",
+    "flashback (n)"
+  ],
+  "syn": [
+    "flicker",
+    "gleam",
+    "sparkle"
+  ],
+  "opp": [],
+  "note": "Trong Anh-Mỹ, \"flashlight\" là đèn pin (Anh-Anh: torch). \"Flash drive\" là ổ USB."
+}

@@ -1,0 +1,164 @@
+{
+  "w": "if",
+  "uk": "/ɪf/",
+  "us": "/ɪf/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "conjunction",
+      "senses": [
+        {
+          "gw": "CONDITION",
+          "lv": "A2",
+          "def": "used to say that one thing will or can happen only when another thing happens or is true",
+          "vi": "nếu",
+          "ex": [
+            {
+              "en": "If it rains, we'll stay at home.",
+              "vi": "Nếu trời mưa, chúng ta sẽ ở nhà."
+            },
+            {
+              "en": "If you need any help, please call me.",
+              "vi": "Nếu bạn cần giúp gì, hãy gọi cho tôi."
+            },
+            {
+              "en": "You can leave early if you finish your work.",
+              "vi": "Bạn có thể về sớm nếu làm xong việc."
+            }
+          ],
+          "pat": [
+            "If + hiện tại đơn, will/can + V (điều kiện loại 1)",
+            "If + hiện tại đơn, mệnh lệnh"
+          ]
+        },
+        {
+          "gw": "IMAGINED SITUATION",
+          "lv": "B1",
+          "def": "used to talk about something that is not true now, or did not happen in the past",
+          "vi": "nếu (điều không có thật)",
+          "ex": [
+            {
+              "en": "If I had more free time, I would learn Japanese.",
+              "vi": "Nếu có thêm thời gian rảnh, tôi sẽ học tiếng Nhật."
+            },
+            {
+              "en": "If I were you, I would take the job.",
+              "vi": "Nếu tôi là bạn, tôi sẽ nhận công việc đó."
+            },
+            {
+              "en": "If she had studied harder, she would have passed.",
+              "vi": "Nếu cô ấy đã học chăm hơn thì cô ấy đã đậu rồi."
+            }
+          ],
+          "pat": [
+            "If + quá khứ đơn, would + V (loại 2)",
+            "If I were you, …",
+            "If + had + V3, would have + V3 (loại 3)"
+          ]
+        },
+        {
+          "gw": "WHETHER",
+          "lv": "A2",
+          "def": "used to introduce a yes/no question when you report what someone asked or what you want to know",
+          "vi": "liệu … có … không",
+          "ex": [
+            {
+              "en": "She asked me if I was free on Sunday.",
+              "vi": "Cô ấy hỏi tôi chủ nhật có rảnh không."
+            },
+            {
+              "en": "I don't know if he's coming to the party.",
+              "vi": "Tôi không biết liệu anh ấy có đến bữa tiệc không."
+            },
+            {
+              "en": "Can you check if the printer is working?",
+              "vi": "Bạn kiểm tra giúp xem máy in có hoạt động không?"
+            }
+          ],
+          "pat": [
+            "ask (sb) if…",
+            "wonder if…",
+            "not know/not sure if…",
+            "check/see if…"
+          ]
+        },
+        {
+          "gw": "EVERY TIME",
+          "lv": "B1",
+          "def": "used to say that something always happens when something else happens",
+          "vi": "hễ … là, mỗi khi",
+          "ex": [
+            {
+              "en": "If I drink coffee at night, I can't sleep.",
+              "vi": "Hễ uống cà phê buổi tối là tôi không ngủ được."
+            },
+            {
+              "en": "If you heat ice, it melts.",
+              "vi": "Nếu đun nóng nước đá, nó sẽ tan."
+            }
+          ],
+          "pat": [
+            "If + hiện tại đơn, hiện tại đơn (loại 0)"
+          ]
+        },
+        {
+          "gw": "POLITE REQUEST",
+          "lv": "B1",
+          "def": "used in polite requests and offers",
+          "vi": "(dùng để nhờ hoặc xin phép lịch sự)",
+          "ex": [
+            {
+              "en": "I wonder if you could help me with this form.",
+              "vi": "Không biết anh có thể giúp tôi điền mẫu đơn này không ạ."
+            },
+            {
+              "en": "Would you mind if I opened the window?",
+              "vi": "Bạn có phiền nếu tôi mở cửa sổ không?"
+            }
+          ],
+          "pat": [
+            "I wonder if you could…",
+            "Would you mind if I + quá khứ đơn?",
+            "Do you mind if I + hiện tại đơn?"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "as if",
+          "def": "in a way that makes it seem that something is true",
+          "vi": "như thể là",
+          "ex": "She looked at me as if I was crazy."
+        },
+        {
+          "p": "even if",
+          "def": "used to say that something will still be true whatever happens",
+          "vi": "ngay cả khi, dù cho",
+          "ex": "I'll finish the report tonight, even if I have to stay late."
+        },
+        {
+          "p": "if only",
+          "def": "used to say that you wish something were true",
+          "vi": "giá mà, ước gì",
+          "ex": "If only I had more time!"
+        },
+        {
+          "p": "if so / if not",
+          "def": "if that is true / if that is not true",
+          "vi": "nếu vậy / nếu không",
+          "ex": "Are you free tomorrow? If so, let's meet for lunch."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "whether",
+    "provided (that)",
+    "in case"
+  ],
+  "opp": [
+    "unless"
+  ],
+  "note": "Mệnh đề if nói về tương lai dùng thì HIỆN TẠI, không dùng will: \"If it rains tomorrow, …\" (không nói \"If it will rain\"). Câu giả định (loại 2) dùng were cho mọi ngôi trong văn trang trọng: \"If I were you\". Sau giới từ hoặc trước to V phải dùng whether, không dùng if: \"It depends on whether…\", \"I can't decide whether to go\". if khác when: when dùng cho việc chắc chắn sẽ xảy ra (\"When I get home, I'll call you\")."
+}

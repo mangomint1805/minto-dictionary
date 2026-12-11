@@ -1,0 +1,93 @@
+{
+  "w": "daylight",
+  "uk": "/ˈdeɪ.laɪt/",
+  "us": "/ˈdeɪ.laɪt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "NATURAL LIGHT",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the natural light from the sun during the day",
+          "vi": "ánh sáng ban ngày",
+          "ex": [
+            {
+              "en": "The room gets plenty of daylight because of the big windows.",
+              "vi": "Căn phòng có nhiều ánh sáng tự nhiên nhờ cửa sổ lớn."
+            },
+            {
+              "en": "We should get back before daylight fades.",
+              "vi": "Chúng ta nên quay về trước khi trời tối."
+            },
+            {
+              "en": "Check the colour of the shirt in daylight.",
+              "vi": "Kiểm tra màu áo dưới ánh sáng ban ngày."
+            }
+          ],
+          "pat": [
+            "in daylight"
+          ],
+          "col": [
+            {
+              "t": "Động từ + daylight",
+              "w": [
+                "get",
+                "let in",
+                "fade"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DAWN",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the time in the morning when it starts to get light",
+          "vi": "lúc rạng sáng, bình minh",
+          "ex": [
+            {
+              "en": "The fishermen left before daylight.",
+              "vi": "Các ngư dân ra khơi trước lúc trời sáng."
+            },
+            {
+              "en": "We started walking at daylight.",
+              "vi": "Chúng tôi bắt đầu đi bộ lúc rạng sáng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in broad daylight",
+          "def": "during the day, when people can see clearly (used about crimes to show surprise)",
+          "vi": "giữa ban ngày ban mặt",
+          "ex": "The bank was robbed in broad daylight."
+        },
+        {
+          "p": "daylight saving time",
+          "def": "the period when clocks are moved one hour forward in summer",
+          "vi": "giờ mùa hè (giờ tiết kiệm ánh sáng ngày)",
+          "ex": "Daylight saving time starts in late March in the UK."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "day (n)",
+    "light (n)",
+    "daytime (n)"
+  ],
+  "syn": [
+    "sunlight",
+    "natural light",
+    "dawn"
+  ],
+  "opp": [
+    "darkness",
+    "dusk"
+  ]
+}

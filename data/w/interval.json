@@ -1,0 +1,105 @@
+{
+  "w": "interval",
+  "uk": "/ˈɪn.tə.vəl/",
+  "us": "/ˈɪn.t̬ɚ.vəl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: intervals",
+      "senses": [
+        {
+          "gw": "TIME BETWEEN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a period of time between two events or between two times when something happens",
+          "vi": "khoảng thời gian (giữa hai lần), quãng nghỉ",
+          "ex": [
+            {
+              "en": "Buses leave the station at ten-minute intervals.",
+              "vi": "Xe buýt rời bến cách nhau mười phút một chuyến."
+            },
+            {
+              "en": "There was a short interval between the two meetings.",
+              "vi": "Giữa hai cuộc họp có một khoảng nghỉ ngắn."
+            },
+            {
+              "en": "Take the tablets at regular intervals during the day.",
+              "vi": "Uống thuốc đều đặn cách quãng trong ngày."
+            }
+          ],
+          "pat": [
+            "at intervals",
+            "at regular intervals",
+            "at + số + minute/day intervals",
+            "an interval of + thời gian",
+            "an interval between A and B"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + interval",
+              "w": [
+                "regular",
+                "short",
+                "long",
+                "brief",
+                "fixed"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPACE BETWEEN",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a space between two places or things",
+          "vi": "khoảng cách (giữa hai vật/vị trí)",
+          "ex": [
+            {
+              "en": "Trees were planted at intervals of five metres.",
+              "vi": "Cây được trồng cách nhau năm mét."
+            },
+            {
+              "en": "Signs are placed at intervals along the path.",
+              "vi": "Biển báo được đặt cách quãng dọc lối đi."
+            }
+          ]
+        },
+        {
+          "gw": "IN A SHOW",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(mainly UK) a short break between the parts of a play, concert, etc.",
+          "vi": "giờ giải lao (giữa hai phần buổi diễn)",
+          "ex": [
+            {
+              "en": "We bought ice cream during the interval.",
+              "vi": "Chúng tôi mua kem trong giờ giải lao."
+            },
+            {
+              "en": "The play has a twenty-minute interval.",
+              "vi": "Vở kịch có giờ giải lao hai mươi phút."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "sunny intervals",
+          "def": "(UK) short periods of sunshine between cloudy periods",
+          "vi": "trời nắng xen kẽ (trong dự báo thời tiết)",
+          "ex": "Tomorrow will be cloudy with sunny intervals."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "gap",
+    "break",
+    "pause",
+    "interlude"
+  ],
+  "opp": [],
+  "note": "Nghĩa 'giờ giải lao giữa buổi diễn': Anh-Anh dùng interval, Anh-Mỹ dùng intermission. Giờ ra chơi ở trường là break (Anh-Anh) / recess (Anh-Mỹ), không dùng interval. Nói \"at intervals\" (có at), không nói \"in intervals\"."
+}

@@ -1,0 +1,379 @@
+{
+  "w": "to",
+  "uk": "/tə/",
+  "us": "/tə/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "lv": "A1",
+          "def": "in the direction of a place; going as far as a place",
+          "vi": "đến, tới (nơi nào)",
+          "ex": [
+            {
+              "en": "I go to work by bus.",
+              "vi": "Tôi đi làm bằng xe buýt."
+            },
+            {
+              "en": "We're flying to Da Nang next week.",
+              "vi": "Tuần sau chúng tôi bay ra Đà Nẵng."
+            },
+            {
+              "en": "Is this the road to the airport?",
+              "vi": "Đây có phải đường ra sân bay không?"
+            }
+          ],
+          "pat": [
+            "go/come/travel to + nơi chốn",
+            "the way/road to…"
+          ],
+          "col": [
+            {
+              "t": "Động từ + to",
+              "w": [
+                "go",
+                "come",
+                "move",
+                "return",
+                "travel",
+                "walk"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RECEIVER",
+          "lv": "A1",
+          "def": "used to show who receives, hears or gets something",
+          "vi": "cho, với, gửi (ai)",
+          "ex": [
+            {
+              "en": "Please send the invoice to our accounts department.",
+              "vi": "Vui lòng gửi hoá đơn cho phòng kế toán của chúng tôi."
+            },
+            {
+              "en": "I talked to my manager about the problem.",
+              "vi": "Tôi đã nói chuyện với quản lý về vấn đề đó."
+            },
+            {
+              "en": "Give the keys to the receptionist.",
+              "vi": "Hãy đưa chìa khoá cho lễ tân."
+            }
+          ],
+          "pat": [
+            "give/send/show/lend sth to sb",
+            "talk/speak/explain sth to sb",
+            "be kind/polite to sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + sth + to sb",
+              "w": [
+                "give",
+                "send",
+                "show",
+                "explain",
+                "introduce",
+                "deliver"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIMIT",
+          "lv": "A1",
+          "def": "used to show the end of a period of time or of a range of numbers",
+          "vi": "đến (mốc cuối), cho đến",
+          "ex": [
+            {
+              "en": "The shop is open from 9 a.m. to 8 p.m.",
+              "vi": "Cửa hàng mở cửa từ 9 giờ sáng đến 8 giờ tối."
+            },
+            {
+              "en": "I work Monday to Friday.",
+              "vi": "Tôi làm việc từ thứ Hai đến thứ Sáu."
+            },
+            {
+              "en": "The class has 15 to 20 students.",
+              "vi": "Lớp có từ 15 đến 20 học viên."
+            }
+          ],
+          "pat": [
+            "from… to…",
+            "số + to + số"
+          ]
+        },
+        {
+          "gw": "TIME",
+          "lv": "A1",
+          "def": "used when saying the time, to mean 'before' the hour",
+          "vi": "kém (khi nói giờ)",
+          "ex": [
+            {
+              "en": "It's ten to six.",
+              "vi": "Bây giờ là sáu giờ kém mười."
+            },
+            {
+              "en": "The meeting starts at a quarter to nine.",
+              "vi": "Cuộc họp bắt đầu lúc chín giờ kém mười lăm."
+            }
+          ],
+          "pat": [
+            "số phút + to + giờ (Anh-Anh)"
+          ]
+        },
+        {
+          "gw": "CONNECTION",
+          "lv": "B1",
+          "def": "used to show how one thing is related to, belongs to, or is joined to another",
+          "vi": "của, với, vào (chỉ mối liên hệ, gắn kết)",
+          "ex": [
+            {
+              "en": "Hard work is the key to success.",
+              "vi": "Chăm chỉ là chìa khoá dẫn đến thành công."
+            },
+            {
+              "en": "I've attached the file to this email.",
+              "vi": "Tôi đã đính kèm tệp vào email này."
+            },
+            {
+              "en": "Do you know the answer to question 5?",
+              "vi": "Bạn có biết đáp án câu 5 không?"
+            }
+          ],
+          "pat": [
+            "the key/answer/solution to sth",
+            "attach sth to sth",
+            "access to sth",
+            "an invitation to sth"
+          ]
+        },
+        {
+          "gw": "COMPARING",
+          "lv": "B1",
+          "def": "used when comparing two things or giving a score or ratio",
+          "vi": "so với; (tỉ số) … – …",
+          "ex": [
+            {
+              "en": "I prefer tea to coffee.",
+              "vi": "Tôi thích trà hơn cà phê."
+            },
+            {
+              "en": "Vietnam won the match three to one.",
+              "vi": "Việt Nam thắng trận đấu ba – một."
+            },
+            {
+              "en": "This phone is similar to the old model.",
+              "vi": "Chiếc điện thoại này giống mẫu cũ."
+            }
+          ],
+          "pat": [
+            "prefer A to B",
+            "similar to sth",
+            "compared to sth",
+            "superior/inferior to sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "next to",
+          "def": "beside; very near",
+          "vi": "bên cạnh",
+          "ex": "The pharmacy is next to the bank."
+        },
+        {
+          "p": "according to",
+          "def": "as said or reported by someone or something",
+          "vi": "theo (ai/cái gì)",
+          "ex": "According to the report, sales rose by 8%."
+        },
+        {
+          "p": "due to",
+          "def": "because of",
+          "vi": "do, vì",
+          "ex": "The flight was delayed due to bad weather."
+        },
+        {
+          "p": "look forward to (doing) sth",
+          "def": "to feel happy about something that is going to happen",
+          "vi": "mong đợi (điều gì)",
+          "ex": "I look forward to hearing from you."
+        },
+        {
+          "p": "to my surprise",
+          "def": "used to say that something surprised you",
+          "vi": "tôi ngạc nhiên là",
+          "ex": "To my surprise, the test was quite easy."
+        }
+      ]
+    },
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "PURPOSE",
+          "lv": "A1",
+          "def": "used before a verb (to + infinitive) to say why someone does something",
+          "vi": "để (làm gì)",
+          "ex": [
+            {
+              "en": "I came to Ho Chi Minh City to study.",
+              "vi": "Tôi vào TP. Hồ Chí Minh để học."
+            },
+            {
+              "en": "She called to ask about the price.",
+              "vi": "Cô ấy gọi để hỏi giá."
+            },
+            {
+              "en": "We left early to avoid the traffic.",
+              "vi": "Chúng tôi đi sớm để tránh kẹt xe."
+            }
+          ],
+          "pat": [
+            "to do sth (= in order to do sth)"
+          ]
+        },
+        {
+          "gw": "AFTER VERBS",
+          "lv": "A1",
+          "def": "used before a verb (to + infinitive) after verbs like 'want', 'need', 'decide' and 'hope'",
+          "vi": "(đứng trước động từ nguyên mẫu, sau một số động từ)",
+          "ex": [
+            {
+              "en": "I want to improve my English.",
+              "vi": "Tôi muốn nâng cao tiếng Anh."
+            },
+            {
+              "en": "We decided to cancel the trip.",
+              "vi": "Chúng tôi quyết định huỷ chuyến đi."
+            },
+            {
+              "en": "He asked me to check the report.",
+              "vi": "Anh ấy nhờ tôi kiểm tra bản báo cáo."
+            }
+          ],
+          "pat": [
+            "want/need/hope/plan/decide/agree to do sth",
+            "ask/tell/want/expect sb to do sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + to do",
+              "w": [
+                "want",
+                "need",
+                "decide",
+                "plan",
+                "hope",
+                "agree"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AFTER ADJECTIVES",
+          "lv": "A2",
+          "def": "used before a verb (to + infinitive) after many adjectives",
+          "vi": "(đứng trước động từ nguyên mẫu, sau tính từ)",
+          "ex": [
+            {
+              "en": "This app is very easy to use.",
+              "vi": "Ứng dụng này rất dễ dùng."
+            },
+            {
+              "en": "I'm happy to help.",
+              "vi": "Tôi rất sẵn lòng giúp."
+            },
+            {
+              "en": "It's important to read the instructions first.",
+              "vi": "Đọc hướng dẫn trước là điều quan trọng."
+            }
+          ],
+          "pat": [
+            "be + tính từ + to do sth",
+            "It is + tính từ + to do sth",
+            "too + tính từ + to do sth",
+            "tính từ + enough + to do sth"
+          ]
+        },
+        {
+          "gw": "AFTER NOUNS",
+          "lv": "A2",
+          "def": "used before a verb (to + infinitive) after a noun or a word like 'something', to say what the thing is for",
+          "vi": "(đứng sau danh từ: … để làm gì / cần làm)",
+          "ex": [
+            {
+              "en": "It's time to go home.",
+              "vi": "Đến giờ về nhà rồi."
+            },
+            {
+              "en": "I have a lot of work to finish today.",
+              "vi": "Hôm nay tôi có nhiều việc cần làm xong."
+            },
+            {
+              "en": "Would you like something to drink?",
+              "vi": "Bạn muốn uống gì không?"
+            }
+          ],
+          "pat": [
+            "time to do sth",
+            "something/nothing to do",
+            "the first/last person to do sth"
+          ]
+        },
+        {
+          "gw": "AFTER QUESTION WORDS",
+          "lv": "A2",
+          "def": "used before a verb (to + infinitive) after words like 'how', 'what', 'where' and 'whether'",
+          "vi": "(đứng sau từ để hỏi: cách…, nên… gì/đâu)",
+          "ex": [
+            {
+              "en": "Can you show me how to use the printer?",
+              "vi": "Bạn chỉ tôi cách dùng máy in được không?"
+            },
+            {
+              "en": "I don't know what to say.",
+              "vi": "Tôi không biết nói gì."
+            },
+            {
+              "en": "We're still deciding where to go.",
+              "vi": "Chúng tôi vẫn đang quyết định nên đi đâu."
+            }
+          ],
+          "pat": [
+            "how/what/where/when/whether + to do sth"
+          ]
+        },
+        {
+          "gw": "INSTEAD OF A VERB",
+          "lv": "B1",
+          "def": "used alone instead of repeating a verb that has just been said",
+          "vi": "(dùng một mình thay cho động từ đã nói trước đó)",
+          "ex": [
+            {
+              "en": "\"Are you coming tonight?\" \"I'd love to.\"",
+              "vi": "\"Tối nay bạn đến chứ?\" \"Mình rất muốn đến.\""
+            },
+            {
+              "en": "You can leave early if you want to.",
+              "vi": "Bạn có thể về sớm nếu muốn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "towards",
+    "until"
+  ],
+  "opp": [
+    "from"
+  ],
+  "note": "\"to\" có hai công dụng: GIỚI TỪ (đi + danh từ: to the office) và dấu hiệu ĐỘNG TỪ NGUYÊN MẪU (to + V: to study). Bẫy TOEIC: một số cụm có \"to\" là GIỚI TỪ nên phải theo sau bằng V-ing: look forward to meeting you, be used to working, be committed to improving, object to paying, in addition to doing — KHÔNG viết \"look forward to meet\". Không dùng to trước home/here/there: go home (không \"go to home\"). Để chỉ mục đích dùng to + V, không dùng \"for + V\": I came here to study (không \"for study\"). Cách đọc: thường là /tə/ trước phụ âm, /tu/ trước nguyên âm, /tuː/ khi nhấn mạnh hoặc đứng cuối câu."
+}

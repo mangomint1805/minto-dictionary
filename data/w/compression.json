@@ -1,0 +1,86 @@
+{
+  "w": "compression",
+  "uk": "/kəmˈpreʃ.ən/",
+  "us": "/kəmˈpreʃ.ən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "PRESSING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the act of pressing something so that it becomes smaller or takes up less space",
+          "vi": "sự nén, sự ép",
+          "ex": [
+            {
+              "en": "Compression of the gas makes it hotter.",
+              "vi": "Việc nén khí làm cho nó nóng hơn."
+            },
+            {
+              "en": "Runners often wear compression socks.",
+              "vi": "Người chạy bộ thường mang tất ép (tất nén)."
+            },
+            {
+              "en": "The nurse applied compression to the wound to stop the bleeding.",
+              "vi": "Y tá ấn ép vết thương để cầm máu."
+            }
+          ],
+          "col": [
+            {
+              "t": "compression + danh từ",
+              "w": [
+                "socks",
+                "bandage",
+                "garment"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of making a computer file smaller so that it uses less space",
+          "vi": "sự nén (dữ liệu, tập tin)",
+          "ex": [
+            {
+              "en": "File compression makes it faster to send large videos.",
+              "vi": "Việc nén tập tin giúp gửi video dung lượng lớn nhanh hơn."
+            },
+            {
+              "en": "Too much compression can make photos look blurry.",
+              "vi": "Nén quá nhiều có thể làm ảnh bị mờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + compression",
+              "w": [
+                "data",
+                "file",
+                "image",
+                "video"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "compress (v)",
+    "compressed (adj)",
+    "compressor (n)"
+  ],
+  "syn": [
+    "squeezing",
+    "pressing"
+  ],
+  "opp": [
+    "expansion",
+    "decompression"
+  ]
+}

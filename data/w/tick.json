@@ -1,0 +1,161 @@
+{
+  "w": "tick",
+  "uk": "/tɪk/",
+  "us": "/tɪk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ticks",
+      "senses": [
+        {
+          "gw": "MARK",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a mark (✓) that shows something is correct or has been done (mainly UK)",
+          "vi": "dấu tích (✓)",
+          "ex": [
+            {
+              "en": "Put a tick next to the correct answer.",
+              "vi": "Đánh dấu tích bên cạnh câu trả lời đúng."
+            },
+            {
+              "en": "The teacher gave me a tick for every sentence.",
+              "vi": "Cô giáo cho tôi dấu tích ở mỗi câu."
+            }
+          ],
+          "pat": [
+            "put a tick in/next to sth"
+          ]
+        },
+        {
+          "gw": "SOUND",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the short, regular sound that a clock or watch makes",
+          "vi": "tiếng tích tắc",
+          "ex": [
+            {
+              "en": "In the silence I could hear the tick of the clock.",
+              "vi": "Trong im lặng tôi nghe được tiếng tích tắc của đồng hồ."
+            }
+          ]
+        },
+        {
+          "gw": "MOMENT",
+          "lv": "C2",
+          "gram": "[C usually singular]",
+          "def": "a very short time (UK, informal)",
+          "vi": "một chút, một lát",
+          "ex": [
+            {
+              "en": "Hang on a tick, I'll get my coat.",
+              "vi": "Đợi chút nhé, tôi đi lấy áo khoác."
+            },
+            {
+              "en": "I'll be with you in a tick.",
+              "vi": "Tôi tới ngay đây."
+            }
+          ]
+        },
+        {
+          "gw": "INSECT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a very small creature that attaches itself to animals or people and sucks their blood",
+          "vi": "con ve (ký sinh hút máu)",
+          "ex": [
+            {
+              "en": "Check your dog for ticks after a walk in the forest.",
+              "vi": "Kiểm tra xem chó có bị ve bám không sau khi đi dạo trong rừng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "ticked, ticked, ticking",
+      "senses": [
+        {
+          "gw": "MARK",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to put a mark (✓) next to something (mainly UK; US: check)",
+          "vi": "đánh dấu tích",
+          "ex": [
+            {
+              "en": "Tick the box if you want to receive our newsletter.",
+              "vi": "Đánh dấu vào ô nếu bạn muốn nhận bản tin của chúng tôi."
+            },
+            {
+              "en": "Please tick all the answers that apply.",
+              "vi": "Vui lòng đánh dấu tất cả các câu trả lời phù hợp."
+            }
+          ],
+          "col": [
+            {
+              "t": "tick + danh từ",
+              "w": [
+                "the box",
+                "the answer",
+                "the item"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CLOCK",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(of a clock or watch) to make a short, regular sound",
+          "vi": "kêu tích tắc",
+          "ex": [
+            {
+              "en": "The clock was ticking loudly on the wall.",
+              "vi": "Chiếc đồng hồ kêu tích tắc to trên tường."
+            },
+            {
+              "en": "Time is ticking away and we still haven't finished.",
+              "vi": "Thời gian cứ trôi mà chúng ta vẫn chưa xong."
+            }
+          ],
+          "pat": [
+            "tick away/by"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "tick sth off",
+          "def": "to mark items on a list to show they have been dealt with",
+          "vi": "đánh dấu (việc đã xong) trong danh sách",
+          "ex": "I ticked off each task as I finished it."
+        },
+        {
+          "p": "tick sb off",
+          "def": "to speak angrily to someone because they have done something wrong (UK); to annoy someone (US)",
+          "vi": "mắng ai (Anh-Anh); làm ai bực mình (Anh-Mỹ)",
+          "ex": "The coach ticked him off for being late."
+        },
+        {
+          "p": "what makes sb tick",
+          "def": "the reasons why someone behaves the way they do",
+          "vi": "điều khiến ai đó hành động như vậy",
+          "ex": "I've never understood what makes him tick."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ticking (n)"
+  ],
+  "syn": [
+    "check (Anh-Mỹ)",
+    "mark"
+  ],
+  "opp": [
+    "cross"
+  ],
+  "note": "\"Tick the box\" là Anh-Anh; Anh-Mỹ nói \"check the box\". Trong đề thi và form đăng ký hay gặp: \"Tick (✓) the correct box\"."
+}

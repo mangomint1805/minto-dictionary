@@ -1,0 +1,123 @@
+{
+  "w": "gamble",
+  "uk": "/ˈɡæm.bəl/",
+  "us": "/ˈɡæm.bəl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "gambled, gambled, gambling",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to try to win money by guessing the result of a game, race, etc., and risking money if you are wrong",
+          "vi": "đánh bạc, cờ bạc, cá cược",
+          "ex": [
+            {
+              "en": "He lost all his savings gambling.",
+              "vi": "Anh ta thua sạch tiền tiết kiệm vì cờ bạc."
+            },
+            {
+              "en": "They like to gamble on football matches.",
+              "vi": "Họ thích cá cược các trận bóng đá."
+            },
+            {
+              "en": "She gambled $500 at the casino.",
+              "vi": "Cô ấy đánh bạc 500 đô ở sòng bài."
+            }
+          ],
+          "pat": [
+            "gamble on sth",
+            "gamble at sth",
+            "gamble sth away"
+          ]
+        },
+        {
+          "gw": "RISK",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to do something that might bring a good result although it could also fail",
+          "vi": "liều, đánh liều, đánh cược",
+          "ex": [
+            {
+              "en": "We gambled on the weather staying fine.",
+              "vi": "Chúng tôi đánh liều tin là trời sẽ vẫn đẹp."
+            },
+            {
+              "en": "The company is gambling on the success of its new phone.",
+              "vi": "Công ty đang đặt cược vào thành công của chiếc điện thoại mới."
+            }
+          ],
+          "pat": [
+            "gamble on sth",
+            "gamble on sth doing sth",
+            "gamble with sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "gamble sth away",
+          "def": "to lose money or something valuable by gambling",
+          "vi": "nướng sạch (tiền, tài sản) vào cờ bạc",
+          "ex": "He gambled away the family house."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: gambles",
+      "senses": [
+        {
+          "gw": "RISK",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "something you do that could bring success but could also fail",
+          "vi": "canh bạc, sự liều lĩnh",
+          "ex": [
+            {
+              "en": "Starting her own business was a big gamble.",
+              "vi": "Tự mở công ty là một canh bạc lớn với cô ấy."
+            },
+            {
+              "en": "The gamble paid off and sales doubled.",
+              "vi": "Canh bạc đã thành công và doanh số tăng gấp đôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + gamble",
+              "w": [
+                "take",
+                "pay off",
+                "fail"
+              ]
+            },
+            {
+              "t": "Tính từ + gamble",
+              "w": [
+                "big",
+                "huge",
+                "risky",
+                "calculated"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gambling (n)",
+    "gambler (n)"
+  ],
+  "syn": [
+    "bet",
+    "risk",
+    "wager"
+  ],
+  "opp": [],
+  "note": "take a gamble = liều một phen; \"canh bạc đã thành công\" = the gamble paid off. Phân biệt gamble (cờ bạc, liều) với gambol (nhảy nhót) – đọc gần giống nhau."
+}

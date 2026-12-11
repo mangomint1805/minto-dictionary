@@ -1,0 +1,81 @@
+{
+  "w": "brightness",
+  "uk": "/ˈbraɪt.nəs/",
+  "us": "/ˈbraɪt.nəs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "LIGHT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the quality of giving out or reflecting a lot of light",
+          "vi": "độ sáng",
+          "ex": [
+            {
+              "en": "Turn down the brightness of your screen to save battery.",
+              "vi": "Giảm độ sáng màn hình để tiết kiệm pin."
+            },
+            {
+              "en": "The brightness of the sun hurt my eyes.",
+              "vi": "Ánh nắng chói làm tôi đau mắt."
+            },
+            {
+              "en": "You can adjust the brightness in the settings.",
+              "vi": "Bạn có thể chỉnh độ sáng trong phần cài đặt."
+            }
+          ],
+          "pat": [
+            "the brightness of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + brightness",
+              "w": [
+                "adjust",
+                "increase",
+                "reduce",
+                "turn up",
+                "turn down"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COLOUR",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the quality of having a strong, clear colour",
+          "vi": "độ tươi, độ rực (của màu sắc)",
+          "ex": [
+            {
+              "en": "I love the brightness of the colours in her paintings.",
+              "vi": "Tôi thích màu sắc tươi sáng trong tranh của cô ấy."
+            },
+            {
+              "en": "Washing it in hot water will reduce the brightness of the fabric.",
+              "vi": "Giặt bằng nước nóng sẽ làm vải bị phai màu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bright (adj)",
+    "brightly (adv)",
+    "brighten (v)"
+  ],
+  "syn": [
+    "light",
+    "glare",
+    "radiance"
+  ],
+  "opp": [
+    "darkness",
+    "dullness"
+  ]
+}

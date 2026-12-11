@@ -1,0 +1,117 @@
+{
+  "w": "flip",
+  "uk": "/flɪp/",
+  "us": "/flɪp/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "flipped, flipped, flipping",
+      "senses": [
+        {
+          "gw": "TURN OVER",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to turn over quickly, or to make something do this",
+          "vi": "lật, lật ngược",
+          "ex": [
+            {
+              "en": "Flip the pancake when the bottom is brown.",
+              "vi": "Lật bánh khi mặt dưới đã vàng."
+            },
+            {
+              "en": "The car hit a wall and flipped over.",
+              "vi": "Chiếc xe đâm vào tường và lật ngửa."
+            },
+            {
+              "en": "Let's flip a coin to decide who goes first.",
+              "vi": "Tung đồng xu để quyết định ai đi trước nhé."
+            }
+          ],
+          "pat": [
+            "flip sth over",
+            "flip a coin"
+          ]
+        },
+        {
+          "gw": "PRESS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to move a switch quickly so that a machine starts or stops",
+          "vi": "bật, gạt (công tắc)",
+          "ex": [
+            {
+              "en": "She flipped the switch and the lights came on.",
+              "vi": "Cô ấy gạt công tắc và đèn bật sáng."
+            },
+            {
+              "en": "Just flip the switch on the side to turn it off.",
+              "vi": "Chỉ cần gạt công tắc bên hông để tắt."
+            }
+          ],
+          "pat": [
+            "flip a switch"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "flip through sth",
+          "def": "to look quickly at the pages of a book, magazine, etc.",
+          "vi": "lật xem nhanh, lướt qua",
+          "ex": "I flipped through a magazine while I waited."
+        },
+        {
+          "p": "flip out",
+          "def": "to suddenly become very angry or excited (informal)",
+          "vi": "nổi điên, phát cuồng",
+          "ex": "My dad flipped out when he saw the bill."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: flips",
+      "senses": [
+        {
+          "gw": "TURN",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a quick turning movement, for example of a coin or of your body in the air",
+          "vi": "cú lật, cú tung (đồng xu), cú lộn nhào",
+          "ex": [
+            {
+              "en": "The match started with the flip of a coin.",
+              "vi": "Trận đấu bắt đầu bằng việc tung đồng xu."
+            },
+            {
+              "en": "The gymnast did a perfect back flip.",
+              "vi": "Vận động viên thể dục thực hiện cú lộn ngược hoàn hảo."
+            }
+          ],
+          "pat": [
+            "the flip of a coin"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the flip side",
+          "def": "the less good or opposite part of a situation",
+          "vi": "mặt trái, mặt kia của vấn đề",
+          "ex": "Working from home is great, but the flip side is feeling lonely."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "flip-flops (n)",
+    "flipper (n)"
+  ],
+  "syn": [
+    "turn over",
+    "toss",
+    "flick"
+  ],
+  "opp": []
+}

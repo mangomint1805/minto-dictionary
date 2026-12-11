@@ -1,0 +1,97 @@
+{
+  "w": "beep",
+  "uk": "/biːp/",
+  "us": "/biːp/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: beeps",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a short, high sound made by a machine, or by a car horn",
+          "vi": "tiếng bíp, tiếng tít",
+          "ex": [
+            {
+              "en": "Please leave a message after the beep.",
+              "vi": "Vui lòng để lại lời nhắn sau tiếng bíp."
+            },
+            {
+              "en": "The microwave gave three beeps when the food was ready.",
+              "vi": "Lò vi sóng kêu bíp ba lần khi đồ ăn đã chín."
+            },
+            {
+              "en": "I heard a beep from my phone.",
+              "vi": "Tôi nghe điện thoại kêu tít một tiếng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + beep",
+              "w": [
+                "short",
+                "long",
+                "loud"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "beeped, beeped, beeping",
+      "senses": [
+        {
+          "gw": "MAKE A SOUND",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of a machine) to make a short, high sound",
+          "vi": "kêu bíp, kêu tít",
+          "ex": [
+            {
+              "en": "The alarm clock beeped at six o'clock.",
+              "vi": "Đồng hồ báo thức kêu bíp lúc sáu giờ."
+            },
+            {
+              "en": "My phone keeps beeping because of new messages.",
+              "vi": "Điện thoại tôi cứ kêu tít liên tục vì có tin nhắn mới."
+            }
+          ]
+        },
+        {
+          "gw": "CAR HORN",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to make a car horn make a short sound",
+          "vi": "bấm còi (xe)",
+          "ex": [
+            {
+              "en": "The taxi driver beeped at the cyclist.",
+              "vi": "Tài xế taxi bấm còi với người đi xe đạp."
+            },
+            {
+              "en": "Someone beeped their horn outside the house.",
+              "vi": "Có ai đó bấm còi xe ngoài nhà."
+            }
+          ],
+          "pat": [
+            "beep at sb",
+            "beep your horn"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "beeper (n)"
+  ],
+  "syn": [
+    "bleep",
+    "honk"
+  ],
+  "opp": []
+}

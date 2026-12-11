@@ -30,3 +30,4 @@ Your chunk: a file of candidate words (given in your prompt). The candidates com
 - Bị xung đột khi rebase ở data/index.js / data/forms.js / audio/ipa.json: lấy bản của main rồi chạy lại 3 lệnh trên.
 - `cap-nhat.js`: chỉ thread "Thêm từ mới" sửa mục "Thêm từ thông dụng" ngày 11/12; bên kia nếu cần thì thêm mục riêng có id khác.
 - Đợt mới của kênh minto-dictionary (11/12/2026, chiều): danh sách riêng `tools/dot-tu/ung-vien-kenh.txt` (2.628 từ thông dụng còn thiếu, ngoài `ung-vien.txt`), chia `tools/dot-tu/nhom-kenh/k000.txt` … `k087.txt`. Chỉ kênh minto-dictionary làm danh sách này; bên khác đừng viết các từ trong đó.
+- Mốc 2 (11/12/2026, tối): thread "Thêm từ mới" lấy danh sách riêng `tools/dot-tu/ung-vien-thread.txt` (651 từ có trong câu ví dụ của từ điển mà chưa có mục, kể cả a, to, of, in, I…), đã loại các từ trong `ung-vien-kenh.txt`. Chia nhóm t000–t024. Chỉ thread làm danh sách này; bên khác đừng viết các từ trong đó.

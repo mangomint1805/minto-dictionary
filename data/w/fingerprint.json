@@ -1,0 +1,88 @@
+{
+  "w": "fingerprint",
+  "uk": "/ˈfɪŋ.ɡə.prɪnt/",
+  "us": "/ˈfɪŋ.ɡɚ.prɪnt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fingerprints",
+      "senses": [
+        {
+          "gw": "MARK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the mark left by the pattern of lines on the end of your finger when you touch something",
+          "vi": "dấu vân tay",
+          "ex": [
+            {
+              "en": "The police found his fingerprints on the window.",
+              "vi": "Cảnh sát tìm thấy dấu vân tay của anh ta trên cửa sổ."
+            },
+            {
+              "en": "You can unlock the phone with your fingerprint.",
+              "vi": "Bạn có thể mở khóa điện thoại bằng vân tay."
+            },
+            {
+              "en": "Everyone's fingerprints are different.",
+              "vi": "Vân tay của mỗi người đều khác nhau."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + fingerprint",
+              "w": [
+                "leave",
+                "find",
+                "take",
+                "scan"
+              ]
+            },
+            {
+              "t": "fingerprint + danh từ",
+              "w": [
+                "scanner",
+                "reader",
+                "sensor"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "fingerprinted, fingerprinted, fingerprinting",
+      "senses": [
+        {
+          "gw": "RECORD",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to take a record of someone's fingerprints",
+          "vi": "lấy dấu vân tay",
+          "ex": [
+            {
+              "en": "All visitors are photographed and fingerprinted at the border.",
+              "vi": "Mọi du khách đều bị chụp ảnh và lấy dấu vân tay ở cửa khẩu."
+            },
+            {
+              "en": "The suspect was fingerprinted at the police station.",
+              "vi": "Nghi phạm được lấy dấu vân tay tại đồn cảnh sát."
+            }
+          ],
+          "pat": [
+            "be fingerprinted"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "finger (n)",
+    "print (n)"
+  ],
+  "syn": [
+    "print"
+  ],
+  "opp": []
+}

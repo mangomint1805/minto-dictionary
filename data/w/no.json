@@ -1,0 +1,242 @@
+{
+  "w": "no",
+  "uk": "/nəʊ/",
+  "us": "/noʊ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "exclamation",
+      "senses": [
+        {
+          "gw": "ANSWER",
+          "lv": "A1",
+          "def": "used to give a negative answer, to say that something is not true, or to refuse something",
+          "vi": "không",
+          "ex": [
+            {
+              "en": "\"Are you hungry?\" \"No, I'm fine, thanks.\"",
+              "vi": "\"Bạn đói không?\" \"Không, mình ổn, cảm ơn.\""
+            },
+            {
+              "en": "\"Would you like some more tea?\" \"No, thank you.\"",
+              "vi": "\"Bạn dùng thêm trà không?\" \"Dạ thôi, cảm ơn.\""
+            },
+            {
+              "en": "\"Is the office open on Sunday?\" \"No, it isn't.\"",
+              "vi": "\"Văn phòng có mở cửa Chủ nhật không?\" \"Không, không mở.\""
+            }
+          ],
+          "pat": [
+            "No, thank you. / No, thanks.",
+            "No, + chủ ngữ + trợ động từ + not (No, it isn't. / No, I don't.)"
+          ]
+        },
+        {
+          "gw": "AGREEING",
+          "lv": "A2",
+          "def": "used to agree with a negative statement or to answer a negative question",
+          "vi": "ừ, đúng vậy (đồng ý với câu phủ định)",
+          "ex": [
+            {
+              "en": "\"This exercise isn't easy, is it?\" \"No, it isn't.\"",
+              "vi": "\"Bài này không dễ nhỉ?\" \"Ừ, không dễ thật.\""
+            },
+            {
+              "en": "\"Don't you like coffee?\" \"No, I don't. I prefer tea.\"",
+              "vi": "\"Bạn không thích cà phê à?\" \"Ừ, mình không thích. Mình thích trà hơn.\""
+            }
+          ]
+        },
+        {
+          "gw": "SHOCK OR DISAPPOINTMENT",
+          "lv": "A2",
+          "def": "used to show that you are shocked, upset or surprised",
+          "vi": "ôi không, chết rồi",
+          "ex": [
+            {
+              "en": "Oh no! I left my keys in the taxi.",
+              "vi": "Ôi không! Mình bỏ quên chìa khóa trên taxi rồi."
+            },
+            {
+              "en": "\"The flight has been cancelled.\" \"No! Are you serious?\"",
+              "vi": "\"Chuyến bay bị hủy rồi.\" \"Không thể nào! Thật hả?\""
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "no problem",
+          "def": "used to say that you are happy to do something, or as a reply when someone thanks you",
+          "vi": "không sao, không có gì",
+          "ex": "\"Can you send me the file?\" \"No problem.\""
+        },
+        {
+          "p": "no way",
+          "def": "used to say strongly that something will not happen, or that you are very surprised",
+          "vi": "không đời nào; không thể nào",
+          "ex": "No way! I'm not paying $50 for that."
+        }
+      ]
+    },
+    {
+      "pos": "determiner",
+      "senses": [
+        {
+          "gw": "NOT ANY",
+          "lv": "A1",
+          "def": "not any; not one",
+          "vi": "không có (… nào)",
+          "ex": [
+            {
+              "en": "There's no milk in the fridge.",
+              "vi": "Trong tủ lạnh không còn sữa."
+            },
+            {
+              "en": "I have no idea where he is.",
+              "vi": "Tôi không biết anh ấy đang ở đâu."
+            },
+            {
+              "en": "No students were late this morning.",
+              "vi": "Sáng nay không có học sinh nào đến trễ."
+            }
+          ],
+          "pat": [
+            "no + danh từ (= not any + danh từ)",
+            "there is/are no + danh từ",
+            "have no + danh từ"
+          ]
+        },
+        {
+          "gw": "NOT ALLOWED",
+          "lv": "A2",
+          "def": "used on signs and notices to say that something is not allowed",
+          "vi": "cấm, không được",
+          "ex": [
+            {
+              "en": "No smoking in the building.",
+              "vi": "Cấm hút thuốc trong tòa nhà."
+            },
+            {
+              "en": "The sign at the gate says \"No parking\".",
+              "vi": "Tấm biển ở cổng ghi \"Cấm đỗ xe\"."
+            }
+          ],
+          "pat": [
+            "No + V-ing (No smoking, No parking…)",
+            "No + danh từ (No entry, No pets…)"
+          ]
+        },
+        {
+          "gw": "OPPOSITE",
+          "lv": "B2",
+          "def": "used to say that someone or something is not at all what is being described",
+          "vi": "chẳng phải là, không hề là",
+          "ex": [
+            {
+              "en": "I'm no expert, but I think the printer needs new ink.",
+              "vi": "Tôi chẳng phải chuyên gia, nhưng tôi nghĩ máy in cần mực mới."
+            },
+            {
+              "en": "It's no surprise that prices went up after the storm.",
+              "vi": "Giá cả tăng sau cơn bão cũng chẳng có gì ngạc nhiên."
+            }
+          ],
+          "pat": [
+            "It's no surprise that…",
+            "be no + danh từ"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "there's no point (in) doing sth",
+          "def": "used to say that doing something will not help or is not useful",
+          "vi": "chẳng ích gì khi làm gì",
+          "ex": "There's no point in waiting. The bus has already left."
+        },
+        {
+          "p": "no matter what/how/who…",
+          "def": "used to say that something is true in any situation",
+          "vi": "bất kể (cái gì/thế nào/ai)…",
+          "ex": "No matter how busy you are, you should eat breakfast."
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "NOT",
+          "lv": "B1",
+          "def": "not; used before a comparative form or before 'different'",
+          "vi": "không (… hơn)",
+          "ex": [
+            {
+              "en": "The new course is no more expensive than the old one.",
+              "vi": "Khóa học mới không đắt hơn khóa cũ."
+            },
+            {
+              "en": "Please arrive no later than 8:30.",
+              "vi": "Vui lòng đến không muộn hơn 8 giờ 30."
+            },
+            {
+              "en": "This year's test was no different from last year's.",
+              "vi": "Đề thi năm nay không khác gì đề năm ngoái."
+            }
+          ],
+          "pat": [
+            "no + so sánh hơn + than",
+            "no later than (+ thời gian)",
+            "no more than (+ số lượng)",
+            "no different from"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "no longer",
+          "def": "not now, although it was true before",
+          "vi": "không còn … nữa",
+          "ex": "Mr Hùng no longer works here."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: noes",
+      "senses": [
+        {
+          "gw": "NEGATIVE ANSWER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a negative answer or decision, or a vote against something",
+          "vi": "lời từ chối, câu trả lời \"không\"; phiếu chống",
+          "ex": [
+            {
+              "en": "I asked for a day off, and the answer was no.",
+              "vi": "Tôi xin nghỉ một ngày và câu trả lời là không."
+            },
+            {
+              "en": "She won't take no for an answer.",
+              "vi": "Cô ấy không chịu để bị từ chối đâu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "none (pronoun)",
+    "nobody (pronoun)",
+    "nothing (pronoun)",
+    "not (adverb)"
+  ],
+  "syn": [
+    "not any"
+  ],
+  "opp": [
+    "yes"
+  ],
+  "note": "Bẫy lớn: trả lời câu hỏi phủ định. \"Don't you like coffee?\" – nếu KHÔNG thích thì nói \"No (, I don't)\", nếu thích thì nói \"Yes (, I do)\" – tiếng Anh dựa vào sự thật, không dựa vào việc đồng ý với người hỏi như tiếng Việt (\"Ừ, không thích\"). Không dùng hai từ phủ định: \"I don't have no money\" là sai → \"I have no money\" hoặc \"I don't have any money\"."
+}
