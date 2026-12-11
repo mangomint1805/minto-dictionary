@@ -1,0 +1,123 @@
+{
+  "w": "there",
+  "uk": "/ðeər/",
+  "us": "/ðer/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "EXIST",
+          "lv": "A1",
+          "def": "used with 'be' to say that something exists or happens",
+          "vi": "có",
+          "ex": [
+            {
+              "en": "There is a pharmacy on the corner.",
+              "vi": "Có một hiệu thuốc ở góc đường."
+            },
+            {
+              "en": "There are 30 students in my class.",
+              "vi": "Lớp tôi có 30 học viên."
+            },
+            {
+              "en": "Was there any problem with the delivery?",
+              "vi": "Việc giao hàng có vấn đề gì không?"
+            }
+          ],
+          "pat": [
+            "there is + singular/uncountable noun",
+            "there are + plural noun",
+            "there + modal + be (there will be, there must be)"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "PLACE",
+          "lv": "A1",
+          "def": "in, at or to a place that is not where you are, or that has already been mentioned",
+          "vi": "ở đó, đến đó",
+          "ex": [
+            {
+              "en": "I went to Da Nang last year. It's beautiful there.",
+              "vi": "Năm ngoái tôi đi Đà Nẵng. Ở đó đẹp lắm."
+            },
+            {
+              "en": "Put the boxes over there, please.",
+              "vi": "Để mấy cái thùng đằng kia nhé."
+            },
+            {
+              "en": "We'll be there at seven.",
+              "vi": "Chúng tôi sẽ có mặt ở đó lúc bảy giờ."
+            }
+          ],
+          "pat": [
+            "over there",
+            "in there",
+            "out there"
+          ]
+        },
+        {
+          "gw": "POINT",
+          "lv": "B1",
+          "def": "at this point in a conversation, story or activity",
+          "vi": "ở điểm đó, đến đó",
+          "ex": [
+            {
+              "en": "I'll stop there for today.",
+              "vi": "Hôm nay tôi xin dừng ở đây."
+            },
+            {
+              "en": "I agree with you there.",
+              "vi": "Điểm đó thì tôi đồng ý với bạn."
+            }
+          ]
+        },
+        {
+          "gw": "ATTENTION",
+          "lv": "A2",
+          "def": "used to make someone notice something",
+          "vi": "kìa, đấy",
+          "ex": [
+            {
+              "en": "There's the bus! Run!",
+              "vi": "Xe buýt kìa! Chạy đi!"
+            },
+            {
+              "en": "There you are! I've been looking for you.",
+              "vi": "Bạn đây rồi! Tôi tìm bạn mãi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "there you go/are",
+          "def": "used when giving something to someone",
+          "vi": "của bạn đây",
+          "ex": "Here's your coffee. There you go."
+        },
+        {
+          "p": "there and back",
+          "def": "to a place and then back again",
+          "vi": "cả đi lẫn về",
+          "ex": "The trip there and back takes four hours."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "therefore (adv)",
+    "thereby (adv)"
+  ],
+  "syn": [],
+  "opp": [
+    "here"
+  ],
+  "note": "Chia động từ theo danh từ ĐỨNG SAU: \"There IS a book\" / \"There ARE two books\" / \"There IS some water\". KHÔNG dùng \"have\" để nói \"có\" chỉ sự tồn tại: \"In my town has a big park\" là SAI → There is a big park in my town. Đừng nhầm THERE / THEIR (của họ) / THEY'RE (= they are) – đọc giống nhau."
+}

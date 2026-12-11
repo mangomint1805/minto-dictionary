@@ -1,0 +1,98 @@
+{
+  "w": "minimize",
+  "uk": "/ˈmɪn.ɪ.maɪz/",
+  "us": "/ˈmɪn.ə.maɪz/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "minimized, minimized, minimizing (Anh-Anh: minimise)",
+      "senses": [
+        {
+          "gw": "MAKE SMALL",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make something bad or unwanted as small as possible",
+          "vi": "giảm thiểu, giảm đến mức thấp nhất",
+          "ex": [
+            {
+              "en": "Wear a helmet to minimize the risk of injury.",
+              "vi": "Hãy đội mũ bảo hiểm để giảm thiểu nguy cơ chấn thương."
+            },
+            {
+              "en": "The company is trying to minimize costs this year.",
+              "vi": "Năm nay công ty đang cố giảm chi phí đến mức thấp nhất."
+            },
+            {
+              "en": "We should plan carefully to minimize delays.",
+              "vi": "Chúng ta nên lên kế hoạch kỹ để giảm thiểu sự chậm trễ."
+            }
+          ],
+          "col": [
+            {
+              "t": "minimize + danh từ",
+              "w": [
+                "risk",
+                "cost",
+                "damage",
+                "impact",
+                "delay",
+                "waste"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MAKE SEEM LESS",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make something seem less important or serious than it really is",
+          "vi": "xem nhẹ, giảm nhẹ (tầm quan trọng)",
+          "ex": [
+            {
+              "en": "He tried to minimize his role in the mistake.",
+              "vi": "Anh ta cố làm như mình không liên quan nhiều đến sai lầm đó."
+            },
+            {
+              "en": "We shouldn't minimize the problem of stress at work.",
+              "vi": "Chúng ta không nên xem nhẹ vấn đề căng thẳng trong công việc."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER WINDOW",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make a window on a computer screen very small so that it appears only as an icon",
+          "vi": "thu nhỏ (cửa sổ trên máy tính)",
+          "ex": [
+            {
+              "en": "Minimize the browser and open the file on your desktop.",
+              "vi": "Thu nhỏ trình duyệt rồi mở tập tin trên màn hình chính."
+            },
+            {
+              "en": "Click this button to minimize the window.",
+              "vi": "Nhấn nút này để thu nhỏ cửa sổ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "minimum (n, adj)",
+    "minimal (adj)",
+    "minimization (n)"
+  ],
+  "syn": [
+    "reduce",
+    "cut",
+    "limit",
+    "play down"
+  ],
+  "opp": [
+    "maximize",
+    "increase"
+  ],
+  "note": "Anh-Anh có thể viết minimise, Anh-Mỹ viết minimize; cả hai đều đúng, nhưng nên dùng thống nhất một kiểu trong bài viết. minimize nghĩa là giảm XUỐNG MỨC THẤP NHẤT, mạnh hơn reduce."
+}

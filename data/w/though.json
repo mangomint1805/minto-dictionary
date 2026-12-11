@@ -1,0 +1,91 @@
+{
+  "w": "though",
+  "uk": "/ðəʊ/",
+  "us": "/ðoʊ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "conjunction",
+      "senses": [
+        {
+          "gw": "DESPITE",
+          "lv": "B1",
+          "def": "despite the fact that",
+          "vi": "mặc dù, dù",
+          "ex": [
+            {
+              "en": "Though the hotel was expensive, the service was poor.",
+              "vi": "Mặc dù khách sạn đắt nhưng dịch vụ lại kém."
+            },
+            {
+              "en": "She kept working, though she was very tired.",
+              "vi": "Cô ấy vẫn tiếp tục làm việc dù đã rất mệt."
+            }
+          ],
+          "pat": [
+            "though + mệnh đề"
+          ]
+        },
+        {
+          "gw": "BUT",
+          "lv": "B2",
+          "def": "but; used to add something that makes what you have just said less strong",
+          "vi": "nhưng mà, tuy vậy",
+          "ex": [
+            {
+              "en": "The plan sounds good, though I'm not sure it will work.",
+              "vi": "Kế hoạch nghe hay đấy, nhưng tôi không chắc nó sẽ thành công."
+            },
+            {
+              "en": "I like the design, though the colour is a bit dark.",
+              "vi": "Tôi thích thiết kế này, có điều màu hơi tối."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "even though",
+          "def": "despite the fact that (stronger than though)",
+          "vi": "mặc dù, cho dù",
+          "ex": "Even though it was raining, we went for a walk."
+        },
+        {
+          "p": "as though",
+          "def": "as if",
+          "vi": "như thể là",
+          "ex": "He looked as though he hadn't slept for days."
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "HOWEVER",
+          "lv": "B1",
+          "def": "however; used, often at the end of a sentence, to add a fact that seems surprising after what was said before",
+          "vi": "tuy nhiên, dù vậy (thường đứng cuối câu)",
+          "ex": [
+            {
+              "en": "The room was small. It was very clean, though.",
+              "vi": "Căn phòng nhỏ. Tuy vậy nó rất sạch."
+            },
+            {
+              "en": "I'd love to come. I can't stay long, though.",
+              "vi": "Tôi rất muốn đến. Nhưng tôi không ở lâu được."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "although",
+    "even though",
+    "however"
+  ],
+  "opp": [],
+  "note": "Không dùng though/although cùng với but trong một câu: \"Though it was late, but we…\" là sai. though có thể đứng cuối câu (= tuy nhiên), còn although thì không."
+}

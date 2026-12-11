@@ -1,0 +1,115 @@
+{
+  "w": "circular",
+  "uk": "/ˈsɜː.kjə.lər/",
+  "us": "/ˈsɝː.kjə.lɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ROUND",
+          "lv": "B2",
+          "def": "shaped like a circle",
+          "vi": "hình tròn",
+          "ex": [
+            {
+              "en": "We sat around a circular table.",
+              "vi": "Chúng tôi ngồi quanh một chiếc bàn tròn."
+            },
+            {
+              "en": "The building has a circular roof.",
+              "vi": "Tòa nhà có mái hình tròn."
+            }
+          ]
+        },
+        {
+          "gw": "JOURNEY",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "going around in a circle and finishing where it started",
+          "vi": "theo vòng tròn, đi vòng (quay về điểm xuất phát)",
+          "ex": [
+            {
+              "en": "We did a circular walk around the lake.",
+              "vi": "Chúng tôi đi bộ một vòng quanh hồ."
+            },
+            {
+              "en": "The bus takes a circular route through the city centre.",
+              "vi": "Xe buýt chạy theo tuyến vòng quanh trung tâm thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "circular + danh từ",
+              "w": [
+                "walk",
+                "route",
+                "tour",
+                "motion"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ARGUMENT",
+          "lv": "C2",
+          "def": "describing an argument that keeps going back to the point it started from, so it proves nothing",
+          "vi": "luẩn quẩn (lập luận)",
+          "ex": [
+            {
+              "en": "Your reasoning is circular: you are using the conclusion to prove itself.",
+              "vi": "Lập luận của bạn luẩn quẩn: bạn đang dùng kết luận để chứng minh chính nó."
+            },
+            {
+              "en": "We had a circular discussion that went nowhere.",
+              "vi": "Chúng tôi bàn đi bàn lại luẩn quẩn mà chẳng đi đến đâu."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "circular economy",
+          "def": "an economic system in which products and materials are reused and recycled instead of thrown away",
+          "vi": "kinh tế tuần hoàn",
+          "ex": "The company wants to be part of the circular economy."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: circulars",
+      "senses": [
+        {
+          "gw": "LETTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an official letter or advertisement that is sent to a large number of people",
+          "vi": "thông tư, công văn; tờ quảng cáo gửi hàng loạt",
+          "ex": [
+            {
+              "en": "The school sent a circular to all parents about the new timetable.",
+              "vi": "Nhà trường gửi thông báo đến tất cả phụ huynh về thời khóa biểu mới."
+            },
+            {
+              "en": "The ministry issued a circular on tax changes.",
+              "vi": "Bộ đã ban hành thông tư về những thay đổi thuế."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "circle (n, v)",
+    "circulate (v)",
+    "circulation (n)"
+  ],
+  "syn": [
+    "round",
+    "ring-shaped"
+  ],
+  "opp": [],
+  "note": "Trong văn bản hành chính Việt Nam, \"Thông tư\" thường được dịch là Circular (ví dụ: Circular No. 01/2024)."
+}

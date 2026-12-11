@@ -1,0 +1,97 @@
+{
+  "w": "both",
+  "uk": "/bəʊθ/",
+  "us": "/boʊθ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "determiner",
+      "senses": [
+        {
+          "gw": "TWO",
+          "lv": "A1",
+          "def": "used to talk about two people or things together",
+          "vi": "cả hai",
+          "ex": [
+            {
+              "en": "Both my sisters live in Ho Chi Minh City.",
+              "vi": "Cả hai chị em gái của tôi đều sống ở TP. Hồ Chí Minh."
+            },
+            {
+              "en": "You can park on both sides of the street.",
+              "vi": "Bạn có thể đỗ xe ở cả hai bên đường."
+            },
+            {
+              "en": "Both the candidates have good experience.",
+              "vi": "Cả hai ứng viên đều có kinh nghiệm tốt."
+            }
+          ],
+          "pat": [
+            "both + danh từ số nhiều",
+            "both (the/my…) + danh từ số nhiều"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "TWO",
+          "lv": "A2",
+          "def": "the two people or things together",
+          "vi": "cả hai (người/vật)",
+          "ex": [
+            {
+              "en": "I've got two brothers. Both are teachers.",
+              "vi": "Tôi có hai anh trai. Cả hai đều là giáo viên."
+            },
+            {
+              "en": "Both of us passed the exam.",
+              "vi": "Cả hai chúng tôi đều đỗ."
+            },
+            {
+              "en": "They both work in sales.",
+              "vi": "Cả hai người họ đều làm bên kinh doanh."
+            }
+          ],
+          "pat": [
+            "both of + us/you/them",
+            "both of the/my… + danh từ số nhiều",
+            "we/they both + động từ"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "conjunction",
+      "senses": [
+        {
+          "gw": "AND",
+          "lv": "A2",
+          "def": "(both … and …) used to show that two things are true",
+          "vi": "cả… lẫn…, vừa… vừa…",
+          "ex": [
+            {
+              "en": "The job is both interesting and well paid.",
+              "vi": "Công việc vừa thú vị vừa được trả lương cao."
+            },
+            {
+              "en": "Both Mai and Lan are coming to the meeting.",
+              "vi": "Cả Mai lẫn Lan đều đến dự cuộc họp."
+            }
+          ],
+          "pat": [
+            "both A and B"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "neither"
+  ],
+  "note": "both … and … đi với động từ số nhiều: \"Both Nam and Hoa ARE late\". Không nói \"both … or …\" hay \"both … as well as\" trong bài thi. Câu phủ định dùng neither: \"Neither of them came\" (không nói \"Both of them didn't come\")."
+}

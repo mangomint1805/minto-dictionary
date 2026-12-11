@@ -1,0 +1,89 @@
+{
+  "w": "boiler",
+  "uk": "/ˈbɔɪ.lər/",
+  "us": "/ˈbɔɪ.lɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: boilers",
+      "senses": [
+        {
+          "gw": "HEATS WATER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a machine in a house or building that heats water for washing and for keeping rooms warm",
+          "vi": "nồi hơi, bình đun nước nóng (sưởi)",
+          "ex": [
+            {
+              "en": "Our boiler broke down, so we had no hot water all weekend.",
+              "vi": "Bình đun nước nóng nhà tôi hỏng nên cả cuối tuần không có nước nóng."
+            },
+            {
+              "en": "A new boiler can reduce your heating bills.",
+              "vi": "Một bình đun mới có thể giảm hóa đơn sưởi ấm."
+            },
+            {
+              "en": "The engineer came to service the boiler.",
+              "vi": "Kỹ thuật viên đến bảo dưỡng nồi hơi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + boiler",
+              "w": [
+                "install",
+                "replace",
+                "repair",
+                "service"
+              ]
+            },
+            {
+              "t": "Tính từ/Danh từ + boiler",
+              "w": [
+                "gas",
+                "new",
+                "old",
+                "combi"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN ENGINE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a large metal container in which water is heated to make steam that drives an engine",
+          "vi": "nồi hơi (trong động cơ, nhà máy)",
+          "ex": [
+            {
+              "en": "Coal was burned to heat the boiler of the steam engine.",
+              "vi": "Than được đốt để đun nóng nồi hơi của động cơ hơi nước."
+            },
+            {
+              "en": "The ship's boiler exploded, causing a fire.",
+              "vi": "Nồi hơi của con tàu phát nổ, gây ra hỏa hoạn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "boiler room",
+          "def": "a room in a building or ship where the boiler is kept",
+          "vi": "phòng nồi hơi",
+          "ex": "Only engineers are allowed in the boiler room."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "boil (v)",
+    "boiling (adj)"
+  ],
+  "syn": [
+    "furnace",
+    "water heater"
+  ],
+  "opp": []
+}

@@ -1,0 +1,91 @@
+{
+  "w": "which",
+  "uk": "/wɪtʃ/",
+  "us": "/wɪtʃ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "determiner",
+      "senses": [
+        {
+          "gw": "QUESTION",
+          "lv": "A1",
+          "def": "used to ask about one or more things from a limited group",
+          "vi": "nào",
+          "ex": [
+            {
+              "en": "Which bus goes to the airport?",
+              "vi": "Xe buýt nào đi sân bay?"
+            },
+            {
+              "en": "Which size do you want, small or large?",
+              "vi": "Bạn muốn cỡ nào, nhỏ hay lớn?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "QUESTION",
+          "lv": "A1",
+          "def": "used to ask about one or more people or things from a limited group",
+          "vi": "cái nào, người nào",
+          "ex": [
+            {
+              "en": "Which is your car?",
+              "vi": "Xe nào là của bạn?"
+            },
+            {
+              "en": "There are two cakes left. Which would you like?",
+              "vi": "Còn hai cái bánh. Bạn muốn cái nào?"
+            }
+          ],
+          "pat": [
+            "which of + the/my… + danh từ số nhiều"
+          ]
+        },
+        {
+          "gw": "RELATIVE",
+          "lv": "A2",
+          "def": "used after a noun to show which thing or things you mean",
+          "vi": "mà (đại từ quan hệ chỉ vật)",
+          "ex": [
+            {
+              "en": "The laptop which I bought last week is very fast.",
+              "vi": "Chiếc laptop mà tôi mua tuần trước chạy rất nhanh."
+            },
+            {
+              "en": "This is the train which goes to Hue.",
+              "vi": "Đây là chuyến tàu đi Huế."
+            }
+          ]
+        },
+        {
+          "gw": "ADDING INFORMATION",
+          "lv": "B1",
+          "def": "used after a comma to add information about a thing, or about the whole of the previous idea",
+          "vi": "cái mà, điều này (sau dấu phẩy)",
+          "ex": [
+            {
+              "en": "Our office, which is on the fifth floor, has a great view.",
+              "vi": "Văn phòng chúng tôi, nằm ở tầng năm, có tầm nhìn rất đẹp."
+            },
+            {
+              "en": "He passed the exam, which surprised everyone.",
+              "vi": "Anh ấy đã đỗ kỳ thi, điều này khiến mọi người bất ngờ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "whichever (determiner, pronoun)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Sau giới từ dùng which, KHÔNG dùng that: \"the room in which we met\". Mệnh đề có dấu phẩy (thêm thông tin) chỉ dùng which, KHÔNG dùng that. TOEIC Part 5 hay hỏi chọn which / who / whose / that."
+}

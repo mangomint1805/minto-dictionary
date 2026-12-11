@@ -1,0 +1,167 @@
+{
+  "w": "that",
+  "uk": "/ðæt/",
+  "us": "/ðæt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "determiner",
+      "forms": "số nhiều: those",
+      "senses": [
+        {
+          "gw": "FAR",
+          "lv": "A1",
+          "def": "used to talk about a person or thing that is not near the speaker",
+          "vi": "kia, đó",
+          "ex": [
+            {
+              "en": "Who is that man over there?",
+              "vi": "Người đàn ông đằng kia là ai vậy?"
+            },
+            {
+              "en": "I'd like that cake, please – the one at the back.",
+              "vi": "Cho tôi cái bánh kia – cái ở phía sau ấy."
+            }
+          ]
+        },
+        {
+          "gw": "ALREADY MENTIONED",
+          "lv": "A2",
+          "def": "used to talk about something that has already been mentioned or is already known",
+          "vi": "đó, ấy (đã nhắc đến)",
+          "ex": [
+            {
+              "en": "I remember that day very well.",
+              "vi": "Tôi nhớ rất rõ ngày hôm đó."
+            },
+            {
+              "en": "Did you finish that report?",
+              "vi": "Bạn làm xong bản báo cáo đó chưa?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "pronoun",
+      "forms": "số nhiều: those",
+      "senses": [
+        {
+          "gw": "THING",
+          "lv": "A1",
+          "def": "used to talk about a thing, idea or situation that is not near, or that has just been mentioned",
+          "vi": "cái đó, điều đó",
+          "ex": [
+            {
+              "en": "What's that on the table?",
+              "vi": "Cái gì trên bàn kia vậy?"
+            },
+            {
+              "en": "That's a great idea!",
+              "vi": "Ý kiến hay đấy!"
+            },
+            {
+              "en": "Hello, is that Linh?",
+              "vi": "Alô, Linh phải không?"
+            }
+          ]
+        },
+        {
+          "gw": "RELATIVE",
+          "lv": "A2",
+          "def": "used after a noun to begin a clause that gives more information about it",
+          "vi": "mà, người mà, cái mà (đại từ quan hệ)",
+          "ex": [
+            {
+              "en": "This is the book that I told you about.",
+              "vi": "Đây là cuốn sách mà tôi đã kể với bạn."
+            },
+            {
+              "en": "The man that lives next door is a doctor.",
+              "vi": "Người đàn ông sống cạnh nhà là bác sĩ."
+            },
+            {
+              "en": "Is there anything that I can do?",
+              "vi": "Tôi có thể giúp gì được không?"
+            }
+          ],
+          "pat": [
+            "danh từ + that + mệnh đề"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "conjunction",
+      "senses": [
+        {
+          "gw": "INTRODUCING CLAUSE",
+          "lv": "A2",
+          "def": "used after some verbs, nouns and adjectives to begin a new clause",
+          "vi": "rằng, là",
+          "ex": [
+            {
+              "en": "I think that you're right.",
+              "vi": "Tôi nghĩ là bạn đúng."
+            },
+            {
+              "en": "She said that she would be late.",
+              "vi": "Cô ấy nói rằng sẽ đến muộn."
+            },
+            {
+              "en": "I'm sure that he'll call.",
+              "vi": "Tôi chắc là anh ấy sẽ gọi."
+            }
+          ],
+          "pat": [
+            "think/say/know (that)…",
+            "be sure/glad/sorry (that)…",
+            "so + tính từ + that…",
+            "such + danh từ + that…"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "so that",
+          "def": "in order that; in order to make something possible",
+          "vi": "để, để mà",
+          "ex": "Speak louder so that everyone can hear you."
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "SO",
+          "lv": "B1",
+          "def": "to the degree that is shown or mentioned; very",
+          "vi": "đến thế, đến mức đó",
+          "ex": [
+            {
+              "en": "The exam wasn't that difficult.",
+              "vi": "Bài thi không khó đến thế."
+            },
+            {
+              "en": "I didn't know it was that far.",
+              "vi": "Tôi không biết là xa đến vậy."
+            }
+          ],
+          "pat": [
+            "not that + tính từ"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "this (determiner)",
+    "those (pron)"
+  ],
+  "syn": [],
+  "opp": [
+    "this"
+  ],
+  "note": "that làm đại từ quan hệ KHÔNG dùng sau dấu phẩy và sau giới từ: \"Hanoi, which is the capital…\" (không nói \", that is…\"); \"the person to whom I spoke\" (không nói \"to that\"). Khi là liên từ, that thường được lược bỏ: \"I think (that) you're right\"."
+}

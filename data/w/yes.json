@@ -1,0 +1,107 @@
+{
+  "w": "yes",
+  "uk": "/jes/",
+  "us": "/jes/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "exclamation",
+      "senses": [
+        {
+          "gw": "AGREE",
+          "lv": "A1",
+          "def": "used to give a positive answer or to agree",
+          "vi": "vâng, có, đúng",
+          "ex": [
+            {
+              "en": "Are you a student? – Yes, I am.",
+              "vi": "Bạn là sinh viên à? – Vâng, đúng vậy."
+            },
+            {
+              "en": "Would you like some tea? – Yes, please.",
+              "vi": "Bạn uống trà không? – Vâng, cho tôi xin."
+            },
+            {
+              "en": "Yes, I think you're right.",
+              "vi": "Ừ, tôi nghĩ bạn nói đúng."
+            }
+          ]
+        },
+        {
+          "gw": "ANSWER A CALL",
+          "lv": "A2",
+          "def": "used to answer when someone calls you or asks for your attention",
+          "vi": "dạ, vâng (đáp lời)",
+          "ex": [
+            {
+              "en": "Mr Nam? – Yes?",
+              "vi": "Anh Nam? – Dạ?"
+            },
+            {
+              "en": "Yes, can I help you?",
+              "vi": "Vâng, tôi có thể giúp gì cho anh/chị?"
+            }
+          ]
+        },
+        {
+          "gw": "NEGATIVE QUESTION",
+          "lv": "B1",
+          "def": "used to disagree with a negative statement or answer a negative question",
+          "vi": "có chứ (trả lời câu hỏi phủ định)",
+          "ex": [
+            {
+              "en": "You didn't lock the door, did you? – Yes, I did.",
+              "vi": "Bạn không khoá cửa à? – Có, tôi khoá rồi."
+            }
+          ]
+        },
+        {
+          "gw": "HAPPY",
+          "lv": "B1",
+          "def": "used to show that you are very pleased",
+          "vi": "yeah! tuyệt! (reo vui)",
+          "ex": [
+            {
+              "en": "Yes! We won the contract!",
+              "vi": "Tuyệt! Chúng ta giành được hợp đồng rồi!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: yeses",
+      "senses": [
+        {
+          "gw": "ANSWER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an answer or vote that shows you agree",
+          "vi": "câu trả lời \"có\", phiếu thuận",
+          "ex": [
+            {
+              "en": "I'll take that as a yes.",
+              "vi": "Tôi coi như anh đồng ý nhé."
+            },
+            {
+              "en": "The result was 60 yeses and 40 noes.",
+              "vi": "Kết quả là 60 phiếu thuận và 40 phiếu chống."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "yeah",
+    "sure",
+    "OK",
+    "certainly"
+  ],
+  "opp": [
+    "no"
+  ],
+  "note": "Bẫy với câu hỏi phủ định: tiếng Anh trả lời theo SỰ THẬT, không theo người hỏi. \"Didn't you go?\" – nếu có đi: \"Yes, I did\"; nếu không đi: \"No, I didn't\" (khác tiếng Việt \"Ừ, không đi\"). Trong TOEIC Part 2, đáp án đúng thường KHÔNG bắt đầu bằng Yes/No khi câu hỏi là Wh-."
+}

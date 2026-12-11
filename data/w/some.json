@@ -1,0 +1,148 @@
+{
+  "w": "some",
+  "uk": "/sʌm/",
+  "us": "/sʌm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "determiner",
+      "senses": [
+        {
+          "gw": "AMOUNT",
+          "lv": "A1",
+          "def": "an amount or number of something, when you do not say exactly how much or how many",
+          "vi": "một ít, một vài",
+          "ex": [
+            {
+              "en": "Would you like some water?",
+              "vi": "Bạn uống chút nước nhé?"
+            },
+            {
+              "en": "I bought some apples at the market.",
+              "vi": "Tôi mua vài quả táo ở chợ."
+            },
+            {
+              "en": "There are some letters for you on the desk.",
+              "vi": "Có mấy lá thư cho bạn trên bàn."
+            }
+          ],
+          "pat": [
+            "some + danh từ không đếm được",
+            "some + danh từ số nhiều"
+          ]
+        },
+        {
+          "gw": "NOT ALL",
+          "lv": "A2",
+          "def": "used to talk about part of a group, but not all of it",
+          "vi": "một số",
+          "ex": [
+            {
+              "en": "Some people prefer to work from home.",
+              "vi": "Một số người thích làm việc ở nhà hơn."
+            },
+            {
+              "en": "Some shops close early on Sundays.",
+              "vi": "Một số cửa hàng đóng cửa sớm vào Chủ nhật."
+            }
+          ]
+        },
+        {
+          "gw": "UNKNOWN",
+          "lv": "B1",
+          "def": "used to talk about a person or thing when you do not know or do not say which one",
+          "vi": "(một)… nào đó",
+          "ex": [
+            {
+              "en": "Some man called for you this morning.",
+              "vi": "Sáng nay có người đàn ông nào đó gọi tìm bạn."
+            },
+            {
+              "en": "She's working for some company in Da Nang.",
+              "vi": "Cô ấy đang làm cho công ty nào đó ở Đà Nẵng."
+            }
+          ],
+          "pat": [
+            "some + danh từ số ít"
+          ]
+        },
+        {
+          "gw": "FAIRLY LARGE",
+          "lv": "B2",
+          "def": "quite a large amount or number",
+          "vi": "khá nhiều, khá lâu",
+          "ex": [
+            {
+              "en": "It was some time before the doctor arrived.",
+              "vi": "Phải khá lâu sau bác sĩ mới đến."
+            },
+            {
+              "en": "He has worked here for some years.",
+              "vi": "Anh ấy đã làm ở đây được khá nhiều năm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "AMOUNT",
+          "lv": "A2",
+          "def": "an amount or number of something, or part of a group",
+          "vi": "một ít, một số",
+          "ex": [
+            {
+              "en": "I made cookies — would you like some?",
+              "vi": "Tôi làm bánh quy đấy, bạn ăn một ít không?"
+            },
+            {
+              "en": "Some of my friends live abroad.",
+              "vi": "Một số bạn tôi sống ở nước ngoài."
+            }
+          ],
+          "pat": [
+            "some of + the/my/these… + danh từ",
+            "some of us/them"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "ABOUT",
+          "lv": "B2",
+          "def": "about; used before a number",
+          "vi": "khoảng, chừng",
+          "ex": [
+            {
+              "en": "Some 500 people attended the conference.",
+              "vi": "Khoảng 500 người đã dự hội nghị."
+            },
+            {
+              "en": "The village is some 20 kilometres from the city.",
+              "vi": "Ngôi làng cách thành phố chừng 20 ki-lô-mét."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "somebody (pronoun)",
+    "someone (pronoun)",
+    "something (pronoun)",
+    "sometimes (adv)",
+    "somewhere (adv)"
+  ],
+  "syn": [
+    "a few",
+    "a little",
+    "several"
+  ],
+  "opp": [],
+  "note": "Khi đứng trước danh từ trong câu, some thường đọc nhẹ /səm/. Some dùng trong câu khẳng định; câu phủ định và nghi vấn dùng any. NGOẠI LỆ: lời mời, lời nhờ dùng some: \"Would you like some tea?\". \"Some of\" phải có the/my/these… phía sau: \"some of the students\" (KHÔNG \"some of students\")."
+}

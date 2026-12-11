@@ -1,0 +1,132 @@
+{
+  "w": "breed",
+  "uk": "/briːd/",
+  "us": "/briːd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: breeds",
+      "senses": [
+        {
+          "gw": "ANIMAL TYPE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a particular type of animal, especially a dog, cat or farm animal, with features that its parents also had",
+          "vi": "giống, nòi (vật nuôi)",
+          "ex": [
+            {
+              "en": "\"What breed is your dog?\" \"She's a poodle.\"",
+              "vi": "\"Chó của bạn là giống gì?\" \"Nó là chó poodle.\""
+            },
+            {
+              "en": "This rare breed of pig is only found in the mountains.",
+              "vi": "Giống lợn quý hiếm này chỉ có ở vùng núi."
+            }
+          ],
+          "pat": [
+            "a breed of + danh từ"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + breed",
+              "w": [
+                "rare",
+                "pure",
+                "different",
+                "local"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TYPE OF PERSON",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "a type of person or thing, especially a new or unusual one",
+          "vi": "lớp người, kiểu (người/vật) mới",
+          "ex": [
+            {
+              "en": "A new breed of young business owners is selling mainly online.",
+              "vi": "Một thế hệ chủ doanh nghiệp trẻ mới đang bán hàng chủ yếu qua mạng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bred, bred, breeding",
+      "senses": [
+        {
+          "gw": "HAVE YOUNG",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "of animals: to have sex and produce young animals",
+          "vi": "sinh sản, đẻ",
+          "ex": [
+            {
+              "en": "Pandas rarely breed in zoos.",
+              "vi": "Gấu trúc hiếm khi sinh sản trong vườn thú."
+            },
+            {
+              "en": "Many birds return here to breed every spring.",
+              "vi": "Nhiều loài chim quay về đây sinh sản mỗi mùa xuân."
+            }
+          ]
+        },
+        {
+          "gw": "KEEP ANIMALS",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to keep animals so that they produce young animals, often with particular qualities",
+          "vi": "nhân giống, gây giống, chăn nuôi",
+          "ex": [
+            {
+              "en": "He breeds horses for racing.",
+              "vi": "Ông ấy nuôi và nhân giống ngựa đua."
+            },
+            {
+              "en": "These cows were bred to produce more milk.",
+              "vi": "Những con bò này được lai tạo để cho nhiều sữa hơn."
+            }
+          ],
+          "pat": [
+            "breed sth (for sth)",
+            "be bred to do sth"
+          ]
+        },
+        {
+          "gw": "CAUSE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to cause something bad to develop",
+          "vi": "sinh ra, gây ra (điều xấu)",
+          "ex": [
+            {
+              "en": "Dirty water breeds disease.",
+              "vi": "Nước bẩn sinh ra bệnh tật."
+            },
+            {
+              "en": "Unfair rules breed anger among workers.",
+              "vi": "Quy định bất công gây ra sự bức xúc trong công nhân."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "breeder (n)",
+    "breeding (n)",
+    "bred (adj)"
+  ],
+  "syn": [
+    "type",
+    "kind",
+    "variety",
+    "reproduce"
+  ],
+  "opp": [],
+  "note": "breed là động từ bất quy tắc: breed – bred – bred, KHÔNG nói \"breeded\". bred /bred/ đọc giống bread (bánh mì)."
+}

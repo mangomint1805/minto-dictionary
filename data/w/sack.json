@@ -1,0 +1,110 @@
+{
+  "w": "sack",
+  "uk": "/sæk/",
+  "us": "/sæk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sacks",
+      "senses": [
+        {
+          "gw": "BAG",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a large, strong bag made of cloth, paper or plastic, used for carrying or storing things",
+          "vi": "bao tải, bao lớn",
+          "ex": [
+            {
+              "en": "The farmer carried a sack of rice on his back.",
+              "vi": "Người nông dân vác một bao gạo trên lưng."
+            },
+            {
+              "en": "Put the rubbish in plastic sacks.",
+              "vi": "Bỏ rác vào bao ni lông."
+            },
+            {
+              "en": "They filled the sacks with sand.",
+              "vi": "Họ đổ cát đầy các bao tải."
+            }
+          ],
+          "pat": [
+            "a sack of sth"
+          ],
+          "col": [
+            {
+              "t": "sack of + danh từ",
+              "w": [
+                "rice",
+                "potatoes",
+                "flour",
+                "coal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FROM JOB",
+          "lv": "C2",
+          "gram": "the sack [S]",
+          "def": "(UK, informal) the act of being told to leave your job",
+          "vi": "sự bị đuổi việc",
+          "ex": [
+            {
+              "en": "He got the sack for being late every day.",
+              "vi": "Anh ta bị đuổi việc vì ngày nào cũng đi trễ."
+            },
+            {
+              "en": "If you do that again, you'll get the sack.",
+              "vi": "Nếu làm thế lần nữa, cậu sẽ bị đuổi việc đấy."
+            }
+          ],
+          "pat": [
+            "get the sack",
+            "give sb the sack"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "sacked, sacked, sacking",
+      "senses": [
+        {
+          "gw": "END JOB",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(UK, informal) to tell someone to leave their job, usually because they did something wrong",
+          "vi": "đuổi việc, sa thải",
+          "ex": [
+            {
+              "en": "She was sacked for stealing money.",
+              "vi": "Cô ta bị sa thải vì ăn cắp tiền."
+            },
+            {
+              "en": "The club sacked its coach after five losses.",
+              "vi": "Câu lạc bộ sa thải huấn luyện viên sau năm trận thua."
+            }
+          ],
+          "pat": [
+            "sack sb (for sth / for doing sth)",
+            "be sacked"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sacking (n)"
+  ],
+  "syn": [
+    "bag",
+    "fire",
+    "dismiss"
+  ],
+  "opp": [
+    "hire",
+    "employ"
+  ],
+  "note": "get the sack / be sacked là cách nói thân mật (Anh-Anh). Trong văn bản trang trọng (TOEIC) dùng dismiss hoặc terminate; Anh-Mỹ hay nói fire."
+}

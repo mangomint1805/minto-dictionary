@@ -1,0 +1,133 @@
+{
+  "w": "puzzle",
+  "uk": "/ˈpʌz.əl/",
+  "us": "/ˈpʌz.əl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: puzzles",
+      "senses": [
+        {
+          "gw": "GAME",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a game or toy that you have to think carefully about to solve, or one in which you fit pieces together",
+          "vi": "trò chơi giải đố, trò ghép hình",
+          "ex": [
+            {
+              "en": "My grandfather does the crossword puzzle every morning.",
+              "vi": "Ông tôi giải ô chữ mỗi sáng."
+            },
+            {
+              "en": "The kids spent the afternoon doing a 500-piece jigsaw puzzle.",
+              "vi": "Bọn trẻ dành cả buổi chiều ghép bộ tranh 500 mảnh."
+            },
+            {
+              "en": "This puzzle is too hard for me.",
+              "vi": "Câu đố này quá khó với tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + puzzle",
+              "w": [
+                "do",
+                "solve",
+                "complete"
+              ]
+            },
+            {
+              "t": "Danh từ/Tính từ + puzzle",
+              "w": [
+                "crossword",
+                "jigsaw",
+                "logic",
+                "word"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MYSTERY",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "a situation or fact that is difficult to understand or explain",
+          "vi": "điều khó hiểu, điều bí ẩn",
+          "ex": [
+            {
+              "en": "Why she left so suddenly is still a puzzle to me.",
+              "vi": "Tại sao cô ấy bỏ đi đột ngột vẫn là điều khó hiểu với tôi."
+            },
+            {
+              "en": "Scientists are trying to solve the puzzle of how the stones were moved.",
+              "vi": "Các nhà khoa học đang cố giải bí ẩn về cách những tảng đá được di chuyển."
+            }
+          ],
+          "pat": [
+            "a puzzle to sb",
+            "the puzzle of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "puzzled, puzzled, puzzling",
+      "senses": [
+        {
+          "gw": "CONFUSE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make someone feel confused because they cannot understand something",
+          "vi": "làm (ai) bối rối, khó hiểu",
+          "ex": [
+            {
+              "en": "His strange answer puzzled everyone in the room.",
+              "vi": "Câu trả lời kỳ lạ của anh ấy làm cả phòng bối rối."
+            },
+            {
+              "en": "What puzzles me is why nobody called the police.",
+              "vi": "Điều làm tôi khó hiểu là sao không ai gọi cảnh sát."
+            },
+            {
+              "en": "The test results puzzled the doctors.",
+              "vi": "Kết quả xét nghiệm khiến các bác sĩ bối rối."
+            }
+          ],
+          "pat": [
+            "puzzle sb",
+            "it puzzles sb that/why…"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "puzzle over sth",
+          "def": "to think hard about something for a long time because you cannot understand it",
+          "vi": "nghĩ mãi, vắt óc suy nghĩ về điều gì",
+          "ex": "She puzzled over the letter for hours."
+        },
+        {
+          "p": "puzzle sth out",
+          "def": "to find the answer to something by thinking carefully",
+          "vi": "nghĩ ra, tìm ra lời giải",
+          "ex": "It took me a while to puzzle out the instructions."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "puzzled (adj)",
+    "puzzling (adj)",
+    "puzzlement (n)"
+  ],
+  "syn": [
+    "mystery",
+    "riddle",
+    "confuse",
+    "baffle"
+  ],
+  "opp": [],
+  "note": "puzzled là NGƯỜI thấy bối rối (I'm puzzled), puzzling là SỰ VIỆC gây khó hiểu (a puzzling question) — giống cặp bored/boring."
+}

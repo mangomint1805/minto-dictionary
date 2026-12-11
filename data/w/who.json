@@ -1,0 +1,73 @@
+{
+  "w": "who",
+  "uk": "/huː/",
+  "us": "/huː/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "QUESTION",
+          "lv": "A1",
+          "def": "used to ask which person or people",
+          "vi": "ai",
+          "ex": [
+            {
+              "en": "Who is that man?",
+              "vi": "Người đàn ông kia là ai?"
+            },
+            {
+              "en": "Who did you meet at the party?",
+              "vi": "Bạn đã gặp ai ở bữa tiệc?"
+            },
+            {
+              "en": "Who wants another coffee?",
+              "vi": "Ai muốn thêm cà phê nữa không?"
+            }
+          ]
+        },
+        {
+          "gw": "RELATIVE",
+          "lv": "A2",
+          "def": "used after a noun to show which person you mean, or to add more information about a person",
+          "vi": "người mà (đại từ quan hệ chỉ người)",
+          "ex": [
+            {
+              "en": "The woman who lives next door is a nurse.",
+              "vi": "Người phụ nữ sống bên cạnh là y tá."
+            },
+            {
+              "en": "My brother, who is a pilot, travels a lot.",
+              "vi": "Anh trai tôi, người làm phi công, đi lại rất nhiều."
+            },
+            {
+              "en": "Anyone who wants to join the club is welcome.",
+              "vi": "Ai muốn tham gia câu lạc bộ đều được chào đón."
+            }
+          ],
+          "pat": [
+            "danh từ chỉ người + who + động từ",
+            "danh từ chỉ người, who…,"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "who knows?",
+          "def": "used to say that nobody knows the answer",
+          "vi": "ai mà biết được",
+          "ex": "Who knows what will happen next year?"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "whom (pronoun)",
+    "whose (determiner)",
+    "whoever (pronoun)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Who dùng cho người, which cho vật. Văn trang trọng dùng whom cho tân ngữ (\"To whom it may concern\"), nhưng văn nói thường dùng who: \"Who did you call?\". Phân biệt who's (= who is / who has) và whose (của ai)."
+}

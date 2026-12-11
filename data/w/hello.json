@@ -1,0 +1,94 @@
+{
+  "w": "hello",
+  "uk": "/heˈləʊ/",
+  "us": "/heˈloʊ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "exclamation",
+      "senses": [
+        {
+          "gw": "GREETING",
+          "lv": "A1",
+          "def": "used when you meet someone or start speaking to them",
+          "vi": "xin chào",
+          "ex": [
+            {
+              "en": "Hello, my name is Minh. Nice to meet you.",
+              "vi": "Xin chào, tôi tên là Minh. Rất vui được gặp bạn."
+            },
+            {
+              "en": "Say hello to your parents for me.",
+              "vi": "Cho tôi gửi lời hỏi thăm bố mẹ bạn nhé."
+            }
+          ],
+          "pat": [
+            "say hello to sb"
+          ]
+        },
+        {
+          "gw": "ON THE PHONE",
+          "lv": "A1",
+          "def": "used when you answer the phone or start a phone call",
+          "vi": "a-lô",
+          "ex": [
+            {
+              "en": "Hello, this is Mai from ABC Company.",
+              "vi": "A-lô, tôi là Mai từ công ty ABC."
+            },
+            {
+              "en": "Hello? Can you hear me?",
+              "vi": "A-lô? Bạn có nghe tôi nói không?"
+            }
+          ]
+        },
+        {
+          "gw": "GET ATTENTION",
+          "lv": "B1",
+          "def": "used to get someone's attention",
+          "vi": "này, có ai không",
+          "ex": [
+            {
+              "en": "Hello? Is anybody here?",
+              "vi": "Xin chào? Có ai ở đây không?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hellos",
+      "senses": [
+        {
+          "gw": "GREETING",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "the act of saying hello",
+          "vi": "lời chào",
+          "ex": [
+            {
+              "en": "She gave me a friendly hello.",
+              "vi": "Cô ấy chào tôi rất thân thiện."
+            },
+            {
+              "en": "I just came to say a quick hello.",
+              "vi": "Tôi chỉ ghé qua chào một tiếng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "hi",
+    "hey",
+    "good morning"
+  ],
+  "opp": [
+    "goodbye",
+    "bye"
+  ],
+  "note": "\"Hello\" dùng được trong mọi tình huống; \"hi\" thân mật hơn. Trong email công việc, mở đầu thường là \"Dear…\" hoặc \"Hello + tên\". Còn viết \"hallo\" (Anh-Anh) – cùng nghĩa."
+}

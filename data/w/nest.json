@@ -1,0 +1,109 @@
+{
+  "w": "nest",
+  "uk": "/nest/",
+  "us": "/nest/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: nests",
+      "senses": [
+        {
+          "gw": "BIRD'S HOME",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a place that a bird builds to lay its eggs and keep its babies in",
+          "vi": "tổ (chim)",
+          "ex": [
+            {
+              "en": "A bird has built a nest on our balcony.",
+              "vi": "Một con chim đã làm tổ trên ban công nhà tôi."
+            },
+            {
+              "en": "There were three eggs in the nest.",
+              "vi": "Trong tổ có ba quả trứng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + nest",
+              "w": [
+                "build",
+                "make",
+                "leave"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INSECTS / ANIMALS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a home made by insects or small animals",
+          "vi": "tổ, ổ (côn trùng, thú nhỏ)",
+          "ex": [
+            {
+              "en": "We found a wasps' nest under the roof.",
+              "vi": "Chúng tôi phát hiện một tổ ong vò vẽ dưới mái nhà."
+            },
+            {
+              "en": "Ants carry food back to their nest.",
+              "vi": "Kiến tha thức ăn về tổ."
+            }
+          ]
+        },
+        {
+          "gw": "HOME",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a home, especially one where a family lives",
+          "vi": "tổ ấm, mái nhà",
+          "ex": [
+            {
+              "en": "Most young people leave the nest in their twenties.",
+              "vi": "Phần lớn người trẻ rời gia đình ra ở riêng ở độ tuổi hai mươi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "nest egg",
+          "def": "an amount of money saved for the future",
+          "vi": "khoản tiền dành dụm",
+          "ex": "They have a small nest egg for their retirement."
+        },
+        {
+          "p": "empty nest",
+          "def": "a home where the children have grown up and left",
+          "vi": "tổ ấm vắng con (con cái đã ra ở riêng)",
+          "ex": "My parents found it hard to adjust to an empty nest."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "nested, nested, nesting",
+      "senses": [
+        {
+          "gw": "BUILD A NEST",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to build a nest and live in it",
+          "vi": "làm tổ",
+          "ex": [
+            {
+              "en": "Swallows nest under bridges and roofs.",
+              "vi": "Chim én làm tổ dưới cầu và mái nhà."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "nestle (v)"
+  ],
+  "syn": [],
+  "opp": []
+}

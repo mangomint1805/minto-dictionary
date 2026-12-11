@@ -1,0 +1,172 @@
+{
+  "w": "any",
+  "uk": "/ˈen.i/",
+  "us": "/ˈen.i/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "determiner",
+      "senses": [
+        {
+          "gw": "SOME",
+          "lv": "A1",
+          "def": "used in questions and negatives to mean 'some' or 'even a small amount or number of'",
+          "vi": "nào, chút nào (trong câu hỏi, phủ định)",
+          "ex": [
+            {
+              "en": "Do you have any questions?",
+              "vi": "Bạn có câu hỏi nào không?"
+            },
+            {
+              "en": "I don't have any money left.",
+              "vi": "Tôi không còn đồng nào."
+            },
+            {
+              "en": "Are there any seats near the window?",
+              "vi": "Còn chỗ nào gần cửa sổ không?"
+            }
+          ],
+          "pat": [
+            "any + plural noun / uncountable noun"
+          ]
+        },
+        {
+          "gw": "NOT IMPORTANT WHICH",
+          "lv": "A2",
+          "def": "used to say that it does not matter which person or thing you choose",
+          "vi": "bất kỳ, bất cứ",
+          "ex": [
+            {
+              "en": "Take any seat you like.",
+              "vi": "Ngồi chỗ nào bạn thích cũng được."
+            },
+            {
+              "en": "You can call me any time.",
+              "vi": "Bạn có thể gọi tôi bất cứ lúc nào."
+            },
+            {
+              "en": "Any customer can apply for a membership card.",
+              "vi": "Bất kỳ khách hàng nào cũng có thể đăng ký thẻ thành viên."
+            }
+          ],
+          "pat": [
+            "any + singular noun"
+          ]
+        },
+        {
+          "gw": "WITH IF",
+          "lv": "B1",
+          "def": "used after if or in sentences with words like hardly or without",
+          "vi": "nào (sau if, without, hardly)",
+          "ex": [
+            {
+              "en": "If you have any problems, please contact us.",
+              "vi": "Nếu quý khách gặp bất kỳ vấn đề gì, vui lòng liên hệ chúng tôi."
+            },
+            {
+              "en": "She left without any explanation.",
+              "vi": "Cô ấy bỏ đi mà không giải thích gì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "SOME",
+          "lv": "A2",
+          "def": "some or even a small amount or number, used in questions and negatives",
+          "vi": "cái nào, chút nào",
+          "ex": [
+            {
+              "en": "I wanted some cake, but there wasn't any left.",
+              "vi": "Tôi muốn ăn bánh nhưng chẳng còn miếng nào."
+            },
+            {
+              "en": "\"Do you need stamps?\" \"No, I've got some. I don't need any.\"",
+              "vi": "“Bạn cần tem không?” “Không, tôi có rồi. Tôi không cần nữa.”"
+            }
+          ]
+        },
+        {
+          "gw": "ONE OF",
+          "lv": "B1",
+          "def": "one or some of a group, when it does not matter which",
+          "vi": "bất kỳ ai/cái nào (trong số)",
+          "ex": [
+            {
+              "en": "Have any of you been to Japan?",
+              "vi": "Có ai trong các bạn từng đến Nhật chưa?"
+            },
+            {
+              "en": "You can borrow any of these books.",
+              "vi": "Bạn có thể mượn bất kỳ cuốn nào trong số này."
+            }
+          ],
+          "pat": [
+            "any of + the/my/these… + noun",
+            "any of you/them/us"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "AT ALL",
+          "lv": "B1",
+          "def": "used before comparatives in questions and negatives to mean 'at all' or 'even a little'",
+          "vi": "chút nào, hơn chút nào",
+          "ex": [
+            {
+              "en": "I can't walk any faster.",
+              "vi": "Tôi không thể đi nhanh hơn chút nào nữa."
+            },
+            {
+              "en": "Is your father any better today?",
+              "vi": "Hôm nay bố bạn có đỡ hơn chút nào không?"
+            },
+            {
+              "en": "She doesn't work here any more.",
+              "vi": "Cô ấy không làm ở đây nữa."
+            }
+          ],
+          "pat": [
+            "any + comparative",
+            "not … any more / any longer"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "any more / anymore",
+          "def": "used in negatives and questions to say that something has stopped",
+          "vi": "không… nữa",
+          "ex": "I don't live there anymore."
+        },
+        {
+          "p": "in any case",
+          "def": "whatever happens; used to add a more important point",
+          "vi": "dù sao đi nữa",
+          "ex": "In any case, we must finish the report by Friday."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "anybody (pronoun)",
+    "anyone (pronoun)",
+    "anything (pronoun)",
+    "anywhere (adv)",
+    "anyway (adv)"
+  ],
+  "syn": [],
+  "opp": [
+    "no",
+    "none"
+  ],
+  "note": "Thường: some trong câu khẳng định, any trong câu hỏi/phủ định. Nhưng câu mời/nhờ vẫn dùng some: Would you like some tea? Khi any nghĩa \"bất kỳ\" thì dùng được trong câu khẳng định: Any student can join. Lỗi hay gặp: KHÔNG dùng hai lần phủ định (\"I don't have no money\" ✗)."
+}

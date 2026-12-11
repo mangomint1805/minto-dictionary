@@ -1,0 +1,148 @@
+{
+  "w": "poison",
+  "uk": "/ˈpɔɪ.zən/",
+  "us": "/ˈpɔɪ.zən/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: poisons",
+      "senses": [
+        {
+          "gw": "HARMFUL SUBSTANCE",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a substance that can kill you or make you very ill if you eat, drink or breathe it",
+          "vi": "chất độc, thuốc độc",
+          "ex": [
+            {
+              "en": "Keep rat poison away from children and pets.",
+              "vi": "Hãy để thuốc diệt chuột xa trẻ em và vật nuôi."
+            },
+            {
+              "en": "Some mushrooms contain a deadly poison.",
+              "vi": "Một số loại nấm chứa chất độc chết người."
+            },
+            {
+              "en": "The detective believed the victim had been given poison.",
+              "vi": "Thám tử tin rằng nạn nhân đã bị đầu độc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + poison",
+              "w": [
+                "deadly",
+                "lethal",
+                "rat",
+                "slow-acting"
+              ]
+            },
+            {
+              "t": "Động từ + poison",
+              "w": [
+                "take",
+                "swallow",
+                "contain",
+                "put"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BAD INFLUENCE",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "something that has a very harmful effect on people's thoughts or relationships",
+          "vi": "điều độc hại, thứ đầu độc (tinh thần)",
+          "ex": [
+            {
+              "en": "Jealousy can be a poison in any relationship.",
+              "vi": "Ghen tuông có thể là liều thuốc độc trong bất kỳ mối quan hệ nào."
+            },
+            {
+              "en": "He called the rumours poison to the team.",
+              "vi": "Anh ấy gọi những tin đồn đó là thứ độc hại cho cả đội."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "poisoned, poisoned, poisoning",
+      "senses": [
+        {
+          "gw": "HARM WITH POISON",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to kill or harm a person or animal by giving them poison",
+          "vi": "đầu độc",
+          "ex": [
+            {
+              "en": "The king was poisoned by his enemies.",
+              "vi": "Nhà vua bị kẻ thù đầu độc."
+            },
+            {
+              "en": "Several children were poisoned by bad food at the party.",
+              "vi": "Nhiều đứa trẻ bị ngộ độc vì đồ ăn hỏng ở bữa tiệc."
+            }
+          ],
+          "pat": [
+            "poison sb",
+            "be poisoned by sth"
+          ]
+        },
+        {
+          "gw": "MAKE DIRTY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to put harmful chemicals into air, water or land",
+          "vi": "làm ô nhiễm, làm nhiễm độc",
+          "ex": [
+            {
+              "en": "Waste from the factory is poisoning the river.",
+              "vi": "Chất thải từ nhà máy đang làm nhiễm độc dòng sông."
+            },
+            {
+              "en": "Pesticides have poisoned the soil.",
+              "vi": "Thuốc trừ sâu đã làm đất bị nhiễm độc."
+            }
+          ]
+        },
+        {
+          "gw": "SPOIL",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to spoil a relationship or situation, making people unfriendly",
+          "vi": "làm hỏng, đầu độc (mối quan hệ, bầu không khí)",
+          "ex": [
+            {
+              "en": "The argument poisoned the atmosphere in the office.",
+              "vi": "Cuộc cãi vã đã làm bầu không khí văn phòng trở nên căng thẳng."
+            },
+            {
+              "en": "Lies poisoned their friendship.",
+              "vi": "Những lời nói dối đã phá hỏng tình bạn của họ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "poisonous (adj)",
+    "poisoning (n)",
+    "poisoned (adj)"
+  ],
+  "syn": [
+    "toxin",
+    "venom",
+    "contaminate"
+  ],
+  "opp": [
+    "antidote",
+    "cure"
+  ],
+  "note": "\"Ngộ độc thực phẩm\" là food poisoning (không nói \"food poison\"). poison là chất độc nói chung; venom là nọc độc của rắn, ong… Tính từ \"có độc\" là poisonous, không phải \"poison\"."
+}

@@ -1,0 +1,76 @@
+{
+  "w": "vet",
+  "uk": "/vet/",
+  "us": "/vet/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: vets",
+      "senses": [
+        {
+          "gw": "ANIMAL DOCTOR",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a doctor who treats animals that are ill or injured",
+          "vi": "bác sĩ thú y",
+          "ex": [
+            {
+              "en": "We took the cat to the vet because she stopped eating.",
+              "vi": "Chúng tôi đưa con mèo đi bác sĩ thú y vì nó bỏ ăn."
+            },
+            {
+              "en": "The vet said the dog needs an injection.",
+              "vi": "Bác sĩ thú y nói con chó cần tiêm một mũi."
+            },
+            {
+              "en": "My cousin wants to become a vet.",
+              "vi": "Em họ tôi muốn trở thành bác sĩ thú y."
+            }
+          ],
+          "pat": [
+            "take sth to the vet/the vet's (Anh-Anh)"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "vetted, vetted, vetting",
+      "senses": [
+        {
+          "gw": "CHECK",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to check something or someone carefully, especially to find out if a person is suitable for a job",
+          "vi": "thẩm tra, kiểm tra kỹ (lý lịch, nội dung)",
+          "ex": [
+            {
+              "en": "All new staff are vetted before they start work.",
+              "vi": "Tất cả nhân viên mới đều được thẩm tra lý lịch trước khi bắt đầu làm việc."
+            },
+            {
+              "en": "The report was vetted by the legal team.",
+              "vi": "Bản báo cáo đã được bộ phận pháp lý kiểm tra kỹ."
+            }
+          ],
+          "pat": [
+            "vet sb/sth",
+            "be vetted by sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "veterinary (adj)",
+    "veterinarian (n)"
+  ],
+  "syn": [
+    "veterinarian",
+    "screen",
+    "check"
+  ],
+  "opp": [],
+  "note": "Danh từ vet là cách nói ngắn, thông dụng của veterinary surgeon (Anh-Anh) / veterinarian (Anh-Mỹ). Động từ vet nhân đôi t: vetted, vetting."
+}

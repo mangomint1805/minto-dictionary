@@ -1,0 +1,161 @@
+{
+  "w": "this",
+  "uk": "/ðɪs/",
+  "us": "/ðɪs/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "determiner",
+      "forms": "số nhiều: these",
+      "senses": [
+        {
+          "gw": "NEAR",
+          "lv": "A1",
+          "def": "used for a person or thing that is near you or that you are holding",
+          "vi": "này",
+          "ex": [
+            {
+              "en": "Is this seat free?",
+              "vi": "Ghế này còn trống không?"
+            },
+            {
+              "en": "This coffee is too sweet.",
+              "vi": "Cà phê này ngọt quá."
+            },
+            {
+              "en": "Can you sign this form, please?",
+              "vi": "Bạn ký vào mẫu đơn này giúp tôi nhé?"
+            }
+          ]
+        },
+        {
+          "gw": "PRESENT TIME",
+          "lv": "A1",
+          "def": "used for the present time or a time that is coming soon",
+          "vi": "này, nay (thời gian hiện tại, sắp tới)",
+          "ex": [
+            {
+              "en": "I'm very busy this week.",
+              "vi": "Tuần này tôi rất bận."
+            },
+            {
+              "en": "What are you doing this weekend?",
+              "vi": "Cuối tuần này bạn làm gì?"
+            },
+            {
+              "en": "This morning I had a job interview.",
+              "vi": "Sáng nay tôi đi phỏng vấn xin việc."
+            }
+          ],
+          "col": [
+            {
+              "t": "this + thời gian",
+              "w": [
+                "morning",
+                "afternoon",
+                "week",
+                "month",
+                "year",
+                "time"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ALREADY MENTIONED",
+          "lv": "A2",
+          "def": "used for something you have just talked about or are going to talk about",
+          "vi": "này (đã nói đến)",
+          "ex": [
+            {
+              "en": "This problem must be solved quickly.",
+              "vi": "Vấn đề này phải được giải quyết nhanh."
+            },
+            {
+              "en": "We discussed this idea at the meeting.",
+              "vi": "Chúng tôi đã thảo luận ý tưởng này tại cuộc họp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "pronoun",
+      "forms": "số nhiều: these",
+      "senses": [
+        {
+          "gw": "NEAR",
+          "lv": "A1",
+          "def": "used for a person or thing that is near you",
+          "vi": "cái này, đây",
+          "ex": [
+            {
+              "en": "This is my office.",
+              "vi": "Đây là văn phòng của tôi."
+            },
+            {
+              "en": "What's this?",
+              "vi": "Cái này là gì?"
+            },
+            {
+              "en": "Hello, this is Lan speaking.",
+              "vi": "A-lô, Lan đây ạ."
+            }
+          ],
+          "pat": [
+            "this is + name (giới thiệu, nói điện thoại)"
+          ]
+        },
+        {
+          "gw": "SITUATION",
+          "lv": "A2",
+          "def": "used for an idea, situation or event that is happening now or was just mentioned",
+          "vi": "điều này, việc này",
+          "ex": [
+            {
+              "en": "This is very important, so please listen.",
+              "vi": "Điều này rất quan trọng, vì vậy hãy lắng nghe."
+            },
+            {
+              "en": "Who told you this?",
+              "vi": "Ai đã nói với bạn chuyện này?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "TO THIS DEGREE",
+          "lv": "B1",
+          "def": "to this degree; as much as this",
+          "vi": "đến mức này, cỡ này",
+          "ex": [
+            {
+              "en": "I didn't expect the room to be this big.",
+              "vi": "Tôi không ngờ căn phòng lại rộng đến thế này."
+            },
+            {
+              "en": "It's never been this busy before.",
+              "vi": "Trước đây chưa bao giờ đông thế này."
+            }
+          ],
+          "pat": [
+            "this + adjective/adverb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "these (determiner)",
+    "that (determiner)"
+  ],
+  "syn": [],
+  "opp": [
+    "that"
+  ],
+  "note": "THIS (số ít, gần) – THESE (số nhiều, gần); THAT (số ít, xa) – THOSE (số nhiều, xa). Không nói \"this books\" → these books. Khi nói điện thoại dùng \"This is Lan\" (không nói \"I am Lan\")."
+}

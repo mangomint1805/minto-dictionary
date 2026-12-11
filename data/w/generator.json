@@ -1,0 +1,87 @@
+{
+  "w": "generator",
+  "uk": "/ˈdʒen.ə.reɪ.tər/",
+  "us": "/ˈdʒen.ə.reɪ.t̬ɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: generators",
+      "senses": [
+        {
+          "gw": "MACHINE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a machine that produces electricity",
+          "vi": "máy phát điện",
+          "ex": [
+            {
+              "en": "The hospital has its own generator in case of a power cut.",
+              "vi": "Bệnh viện có máy phát điện riêng phòng khi mất điện."
+            },
+            {
+              "en": "During the storm, the shop used a diesel generator.",
+              "vi": "Trong cơn bão, cửa hàng dùng máy phát điện chạy dầu."
+            },
+            {
+              "en": "Wind turbines are large generators driven by the wind.",
+              "vi": "Tua-bin gió là những máy phát điện lớn chạy bằng sức gió."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + generator",
+              "w": [
+                "diesel",
+                "emergency",
+                "backup",
+                "portable",
+                "electric"
+              ]
+            },
+            {
+              "t": "Động từ + generator",
+              "w": [
+                "run",
+                "start",
+                "install"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRODUCER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person, company or thing that produces something such as money, jobs or ideas",
+          "vi": "nguồn tạo ra (việc làm, thu nhập…)",
+          "ex": [
+            {
+              "en": "Tourism is the main generator of jobs on the island.",
+              "vi": "Du lịch là nguồn tạo việc làm chính trên hòn đảo."
+            },
+            {
+              "en": "The new app is a big revenue generator for the company.",
+              "vi": "Ứng dụng mới là nguồn doanh thu lớn của công ty."
+            }
+          ],
+          "pat": [
+            "generator of sth",
+            "revenue/income/job generator"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "generate (v)",
+    "generation (n)"
+  ],
+  "syn": [
+    "dynamo",
+    "source",
+    "producer"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong TOEIC Part 1/3: a backup generator (máy phát điện dự phòng). Trọng âm ở âm tiết đầu: GEN-e-ra-tor."
+}

@@ -1,0 +1,115 @@
+{
+  "w": "when",
+  "uk": "/wen/",
+  "us": "/wen/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "QUESTION",
+          "lv": "A1",
+          "def": "used to ask at what time something happens",
+          "vi": "khi nào, lúc nào",
+          "ex": [
+            {
+              "en": "When does the train leave?",
+              "vi": "Khi nào tàu chạy?"
+            },
+            {
+              "en": "When did you start learning English?",
+              "vi": "Bạn bắt đầu học tiếng Anh từ khi nào?"
+            },
+            {
+              "en": "I don't know when the meeting starts.",
+              "vi": "Tôi không biết khi nào cuộc họp bắt đầu."
+            }
+          ]
+        },
+        {
+          "gw": "RELATIVE",
+          "lv": "B1",
+          "def": "used after a noun about time to mean 'at which' or 'on which'",
+          "vi": "khi, lúc mà (trạng từ quan hệ)",
+          "ex": [
+            {
+              "en": "I remember the day when we first met.",
+              "vi": "Tôi nhớ cái ngày mà chúng ta gặp nhau lần đầu."
+            },
+            {
+              "en": "Summer is the time when most people go on holiday.",
+              "vi": "Mùa hè là lúc mà hầu hết mọi người đi nghỉ."
+            }
+          ],
+          "pat": [
+            "the day/time/year + when + mệnh đề"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "conjunction",
+      "senses": [
+        {
+          "gw": "AT THE TIME",
+          "lv": "A1",
+          "def": "at the time that something happens",
+          "vi": "khi, lúc",
+          "ex": [
+            {
+              "en": "I was cooking when you called.",
+              "vi": "Lúc bạn gọi tôi đang nấu ăn."
+            },
+            {
+              "en": "When I was a child, I lived near the sea.",
+              "vi": "Hồi nhỏ, tôi sống gần biển."
+            },
+            {
+              "en": "Please call me when you arrive.",
+              "vi": "Khi nào đến nơi thì gọi cho tôi nhé."
+            }
+          ]
+        },
+        {
+          "gw": "EVERY TIME",
+          "lv": "A2",
+          "def": "every time that; whenever",
+          "vi": "mỗi khi, hễ",
+          "ex": [
+            {
+              "en": "When it rains, this street floods.",
+              "vi": "Hễ trời mưa là con đường này ngập."
+            },
+            {
+              "en": "I always feel nervous when I speak in public.",
+              "vi": "Tôi luôn thấy hồi hộp mỗi khi nói trước đám đông."
+            }
+          ]
+        },
+        {
+          "gw": "ALTHOUGH",
+          "lv": "B2",
+          "def": "used to show that something is surprising or not reasonable because of another fact",
+          "vi": "trong khi, mà (dùng khi thấy vô lý)",
+          "ex": [
+            {
+              "en": "Why buy a new phone when your old one works fine?",
+              "vi": "Sao lại mua điện thoại mới trong khi cái cũ vẫn dùng tốt?"
+            },
+            {
+              "en": "He said he was busy, when in fact he was playing games.",
+              "vi": "Anh ấy nói đang bận, trong khi thật ra là đang chơi game."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "whenever (conj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Mệnh đề when nói về tương lai dùng thì HIỆN TẠI, không dùng will: \"I'll call you when I arrive\" (không nói \"when I will arrive\"). Đây là lỗi rất hay ra ở TOEIC Part 5."
+}

@@ -1,0 +1,88 @@
+{
+  "w": "contaminate",
+  "uk": "/kənˈtæm.ɪ.neɪt/",
+  "us": "/kənˈtæm.ə.neɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "contaminated, contaminated, contaminating",
+      "senses": [
+        {
+          "gw": "MAKE DIRTY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make something dirty, harmful or poisonous by adding a dangerous substance to it",
+          "vi": "làm ô nhiễm, làm nhiễm bẩn, làm nhiễm độc",
+          "ex": [
+            {
+              "en": "Chemicals from the factory contaminated the river.",
+              "vi": "Hóa chất từ nhà máy đã làm ô nhiễm dòng sông."
+            },
+            {
+              "en": "The food was contaminated with bacteria.",
+              "vi": "Thức ăn đã bị nhiễm khuẩn."
+            },
+            {
+              "en": "Wash your hands so you don't contaminate the samples.",
+              "vi": "Hãy rửa tay để không làm nhiễm bẩn mẫu xét nghiệm."
+            }
+          ],
+          "pat": [
+            "contaminate sth with sth",
+            "be contaminated with/by sth"
+          ],
+          "col": [
+            {
+              "t": "contaminate + danh từ",
+              "w": [
+                "water",
+                "food",
+                "soil",
+                "the environment",
+                "samples"
+              ]
+            },
+            {
+              "t": "Trạng từ + contaminated",
+              "w": [
+                "heavily",
+                "badly",
+                "seriously"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPOIL",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to have a bad effect on something such as an idea or a group",
+          "vi": "làm hỏng, làm vấy bẩn (ý tưởng, tinh thần)",
+          "ex": [
+            {
+              "en": "He felt that money had contaminated the sport.",
+              "vi": "Anh ấy cảm thấy đồng tiền đã làm vấy bẩn môn thể thao này."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "contamination (n)",
+    "contaminated (adj)",
+    "contaminant (n)",
+    "uncontaminated (adj)"
+  ],
+  "syn": [
+    "pollute",
+    "poison",
+    "infect"
+  ],
+  "opp": [
+    "purify",
+    "clean"
+  ],
+  "note": "pollute thường nói về môi trường (không khí, sông), còn contaminate dùng cả cho thức ăn, nước uống, mẫu xét nghiệm bị nhiễm bẩn."
+}

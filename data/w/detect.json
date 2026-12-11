@@ -1,0 +1,85 @@
+{
+  "w": "detect",
+  "uk": "/dɪˈtekt/",
+  "us": "/dɪˈtekt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "detected, detected, detecting",
+      "senses": [
+        {
+          "gw": "DISCOVER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to find or discover something, especially something that is difficult to see, hear or notice",
+          "vi": "phát hiện, dò ra",
+          "ex": [
+            {
+              "en": "The test can detect the disease at an early stage.",
+              "vi": "Xét nghiệm có thể phát hiện bệnh ở giai đoạn sớm."
+            },
+            {
+              "en": "Our software detected a virus in the file.",
+              "vi": "Phần mềm của chúng tôi đã phát hiện virus trong tệp."
+            },
+            {
+              "en": "Smoke alarms detect fire quickly.",
+              "vi": "Thiết bị báo khói phát hiện đám cháy rất nhanh."
+            }
+          ],
+          "col": [
+            {
+              "t": "detect + danh từ",
+              "w": [
+                "a problem",
+                "an error",
+                "a change",
+                "signs of"
+              ]
+            },
+            {
+              "t": "Trạng từ + detect",
+              "w": [
+                "easily",
+                "early",
+                "quickly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOTICE SLIGHTLY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to notice a small amount of a feeling, taste, sound, etc.",
+          "vi": "nhận thấy, cảm nhận (một chút)",
+          "ex": [
+            {
+              "en": "I detected a note of anger in her voice.",
+              "vi": "Tôi nhận thấy có chút giận dữ trong giọng cô ấy."
+            },
+            {
+              "en": "Can you detect a hint of lemon in this cake?",
+              "vi": "Bạn có cảm nhận được chút vị chanh trong chiếc bánh này không?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "detection (n)",
+    "detective (n)",
+    "detector (n)",
+    "undetected (adj)"
+  ],
+  "syn": [
+    "discover",
+    "find",
+    "identify",
+    "notice"
+  ],
+  "opp": [],
+  "note": "Detect dùng khi khó phát hiện (cần chú ý hoặc máy móc). Chuyện bình thường thì dùng find hoặc notice."
+}

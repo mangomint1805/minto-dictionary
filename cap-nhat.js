@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11f', date: '11/12/2026', title: 'Đang thêm từ thông dụng lên gần 7.000 từ', items: [
+    'Từ điển đang được bổ sung dần các từ hay gặp trong đề thi Cambridge, mục tiêu gần 7.000 từ có mục đầy đủ như danh sách từ cho người học của Cambridge.',
+    'Đã có thêm 278 từ, kể cả những từ nhỏ mà quan trọng như the, be, do, have, can, will, would, which, although.',
+    'Mỗi từ đều có nghĩa, ví dụ kèm dịch và phát âm giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-11e', date: '11/12/2026', title: 'Thêm 183 từ vựng TOEIC', items: [
     'Thêm 183 từ hay gặp trong đề TOEIC về công sở, mua bán, giao hàng, tuyển dụng, du lịch: invoice, refund, itinerary, warranty, reimburse, supplier, shipment, vacancy…',
     'Từ điển giờ có 3.388 từ có mục đầy đủ, mỗi nghĩa đều có ví dụ đặt trong bối cảnh công việc kèm bản dịch.',

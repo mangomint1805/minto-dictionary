@@ -1,0 +1,89 @@
+{
+  "w": "antibiotic",
+  "uk": "/ˌæn.ti.baɪˈɒt.ɪk/",
+  "us": "/ˌæn.t̬i.baɪˈɑː.t̬ɪk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: antibiotics",
+      "senses": [
+        {
+          "gw": "MEDICINE",
+          "lv": "B2",
+          "gram": "[C usually plural]",
+          "def": "a medicine that kills bacteria or stops them from growing, used to treat infections",
+          "vi": "thuốc kháng sinh",
+          "ex": [
+            {
+              "en": "The doctor gave me antibiotics for my throat infection.",
+              "vi": "Bác sĩ kê cho tôi thuốc kháng sinh để chữa viêm họng."
+            },
+            {
+              "en": "You should finish the whole course of antibiotics.",
+              "vi": "Bạn nên uống hết cả liều kháng sinh."
+            },
+            {
+              "en": "Antibiotics don't work against colds because colds are caused by viruses.",
+              "vi": "Kháng sinh không có tác dụng với cảm lạnh vì cảm lạnh do vi-rút gây ra."
+            }
+          ],
+          "pat": [
+            "be on antibiotics",
+            "antibiotics for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + antibiotics",
+              "w": [
+                "take",
+                "prescribe",
+                "be on",
+                "finish"
+              ]
+            },
+            {
+              "t": "antibiotic + danh từ",
+              "w": [
+                "treatment",
+                "resistance",
+                "course"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "KILLING BACTERIA",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "relating to or acting as an antibiotic",
+          "vi": "(thuộc) kháng sinh",
+          "ex": [
+            {
+              "en": "This plant has natural antibiotic properties.",
+              "vi": "Loài cây này có đặc tính kháng sinh tự nhiên."
+            },
+            {
+              "en": "The cream contains an antibiotic substance.",
+              "vi": "Loại kem này có chứa một chất kháng sinh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "antibacterial (adj)",
+    "antiviral (adj)"
+  ],
+  "syn": [
+    "antibacterial drug"
+  ],
+  "opp": [],
+  "note": "\"Đang uống kháng sinh\" là be on antibiotics. Trọng âm rơi vào âm \"-ot-\": an-ti-bai-ÓT-tic."
+}

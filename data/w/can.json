@@ -1,0 +1,197 @@
+{
+  "w": "can",
+  "uk": "/kæn/",
+  "us": "/kæn/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "modal verb",
+      "forms": "phủ định: cannot / can't; quá khứ: could",
+      "senses": [
+        {
+          "gw": "ABLE",
+          "lv": "A1",
+          "def": "used to say that someone or something is able to do something",
+          "vi": "có thể, biết (làm gì)",
+          "ex": [
+            {
+              "en": "She can speak three languages.",
+              "vi": "Cô ấy nói được ba thứ tiếng."
+            },
+            {
+              "en": "I can't hear you – the music is too loud.",
+              "vi": "Tôi không nghe được bạn nói – nhạc to quá."
+            },
+            {
+              "en": "Can you swim?",
+              "vi": "Bạn biết bơi không?"
+            }
+          ],
+          "pat": [
+            "can do sth"
+          ]
+        },
+        {
+          "gw": "ALLOWED",
+          "lv": "A1",
+          "def": "used to say that someone is allowed to do something",
+          "vi": "được (phép)",
+          "ex": [
+            {
+              "en": "You can park here after 6 p.m.",
+              "vi": "Sau 6 giờ tối bạn được đỗ xe ở đây."
+            },
+            {
+              "en": "Staff can't use their phones during meetings.",
+              "vi": "Nhân viên không được dùng điện thoại trong lúc họp."
+            }
+          ]
+        },
+        {
+          "gw": "REQUEST",
+          "lv": "A1",
+          "def": "used to ask someone to do something or to ask for something",
+          "vi": "(dùng để nhờ hoặc xin) … được không",
+          "ex": [
+            {
+              "en": "Can you send me the file, please?",
+              "vi": "Bạn gửi giúp tôi tập tin được không?"
+            },
+            {
+              "en": "Can I have the bill, please?",
+              "vi": "Cho tôi xin hóa đơn được không?"
+            }
+          ],
+          "pat": [
+            "Can you…?",
+            "Can I…?"
+          ]
+        },
+        {
+          "gw": "OFFER",
+          "lv": "A2",
+          "def": "used to offer to do something for someone",
+          "vi": "(dùng để đề nghị giúp) để tôi…",
+          "ex": [
+            {
+              "en": "Can I help you with those bags?",
+              "vi": "Để tôi xách giúp mấy cái túi đó nhé?"
+            },
+            {
+              "en": "I can drive you to the airport if you like.",
+              "vi": "Nếu bạn muốn, tôi có thể chở bạn ra sân bay."
+            }
+          ]
+        },
+        {
+          "gw": "POSSIBLE",
+          "lv": "B1",
+          "def": "used to say that something is possible or sometimes happens",
+          "vi": "có thể (xảy ra), đôi khi",
+          "ex": [
+            {
+              "en": "It can get very hot here in April.",
+              "vi": "Ở đây tháng Tư có thể rất nóng."
+            },
+            {
+              "en": "Travelling alone can be quite lonely.",
+              "vi": "Đi du lịch một mình đôi khi khá cô đơn."
+            }
+          ]
+        },
+        {
+          "gw": "SURE NOT",
+          "lv": "B1",
+          "def": "(can't) used to say that you are sure something is not true",
+          "vi": "không thể nào (suy luận chắc chắn)",
+          "ex": [
+            {
+              "en": "That can't be Tom – he's in Japan this week.",
+              "vi": "Không thể nào là Tom được – tuần này anh ấy ở Nhật."
+            },
+            {
+              "en": "You can't be hungry already – we just ate!",
+              "vi": "Không lẽ bạn đói rồi – mình vừa ăn xong mà!"
+            }
+          ],
+          "pat": [
+            "can't be sth",
+            "can't have done sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "can't help doing sth",
+          "def": "to be unable to stop yourself doing something",
+          "vi": "không nhịn được, không thể không",
+          "ex": "I can't help worrying about the exam."
+        },
+        {
+          "p": "can't wait",
+          "def": "to be very excited about something that will happen",
+          "vi": "nóng lòng, rất mong",
+          "ex": "I can't wait to see you again!"
+        },
+        {
+          "p": "can't stand sth",
+          "def": "to dislike something very much",
+          "vi": "không chịu nổi",
+          "ex": "I can't stand waiting in long queues."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cans",
+      "senses": [
+        {
+          "gw": "CONTAINER",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a closed metal container for food or drink",
+          "vi": "lon, hộp (kim loại)",
+          "ex": [
+            {
+              "en": "He drank a can of cola.",
+              "vi": "Anh ấy uống một lon cô-la."
+            },
+            {
+              "en": "Recycle your empty cans here.",
+              "vi": "Hãy bỏ lon rỗng vào đây để tái chế."
+            }
+          ],
+          "pat": [
+            "a can of sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + can",
+              "w": [
+                "drink",
+                "beer",
+                "soda",
+                "paint"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "trash can (Anh-Mỹ)",
+          "def": "a container for rubbish",
+          "vi": "thùng rác",
+          "ex": "Please put it in the trash can."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "could (modal verb)",
+    "cannot (modal verb)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Sau can là động từ nguyên mẫu KHÔNG có to: \"I can swim\" (không nói \"I can to swim\" hay \"I can swimming\"). Không dùng can sau will/must; dùng be able to: \"I will be able to come\". can't: Anh-Anh /kɑːnt/, Anh-Mỹ /kænt/ – phải nghe rõ khi làm Listening."
+}
