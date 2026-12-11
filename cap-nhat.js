@@ -1,5 +1,12 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11-kenh-dot6', date: '11/12/2026', title: 'Có trang riêng cho phrasal verb, thêm 500 từ cùng họ', items: [
+    'Thêm 222 phrasal verb có trang riêng, như act out, back up, blow up, break out, catch on, come back, cough up, deal with, dig in, fill up.',
+    'Mỗi phrasal verb có cấu trúc đầy đủ (ví dụ give sth up), cho biết có tách được hay không, kèm ví dụ và dịch.',
+    'Trong khung "Cụm từ & thành ngữ" của một từ, cụm nào đã có trang riêng thì bấm vào là mở được.',
+    'Thêm 500 từ cùng họ, như hideout, guesswork, inadvertent, hygienically, inexhaustible, heckling.',
+    'Mỗi mục đều nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-11-kenh-dot5', date: '11/12/2026', title: 'Thêm 1.497 từ cùng họ với những từ đã có', items: [
     'Thêm 1.497 từ trước đây chỉ nằm trong khung "Họ từ", giờ có trang riêng, như blissful, awesome, babysitter, cheeky, cuddly, desperation, flawlessly.',
     'Bấm vào một từ trong khung "Họ từ" là mở được trang của từ đó.',

@@ -1,0 +1,80 @@
+{
+  "w": "helm",
+  "uk": "/helm/",
+  "us": "/helm/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: helms",
+      "senses": [
+        {
+          "gw": "STEERING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the wheel or handle that is used to control the direction of a ship or boat",
+          "vi": "bánh lái, tay lái (tàu, thuyền)",
+          "ex": [
+            {
+              "en": "The captain stood at the helm during the storm.",
+              "vi": "Thuyền trưởng đứng cầm lái suốt cơn bão."
+            },
+            {
+              "en": "Let me take the helm for a while.",
+              "vi": "Để tôi cầm lái một lúc."
+            }
+          ]
+        },
+        {
+          "gw": "CONTROL",
+          "lv": "C2",
+          "gram": "the helm [S]",
+          "def": "the position of being in control of an organization",
+          "vi": "vị trí lãnh đạo, quyền điều hành",
+          "ex": [
+            {
+              "en": "The company has grown fast with her at the helm.",
+              "vi": "Công ty phát triển nhanh từ khi cô ấy nắm quyền điều hành."
+            },
+            {
+              "en": "He took the helm of the bank in 2020.",
+              "vi": "Ông ấy lên lãnh đạo ngân hàng vào năm 2020."
+            },
+            {
+              "en": "After ten years at the helm, the CEO is retiring.",
+              "vi": "Sau mười năm đứng đầu, vị giám đốc điều hành sắp nghỉ hưu."
+            }
+          ],
+          "pat": [
+            "at the helm (of sth)",
+            "take the helm (of sth)"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at the helm",
+          "def": "in charge of an organization or activity",
+          "vi": "đứng đầu, nắm quyền điều hành",
+          "ex": "With a new manager at the helm, sales improved."
+        },
+        {
+          "p": "take (over) the helm",
+          "def": "to become the leader of an organization",
+          "vi": "lên nắm quyền, tiếp quản vị trí lãnh đạo",
+          "ex": "She will take over the helm when the founder retires."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "helmsman (n)"
+  ],
+  "syn": [
+    "wheel",
+    "leadership",
+    "control"
+  ],
+  "opp": [],
+  "note": "Trong bài đọc TOEIC về công ty, \"at the helm\" / \"take the helm\" gần như luôn mang nghĩa lãnh đạo, KHÔNG phải lái tàu thật."
+}

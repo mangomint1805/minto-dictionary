@@ -1,7 +1,7 @@
 // node tools/check.js [từ…]  → kiểm tra data/w/*.json (hoặc các từ chỉ định)
 const fs = require('fs'), path = require('path'), D = path.join(__dirname, '../data/w');
 const files = process.argv.length > 2 ? process.argv.slice(2).map(w => w.endsWith('.json') ? w : path.join(D, w + '.json')) : fs.readdirSync(D).filter(f => f.endsWith('.json')).map(f => path.join(D, f));
-const LV = /^(A1|A2|B1|B2|C1|C2)$/, POS = ['noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction', 'pronoun', 'determiner', 'exclamation', 'phrasal verb', 'modal verb', 'auxiliary verb', 'number', 'predeterminer'];
+const LV = /^(A1|A2|B1|B2|C1|C2)$/, POS = ['noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction', 'pronoun', 'determiner', 'exclamation', 'phrasal verb', 'modal verb', 'auxiliary verb', 'number', 'predeterminer', 'idiom', 'phrase'];
 const KEYS = ['w', 'uk', 'us', 'lv', 'entries', 'fam', 'syn', 'opp', 'note'];
 let bad = 0;
 for (const f of files) {

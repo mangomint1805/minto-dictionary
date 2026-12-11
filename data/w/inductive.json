@@ -1,0 +1,75 @@
+{
+  "w": "inductive",
+  "uk": "/ɪnˈdʌk.tɪv/",
+  "us": "/ɪnˈdʌk.tɪv/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "REASONING",
+          "lv": "C2",
+          "gram": "usually before noun",
+          "def": "using particular facts or examples to reach a general rule or conclusion",
+          "vi": "quy nạp",
+          "ex": [
+            {
+              "en": "Inductive reasoning moves from specific examples to a general conclusion.",
+              "vi": "Lập luận quy nạp đi từ các ví dụ cụ thể đến một kết luận chung."
+            },
+            {
+              "en": "The teacher used an inductive approach: students studied example sentences and worked out the grammar rule themselves.",
+              "vi": "Giáo viên dùng cách dạy quy nạp: học viên xem câu ví dụ rồi tự rút ra quy tắc ngữ pháp."
+            },
+            {
+              "en": "Much of science depends on inductive methods.",
+              "vi": "Phần lớn khoa học dựa vào phương pháp quy nạp."
+            }
+          ],
+          "col": [
+            {
+              "t": "inductive + danh từ",
+              "w": [
+                "reasoning",
+                "approach",
+                "method",
+                "logic"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ELECTRICITY",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "using electrical induction, so that power can pass between objects without wires touching",
+          "vi": "(vật lý) cảm ứng",
+          "ex": [
+            {
+              "en": "Many new phones support inductive charging.",
+              "vi": "Nhiều điện thoại mới hỗ trợ sạc cảm ứng (sạc không dây)."
+            },
+            {
+              "en": "An inductive cooker heats the pan, not the surface.",
+              "vi": "Bếp cảm ứng làm nóng nồi chứ không làm nóng mặt bếp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "induction (n)",
+    "induce (v)",
+    "inductively (adv)",
+    "deductive (adj)"
+  ],
+  "syn": [
+    "empirical"
+  ],
+  "opp": [
+    "deductive"
+  ],
+  "note": "inductive (quy nạp: ví dụ → quy tắc) ngược với deductive (diễn dịch: quy tắc → ví dụ)."
+}

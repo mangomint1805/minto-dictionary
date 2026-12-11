@@ -46,7 +46,7 @@ nghĩa và ghi chú tiếng Việt viết cho học viên Việt Nam trình đ�
 Quy tắc
 - `w`: từ gốc, chữ thường. `uk`, `us`: IPA có dấu chấm tách âm tiết như mẫu.
 - `lv`: bậc CEFR thấp nhất của từ (A1–C2). Mỗi nghĩa có `lv` riêng.
-- `entries`: mỗi từ loại một mục (noun, verb, adjective, adverb, preposition, conjunction, pronoun, determiner, exclamation, phrasal verb).
+- `entries`: mỗi từ loại một mục (noun, verb, adjective, adverb, preposition, conjunction, pronoun, determiner, exclamation, phrasal verb, idiom = thành ngữ, phrase = cụm từ/cách nói).
 - `uk`, `us` trong một mục (tuỳ chọn): chỉ ghi khi loại từ này ĐỌC KHÁC phiên âm chung (record: danh từ /ˈrek.ɔːd/, động từ /rɪˈkɔːd/; use: danh từ /juːs/). Từ đồng hình cùng loại từ nhưng khác cách đọc (tear: nước mắt /tɪər/ ≠ chỗ rách /teər/) thì tách thành hai mục cùng `pos`, mỗi mục có `uk`/`us` riêng. Phiên âm chung ở đầu file là của mục đầu tiên.
 - `forms`: dạng biến đổi (động từ: "made, made, making"; tính từ: "bigger, biggest"; danh từ số nhiều bất quy tắc). Bỏ trống nếu không đặc biệt.
 - `senses`: các tầng nghĩa từ phổ biến nhất → ít gặp. Từ thông dụng thường 2–6 nghĩa; chỉ giữ nghĩa học viên hay gặp.
@@ -59,3 +59,10 @@ Quy tắc
 - `fam`: họ từ có ghi loại từ. `syn`, `opp`: 0–4 từ.
 - `note`: tuỳ chọn — lỗi người Việt hay mắc, phân biệt với từ dễ nhầm (ví dụ say/tell, make/do).
 - Viết JSON hợp lệ (nháy kép, không dấu phẩy thừa). Không thêm trường lạ.
+
+## Mục nhiều chữ (phrasal verb, thành ngữ, cụm từ, danh từ ghép)
+- Tên file = `w` = cụm viết thường, có dấu cách: `data/w/give up.json`, `data/w/keep an eye on.json`.
+- Phrasal verb: bỏ hết `sb`, `sth` (give sth up → `give up`).
+- Thành ngữ, cụm từ: bỏ phần trong ngoặc; `sb/sth` coi như `sth`; chọn từ đầu trong `a/b`; bỏ chỗ trống `sb`/`sth` ở cuối; `sb` ở giữa thành `someone`, `sth` ở giữa thành `something`, `sb's` thành `someone's` (keep an eye on sb/sth → `keep an eye on`, get on sb's nerves → `get on someone's nerves`, what makes sb tick → `what makes someone tick`). Mẫu đầy đủ ghi ở `pat`.
+- `pos`: `phrasal verb`, `idiom`, `phrase` hoặc `noun` (danh từ ghép như eye contact). `uk`/`us` là phiên âm cả cụm.
+- Trong khung "Cụm từ & thành ngữ" của một từ, cụm nào có trang riêng (theo quy tắc tên ở trên) thì tự thành liên kết.

@@ -3,7 +3,7 @@
   'use strict';
   var RICH = window.MD_RICH || [], HAS = {}, BASIC = null, main = document.getElementById('main');
   RICH.forEach(function (r) { HAS[r[0]] = r; });
-  var POSV = { noun: 'danh từ', verb: 'động từ', adjective: 'tính từ', adverb: 'trạng từ', preposition: 'giới từ', conjunction: 'liên từ', pronoun: 'đại từ', determiner: 'từ hạn định', exclamation: 'thán từ', 'phrasal verb': 'cụm động từ', 'modal verb': 'động từ khuyết thiếu', 'auxiliary verb': 'trợ động từ', number: 'số từ', predeterminer: 'từ hạn định' };
+  var POSV = { noun: 'danh từ', verb: 'động từ', adjective: 'tính từ', adverb: 'trạng từ', preposition: 'giới từ', conjunction: 'liên từ', pronoun: 'đại từ', determiner: 'từ hạn định', exclamation: 'thán từ', 'phrasal verb': 'cụm động từ', 'modal verb': 'động từ khuyết thiếu', 'auxiliary verb': 'trợ động từ', number: 'số từ', predeterminer: 'từ hạn định', idiom: 'thành ngữ', phrase: 'cụm từ' };
   var POSS = { noun: 'n', verb: 'v', adjective: 'adj', adverb: 'adv', preposition: 'prep', conjunction: 'conj', pronoun: 'pron' };
 
   function J(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
@@ -29,6 +29,10 @@
     return /^\//.test(raw) ? '/' + out + '/' : out;
   }
   function link(w) { return '?w=' + encodeURIComponent(w); }
+  function pkeys(p) {
+    var s = String(p || '').toLowerCase().replace(/\([^)]*\)/g, ' ').split(' / ')[0].replace(/\bsb\/sth\b|\bsth\/sb\b/g, 'sth').replace(/([a-z'’]+)(\/[a-z'’]+)+/g, '$1').replace(/[!?.,;:"…]/g, ' ').replace(/\bsb's\b/g, "someone's");
+    return [norm(s.replace(/(\s(sb|sth))+\s*$/, '').replace(/\bsb\b/g, 'someone').replace(/\bsth\b/g, 'something')), norm(s.replace(/\b(sb|sth|someone's)\b/g, ' '))];
+  }
   function toast(m) { var t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = m; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 2200); }
   function norm(s) { return String(s || '').toLowerCase().trim().replace(/\s+/g, ' '); }
   function deaccent(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd'); }
@@ -166,7 +170,7 @@
       h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(disp(d.w)) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + (e.forms ? '<span class="forms">' + esc(e.forms) + '</span>' : '') + '</div>';
       if (multi) h += '<div class="prons epron">' + ['uk', 'us'].map(function (rg) { return '<span class="pron"><span class="rg">' + rg.toUpperCase() + '</span><button class="say' + (rg === 'uk' ? ' uk' : '') + '" type="button" data-say="' + esc(e.uk ? d.w + '~' + i : d.w) + '" data-rg="' + rg + '" aria-label="Nghe ' + esc(e.pos) + (rg === 'uk' ? ' giọng Anh' : ' giọng Mỹ') + '">' + SPK + '</button><span class="ipa">' + ipaHtml(e[rg] || d[rg], alts(rg)) + '</span></span>'; }).join('') + '</div>';
       h += e.senses.map(function (s, j) { return senseHtml(s, j, e.senses.length, disp(d.w), e.pos); }).join('');
-      if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { return '<div class="phr"><b>' + esc(p.p) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
+      if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { var k = pkeys(p.p).filter(function (x) { return HAS[x] && x !== d.w; })[0]; return '<div class="phr"><b>' + (k ? '<a href="' + link(k) + '">' + esc(p.p) + '</a>' : esc(p.p)) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
       h += '</section>';
     });
     if (d.note) h += noteHtml(d.note, d.w);

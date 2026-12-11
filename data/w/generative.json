@@ -1,0 +1,76 @@
+{
+  "w": "generative",
+  "uk": "/ˈdʒen.ər.ə.tɪv/",
+  "us": "/ˈdʒen.ɚ.ə.t̬ɪv/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PRODUCING",
+          "lv": "C2",
+          "def": "able to produce or create something",
+          "vi": "có khả năng tạo ra, sinh ra",
+          "ex": [
+            {
+              "en": "The workshop was a generative space for new ideas.",
+              "vi": "Buổi hội thảo là nơi nảy sinh nhiều ý tưởng mới."
+            },
+            {
+              "en": "Good questions are often more generative than quick answers.",
+              "vi": "Những câu hỏi hay thường gợi mở nhiều hơn là câu trả lời nhanh."
+            }
+          ]
+        },
+        {
+          "gw": "AI",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "describes computer programs that can create new text, pictures, music, etc. after learning from large amounts of data",
+          "vi": "tạo sinh (AI)",
+          "ex": [
+            {
+              "en": "Generative AI can write an email in a few seconds.",
+              "vi": "AI tạo sinh có thể viết một email trong vài giây."
+            },
+            {
+              "en": "Many companies now use generative tools to design adverts.",
+              "vi": "Nhiều công ty giờ dùng các công cụ tạo sinh để thiết kế quảng cáo."
+            }
+          ],
+          "col": [
+            {
+              "t": "generative + danh từ",
+              "w": [
+                "AI",
+                "model",
+                "tools",
+                "technology"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "generative AI",
+          "def": "artificial intelligence that can create new content such as text or images",
+          "vi": "trí tuệ nhân tạo tạo sinh",
+          "ex": "Generative AI is changing the way people work."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "generate (v)",
+    "generation (n)",
+    "generator (n)"
+  ],
+  "syn": [
+    "creative",
+    "productive"
+  ],
+  "opp": [],
+  "note": "Nhấn âm ở âm đầu: GEN-er-a-tive /ˈdʒen.ər.ə.tɪv/, giống generate."
+}

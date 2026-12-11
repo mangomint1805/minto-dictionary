@@ -1,0 +1,94 @@
+{
+  "w": "insured",
+  "uk": "/ɪnˈʃɔːd/",
+  "us": "/ɪnˈʃʊrd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "HAVING INSURANCE",
+          "lv": "C1",
+          "def": "protected by an insurance agreement, so that you will get money if something is lost, damaged or stolen",
+          "vi": "được bảo hiểm, có bảo hiểm",
+          "ex": [
+            {
+              "en": "Is your car fully insured?",
+              "vi": "Xe của bạn có được bảo hiểm toàn diện không?"
+            },
+            {
+              "en": "The painting was insured for $2 million.",
+              "vi": "Bức tranh được bảo hiểm với giá trị 2 triệu đô."
+            },
+            {
+              "en": "Only insured drivers may use the company vans.",
+              "vi": "Chỉ những tài xế có bảo hiểm mới được lái xe tải của công ty."
+            }
+          ],
+          "pat": [
+            "be insured for + số tiền",
+            "be insured against sth",
+            "be insured with + công ty"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + X",
+              "w": [
+                "fully",
+                "properly",
+                "adequately",
+                "privately"
+              ]
+            },
+            {
+              "t": "X + danh từ",
+              "w": [
+                "value",
+                "property",
+                "person",
+                "driver"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "the insured [C, + sing/pl verb]",
+          "def": "the person or people who are protected by an insurance agreement",
+          "vi": "người được bảo hiểm",
+          "ex": [
+            {
+              "en": "The insured must report any accident within 48 hours.",
+              "vi": "Người được bảo hiểm phải báo cáo mọi tai nạn trong vòng 48 giờ."
+            },
+            {
+              "en": "The policy pays the insured a monthly income if he or she cannot work.",
+              "vi": "Hợp đồng chi trả cho người được bảo hiểm một khoản thu nhập hằng tháng nếu họ không thể làm việc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "insure (v)",
+    "insurance (n)",
+    "insurer (n)",
+    "uninsured (adj)"
+  ],
+  "syn": [
+    "covered",
+    "protected"
+  ],
+  "opp": [
+    "uninsured"
+  ],
+  "note": "TOEIC: phân biệt insurer (công ty bảo hiểm) với the insured (người mua/được bảo hiểm). \"Insured AGAINST fire/theft\" (bảo hiểm phòng rủi ro gì) và \"insured FOR $…\" (giá trị bảo hiểm)."
+}

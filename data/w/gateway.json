@@ -1,0 +1,133 @@
+{
+  "w": "gateway",
+  "uk": "/ˈɡeɪt.weɪ/",
+  "us": "/ˈɡeɪt.weɪ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: gateways",
+      "senses": [
+        {
+          "gw": "ENTRANCE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an opening in a wall or fence that can be closed with a gate",
+          "vi": "cổng, lối vào có cổng",
+          "ex": [
+            {
+              "en": "A car was parked across the gateway, so we couldn't get out.",
+              "vi": "Có một chiếc xe đỗ chắn ngang cổng nên chúng tôi không ra được."
+            },
+            {
+              "en": "They stood talking in the gateway of the old house.",
+              "vi": "Họ đứng nói chuyện ở cổng ngôi nhà cũ."
+            }
+          ]
+        },
+        {
+          "gw": "PLACE",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "a place that you go through to reach a larger area",
+          "vi": "cửa ngõ",
+          "ex": [
+            {
+              "en": "Da Nang is often called the gateway to central Vietnam.",
+              "vi": "Đà Nẵng thường được gọi là cửa ngõ vào miền Trung Việt Nam."
+            },
+            {
+              "en": "The airport is the city's main gateway for foreign visitors.",
+              "vi": "Sân bay là cửa ngõ chính của thành phố đón du khách nước ngoài."
+            }
+          ],
+          "pat": [
+            "the gateway to sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + gateway",
+              "w": [
+                "main",
+                "major",
+                "international",
+                "northern",
+                "southern"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WAY TO ACHIEVE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "something that gives you the chance to reach or get something",
+          "vi": "con đường dẫn đến, chìa khoá để đạt được",
+          "ex": [
+            {
+              "en": "For many students, a good TOEIC score is a gateway to a better job.",
+              "vi": "Với nhiều sinh viên, điểm TOEIC tốt là con đường dẫn đến công việc tốt hơn."
+            },
+            {
+              "en": "Education is the gateway to opportunity.",
+              "vi": "Giáo dục là chìa khoá mở ra cơ hội."
+            }
+          ],
+          "pat": [
+            "a gateway to sth"
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a system that connects one computer network or online service to another",
+          "vi": "cổng (kết nối, thanh toán)",
+          "ex": [
+            {
+              "en": "The shop uses an online payment gateway to accept card payments.",
+              "vi": "Cửa hàng dùng một cổng thanh toán trực tuyến để nhận thanh toán bằng thẻ."
+            },
+            {
+              "en": "All the data passes through a secure gateway.",
+              "vi": "Toàn bộ dữ liệu đi qua một cổng kết nối an toàn."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + gateway",
+              "w": [
+                "payment",
+                "internet",
+                "network",
+                "API"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a gateway drug",
+          "def": "a mild drug that is believed to lead people to try more dangerous ones",
+          "vi": "chất gây nghiện \"mở đường\" (dẫn tới ma tuý nặng hơn)",
+          "ex": "Some people think vaping is a gateway drug for teenagers."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gate (n)",
+    "gatekeeper (n)"
+  ],
+  "syn": [
+    "entrance",
+    "doorway",
+    "way in",
+    "portal"
+  ],
+  "opp": [
+    "exit"
+  ],
+  "note": "Nghĩa bóng hay gặp trong bài đọc: \"the gateway to + nơi chốn/cơ hội\". Nhớ đi với giới từ to, không dùng \"gateway of\" khi nói cửa ngõ dẫn vào đâu."
+}

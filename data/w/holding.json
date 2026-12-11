@@ -1,0 +1,115 @@
+{
+  "w": "holding",
+  "uk": "/ˈhəʊl.dɪŋ/",
+  "us": "/ˈhoʊl.dɪŋ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: holdings",
+      "senses": [
+        {
+          "gw": "SHARES",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an amount of shares or other investments that a person or company owns in another company",
+          "vi": "cổ phần nắm giữ, lượng cổ phiếu sở hữu",
+          "ex": [
+            {
+              "en": "The bank has a 20% holding in the airline.",
+              "vi": "Ngân hàng nắm giữ 20% cổ phần của hãng hàng không."
+            },
+            {
+              "en": "She decided to sell her holdings in the company.",
+              "vi": "Bà ấy quyết định bán số cổ phần mình nắm giữ trong công ty."
+            }
+          ],
+          "pat": [
+            "a holding in sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + holding",
+              "w": [
+                "majority",
+                "minority",
+                "controlling",
+                "large"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PROPERTY",
+          "lv": "C2",
+          "gram": "[C usually plural]",
+          "def": "something that a person or organization owns, such as land, or a collection kept by a library or museum",
+          "vi": "tài sản sở hữu (đất đai…); bộ sưu tập (của thư viện, bảo tàng)",
+          "ex": [
+            {
+              "en": "The family's land holdings were divided between the children.",
+              "vi": "Đất đai của gia đình được chia cho các con."
+            },
+            {
+              "en": "The museum's holdings include over 3,000 paintings.",
+              "vi": "Bộ sưu tập của bảo tàng gồm hơn 3.000 bức tranh."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "holding company",
+          "def": "a company whose main business is owning shares in and controlling other companies",
+          "vi": "công ty mẹ, công ty cổ phần nắm giữ (holding)",
+          "ex": "The hotel chain is owned by a large holding company."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TEMPORARY",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "used to describe something done or used to keep a situation as it is for a short time, until something else can happen",
+          "vi": "tạm thời, cầm chừng",
+          "ex": [
+            {
+              "en": "The plane was in a holding pattern above the airport for twenty minutes.",
+              "vi": "Máy bay bay vòng chờ trên sân bay suốt hai mươi phút."
+            },
+            {
+              "en": "This is only a holding measure until the new system is ready.",
+              "vi": "Đây chỉ là biện pháp tạm thời cho đến khi hệ thống mới sẵn sàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "holding + danh từ",
+              "w": [
+                "pattern",
+                "measure",
+                "area",
+                "cell"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hold (v)",
+    "hold (n)",
+    "holder (n)"
+  ],
+  "syn": [
+    "share",
+    "stake",
+    "asset"
+  ],
+  "opp": [],
+  "note": "Trong tin kinh tế (TOEIC Part 7), holding(s) thường là cổ phần/tài sản nắm giữ; \"X Holdings\" trong tên công ty nghĩa là tập đoàn/công ty mẹ."
+}

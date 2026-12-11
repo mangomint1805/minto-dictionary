@@ -1,0 +1,90 @@
+{
+  "w": "increment",
+  "uk": "/ˈɪŋ.krə.mənt/",
+  "us": "/ˈɪŋ.krə.mənt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: increments",
+      "senses": [
+        {
+          "gw": "PAY RISE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an amount by which something, especially a salary, increases regularly",
+          "vi": "khoản tăng (lương) định kỳ, mức tăng",
+          "ex": [
+            {
+              "en": "Staff receive an annual salary increment of 5%.",
+              "vi": "Nhân viên được tăng lương 5% mỗi năm."
+            },
+            {
+              "en": "The pay increment depends on your performance review.",
+              "vi": "Mức tăng lương tùy vào kết quả đánh giá công việc."
+            }
+          ],
+          "pat": [
+            "an increment of + amount"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + increment",
+              "w": [
+                "annual",
+                "salary",
+                "pay",
+                "small",
+                "regular"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SMALL STEP",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "one of a series of small, equal amounts that something increases or changes by",
+          "vi": "bước tăng nhỏ, mỗi nấc",
+          "ex": [
+            {
+              "en": "You can adjust the volume in increments of 10%.",
+              "vi": "Bạn có thể chỉnh âm lượng theo từng nấc 10%."
+            },
+            {
+              "en": "The price rose in small increments over the year.",
+              "vi": "Giá tăng dần từng chút một trong năm."
+            }
+          ],
+          "pat": [
+            "in increments of sth",
+            "in small increments"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in increments",
+          "def": "little by little, in small steps",
+          "vi": "từng chút một, theo từng nấc",
+          "ex": "We paid back the loan in increments."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "incremental (adj)",
+    "incrementally (adv)",
+    "increase (v, n)"
+  ],
+  "syn": [
+    "increase",
+    "rise",
+    "addition",
+    "step"
+  ],
+  "opp": [
+    "decrement",
+    "decrease"
+  ]
+}

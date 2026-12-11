@@ -1,0 +1,95 @@
+{
+  "w": "hacking",
+  "uk": "/ˈhæk.ɪŋ/",
+  "us": "/ˈhæk.ɪŋ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the activity of getting into someone else's computer system or account without permission",
+          "vi": "hành vi xâm nhập trái phép (máy tính, tài khoản), hack",
+          "ex": [
+            {
+              "en": "He was arrested for hacking into the bank's network.",
+              "vi": "Anh ta bị bắt vì xâm nhập trái phép vào mạng của ngân hàng."
+            },
+            {
+              "en": "Phone hacking became a huge scandal for the newspaper.",
+              "vi": "Vụ nghe lén điện thoại trở thành bê bối lớn của tờ báo."
+            },
+            {
+              "en": "The company spends millions protecting itself from hacking.",
+              "vi": "Công ty chi hàng triệu đô để tự bảo vệ trước tin tặc."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + hacking",
+              "w": [
+                "computer",
+                "phone",
+                "email",
+                "ethical"
+              ]
+            },
+            {
+              "t": "động từ + hacking",
+              "w": [
+                "be accused of",
+                "be arrested for",
+                "prevent",
+                "protect against"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "ethical hacking",
+          "def": "testing a computer system by attacking it, with permission, to find its weak points",
+          "vi": "hack mũ trắng, kiểm thử xâm nhập hợp pháp",
+          "ex": "Many banks pay for ethical hacking to check their security."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COUGH",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "(of a cough) loud, dry and painful, and happening again and again",
+          "vi": "(ho) khan, từng cơn dữ dội",
+          "ex": [
+            {
+              "en": "He woke up with a terrible hacking cough.",
+              "vi": "Anh ấy thức dậy với cơn ho khan dữ dội."
+            },
+            {
+              "en": "Her hacking cough kept everyone awake all night.",
+              "vi": "Tiếng ho khan của cô ấy làm cả nhà thức trắng đêm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hack (v, n)",
+    "hacker (n)"
+  ],
+  "syn": [
+    "cyberattack",
+    "break-in"
+  ],
+  "opp": [],
+  "note": "Hacker là người, hacking là hành vi. \"Hack into sth\" = xâm nhập vào hệ thống nào."
+}

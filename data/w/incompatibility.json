@@ -1,0 +1,74 @@
+{
+  "w": "incompatibility",
+  "uk": "/ˌɪn.kəmˌpæt.əˈbɪl.ə.ti/",
+  "us": "/ˌɪn.kəmˌpæt̬.əˈbɪl.ə.t̬i/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: incompatibilities",
+      "senses": [
+        {
+          "gw": "TECHNOLOGY",
+          "lv": "C2",
+          "gram": "[U or C]",
+          "def": "the fact that machines, software, etc. cannot be used together",
+          "vi": "sự không tương thích",
+          "ex": [
+            {
+              "en": "The update failed because of software incompatibility.",
+              "vi": "Bản cập nhật bị lỗi do phần mềm không tương thích."
+            },
+            {
+              "en": "Check for any incompatibility between the printer and your computer.",
+              "vi": "Hãy kiểm tra xem máy in và máy tính của bạn có không tương thích gì không."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + incompatibility",
+              "w": [
+                "software",
+                "hardware",
+                "system"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT SUITED",
+          "lv": "C2",
+          "gram": "[U or C]",
+          "def": "the fact that people or ideas are too different to exist or work together",
+          "vi": "sự không hợp nhau, sự xung khắc",
+          "ex": [
+            {
+              "en": "They divorced because of incompatibility.",
+              "vi": "Họ ly hôn vì không hợp nhau."
+            },
+            {
+              "en": "There is a basic incompatibility between these two goals.",
+              "vi": "Hai mục tiêu này về cơ bản là mâu thuẫn với nhau."
+            }
+          ],
+          "pat": [
+            "incompatibility between A and B",
+            "incompatibility with sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "compatible (adj)",
+    "compatibility (n)",
+    "incompatible (adj)"
+  ],
+  "syn": [
+    "conflict",
+    "mismatch"
+  ],
+  "opp": [
+    "compatibility"
+  ]
+}
