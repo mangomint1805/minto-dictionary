@@ -1,0 +1,30 @@
+// node tools/check.js [từ…]  → kiểm tra data/w/*.json (hoặc các từ chỉ định)
+const fs = require('fs'), path = require('path'), D = path.join(__dirname, '../data/w');
+const files = process.argv.length > 2 ? process.argv.slice(2).map(w => w.endsWith('.json') ? w : path.join(D, w + '.json')) : fs.readdirSync(D).filter(f => f.endsWith('.json')).map(f => path.join(D, f));
+const LV = /^(A1|A2|B1|B2|C1|C2)$/, POS = ['noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction', 'pronoun', 'determiner', 'exclamation', 'phrasal verb', 'modal verb', 'auxiliary verb', 'number', 'predeterminer'];
+const KEYS = ['w', 'uk', 'us', 'lv', 'entries', 'fam', 'syn', 'opp', 'note'];
+let bad = 0;
+for (const f of files) {
+  const E = []; let d;
+  try { d = JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { console.log(path.basename(f), 'JSON lỗi:', e.message); bad++; continue; }
+  const ok = (c, m) => { if (!c) E.push(m); };
+  ok(path.basename(f) === d.w + '.json', 'tên file khác w');
+  Object.keys(d).forEach(k => ok(KEYS.includes(k), 'trường lạ ' + k));
+  ok(/^\/.+\/$/.test(d.uk || '') && /^\/.+\/$/.test(d.us || ''), 'thiếu IPA uk/us dạng /…/');
+  ok(LV.test(d.lv), 'lv sai');
+  ok(Array.isArray(d.entries) && d.entries.length, 'entries trống');
+  (d.entries || []).forEach((e, i) => {
+    ok(POS.includes(e.pos), 'pos lạ ' + e.pos);
+    ok(Array.isArray(e.senses) && e.senses.length, e.pos + ': senses trống');
+    (e.senses || []).forEach((s, j) => {
+      const w = e.pos + ' nghĩa ' + (j + 1);
+      ok(s.gw && s.gw === s.gw.toUpperCase(), w + ': gw phải IN HOA'); ok(LV.test(s.lv), w + ': lv sai'); ok(s.def && s.vi, w + ': thiếu def/vi');
+      ok(Array.isArray(s.ex) && s.ex.length >= 1 && s.ex.every(x => x.en && x.vi), w + ': ví dụ cần en + vi');
+      if (s.col) ok(Array.isArray(s.col) && s.col.every(c => c.t && Array.isArray(c.w) && c.w.length), w + ': col sai dạng');
+      if (s.pat) ok(Array.isArray(s.pat), w + ': pat phải là mảng');
+    });
+    (e.phr || []).forEach(p => ok(p.p && p.vi, e.pos + ': phr thiếu p/vi'));
+  });
+  if (E.length) { bad++; console.log(path.basename(f) + ': ' + E.join('; ')); }
+}
+console.log(bad ? bad + '/' + files.length + ' file lỗi' : 'OK ' + files.length + ' từ'); process.exit(bad ? 1 : 0);

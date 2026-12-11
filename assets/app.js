@@ -1,0 +1,161 @@
+/* Minto Dictionary — tìm từ, hiện mục từ (data/w/<từ>.json), từ điển rút gọn dự phòng (data/basic.js) */
+(function () {
+  'use strict';
+  var RICH = window.MD_RICH || [], HAS = {}, BASIC = null, main = document.getElementById('main');
+  RICH.forEach(function (r) { HAS[r[0]] = r; });
+  var POSV = { noun: 'danh từ', verb: 'động từ', adjective: 'tính từ', adverb: 'trạng từ', preposition: 'giới từ', conjunction: 'liên từ', pronoun: 'đại từ', determiner: 'từ hạn định', exclamation: 'thán từ', 'phrasal verb': 'cụm động từ', 'modal verb': 'động từ khuyết thiếu', 'auxiliary verb': 'trợ động từ', number: 'số từ', predeterminer: 'từ hạn định' };
+  var POSS = { noun: 'n', verb: 'v', adjective: 'adj', adverb: 'adv', preposition: 'prep', conjunction: 'conj', pronoun: 'pron' };
+
+  function J(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
+  function S(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function link(w) { return '?w=' + encodeURIComponent(w); }
+  function toast(m) { var t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = m; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 2200); }
+  function norm(s) { return String(s || '').toLowerCase().trim().replace(/\s+/g, ' '); }
+  function deaccent(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd'); }
+
+  function loadBasic() {
+    if (BASIC) return Promise.resolve(BASIC);
+    if (loadBasic.p) return loadBasic.p;
+    return (loadBasic.p = new Promise(function (res) {
+      var s = document.createElement('script'); s.src = 'data/basic.js?v=1';
+      s.onload = function () { BASIC = window.MD_BASIC || { e: {}, f: {} }; BASIC.keys = Object.keys(BASIC.e); res(BASIC); };
+      s.onerror = function () { BASIC = { e: {}, f: {}, keys: [] }; res(BASIC); };
+      document.head.appendChild(s);
+    }));
+  }
+  function lemma(q) { q = norm(q); if (HAS[q] || !BASIC) return q; var f = BASIC.f[q]; if (f && HAS[f]) return f; if (BASIC.e[q]) return q; return f || q; }
+
+  /* ---------- phát âm ---------- */
+  function say(w, rg) {
+    var a = new Audio('audio/' + rg + '/' + encodeURIComponent(w) + '.mp3');
+    a.play().catch(function () {
+      try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(w); u.lang = rg === 'uk' ? 'en-GB' : 'en-US'; u.rate = 0.85; speechSynthesis.speak(u); } catch (e) { toast('Máy này chưa phát âm được.'); }
+    });
+  }
+  document.addEventListener('click', function (e) { var b = e.target.closest('[data-say]'); if (b) say(b.getAttribute('data-say'), b.getAttribute('data-rg')); });
+
+  /* ---------- gợi ý khi gõ ---------- */
+  var inp = document.getElementById('q'), sug = document.getElementById('sug'), SEL = -1, LIST = [];
+  function suggest() {
+    var q = norm(inp.value); SEL = -1;
+    if (!q) { sug.hidden = true; return; }
+    var vn = /[^\x00-\x7f]/.test(q) || q.indexOf(' ') > 0 && !HAS[q], out = [], seen = {};
+    function add(w, info, full) { if (seen[w] || out.length >= 10) return; seen[w] = 1; out.push([w, info, full]); }
+    RICH.forEach(function (r) { if (r[0].indexOf(q) === 0) add(r[0], r[3], 1); });
+    if (BASIC) { var L = lemma(q); if (L !== q && (HAS[L] || BASIC.e[L])) add(L, '← ' + q, !!HAS[L]); BASIC.keys.forEach(function (k) { if (out.length < 10 && k.indexOf(q) === 0) add(k, (BASIC.e[k][1][0] || ['', []])[1].slice(0, 2).join(', '), !!HAS[k]); }); }
+    if (out.length < 10 && (vn || out.length < 3)) { var dq = deaccent(q); RICH.forEach(function (r) { if (deaccent(r[3].toLowerCase()).indexOf(dq) >= 0) add(r[0], r[3], 1); }); }
+    LIST = out;
+    sug.innerHTML = out.map(function (o, i) { return '<li role="option" id="sg' + i + '" data-w="' + esc(o[0]) + '"><b>' + esc(o[0]) + '</b>' + (o[2] ? '<span class="full">đầy đủ</span>' : '') + '<small>' + esc(o[1]) + '</small></li>'; }).join('');
+    sug.hidden = !out.length;
+  }
+  if (inp) {
+    inp.addEventListener('focus', function () { loadBasic().then(suggest); });
+    inp.addEventListener('input', suggest);
+    inp.addEventListener('keydown', function (e) {
+      var n = LIST.length;
+      if (e.key === 'ArrowDown' && n) { SEL = (SEL + 1) % n; paintSel(); e.preventDefault(); }
+      else if (e.key === 'ArrowUp' && n) { SEL = (SEL - 1 + n) % n; paintSel(); e.preventDefault(); }
+      else if (e.key === 'Escape') sug.hidden = true;
+    });
+    document.getElementById('sf').addEventListener('submit', function (e) { e.preventDefault(); var w = SEL >= 0 ? LIST[SEL][0] : (LIST[0] && LIST[0][0] === norm(inp.value) ? LIST[0][0] : norm(inp.value)); if (w) go(w); });
+    sug.addEventListener('mousedown', function (e) { var li = e.target.closest('li'); if (li) { e.preventDefault(); go(li.getAttribute('data-w')); } });
+    document.addEventListener('click', function (e) { if (!e.target.closest('.sbox')) sug.hidden = true; });
+  }
+  function paintSel() { [].forEach.call(sug.children, function (li, i) { li.setAttribute('aria-selected', String(i === SEL)); }); if (SEL >= 0) inp.setAttribute('aria-activedescendant', 'sg' + SEL); }
+
+  function go(w) { sug.hidden = true; inp.blur(); history.pushState(null, '', link(w)); route(); window.scrollTo(0, 0); }
+  window.addEventListener('popstate', route);
+  document.addEventListener('click', function (e) { var a = e.target.closest('a[href^="?w="]'); if (a && !e.metaKey && !e.ctrlKey) { e.preventDefault(); go(decodeURIComponent(a.getAttribute('href').slice(3))); } });
+
+  /* ---------- flashcard (dùng chung với web TOEIC/IELTS) ---------- */
+  function cards() { return J('vocab.cards', {}) || {}; }
+  function toggleCard(d, btn) {
+    var C = cards();
+    if (C[d.w]) { delete C[d.w]; btn.classList.remove('on'); btn.textContent = '☆ Lưu flashcard'; }
+    else {
+      var s0 = d.entries[0].senses[0];
+      C[d.w] = { w: d.w, ipa: d.us || d.uk || '', m: d.entries.map(function (e) { return (POSS[e.pos] ? POSS[e.pos] + '. ' : '') + e.senses.slice(0, 3).map(function (s) { return s.vi; }).join('; '); }).join(' | '), ex: (s0.ex[0] || {}).en || '', src: 'Minto Dictionary', at: Date.now(), lv: 0 };
+      btn.classList.add('on'); btn.textContent = '★ Đã lưu'; toast('Đã lưu vào bộ flashcard');
+    }
+    S('vocab.cards', C);
+  }
+  function remember(w) { var r = J('md.recent', []).filter(function (x) { return x !== w; }); r.unshift(w); S('md.recent', r.slice(0, 20)); }
+
+  /* ---------- hiển thị mục từ ---------- */
+  function senseHtml(s, i, n) {
+    var h = '<div class="sense"><div class="gw"><span>' + (n > 1 ? (i + 1) + '. ' : '') + esc(s.gw) + '</span><span class="lvl ' + esc(s.lv) + '">' + esc(s.lv) + '</span></div><div class="sb">';
+    h += '<p class="def">' + (s.gram ? '<span class="gram">' + esc(s.gram) + '</span>' : '') + esc(s.def) + '</p><p class="vi">' + esc(s.vi) + '</p>';
+    if (s.ex && s.ex.length) h += '<ul class="ex">' + s.ex.map(function (x) { return '<li><span class="en">' + esc(x.en) + '</span><span class="tr">' + esc(x.vi) + '</span></li>'; }).join('') + '</ul>';
+    if (s.pat && s.pat.length) h += '<div class="box"><h3>Cấu trúc</h3><div class="pat">' + s.pat.map(function (p) { return '<span>' + esc(p) + '</span>'; }).join('') + '</div></div>';
+    if (s.col && s.col.length) h += '<div class="box"><h3>Từ hay đi kèm</h3>' + s.col.map(function (c) { return '<p class="col"><b>' + esc(c.t) + ':</b><span>' + c.w.map(esc).join(' · ') + '</span></p>'; }).join('') + '</div>';
+    return h + '</div></div>';
+  }
+  function words(list) { return (list || []).map(function (x) { var w = x.replace(/\s*\(.*\)\s*$/, '').trim(); return HAS[w.toLowerCase()] ? '<a href="' + link(w.toLowerCase()) + '">' + esc(x) + '</a>' : '<span style="margin-right:8px">' + esc(x) + '</span>'; }).join(' '); }
+  function renderRich(d) {
+    var saved = !!cards()[d.w];
+    var h = '<article><header class="head"><h1>' + esc(d.w) + '</h1><div class="prons">' +
+      '<span class="pron"><span class="rg">UK</span><button class="say uk" type="button" data-say="' + esc(d.w) + '" data-rg="uk" aria-label="Nghe giọng Anh">🔊</button><span class="ipa">' + esc(d.uk) + '</span></span>' +
+      '<span class="pron"><span class="rg">US</span><button class="say" type="button" data-say="' + esc(d.w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">🔊</button><span class="ipa">' + esc(d.us) + '</span></span>' +
+      '<span class="lvl ' + esc(d.lv) + '" title="Bậc CEFR">' + esc(d.lv) + '</span></div>' +
+      '<div class="tools"><button class="btn' + (saved ? ' on' : '') + '" type="button" id="sv">' + (saved ? '★ Đã lưu' : '☆ Lưu flashcard') + '</button><a class="btn" href="https://mangomint1805.github.io/cam/flashcards.html">🃏 Ôn flashcard</a></div>' +
+      (d.entries.length > 1 ? '<nav class="posnav" aria-label="Từ loại">' + d.entries.map(function (e, i) { return '<a href="#p' + i + '">' + esc(e.pos) + '</a>'; }).join('') + '</nav>' : '') + '</header>';
+    d.entries.forEach(function (e, i) {
+      h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(d.w) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + (e.forms ? '<span class="forms">' + esc(e.forms) + '</span>' : '') + '</div>';
+      h += e.senses.map(function (s, j) { return senseHtml(s, j, e.senses.length); }).join('');
+      if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { return '<div class="phr"><b>' + esc(p.p) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
+      h += '</section>';
+    });
+    if (d.note) h += '<div class="note"><b>💡 Lưu ý</b>' + esc(d.note) + '</div>';
+    var side = '';
+    if (d.fam && d.fam.length) side += '<div class="box"><h3>Họ từ</h3><div class="links">' + words(d.fam) + '</div></div>';
+    if (d.syn && d.syn.length) side += '<div class="box"><h3>Từ đồng nghĩa</h3><div class="links">' + words(d.syn) + '</div></div>';
+    if (d.opp && d.opp.length) side += '<div class="box"><h3>Từ trái nghĩa</h3><div class="links">' + words(d.opp) + '</div></div>';
+    if (side) h += '<div class="side">' + side + '</div>';
+    main.innerHTML = h + '</article>';
+    document.getElementById('sv').onclick = function () { toggleCard(d, this); };
+  }
+  function renderBasic(w, b) {
+    var POS = b[1];
+    main.innerHTML = '<article><header class="head"><h1>' + esc(w) + '</h1><div class="prons"><span class="pron"><button class="say uk" type="button" data-say="' + esc(w) + '" data-rg="uk" aria-label="Nghe giọng Anh">🔊</button><span class="rg">UK</span></span><span class="pron"><button class="say" type="button" data-say="' + esc(w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">🔊</button><span class="rg">US</span></span><span class="ipa">' + esc(b[0]) + '</span></div></header>' +
+      '<div class="basic">' + POS.map(function (p) { return '<p><em>' + esc(p[0]) + '</em> — ' + esc(p[1].join('; ')) + '</p>'; }).join('') + '</div><p class="muted">Từ này mới có nghĩa ngắn gọn (từ điển rút gọn). Các từ có nhãn <b>đầy đủ</b> khi tìm sẽ có từng tầng nghĩa, ví dụ, cấu trúc và từ đi kèm.</p></article>';
+  }
+  function renderMissing(w) {
+    main.innerHTML = '<div class="basic"><p><b>' + esc(w) + '</b> chưa có trong từ điển.</p><p class="muted">Kiểm tra lại chính tả, hoặc thử dạng gốc của từ (ví dụ: went → go, children → child).</p></div>';
+  }
+  function showWord(w) {
+    w = norm(w); document.title = w + ' · Minto Dictionary'; if (inp) inp.value = w;
+    main.innerHTML = '<p class="muted" style="margin-top:24px">Đang tải…</p>';
+    var tryRich = function (x) { return fetch('data/w/' + encodeURIComponent(x) + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }); };
+    (HAS[w] ? tryRich(w) : Promise.reject()).then(function (d) { renderRich(d); remember(w); }, function () {
+      return loadBasic().then(function () {
+        var L = lemma(w);
+        if (L !== w && HAS[L]) { history.replaceState(null, '', link(L)); return showWord(L); }
+        var b = BASIC.e[L]; if (b) { renderBasic(L, b); remember(L); } else renderMissing(w);
+      });
+    });
+  }
+
+  /* ---------- trang chủ ---------- */
+  function showHome() {
+    document.title = 'Minto Dictionary · Từ điển Anh–Việt cho người học';
+    if (inp) inp.value = '';
+    var day = Math.floor((Date.now() + 7 * 3600e3) / 864e5), wod = RICH.length ? RICH[(day * 7919) % RICH.length] : null;
+    var rec = J('md.recent', []), C = cards(), saved = Object.keys(C).filter(function (k) { return C[k].src === 'Minto Dictionary'; }).slice(-30).reverse();
+    var h = '<section class="hero"><h1>Từ điển Anh–Việt cho người học</h1><p>Mỗi từ có đủ các tầng nghĩa, ví dụ kèm bản dịch, cấu trúc câu (đi với to V hay V-ing…), từ hay đi kèm, họ từ và lỗi người Việt hay mắc. ' + RICH.length + ' từ có mục đầy đủ, hơn 8.000 từ có nghĩa ngắn gọn.</p></section>';
+    if (wod) h += '<section class="sec"><h2>Từ của hôm nay</h2><div class="wod"><a class="w" href="' + link(wod[0]) + '">' + esc(wod[0]) + '</a> <span class="lvl ' + wod[1] + '">' + wod[1] + '</span><p style="margin:4px 0 0"><em>' + esc(wod[2]) + '</em> — ' + esc(wod[3]) + '</p></div></section>';
+    if (rec.length) h += '<section class="sec"><h2>Vừa tra</h2><div class="chips">' + rec.slice(0, 12).map(function (w) { return '<a href="' + link(w) + '">' + esc(w) + '</a>'; }).join('') + '</div></section>';
+    if (saved.length) h += '<section class="sec"><h2>Đã lưu flashcard</h2><div class="chips">' + saved.map(function (w) { return '<a href="' + link(w) + '">★ ' + esc(w) + '</a>'; }).join('') + '</div></section>';
+    var LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
+    h += '<section class="sec"><h2>Xem theo bậc</h2><div class="letters" id="lvs">' + LV.map(function (l, i) { return '<button type="button" aria-pressed="' + (i === 0) + '" data-l="' + l + '">' + l + '</button>'; }).join('') + '</div><div class="chips" id="lvw" style="margin-top:10px"></div></section>';
+    h += '<p style="margin:28px 0 0"><a class="btn" href="cap-nhat.html">✨ Có gì mới</a></p>';
+    h += '<footer>Nội dung mục từ do Minto English biên soạn. Nghĩa ngắn gọn cho các từ còn lại: en_vn_dic (MIT). Phiên âm bổ sung: CMU Pronouncing Dictionary.</footer>';
+    main.innerHTML = h;
+    function lv(l) { [].forEach.call(document.querySelectorAll('#lvs button'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-l') === l)); }); document.getElementById('lvw').innerHTML = RICH.filter(function (r) { return r[1] === l || (l === 'C1' && r[1] === 'C2'); }).map(function (r) { return '<a href="' + link(r[0]) + '">' + esc(r[0]) + '</a>'; }).join('') || '<span class="muted">Chưa có từ.</span>'; }
+    document.getElementById('lvs').onclick = function (e) { var b = e.target.closest('button'); if (b) lv(b.getAttribute('data-l')); };
+    lv('A1');
+  }
+
+  function route() { var w = new URLSearchParams(location.search).get('w'); if (w) showWord(w); else showHome(); }
+  route();
+})();

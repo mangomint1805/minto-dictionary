@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#1d5f57">
+<title>Có gì mới · Minto Dictionary</title>
+<meta name="description" content="Từ điển Anh–Việt cho người học: từng tầng nghĩa, ví dụ có dịch, cấu trúc câu, từ hay đi kèm, phát âm Anh – Mỹ.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d5f57'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23fff'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=1">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><i>M</i><span>Minto Dictionary</span></a>
+  <form class="sbox" id="sf" role="search" autocomplete="off">
+    <input id="q" type="search" placeholder="Tra từ tiếng Anh hoặc tiếng Việt…" aria-label="Tra từ" role="combobox" aria-expanded="false" aria-controls="sug" autocapitalize="off" spellcheck="false">
+    <button type="submit" aria-label="Tra">🔍</button>
+    <ul class="sug" id="sug" role="listbox" hidden></ul>
+  </form>
+</div></header>
+<main class="wrap" id="news" style="padding:8px 16px 40px"></main>
+<script src="cap-nhat.js?v=1"></script>
+<script>document.getElementById("news").innerHTML="<h1 style=\"margin:24px 0 8px\">Có gì mới</h1>"+(window.MD_NEWS||[]).map(function(n){function e(s){return String(s).replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}return "<article class=\"basic\" id=\""+n.id+"\"><h2 style=\"margin:0;font-size:21px\">"+e(n.title)+"</h2><p class=\"muted\">"+n.date+"</p><ul>"+n.items.map(function(i){return "<li>"+e(i)+"</li>"}).join("")+"</ul></article>"}).join("");document.getElementById("sf").onsubmit=function(ev){ev.preventDefault();location.href="./?w="+encodeURIComponent(document.getElementById("q").value.trim().toLowerCase())}</script>
+</body>
+</html>

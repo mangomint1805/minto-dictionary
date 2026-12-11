@@ -1,0 +1,16 @@
+# Minto Dictionary
+
+Từ điển Anh–Việt cho người học của Minto English: https://mangomint1805.github.io/minto-dictionary/
+
+- Mục từ đầy đủ (`data/w/<từ>.json`, định dạng ở `data/SCHEMA.md`): từng tầng nghĩa có từ khoá, bậc CEFR, định nghĩa tiếng Anh + nghĩa tiếng Việt, ví dụ có dịch, cấu trúc câu, từ hay đi kèm, cụm từ, họ từ, đồng/trái nghĩa, lỗi hay gặp. Nội dung do Minto English tự biên soạn.
+- Từ chưa có mục đầy đủ: nghĩa ngắn gọn từ `data/basic.js` (en_vn_dic, MIT; phiên âm bổ sung từ CMU Pronouncing Dictionary).
+- Phát âm UK/US: `audio/uk|us/<từ>.mp3` (Kokoro TTS); thiếu file thì dùng giọng đọc của trình duyệt.
+- Lưu flashcard vào `vocab.cards` — dùng chung với web TOEIC / IELTS (cùng tên miền).
+
+## Thêm / sửa từ
+1. Viết `data/w/<từ>.json` theo `data/SCHEMA.md`, chạy `node tools/check.js`.
+2. `node tools/build.js` → cập nhật `data/index.js` (danh sách tìm kiếm).
+3. `python3 tools/make_audio.py <thư_mục_model_kokoro>` → phát âm cho từ mới.
+4. Thêm mục vào `cap-nhat.js`.
+
+GitHub Pages: Settings → Pages → Branch `main`, folder `/ (root)`.
