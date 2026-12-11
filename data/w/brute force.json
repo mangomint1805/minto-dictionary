@@ -1,0 +1,61 @@
+{
+  "w": "brute force",
+  "uk": "/ˌbruːt ˈfɔːs/",
+  "us": "/ˌbruːt ˈfɔːrs/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PHYSICAL STRENGTH",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the use of physical strength or violence, rather than skill or careful thought",
+          "vi": "sức mạnh thô bạo, vũ lực",
+          "ex": [
+            {
+              "en": "The door was locked, so the firefighters had to use brute force to get in.",
+              "vi": "Cửa bị khoá nên lính cứu hoả phải dùng sức phá để vào."
+            },
+            {
+              "en": "You can't solve every problem with brute force.",
+              "vi": "Không phải vấn đề nào cũng giải quyết được bằng sức mạnh thô bạo."
+            }
+          ],
+          "pat": [
+            "by brute force",
+            "use brute force"
+          ]
+        },
+        {
+          "gw": "TRYING EVERY WAY",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a way of solving a problem, especially with a computer, by trying every possible answer one by one instead of using a clever method",
+          "vi": "(máy tính) phương pháp vét cạn, thử mọi khả năng",
+          "ex": [
+            {
+              "en": "Hackers tried to guess the password by brute force.",
+              "vi": "Tin tặc cố dò mật khẩu bằng cách thử mọi tổ hợp."
+            },
+            {
+              "en": "A brute-force search is simple to write but very slow.",
+              "vi": "Thuật toán vét cạn dễ viết nhưng chạy rất chậm."
+            }
+          ],
+          "pat": [
+            "a brute-force attack/search"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "force",
+    "violence"
+  ],
+  "opp": [],
+  "note": "Khi đứng trước danh từ thì có gạch nối: a brute-force attack (tấn công dò mật khẩu)."
+}
