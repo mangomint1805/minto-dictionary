@@ -47,6 +47,7 @@ Quy tắc
 - `w`: từ gốc, chữ thường. `uk`, `us`: IPA có dấu chấm tách âm tiết như mẫu.
 - `lv`: bậc CEFR thấp nhất của từ (A1–C2). Mỗi nghĩa có `lv` riêng.
 - `entries`: mỗi từ loại một mục (noun, verb, adjective, adverb, preposition, conjunction, pronoun, determiner, exclamation, phrasal verb).
+- `uk`, `us` trong một mục (tuỳ chọn): chỉ ghi khi loại từ này ĐỌC KHÁC phiên âm chung (record: danh từ /ˈrek.ɔːd/, động từ /rɪˈkɔːd/; use: danh từ /juːs/). Từ đồng hình cùng loại từ nhưng khác cách đọc (tear: nước mắt /tɪər/ ≠ chỗ rách /teər/) thì tách thành hai mục cùng `pos`, mỗi mục có `uk`/`us` riêng. Phiên âm chung ở đầu file là của mục đầu tiên.
 - `forms`: dạng biến đổi (động từ: "made, made, making"; tính từ: "bigger, biggest"; danh từ số nhiều bất quy tắc). Bỏ trống nếu không đặc biệt.
 - `senses`: các tầng nghĩa từ phổ biến nhất → ít gặp. Từ thông dụng thường 2–6 nghĩa; chỉ giữ nghĩa học viên hay gặp.
   - `gw`: từ khoá chữ IN HOA, 1–3 từ, giúp phân biệt nghĩa (CHOICE, MONEY, IN SPORT…).
