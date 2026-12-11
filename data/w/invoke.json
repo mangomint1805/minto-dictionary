@@ -1,0 +1,96 @@
+{
+  "w": "invoke",
+  "uk": "/ɪnˈvəʊk/",
+  "us": "/ɪnˈvoʊk/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "invoked, invoked, invoking",
+      "senses": [
+        {
+          "gw": "USE A LAW",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to use a law, rule or right to support what you are doing or to protect yourself",
+          "vi": "viện dẫn, dẫn chiếu (luật, quyền, điều khoản)",
+          "ex": [
+            {
+              "en": "The company invoked a clause in the contract to cancel the order.",
+              "vi": "Công ty viện dẫn một điều khoản trong hợp đồng để hủy đơn hàng."
+            },
+            {
+              "en": "He invoked his right to remain silent.",
+              "vi": "Anh ta viện đến quyền giữ im lặng."
+            }
+          ],
+          "col": [
+            {
+              "t": "invoke + danh từ",
+              "w": [
+                "clause",
+                "law",
+                "right",
+                "rule"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MENTION",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to mention a person, idea or example to support an argument or explain something",
+          "vi": "nêu ra, dẫn ra (để làm bằng chứng, lý lẽ)",
+          "ex": [
+            {
+              "en": "Politicians often invoke the memory of past leaders.",
+              "vi": "Các chính trị gia thường nhắc đến hình ảnh các lãnh đạo trước đây."
+            },
+            {
+              "en": "She invoked several studies to support her point.",
+              "vi": "Cô ấy dẫn ra một số nghiên cứu để ủng hộ quan điểm của mình."
+            }
+          ]
+        },
+        {
+          "gw": "CAUSE A FEELING",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make someone have a particular feeling or remember something",
+          "vi": "gợi lên (cảm xúc, ký ức)",
+          "ex": [
+            {
+              "en": "The old song invoked memories of my childhood.",
+              "vi": "Bài hát cũ gợi lại ký ức tuổi thơ của tôi."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to start a computer program or a function",
+          "vi": "gọi, kích hoạt (chương trình, hàm)",
+          "ex": [
+            {
+              "en": "This function is invoked every time the user clicks the button.",
+              "vi": "Hàm này được gọi mỗi khi người dùng bấm nút."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "invocation (n)"
+  ],
+  "syn": [
+    "cite",
+    "call on",
+    "appeal to",
+    "evoke"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"gợi lên cảm xúc, ký ức\" thì evoke tự nhiên và phổ biến hơn invoke (evoke memories). Đừng nhầm invoke với invite hay revoke (thu hồi)."
+}

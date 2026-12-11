@@ -1,0 +1,158 @@
+{
+  "w": "while",
+  "uk": "/waɪl/",
+  "us": "/waɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "conjunction",
+      "senses": [
+        {
+          "gw": "DURING",
+          "lv": "A2",
+          "def": "during the time that something else is happening",
+          "vi": "trong khi, trong lúc",
+          "ex": [
+            {
+              "en": "I listen to music while I'm cooking.",
+              "vi": "Tôi nghe nhạc trong lúc nấu ăn."
+            },
+            {
+              "en": "Someone called while you were out.",
+              "vi": "Có người gọi lúc bạn ra ngoài."
+            },
+            {
+              "en": "While waiting for the bus, I read the news.",
+              "vi": "Trong lúc chờ xe buýt, tôi đọc tin tức."
+            }
+          ],
+          "pat": [
+            "while + clause",
+            "while + V-ing",
+            "while + adjective/preposition (while in Hanoi)"
+          ]
+        },
+        {
+          "gw": "ALTHOUGH",
+          "lv": "B2",
+          "def": "although; used to admit one fact before saying something that seems different",
+          "vi": "mặc dù, tuy",
+          "ex": [
+            {
+              "en": "While I understand your problem, I can't help you.",
+              "vi": "Mặc dù tôi hiểu vấn đề của bạn, tôi không thể giúp."
+            },
+            {
+              "en": "While the hotel was expensive, the service was excellent.",
+              "vi": "Tuy khách sạn đắt, dịch vụ lại rất tốt."
+            }
+          ]
+        },
+        {
+          "gw": "WHEREAS",
+          "lv": "B2",
+          "def": "used to compare two different facts or situations",
+          "vi": "trong khi (đó), còn",
+          "ex": [
+            {
+              "en": "My sister loves maths, while I prefer English.",
+              "vi": "Chị tôi mê toán, còn tôi thích tiếng Anh hơn."
+            },
+            {
+              "en": "Sales rose in Asia, while they fell in Europe.",
+              "vi": "Doanh số tăng ở châu Á, trong khi lại giảm ở châu Âu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "TIME",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "a period of time, usually not a very exact one",
+          "vi": "một lúc, một thời gian",
+          "ex": [
+            {
+              "en": "Can you wait a while? I'll be back soon.",
+              "vi": "Bạn chờ một lúc được không? Tôi sẽ quay lại ngay."
+            },
+            {
+              "en": "I haven't seen him for a while.",
+              "vi": "Lâu rồi tôi không gặp anh ấy."
+            },
+            {
+              "en": "It took quite a while to find a parking space.",
+              "vi": "Mất khá lâu mới tìm được chỗ đậu xe."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + while",
+              "w": [
+                "a short",
+                "a long",
+                "quite a",
+                "a little"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "once in a while",
+          "def": "sometimes, but not often",
+          "vi": "thỉnh thoảng",
+          "ex": "We go out for dinner once in a while."
+        },
+        {
+          "p": "worth sb's while",
+          "def": "useful or helpful enough to spend time or effort on",
+          "vi": "đáng bỏ công, đáng thời gian",
+          "ex": "It's worth your while to check the contract carefully."
+        },
+        {
+          "p": "in a while",
+          "def": "after a short time",
+          "vi": "lát nữa, một lát sau",
+          "ex": "The doctor will see you in a while."
+        }
+      ]
+    },
+    {
+      "pos": "phrasal verb",
+      "senses": [
+        {
+          "gw": "WHILE AWAY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "while away the time/hours: to spend time in a relaxed way because you are waiting or have nothing to do",
+          "vi": "giết thời gian, tiêu khiển cho qua thời gian",
+          "ex": [
+            {
+              "en": "We whiled away the afternoon playing cards.",
+              "vi": "Chúng tôi giết thời gian buổi chiều bằng cách chơi bài."
+            }
+          ],
+          "pat": [
+            "while away sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "whilst (conj, Anh-Anh)"
+  ],
+  "syn": [
+    "during",
+    "whereas",
+    "although"
+  ],
+  "opp": [],
+  "note": "while + mệnh đề / V-ing, còn during + danh từ: while I was eating = during the meal (KHÔNG nói \"during I was eating\"). Ở thì quá khứ: while + quá khứ tiếp diễn cho hành động kéo dài, hành động chen ngang dùng quá khứ đơn."
+}

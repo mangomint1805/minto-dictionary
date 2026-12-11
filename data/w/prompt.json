@@ -1,0 +1,170 @@
+{
+  "w": "prompt",
+  "uk": "/prɒmpt/",
+  "us": "/prɑːmpt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "prompted, prompted, prompting",
+      "senses": [
+        {
+          "gw": "CAUSE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make something happen, or to make someone decide to do something",
+          "vi": "thúc đẩy, khiến (ai làm gì), gây ra",
+          "ex": [
+            {
+              "en": "The rise in prices prompted many customers to shop online.",
+              "vi": "Việc giá tăng đã khiến nhiều khách hàng chuyển sang mua sắm trực tuyến."
+            },
+            {
+              "en": "What prompted you to change jobs?",
+              "vi": "Điều gì khiến bạn quyết định đổi việc?"
+            },
+            {
+              "en": "The accident prompted calls for safer roads.",
+              "vi": "Vụ tai nạn đã làm dấy lên những lời kêu gọi về đường sá an toàn hơn."
+            }
+          ],
+          "pat": [
+            "prompt sb to do sth",
+            "prompt sth"
+          ]
+        },
+        {
+          "gw": "ASK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "(of a computer or a person) to show a message or say something that asks someone to do or say something",
+          "vi": "nhắc, yêu cầu (làm gì)",
+          "ex": [
+            {
+              "en": "The app will prompt you to enter your password.",
+              "vi": "Ứng dụng sẽ yêu cầu bạn nhập mật khẩu."
+            },
+            {
+              "en": "If she forgets her lines, I'll prompt her.",
+              "vi": "Nếu cô ấy quên lời thoại, tôi sẽ nhắc cô ấy."
+            }
+          ],
+          "pat": [
+            "prompt sb to do sth",
+            "prompt sb for sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "QUICK",
+          "lv": "B2",
+          "def": "done or happening quickly and without delay",
+          "vi": "nhanh chóng, kịp thời",
+          "ex": [
+            {
+              "en": "Thank you for your prompt reply.",
+              "vi": "Cảm ơn bạn đã trả lời nhanh chóng."
+            },
+            {
+              "en": "The hotel staff took prompt action to fix the problem.",
+              "vi": "Nhân viên khách sạn đã hành động kịp thời để khắc phục sự cố."
+            },
+            {
+              "en": "We offer prompt delivery to all areas of the city.",
+              "vi": "Chúng tôi giao hàng nhanh đến mọi khu vực trong thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "prompt + danh từ",
+              "w": [
+                "reply",
+                "response",
+                "payment",
+                "action",
+                "delivery",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON TIME",
+          "lv": "C1",
+          "gram": "not before noun",
+          "def": "arriving or doing something at the right time; not late",
+          "vi": "đúng giờ",
+          "ex": [
+            {
+              "en": "Please be prompt – the meeting starts at nine.",
+              "vi": "Vui lòng đến đúng giờ – cuộc họp bắt đầu lúc chín giờ."
+            },
+            {
+              "en": "She is always prompt in paying her bills.",
+              "vi": "Cô ấy luôn trả hóa đơn đúng hạn."
+            }
+          ],
+          "pat": [
+            "be prompt in doing sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: prompts",
+      "senses": [
+        {
+          "gw": "MESSAGE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a sign or message on a computer screen that shows the computer is ready for you to type something or do something",
+          "vi": "lời nhắc, dấu nhắc (trên màn hình)",
+          "ex": [
+            {
+              "en": "Follow the prompts on the screen to finish the installation.",
+              "vi": "Làm theo các lời nhắc trên màn hình để hoàn tất cài đặt."
+            },
+            {
+              "en": "Type your name at the prompt and press Enter.",
+              "vi": "Gõ tên của bạn tại dấu nhắc rồi nhấn Enter."
+            }
+          ]
+        },
+        {
+          "gw": "HELP TO REMEMBER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "words or an action that help someone remember what to say or do",
+          "vi": "sự nhắc, lời gợi ý",
+          "ex": [
+            {
+              "en": "He couldn't answer the question without a prompt from the teacher.",
+              "vi": "Cậu ấy không trả lời được câu hỏi nếu không có thầy gợi ý."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "promptly (adv)",
+    "prompting (n)",
+    "promptness (n)"
+  ],
+  "syn": [
+    "cause",
+    "trigger",
+    "quick",
+    "punctual"
+  ],
+  "opp": [
+    "late",
+    "slow"
+  ],
+  "note": "Trong email công việc (TOEIC) hay gặp: a prompt reply/response = trả lời nhanh. Trạng từ là promptly: \"reply promptly\", KHÔNG nói \"reply prompt\". Động từ prompt sb to do sth (khiến ai làm gì) – nhớ có \"to\"."
+}

@@ -1,0 +1,139 @@
+{
+  "w": "toss",
+  "uk": "/tɒs/",
+  "us": "/tɑːs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "tossed, tossed, tossing",
+      "senses": [
+        {
+          "gw": "THROW",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to throw something lightly or without care",
+          "vi": "tung, ném nhẹ, quăng",
+          "ex": [
+            {
+              "en": "He tossed his keys onto the table.",
+              "vi": "Anh ấy quăng chùm chìa khoá lên bàn."
+            },
+            {
+              "en": "Can you toss me that pen?",
+              "vi": "Bạn ném cho mình cái bút đó được không?"
+            },
+            {
+              "en": "She tossed the empty bottle into the bin.",
+              "vi": "Cô ấy ném chai rỗng vào thùng rác."
+            }
+          ],
+          "pat": [
+            "toss sth into/onto sth",
+            "toss sb sth",
+            "toss sth to sb"
+          ]
+        },
+        {
+          "gw": "COIN",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to throw a coin into the air and guess which side will land facing up, as a way of deciding something",
+          "vi": "tung đồng xu (để quyết định)",
+          "ex": [
+            {
+              "en": "Let's toss a coin to decide who goes first.",
+              "vi": "Hãy tung đồng xu để quyết định ai đi trước."
+            },
+            {
+              "en": "We tossed for the last piece of cake.",
+              "vi": "Chúng tôi tung đồng xu để giành miếng bánh cuối cùng."
+            }
+          ],
+          "pat": [
+            "toss a coin",
+            "toss for sth"
+          ]
+        },
+        {
+          "gw": "MIX FOOD",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to mix food lightly with a sauce or oil",
+          "vi": "trộn đều (món ăn với nước sốt)",
+          "ex": [
+            {
+              "en": "Toss the salad with a little olive oil.",
+              "vi": "Trộn đều salad với một ít dầu ô liu."
+            }
+          ]
+        },
+        {
+          "gw": "MOVE ABOUT",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to move or make something move from side to side or up and down",
+          "vi": "lắc lư, trở mình liên tục",
+          "ex": [
+            {
+              "en": "I tossed and turned all night because of the heat.",
+              "vi": "Tôi trằn trọc cả đêm vì nóng."
+            },
+            {
+              "en": "The small boat was tossed by the waves.",
+              "vi": "Con thuyền nhỏ bị sóng đánh tròng trành."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "toss and turn",
+          "def": "to keep moving in bed because you cannot sleep",
+          "vi": "trằn trọc, trở mình mãi không ngủ được",
+          "ex": "I tossed and turned before the exam."
+        },
+        {
+          "p": "toss sth out",
+          "def": "to throw away something you do not want",
+          "vi": "vứt bỏ",
+          "ex": "It's time to toss out these old magazines."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COIN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the act of throwing a coin into the air to decide something",
+          "vi": "lần tung đồng xu",
+          "ex": [
+            {
+              "en": "Our team won the toss and chose to bat first.",
+              "vi": "Đội chúng tôi thắng lượt tung đồng xu và chọn đánh trước."
+            },
+            {
+              "en": "The final decision came down to the toss of a coin.",
+              "vi": "Quyết định cuối cùng phụ thuộc vào việc tung đồng xu."
+            }
+          ],
+          "pat": [
+            "win/lose the toss"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "throw",
+    "fling",
+    "flip"
+  ],
+  "opp": [
+    "catch"
+  ]
+}

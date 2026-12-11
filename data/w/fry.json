@@ -1,0 +1,100 @@
+{
+  "w": "fry",
+  "uk": "/fraɪ/",
+  "us": "/fraɪ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "fried, fried, frying; ngôi thứ ba: fries",
+      "senses": [
+        {
+          "gw": "COOK IN OIL",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to cook food in hot oil or fat",
+          "vi": "chiên, rán",
+          "ex": [
+            {
+              "en": "Fry the onions until they turn golden.",
+              "vi": "Phi hành cho đến khi chuyển màu vàng."
+            },
+            {
+              "en": "My mum fried some fish for dinner.",
+              "vi": "Mẹ tôi chiên ít cá cho bữa tối."
+            },
+            {
+              "en": "The smell of frying garlic filled the kitchen.",
+              "vi": "Mùi tỏi phi thơm lừng cả căn bếp."
+            }
+          ],
+          "pat": [
+            "fry sth in oil/butter"
+          ],
+          "col": [
+            {
+              "t": "fry + trạng từ",
+              "w": [
+                "lightly",
+                "gently",
+                "quickly"
+              ]
+            },
+            {
+              "t": "Kiểu chiên",
+              "w": [
+                "deep-fry",
+                "stir-fry",
+                "pan-fry"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fries",
+      "senses": [
+        {
+          "gw": "POTATOES",
+          "lv": "A2",
+          "gram": "[plural]",
+          "def": "(mainly American English) long thin pieces of potato cooked in hot oil; British English: chips",
+          "vi": "khoai tây chiên",
+          "ex": [
+            {
+              "en": "Can I have a burger and fries, please?",
+              "vi": "Cho tôi một bánh mì kẹp thịt và khoai tây chiên nhé."
+            },
+            {
+              "en": "Do you want large or medium fries?",
+              "vi": "Bạn muốn khoai tây chiên cỡ lớn hay vừa?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Loại",
+              "w": [
+                "French fries",
+                "large fries",
+                "sweet potato fries"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fried (adj)",
+    "fryer (n)",
+    "frying pan (n)"
+  ],
+  "syn": [
+    "deep-fry",
+    "sauté"
+  ],
+  "opp": [],
+  "note": "Khoai tây chiên: Anh-Mỹ là fries / French fries, Anh-Anh là chips (còn \"snack khoai tây\" Anh-Anh là crisps, Anh-Mỹ là chips). Xào là stir-fry."
+}

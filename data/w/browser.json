@@ -1,0 +1,76 @@
+{
+  "w": "browser",
+  "uk": "/ˈbraʊ.zər/",
+  "us": "/ˈbraʊ.zɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: browsers",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a computer program that you use to look at pages on the internet",
+          "vi": "trình duyệt (web)",
+          "ex": [
+            {
+              "en": "Open your browser and type in the address.",
+              "vi": "Mở trình duyệt và gõ địa chỉ vào."
+            },
+            {
+              "en": "This website works best in the latest version of the browser.",
+              "vi": "Trang web này chạy tốt nhất trên phiên bản trình duyệt mới nhất."
+            },
+            {
+              "en": "Try clearing your browser history.",
+              "vi": "Hãy thử xoá lịch sử trình duyệt."
+            }
+          ],
+          "col": [
+            {
+              "t": "browser + danh từ",
+              "w": [
+                "window",
+                "tab",
+                "history",
+                "settings",
+                "extension"
+              ]
+            },
+            {
+              "t": "Động từ + browser",
+              "w": [
+                "open",
+                "close",
+                "update",
+                "use"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person who looks around a shop without intending to buy anything in particular",
+          "vi": "người xem hàng (dạo xem, chưa định mua)",
+          "ex": [
+            {
+              "en": "The bookshop was full of browsers on Saturday afternoon.",
+              "vi": "Chiều thứ Bảy hiệu sách đầy người vào dạo xem."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "browse (v)"
+  ],
+  "syn": [
+    "web browser"
+  ],
+  "opp": []
+}

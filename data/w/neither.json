@@ -1,0 +1,130 @@
+{
+  "w": "neither",
+  "uk": "/ˈnaɪ.ðər/",
+  "us": "/ˈniː.ðɚ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "ALSO NOT",
+          "lv": "A2",
+          "def": "used after a negative statement to show that it is also true for another person or thing",
+          "vi": "cũng không",
+          "ex": [
+            {
+              "en": "\"I don't like coffee.\" \"Me neither.\"",
+              "vi": "\"Tôi không thích cà phê.\" \"Tôi cũng không.\""
+            },
+            {
+              "en": "\"I can't swim.\" \"Neither can I.\"",
+              "vi": "\"Tôi không biết bơi.\" \"Tôi cũng không.\""
+            },
+            {
+              "en": "Tom didn't go to the party, and neither did his sister.",
+              "vi": "Tom không đi dự tiệc, và em gái anh ấy cũng không."
+            }
+          ],
+          "pat": [
+            "neither + trợ động từ + chủ ngữ (neither do I, neither can she…)",
+            "Me neither."
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "determiner",
+      "senses": [
+        {
+          "gw": "NOT EITHER",
+          "lv": "B1",
+          "def": "not one and not the other of two people or things",
+          "vi": "không… nào (trong hai)",
+          "ex": [
+            {
+              "en": "Neither answer is correct.",
+              "vi": "Không đáp án nào (trong hai) là đúng cả."
+            },
+            {
+              "en": "Neither hotel had any free rooms.",
+              "vi": "Cả hai khách sạn đều không còn phòng trống."
+            }
+          ],
+          "pat": [
+            "neither + danh từ số ít"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "NOT EITHER",
+          "lv": "B1",
+          "def": "not one and not the other of two people or things",
+          "vi": "không ai/cái nào (trong hai)",
+          "ex": [
+            {
+              "en": "Neither of my parents speaks English.",
+              "vi": "Cả bố lẫn mẹ tôi đều không nói tiếng Anh."
+            },
+            {
+              "en": "I asked two people, but neither knew the way.",
+              "vi": "Tôi hỏi hai người nhưng không ai biết đường cả."
+            },
+            {
+              "en": "\"Tea or coffee?\" \"Neither, thanks.\"",
+              "vi": "\"Trà hay cà phê?\" \"Không cần gì cả, cảm ơn.\""
+            }
+          ],
+          "pat": [
+            "neither of + us/them/the + danh từ số nhiều"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "conjunction",
+      "senses": [
+        {
+          "gw": "NEITHER ... NOR",
+          "lv": "B1",
+          "def": "used to say that two or more things are not true or do not happen",
+          "vi": "không… cũng không…, chẳng… mà cũng chẳng…",
+          "ex": [
+            {
+              "en": "The room was neither clean nor comfortable.",
+              "vi": "Căn phòng chẳng sạch mà cũng chẳng thoải mái."
+            },
+            {
+              "en": "Neither the manager nor her assistant was in the office.",
+              "vi": "Cả quản lý lẫn trợ lý của cô ấy đều không có ở văn phòng."
+            },
+            {
+              "en": "He neither called nor sent a message.",
+              "vi": "Anh ấy không gọi điện mà cũng không nhắn tin."
+            }
+          ],
+          "pat": [
+            "neither A nor B"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "either (det/pron/adv)",
+    "nor (conj)"
+  ],
+  "syn": [
+    "nor",
+    "not either"
+  ],
+  "opp": [
+    "both",
+    "either"
+  ],
+  "note": "1) Neither đã mang nghĩa phủ định: nói \"Neither can I\", KHÔNG nói \"Neither can't I\". 2) \"Neither A nor B\": động từ chia theo B (Neither the teacher nor the students were late). 3) \"Me too\" dùng cho câu khẳng định, \"Me neither\" cho câu phủ định. TOEIC Part 5 hay hỏi cặp neither… nor / either… or / both… and."
+}

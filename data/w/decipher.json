@@ -1,0 +1,76 @@
+{
+  "w": "decipher",
+  "uk": "/dɪˈsaɪ.fər/",
+  "us": "/dɪˈsaɪ.fɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "deciphered, deciphered, deciphering",
+      "senses": [
+        {
+          "gw": "READ/UNDERSTAND",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to manage to read or understand something that is difficult to read or understand",
+          "vi": "đọc ra, hiểu ra (chữ khó đọc, ý khó hiểu)",
+          "ex": [
+            {
+              "en": "I can't decipher the doctor's handwriting.",
+              "vi": "Tôi không đọc nổi chữ viết tay của bác sĩ."
+            },
+            {
+              "en": "It took me a while to decipher what she meant.",
+              "vi": "Tôi mất một lúc mới hiểu ra ý cô ấy."
+            },
+            {
+              "en": "The note was so faded that it was hard to decipher.",
+              "vi": "Mẩu giấy phai mờ đến mức khó đọc ra."
+            }
+          ],
+          "col": [
+            {
+              "t": "decipher + danh từ",
+              "w": [
+                "handwriting",
+                "writing",
+                "message",
+                "meaning",
+                "code"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CODE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to find the meaning of a message written in a secret code or an old language",
+          "vi": "giải mã",
+          "ex": [
+            {
+              "en": "Experts finally deciphered the ancient writing.",
+              "vi": "Các chuyên gia cuối cùng đã giải mã được chữ viết cổ."
+            },
+            {
+              "en": "The team worked for weeks to decipher the coded message.",
+              "vi": "Nhóm đã làm việc hàng tuần để giải mã bức thư mật."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "indecipherable (adj)"
+  ],
+  "syn": [
+    "decode",
+    "make out",
+    "work out",
+    "interpret"
+  ],
+  "opp": [
+    "encode"
+  ]
+}

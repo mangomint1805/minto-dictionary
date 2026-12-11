@@ -1,0 +1,83 @@
+{
+  "w": "evade",
+  "uk": "/ɪˈveɪd/",
+  "us": "/ɪˈveɪd/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "evaded, evaded, evading",
+      "senses": [
+        {
+          "gw": "ESCAPE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to manage to avoid being caught by someone who is chasing you",
+          "vi": "trốn thoát, lẩn tránh",
+          "ex": [
+            {
+              "en": "The thief evaded the police for three weeks.",
+              "vi": "Tên trộm đã lẩn trốn cảnh sát suốt ba tuần."
+            },
+            {
+              "en": "He managed to evade capture by hiding in the forest.",
+              "vi": "Hắn ta tránh bị bắt bằng cách trốn trong rừng."
+            }
+          ],
+          "pat": [
+            "evade capture/arrest",
+            "evade sb"
+          ]
+        },
+        {
+          "gw": "AVOID",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to avoid doing something you should do, or to avoid dealing with or answering something",
+          "vi": "né tránh, trốn tránh (trách nhiệm, câu hỏi, thuế)",
+          "ex": [
+            {
+              "en": "The minister evaded the question about the budget.",
+              "vi": "Bộ trưởng đã né tránh câu hỏi về ngân sách."
+            },
+            {
+              "en": "The company was accused of evading tax.",
+              "vi": "Công ty bị cáo buộc trốn thuế."
+            },
+            {
+              "en": "You can't evade your responsibilities forever.",
+              "vi": "Bạn không thể trốn tránh trách nhiệm mãi được."
+            }
+          ],
+          "col": [
+            {
+              "t": "evade + danh từ",
+              "w": [
+                "tax",
+                "the question",
+                "responsibility",
+                "detection",
+                "the issue"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "evasion (n)",
+    "evasive (adj)"
+  ],
+  "syn": [
+    "avoid",
+    "escape",
+    "dodge",
+    "elude"
+  ],
+  "opp": [
+    "face",
+    "confront"
+  ],
+  "note": "tax evasion = trốn thuế (phạm pháp), còn tax avoidance = tránh thuế (tìm cách hợp pháp để đóng ít thuế). evade mang sắc thái tiêu cực, trang trọng hơn avoid."
+}

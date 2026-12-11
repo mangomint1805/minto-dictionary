@@ -1,0 +1,88 @@
+{
+  "w": "bilingual",
+  "uk": "/baɪˈlɪŋ.ɡwəl/",
+  "us": "/baɪˈlɪŋ.ɡwəl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B2",
+          "def": "able to speak two languages equally well",
+          "vi": "song ngữ, nói thạo hai thứ tiếng",
+          "ex": [
+            {
+              "en": "Their children are bilingual in English and Vietnamese.",
+              "vi": "Con của họ nói thạo cả tiếng Anh lẫn tiếng Việt."
+            },
+            {
+              "en": "We are looking for a bilingual secretary.",
+              "vi": "Chúng tôi đang tuyển thư ký song ngữ."
+            }
+          ],
+          "pat": [
+            "bilingual in A and B"
+          ]
+        },
+        {
+          "gw": "IN TWO LANGUAGES",
+          "lv": "B2",
+          "def": "using or written in two languages",
+          "vi": "(viết/dùng) bằng hai ngôn ngữ",
+          "ex": [
+            {
+              "en": "The menu is bilingual, so tourists can read it easily.",
+              "vi": "Thực đơn được viết bằng hai thứ tiếng nên du khách dễ đọc."
+            },
+            {
+              "en": "She studies at a bilingual school.",
+              "vi": "Cô bé học ở một trường song ngữ."
+            }
+          ],
+          "col": [
+            {
+              "t": "bilingual + danh từ",
+              "w": [
+                "dictionary",
+                "school",
+                "education",
+                "sign",
+                "speaker"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bilinguals",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who can speak two languages equally well",
+          "vi": "người song ngữ",
+          "ex": [
+            {
+              "en": "Bilinguals often switch between languages without thinking.",
+              "vi": "Người song ngữ thường chuyển đổi giữa hai thứ tiếng mà không cần suy nghĩ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bilingualism (n)",
+    "monolingual (adj)",
+    "multilingual (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "monolingual"
+  ]
+}
