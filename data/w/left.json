@@ -1,0 +1,128 @@
+{
+  "w": "left",
+  "uk": "/left/",
+  "us": "/left/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "lv": "A1",
+          "def": "on or towards the side of your body that is to the west when you face north",
+          "vi": "trái (bên trái)",
+          "ex": [
+            {
+              "en": "He broke his left arm.",
+              "vi": "Anh ấy bị gãy tay trái."
+            },
+            {
+              "en": "Take the next left turn.",
+              "vi": "Rẽ trái ở chỗ rẽ tiếp theo."
+            }
+          ]
+        },
+        {
+          "gw": "REMAINING",
+          "lv": "A2",
+          "gram": "not before noun",
+          "def": "remaining; still there after the rest has gone or been used",
+          "vi": "còn lại",
+          "ex": [
+            {
+              "en": "Is there any cake left?",
+              "vi": "Còn bánh không?"
+            },
+            {
+              "en": "We have ten minutes left.",
+              "vi": "Chúng ta còn mười phút."
+            }
+          ],
+          "pat": [
+            "there is/are … left",
+            "have sth left",
+            "left over"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "lv": "A1",
+          "def": "towards the left",
+          "vi": "sang trái",
+          "ex": [
+            {
+              "en": "Turn left at the bank.",
+              "vi": "Rẽ trái ở ngân hàng."
+            },
+            {
+              "en": "Look left before you cross.",
+              "vi": "Nhìn bên trái trước khi qua đường."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "lv": "A2",
+          "gram": "[S]",
+          "def": "the left side or direction",
+          "vi": "bên trái",
+          "ex": [
+            {
+              "en": "The post office is on your left.",
+              "vi": "Bưu điện ở bên trái bạn."
+            },
+            {
+              "en": "In the UK, people drive on the left.",
+              "vi": "Ở Anh, xe chạy bên trái."
+            }
+          ],
+          "pat": [
+            "on the/your left",
+            "to the left"
+          ]
+        },
+        {
+          "gw": "POLITICS",
+          "lv": "C1",
+          "gram": "the left [S, + sing/pl verb]",
+          "def": "political groups that support social equality and change",
+          "vi": "cánh tả",
+          "ex": [
+            {
+              "en": "The party moved to the left.",
+              "vi": "Đảng này ngả sang cánh tả."
+            },
+            {
+              "en": "Some on the left criticised the plan.",
+              "vi": "Một số người cánh tả chỉ trích kế hoạch."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "left-handed (adj)",
+    "leftover (n, adj)",
+    "leave (v)"
+  ],
+  "syn": [
+    "remaining",
+    "left-hand"
+  ],
+  "opp": [
+    "right"
+  ],
+  "note": "left còn là quá khứ của leave (rời đi, để lại): She left at 6. Nghĩa “còn lại” đứng SAU danh từ: two apples left (KHÔNG “two left apples”)."
+}

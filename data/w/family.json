@@ -1,0 +1,140 @@
+{
+  "w": "family",
+  "uk": "/ˈfæm.əl.i/",
+  "us": "/ˈfæm.əl.i/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: families",
+      "senses": [
+        {
+          "gw": "RELATIVES",
+          "lv": "A1",
+          "gram": "[C, + sing/pl verb]",
+          "def": "a group of people who are related to each other, such as parents and children",
+          "vi": "gia đình",
+          "ex": [
+            {
+              "en": "There are four people in my family.",
+              "vi": "Gia đình tôi có bốn người."
+            },
+            {
+              "en": "We always have dinner together as a family.",
+              "vi": "Cả nhà tôi luôn ăn tối cùng nhau."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + family",
+              "w": [
+                "big",
+                "large",
+                "small",
+                "close",
+                "whole",
+                "extended"
+              ]
+            },
+            {
+              "t": "family + danh từ",
+              "w": [
+                "member",
+                "life",
+                "business",
+                "home",
+                "tree",
+                "name"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHILDREN",
+          "lv": "A2",
+          "gram": "[C usually singular]",
+          "def": "children, or a person's children",
+          "vi": "con cái",
+          "ex": [
+            {
+              "en": "They want to start a family soon.",
+              "vi": "Họ muốn sớm có con."
+            },
+            {
+              "en": "She raised a family of five.",
+              "vi": "Bà ấy nuôi năm người con."
+            }
+          ],
+          "pat": [
+            "start a family",
+            "raise/bring up a family"
+          ]
+        },
+        {
+          "gw": "GROUP",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a group of related animals, plants, languages, etc.",
+          "vi": "họ (động vật, thực vật, ngôn ngữ)",
+          "ex": [
+            {
+              "en": "Lions belong to the cat family.",
+              "vi": "Sư tử thuộc họ mèo."
+            },
+            {
+              "en": "English is in the same language family as German.",
+              "vi": "Tiếng Anh cùng ngữ hệ với tiếng Đức."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "run in the family",
+          "def": "to be common among members of a family",
+          "vi": "mang tính di truyền trong nhà",
+          "ex": "Being tall runs in the family."
+        },
+        {
+          "p": "family-friendly",
+          "def": "suitable for children and parents",
+          "vi": "phù hợp cho gia đình",
+          "ex": "It's a family-friendly hotel."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FOR FAMILIES",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "suitable for both children and adults",
+          "vi": "dành cho gia đình",
+          "ex": [
+            {
+              "en": "It's a family film — the kids will love it.",
+              "vi": "Đó là phim gia đình — bọn trẻ sẽ thích."
+            },
+            {
+              "en": "We need a bigger family car.",
+              "vi": "Chúng tôi cần xe gia đình to hơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "familiar (adj)",
+    "familiarity (n)"
+  ],
+  "syn": [
+    "relatives",
+    "household",
+    "relations"
+  ],
+  "opp": [],
+  "note": "family là danh từ tập hợp: My family is big (cả gia đình là một khối) hoặc My family are all well (Anh-Anh, nói về từng người). “Nhà tôi có 4 người” nói There are four people in my family (tự nhiên hơn “My family has 4 members”)."
+}

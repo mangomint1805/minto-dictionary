@@ -1,0 +1,71 @@
+{
+  "w": "military",
+  "uk": "/ˈmɪl.ɪ.tər.i/",
+  "us": "/ˈmɪl.ə.ter.i/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ARMED FORCES",
+          "lv": "B1",
+          "def": "relating to the army, navy or air force",
+          "vi": "(thuộc) quân sự, quân đội",
+          "ex": [
+            {
+              "en": "My grandfather did two years of military service.",
+              "vi": "Ông tôi đã đi nghĩa vụ quân sự hai năm."
+            },
+            {
+              "en": "There is a military base near the town.",
+              "vi": "Gần thị trấn có một căn cứ quân sự."
+            }
+          ],
+          "col": [
+            {
+              "t": "military + danh từ",
+              "w": [
+                "service",
+                "base",
+                "action",
+                "force",
+                "training",
+                "operation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ARMY",
+          "lv": "B2",
+          "gram": "[S + sing/pl verb]",
+          "def": "the military: the armed forces of a country",
+          "vi": "quân đội",
+          "ex": [
+            {
+              "en": "He joined the military when he was 18.",
+              "vi": "Anh ấy vào quân đội năm 18 tuổi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "militarily (adv)"
+  ],
+  "syn": [
+    "armed",
+    "army"
+  ],
+  "opp": [
+    "civilian"
+  ],
+  "note": "\"Nghĩa vụ quân sự\" = military service. the military đi với động từ số ít hoặc số nhiều đều được."
+}

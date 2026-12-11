@@ -1,0 +1,178 @@
+{
+  "w": "put",
+  "uk": "/pʊt/",
+  "us": "/pʊt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "put, put, putting",
+      "senses": [
+        {
+          "gw": "MOVE TO PLACE",
+          "lv": "A1",
+          "gram": "[T]",
+          "def": "to move something into a particular place or position",
+          "vi": "đặt, để, bỏ (vào)",
+          "ex": [
+            {
+              "en": "Put your bag on the chair.",
+              "vi": "Để túi lên ghế đi."
+            },
+            {
+              "en": "She put the milk in the fridge.",
+              "vi": "Cô ấy bỏ sữa vào tủ lạnh."
+            }
+          ],
+          "pat": [
+            "put sth in/on/under/into + place",
+            "put sth away/back/down"
+          ]
+        },
+        {
+          "gw": "WRITE",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to write something",
+          "vi": "ghi, viết",
+          "ex": [
+            {
+              "en": "Put your name at the top of the page.",
+              "vi": "Ghi tên bạn lên đầu trang."
+            },
+            {
+              "en": "What did you put for question 3?",
+              "vi": "Câu 3 bạn ghi đáp án gì?"
+            }
+          ]
+        },
+        {
+          "gw": "STATE OR SITUATION",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to cause someone or something to be in a particular state or situation",
+          "vi": "đặt (ai vào tình thế), làm cho",
+          "ex": [
+            {
+              "en": "The noise put me in a bad mood.",
+              "vi": "Tiếng ồn làm tôi bực bội."
+            },
+            {
+              "en": "Don't put yourself in danger.",
+              "vi": "Đừng tự đặt mình vào nguy hiểm."
+            }
+          ],
+          "pat": [
+            "put sb in a … position/mood",
+            "put sb at risk",
+            "put sb under pressure"
+          ]
+        },
+        {
+          "gw": "EXPRESS",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to say or express something in a particular way",
+          "vi": "diễn đạt, nói (theo cách nào)",
+          "ex": [
+            {
+              "en": "To put it simply, we have no money.",
+              "vi": "Nói đơn giản, chúng ta hết tiền."
+            },
+            {
+              "en": "I don't know how to put this, but…",
+              "vi": "Tôi không biết nói sao, nhưng…"
+            }
+          ],
+          "pat": [
+            "put it + adverb (simply, another way)",
+            "put sth into words"
+          ]
+        },
+        {
+          "gw": "ESTIMATE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to guess an amount or a value",
+          "vi": "ước tính",
+          "ex": [
+            {
+              "en": "I'd put her age at about 40.",
+              "vi": "Tôi đoán cô ấy khoảng 40 tuổi."
+            },
+            {
+              "en": "Officials put the cost at $5 million.",
+              "vi": "Các quan chức ước tính chi phí 5 triệu đô."
+            }
+          ]
+        },
+        {
+          "gw": "EFFORT, MONEY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to use time, effort or money on something",
+          "vi": "dồn, bỏ (công sức, tiền)",
+          "ex": [
+            {
+              "en": "She put a lot of work into the project.",
+              "vi": "Cô ấy dồn nhiều công sức vào dự án."
+            },
+            {
+              "en": "They put all their savings into the business.",
+              "vi": "Họ bỏ hết tiền tiết kiệm vào việc kinh doanh."
+            }
+          ],
+          "pat": [
+            "put sth into sth/doing sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "put on sth",
+          "def": "to dress yourself in something; to gain weight",
+          "vi": "mặc vào; tăng (cân)",
+          "ex": "Put on your coat — it's cold."
+        },
+        {
+          "p": "put off sth/doing sth",
+          "def": "to delay doing something",
+          "vi": "hoãn lại",
+          "ex": "Stop putting off your homework!"
+        },
+        {
+          "p": "put up with sb/sth",
+          "def": "to accept something unpleasant",
+          "vi": "chịu đựng",
+          "ex": "I can't put up with this noise anymore."
+        },
+        {
+          "p": "put sth away",
+          "def": "to put something in its usual place",
+          "vi": "cất đi",
+          "ex": "Put your toys away."
+        },
+        {
+          "p": "put out sth",
+          "def": "to stop something burning",
+          "vi": "dập tắt",
+          "ex": "Firefighters put out the fire."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "input (n)",
+    "output (n)"
+  ],
+  "syn": [
+    "place",
+    "set",
+    "lay"
+  ],
+  "opp": [
+    "take",
+    "remove"
+  ],
+  "note": "put có ba dạng giống nhau: put – put – put (KHÔNG “putted”). put luôn cần nơi chốn: Put it on the table (KHÔNG chỉ “Put it.”). put on = mặc vào (hành động), wear = đang mặc (trạng thái)."
+}

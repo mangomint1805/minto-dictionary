@@ -1,0 +1,113 @@
+{
+  "w": "likely",
+  "uk": "/ˈlaɪ.kli/",
+  "us": "/ˈlaɪ.kli/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "likelier, likeliest (hoặc more/most likely)",
+      "senses": [
+        {
+          "gw": "PROBABLE",
+          "lv": "B1",
+          "def": "expected to happen; probable",
+          "vi": "có khả năng, có thể (xảy ra)",
+          "ex": [
+            {
+              "en": "It's likely to rain this afternoon.",
+              "vi": "Chiều nay có khả năng mưa."
+            },
+            {
+              "en": "It's likely that prices will go up again.",
+              "vi": "Nhiều khả năng giá sẽ lại tăng."
+            },
+            {
+              "en": "What is the most likely cause of the fire?",
+              "vi": "Nguyên nhân có khả năng gây ra vụ cháy nhất là gì?"
+            }
+          ],
+          "pat": [
+            "be likely to do sth",
+            "it is likely (that)…"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + likely",
+              "w": [
+                "very",
+                "highly",
+                "quite",
+                "more",
+                "most"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUITABLE",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "seeming suitable or right for a purpose",
+          "vi": "có triển vọng, phù hợp",
+          "ex": [
+            {
+              "en": "He seems a likely candidate for the job.",
+              "vi": "Anh ấy có vẻ là ứng viên phù hợp cho vị trí này."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "not likely!",
+          "def": "used to say you will definitely not do something (informal)",
+          "vi": "không đời nào!",
+          "ex": "\"Are you going swimming in this cold?\" \"Not likely!\""
+        },
+        {
+          "p": "a likely story",
+          "def": "used to say you do not believe someone (humorous)",
+          "vi": "nghe khó tin lắm",
+          "ex": "He was helping an old lady? A likely story!"
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "PROBABLY",
+          "lv": "B2",
+          "def": "probably",
+          "vi": "có lẽ, chắc là",
+          "ex": [
+            {
+              "en": "He'll most likely be late again.",
+              "vi": "Có lẽ anh ấy lại đến muộn."
+            },
+            {
+              "en": "They'll very likely win.",
+              "vi": "Rất có thể họ sẽ thắng."
+            }
+          ],
+          "pat": [
+            "most/very likely"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "likelihood (n)",
+    "unlikely (adj)"
+  ],
+  "syn": [
+    "probable",
+    "possible"
+  ],
+  "opp": [
+    "unlikely"
+  ],
+  "note": "likely chủ yếu là TÍNH TỪ: \"He is likely to come\" (KHÔNG \"He likely comes\" trong Anh-Anh). Hai cấu trúc chính: S + be likely to + V / It is likely that + mệnh đề."
+}
