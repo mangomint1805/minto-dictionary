@@ -1,0 +1,79 @@
+{
+  "w": "postage",
+  "uk": "/ˈpəʊ.stɪdʒ/",
+  "us": "/ˈpoʊ.stɪdʒ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "COST",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the money that you pay to send a letter or parcel by post",
+          "vi": "cước bưu chính, phí gửi thư/bưu kiện",
+          "ex": [
+            {
+              "en": "How much is the postage for a parcel to Japan?",
+              "vi": "Cước gửi một bưu kiện sang Nhật là bao nhiêu?"
+            },
+            {
+              "en": "The price includes postage and packing.",
+              "vi": "Giá đã bao gồm phí đóng gói và gửi hàng."
+            },
+            {
+              "en": "Please enclose a stamped envelope; we cannot pay the return postage.",
+              "vi": "Vui lòng gửi kèm phong bì đã dán tem; chúng tôi không thể trả cước gửi lại."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + postage",
+              "w": [
+                "free",
+                "first-class",
+                "return",
+                "extra"
+              ]
+            },
+            {
+              "t": "postage + danh từ",
+              "w": [
+                "costs",
+                "rates",
+                "charges"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "postage and packing",
+          "def": "the cost of wrapping goods and sending them to the buyer (Anh-Anh; Anh-Mỹ: postage and handling)",
+          "vi": "phí đóng gói và vận chuyển",
+          "ex": "Add £3.99 for postage and packing."
+        },
+        {
+          "p": "postage stamp",
+          "def": "a small piece of paper that you stick on a letter to show you have paid to send it",
+          "vi": "tem thư",
+          "ex": "She collects old postage stamps."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "post (n)",
+    "post (v)",
+    "postal (adj)"
+  ],
+  "syn": [
+    "shipping (Anh-Mỹ)",
+    "delivery charge"
+  ],
+  "opp": [],
+  "note": "Postage là danh từ không đếm được: nói the postage is…, không nói \"a postage\" hay \"postages\". Hay gặp trong TOEIC: postage paid (đã trả cước), free postage (miễn phí gửi)."
+}
