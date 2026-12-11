@@ -1,0 +1,105 @@
+{
+  "w": "shave",
+  "uk": "/ʃeɪv/",
+  "us": "/ʃeɪv/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "shaved, shaved (hoặc shaven), shaving",
+      "senses": [
+        {
+          "gw": "REMOVE HAIR",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to cut hair from your face or body with a razor so that the skin is smooth",
+          "vi": "cạo (râu, lông, tóc)",
+          "ex": [
+            {
+              "en": "He shaves every morning before work.",
+              "vi": "Sáng nào anh ấy cũng cạo râu trước khi đi làm."
+            },
+            {
+              "en": "He's decided to shave off his beard.",
+              "vi": "Anh ấy đã quyết định cạo sạch râu."
+            },
+            {
+              "en": "She shaved her head for charity.",
+              "vi": "Cô ấy cạo trọc đầu để gây quỹ từ thiện."
+            }
+          ],
+          "pat": [
+            "shave sth off",
+            "shave your head/legs"
+          ]
+        },
+        {
+          "gw": "REDUCE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make an amount, time, price, etc. a little smaller",
+          "vi": "giảm bớt chút ít, rút ngắn",
+          "ex": [
+            {
+              "en": "The new road will shave ten minutes off the journey.",
+              "vi": "Con đường mới sẽ rút ngắn hành trình thêm mười phút."
+            },
+            {
+              "en": "The company shaved 2% off its costs.",
+              "vi": "Công ty cắt giảm được 2% chi phí."
+            }
+          ],
+          "pat": [
+            "shave sth off sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shaves",
+      "senses": [
+        {
+          "gw": "REMOVING HAIR",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "the act of cutting hair from your face or body with a razor",
+          "vi": "sự cạo râu",
+          "ex": [
+            {
+              "en": "I need a shave.",
+              "vi": "Tôi cần cạo râu."
+            },
+            {
+              "en": "He had a quick shave and left.",
+              "vi": "Anh ấy cạo râu vội rồi đi."
+            }
+          ],
+          "pat": [
+            "have a shave"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a close shave",
+          "def": "a situation where you only just avoid an accident or something bad",
+          "vi": "thoát trong gang tấc, suýt nữa thì toi",
+          "ex": "That was a close shave – the car almost hit us!"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shaver (n)",
+    "shaving (n)",
+    "shaven (adj)",
+    "clean-shaven (adj)",
+    "aftershave (n)"
+  ],
+  "syn": [
+    "trim",
+    "cut"
+  ],
+  "opp": []
+}

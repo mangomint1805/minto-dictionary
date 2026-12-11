@@ -1,0 +1,212 @@
+{
+  "w": "alarm",
+  "uk": "/əˈlɑːm/",
+  "us": "/əˈlɑːrm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: alarms",
+      "senses": [
+        {
+          "gw": "WARNING DEVICE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a machine that makes a loud noise or flashes a light to warn people of danger, fire, a thief, etc.",
+          "vi": "chuông báo động, thiết bị báo động",
+          "ex": [
+            {
+              "en": "The fire alarm went off and everyone left the building.",
+              "vi": "Chuông báo cháy reo và mọi người rời khỏi tòa nhà."
+            },
+            {
+              "en": "Someone tried to open the car and the alarm started ringing.",
+              "vi": "Có người cố mở xe và còi báo động bắt đầu kêu."
+            },
+            {
+              "en": "Please test the smoke alarms once a month.",
+              "vi": "Vui lòng kiểm tra thiết bị báo khói mỗi tháng một lần."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + alarm",
+              "w": [
+                "fire",
+                "smoke",
+                "burglar",
+                "car",
+                "security"
+              ]
+            },
+            {
+              "t": "Động từ + alarm",
+              "w": [
+                "go off",
+                "sound",
+                "set off",
+                "trigger",
+                "switch off"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CLOCK",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a clock or phone function that makes a noise to wake you up at a time you choose",
+          "vi": "đồng hồ báo thức, chuông báo thức",
+          "ex": [
+            {
+              "en": "I set my alarm for six o'clock.",
+              "vi": "Tôi đặt báo thức lúc sáu giờ."
+            },
+            {
+              "en": "I didn't hear the alarm and woke up late.",
+              "vi": "Tôi không nghe thấy chuông báo thức nên dậy muộn."
+            },
+            {
+              "en": "My alarm goes off at the same time every day.",
+              "vi": "Báo thức của tôi reo vào cùng một giờ mỗi ngày."
+            }
+          ],
+          "pat": [
+            "set the alarm for + time"
+          ],
+          "col": [
+            {
+              "t": "Động từ + alarm",
+              "w": [
+                "set",
+                "turn off",
+                "snooze",
+                "hear"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FEAR",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a sudden feeling of fear or worry that something bad might happen",
+          "vi": "sự lo sợ, sự hoảng hốt",
+          "ex": [
+            {
+              "en": "There is no cause for alarm; the problem is small.",
+              "vi": "Không có lý do gì để lo sợ; vấn đề nhỏ thôi."
+            },
+            {
+              "en": "She looked at me in alarm.",
+              "vi": "Cô ấy nhìn tôi đầy hoảng hốt."
+            },
+            {
+              "en": "The news of job cuts caused alarm among staff.",
+              "vi": "Tin cắt giảm nhân sự gây lo sợ trong nhân viên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + alarm",
+              "w": [
+                "cause",
+                "express",
+                "feel"
+              ]
+            },
+            {
+              "t": "Cụm thường gặp",
+              "w": [
+                "in alarm",
+                "cause for alarm",
+                "growing alarm"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WARNING",
+          "lv": "C1",
+          "gram": "[S or U]",
+          "def": "a warning that something bad is happening or will happen",
+          "vi": "lời cảnh báo, tín hiệu báo động",
+          "ex": [
+            {
+              "en": "A neighbour saw the smoke and raised the alarm.",
+              "vi": "Một người hàng xóm thấy khói và báo động cho mọi người."
+            },
+            {
+              "en": "Experts are sounding the alarm about air pollution.",
+              "vi": "Các chuyên gia đang lên tiếng cảnh báo về ô nhiễm không khí."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "false alarm",
+          "def": "a warning about something bad that does not then happen",
+          "vi": "báo động giả",
+          "ex": "Don't worry, it was just a false alarm."
+        },
+        {
+          "p": "raise/sound the alarm",
+          "def": "to warn people that something bad is happening",
+          "vi": "báo động, lên tiếng cảnh báo",
+          "ex": "The guard raised the alarm when he saw the fire."
+        },
+        {
+          "p": "alarm bells ring/start ringing",
+          "def": "you begin to feel that something is wrong",
+          "vi": "bắt đầu thấy có gì đó không ổn",
+          "ex": "Alarm bells started ringing when he asked for my bank details."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "alarmed, alarmed, alarming",
+      "senses": [
+        {
+          "gw": "FRIGHTEN",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make someone feel worried or frightened that something bad might happen",
+          "vi": "làm lo sợ, làm hoảng hốt",
+          "ex": [
+            {
+              "en": "I don't want to alarm you, but the test results are not normal.",
+              "vi": "Tôi không muốn làm anh lo, nhưng kết quả xét nghiệm không bình thường."
+            },
+            {
+              "en": "The sudden noise alarmed the birds.",
+              "vi": "Tiếng động bất ngờ làm lũ chim hoảng sợ."
+            }
+          ],
+          "pat": [
+            "it alarms sb that…",
+            "be alarmed at/by sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "alarmed (adj)",
+    "alarming (adj)",
+    "alarmingly (adv)",
+    "alarmist (adj)"
+  ],
+  "syn": [
+    "warning",
+    "fear",
+    "worry",
+    "frighten"
+  ],
+  "opp": [
+    "calm",
+    "reassure"
+  ],
+  "note": "\"Đặt báo thức\" là set the alarm (for 6 a.m.), không nói \"put the alarm\". alarmed = (người) thấy lo sợ; alarming = (sự việc) đáng lo ngại: an alarming rise in prices."
+}

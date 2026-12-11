@@ -1,0 +1,81 @@
+{
+  "w": "snooze",
+  "uk": "/snuːz/",
+  "us": "/snuːz/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "snoozed, snoozed, snoozing",
+      "senses": [
+        {
+          "gw": "SLEEP",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to sleep lightly for a short time (informal)",
+          "vi": "chợp mắt, ngủ một chút",
+          "ex": [
+            {
+              "en": "The cat was snoozing in the sun.",
+              "vi": "Con mèo đang ngủ dưới nắng."
+            },
+            {
+              "en": "He snoozed on the sofa all afternoon.",
+              "vi": "Anh ấy nằm ngủ trên sofa cả buổi chiều."
+            }
+          ]
+        },
+        {
+          "gw": "ALARM",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to press a button on an alarm so that it stops and rings again a few minutes later",
+          "vi": "tạm tắt (báo thức) để báo lại sau",
+          "ex": [
+            {
+              "en": "I snoozed my alarm three times this morning.",
+              "vi": "Sáng nay tôi bấm báo lại ba lần."
+            },
+            {
+              "en": "Don't snooze it – get up now!",
+              "vi": "Đừng bấm báo lại nữa – dậy ngay đi!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: snoozes",
+      "senses": [
+        {
+          "gw": "SHORT SLEEP",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "a short, light sleep (informal)",
+          "vi": "giấc ngủ ngắn",
+          "ex": [
+            {
+              "en": "I'm going to have a quick snooze before dinner.",
+              "vi": "Tôi sẽ chợp mắt một chút trước bữa tối."
+            },
+            {
+              "en": "Press the snooze button for ten more minutes.",
+              "vi": "Bấm nút báo lại để ngủ thêm mười phút."
+            }
+          ],
+          "pat": [
+            "have a snooze",
+            "snooze button"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "nap",
+    "doze"
+  ],
+  "opp": []
+}

@@ -1,0 +1,153 @@
+{
+  "w": "cough",
+  "uk": "/kɒf/",
+  "us": "/kɑːf/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "coughed, coughed, coughing",
+      "senses": [
+        {
+          "gw": "MAKE A SOUND",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to force air out of your lungs through your throat with a short loud sound, often because you are ill",
+          "vi": "ho",
+          "ex": [
+            {
+              "en": "He was coughing all night because of his cold.",
+              "vi": "Anh ấy ho suốt đêm vì bị cảm."
+            },
+            {
+              "en": "The smoke made everyone cough.",
+              "vi": "Khói làm mọi người ho sặc sụa."
+            },
+            {
+              "en": "She coughed politely to get his attention.",
+              "vi": "Cô ấy hắng giọng một cách lịch sự để anh ấy chú ý."
+            }
+          ],
+          "col": [
+            {
+              "t": "cough + trạng từ",
+              "w": [
+                "badly",
+                "loudly",
+                "violently",
+                "a lot"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BRING UP",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to force something out of your throat or lungs by coughing",
+          "vi": "ho ra (máu, đờm…)",
+          "ex": [
+            {
+              "en": "If you cough up blood, see a doctor at once.",
+              "vi": "Nếu bạn ho ra máu, hãy đi khám ngay."
+            },
+            {
+              "en": "The child coughed up the small toy he had swallowed.",
+              "vi": "Đứa bé ho văng ra món đồ chơi nhỏ đã nuốt."
+            }
+          ],
+          "pat": [
+            "cough up sth",
+            "cough sth up"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "cough up (sth)",
+          "def": "(informal) to give money or information, especially when you do not want to",
+          "vi": "(thân mật) chịu chi tiền, khai ra",
+          "ex": "Come on, cough up! You owe me ten dollars."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: coughs",
+      "senses": [
+        {
+          "gw": "ILLNESS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an illness that makes you cough a lot",
+          "vi": "bệnh ho",
+          "ex": [
+            {
+              "en": "I've had a bad cough for two weeks.",
+              "vi": "Tôi bị ho nặng hai tuần nay."
+            },
+            {
+              "en": "This medicine is good for a dry cough.",
+              "vi": "Thuốc này tốt cho chứng ho khan."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cough",
+              "w": [
+                "bad",
+                "dry",
+                "chesty",
+                "persistent",
+                "nasty"
+              ]
+            },
+            {
+              "t": "Động từ + cough",
+              "w": [
+                "have",
+                "get",
+                "catch",
+                "treat"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SOUND",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the act or sound of coughing",
+          "vi": "tiếng ho, sự hắng giọng",
+          "ex": [
+            {
+              "en": "I heard a cough from the back of the room.",
+              "vi": "Tôi nghe thấy tiếng ho từ cuối phòng."
+            },
+            {
+              "en": "He gave a nervous cough before he started speaking.",
+              "vi": "Anh ấy hắng giọng đầy lo lắng trước khi bắt đầu nói."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "coughs and sneezes",
+          "def": "colds and other minor illnesses that spread easily",
+          "vi": "ho hen, cảm cúm lặt vặt",
+          "ex": "In winter the office is full of coughs and sneezes."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "coughing (n)"
+  ],
+  "syn": [
+    "hack",
+    "clear your throat"
+  ],
+  "opp": [],
+  "note": "cough đọc /kɒf/ (ough = /ɒf/), không đọc \"cau\" hay \"cút\". \"Tôi bị ho\" = I have a cough (có a); \"ho khan\" = a dry cough."
+}

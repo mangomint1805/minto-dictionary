@@ -1,0 +1,106 @@
+{
+  "w": "skate",
+  "uk": "/skeɪt/",
+  "us": "/skeɪt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "skated, skated, skating",
+      "senses": [
+        {
+          "gw": "ON SKATES",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to move along on ice or a smooth surface wearing skates",
+          "vi": "trượt băng, trượt patin",
+          "ex": [
+            {
+              "en": "The children skated around the rink.",
+              "vi": "Bọn trẻ trượt vòng quanh sân băng."
+            },
+            {
+              "en": "Can you skate?",
+              "vi": "Bạn có biết trượt băng không?"
+            }
+          ],
+          "pat": [
+            "go skating"
+          ]
+        },
+        {
+          "gw": "ON SKATEBOARD",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to ride a skateboard",
+          "vi": "trượt ván",
+          "ex": [
+            {
+              "en": "Teenagers skate in the park after school.",
+              "vi": "Thanh thiếu niên trượt ván trong công viên sau giờ học."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "skate over/around sth",
+          "def": "to avoid talking about a problem or deal with it only quickly",
+          "vi": "lướt qua, né tránh (vấn đề)",
+          "ex": "The report skated over the real reasons for the losses."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: skates",
+      "senses": [
+        {
+          "gw": "BOOT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a boot with a thin metal blade or small wheels on the bottom, used for moving quickly on ice or a smooth surface",
+          "vi": "giày trượt (băng hoặc patin)",
+          "ex": [
+            {
+              "en": "I need a new pair of skates.",
+              "vi": "Tôi cần một đôi giày trượt mới."
+            },
+            {
+              "en": "She put on her ice skates and stepped onto the ice.",
+              "vi": "Cô ấy mang giày trượt băng vào rồi bước ra mặt băng."
+            }
+          ],
+          "pat": [
+            "a pair of skates"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + skates",
+              "w": [
+                "ice",
+                "roller",
+                "inline"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "get your skates on",
+          "def": "used to tell someone to hurry (UK, informal)",
+          "vi": "nhanh lên",
+          "ex": "Get your skates on or we'll miss the bus!"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "skater (n)",
+    "skating (n)",
+    "skateboard (n)"
+  ],
+  "syn": [],
+  "opp": []
+}

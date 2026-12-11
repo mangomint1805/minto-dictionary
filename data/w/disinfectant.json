@@ -1,0 +1,49 @@
+{
+  "w": "disinfectant",
+  "uk": "/ˌdɪs.ɪnˈfek.tənt/",
+  "us": "/ˌdɪs.ɪnˈfek.tənt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: disinfectants",
+      "senses": [
+        {
+          "gw": "CHEMICAL",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a chemical liquid that kills bacteria, used for cleaning",
+          "vi": "chất khử trùng, thuốc sát trùng",
+          "ex": [
+            { "en": "Clean the bathroom with disinfectant once a week.", "vi": "Lau nhà tắm bằng chất khử trùng mỗi tuần một lần." },
+            { "en": "The hospital uses a strong disinfectant on all surfaces.", "vi": "Bệnh viện dùng chất khử trùng mạnh cho mọi bề mặt." },
+            { "en": "Hand disinfectant is available at the entrance.", "vi": "Có dung dịch sát khuẩn tay ở lối vào." }
+          ],
+          "col": [
+            { "t": "Tính từ/danh từ + disinfectant", "w": ["strong", "household", "hand", "antibacterial"] },
+            { "t": "Động từ + disinfectant", "w": ["use", "spray", "apply", "clean with"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "KILLING BACTERIA",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "able to kill bacteria",
+          "vi": "có tác dụng khử trùng",
+          "ex": [
+            { "en": "Wipe the table with a disinfectant spray.", "vi": "Lau bàn bằng bình xịt khử trùng." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["disinfect (v)", "disinfection (n)", "infect (v)", "infection (n)"],
+  "syn": ["antiseptic", "sanitizer", "sanitiser (UK)"],
+  "opp": [],
+  "note": "\"disinfectant\" dùng cho bề mặt, đồ vật; \"antiseptic\" dùng lên da, vết thương. Nước rửa tay khô thường gọi là \"hand sanitizer\"."
+}

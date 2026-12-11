@@ -1,0 +1,88 @@
+{
+  "w": "pandemic",
+  "uk": "/pænˈdem.ɪk/",
+  "us": "/pænˈdem.ɪk/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pandemics",
+      "senses": [
+        {
+          "gw": "DISEASE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a disease that spreads across a whole country or the whole world at the same time",
+          "vi": "đại dịch",
+          "ex": [
+            {
+              "en": "Many small businesses closed during the pandemic.",
+              "vi": "Nhiều doanh nghiệp nhỏ đóng cửa trong thời kỳ đại dịch."
+            },
+            {
+              "en": "The government is preparing for a future pandemic.",
+              "vi": "Chính phủ đang chuẩn bị cho một đại dịch trong tương lai."
+            },
+            {
+              "en": "Since the pandemic, more people work from home.",
+              "vi": "Từ sau đại dịch, nhiều người làm việc tại nhà hơn."
+            }
+          ],
+          "pat": [
+            "during/since/after the pandemic"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + pandemic",
+              "w": [
+                "global",
+                "flu",
+                "deadly"
+              ]
+            },
+            {
+              "t": "Động từ + pandemic",
+              "w": [
+                "cause",
+                "fight",
+                "survive",
+                "prepare for"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DISEASE",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "spreading over a whole country or the whole world",
+          "vi": "(thuộc) đại dịch, lan rộng toàn cầu",
+          "ex": [
+            {
+              "en": "Scientists warned of a pandemic flu.",
+              "vi": "Các nhà khoa học cảnh báo về một đợt cúm đại dịch."
+            },
+            {
+              "en": "The virus reached pandemic levels within months.",
+              "vi": "Vi-rút đạt mức đại dịch chỉ trong vài tháng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "epidemic (n)"
+  ],
+  "syn": [
+    "epidemic",
+    "outbreak"
+  ],
+  "opp": [],
+  "note": "outbreak = đợt bùng phát (nhỏ, một vùng); epidemic = dịch (lan rộng trong một vùng/nước); pandemic = đại dịch (nhiều nước, toàn cầu)."
+}

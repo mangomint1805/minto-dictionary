@@ -1,0 +1,100 @@
+{
+  "w": "dice",
+  "uk": "/daɪs/",
+  "us": "/daɪs/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dice",
+      "senses": [
+        {
+          "gw": "GAME",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a small cube with a different number of spots, from one to six, on each side, used in games",
+          "vi": "con xúc xắc, hột xí ngầu",
+          "ex": [
+            {
+              "en": "Roll the dice to see who goes first.",
+              "vi": "Gieo xúc xắc để xem ai đi trước."
+            },
+            {
+              "en": "You need two dice to play this game.",
+              "vi": "Bạn cần hai con xúc xắc để chơi trò này."
+            },
+            {
+              "en": "I rolled a six on my first throw.",
+              "vi": "Lần gieo đầu tiên tôi được mặt sáu."
+            }
+          ],
+          "pat": [
+            "roll/throw the dice"
+          ],
+          "col": [
+            {
+              "t": "Động từ + dice",
+              "w": [
+                "roll",
+                "throw",
+                "shake"
+              ]
+            },
+            {
+              "t": "dice + danh từ",
+              "w": [
+                "game",
+                "roll"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "no dice",
+          "def": "(informal, mainly Anh-Mỹ) used to say that something is not possible or did not succeed",
+          "vi": "không được, vô ích",
+          "ex": "I asked for a refund, but no dice."
+        },
+        {
+          "p": "dice with death",
+          "def": "(Anh-Anh) to do something very dangerous",
+          "vi": "liều mạng, đùa với tử thần",
+          "ex": "Driving that fast in the rain is dicing with death."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "diced, diced, dicing",
+      "senses": [
+        {
+          "gw": "COOKING",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to cut food into small square pieces",
+          "vi": "thái hạt lựu",
+          "ex": [
+            {
+              "en": "Dice the onions and carrots.",
+              "vi": "Thái hạt lựu hành tây và cà rốt."
+            },
+            {
+              "en": "Add the diced potatoes to the soup.",
+              "vi": "Cho khoai tây thái hạt lựu vào nồi súp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "die (n)"
+  ],
+  "syn": [
+    "die"
+  ],
+  "opp": [],
+  "note": "dice vừa là số ít vừa là số nhiều: one dice, two dice. Dạng số ít trang trọng là die (ít dùng). Đi với động từ roll/throw, không nói \"play the dice\"."
+}

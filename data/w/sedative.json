@@ -1,0 +1,96 @@
+{
+  "w": "sedative",
+  "uk": "/ˈsed.ə.tɪv/",
+  "us": "/ˈsed.ə.t̬ɪv/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sedatives",
+      "senses": [
+        {
+          "gw": "DRUG",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a drug that makes you calm or helps you sleep",
+          "vi": "thuốc an thần",
+          "ex": [
+            {
+              "en": "The doctor gave him a sedative to help him sleep.",
+              "vi": "Bác sĩ cho anh ấy thuốc an thần để dễ ngủ."
+            },
+            {
+              "en": "Some sedatives should not be taken with alcohol.",
+              "vi": "Một số thuốc an thần không được uống cùng rượu."
+            },
+            {
+              "en": "She was given a mild sedative before the operation.",
+              "vi": "Cô ấy được cho uống một liều an thần nhẹ trước ca mổ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + sedative",
+              "w": [
+                "take",
+                "give",
+                "prescribe"
+              ]
+            },
+            {
+              "t": "Tính từ + sedative",
+              "w": [
+                "mild",
+                "strong",
+                "powerful"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CALMING",
+          "lv": "C2",
+          "def": "making you feel calm or sleepy",
+          "vi": "có tác dụng an thần, làm dịu",
+          "ex": [
+            {
+              "en": "Some herbal teas have a sedative effect.",
+              "vi": "Một số loại trà thảo mộc có tác dụng an thần."
+            },
+            {
+              "en": "The drug's sedative effects can last for hours.",
+              "vi": "Tác dụng an thần của thuốc có thể kéo dài vài giờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "sedative + danh từ",
+              "w": [
+                "effect",
+                "drug",
+                "properties"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sedate (v)",
+    "sedation (n)"
+  ],
+  "syn": [
+    "tranquillizer",
+    "sleeping pill",
+    "calming"
+  ],
+  "opp": [
+    "stimulant"
+  ]
+}

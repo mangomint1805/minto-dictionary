@@ -1,0 +1,110 @@
+{
+  "w": "x-ray",
+  "uk": "/ˈeks.reɪ/",
+  "us": "/ˈeks.reɪ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: X-rays",
+      "senses": [
+        {
+          "gw": "PICTURE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a photograph that shows the inside of the body, especially the bones, taken with a special kind of energy",
+          "vi": "phim X-quang, ảnh chụp X-quang",
+          "ex": [
+            {
+              "en": "The doctor sent me for an X-ray of my knee.",
+              "vi": "Bác sĩ cho tôi đi chụp X-quang đầu gối."
+            },
+            {
+              "en": "The X-ray showed that his arm was broken.",
+              "vi": "Phim X-quang cho thấy tay anh ấy bị gãy."
+            },
+            {
+              "en": "We need to take a chest X-ray.",
+              "vi": "Chúng tôi cần chụp X-quang ngực."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + X-ray",
+              "w": [
+                "have",
+                "take",
+                "do",
+                "look at",
+                "send sb for"
+              ]
+            },
+            {
+              "t": "danh từ + X-ray",
+              "w": [
+                "chest",
+                "dental"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ENERGY",
+          "lv": "C1",
+          "gram": "[C usually plural]",
+          "def": "a type of energy that can go through solid things and is used to take photographs of the inside of bodies or objects",
+          "vi": "tia X",
+          "ex": [
+            {
+              "en": "X-rays can be harmful if you are exposed to them too often.",
+              "vi": "Tia X có thể gây hại nếu tiếp xúc quá thường xuyên."
+            },
+            {
+              "en": "Bags are checked with X-rays at the airport.",
+              "vi": "Hành lý được soi bằng tia X ở sân bay."
+            }
+          ],
+          "col": [
+            {
+              "t": "X-ray + danh từ",
+              "w": [
+                "machine",
+                "scanner",
+                "department"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "X-rayed, X-rayed, X-raying",
+      "senses": [
+        {
+          "gw": "TAKE A PICTURE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to take an X-ray photograph of something",
+          "vi": "chụp X-quang; soi (bằng tia X)",
+          "ex": [
+            {
+              "en": "They X-rayed my wrist to check for a break.",
+              "vi": "Họ chụp X-quang cổ tay tôi để xem có gãy không."
+            },
+            {
+              "en": "All luggage is X-rayed before it goes on the plane.",
+              "vi": "Tất cả hành lý đều được soi trước khi lên máy bay."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "scan"
+  ],
+  "opp": [],
+  "note": "Thường viết hoa chữ X: X-ray. \"Đi chụp X-quang\" nói là have/get an X-ray, không nói \"take a photo X-ray\"."
+}

@@ -1,0 +1,111 @@
+{
+  "w": "mute",
+  "uk": "/mjuːt/",
+  "us": "/mjuːt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "muted, muted, muting",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to turn off the sound of a phone, computer, TV, etc., or to stop someone's voice being heard in an online meeting",
+          "vi": "tắt tiếng, tắt mic",
+          "ex": [
+            {
+              "en": "Please mute your microphone when you are not speaking.",
+              "vi": "Vui lòng tắt mic khi bạn không nói."
+            },
+            {
+              "en": "I muted the TV to answer the phone.",
+              "vi": "Tôi tắt tiếng TV để nghe điện thoại."
+            },
+            {
+              "en": "You can mute notifications from this group.",
+              "vi": "Bạn có thể tắt thông báo của nhóm này."
+            }
+          ]
+        },
+        {
+          "gw": "MAKE QUIETER",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make a sound or a feeling less strong",
+          "vi": "làm giảm, làm dịu đi",
+          "ex": [
+            {
+              "en": "Thick curtains muted the noise from the street.",
+              "vi": "Rèm dày làm giảm tiếng ồn từ ngoài đường."
+            },
+            {
+              "en": "The news was met with muted reactions.",
+              "vi": "Tin tức được đón nhận với phản ứng khá dè dặt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SILENT",
+          "lv": "C2",
+          "def": "not speaking or not able to be expressed in words",
+          "vi": "im lặng, không nói",
+          "ex": [
+            {
+              "en": "She stood mute while they shouted at her.",
+              "vi": "Cô ấy đứng im lặng trong khi họ quát tháo cô."
+            },
+            {
+              "en": "He watched in mute horror as the car crashed.",
+              "vi": "Anh ấy chết lặng trong kinh hoàng khi chiếc xe đâm sầm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BUTTON",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the function on a phone, computer, etc. that turns the sound off",
+          "vi": "chế độ tắt tiếng, nút tắt tiếng",
+          "ex": [
+            {
+              "en": "Sorry, I was on mute. Can you hear me now?",
+              "vi": "Xin lỗi, tôi đang tắt mic. Giờ bạn nghe được chưa?"
+            },
+            {
+              "en": "Press mute if there is noise in the background.",
+              "vi": "Hãy bấm tắt tiếng nếu có tiếng ồn xung quanh."
+            }
+          ],
+          "pat": [
+            "be on mute",
+            "put sth on mute"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "muted (adj)",
+    "mutely (adv)"
+  ],
+  "syn": [
+    "silence",
+    "silent"
+  ],
+  "opp": [
+    "unmute"
+  ],
+  "note": "Hay gặp trong họp online: You're on mute (Bạn đang tắt mic); unmute = bật mic lên. Gọi người khiếm khuyết là \"mute\" (câm) có thể gây xúc phạm; nên nói \"unable to speak\"."
+}

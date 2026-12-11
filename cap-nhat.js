@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11-kenh-tuthongdung', date: '11/12/2026', title: 'Thêm 884 từ quen thuộc trong đời sống', items: [
+    'Từ điển có thêm 884 từ quen thuộc mà trước đây còn thiếu: đồ dùng trong nhà, món ăn, trái cây, quần áo, gia đình, cơ thể, sức khoẻ, cảm xúc, thể thao… như apple, banana, daughter, tooth, kettle, cardigan, sprain, delighted.',
+    'Có thêm các tính từ hay gặp như swollen, stunned, scattered, acclaimed.',
+    'Mỗi từ có nghĩa theo bậc CEFR, ví dụ kèm dịch, cấu trúc, từ hay đi kèm và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-11f', date: '11/12/2026', title: 'Từ điển đã vượt 7.000 từ', items: [
     'Từ điển giờ có hơn 7.200 từ có mục đầy đủ, nhiều hơn danh sách gần 7.000 từ cho người học của Cambridge.',
     'Đợt từ thông dụng này thêm khoảng 2.250 từ, kể cả những từ nhỏ mà quan trọng như the, be, do, have, can, will, would, which, although, while, ever, neither.',

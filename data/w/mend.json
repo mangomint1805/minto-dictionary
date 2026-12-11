@@ -1,0 +1,89 @@
+{
+  "w": "mend",
+  "uk": "/mend/",
+  "us": "/mend/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "mended, mended, mending",
+      "senses": [
+        {
+          "gw": "REPAIR",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to repair something that is broken, torn or not working",
+          "vi": "sửa, vá",
+          "ex": [
+            {
+              "en": "Can you mend this hole in my shirt?",
+              "vi": "Bạn vá giúp tôi chỗ thủng trên áo được không?"
+            },
+            {
+              "en": "Dad mended the broken fence last weekend.",
+              "vi": "Cuối tuần trước bố đã sửa cái hàng rào bị hỏng."
+            },
+            {
+              "en": "I need to get my shoes mended.",
+              "vi": "Tôi cần mang giày đi sửa."
+            }
+          ],
+          "pat": [
+            "get/have sth mended"
+          ]
+        },
+        {
+          "gw": "IMPROVE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to improve a bad situation, especially a relationship after an argument",
+          "vi": "hàn gắn, cải thiện",
+          "ex": [
+            {
+              "en": "They are trying to mend their marriage.",
+              "vi": "Họ đang cố hàn gắn cuộc hôn nhân."
+            },
+            {
+              "en": "The two countries want to mend relations.",
+              "vi": "Hai nước muốn cải thiện quan hệ."
+            }
+          ],
+          "col": [
+            {
+              "t": "mend + danh từ",
+              "w": [
+                "relations",
+                "a relationship",
+                "a friendship",
+                "fences"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be on the mend",
+          "def": "to be getting better after an illness or a difficult time",
+          "vi": "đang bình phục, đang khá lên",
+          "ex": "She had the flu last week, but she's on the mend now."
+        },
+        {
+          "p": "mend (your) fences",
+          "def": "to become friendly with someone again after an argument",
+          "vi": "làm lành, hòa giải",
+          "ex": "He called his brother to mend fences after their argument."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "repair",
+    "fix"
+  ],
+  "opp": [
+    "break"
+  ],
+  "note": "mend hay dùng cho quần áo, đồ dùng đơn giản (nhất là Anh-Anh); với máy móc, xe cộ thường dùng repair hoặc fix. Người Mỹ ít dùng mend, chủ yếu nói fix."
+}

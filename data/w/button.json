@@ -1,0 +1,173 @@
+{
+  "w": "button",
+  "uk": "/ˈbʌt.ən/",
+  "us": "/ˈbʌt̬.ən/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: buttons",
+      "senses": [
+        {
+          "gw": "ON CLOTHES",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a small round object that you push through a hole to fasten a shirt, coat, etc.",
+          "vi": "cúc áo, nút áo",
+          "ex": [
+            {
+              "en": "A button has come off my coat.",
+              "vi": "Áo khoác của tôi bị đứt một cái cúc."
+            },
+            {
+              "en": "Can you sew this button back on?",
+              "vi": "Bạn khâu lại cái cúc này giúp tôi được không?"
+            },
+            {
+              "en": "He did up the top button of his shirt.",
+              "vi": "Anh ấy cài cúc trên cùng của áo sơ mi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + button",
+              "w": [
+                "do up",
+                "undo",
+                "sew on",
+                "lose"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON A MACHINE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a small part of a machine or device that you press to make it work",
+          "vi": "nút bấm",
+          "ex": [
+            {
+              "en": "Press the green button to start the machine.",
+              "vi": "Nhấn nút xanh để khởi động máy."
+            },
+            {
+              "en": "Push the button for the fifth floor.",
+              "vi": "Bấm nút tầng năm đi."
+            },
+            {
+              "en": "The remote control has too many buttons.",
+              "vi": "Cái điều khiển từ xa có quá nhiều nút."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + button",
+              "w": [
+                "press",
+                "push",
+                "hit",
+                "hold down"
+              ]
+            },
+            {
+              "t": "Danh từ + button",
+              "w": [
+                "start",
+                "power",
+                "stop",
+                "reset",
+                "call"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON SCREEN",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a small picture or word on a computer or phone screen that you click or touch to make something happen",
+          "vi": "nút (trên màn hình)",
+          "ex": [
+            {
+              "en": "Click the 'Submit' button at the bottom of the page.",
+              "vi": "Nhấp vào nút 'Gửi' ở cuối trang."
+            },
+            {
+              "en": "Tap the back button to return to the menu.",
+              "vi": "Chạm nút quay lại để trở về menu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + button",
+              "w": [
+                "click",
+                "tap",
+                "select"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at the touch/push of a button",
+          "def": "very easily, just by pressing a button",
+          "vi": "chỉ cần bấm một nút (rất dễ dàng)",
+          "ex": "You can order food at the touch of a button."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "buttoned, buttoned, buttoning",
+      "senses": [
+        {
+          "gw": "FASTEN",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to fasten something with buttons, or to be fastened with buttons",
+          "vi": "cài cúc, cài nút",
+          "ex": [
+            {
+              "en": "Button your coat — it's freezing outside.",
+              "vi": "Cài cúc áo khoác vào, ngoài trời lạnh cóng."
+            },
+            {
+              "en": "This dress buttons at the back.",
+              "vi": "Chiếc váy này cài cúc ở phía sau."
+            },
+            {
+              "en": "He buttoned up his jacket and left.",
+              "vi": "Anh ấy cài kín áo khoác rồi đi."
+            }
+          ],
+          "pat": [
+            "button (up) sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "button (sth) up",
+          "def": "to fasten all the buttons on a piece of clothing",
+          "vi": "cài kín cúc áo",
+          "ex": "Button up your shirt properly."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "unbutton (v)",
+    "buttonhole (n)"
+  ],
+  "syn": [
+    "switch (n)",
+    "key (n)"
+  ],
+  "opp": [
+    "unbutton (v)"
+  ],
+  "note": "Cài cúc: do up / button (up); cởi cúc: undo / unbutton. Bấm nút: press / push / click a button (không nói \"open the button\")."
+}

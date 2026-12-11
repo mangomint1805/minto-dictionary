@@ -1,0 +1,135 @@
+{
+  "w": "zip",
+  "uk": "/zɪp/",
+  "us": "/zɪp/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: zips",
+      "senses": [
+        {
+          "gw": "FASTENER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(UK) a long metal or plastic fastener with two rows of teeth that you pull together to close clothes, bags, etc.",
+          "vi": "khóa kéo, phéc-mơ-tuya",
+          "ex": [
+            {
+              "en": "The zip on my jacket is broken.",
+              "vi": "Khóa kéo áo khoác của tôi bị hỏng."
+            },
+            {
+              "en": "Can you do up my zip at the back?",
+              "vi": "Kéo giúp tôi khóa phía sau được không?"
+            },
+            {
+              "en": "This bag has a zip pocket on the side.",
+              "vi": "Túi này có ngăn khóa kéo ở bên hông."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + zip",
+              "w": [
+                "do up",
+                "undo",
+                "pull up",
+                "pull down"
+              ]
+            },
+            {
+              "t": "zip + động từ",
+              "w": [
+                "is stuck",
+                "is broken"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "zip code",
+          "def": "(US) a group of numbers at the end of an address that helps the post office deliver mail",
+          "vi": "mã bưu chính (Mỹ)",
+          "ex": "Please enter your zip code to see delivery times."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "zipped, zipped, zipping",
+      "senses": [
+        {
+          "gw": "FASTEN",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to close something with a zip",
+          "vi": "kéo khóa",
+          "ex": [
+            {
+              "en": "Zip up your coat, it's windy.",
+              "vi": "Kéo khóa áo khoác lên, trời gió đấy."
+            },
+            {
+              "en": "She zipped the bag shut.",
+              "vi": "Cô ấy kéo khóa túi lại."
+            }
+          ],
+          "pat": [
+            "zip (up) sth"
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make a computer file smaller so that it is easier to store or send",
+          "vi": "nén (tệp)",
+          "ex": [
+            {
+              "en": "Zip the photos before you email them.",
+              "vi": "Hãy nén ảnh lại trước khi gửi email."
+            },
+            {
+              "en": "I zipped all the documents into one file.",
+              "vi": "Tôi đã nén tất cả tài liệu vào một tệp."
+            }
+          ]
+        },
+        {
+          "gw": "MOVE FAST",
+          "lv": "C1",
+          "gram": "[I usually + adv/prep]",
+          "def": "to move somewhere very quickly",
+          "vi": "lao vút, chạy vèo",
+          "ex": [
+            {
+              "en": "Cars zipped past us on the motorway.",
+              "vi": "Xe cộ lao vút qua chúng tôi trên đường cao tốc."
+            },
+            {
+              "en": "She zipped through her homework in twenty minutes.",
+              "vi": "Cô ấy làm vèo xong bài tập trong hai mươi phút."
+            }
+          ],
+          "pat": [
+            "zip past/through/along sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "unzip (v)",
+    "zipper (n)"
+  ],
+  "syn": [
+    "zipper (Anh-Mỹ)"
+  ],
+  "opp": [
+    "unzip (v)"
+  ],
+  "note": "Khóa kéo: Anh-Anh nói zip, Anh-Mỹ nói zipper. Kéo khóa lên: do up / zip up; kéo xuống: undo / unzip. Tệp nén .zip cũng từ nghĩa 'nén' này."
+}

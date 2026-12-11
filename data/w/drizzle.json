@@ -1,0 +1,116 @@
+{
+  "w": "drizzle",
+  "uk": "/ˈdrɪz.əl/",
+  "us": "/ˈdrɪz.əl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "RAIN",
+          "lv": "B2",
+          "gram": "[U or S]",
+          "def": "light rain that falls in very small drops",
+          "vi": "mưa phùn, mưa lâm râm",
+          "ex": [
+            {
+              "en": "The day started with a light drizzle.",
+              "vi": "Ngày hôm đó bắt đầu bằng một cơn mưa phùn nhẹ."
+            },
+            {
+              "en": "We walked home through the cold drizzle.",
+              "vi": "Chúng tôi đi bộ về nhà trong mưa phùn lạnh."
+            },
+            {
+              "en": "Hanoi winters are often grey, with drizzle for days.",
+              "vi": "Mùa đông Hà Nội thường xám xịt, mưa phùn nhiều ngày liền."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + drizzle",
+              "w": [
+                "light",
+                "fine",
+                "steady",
+                "cold"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COOKING",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a small amount of liquid poured over food in a thin line",
+          "vi": "một ít (dầu, sốt) rưới lên",
+          "ex": [
+            {
+              "en": "Finish the salad with a drizzle of olive oil.",
+              "vi": "Rưới thêm một ít dầu ô liu lên món salad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "drizzled, drizzled, drizzling",
+      "senses": [
+        {
+          "gw": "RAIN",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "if it drizzles, light rain falls in very small drops",
+          "vi": "mưa phùn, mưa lâm râm",
+          "ex": [
+            {
+              "en": "It was drizzling when we left the house.",
+              "vi": "Trời đang mưa phùn khi chúng tôi ra khỏi nhà."
+            },
+            {
+              "en": "It drizzled all afternoon.",
+              "vi": "Trời mưa lâm râm suốt buổi chiều."
+            }
+          ],
+          "pat": [
+            "it drizzles"
+          ]
+        },
+        {
+          "gw": "COOKING",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to pour a small amount of liquid slowly over food in a thin line",
+          "vi": "rưới (một ít)",
+          "ex": [
+            {
+              "en": "Drizzle the honey over the pancakes.",
+              "vi": "Rưới mật ong lên bánh kếp."
+            },
+            {
+              "en": "Drizzle a little lemon juice over the fish before serving.",
+              "vi": "Rưới một ít nước cốt chanh lên cá trước khi dọn ra."
+            }
+          ],
+          "pat": [
+            "drizzle sth over/on sth",
+            "drizzle sth with sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "drizzly (adj)"
+  ],
+  "syn": [
+    "shower",
+    "spit",
+    "pour"
+  ],
+  "opp": [],
+  "note": "drizzle = mưa phùn (rất nhẹ, hạt nhỏ); shower = mưa rào (ngắn); downpour = mưa như trút."
+}

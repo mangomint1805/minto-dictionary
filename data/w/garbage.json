@@ -1,0 +1,48 @@
+{
+  "w": "garbage",
+  "uk": "/ˈɡɑː.bɪdʒ/",
+  "us": "/ˈɡɑːr.bɪdʒ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "WASTE",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "(mainly US) things that you throw away, such as food, paper and packaging",
+          "vi": "rác, rác thải",
+          "ex": [
+            { "en": "Can you take out the garbage before you leave?", "vi": "Bạn đem rác ra ngoài trước khi đi được không?" },
+            { "en": "The garbage is collected every Tuesday.", "vi": "Rác được thu gom vào mỗi thứ Ba." },
+            { "en": "Please put your garbage in the bins provided.", "vi": "Vui lòng bỏ rác vào các thùng được đặt sẵn." }
+          ],
+          "col": [
+            { "t": "Động từ + garbage", "w": ["take out", "collect", "throw away", "dump", "sort"] },
+            { "t": "garbage + danh từ", "w": ["can", "bag", "truck", "collection", "disposal"] }
+          ]
+        },
+        {
+          "gw": "NONSENSE",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "(informal) ideas, statements or things that are stupid, wrong or of very bad quality",
+          "vi": "chuyện vớ vẩn, thứ rác rưởi",
+          "ex": [
+            { "en": "Don't listen to him – he's talking garbage.", "vi": "Đừng nghe anh ta, toàn nói chuyện vớ vẩn." },
+            { "en": "Most of the shows on TV tonight are garbage.", "vi": "Phần lớn chương trình trên TV tối nay toàn là rác." }
+          ]
+        }
+      ],
+      "phr": [
+        { "p": "garbage in, garbage out", "def": "if you put bad information into a system, you will get bad results", "vi": "đầu vào tệ thì kết quả cũng tệ", "ex": "Check the data carefully – garbage in, garbage out." }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": ["rubbish (UK)", "trash (US)", "waste", "litter"],
+  "opp": [],
+  "note": "\"garbage\" KHÔNG đếm được: KHÔNG nói \"a garbage\" hay \"garbages\" → nói some garbage, a bag of garbage. Anh-Mỹ: garbage/trash; Anh-Anh: rubbish. \"litter\" là rác vứt bừa ngoài đường."
+}

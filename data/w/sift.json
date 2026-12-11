@@ -1,0 +1,82 @@
+{
+  "w": "sift",
+  "uk": "/sɪft/",
+  "us": "/sɪft/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "sifted, sifted, sifting",
+      "senses": [
+        {
+          "gw": "FLOUR",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put flour, sugar, etc. through a sieve to remove lumps or large pieces",
+          "vi": "rây (bột)",
+          "ex": [
+            {
+              "en": "Sift the flour and cocoa into a large bowl.",
+              "vi": "Rây bột mì và bột ca cao vào một cái tô lớn."
+            },
+            {
+              "en": "Sift the icing sugar over the cake.",
+              "vi": "Rây đường bột lên mặt bánh."
+            }
+          ],
+          "pat": [
+            "sift sth into/over sth"
+          ]
+        },
+        {
+          "gw": "EXAMINE",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to look carefully through a large amount of information to find what is useful or important",
+          "vi": "sàng lọc, xem xét kỹ",
+          "ex": [
+            {
+              "en": "Police are sifting through the evidence.",
+              "vi": "Cảnh sát đang xem xét kỹ các bằng chứng."
+            },
+            {
+              "en": "It took weeks to sift through all the job applications.",
+              "vi": "Mất nhiều tuần mới sàng lọc hết các đơn xin việc."
+            },
+            {
+              "en": "We need to sift the facts from the rumours.",
+              "vi": "Chúng ta cần lọc ra sự thật giữa những tin đồn."
+            }
+          ],
+          "pat": [
+            "sift through sth",
+            "sift sth from sth"
+          ],
+          "col": [
+            {
+              "t": "sift through + danh từ",
+              "w": [
+                "evidence",
+                "data",
+                "applications",
+                "documents",
+                "information"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sieve (n)",
+    "sifter (n)"
+  ],
+  "syn": [
+    "sieve",
+    "examine",
+    "go through",
+    "filter"
+  ],
+  "opp": []
+}

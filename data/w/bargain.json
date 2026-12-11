@@ -1,0 +1,73 @@
+{
+  "w": "bargain",
+  "uk": "/ˈbɑː.ɡɪn/",
+  "us": "/ˈbɑːr.ɡɪn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bargains",
+      "senses": [
+        {
+          "gw": "CHEAP",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "something that you buy for less than its usual price, or that is very good value",
+          "vi": "món hời, hàng giá rẻ",
+          "ex": [
+            { "en": "This jacket was a real bargain – only £20!", "vi": "Chiếc áo khoác này đúng là món hời, chỉ 20 bảng!" },
+            { "en": "You can find great bargains in the January sales.", "vi": "Bạn có thể săn được nhiều món hời trong đợt giảm giá tháng Một." },
+            { "en": "At that price, the car is a bargain.", "vi": "Với giá đó thì chiếc xe là món hời." }
+          ],
+          "col": [
+            { "t": "Tính từ + bargain", "w": ["real", "great", "good", "absolute"] },
+            { "t": "Động từ + bargain", "w": ["get", "find", "pick up", "look for", "hunt for"] }
+          ]
+        },
+        {
+          "gw": "AGREEMENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an agreement in which two people or groups each promise to do something for the other",
+          "vi": "thoả thuận, giao kèo",
+          "ex": [
+            { "en": "We made a bargain: I cook and he washes up.", "vi": "Chúng tôi giao kèo: tôi nấu ăn, anh ấy rửa bát." },
+            { "en": "The union struck a bargain with management over pay.", "vi": "Công đoàn đã đạt được thoả thuận với ban lãnh đạo về lương." }
+          ],
+          "col": [
+            { "t": "Động từ + bargain", "w": ["make", "strike", "drive", "keep"] }
+          ]
+        }
+      ],
+      "phr": [
+        { "p": "drive a hard bargain", "def": "to argue firmly to get a very good deal for yourself", "vi": "mặc cả rất gắt, đòi điều kiện có lợi", "ex": "The supplier drives a hard bargain, but their quality is excellent." },
+        { "p": "into the bargain", "def": "as well as everything else", "vi": "hơn nữa, thêm vào đó", "ex": "The hotel was cheap, and it had a great view into the bargain." }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bargained, bargained, bargaining",
+      "senses": [
+        {
+          "gw": "DISCUSS PRICE",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to discuss the price or conditions of something with someone so that you reach an agreement",
+          "vi": "mặc cả, trả giá, thương lượng",
+          "ex": [
+            { "en": "Tourists often bargain with street sellers.", "vi": "Khách du lịch thường trả giá với người bán hàng rong." },
+            { "en": "The workers are bargaining for better pay.", "vi": "Công nhân đang thương lượng để được trả lương cao hơn." }
+          ],
+          "pat": ["bargain with sb", "bargain for/over sth"]
+        }
+      ],
+      "phr": [
+        { "p": "bargain for/on sth", "def": "to expect something to happen (usually used in negatives)", "vi": "lường trước, tính đến", "ex": "The trip took longer than we had bargained for." }
+      ]
+    }
+  ],
+  "fam": ["bargaining (n)"],
+  "syn": ["deal", "steal", "haggle (v)", "negotiate (v)"],
+  "opp": ["rip-off"],
+  "note": "Phát âm /ˈbɑː.ɡɪn/ (\"bá-gin\"), âm cuối KHÔNG đọc \"gein\". Khi nói \"món hời\", dùng a bargain (đếm được): It's a bargain! — KHÔNG nói \"It's very bargain\"."
+}

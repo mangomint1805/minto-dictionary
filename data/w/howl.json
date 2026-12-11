@@ -1,0 +1,117 @@
+{
+  "w": "howl",
+  "uk": "/haʊl/",
+  "us": "/haʊl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "howled, howled, howling",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(of a dog or wolf) to make a long, loud, high crying sound",
+          "vi": "hú, tru (chó, sói)",
+          "ex": [
+            {
+              "en": "We could hear wolves howling in the hills.",
+              "vi": "Chúng tôi nghe thấy tiếng sói hú trên đồi."
+            },
+            {
+              "en": "The dog howled all night when we left it alone.",
+              "vi": "Con chó tru suốt đêm khi chúng tôi để nó ở nhà một mình."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + trạng từ",
+              "w": [
+                "loudly",
+                "all night",
+                "at the moon"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to cry, shout or laugh very loudly",
+          "vi": "gào khóc, la hét; cười ầm lên",
+          "ex": [
+            {
+              "en": "The baby howled until his mother picked him up.",
+              "vi": "Em bé gào khóc cho đến khi mẹ bế lên."
+            },
+            {
+              "en": "The audience howled with laughter at his jokes.",
+              "vi": "Khán giả cười ầm lên vì những câu đùa của anh ấy."
+            }
+          ],
+          "pat": [
+            "howl with laughter/pain/rage"
+          ]
+        },
+        {
+          "gw": "WIND",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of the wind) to make a long, loud sound when blowing strongly",
+          "vi": "rít, gào (gió)",
+          "ex": [
+            {
+              "en": "The wind howled outside the windows all night.",
+              "vi": "Gió rít ngoài cửa sổ suốt đêm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: howls",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a long, loud cry made by an animal or a person",
+          "vi": "tiếng hú, tiếng gào",
+          "ex": [
+            {
+              "en": "The howl of a wolf woke me up.",
+              "vi": "Tiếng sói hú đánh thức tôi dậy."
+            },
+            {
+              "en": "He let out a howl of pain when he hit his toe.",
+              "vi": "Anh ấy kêu lên một tiếng đau đớn khi vấp ngón chân."
+            }
+          ],
+          "pat": [
+            "a howl of pain/laughter/protest"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "howls of protest",
+          "def": "strong, loud complaints from many people",
+          "vi": "làn sóng phản đối dữ dội",
+          "ex": "The new tax was met with howls of protest."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "howling (adj)"
+  ],
+  "syn": [
+    "wail",
+    "cry",
+    "scream"
+  ],
+  "opp": []
+}

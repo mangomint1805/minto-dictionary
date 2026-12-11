@@ -1,0 +1,154 @@
+{
+  "w": "wound",
+  "uk": "/wuːnd/",
+  "us": "/wuːnd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: wounds",
+      "senses": [
+        {
+          "gw": "INJURY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an injury where the skin is cut or torn, often by a knife, gun or other weapon",
+          "vi": "vết thương",
+          "ex": [
+            {
+              "en": "The soldier had a deep wound in his leg.",
+              "vi": "Người lính bị một vết thương sâu ở chân."
+            },
+            {
+              "en": "Clean the wound carefully before you cover it.",
+              "vi": "Hãy rửa sạch vết thương cẩn thận trước khi băng lại."
+            },
+            {
+              "en": "He died from his wounds two days later.",
+              "vi": "Hai ngày sau anh ấy qua đời vì các vết thương."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + wound",
+              "w": [
+                "deep",
+                "serious",
+                "minor",
+                "open",
+                "fatal"
+              ]
+            },
+            {
+              "t": "Động từ + wound",
+              "w": [
+                "clean",
+                "treat",
+                "dress",
+                "suffer",
+                "heal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HURT FEELINGS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "emotional pain that someone feels because of something bad that happened",
+          "vi": "vết thương lòng, nỗi đau tinh thần",
+          "ex": [
+            {
+              "en": "The divorce left deep wounds in the family.",
+              "vi": "Cuộc ly hôn để lại những vết thương sâu sắc trong gia đình."
+            },
+            {
+              "en": "It took years for the old wounds to heal.",
+              "vi": "Phải mất nhiều năm những vết thương cũ mới lành."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "rub salt into the wound",
+          "def": "to make a bad situation even worse for someone",
+          "vi": "xát muối vào vết thương",
+          "ex": "He lost the game, and then his friends rubbed salt into the wound by laughing at him."
+        },
+        {
+          "p": "reopen old wounds",
+          "def": "to make someone remember something painful from the past",
+          "vi": "khơi lại nỗi đau cũ",
+          "ex": "I don't want to reopen old wounds by talking about the accident."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "wounded, wounded, wounding",
+      "senses": [
+        {
+          "gw": "INJURE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to injure someone, especially with a knife, gun or other weapon",
+          "vi": "làm bị thương",
+          "ex": [
+            {
+              "en": "Two police officers were wounded in the attack.",
+              "vi": "Hai cảnh sát bị thương trong vụ tấn công."
+            },
+            {
+              "en": "The bullet wounded him in the shoulder.",
+              "vi": "Viên đạn làm anh ấy bị thương ở vai."
+            }
+          ],
+          "pat": [
+            "be wounded in sth",
+            "wound sb in the arm/leg/…"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + wound",
+              "w": [
+                "badly",
+                "seriously",
+                "fatally",
+                "slightly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UPSET",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to hurt someone's feelings",
+          "vi": "làm tổn thương (tình cảm)",
+          "ex": [
+            {
+              "en": "His cruel words wounded her deeply.",
+              "vi": "Những lời tàn nhẫn của anh ấy làm cô ấy tổn thương sâu sắc."
+            },
+            {
+              "en": "She felt wounded when nobody remembered her birthday.",
+              "vi": "Cô ấy thấy tổn thương khi không ai nhớ sinh nhật mình."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wounded (adj)"
+  ],
+  "syn": [
+    "injury",
+    "cut",
+    "injure",
+    "hurt"
+  ],
+  "opp": [],
+  "note": "wound /wuːnd/ (vết thương) khác wound /waʊnd/ là quá khứ của wind (quấn, lên dây). wound thường do dao, súng; bị thương vì tai nạn, chơi thể thao thì dùng injure/injured."
+}

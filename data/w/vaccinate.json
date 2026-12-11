@@ -1,0 +1,60 @@
+{
+  "w": "vaccinate",
+  "uk": "/ˈvæk.sɪ.neɪt/",
+  "us": "/ˈvæk.sə.neɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "vaccinated, vaccinated, vaccinating",
+      "senses": [
+        {
+          "gw": "GIVE A VACCINE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to give someone a vaccine to protect them against a disease",
+          "vi": "tiêm vắc-xin, tiêm phòng (cho ai)",
+          "ex": [
+            {
+              "en": "All children should be vaccinated against polio.",
+              "vi": "Tất cả trẻ em nên được tiêm phòng bại liệt."
+            },
+            {
+              "en": "Have you been vaccinated yet?",
+              "vi": "Bạn đã được tiêm vắc-xin chưa?"
+            },
+            {
+              "en": "Nurses vaccinated over 500 people in one day.",
+              "vi": "Các y tá đã tiêm cho hơn 500 người trong một ngày."
+            }
+          ],
+          "pat": [
+            "vaccinate sb against sth",
+            "be/get vaccinated"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + vaccinated",
+              "w": [
+                "fully",
+                "partly",
+                "already"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "vaccine (n)",
+    "vaccination (n)",
+    "unvaccinated (adj)"
+  ],
+  "syn": [
+    "immunize",
+    "inoculate"
+  ],
+  "opp": [],
+  "note": "Thường dùng ở thể bị động: \"I got vaccinated\" (tôi đã được tiêm), không nói \"I vaccinated\"."
+}

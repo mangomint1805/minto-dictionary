@@ -1,0 +1,121 @@
+{
+  "w": "ache",
+  "uk": "/eɪk/",
+  "us": "/eɪk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "ached, ached, aching",
+      "senses": [
+        {
+          "gw": "HURT",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to feel a pain that is not strong but continues for a long time",
+          "vi": "đau âm ỉ, nhức",
+          "ex": [
+            {
+              "en": "My legs ache after that long walk.",
+              "vi": "Chân tôi đau nhức sau chuyến đi bộ dài đó."
+            },
+            {
+              "en": "My whole body aches because of the flu.",
+              "vi": "Cả người tôi đau nhức vì bị cúm."
+            },
+            {
+              "en": "Her eyes were aching from looking at the screen all day.",
+              "vi": "Mắt cô ấy nhức vì nhìn màn hình cả ngày."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + ache",
+              "w": [
+                "head",
+                "back",
+                "legs",
+                "muscles",
+                "whole body"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WANT",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to want something or someone very much",
+          "vi": "khao khát, mong mỏi",
+          "ex": [
+            {
+              "en": "She was aching to see her family again.",
+              "vi": "Cô ấy khao khát được gặp lại gia đình."
+            },
+            {
+              "en": "He ached for a quiet life in the countryside.",
+              "vi": "Anh ấy mong mỏi một cuộc sống yên bình ở nông thôn."
+            }
+          ],
+          "pat": [
+            "ache to do sth",
+            "ache for sth/sb"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: aches",
+      "senses": [
+        {
+          "gw": "PAIN",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a pain that is not strong but continues for a long time",
+          "vi": "cơn đau âm ỉ, sự nhức mỏi",
+          "ex": [
+            {
+              "en": "I have a dull ache in my lower back.",
+              "vi": "Tôi bị đau âm ỉ ở vùng thắt lưng."
+            },
+            {
+              "en": "The ache in his shoulder went away after a few days.",
+              "vi": "Cơn đau ở vai anh ấy hết sau vài ngày."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + ache",
+              "w": [
+                "dull",
+                "constant",
+                "slight",
+                "nagging"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "aches and pains",
+          "def": "small pains that you feel in different parts of your body",
+          "vi": "đau nhức lặt vặt",
+          "ex": "At my age, you get a lot of aches and pains."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "achy (adj)",
+    "aching (adj)"
+  ],
+  "syn": [
+    "pain",
+    "hurt",
+    "throb"
+  ],
+  "opp": [],
+  "note": "ache đọc /eɪk/ (âm cuối là /k/, không phải /tʃ/). ache hay ghép với bộ phận cơ thể: headache, toothache, backache, stomachache, earache."
+}

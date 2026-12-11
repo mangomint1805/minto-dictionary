@@ -1,0 +1,126 @@
+{
+  "w": "fuse",
+  "uk": "/fjuːz/",
+  "us": "/fjuːz/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fuses",
+      "senses": [
+        {
+          "gw": "ELECTRICAL",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small safety part in an electrical system that melts and stops the electricity if too much flows through it",
+          "vi": "cầu chì",
+          "ex": [
+            {
+              "en": "The lights went out because a fuse had blown.",
+              "vi": "Đèn tắt vì cầu chì bị cháy."
+            },
+            {
+              "en": "You need to replace the fuse in this plug.",
+              "vi": "Bạn cần thay cầu chì trong phích cắm này."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + fuse",
+              "w": [
+                "blow",
+                "change",
+                "replace",
+                "fit"
+              ]
+            },
+            {
+              "t": "fuse + danh từ",
+              "w": [
+                "box",
+                "wire"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON A BOMB",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a string or tube that you light at one end to make a bomb or firework explode",
+          "vi": "ngòi nổ, kíp nổ",
+          "ex": [
+            {
+              "en": "He lit the fuse and ran.",
+              "vi": "Anh ta châm ngòi rồi bỏ chạy."
+            },
+            {
+              "en": "The fuse was too short to give them time to escape.",
+              "vi": "Ngòi nổ quá ngắn nên họ không kịp chạy thoát."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "have a short fuse",
+          "def": "to get angry very quickly and easily",
+          "vi": "nóng tính, dễ nổi nóng",
+          "ex": "Be careful what you say — the manager has a short fuse."
+        },
+        {
+          "p": "blow a fuse",
+          "def": "(informal) to suddenly become very angry",
+          "vi": "nổi trận lôi đình, nổi điên",
+          "ex": "Dad blew a fuse when he saw the phone bill."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "fused, fused, fusing",
+      "senses": [
+        {
+          "gw": "JOIN",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to join or combine two or more things so that they become one",
+          "vi": "hợp nhất, kết hợp, liên kết",
+          "ex": [
+            {
+              "en": "Her music fuses traditional Vietnamese instruments with modern pop.",
+              "vi": "Âm nhạc của cô ấy kết hợp nhạc cụ truyền thống Việt Nam với nhạc pop hiện đại."
+            },
+            {
+              "en": "The broken bones fused together as they healed.",
+              "vi": "Những đoạn xương gãy liền lại với nhau khi lành."
+            },
+            {
+              "en": "The two small companies fused to form one large firm.",
+              "vi": "Hai công ty nhỏ sáp nhập thành một công ty lớn."
+            }
+          ],
+          "pat": [
+            "fuse sth with sth",
+            "fuse (together)",
+            "fuse with sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fusion (n)",
+    "fuse box (n)"
+  ],
+  "syn": [
+    "combine",
+    "merge",
+    "join",
+    "blend"
+  ],
+  "opp": [
+    "separate",
+    "split"
+  ]
+}

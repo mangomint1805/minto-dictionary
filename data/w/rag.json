@@ -1,0 +1,72 @@
+{
+  "w": "rag",
+  "uk": "/ræɡ/",
+  "us": "/ræɡ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rags",
+      "senses": [
+        {
+          "gw": "CLOTH",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a piece of old cloth, used especially for cleaning things",
+          "vi": "giẻ lau, mảnh vải vụn",
+          "ex": [
+            { "en": "He wiped the oil off his hands with a rag.", "vi": "Anh ấy lau dầu trên tay bằng một miếng giẻ." },
+            { "en": "Use an old T-shirt as a cleaning rag.", "vi": "Dùng chiếc áo phông cũ làm giẻ lau." }
+          ],
+          "col": [
+            { "t": "Tính từ + rag", "w": ["old", "dirty", "damp", "oily", "clean"] }
+          ]
+        },
+        {
+          "gw": "OLD CLOTHES",
+          "lv": "C1",
+          "gram": "[plural]",
+          "def": "old clothes that are torn and in very bad condition",
+          "vi": "quần áo rách rưới",
+          "ex": [
+            { "en": "The children were dressed in rags.", "vi": "Bọn trẻ mặc quần áo rách rưới." }
+          ],
+          "pat": ["in rags"]
+        },
+        {
+          "gw": "NEWSPAPER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(informal) a newspaper that you think is of low quality",
+          "vi": "tờ báo lá cải",
+          "ex": [
+            { "en": "Don't believe what you read in that local rag.", "vi": "Đừng tin những gì đọc trên tờ báo lá cải địa phương đó." }
+          ]
+        }
+      ],
+      "phr": [
+        { "p": "from rags to riches", "def": "from being very poor to being very rich", "vi": "từ nghèo khó trở nên giàu sang", "ex": "His life story is a classic tale of rags to riches." }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "ragged, ragged, ragging",
+      "senses": [
+        {
+          "gw": "TEASE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "(old-fashioned, informal) to make jokes about someone or tease them",
+          "vi": "trêu chọc",
+          "ex": [
+            { "en": "His friends ragged him about his new haircut.", "vi": "Bạn bè trêu anh ấy về kiểu tóc mới." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["ragged (adj)"],
+  "syn": ["cloth", "duster"],
+  "opp": [],
+  "note": "\"ragged\" (tính từ) đọc /ˈræɡ.ɪd/ (2 âm tiết) nghĩa là rách rưới, khác với quá khứ của động từ rag /ræɡd/."
+}
