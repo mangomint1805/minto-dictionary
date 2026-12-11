@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="48" fill="#a8691a"/>
+  <!-- xoài -->
+  <g transform="translate(23 6) scale(.56)">
+    <path d="M50 26 C 76 24 88 50 83 76 C 78 98 54 106 36 100 C 16 94 10 72 15 52 C 20 34 33 27 50 26 Z" fill="#ffc94a" stroke="#2b2118" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M50 27 q0 -6 3 -11" fill="none" stroke="#2b2118" stroke-width="5" stroke-linecap="round"/>
+    <path d="M53 17 C 60 6 75 6 80 10 C 74 19 63 22 53 17 Z" fill="#8fe0ad" stroke="#2b2118" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M38 60 l1 5 M60 60 l1 5" stroke="#2b2118" stroke-width="7" stroke-linecap="round"/>
+    <path d="M41 72 q9 8 17 -1" fill="none" stroke="#2b2118" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- cuốn sách mở -->
+  <path d="M14 60 Q32 54 50 62 Q68 54 86 60 L86 84 Q68 78 50 86 Q32 78 14 84 Z" fill="#fff8e8" stroke="#2b2118" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M50 62 L50 86" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22 67 Q31 64 42 68 M22 74 Q31 71 42 75 M58 68 Q69 64 78 67 M58 75 Q69 71 78 74" stroke="#c98a2e" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>

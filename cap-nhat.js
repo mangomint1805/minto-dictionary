@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-12', date: '12/12/2026', title: 'Logo mới trên tab', items: [
+    'Tab trình duyệt và biểu tượng khi thêm vào màn hình điện thoại giờ là bé Xoài đọc sách, không còn chữ M nữa.'
+  ] },
   { id: '2026-12-11-kenh-dot3', date: '11/12/2026', title: 'Thêm 588 từ về tính cách, công việc, pháp luật và trường học', items: [
     'Thêm 588 từ còn thiếu, như outgoing, laid-back, witty, interviewer, freelancer, insurer, recession, lawsuit, scholarship, kindergarten, whiteboard.',
     'Có thêm nhiều từ tả tính cách và cách nói chuyện như courageous, timid, sociable, boastful, forgetful, gossip.',
