@@ -1,0 +1,103 @@
+{
+  "w": "announce",
+  "uk": "/əˈnaʊns/",
+  "us": "/əˈnaʊns/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "announced, announced, announcing",
+      "senses": [
+        {
+          "gw": "TELL PUBLICLY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to tell people something officially, often in public",
+          "vi": "thông báo, công bố",
+          "ex": [
+            {
+              "en": "The school announced that classes will start on Monday.",
+              "vi": "Nhà trường thông báo các lớp học sẽ bắt đầu vào thứ Hai."
+            },
+            {
+              "en": "They announced their engagement last week.",
+              "vi": "Tuần trước họ đã công bố đính hôn."
+            },
+            {
+              "en": "The winner will be announced tonight.",
+              "vi": "Người chiến thắng sẽ được công bố tối nay."
+            }
+          ],
+          "pat": [
+            "announce sth",
+            "announce that…",
+            "announce sth to sb",
+            "it was announced that…"
+          ],
+          "col": [
+            {
+              "t": "announce + danh từ",
+              "w": [
+                "plans",
+                "the winner",
+                "results",
+                "a decision",
+                "news"
+              ]
+            },
+            {
+              "t": "announce + trạng từ",
+              "w": [
+                "officially",
+                "publicly",
+                "proudly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AT A STATION",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to say officially through a speaker at an airport, station, etc.",
+          "vi": "thông báo (qua loa)",
+          "ex": [
+            {
+              "en": "They announced that the flight was delayed.",
+              "vi": "Họ thông báo chuyến bay bị hoãn."
+            }
+          ]
+        },
+        {
+          "gw": "SAY FIRMLY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to say something firmly, often in a way that surprises people",
+          "vi": "tuyên bố (thẳng thừng)",
+          "ex": [
+            {
+              "en": "She suddenly announced that she was leaving.",
+              "vi": "Cô ấy bất chợt tuyên bố rằng mình sẽ đi."
+            }
+          ],
+          "pat": [
+            "announce that…"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "announcement (n)",
+    "announcer (n)"
+  ],
+  "syn": [
+    "declare",
+    "state",
+    "reveal"
+  ],
+  "opp": [
+    "hide"
+  ],
+  "note": "Không dùng 'announce sb that…' ✗ → announce (to sb) that… ✓. Danh từ là announcement: make an announcement."
+}

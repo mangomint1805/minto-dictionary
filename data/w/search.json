@@ -1,0 +1,188 @@
+{
+  "w": "search",
+  "uk": "/sɜːtʃ/",
+  "us": "/sɝːtʃ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "searched, searched, searching",
+      "senses": [
+        {
+          "gw": "LOOK FOR",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to look carefully in a place or try to find something",
+          "vi": "tìm kiếm, lục tìm",
+          "ex": [
+            {
+              "en": "I searched everywhere for my keys.",
+              "vi": "Tôi tìm chìa khóa khắp nơi."
+            },
+            {
+              "en": "Police are searching for the missing boy.",
+              "vi": "Cảnh sát đang tìm cậu bé mất tích."
+            },
+            {
+              "en": "They searched the house but found nothing.",
+              "vi": "Họ lục soát ngôi nhà nhưng không tìm thấy gì."
+            }
+          ],
+          "pat": [
+            "search for sb/sth",
+            "search sth (for sth)",
+            "search through sth"
+          ],
+          "col": [
+            {
+              "t": "search + trạng từ",
+              "w": [
+                "carefully",
+                "desperately",
+                "everywhere"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON THE INTERNET",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to look for information on the internet or a computer",
+          "vi": "tìm kiếm (trên mạng)",
+          "ex": [
+            {
+              "en": "Search online for cheap flights.",
+              "vi": "Tìm vé máy bay giá rẻ trên mạng."
+            },
+            {
+              "en": "You can search the database by name.",
+              "vi": "Bạn có thể tra cơ sở dữ liệu theo tên."
+            }
+          ],
+          "pat": [
+            "search (online) for sth",
+            "search sth for sth"
+          ]
+        },
+        {
+          "gw": "CHECK SOMEONE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to check a person's body or clothes for hidden things",
+          "vi": "khám xét (người)",
+          "ex": [
+            {
+              "en": "Everyone was searched at the airport.",
+              "vi": "Mọi người đều bị khám xét ở sân bay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: searches",
+      "senses": [
+        {
+          "gw": "ATTEMPT TO FIND",
+          "lv": "B1",
+          "gram": "[C usually singular]",
+          "def": "an attempt to find someone or something",
+          "vi": "sự tìm kiếm, cuộc tìm kiếm",
+          "ex": [
+            {
+              "en": "The search for the missing climbers continued all night.",
+              "vi": "Cuộc tìm kiếm những người leo núi mất tích kéo dài suốt đêm."
+            },
+            {
+              "en": "They went to the city in search of work.",
+              "vi": "Họ lên thành phố tìm việc."
+            }
+          ],
+          "pat": [
+            "a search for sb/sth",
+            "in search of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + search",
+              "w": [
+                "carry out",
+                "begin",
+                "continue",
+                "call off"
+              ]
+            },
+            {
+              "t": "Tính từ + search",
+              "w": [
+                "long",
+                "careful",
+                "desperate"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INTERNET",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an attempt to find information on the internet or a computer",
+          "vi": "lượt tìm kiếm (trên mạng)",
+          "ex": [
+            {
+              "en": "A quick internet search gave me the answer.",
+              "vi": "Tìm nhanh trên mạng là tôi có câu trả lời."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + search",
+              "w": [
+                "do",
+                "run"
+              ]
+            },
+            {
+              "t": "Danh từ + search",
+              "w": [
+                "internet",
+                "online",
+                "Google",
+                "keyword"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "search engine",
+          "def": "a website that helps you find information on the internet",
+          "vi": "công cụ tìm kiếm",
+          "ex": "Google is the most popular search engine."
+        },
+        {
+          "p": "search me",
+          "def": "used to say you don't know the answer (informal)",
+          "vi": "chịu, ai mà biết",
+          "ex": "'Where's Tom?' 'Search me.'"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "searcher (n)",
+    "searching (adj)"
+  ],
+  "syn": [
+    "look for",
+    "seek",
+    "hunt"
+  ],
+  "opp": [
+    "find"
+  ],
+  "note": "Phân biệt: search a place (lục soát chỗ nào) vs search FOR sth (tìm cái gì). 'I searched my keys' ✗ (nghĩa là lục soát chìa khóa!) → 'I searched for my keys' ✓."
+}

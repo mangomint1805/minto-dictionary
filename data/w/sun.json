@@ -1,0 +1,129 @@
+{
+  "w": "sun",
+  "uk": "/sʌn/",
+  "us": "/sʌn/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "STAR",
+          "lv": "A1",
+          "gram": "[S]",
+          "def": "the large bright star in the sky that gives the Earth light and heat",
+          "vi": "mặt trời",
+          "ex": [
+            {
+              "en": "The sun rises in the east.",
+              "vi": "Mặt trời mọc ở hướng đông."
+            },
+            {
+              "en": "The sun is shining today.",
+              "vi": "Hôm nay trời nắng."
+            }
+          ],
+          "pat": [
+            "the sun"
+          ],
+          "col": [
+            {
+              "t": "Động từ (sun + V)",
+              "w": [
+                "rise",
+                "set",
+                "shine",
+                "come out",
+                "go down"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIGHT AND HEAT",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the light and heat from the sun",
+          "vi": "ánh nắng",
+          "ex": [
+            {
+              "en": "Let's sit in the sun for a while.",
+              "vi": "Mình ngồi phơi nắng một lúc nhé."
+            },
+            {
+              "en": "Don't stay too long in the sun without a hat.",
+              "vi": "Đừng ở ngoài nắng quá lâu mà không đội mũ."
+            }
+          ],
+          "pat": [
+            "in the sun",
+            "out of the sun"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + sun",
+              "w": [
+                "hot",
+                "strong",
+                "bright",
+                "morning",
+                "midday"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "under the sun",
+          "def": "used to emphasize that you mean everything that exists",
+          "vi": "mọi thứ trên đời",
+          "ex": "They talked about everything under the sun."
+        },
+        {
+          "p": "catch the sun",
+          "def": "to get a little sunburnt (UK)",
+          "vi": "bị rám nắng nhẹ",
+          "ex": "You've caught the sun on your nose."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "sunned, sunned, sunning",
+      "senses": [
+        {
+          "gw": "LIE IN SUN",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to sit or lie in the sun",
+          "vi": "tắm nắng",
+          "ex": [
+            {
+              "en": "Cats like to sun themselves by the window.",
+              "vi": "Mèo thích nằm sưởi nắng cạnh cửa sổ."
+            }
+          ],
+          "pat": [
+            "sun yourself"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sunny (adj)",
+    "sunshine (n)",
+    "sunlight (n)",
+    "sunrise (n)",
+    "sunset (n)"
+  ],
+  "syn": [
+    "sunshine",
+    "sunlight"
+  ],
+  "opp": [
+    "moon"
+  ],
+  "note": "Dùng 'the sun' (có 'the'). 'Trời nắng' thường nói 'It's sunny' (KHÔNG 'It's sun'). 'Phơi nắng' = sit/lie in the sun."
+}

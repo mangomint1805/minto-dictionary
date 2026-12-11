@@ -1,0 +1,233 @@
+{
+  "w": "hand",
+  "uk": "/hænd/",
+  "us": "/hænd/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hands",
+      "senses": [
+        {
+          "gw": "BODY PART",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "the part of the body at the end of the arm, with fingers and a thumb",
+          "vi": "bàn tay, tay",
+          "ex": [
+            {
+              "en": "Wash your hands before eating.",
+              "vi": "Rửa tay trước khi ăn."
+            },
+            {
+              "en": "She was holding a cup in her hand.",
+              "vi": "Cô ấy đang cầm một cái cốc trong tay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + hand",
+              "w": [
+                "raise",
+                "shake",
+                "hold",
+                "wave",
+                "wash"
+              ]
+            },
+            {
+              "t": "Tính từ + hand",
+              "w": [
+                "left",
+                "right",
+                "bare"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HELP",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "help with doing something",
+          "vi": "sự giúp đỡ, một tay",
+          "ex": [
+            {
+              "en": "Can you give me a hand with these bags?",
+              "vi": "Anh giúp tôi một tay với mấy cái túi này nhé?"
+            },
+            {
+              "en": "Do you need a hand?",
+              "vi": "Anh có cần giúp không?"
+            }
+          ],
+          "pat": [
+            "give/lend sb a hand (with sth)",
+            "need a hand"
+          ]
+        },
+        {
+          "gw": "CLOCK",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "one of the long thin pieces that point to the numbers on a clock",
+          "vi": "kim (đồng hồ)",
+          "ex": [
+            {
+              "en": "the minute hand",
+              "vi": "kim phút"
+            },
+            {
+              "en": "the hour hand",
+              "vi": "kim giờ"
+            }
+          ]
+        },
+        {
+          "gw": "WORKER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who does physical work",
+          "vi": "người làm, nhân công",
+          "ex": [
+            {
+              "en": "a farm hand",
+              "vi": "người làm nông trại"
+            },
+            {
+              "en": "All hands on deck!",
+              "vi": "Tất cả mọi người vào việc!"
+            }
+          ]
+        },
+        {
+          "gw": "CARDS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the set of cards a player has in a game",
+          "vi": "quân bài trên tay",
+          "ex": [
+            {
+              "en": "I had a good hand.",
+              "vi": "Tôi có bài tốt."
+            }
+          ]
+        },
+        {
+          "gw": "APPLAUSE",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "a round of clapping",
+          "vi": "tràng vỗ tay",
+          "ex": [
+            {
+              "en": "Let's give her a big hand!",
+              "vi": "Hãy dành cho cô ấy một tràng pháo tay!"
+            }
+          ],
+          "pat": [
+            "give sb a (big) hand"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on the one hand… on the other hand",
+          "def": "used to compare two different ideas",
+          "vi": "một mặt… mặt khác",
+          "ex": "On the one hand it's cheap; on the other hand it's far away."
+        },
+        {
+          "p": "by hand",
+          "def": "done by a person, not a machine",
+          "vi": "bằng tay, thủ công",
+          "ex": "These shirts are made by hand."
+        },
+        {
+          "p": "hand in hand",
+          "def": "holding each other's hand; or closely connected",
+          "vi": "tay trong tay; đi đôi với nhau",
+          "ex": "Poverty and crime often go hand in hand."
+        },
+        {
+          "p": "out of hand",
+          "def": "not under control",
+          "vi": "vượt tầm kiểm soát",
+          "ex": "The party got out of hand."
+        },
+        {
+          "p": "at hand / to hand",
+          "def": "near; available",
+          "vi": "trong tầm tay",
+          "ex": "Keep your passport close at hand."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "handed, handed, handing",
+      "senses": [
+        {
+          "gw": "GIVE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to give something to someone using your hand",
+          "vi": "đưa, trao",
+          "ex": [
+            {
+              "en": "Could you hand me that book?",
+              "vi": "Anh đưa tôi cuốn sách đó được không?"
+            },
+            {
+              "en": "She handed the keys to her son.",
+              "vi": "Bà ấy đưa chìa khóa cho con trai."
+            }
+          ],
+          "pat": [
+            "hand sb sth",
+            "hand sth to sb"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "hand in",
+          "def": "to give something to a teacher or person in authority",
+          "vi": "nộp",
+          "ex": "Hand in your homework on Monday."
+        },
+        {
+          "p": "hand out",
+          "def": "to give something to each person in a group",
+          "vi": "phát",
+          "ex": "The teacher handed out the tests."
+        },
+        {
+          "p": "hand over",
+          "def": "to give something or someone to another person, often officially",
+          "vi": "giao, bàn giao",
+          "ex": "He handed over the money to the police."
+        },
+        {
+          "p": "hand down",
+          "def": "to give something to younger people in the family",
+          "vi": "truyền lại",
+          "ex": "This ring was handed down from my grandmother."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "handful (n)",
+    "handy (adj)",
+    "handle (n, v)",
+    "handmade (adj)"
+  ],
+  "syn": [
+    "help",
+    "give",
+    "pass"
+  ],
+  "opp": [],
+  "note": "\"Nộp bài\" = hand in (KHÔNG nói \"submit in\" hay \"give in\" homework). \"On the other hand\" dùng để đưa ra ý trái ngược, KHÔNG dùng để thêm ý cùng chiều (lúc đó dùng \"Moreover/In addition\")."
+}

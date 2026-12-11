@@ -1,0 +1,110 @@
+{
+  "w": "given",
+  "uk": "/ˈɡɪv.ən/",
+  "us": "/ˈɡɪv.ən/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ARRANGED",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "already arranged or agreed",
+          "vi": "đã định, cho trước",
+          "ex": [
+            {
+              "en": "You must finish the work within the given time.",
+              "vi": "Bạn phải hoàn thành công việc trong thời gian cho trước."
+            },
+            {
+              "en": "They can be anywhere at any given moment.",
+              "vi": "Họ có thể ở bất cứ đâu vào bất kỳ lúc nào."
+            }
+          ],
+          "col": [
+            {
+              "t": "given + danh từ",
+              "w": [
+                "time",
+                "moment",
+                "day",
+                "period",
+                "amount"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIKELY",
+          "lv": "C1",
+          "gram": "not before noun",
+          "def": "likely to do something",
+          "vi": "có xu hướng, dễ (làm gì)",
+          "ex": [
+            {
+              "en": "He's given to losing his temper.",
+              "vi": "Ông ta hay nổi nóng."
+            }
+          ],
+          "pat": [
+            "be given to (doing) sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "CONSIDERING",
+          "lv": "B2",
+          "def": "considering; taking something into account",
+          "vi": "xét đến, nếu tính đến",
+          "ex": [
+            {
+              "en": "Given the bad weather, the match was a success.",
+              "vi": "Xét tình hình thời tiết xấu, trận đấu đã thành công."
+            },
+            {
+              "en": "Given that she's only 12, her English is excellent.",
+              "vi": "Xét việc em ấy mới 12 tuổi, tiếng Anh như vậy là xuất sắc."
+            }
+          ],
+          "pat": [
+            "given sth",
+            "given (that)…"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CERTAIN FACT",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "something that is certain to happen or be true",
+          "vi": "điều hiển nhiên, điều chắc chắn",
+          "ex": [
+            {
+              "en": "It's a given that prices will rise.",
+              "vi": "Giá cả tăng là điều đương nhiên."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "give (v)"
+  ],
+  "syn": [
+    "specified",
+    "considering"
+  ],
+  "opp": [],
+  "note": "\"Given\" đứng đầu câu nghĩa là \"xét đến, vì\" (không phải \"được cho\"): Given the price, it's a good deal. \"Given name\" = tên (không gồm họ), giống \"first name\"."
+}

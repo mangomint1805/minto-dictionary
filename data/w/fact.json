@@ -1,0 +1,111 @@
+{
+  "w": "fact",
+  "uk": "/fækt/",
+  "us": "/fækt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: facts",
+      "senses": [
+        {
+          "gw": "TRUE THING",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "something that is known to be true or to have happened",
+          "vi": "sự thật, sự kiện, dữ kiện",
+          "ex": [
+            {
+              "en": "It's a fact that smoking causes cancer.",
+              "vi": "Hút thuốc gây ung thư là sự thật."
+            },
+            {
+              "en": "Here are some interesting facts about whales.",
+              "vi": "Đây là vài sự thật thú vị về cá voi."
+            }
+          ],
+          "pat": [
+            "the fact that…",
+            "a fact about sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fact",
+              "w": [
+                "simple",
+                "basic",
+                "interesting",
+                "important",
+                "known"
+              ]
+            },
+            {
+              "t": "Động từ + fact",
+              "w": [
+                "know",
+                "check",
+                "face",
+                "ignore",
+                "accept"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REALITY",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "things that are true, not imagined",
+          "vi": "thực tế",
+          "ex": [
+            {
+              "en": "The film mixes fact and fiction.",
+              "vi": "Bộ phim pha trộn sự thật và hư cấu."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in fact",
+          "def": "used to add more details or to say what is really true",
+          "vi": "thật ra, trên thực tế",
+          "ex": "I don't mind — in fact, I'm happy to help."
+        },
+        {
+          "p": "as a matter of fact",
+          "def": "used to add something surprising or to correct someone",
+          "vi": "thật ra thì",
+          "ex": "As a matter of fact, I've never been to Paris."
+        },
+        {
+          "p": "the fact (of the matter) is",
+          "def": "used to say what the true situation is",
+          "vi": "sự thật là",
+          "ex": "The fact is, we can't afford it."
+        },
+        {
+          "p": "facts and figures",
+          "def": "exact information",
+          "vi": "số liệu cụ thể",
+          "ex": "Give me the facts and figures."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "factual (adj)",
+    "factually (adv)"
+  ],
+  "syn": [
+    "truth",
+    "reality",
+    "detail"
+  ],
+  "opp": [
+    "fiction",
+    "opinion",
+    "lie"
+  ],
+  "note": "Muốn nối một mệnh đề sau giới từ thì dùng \"the fact that\": Despite the fact that it rained, we went out (KHÔNG nói \"despite it rained\"). \"In fact\" dùng để nhấn mạnh hoặc sửa lại thông tin vừa nói."
+}
