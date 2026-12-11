@@ -1,0 +1,69 @@
+{
+  "w": "upvote",
+  "uk": "/ˈʌp.vəʊt/",
+  "us": "/ˈʌp.voʊt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "upvoted, upvoted, upvoting",
+      "senses": [
+        {
+          "gw": "ONLINE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to show that you like or agree with a post, comment, etc. on a website by clicking on a button",
+          "vi": "bình chọn tán thành, upvote (bài đăng, bình luận trên mạng)",
+          "ex": [
+            {
+              "en": "Thousands of users upvoted his answer.",
+              "vi": "Hàng nghìn người dùng đã upvote câu trả lời của anh ấy."
+            },
+            {
+              "en": "If you find this tip useful, please upvote it.",
+              "vi": "Nếu bạn thấy mẹo này hữu ích, hãy bấm upvote nhé."
+            },
+            {
+              "en": "The most upvoted comments appear at the top.",
+              "vi": "Những bình luận được upvote nhiều nhất hiện lên đầu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: upvotes",
+      "senses": [
+        {
+          "gw": "ONLINE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a click on a button to show that you like or agree with a post, comment, etc.",
+          "vi": "lượt bình chọn tán thành, lượt upvote",
+          "ex": [
+            {
+              "en": "The post got over 5,000 upvotes in a day.",
+              "vi": "Bài đăng nhận được hơn 5.000 lượt upvote trong một ngày."
+            },
+            {
+              "en": "Give it an upvote if you agree.",
+              "vi": "Hãy upvote nếu bạn đồng ý."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "vote (v)",
+    "vote (n)",
+    "downvote (v)"
+  ],
+  "syn": [
+    "like"
+  ],
+  "opp": [
+    "downvote"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "w": "downvote",
+  "uk": "/ˈdaʊn.vəʊt/",
+  "us": "/ˈdaʊn.voʊt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "downvoted, downvoted, downvoting",
+      "senses": [
+        {
+          "gw": "ONLINE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to show that you dislike or disagree with a post, comment, etc. on a website by clicking on a button",
+          "vi": "bấm phản đối, downvote (bài đăng, bình luận trên mạng)",
+          "ex": [
+            {
+              "en": "His comment was heavily downvoted.",
+              "vi": "Bình luận của anh ta bị downvote rất nhiều."
+            },
+            {
+              "en": "People downvote answers that are wrong or rude.",
+              "vi": "Mọi người downvote những câu trả lời sai hoặc thô lỗ."
+            },
+            {
+              "en": "Don't downvote a post just because you disagree with it.",
+              "vi": "Đừng downvote một bài chỉ vì bạn không đồng tình."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: downvotes",
+      "senses": [
+        {
+          "gw": "ONLINE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a click on a button to show that you dislike or disagree with a post, comment, etc.",
+          "vi": "lượt phản đối, lượt downvote",
+          "ex": [
+            {
+              "en": "The video got more downvotes than upvotes.",
+              "vi": "Video nhận nhiều lượt downvote hơn upvote."
+            },
+            {
+              "en": "A few downvotes won't hurt your account.",
+              "vi": "Vài lượt downvote sẽ không ảnh hưởng tài khoản của bạn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "vote (v)",
+    "vote (n)",
+    "upvote (v)"
+  ],
+  "syn": [
+    "dislike"
+  ],
+  "opp": [
+    "upvote"
+  ]
+}
