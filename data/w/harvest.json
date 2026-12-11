@@ -1,0 +1,118 @@
+{
+  "w": "harvest",
+  "uk": "/ˈhɑː.vɪst/",
+  "us": "/ˈhɑːr.vəst/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: harvests",
+      "senses": [
+        {
+          "gw": "COLLECTING CROPS",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the time when crops are cut and collected from the fields, or the activity of collecting them",
+          "vi": "vụ thu hoạch, mùa gặt",
+          "ex": [
+            {
+              "en": "Farmers are very busy during the rice harvest.",
+              "vi": "Nông dân rất bận rộn trong vụ thu hoạch lúa."
+            },
+            {
+              "en": "Harvest time in this region is usually in October.",
+              "vi": "Mùa thu hoạch ở vùng này thường vào tháng Mười."
+            }
+          ]
+        },
+        {
+          "gw": "AMOUNT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the amount of crops that are collected in one season",
+          "vi": "sản lượng thu hoạch, mùa màng",
+          "ex": [
+            {
+              "en": "Heavy rain ruined this year's harvest.",
+              "vi": "Mưa lớn đã làm hỏng mùa màng năm nay."
+            },
+            {
+              "en": "The coffee harvest was the biggest in ten years.",
+              "vi": "Sản lượng cà phê thu hoạch được là lớn nhất trong mười năm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + harvest",
+              "w": [
+                "good",
+                "poor",
+                "bumper",
+                "record"
+              ]
+            },
+            {
+              "t": "Động từ + harvest",
+              "w": [
+                "bring in",
+                "gather",
+                "ruin",
+                "destroy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "harvested, harvested, harvesting",
+      "senses": [
+        {
+          "gw": "CROPS",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to cut and collect crops when they are ready",
+          "vi": "thu hoạch, gặt hái",
+          "ex": [
+            {
+              "en": "The rice on this farm is still harvested by hand.",
+              "vi": "Lúa ở trang trại này vẫn được thu hoạch bằng tay."
+            },
+            {
+              "en": "They harvest tea leaves in early spring.",
+              "vi": "Họ thu hoạch lá trà vào đầu xuân."
+            }
+          ]
+        },
+        {
+          "gw": "COLLECT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to collect something such as energy, information or water so that it can be used",
+          "vi": "thu, khai thác, thu thập",
+          "ex": [
+            {
+              "en": "Solar panels harvest energy from the sun.",
+              "vi": "Tấm pin mặt trời thu năng lượng từ mặt trời."
+            },
+            {
+              "en": "Some apps harvest personal data from users' phones.",
+              "vi": "Một số ứng dụng thu thập dữ liệu cá nhân từ điện thoại người dùng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "harvester (n)"
+  ],
+  "syn": [
+    "crop",
+    "yield",
+    "gather",
+    "reap"
+  ],
+  "opp": []
+}

@@ -1,0 +1,80 @@
+{
+  "w": "compile",
+  "uk": "/kəmˈpaɪl/",
+  "us": "/kəmˈpaɪl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "compiled, compiled, compiling",
+      "senses": [
+        {
+          "gw": "COLLECT INFORMATION",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to collect information from different places and put it together in a list, report, book, etc.",
+          "vi": "biên soạn, tập hợp, lập (danh sách, báo cáo…)",
+          "ex": [
+            {
+              "en": "The report was compiled from hundreds of customer surveys.",
+              "vi": "Bản báo cáo được tổng hợp từ hàng trăm phiếu khảo sát khách hàng."
+            },
+            {
+              "en": "We are compiling a list of suppliers in the area.",
+              "vi": "Chúng tôi đang lập danh sách các nhà cung cấp trong khu vực."
+            },
+            {
+              "en": "She spent two years compiling the travel guide.",
+              "vi": "Cô ấy mất hai năm để biên soạn cuốn cẩm nang du lịch."
+            }
+          ],
+          "pat": [
+            "compile sth from sth",
+            "compile sth for sb"
+          ],
+          "col": [
+            {
+              "t": "compile + danh từ",
+              "w": [
+                "a list",
+                "a report",
+                "data",
+                "statistics",
+                "a database"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to change a computer program into a form that a computer can run",
+          "vi": "biên dịch (chương trình máy tính)",
+          "ex": [
+            {
+              "en": "You need to compile the code before you can run it.",
+              "vi": "Bạn cần biên dịch mã trước khi chạy được."
+            },
+            {
+              "en": "The program compiled without any errors.",
+              "vi": "Chương trình biên dịch mà không có lỗi nào."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "compilation (n)",
+    "compiler (n)"
+  ],
+  "syn": [
+    "put together",
+    "assemble",
+    "gather",
+    "collect"
+  ],
+  "opp": [],
+  "note": "Soạn bài, soạn giáo án là prepare a lesson, KHÔNG nói \"compile a lesson\". Compile dùng khi gom thông tin từ nhiều nguồn vào một danh sách, báo cáo, từ điển…"
+}

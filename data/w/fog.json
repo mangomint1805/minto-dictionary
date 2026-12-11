@@ -1,0 +1,104 @@
+{
+  "w": "fog",
+  "uk": "/fɒɡ/",
+  "us": "/fɑːɡ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "thường không đếm được; số nhiều: fogs",
+      "senses": [
+        {
+          "gw": "WEATHER",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "thick cloud close to the ground that makes it difficult to see",
+          "vi": "sương mù",
+          "ex": [
+            {
+              "en": "The flight was delayed because of thick fog.",
+              "vi": "Chuyến bay bị hoãn vì sương mù dày đặc."
+            },
+            {
+              "en": "Drive slowly – there's fog on the motorway.",
+              "vi": "Lái chậm thôi – trên cao tốc có sương mù."
+            },
+            {
+              "en": "The fog lifted by mid-morning.",
+              "vi": "Sương mù tan dần vào giữa buổi sáng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fog",
+              "w": [
+                "thick",
+                "dense",
+                "heavy",
+                "freezing"
+              ]
+            },
+            {
+              "t": "fog + động từ",
+              "w": [
+                "lift",
+                "clear",
+                "come down",
+                "roll in"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONFUSION",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "a state in which you cannot think clearly or understand",
+          "vi": "trạng thái mơ hồ, lú lẫn",
+          "ex": [
+            {
+              "en": "My mind was in a fog after the exam.",
+              "vi": "Đầu óc tôi mơ hồ sau kỳ thi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "fogged, fogged, fogging",
+      "senses": [
+        {
+          "gw": "COVER WITH STEAM",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to become covered in very small drops of water, so you cannot see through it",
+          "vi": "(kính) bị mờ hơi nước",
+          "ex": [
+            {
+              "en": "My glasses fogged up when I came inside.",
+              "vi": "Kính của tôi bị mờ khi tôi vào trong nhà."
+            },
+            {
+              "en": "The windows had fogged over.",
+              "vi": "Cửa sổ đã bị mờ hơi nước."
+            }
+          ],
+          "pat": [
+            "fog up",
+            "fog over"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "foggy (adj)"
+  ],
+  "syn": [
+    "mist",
+    "haze"
+  ],
+  "opp": [],
+  "note": "Trời có sương mù: \"It's foggy\" (tính từ), KHÔNG nói \"It's fog\"."
+}

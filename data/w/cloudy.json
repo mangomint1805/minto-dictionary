@@ -1,0 +1,85 @@
+{
+  "w": "cloudy",
+  "uk": "/ˈklaʊ.di/",
+  "us": "/ˈklaʊ.di/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "cloudier, cloudiest",
+      "senses": [
+        {
+          "gw": "WEATHER",
+          "lv": "A2",
+          "def": "with a lot of clouds in the sky",
+          "vi": "nhiều mây, âm u",
+          "ex": [
+            {
+              "en": "It was cloudy all morning, but it didn't rain.",
+              "vi": "Trời nhiều mây suốt buổi sáng nhưng không mưa."
+            },
+            {
+              "en": "Tomorrow will be cloudy with some sunny spells.",
+              "vi": "Ngày mai trời nhiều mây, có lúc hửng nắng."
+            },
+            {
+              "en": "We couldn't see the stars because the sky was cloudy.",
+              "vi": "Chúng tôi không thấy sao vì trời nhiều mây."
+            }
+          ],
+          "col": [
+            {
+              "t": "cloudy + danh từ",
+              "w": [
+                "day",
+                "sky",
+                "weather",
+                "morning"
+              ]
+            },
+            {
+              "t": "trạng từ + cloudy",
+              "w": [
+                "very",
+                "partly",
+                "mostly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT CLEAR",
+          "lv": "C1",
+          "def": "(of a liquid) not clear or transparent",
+          "vi": "đục (chất lỏng)",
+          "ex": [
+            {
+              "en": "The tap water looks a bit cloudy today.",
+              "vi": "Hôm nay nước máy trông hơi đục."
+            },
+            {
+              "en": "Throw the juice away if it becomes cloudy.",
+              "vi": "Hãy đổ nước ép đi nếu nó bị đục."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cloud (n)",
+    "cloudless (adj)"
+  ],
+  "syn": [
+    "overcast",
+    "grey",
+    "dull",
+    "murky"
+  ],
+  "opp": [
+    "sunny",
+    "clear",
+    "bright"
+  ],
+  "note": "Bản tin thời tiết hay dùng: sunny (nắng), cloudy (nhiều mây), partly cloudy (có mây rải rác), overcast (u ám kín mây)."
+}

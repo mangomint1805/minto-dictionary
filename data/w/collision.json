@@ -1,0 +1,93 @@
+{
+  "w": "collision",
+  "uk": "/kəˈlɪʒ.ən/",
+  "us": "/kəˈlɪʒ.ən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: collisions",
+      "senses": [
+        {
+          "gw": "CRASH",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "an accident in which two vehicles or people hit each other, or the action of hitting something while moving",
+          "vi": "vụ va chạm, sự đâm nhau",
+          "ex": [
+            {
+              "en": "Two people were injured in a collision between a bus and a car.",
+              "vi": "Hai người bị thương trong vụ va chạm giữa một xe buýt và một ô tô."
+            },
+            {
+              "en": "The ship was damaged in a collision with a rock.",
+              "vi": "Con tàu bị hư hại khi va vào một tảng đá."
+            },
+            {
+              "en": "Drivers should keep a safe distance to avoid a collision.",
+              "vi": "Tài xế nên giữ khoảng cách an toàn để tránh va chạm."
+            }
+          ],
+          "pat": [
+            "a collision with sth/sb",
+            "a collision between A and B"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + collision",
+              "w": [
+                "head-on",
+                "serious",
+                "minor",
+                "fatal"
+              ]
+            },
+            {
+              "t": "Động từ + collision",
+              "w": [
+                "cause",
+                "avoid",
+                "be involved in"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DISAGREEMENT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a strong disagreement between two different ideas, people or groups",
+          "vi": "sự xung đột, sự va chạm (về ý kiến, lợi ích)",
+          "ex": [
+            {
+              "en": "The plan led to a collision between the two departments.",
+              "vi": "Kế hoạch dẫn đến sự xung đột giữa hai phòng ban."
+            },
+            {
+              "en": "It was a collision of two very different cultures.",
+              "vi": "Đó là sự va chạm giữa hai nền văn hóa rất khác nhau."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on a collision course",
+          "def": "likely to have a serious disagreement or fight with someone",
+          "vi": "sắp đối đầu, sắp xung đột với nhau",
+          "ex": "The union and the management are on a collision course over pay."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "collide (v)"
+  ],
+  "syn": [
+    "crash",
+    "accident",
+    "impact",
+    "clash"
+  ],
+  "opp": []
+}

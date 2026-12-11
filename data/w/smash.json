@@ -1,0 +1,136 @@
+{
+  "w": "smash",
+  "uk": "/smæʃ/",
+  "us": "/smæʃ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "smashed, smashed, smashing",
+      "senses": [
+        {
+          "gw": "BREAK",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to break something into many pieces with a lot of force, or to be broken in this way",
+          "vi": "đập vỡ, làm vỡ tan; vỡ tan",
+          "ex": [
+            {
+              "en": "Someone smashed the window and took the laptop.",
+              "vi": "Ai đó đã đập vỡ cửa sổ và lấy mất máy tính xách tay."
+            },
+            {
+              "en": "The glass fell off the table and smashed on the floor.",
+              "vi": "Cái ly rơi khỏi bàn và vỡ tan trên sàn."
+            },
+            {
+              "en": "Protesters smashed shop windows in the city centre.",
+              "vi": "Người biểu tình đập vỡ cửa kính các cửa hàng ở trung tâm thành phố."
+            }
+          ],
+          "pat": [
+            "smash sth into pieces",
+            "smash sth open"
+          ]
+        },
+        {
+          "gw": "HIT HARD",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to hit or crash into something with great force",
+          "vi": "đâm sầm vào, va mạnh vào",
+          "ex": [
+            {
+              "en": "The car smashed into a tree.",
+              "vi": "Chiếc ô tô đâm sầm vào một cái cây."
+            },
+            {
+              "en": "He smashed the ball into the net.",
+              "vi": "Anh ấy đập mạnh quả bóng vào lưới."
+            }
+          ],
+          "pat": [
+            "smash into/against sth"
+          ]
+        },
+        {
+          "gw": "BEAT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to do much better than a record or to defeat something completely",
+          "vi": "phá (kỷ lục); đánh bại hoàn toàn",
+          "ex": [
+            {
+              "en": "She smashed the world record by two seconds.",
+              "vi": "Cô ấy phá kỷ lục thế giới với cách biệt hai giây."
+            },
+            {
+              "en": "Police smashed a drug gang operating in the city.",
+              "vi": "Cảnh sát đã triệt phá một băng đảng ma túy hoạt động trong thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "smash + danh từ",
+              "w": [
+                "record",
+                "gang",
+                "ring"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: smashes",
+      "senses": [
+        {
+          "gw": "SUCCESS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(informal) a film, song, play, etc. that is very successful; also called a smash hit",
+          "vi": "tác phẩm cực kỳ ăn khách, \"bom tấn\"",
+          "ex": [
+            {
+              "en": "The movie was a box-office smash.",
+              "vi": "Bộ phim là một bom tấn phòng vé."
+            },
+            {
+              "en": "Her first album was a smash hit.",
+              "vi": "Album đầu tay của cô ấy cực kỳ ăn khách."
+            }
+          ]
+        },
+        {
+          "gw": "NOISE OR HIT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the sound of something breaking, or a hard hit, especially in tennis",
+          "vi": "tiếng vỡ loảng xoảng; cú đập (bóng)",
+          "ex": [
+            {
+              "en": "We heard a loud smash from the kitchen.",
+              "vi": "Chúng tôi nghe thấy một tiếng vỡ lớn từ trong bếp."
+            },
+            {
+              "en": "He won the point with a powerful smash.",
+              "vi": "Anh ấy ghi điểm bằng một cú đập bóng mạnh mẽ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "smashing (adj)"
+  ],
+  "syn": [
+    "break",
+    "shatter",
+    "crash",
+    "destroy"
+  ],
+  "opp": []
+}

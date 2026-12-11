@@ -1,0 +1,99 @@
+{
+  "w": "demographic",
+  "uk": "/ˌdem.əˈɡræf.ɪk/",
+  "us": "/ˌdem.əˈɡræf.ɪk/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: demographics",
+      "senses": [
+        {
+          "gw": "GROUP",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a particular group of people in a society, especially when seen as customers, for example people of a certain age or income",
+          "vi": "nhóm nhân khẩu, nhóm khách hàng (theo tuổi, thu nhập…)",
+          "ex": [
+            {
+              "en": "The app is very popular with the 18–24 demographic.",
+              "vi": "Ứng dụng rất được ưa chuộng trong nhóm người từ 18 đến 24 tuổi."
+            },
+            {
+              "en": "Advertisers are trying to reach a younger demographic.",
+              "vi": "Các nhà quảng cáo đang cố tiếp cận nhóm khách hàng trẻ hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + demographic",
+              "w": [
+                "target",
+                "key",
+                "young",
+                "older"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FACTS ABOUT PEOPLE",
+          "lv": "C1",
+          "gram": "[plural]",
+          "def": "demographics: facts about the people who live in an area, such as their age, sex and income",
+          "vi": "đặc điểm nhân khẩu học, cơ cấu dân số",
+          "ex": [
+            {
+              "en": "The demographics of the city have changed a lot in twenty years.",
+              "vi": "Cơ cấu dân số của thành phố đã thay đổi nhiều trong hai mươi năm."
+            },
+            {
+              "en": "We studied the demographics of our customers before opening the store.",
+              "vi": "Chúng tôi nghiên cứu đặc điểm nhân khẩu học của khách hàng trước khi mở cửa hàng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "POPULATION",
+          "lv": "C1",
+          "def": "relating to the people in a society and how their numbers, ages, etc. change",
+          "vi": "(thuộc) nhân khẩu học, dân số",
+          "ex": [
+            {
+              "en": "Demographic changes mean there will be more elderly people.",
+              "vi": "Những thay đổi về dân số đồng nghĩa với việc sẽ có nhiều người cao tuổi hơn."
+            },
+            {
+              "en": "The report includes demographic data on our users.",
+              "vi": "Báo cáo có dữ liệu nhân khẩu học về người dùng của chúng tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "demographic + danh từ",
+              "w": [
+                "change",
+                "data",
+                "trend",
+                "group",
+                "profile"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "demography (n)",
+    "demographer (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trong marketing (TOEIC): target demographic = nhóm khách hàng mục tiêu."
+}

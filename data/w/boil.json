@@ -1,0 +1,161 @@
+{
+  "w": "boil",
+  "uk": "/bɔɪl/",
+  "us": "/bɔɪl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "boiled, boiled, boiling",
+      "senses": [
+        {
+          "gw": "LIQUID",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to heat a liquid until it becomes very hot and bubbles; or (of a liquid) to reach this temperature",
+          "vi": "đun sôi; sôi",
+          "ex": [
+            {
+              "en": "Water boils at 100°C.",
+              "vi": "Nước sôi ở 100°C."
+            },
+            {
+              "en": "Boil the water before you drink it.",
+              "vi": "Hãy đun sôi nước trước khi uống."
+            },
+            {
+              "en": "Wait until the soup starts to boil, then add the noodles.",
+              "vi": "Chờ đến khi canh bắt đầu sôi rồi cho mì vào."
+            }
+          ]
+        },
+        {
+          "gw": "COOK",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to cook food in very hot water",
+          "vi": "luộc",
+          "ex": [
+            {
+              "en": "How long does it take to boil an egg?",
+              "vi": "Luộc một quả trứng mất bao lâu?"
+            },
+            {
+              "en": "She boiled the vegetables for five minutes.",
+              "vi": "Cô ấy luộc rau trong năm phút."
+            },
+            {
+              "en": "The potatoes are boiling – they'll be ready soon.",
+              "vi": "Khoai đang luộc, sắp chín rồi."
+            }
+          ]
+        },
+        {
+          "gw": "CONTAINER",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "if a pot or kettle is boiling, the liquid inside it is boiling",
+          "vi": "(nồi, ấm) đang sôi",
+          "ex": [
+            {
+              "en": "The kettle's boiling – shall I make tea?",
+              "vi": "Ấm nước sôi rồi, mình pha trà nhé?"
+            },
+            {
+              "en": "Turn off the pan when it boils.",
+              "vi": "Tắt bếp khi nồi sôi."
+            }
+          ]
+        },
+        {
+          "gw": "BE ANGRY",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to feel very angry",
+          "vi": "sôi máu, giận sôi lên",
+          "ex": [
+            {
+              "en": "I was boiling with rage when I saw the bill.",
+              "vi": "Tôi giận sôi máu khi nhìn thấy hóa đơn."
+            }
+          ],
+          "pat": [
+            "boil with anger/rage"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "boil down to sth",
+          "def": "to have something as the main reason or most important point",
+          "vi": "rốt cuộc là do, quy lại là",
+          "ex": "In the end, it all boils down to money."
+        },
+        {
+          "p": "boil over",
+          "def": "(of a liquid) to rise up and flow over the side of a pot when boiling; (of a situation) to become violent or angry",
+          "vi": "sôi trào ra; (tình hình) bùng nổ",
+          "ex": "Watch the milk so it doesn't boil over."
+        },
+        {
+          "p": "boiling hot",
+          "def": "very hot",
+          "vi": "nóng như lửa, nóng hầm hập",
+          "ex": "It's boiling hot in here – can you open a window?"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: boils",
+      "senses": [
+        {
+          "gw": "HEAT",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "the point at which a liquid starts to boil",
+          "vi": "điểm sôi, lúc sôi",
+          "ex": [
+            {
+              "en": "Bring the water to the boil, then add the rice.",
+              "vi": "Đun nước đến khi sôi rồi cho gạo vào."
+            },
+            {
+              "en": "Let the sauce come to the boil slowly.",
+              "vi": "Để nước sốt từ từ sôi lên."
+            }
+          ],
+          "pat": [
+            "bring sth to the boil (Anh-Anh) / to a boil (Anh-Mỹ)",
+            "come to the boil"
+          ]
+        },
+        {
+          "gw": "ON SKIN",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a painful, red, swollen area on the skin, full of liquid",
+          "vi": "mụn nhọt",
+          "ex": [
+            {
+              "en": "He had a painful boil on his neck.",
+              "vi": "Anh ấy bị một cái nhọt đau ở cổ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "boiling (adj)",
+    "boiled (adj)",
+    "boiler (n)"
+  ],
+  "syn": [
+    "heat"
+  ],
+  "opp": [
+    "freeze"
+  ],
+  "note": "Phân biệt boiling water (nước đang sôi) và boiled water (nước đã đun sôi, có thể đã nguội). Boil = luộc/đun sôi, không dùng cho chiên, xào: fry, stir-fry; hấp là steam. \"It's boiling!\" = trời nóng quá!"
+}

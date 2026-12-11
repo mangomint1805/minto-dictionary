@@ -1,0 +1,110 @@
+{
+  "w": "catalogue",
+  "uk": "/ˈkæt.əl.ɒɡ/",
+  "us": "/ˈkæt̬.əl.ɑːɡ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: catalogues",
+      "senses": [
+        {
+          "gw": "LIST",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a book or list that shows all the goods you can buy from a company, or all the things in a library, museum, etc.",
+          "vi": "catalô, danh mục (sản phẩm, sách…)",
+          "ex": [
+            {
+              "en": "I ordered a new jacket from the online catalogue.",
+              "vi": "Tôi đặt một chiếc áo khoác mới từ danh mục sản phẩm trên mạng."
+            },
+            {
+              "en": "Please find our latest product catalogue attached.",
+              "vi": "Kính gửi quý khách catalô sản phẩm mới nhất của chúng tôi trong tệp đính kèm."
+            },
+            {
+              "en": "You can search the library catalogue by author or title.",
+              "vi": "Bạn có thể tra danh mục thư viện theo tác giả hoặc tên sách."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + catalogue",
+              "w": [
+                "browse",
+                "order from",
+                "send",
+                "request",
+                "update"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + catalogue",
+              "w": [
+                "online",
+                "product",
+                "library",
+                "mail-order"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SERIES OF BAD THINGS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a catalogue of sth: a series of bad events, mistakes, etc.",
+          "vi": "một chuỗi, hàng loạt (chuyện tồi tệ)",
+          "ex": [
+            {
+              "en": "The trip was a catalogue of disasters.",
+              "vi": "Chuyến đi là một chuỗi thảm họa liên tiếp."
+            },
+            {
+              "en": "The report lists a catalogue of mistakes made by the managers.",
+              "vi": "Bản báo cáo liệt kê hàng loạt sai lầm của ban quản lý."
+            }
+          ],
+          "pat": [
+            "a catalogue of + errors/disasters/problems"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "catalogued, catalogued, cataloguing",
+      "senses": [
+        {
+          "gw": "MAKE A LIST",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make a list of things and arrange them in order",
+          "vi": "lập danh mục, phân loại",
+          "ex": [
+            {
+              "en": "Volunteers are cataloguing all the books in the old library.",
+              "vi": "Các tình nguyện viên đang lập danh mục toàn bộ sách trong thư viện cũ."
+            },
+            {
+              "en": "The museum has catalogued over 10,000 objects.",
+              "vi": "Bảo tàng đã lập danh mục hơn 10.000 hiện vật."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cataloguer (n)"
+  ],
+  "syn": [
+    "list",
+    "brochure",
+    "directory",
+    "record"
+  ],
+  "opp": [],
+  "note": "Anh-Mỹ viết catalog (cataloged, cataloging). Phát âm /ˈkæt.əl.ɒɡ/, nhấn âm đầu, không đọc là \"ca-ta-lô\" kiểu tiếng Pháp."
+}

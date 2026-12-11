@@ -1,0 +1,124 @@
+{
+  "w": "drift",
+  "uk": "/drɪft/",
+  "us": "/drɪft/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "drifted, drifted, drifting",
+      "senses": [
+        {
+          "gw": "MOVE SLOWLY",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to be moved slowly by water or air, without any control",
+          "vi": "trôi, trôi dạt",
+          "ex": [
+            {
+              "en": "The boat drifted out to sea.",
+              "vi": "Chiếc thuyền trôi dạt ra biển."
+            },
+            {
+              "en": "Clouds drifted slowly across the sky.",
+              "vi": "Những đám mây trôi chầm chậm trên bầu trời."
+            },
+            {
+              "en": "Smoke from the fire drifted over the town.",
+              "vi": "Khói từ đám cháy bay lan khắp thị trấn."
+            }
+          ],
+          "pat": [
+            "drift + giới từ/trạng từ (across, away, towards…)"
+          ]
+        },
+        {
+          "gw": "WITHOUT A PLAN",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to move or change slowly, without any purpose or plan",
+          "vi": "trôi dạt, đi lang thang, thay đổi dần (không chủ đích)",
+          "ex": [
+            {
+              "en": "After college, he drifted from job to job.",
+              "vi": "Sau đại học, anh ấy chuyển hết việc này sang việc khác mà không có định hướng."
+            },
+            {
+              "en": "People started to drift away after the speech.",
+              "vi": "Mọi người bắt đầu lục tục rời đi sau bài phát biểu."
+            }
+          ],
+          "pat": [
+            "drift into sth",
+            "drift from A to B",
+            "drift away"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "drift off",
+          "def": "to gradually fall asleep",
+          "vi": "thiu thiu ngủ, ngủ thiếp đi",
+          "ex": "I drifted off during the long film."
+        },
+        {
+          "p": "drift apart",
+          "def": "if friends drift apart, they slowly become less close",
+          "vi": "dần xa cách",
+          "ex": "We drifted apart after we moved to different cities."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: drifts",
+      "senses": [
+        {
+          "gw": "SLOW CHANGE",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "a slow, gradual movement or change, often in a bad direction",
+          "vi": "sự chuyển dịch dần, xu hướng",
+          "ex": [
+            {
+              "en": "There has been a drift of young people from the countryside to the cities.",
+              "vi": "Có một làn sóng người trẻ dần chuyển từ nông thôn ra thành phố."
+            }
+          ]
+        },
+        {
+          "gw": "PILE OF SNOW",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a large pile of snow or sand made by the wind",
+          "vi": "đống tuyết, đụn cát (do gió thổi dồn)",
+          "ex": [
+            {
+              "en": "The car was stuck in a snow drift.",
+              "vi": "Chiếc xe bị kẹt trong đống tuyết."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "get the drift",
+          "def": "to understand the general meaning of what someone is saying",
+          "vi": "hiểu ý chung, nắm được ý",
+          "ex": "I didn't hear every word, but I got the drift."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "drifter (n)"
+  ],
+  "syn": [
+    "float",
+    "wander",
+    "glide"
+  ],
+  "opp": [],
+  "note": "\"Get the drift\" là thành ngữ thân mật rất hay gặp khi nói: \"You get my drift?\" = Hiểu ý tôi chứ?"
+}

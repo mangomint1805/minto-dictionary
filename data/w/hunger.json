@@ -1,0 +1,116 @@
+{
+  "w": "hunger",
+  "uk": "/ˈhʌŋ.ɡər/",
+  "us": "/ˈhʌŋ.ɡɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "FEELING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the feeling that you need to eat",
+          "vi": "cơn đói, cảm giác đói",
+          "ex": [
+            {
+              "en": "I ate an apple to stop my hunger.",
+              "vi": "Tôi ăn một quả táo cho đỡ đói."
+            },
+            {
+              "en": "The baby was crying with hunger.",
+              "vi": "Em bé khóc vì đói."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + hunger",
+              "w": [
+                "feel",
+                "satisfy",
+                "stop"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LACK OF FOOD",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a situation in which people do not have enough food, so they become ill or die",
+          "vi": "nạn đói, tình trạng thiếu ăn",
+          "ex": [
+            {
+              "en": "Millions of people still suffer from hunger.",
+              "vi": "Hàng triệu người vẫn đang chịu cảnh thiếu ăn."
+            },
+            {
+              "en": "The charity works to end world hunger.",
+              "vi": "Tổ chức từ thiện hoạt động nhằm chấm dứt nạn đói trên thế giới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + hunger",
+              "w": [
+                "suffer from",
+                "die of",
+                "end",
+                "fight"
+              ]
+            },
+            {
+              "t": "Tính từ + hunger",
+              "w": [
+                "world",
+                "widespread",
+                "extreme"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STRONG WISH",
+          "lv": "C1",
+          "gram": "[S or U]",
+          "def": "a strong wish for something",
+          "vi": "sự khao khát, thèm khát",
+          "ex": [
+            {
+              "en": "She has a real hunger for knowledge.",
+              "vi": "Cô ấy thật sự khao khát kiến thức."
+            },
+            {
+              "en": "The team showed a hunger for success.",
+              "vi": "Đội bóng thể hiện khát khao chiến thắng."
+            }
+          ],
+          "pat": [
+            "hunger for sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "hunger strike",
+          "def": "a refusal to eat as a protest",
+          "vi": "tuyệt thực (để phản đối)",
+          "ex": "The prisoners went on hunger strike."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hungry (adj)",
+    "hungrily (adv)"
+  ],
+  "syn": [
+    "starvation",
+    "appetite",
+    "desire"
+  ],
+  "opp": [],
+  "note": "hunger là danh từ (cơn đói), hungry là tính từ. Nói \"I'm hungry\" chứ không nói \"I'm hunger\"."
+}

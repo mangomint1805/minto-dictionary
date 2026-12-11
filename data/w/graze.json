@@ -1,0 +1,92 @@
+{
+  "w": "graze",
+  "uk": "/ɡreɪz/",
+  "us": "/ɡreɪz/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "grazed, grazed, grazing",
+      "senses": [
+        {
+          "gw": "EAT GRASS",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "(of animals) to eat grass in a field; or to put animals in a field to eat grass",
+          "vi": "gặm cỏ; chăn thả (gia súc)",
+          "ex": [
+            {
+              "en": "Cows were grazing in the field.",
+              "vi": "Đàn bò đang gặm cỏ trên cánh đồng."
+            },
+            {
+              "en": "Farmers graze their sheep on the hills.",
+              "vi": "Nông dân chăn thả cừu trên đồi."
+            }
+          ],
+          "pat": [
+            "graze on sth"
+          ]
+        },
+        {
+          "gw": "INJURE SKIN",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to injure the surface of your skin by rubbing it against something rough",
+          "vi": "làm trầy, xước (da)",
+          "ex": [
+            {
+              "en": "He fell off his bike and grazed his knee.",
+              "vi": "Cậu ấy ngã xe đạp và bị trầy đầu gối."
+            },
+            {
+              "en": "I grazed my hand on the wall.",
+              "vi": "Tôi bị xước tay vì quẹt vào tường."
+            }
+          ]
+        },
+        {
+          "gw": "EAT SMALL AMOUNTS",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to eat small amounts of food many times during the day instead of having proper meals",
+          "vi": "ăn vặt liên tục",
+          "ex": [
+            {
+              "en": "I tend to graze all day when I work from home.",
+              "vi": "Khi làm việc ở nhà tôi hay ăn vặt cả ngày."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: grazes",
+      "senses": [
+        {
+          "gw": "INJURY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a slight injury where the surface of the skin has been rubbed off",
+          "vi": "vết trầy, vết xước",
+          "ex": [
+            {
+              "en": "It's only a graze – it'll heal in a few days.",
+              "vi": "Chỉ là vết trầy thôi – vài ngày là lành."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "grazing (n)"
+  ],
+  "syn": [
+    "feed",
+    "scrape",
+    "scratch"
+  ],
+  "opp": []
+}

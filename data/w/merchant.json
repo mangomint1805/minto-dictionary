@@ -1,0 +1,85 @@
+{
+  "w": "merchant",
+  "uk": "/ˈmɜː.tʃənt/",
+  "us": "/ˈmɝː.tʃənt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: merchants",
+      "senses": [
+        {
+          "gw": "TRADER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person whose job is buying and selling goods, especially in large amounts or with other countries",
+          "vi": "thương nhân, nhà buôn",
+          "ex": [
+            {
+              "en": "Silk merchants travelled along the trade routes to Europe.",
+              "vi": "Các thương nhân buôn lụa đi theo những tuyến thương mại sang châu Âu."
+            },
+            {
+              "en": "Hoi An was once a busy port full of foreign merchants.",
+              "vi": "Hội An từng là một thương cảng sầm uất đầy thương nhân nước ngoài."
+            },
+            {
+              "en": "He started out as a wine merchant in London.",
+              "vi": "Ông khởi nghiệp là một nhà buôn rượu vang ở London."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + merchant",
+              "w": [
+                "wine",
+                "coal",
+                "timber",
+                "silk"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SELLER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a business that sells goods or services, especially one that accepts card or online payments",
+          "vi": "người bán, đơn vị bán hàng (nhận thanh toán thẻ/trực tuyến)",
+          "ex": [
+            {
+              "en": "Some merchants charge a fee for credit card payments.",
+              "vi": "Một số đơn vị bán hàng thu phí khi thanh toán bằng thẻ tín dụng."
+            },
+            {
+              "en": "The app helps small merchants accept online payments.",
+              "vi": "Ứng dụng giúp các cửa hàng nhỏ nhận thanh toán trực tuyến."
+            }
+          ],
+          "col": [
+            {
+              "t": "Merchant + danh từ",
+              "w": [
+                "account",
+                "fee",
+                "services"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "merchandise (n)",
+    "merchandising (n)"
+  ],
+  "syn": [
+    "trader",
+    "dealer",
+    "seller"
+  ],
+  "opp": [
+    "customer"
+  ]
+}

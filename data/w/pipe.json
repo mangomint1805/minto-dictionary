@@ -1,0 +1,114 @@
+{
+  "w": "pipe",
+  "uk": "/paɪp/",
+  "us": "/paɪp/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pipes",
+      "senses": [
+        {
+          "gw": "TUBE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a tube that carries water, gas or oil from one place to another",
+          "vi": "ống, ống dẫn",
+          "ex": [
+            {
+              "en": "A water pipe burst in the kitchen last night.",
+              "vi": "Tối qua một ống nước trong bếp bị vỡ."
+            },
+            {
+              "en": "Gas is carried through pipes under the street.",
+              "vi": "Khí đốt được dẫn qua các đường ống dưới lòng đường."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + pipe",
+              "w": [
+                "water",
+                "gas",
+                "drain",
+                "burst",
+                "leaking"
+              ]
+            },
+            {
+              "t": "Động từ + pipe",
+              "w": [
+                "lay",
+                "fix",
+                "block",
+                "connect"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FOR SMOKING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a short tube with a small bowl at one end, used for smoking tobacco",
+          "vi": "tẩu (hút thuốc)",
+          "ex": [
+            {
+              "en": "My grandfather used to smoke a pipe.",
+              "vi": "Ông tôi từng hút tẩu."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "pipe down",
+          "def": "(informal) to stop talking or be less noisy",
+          "vi": "im lặng, bớt ồn",
+          "ex": "Pipe down, please — the baby's asleep!"
+        },
+        {
+          "p": "pipe up",
+          "def": "to suddenly start speaking",
+          "vi": "bỗng lên tiếng",
+          "ex": "A student at the back piped up with a question."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "piped, piped, piping",
+      "senses": [
+        {
+          "gw": "CARRY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to carry liquid or gas through a pipe",
+          "vi": "dẫn (bằng đường ống)",
+          "ex": [
+            {
+              "en": "Clean water is now piped to every village.",
+              "vi": "Nước sạch giờ đã được dẫn đến mọi ngôi làng."
+            },
+            {
+              "en": "Oil is piped from the coast to the city.",
+              "vi": "Dầu được dẫn bằng đường ống từ bờ biển về thành phố."
+            }
+          ],
+          "pat": [
+            "pipe sth to/into sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pipeline (n)",
+    "piping (n)"
+  ],
+  "syn": [
+    "tube",
+    "hose"
+  ],
+  "opp": []
+}

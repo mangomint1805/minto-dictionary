@@ -1,0 +1,119 @@
+{
+  "w": "blend",
+  "uk": "/blend/",
+  "us": "/blend/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "blended, blended, blending",
+      "senses": [
+        {
+          "gw": "MIX",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to mix two or more substances together until they become one smooth substance",
+          "vi": "trộn đều, xay nhuyễn",
+          "ex": [
+            {
+              "en": "Blend the butter and sugar until smooth.",
+              "vi": "Trộn đều bơ và đường cho đến khi mịn."
+            },
+            {
+              "en": "She blended some fruit with yoghurt for breakfast.",
+              "vi": "Cô ấy xay ít trái cây với sữa chua làm bữa sáng."
+            }
+          ],
+          "pat": [
+            "blend A with B",
+            "blend A and B (together)"
+          ]
+        },
+        {
+          "gw": "COMBINE",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to combine different things in a way that works well together",
+          "vi": "pha trộn, kết hợp hài hòa",
+          "ex": [
+            {
+              "en": "The hotel blends modern design with traditional style.",
+              "vi": "Khách sạn kết hợp thiết kế hiện đại với phong cách truyền thống."
+            },
+            {
+              "en": "The colours in the painting blend beautifully.",
+              "vi": "Các màu sắc trong bức tranh hòa quyện rất đẹp."
+            }
+          ],
+          "pat": [
+            "blend sth with sth",
+            "blend together"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "blend in",
+          "def": "to look or seem similar to the things or people around you, so that you are not noticed",
+          "vi": "hòa lẫn, hòa nhập (không nổi bật)",
+          "ex": "He wore a suit so he would blend in at the meeting."
+        },
+        {
+          "p": "blend into sth",
+          "def": "to be so similar to the background that it is hard to see",
+          "vi": "lẫn vào, hòa vào",
+          "ex": "The lizard's colour helps it blend into the rocks."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: blends",
+      "senses": [
+        {
+          "gw": "MIXTURE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a mixture of different things, often one that works well",
+          "vi": "sự pha trộn, hỗn hợp",
+          "ex": [
+            {
+              "en": "This coffee is a blend of Arabica and Robusta beans.",
+              "vi": "Loại cà phê này là hỗn hợp hạt Arabica và Robusta."
+            },
+            {
+              "en": "The film is a clever blend of comedy and drama.",
+              "vi": "Bộ phim là sự pha trộn khéo léo giữa hài và chính kịch."
+            }
+          ],
+          "pat": [
+            "a blend of A and B"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + blend",
+              "w": [
+                "perfect",
+                "unique",
+                "unusual",
+                "special"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "blender (n)"
+  ],
+  "syn": [
+    "mix",
+    "combine",
+    "merge",
+    "mixture"
+  ],
+  "opp": [
+    "separate"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "w": "constraint",
+  "uk": "/kənˈstreɪnt/",
+  "us": "/kənˈstreɪnt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: constraints",
+      "senses": [
+        {
+          "gw": "LIMIT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "something that limits what you can do or how much you can do",
+          "vi": "sự hạn chế, ràng buộc",
+          "ex": [
+            {
+              "en": "Because of budget constraints, the project was delayed.",
+              "vi": "Vì hạn chế ngân sách, dự án bị hoãn lại."
+            },
+            {
+              "en": "Time constraints mean we can only visit two cities.",
+              "vi": "Do giới hạn thời gian, chúng ta chỉ có thể đi hai thành phố."
+            },
+            {
+              "en": "The new law places constraints on how companies use our data.",
+              "vi": "Luật mới đặt ra ràng buộc về cách các công ty sử dụng dữ liệu của chúng ta."
+            }
+          ],
+          "pat": [
+            "constraint on sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + constraint",
+              "w": [
+                "budget",
+                "time",
+                "financial",
+                "legal"
+              ]
+            },
+            {
+              "t": "Động từ + constraint",
+              "w": [
+                "impose",
+                "face",
+                "remove",
+                "place"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONTROL",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "control over how someone behaves that stops them acting freely",
+          "vi": "sự gò bó, sự kiềm chế",
+          "ex": [
+            {
+              "en": "Children should be able to play without constraint.",
+              "vi": "Trẻ em nên được chơi mà không bị gò bó."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "constrain (v)",
+    "constrained (adj)"
+  ],
+  "syn": [
+    "limitation",
+    "restriction",
+    "limit"
+  ],
+  "opp": [
+    "freedom"
+  ],
+  "note": "Trong TOEIC hay gặp ở số nhiều: budget constraints, time constraints (hạn chế về ngân sách, thời gian)."
+}

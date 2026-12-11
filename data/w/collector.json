@@ -1,0 +1,90 @@
+{
+  "w": "collector",
+  "uk": "/kəˈlek.tər/",
+  "us": "/kəˈlek.tɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: collectors",
+      "senses": [
+        {
+          "gw": "HOBBY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who collects things of a particular type because they are interesting or valuable",
+          "vi": "nhà sưu tầm, người sưu tập",
+          "ex": [
+            {
+              "en": "He's a keen collector of old coins.",
+              "vi": "Ông ấy là người rất mê sưu tầm tiền xu cổ."
+            },
+            {
+              "en": "The painting was sold to a private collector.",
+              "vi": "Bức tranh được bán cho một nhà sưu tầm tư nhân."
+            },
+            {
+              "en": "Collectors pay a lot for first editions of this manga.",
+              "vi": "Các nhà sưu tầm trả rất nhiều tiền cho những bản in đầu tiên của bộ manga này."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + collector",
+              "w": [
+                "keen",
+                "private",
+                "serious",
+                "art"
+              ]
+            },
+            {
+              "t": "Collector + of",
+              "w": [
+                "stamps",
+                "coins",
+                "art",
+                "records"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "JOB",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person whose job is to collect money, tickets, rubbish, etc.",
+          "vi": "người thu (thuế, vé, rác…)",
+          "ex": [
+            {
+              "en": "The tax collector came to the village every spring.",
+              "vi": "Người thu thuế đến làng mỗi mùa xuân."
+            },
+            {
+              "en": "Give your ticket to the ticket collector.",
+              "vi": "Hãy đưa vé cho người soát vé."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "collector's item",
+          "def": "an object that people want to collect because it is rare or special",
+          "vi": "món đồ sưu tầm (hiếm, giá trị)",
+          "ex": "This old camera is now a collector's item."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "collect (v)",
+    "collection (n)",
+    "collectible (adj)"
+  ],
+  "syn": [
+    "hoarder",
+    "enthusiast"
+  ],
+  "opp": []
+}

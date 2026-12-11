@@ -1,0 +1,152 @@
+{
+  "w": "scan",
+  "uk": "/skæn/",
+  "us": "/skæn/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "scanned, scanned, scanning",
+      "senses": [
+        {
+          "gw": "LOOK QUICKLY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to look at or read something quickly to find a particular thing or to get the main idea",
+          "vi": "đọc lướt, nhìn lướt (để tìm thông tin)",
+          "ex": [
+            {
+              "en": "She scanned the list for her name.",
+              "vi": "Cô ấy lướt qua danh sách để tìm tên mình."
+            },
+            {
+              "en": "In Part 7, scan the text for dates and numbers first.",
+              "vi": "Ở Part 7, hãy đọc lướt bài để tìm ngày tháng và con số trước."
+            },
+            {
+              "en": "He scanned the crowd, looking for his friend.",
+              "vi": "Anh ấy đảo mắt nhìn đám đông để tìm bạn."
+            }
+          ],
+          "pat": [
+            "scan sth for sth"
+          ]
+        },
+        {
+          "gw": "COPY INTO COMPUTER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to use a machine to make a digital copy of a document or picture so that you can keep it on a computer",
+          "vi": "quét, scan (tài liệu, ảnh vào máy tính)",
+          "ex": [
+            {
+              "en": "Could you scan this contract and email it to me?",
+              "vi": "Bạn có thể scan hợp đồng này rồi gửi email cho tôi không?"
+            },
+            {
+              "en": "I scanned my old family photos last weekend.",
+              "vi": "Cuối tuần trước tôi đã scan mấy tấm ảnh gia đình cũ."
+            }
+          ],
+          "pat": [
+            "scan sth in/into sth"
+          ]
+        },
+        {
+          "gw": "EXAMINE WITH MACHINE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to examine something with a machine, for example to check what is inside it or to look inside someone's body",
+          "vi": "quét, kiểm tra bằng máy (hành lý, mã vạch, cơ thể…)",
+          "ex": [
+            {
+              "en": "All bags are scanned at the airport.",
+              "vi": "Tất cả túi xách đều được soi chiếu ở sân bay."
+            },
+            {
+              "en": "The cashier scanned the barcode on each item.",
+              "vi": "Thu ngân quét mã vạch trên từng món hàng."
+            },
+            {
+              "en": "Scan the QR code to pay.",
+              "vi": "Hãy quét mã QR để thanh toán."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "scan through sth",
+          "def": "to read something quickly",
+          "vi": "đọc lướt qua cái gì",
+          "ex": "I scanned through the report before the meeting."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: scans",
+      "senses": [
+        {
+          "gw": "MEDICAL TEST",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a medical test in which a machine produces a picture of the inside of the body",
+          "vi": "chụp chiếu (CT, MRI, siêu âm…)",
+          "ex": [
+            {
+              "en": "The doctor wants me to have a brain scan.",
+              "vi": "Bác sĩ muốn tôi đi chụp não."
+            },
+            {
+              "en": "Her scan showed that the baby was healthy.",
+              "vi": "Kết quả siêu âm cho thấy em bé khỏe mạnh."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + scan",
+              "w": [
+                "have",
+                "do",
+                "carry out"
+              ]
+            },
+            {
+              "t": "Loại + scan",
+              "w": [
+                "CT",
+                "MRI",
+                "brain",
+                "ultrasound"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "QUICK LOOK",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a quick look at or through something",
+          "vi": "cái nhìn lướt, sự đọc lướt",
+          "ex": [
+            {
+              "en": "I gave the email a quick scan before sending it.",
+              "vi": "Tôi đọc lướt email một lượt trước khi gửi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "scanner (n)"
+  ],
+  "syn": [
+    "skim",
+    "glance at",
+    "examine"
+  ],
+  "opp": [],
+  "note": "Phân biệt khi đọc hiểu: scan = lướt để TÌM một chi tiết (tên, số, ngày); skim = lướt để nắm Ý CHÍNH."
+}

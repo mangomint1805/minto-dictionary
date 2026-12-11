@@ -1,0 +1,89 @@
+{
+  "w": "pest",
+  "uk": "/pest/",
+  "us": "/pest/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pests",
+      "senses": [
+        {
+          "gw": "INSECT OR ANIMAL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an insect or small animal that damages crops or food, or causes problems in homes",
+          "vi": "sâu bọ, loài gây hại",
+          "ex": [
+            {
+              "en": "Farmers use chemicals to protect their crops from pests.",
+              "vi": "Nông dân dùng hóa chất để bảo vệ mùa màng khỏi sâu bệnh."
+            },
+            {
+              "en": "Rats and cockroaches are common pests in big cities.",
+              "vi": "Chuột và gián là những loài gây hại phổ biến ở các thành phố lớn."
+            },
+            {
+              "en": "Some birds help farmers by eating garden pests.",
+              "vi": "Một số loài chim giúp nông dân bằng cách ăn sâu bọ trong vườn."
+            }
+          ],
+          "col": [
+            {
+              "t": "pest + danh từ",
+              "w": [
+                "control",
+                "species",
+                "problem"
+              ]
+            },
+            {
+              "t": "Tính từ + pest",
+              "w": [
+                "garden",
+                "insect",
+                "common",
+                "serious"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ANNOYING PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an annoying person, especially a child",
+          "vi": "đứa phiền phức, kẻ quấy rầy",
+          "ex": [
+            {
+              "en": "My little brother is such a pest – he keeps taking my phone.",
+              "vi": "Em trai tôi phiền phức thật, cứ lấy điện thoại của tôi suốt."
+            },
+            {
+              "en": "Stop being a pest and let me work!",
+              "vi": "Đừng quấy nữa, để chị làm việc!"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "pest control",
+          "def": "the work of removing insects or animals that cause damage, or a company that does this",
+          "vi": "diệt côn trùng, kiểm soát dịch hại",
+          "ex": "We called pest control because of the termites."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pesticide (n)",
+    "pester (v)"
+  ],
+  "syn": [
+    "vermin",
+    "nuisance"
+  ],
+  "opp": [],
+  "note": "pesticide = thuốc trừ sâu (pest + -cide: diệt). Pest thường là danh từ đếm được: \"pests\" (sâu bệnh, loài gây hại nói chung)."
+}

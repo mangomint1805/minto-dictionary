@@ -1,0 +1,70 @@
+{
+  "w": "replicate",
+  "uk": "/ˈrep.lɪ.keɪt/",
+  "us": "/ˈrep.lə.keɪt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "replicated, replicated, replicating",
+      "senses": [
+        {
+          "gw": "COPY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "(formal) to make or do something again in exactly the same way",
+          "vi": "sao chép, tái tạo, lặp lại y hệt",
+          "ex": [
+            {
+              "en": "Other scientists could not replicate the results of the study.",
+              "vi": "Các nhà khoa học khác không thể lặp lại kết quả của nghiên cứu đó."
+            },
+            {
+              "en": "The company hopes to replicate its success in other countries.",
+              "vi": "Công ty hy vọng tái lập thành công của mình ở các nước khác."
+            },
+            {
+              "en": "It's hard to replicate the taste of my mother's cooking.",
+              "vi": "Thật khó làm lại đúng hương vị món mẹ nấu."
+            }
+          ],
+          "col": [
+            {
+              "t": "replicate + danh từ",
+              "w": [
+                "results",
+                "findings",
+                "success",
+                "an experiment"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BIOLOGY",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of a cell, virus, etc.) to make copies of itself",
+          "vi": "tự nhân bản, sao chép (tế bào, vi-rút)",
+          "ex": [
+            {
+              "en": "The virus replicates quickly inside the body.",
+              "vi": "Vi-rút tự nhân lên rất nhanh trong cơ thể."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "replication (n)",
+    "replica (n)"
+  ],
+  "syn": [
+    "copy",
+    "reproduce",
+    "duplicate",
+    "repeat"
+  ],
+  "opp": []
+}
