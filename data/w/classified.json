@@ -1,0 +1,120 @@
+{
+  "w": "classified",
+  "uk": "/ˈklæs.ɪ.faɪd/",
+  "us": "/ˈklæs.ə.faɪd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ADVERTISEMENTS",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "(of small advertisements) placed in a special section of a newspaper or website, arranged in groups such as jobs or homes",
+          "vi": "(quảng cáo) rao vặt",
+          "ex": [
+            {
+              "en": "I found my first flat through a classified ad.",
+              "vi": "Tôi tìm được căn hộ đầu tiên nhờ một mẩu tin rao vặt."
+            },
+            {
+              "en": "The company placed a classified advertisement for a part-time driver.",
+              "vi": "Công ty đăng một tin rao vặt tuyển tài xế bán thời gian."
+            },
+            {
+              "en": "Check the classified section for second-hand bikes.",
+              "vi": "Hãy xem mục rao vặt để tìm xe đạp cũ."
+            }
+          ],
+          "col": [
+            {
+              "t": "classified + danh từ",
+              "w": [
+                "ad",
+                "advertisement",
+                "section",
+                "page"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SECRET",
+          "lv": "C1",
+          "def": "officially secret and only available to a few people with permission",
+          "vi": "mật, tối mật",
+          "ex": [
+            {
+              "en": "The report contains classified information about the army.",
+              "vi": "Bản báo cáo chứa thông tin mật về quân đội."
+            },
+            {
+              "en": "These documents were classified for fifty years.",
+              "vi": "Những tài liệu này được giữ bí mật suốt năm mươi năm."
+            },
+            {
+              "en": "Sorry, that's classified.",
+              "vi": "Xin lỗi, chuyện đó là bí mật."
+            }
+          ],
+          "col": [
+            {
+              "t": "classified + danh từ",
+              "w": [
+                "information",
+                "document",
+                "file",
+                "material"
+              ]
+            },
+            {
+              "t": "trạng từ + classified",
+              "w": [
+                "highly",
+                "top"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ADVERTISEMENTS",
+          "lv": "B2",
+          "gram": "[plural]",
+          "def": "the classifieds: the part of a newspaper or website with small advertisements for jobs, homes, things to sell, etc.",
+          "vi": "mục rao vặt",
+          "ex": [
+            {
+              "en": "She looks through the classifieds every Sunday.",
+              "vi": "Chủ nhật nào cô ấy cũng xem mục rao vặt."
+            },
+            {
+              "en": "We sold our old sofa through the online classifieds.",
+              "vi": "Chúng tôi bán chiếc sofa cũ qua trang rao vặt trên mạng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "classify (v)",
+    "classification (n)",
+    "class (n)"
+  ],
+  "syn": [
+    "secret",
+    "confidential",
+    "restricted"
+  ],
+  "opp": [
+    "public",
+    "unclassified"
+  ],
+  "note": "Trong đề TOEIC, \"classified ad\" thường là tin rao vặt (tuyển người, bán đồ, cho thuê nhà), không phải \"quảng cáo bị phân loại\"."
+}

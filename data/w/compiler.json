@@ -1,0 +1,57 @@
+{
+  "w": "compiler",
+  "uk": "/kəmˈpaɪ.lər/",
+  "us": "/kəmˈpaɪ.lɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: compilers",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who collects information from different places and puts it together in a book, list or report",
+          "vi": "người biên soạn, người tổng hợp",
+          "ex": [
+            {
+              "en": "The compilers of the guidebook visited every restaurant themselves.",
+              "vi": "Những người biên soạn cuốn sách hướng dẫn đã tự đến từng nhà hàng."
+            },
+            {
+              "en": "She worked as a compiler of crossword puzzles for a newspaper.",
+              "vi": "Bà ấy làm người soạn ô chữ cho một tờ báo."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a computer program that changes instructions written by a programmer into a form that a computer can run",
+          "vi": "trình biên dịch",
+          "ex": [
+            {
+              "en": "The compiler found three errors in my code.",
+              "vi": "Trình biên dịch tìm thấy ba lỗi trong đoạn mã của tôi."
+            },
+            {
+              "en": "You need a C++ compiler to build this program.",
+              "vi": "Bạn cần một trình biên dịch C++ để dựng chương trình này."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "compile (v)",
+    "compilation (n)"
+  ],
+  "syn": [
+    "editor",
+    "collector"
+  ],
+  "opp": []
+}

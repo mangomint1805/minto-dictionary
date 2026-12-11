@@ -1,0 +1,84 @@
+{
+  "w": "coding",
+  "uk": "/ˈkəʊ.dɪŋ/",
+  "us": "/ˈkoʊ.dɪŋ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "COMPUTERS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the activity of writing instructions for a computer program",
+          "vi": "việc lập trình, viết code",
+          "ex": [
+            {
+              "en": "My brother is learning coding in his free time.",
+              "vi": "Em trai tôi đang học lập trình vào thời gian rảnh."
+            },
+            {
+              "en": "Coding is now taught in many primary schools.",
+              "vi": "Lập trình giờ đã được dạy ở nhiều trường tiểu học."
+            },
+            {
+              "en": "The job requires good coding skills.",
+              "vi": "Công việc này đòi hỏi kỹ năng lập trình tốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "coding + danh từ",
+              "w": [
+                "skills",
+                "course",
+                "language",
+                "error",
+                "bootcamp"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SYSTEM OF MARKS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the use of letters, numbers or colours to show what type something is",
+          "vi": "việc mã hoá, đánh mã, ký hiệu phân loại",
+          "ex": [
+            {
+              "en": "The files use a colour coding system.",
+              "vi": "Hồ sơ được phân loại theo hệ thống mã màu."
+            },
+            {
+              "en": "Check the coding on the box before you open it.",
+              "vi": "Hãy kiểm tra mã ký hiệu trên hộp trước khi mở."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + coding",
+              "w": [
+                "colour (Anh-Anh)",
+                "color (Anh-Mỹ)"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "code (n)",
+    "code (v)",
+    "coder (n)",
+    "decode (v)",
+    "encode (v)"
+  ],
+  "syn": [
+    "programming"
+  ],
+  "opp": []
+}

@@ -1,0 +1,67 @@
+{
+  "w": "encrypted",
+  "uk": "/ɪnˈkrɪp.tɪd/",
+  "us": "/ɪnˈkrɪp.tɪd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN CODE",
+          "lv": "C1",
+          "def": "changed into a secret code so that people without permission cannot read it",
+          "vi": "được mã hóa",
+          "ex": [
+            {
+              "en": "All messages on the app are end-to-end encrypted.",
+              "vi": "Mọi tin nhắn trên ứng dụng đều được mã hóa đầu cuối."
+            },
+            {
+              "en": "Keep your passwords in an encrypted file.",
+              "vi": "Hãy lưu mật khẩu trong một tệp được mã hóa."
+            },
+            {
+              "en": "The bank uses an encrypted connection to protect customer data.",
+              "vi": "Ngân hàng dùng kết nối được mã hóa để bảo vệ dữ liệu khách hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "encrypted + danh từ",
+              "w": [
+                "data",
+                "message",
+                "file",
+                "connection",
+                "password"
+              ]
+            },
+            {
+              "t": "trạng từ + encrypted",
+              "w": [
+                "fully",
+                "securely",
+                "end-to-end"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "encrypt (v)",
+    "encryption (n)",
+    "decrypt (v)"
+  ],
+  "syn": [
+    "coded",
+    "secure",
+    "protected"
+  ],
+  "opp": [
+    "unencrypted",
+    "decrypted"
+  ]
+}

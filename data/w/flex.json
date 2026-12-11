@@ -1,0 +1,109 @@
+{
+  "w": "flex",
+  "uk": "/fleks/",
+  "us": "/fleks/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "flexed, flexed, flexing",
+      "senses": [
+        {
+          "gw": "BEND / TIGHTEN",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to bend a part of your body, or to tighten a muscle so that it becomes hard",
+          "vi": "co duỗi, gập (khớp); gồng (cơ)",
+          "ex": [
+            {
+              "en": "Flex your fingers slowly to warm them up.",
+              "vi": "Hãy co duỗi các ngón tay từ từ để làm ấm chúng."
+            },
+            {
+              "en": "The bodybuilder flexed his arm muscles for the camera.",
+              "vi": "Vận động viên thể hình gồng cơ tay trước ống kính."
+            },
+            {
+              "en": "Gently flex and point your toes ten times.",
+              "vi": "Nhẹ nhàng gập và duỗi các ngón chân mười lần."
+            }
+          ],
+          "col": [
+            {
+              "t": "flex + danh từ",
+              "w": [
+                "muscles",
+                "fingers",
+                "knees",
+                "arm"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SHOW OFF",
+          "lv": "C2",
+          "gram": "[I or T] informal",
+          "def": "to show something you own or have done in order to impress people",
+          "vi": "khoe, khoe khoang (tiếng lóng)",
+          "ex": [
+            {
+              "en": "He keeps flexing his new phone on social media.",
+              "vi": "Cậu ta cứ khoe chiếc điện thoại mới trên mạng xã hội."
+            },
+            {
+              "en": "She was flexing her test results in the group chat.",
+              "vi": "Cô ấy khoe kết quả bài kiểm tra trong nhóm chat."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "flex your muscles",
+          "def": "to show how strong or powerful you are, often as a warning",
+          "vi": "phô trương sức mạnh, thị uy",
+          "ex": "The new company is flexing its muscles in the market."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: flexes",
+      "senses": [
+        {
+          "gw": "WIRE",
+          "lv": "C2",
+          "gram": "[C or U] UK",
+          "def": "a covered electric wire that connects a machine to the power supply",
+          "vi": "dây điện (nối thiết bị với ổ cắm)",
+          "ex": [
+            {
+              "en": "The flex on the kettle is too short.",
+              "vi": "Dây điện của ấm đun nước ngắn quá."
+            },
+            {
+              "en": "Don't pull the lamp by its flex.",
+              "vi": "Đừng kéo cây đèn bằng dây điện của nó."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "flexible (adj)",
+    "flexibility (n)",
+    "flexibly (adv)"
+  ],
+  "syn": [
+    "bend",
+    "tense",
+    "show off"
+  ],
+  "opp": [
+    "relax",
+    "straighten"
+  ],
+  "note": "Nghĩa \"khoe\" (flex) là tiếng lóng giới trẻ, chỉ dùng khi nói chuyện thân mật, không dùng trong bài thi viết. Dây điện: Anh-Anh là flex, Anh-Mỹ là cord."
+}

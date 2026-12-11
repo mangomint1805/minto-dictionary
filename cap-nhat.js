@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11-kenh-dot5', date: '11/12/2026', title: 'Thêm 1.497 từ cùng họ với những từ đã có', items: [
+    'Thêm 1.497 từ trước đây chỉ nằm trong khung "Họ từ", giờ có trang riêng, như blissful, awesome, babysitter, cheeky, cuddly, desperation, flawlessly.',
+    'Bấm vào một từ trong khung "Họ từ" là mở được trang của từ đó.',
+    'Mỗi từ có nghĩa theo bậc CEFR, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-12', date: '12/12/2026', title: 'Logo mới trên tab', items: [
     'Tab trình duyệt và biểu tượng khi thêm vào màn hình điện thoại giờ là bé Xoài đọc sách, không còn chữ M nữa.'
   ] },

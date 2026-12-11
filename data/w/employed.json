@@ -1,0 +1,87 @@
+{
+  "w": "employed",
+  "uk": "/ɪmˈplɔɪd/",
+  "us": "/ɪmˈplɔɪd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "HAVING A JOB",
+          "lv": "B1",
+          "def": "having a paid job",
+          "vi": "có việc làm, đang đi làm",
+          "ex": [
+            {
+              "en": "Are you currently employed?",
+              "vi": "Hiện tại bạn có đang đi làm không?"
+            },
+            {
+              "en": "She is employed as a receptionist at a hotel in District 1.",
+              "vi": "Cô ấy làm lễ tân tại một khách sạn ở Quận 1."
+            },
+            {
+              "en": "About 80% of our graduates are employed within six months.",
+              "vi": "Khoảng 80% sinh viên tốt nghiệp của trường có việc làm trong vòng sáu tháng."
+            }
+          ],
+          "pat": [
+            "be employed as sth",
+            "be employed by/at sth",
+            "be employed in sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + employed",
+              "w": [
+                "currently",
+                "fully",
+                "gainfully",
+                "part-time",
+                "full-time"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PEOPLE WITH JOBS",
+          "lv": "B2",
+          "gram": "[plural]",
+          "def": "the employed: people who have paid jobs",
+          "vi": "những người có việc làm",
+          "ex": [
+            {
+              "en": "The survey asked both the employed and the unemployed about their spending.",
+              "vi": "Cuộc khảo sát hỏi cả người có việc làm lẫn người thất nghiệp về chi tiêu của họ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "employ (v)",
+    "employee (n)",
+    "employer (n)",
+    "employment (n)",
+    "unemployed (adj)",
+    "self-employed (adj)"
+  ],
+  "syn": [
+    "working",
+    "in work",
+    "hired"
+  ],
+  "opp": [
+    "unemployed",
+    "jobless",
+    "out of work"
+  ],
+  "note": "employed là tính từ (có việc làm); employee là danh từ (nhân viên). Nói \"I'm employed by/at ABC\" = Tôi làm việc cho công ty ABC, KHÔNG nói \"I'm employed in ABC\" khi nói tên công ty (in dùng cho ngành: employed in tourism)."
+}

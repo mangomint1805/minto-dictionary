@@ -1,0 +1,92 @@
+{
+  "w": "abort",
+  "uk": "/əˈbɔːt/",
+  "us": "/əˈbɔːrt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "aborted, aborted, aborting",
+      "senses": [
+        {
+          "gw": "STOP",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to stop a plan, process or activity before it is finished, usually because there is a problem",
+          "vi": "huỷ bỏ, dừng giữa chừng",
+          "ex": [
+            {
+              "en": "The pilot had to abort the landing because of strong winds.",
+              "vi": "Phi công phải huỷ hạ cánh vì gió mạnh."
+            },
+            {
+              "en": "The mission was aborted at the last minute.",
+              "vi": "Nhiệm vụ bị huỷ vào phút chót."
+            },
+            {
+              "en": "We aborted the project when the funding ran out.",
+              "vi": "Chúng tôi dừng dự án khi hết kinh phí."
+            }
+          ],
+          "col": [
+            {
+              "t": "abort + danh từ",
+              "w": [
+                "mission",
+                "plan",
+                "launch",
+                "landing",
+                "attempt"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to stop a computer program or process before it has finished",
+          "vi": "huỷ, ngắt (lệnh, tiến trình máy tính)",
+          "ex": [
+            {
+              "en": "The download aborted because the connection was lost.",
+              "vi": "Quá trình tải xuống bị ngắt vì mất kết nối."
+            },
+            {
+              "en": "Press Escape to abort the installation.",
+              "vi": "Nhấn Escape để huỷ cài đặt."
+            }
+          ]
+        },
+        {
+          "gw": "PREGNANCY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to end a pregnancy early so that the baby is not born",
+          "vi": "phá thai",
+          "ex": [
+            {
+              "en": "The law does not allow doctors to abort a pregnancy after a certain stage.",
+              "vi": "Luật không cho phép bác sĩ bỏ thai sau một giai đoạn nhất định."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "abortion (n)",
+    "abortive (adj)"
+  ],
+  "syn": [
+    "cancel",
+    "call off",
+    "halt",
+    "terminate"
+  ],
+  "opp": [
+    "continue",
+    "complete"
+  ],
+  "note": "Nghĩa thường gặp nhất trong tin tức, công việc là \"huỷ bỏ giữa chừng\" (abort a mission/plan), không phải nghĩa phá thai."
+}

@@ -1,0 +1,158 @@
+{
+  "w": "bind",
+  "uk": "/baɪnd/",
+  "us": "/baɪnd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bound, bound, binding",
+      "senses": [
+        {
+          "gw": "TIE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to tie something or someone tightly with rope, string, etc.",
+          "vi": "trói, buộc chặt",
+          "ex": [
+            {
+              "en": "The robbers bound his hands behind his back.",
+              "vi": "Bọn cướp trói tay anh ta ra sau lưng."
+            },
+            {
+              "en": "The papers were bound together with string.",
+              "vi": "Những tờ giấy được buộc lại với nhau bằng dây."
+            }
+          ],
+          "pat": [
+            "bind sb/sth (together/up)",
+            "bind sb's hands/feet"
+          ]
+        },
+        {
+          "gw": "UNITE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make people or groups feel close to each other or united",
+          "vi": "gắn kết, ràng buộc (tình cảm)",
+          "ex": [
+            {
+              "en": "Shared memories bind the family together.",
+              "vi": "Những kỷ niệm chung gắn kết cả gia đình."
+            },
+            {
+              "en": "The two countries are bound by strong trade links.",
+              "vi": "Hai nước được gắn kết bởi quan hệ thương mại chặt chẽ."
+            }
+          ],
+          "pat": [
+            "bind sb together",
+            "be bound by sth"
+          ]
+        },
+        {
+          "gw": "FORCE BY LAW",
+          "lv": "C2",
+          "gram": "[T, usually passive]",
+          "def": "to make someone do something because of a law, promise or agreement",
+          "vi": "ràng buộc (về pháp lý, nghĩa vụ)",
+          "ex": [
+            {
+              "en": "Both companies are bound by the terms of the contract.",
+              "vi": "Cả hai công ty đều bị ràng buộc bởi các điều khoản hợp đồng."
+            },
+            {
+              "en": "Employees are bound to keep customer information confidential.",
+              "vi": "Nhân viên có nghĩa vụ giữ bí mật thông tin khách hàng."
+            }
+          ],
+          "pat": [
+            "be bound by sth",
+            "be bound to do sth"
+          ]
+        },
+        {
+          "gw": "BOOK",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to fasten the pages of a book together and put a cover on them",
+          "vi": "đóng (sách), đóng bìa",
+          "ex": [
+            {
+              "en": "The old diaries were bound in leather.",
+              "vi": "Những cuốn nhật ký cũ được đóng bìa da."
+            },
+            {
+              "en": "We had our thesis printed and bound at a copy shop.",
+              "vi": "Chúng tôi in và đóng cuốn luận văn ở tiệm photo."
+            }
+          ]
+        },
+        {
+          "gw": "STICK TOGETHER",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to make substances stick together, or to stick together",
+          "vi": "kết dính, liên kết",
+          "ex": [
+            {
+              "en": "Add an egg to bind the mixture.",
+              "vi": "Cho thêm một quả trứng để hỗn hợp kết dính lại."
+            },
+            {
+              "en": "The drug binds to certain cells in the body.",
+              "vi": "Thuốc liên kết với một số tế bào trong cơ thể."
+            }
+          ],
+          "pat": [
+            "bind (sth) together",
+            "bind to sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DIFFICULT SITUATION",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "(informal) a difficult situation in which you do not know what to do",
+          "vi": "tình thế khó xử, thế kẹt",
+          "ex": [
+            {
+              "en": "I'm in a bit of a bind – I promised to be in two places at once.",
+              "vi": "Tôi đang hơi kẹt, lỡ hứa có mặt ở hai nơi cùng lúc."
+            },
+            {
+              "en": "The rule change has put many small shops in a bind.",
+              "vi": "Quy định thay đổi khiến nhiều cửa hàng nhỏ rơi vào thế khó."
+            }
+          ],
+          "pat": [
+            "in a bind",
+            "put sb in a bind"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "binder (n)",
+    "binding (adj)",
+    "bound (adj)",
+    "unbound (adj)"
+  ],
+  "syn": [
+    "tie",
+    "fasten",
+    "unite",
+    "oblige"
+  ],
+  "opp": [
+    "untie",
+    "release"
+  ],
+  "note": "Bind – bound – bound (bất quy tắc). Đừng nhầm với bound to do sth (chắc chắn sẽ) hay bound for (đi đến): The plane is bound for Hanoi."
+}

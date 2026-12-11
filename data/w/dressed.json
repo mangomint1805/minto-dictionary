@@ -1,0 +1,101 @@
+{
+  "w": "dressed",
+  "uk": "/drest/",
+  "us": "/drest/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WEARING CLOTHES",
+          "lv": "A2",
+          "gram": "not before noun",
+          "def": "wearing clothes, not naked or in night clothes",
+          "vi": "đã mặc quần áo, mặc đồ xong",
+          "ex": [
+            {
+              "en": "Hurry up and get dressed — we're late!",
+              "vi": "Nhanh lên thay đồ đi — trễ rồi!"
+            },
+            {
+              "en": "I'm not dressed yet. Can you wait five minutes?",
+              "vi": "Mình chưa thay đồ. Bạn đợi năm phút được không?"
+            },
+            {
+              "en": "He got dressed quickly and ran to the bus stop.",
+              "vi": "Anh ấy mặc đồ thật nhanh rồi chạy ra trạm xe buýt."
+            }
+          ],
+          "pat": [
+            "get dressed",
+            "be dressed"
+          ]
+        },
+        {
+          "gw": "IN A STYLE",
+          "lv": "B1",
+          "def": "wearing clothes of a particular type, colour or style",
+          "vi": "ăn mặc (theo kiểu nào đó)",
+          "ex": [
+            {
+              "en": "She was dressed in black for the ceremony.",
+              "vi": "Cô ấy mặc đồ đen dự buổi lễ."
+            },
+            {
+              "en": "He was smartly dressed for the job interview.",
+              "vi": "Anh ấy ăn mặc chỉn chu khi đi phỏng vấn xin việc."
+            },
+            {
+              "en": "The children were dressed as pirates for the party.",
+              "vi": "Bọn trẻ hóa trang thành cướp biển để dự tiệc."
+            }
+          ],
+          "pat": [
+            "be dressed in sth",
+            "be dressed as sb/sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + dressed",
+              "w": [
+                "well",
+                "smartly",
+                "casually",
+                "badly",
+                "warmly"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "dressed up",
+          "def": "wearing special or formal clothes",
+          "vi": "ăn diện, mặc đẹp",
+          "ex": "Why are you all dressed up? Are you going somewhere nice?"
+        },
+        {
+          "p": "dressed to kill",
+          "def": "(informal) wearing very attractive clothes to impress people",
+          "vi": "ăn mặc lộng lẫy, diện cực đẹp để gây ấn tượng",
+          "ex": "She arrived at the party dressed to kill."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dress (n, v)",
+    "dressing (n)",
+    "undressed (adj)"
+  ],
+  "syn": [
+    "clothed"
+  ],
+  "opp": [
+    "undressed",
+    "naked"
+  ],
+  "note": "\"Mặc đồ (đen)\" là be dressed in (black), KHÔNG nói \"dressed with\". \"Thay đồ, mặc đồ vào\" là get dressed; mặc một món cụ thể thì dùng put on: put on a shirt (không nói \"dress a shirt\")."
+}

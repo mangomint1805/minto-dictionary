@@ -1,0 +1,64 @@
+{
+  "w": "encoding",
+  "uk": "/ɪnˈkəʊ.dɪŋ/",
+  "us": "/ɪnˈkoʊ.dɪŋ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: encodings",
+      "senses": [
+        {
+          "gw": "INTO CODE",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "the process of changing information into a code, or the system used to do this, especially on a computer",
+          "vi": "sự mã hóa; bảng mã",
+          "ex": [
+            {
+              "en": "If the Vietnamese text shows strange symbols, check the file's encoding.",
+              "vi": "Nếu chữ tiếng Việt hiện ký hiệu lạ, hãy kiểm tra bảng mã của tệp."
+            },
+            {
+              "en": "Most websites now use UTF-8 encoding.",
+              "vi": "Hầu hết các trang web hiện nay dùng bảng mã UTF-8."
+            },
+            {
+              "en": "The encoding of video files can take a long time.",
+              "vi": "Việc mã hóa các tệp video có thể mất nhiều thời gian."
+            }
+          ]
+        },
+        {
+          "gw": "MEMORY",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process by which the brain changes information so that it can be stored in memory",
+          "vi": "sự mã hóa (thông tin vào trí nhớ)",
+          "ex": [
+            {
+              "en": "Sleep plays an important role in the encoding of new memories.",
+              "vi": "Giấc ngủ đóng vai trò quan trọng trong việc mã hóa ký ức mới."
+            },
+            {
+              "en": "Repeating new words aloud helps encoding.",
+              "vi": "Đọc to từ mới nhiều lần giúp ghi nhớ tốt hơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "encode (v)",
+    "decode (v)",
+    "code (n)"
+  ],
+  "syn": [
+    "coding",
+    "encryption"
+  ],
+  "opp": [
+    "decoding"
+  ]
+}

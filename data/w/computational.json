@@ -1,0 +1,58 @@
+{
+  "w": "computational",
+  "uk": "/ˌkɒm.pjuˈteɪ.ʃən.əl/",
+  "us": "/ˌkɑːm.pjəˈteɪ.ʃən.əl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "USING COMPUTERS",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "relating to calculations, or using computers to calculate or study something",
+          "vi": "(thuộc) tính toán, điện toán",
+          "ex": [
+            {
+              "en": "Training AI models needs huge computational power.",
+              "vi": "Việc huấn luyện các mô hình AI cần sức mạnh tính toán khổng lồ."
+            },
+            {
+              "en": "She is studying computational linguistics at university.",
+              "vi": "Cô ấy đang học ngôn ngữ học máy tính ở trường đại học."
+            },
+            {
+              "en": "The new chip reduces the computational cost of video editing.",
+              "vi": "Con chip mới giảm chi phí tính toán khi dựng video."
+            }
+          ],
+          "col": [
+            {
+              "t": "computational + danh từ",
+              "w": [
+                "power",
+                "cost",
+                "methods",
+                "model",
+                "biology",
+                "linguistics"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "compute (v)",
+    "computation (n)",
+    "computer (n)",
+    "computing (n)"
+  ],
+  "syn": [
+    "mathematical",
+    "computer-based"
+  ],
+  "opp": []
+}

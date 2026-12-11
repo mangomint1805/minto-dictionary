@@ -1,0 +1,66 @@
+{
+  "w": "containment",
+  "uk": "/kənˈteɪn.mənt/",
+  "us": "/kənˈteɪn.mənt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "CONTROL",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the act of keeping something harmful or dangerous under control so that it does not spread",
+          "vi": "sự ngăn chặn, sự khống chế (không cho lan rộng)",
+          "ex": [
+            {
+              "en": "The containment of the virus is the government's top priority.",
+              "vi": "Khống chế vi-rút là ưu tiên hàng đầu của chính phủ."
+            },
+            {
+              "en": "Firefighters reported 80 percent containment of the forest fire.",
+              "vi": "Lính cứu hỏa cho biết đã khống chế được 80% đám cháy rừng."
+            },
+            {
+              "en": "The company spent millions on damage containment after the scandal.",
+              "vi": "Công ty đã chi hàng triệu đô để hạn chế thiệt hại sau vụ bê bối."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + containment",
+              "w": [
+                "damage",
+                "cost",
+                "virus"
+              ]
+            },
+            {
+              "t": "containment + danh từ",
+              "w": [
+                "measures",
+                "strategy",
+                "zone",
+                "area"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "contain (v)",
+    "container (n)"
+  ],
+  "syn": [
+    "control",
+    "limitation",
+    "prevention"
+  ],
+  "opp": [
+    "spread"
+  ]
+}

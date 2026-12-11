@@ -1,0 +1,118 @@
+{
+  "w": "derivative",
+  "uk": "/dɪˈrɪv.ə.tɪv/",
+  "us": "/dɪˈrɪv.ə.t̬ɪv/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: derivatives",
+      "senses": [
+        {
+          "gw": "DEVELOPED FROM",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "something that has been developed or made from something else",
+          "vi": "sản phẩm phái sinh, chất dẫn xuất, từ phái sinh",
+          "ex": [
+            {
+              "en": "Petrol is a derivative of crude oil.",
+              "vi": "Xăng là sản phẩm được chế từ dầu thô."
+            },
+            {
+              "en": "\"Happiness\" is a derivative of \"happy\".",
+              "vi": "\"Happiness\" là từ phái sinh của \"happy\"."
+            },
+            {
+              "en": "The drug is a derivative of a plant found in the rainforest.",
+              "vi": "Loại thuốc này được chiết xuất từ một loài cây trong rừng nhiệt đới."
+            }
+          ],
+          "pat": [
+            "a derivative of sth"
+          ]
+        },
+        {
+          "gw": "FINANCE",
+          "lv": "C2",
+          "gram": "[C, usually plural]",
+          "def": "a financial product whose value depends on the price of something else, such as shares or currencies",
+          "vi": "công cụ phái sinh (tài chính)",
+          "ex": [
+            {
+              "en": "The bank lost millions trading derivatives.",
+              "vi": "Ngân hàng mất hàng triệu khi giao dịch các công cụ phái sinh."
+            },
+            {
+              "en": "Derivatives can be very risky for small investors.",
+              "vi": "Công cụ phái sinh có thể rất rủi ro với nhà đầu tư nhỏ."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + derivatives",
+              "w": [
+                "financial",
+                "credit"
+              ]
+            },
+            {
+              "t": "derivatives + danh từ",
+              "w": [
+                "market",
+                "trading",
+                "contract"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT ORIGINAL",
+          "lv": "C2",
+          "def": "copying other people's ideas or work too much and not original (used to show disapproval)",
+          "vi": "thiếu sáng tạo, rập khuôn (bắt chước cái khác)",
+          "ex": [
+            {
+              "en": "Critics said the film was derivative and boring.",
+              "vi": "Giới phê bình cho rằng bộ phim rập khuôn và nhàm chán."
+            },
+            {
+              "en": "Her early songs were a bit derivative, but her new album is fresh.",
+              "vi": "Những bài hát đầu tay của cô ấy hơi thiếu sáng tạo, nhưng album mới thì rất mới mẻ."
+            }
+          ],
+          "pat": [
+            "be derivative of sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + derivative",
+              "w": [
+                "highly",
+                "rather",
+                "too"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "derive (v)",
+    "derivation (n)"
+  ],
+  "syn": [
+    "by-product",
+    "unoriginal",
+    "imitative"
+  ],
+  "opp": [
+    "original"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "w": "deletion",
+  "uk": "/dɪˈliː.ʃən/",
+  "us": "/dɪˈliː.ʃən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: deletions",
+      "senses": [
+        {
+          "gw": "REMOVING",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the act of removing something from a computer, a piece of writing or a list",
+          "vi": "sự xoá, việc xoá; phần bị xoá",
+          "ex": [
+            {
+              "en": "The deletion of these files cannot be undone.",
+              "vi": "Việc xoá các tệp này không thể khôi phục lại."
+            },
+            {
+              "en": "Users can ask for the deletion of their personal data.",
+              "vi": "Người dùng có thể yêu cầu xoá dữ liệu cá nhân của mình."
+            },
+            {
+              "en": "I made a few deletions and additions to the draft.",
+              "vi": "Tôi đã xoá và thêm vài chỗ trong bản nháp."
+            }
+          ],
+          "pat": [
+            "deletion of sth",
+            "deletion from sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + deletion",
+              "w": [
+                "request",
+                "confirm",
+                "undo",
+                "make"
+              ]
+            },
+            {
+              "t": "deletion of + danh từ",
+              "w": [
+                "data",
+                "files",
+                "an account",
+                "a post"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "delete (v)"
+  ],
+  "syn": [
+    "removal",
+    "erasure"
+  ],
+  "opp": [
+    "addition",
+    "insertion"
+  ]
+}

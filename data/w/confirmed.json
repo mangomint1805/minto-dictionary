@@ -1,0 +1,75 @@
+{
+  "w": "confirmed",
+  "uk": "/kənˈfɜːmd/",
+  "us": "/kənˈfɝːmd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CERTAIN",
+          "lv": "B2",
+          "def": "shown to be true, or made definite",
+          "vi": "đã được xác nhận",
+          "ex": [
+            {
+              "en": "Your booking is confirmed for 12 March.",
+              "vi": "Đặt chỗ của quý khách đã được xác nhận vào ngày 12 tháng 3."
+            },
+            {
+              "en": "There are now 20 confirmed cases of the disease in the city.",
+              "vi": "Hiện có 20 ca bệnh đã được xác nhận trong thành phố."
+            },
+            {
+              "en": "Please bring your confirmed ticket to the airport.",
+              "vi": "Vui lòng mang theo vé đã xác nhận khi ra sân bay."
+            }
+          ],
+          "col": [
+            {
+              "t": "confirmed + danh từ",
+              "w": [
+                "booking",
+                "reservation",
+                "case",
+                "report",
+                "order"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HABIT",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "having a particular habit or way of life and unlikely to change",
+          "vi": "(thói quen, lối sống) đã thành nếp, khó thay đổi",
+          "ex": [
+            {
+              "en": "He's a confirmed bachelor who has never wanted to marry.",
+              "vi": "Anh ấy là người độc thân chính hiệu, chưa từng muốn kết hôn."
+            },
+            {
+              "en": "She's a confirmed coffee lover.",
+              "vi": "Cô ấy là người mê cà phê thứ thiệt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "confirm (v)",
+    "confirmation (n)",
+    "unconfirmed (adj)"
+  ],
+  "syn": [
+    "verified",
+    "definite",
+    "established"
+  ],
+  "opp": [
+    "unconfirmed"
+  ]
+}

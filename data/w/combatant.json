@@ -1,0 +1,73 @@
+{
+  "w": "combatant",
+  "uk": "/ˈkɒm.bə.tənt/",
+  "us": "/kəmˈbæt.ənt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: combatants",
+      "senses": [
+        {
+          "gw": "FIGHTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person or group that takes part in a war or a fight",
+          "vi": "người tham chiến, bên tham chiến",
+          "ex": [
+            {
+              "en": "Both combatants agreed to stop fighting for three days.",
+              "vi": "Cả hai bên tham chiến đồng ý ngừng bắn ba ngày."
+            },
+            {
+              "en": "The law protects people who are not combatants.",
+              "vi": "Luật pháp bảo vệ những người không tham chiến."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + combatant",
+              "w": [
+                "enemy",
+                "armed",
+                "former"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FIGHTING",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "involved in fighting in a war",
+          "vi": "tham chiến",
+          "ex": [
+            {
+              "en": "The combatant nations finally signed a peace agreement.",
+              "vi": "Các nước tham chiến cuối cùng đã ký hiệp ước hòa bình."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "combat (n)",
+    "combat (v)",
+    "combative (adj)"
+  ],
+  "syn": [
+    "fighter",
+    "soldier",
+    "warrior"
+  ],
+  "opp": [
+    "civilian",
+    "non-combatant"
+  ]
+}

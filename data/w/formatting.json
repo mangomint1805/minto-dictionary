@@ -1,0 +1,73 @@
+{
+  "w": "formatting",
+  "uk": "/ˈfɔː.mæt.ɪŋ/",
+  "us": "/ˈfɔːr.mæt̬.ɪŋ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "LAYOUT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the way text is arranged and styled in a document, e.g. its fonts, spacing and headings",
+          "vi": "cách trình bày, định dạng (văn bản)",
+          "ex": [
+            {
+              "en": "Please check the formatting before you print the report.",
+              "vi": "Hãy kiểm tra định dạng trước khi in báo cáo."
+            },
+            {
+              "en": "When I pasted the text, I lost all the formatting.",
+              "vi": "Khi dán đoạn văn, tôi bị mất hết định dạng."
+            },
+            {
+              "en": "Good formatting makes a CV easier to read.",
+              "vi": "Trình bày tốt giúp CV dễ đọc hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + formatting",
+              "w": [
+                "check",
+                "keep",
+                "lose",
+                "change",
+                "remove"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER DISK",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the process of preparing a computer disk or memory card so that it can store data, which removes everything on it",
+          "vi": "việc định dạng (format) ổ đĩa",
+          "ex": [
+            {
+              "en": "Formatting the drive will delete all your files.",
+              "vi": "Format ổ đĩa sẽ xoá hết các tệp của bạn."
+            },
+            {
+              "en": "After formatting, the memory card worked again.",
+              "vi": "Sau khi format, thẻ nhớ dùng lại được."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "format (n)",
+    "format (v)"
+  ],
+  "syn": [
+    "layout",
+    "presentation"
+  ],
+  "opp": []
+}

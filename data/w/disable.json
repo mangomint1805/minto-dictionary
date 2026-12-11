@@ -1,0 +1,81 @@
+{
+  "w": "disable",
+  "uk": "/dɪˈseɪ.bəl/",
+  "us": "/dɪˈseɪ.bəl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "disabled, disabled, disabling",
+      "senses": [
+        {
+          "gw": "INJURE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to injure or harm someone so that their body or mind does not work in the usual way, often for a long time",
+          "vi": "làm tàn tật, làm mất khả năng (vận động…)",
+          "ex": [
+            {
+              "en": "He was disabled in a car accident at the age of twenty.",
+              "vi": "Anh ấy bị tàn tật do tai nạn xe hơi năm hai mươi tuổi."
+            },
+            {
+              "en": "The illness can disable people for months.",
+              "vi": "Căn bệnh có thể khiến người bệnh mất khả năng sinh hoạt bình thường hàng tháng trời."
+            }
+          ]
+        },
+        {
+          "gw": "STOP WORKING",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to stop a machine, system or feature from working",
+          "vi": "vô hiệu hoá, tắt (tính năng)",
+          "ex": [
+            {
+              "en": "You can disable notifications in the settings menu.",
+              "vi": "Bạn có thể tắt thông báo trong phần cài đặt."
+            },
+            {
+              "en": "The thieves disabled the alarm before breaking in.",
+              "vi": "Bọn trộm vô hiệu hoá chuông báo động trước khi đột nhập."
+            },
+            {
+              "en": "Please disable your ad blocker to view this page.",
+              "vi": "Vui lòng tắt trình chặn quảng cáo để xem trang này."
+            }
+          ],
+          "col": [
+            {
+              "t": "disable + danh từ",
+              "w": [
+                "alarm",
+                "feature",
+                "account",
+                "notifications",
+                "cookies",
+                "system"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "disability (n)",
+    "disabled (adj)",
+    "disabling (adj)",
+    "enable (v)"
+  ],
+  "syn": [
+    "deactivate",
+    "switch off",
+    "turn off"
+  ],
+  "opp": [
+    "enable",
+    "activate"
+  ],
+  "note": "Trong máy tính, điện thoại: disable = tắt/vô hiệu hoá, enable = bật/kích hoạt. Khi nói về người, dùng \"be disabled\" hoặc \"have a disability\" lịch sự hơn các từ cũ như handicapped."
+}

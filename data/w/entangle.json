@@ -1,0 +1,76 @@
+{
+  "w": "entangle",
+  "uk": "/ɪnˈtæŋ.ɡəl/",
+  "us": "/ɪnˈtæŋ.ɡəl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "entangled, entangled, entangling",
+      "senses": [
+        {
+          "gw": "CATCH",
+          "lv": "C2",
+          "gram": "[T, usually passive]",
+          "def": "to make something become caught in a net, ropes, wires, etc. so that it cannot get free",
+          "vi": "làm vướng, làm mắc (vào lưới, dây…)",
+          "ex": [
+            {
+              "en": "A sea turtle became entangled in a fishing net.",
+              "vi": "Một con rùa biển bị mắc vào lưới đánh cá."
+            },
+            {
+              "en": "The kite got entangled in the branches of a tree.",
+              "vi": "Con diều bị vướng vào cành cây."
+            },
+            {
+              "en": "Be careful not to entangle the cables.",
+              "vi": "Cẩn thận đừng làm rối các sợi dây cáp."
+            }
+          ],
+          "pat": [
+            "be/become/get entangled in/with sth"
+          ]
+        },
+        {
+          "gw": "INVOLVE",
+          "lv": "C2",
+          "gram": "[T, usually passive]",
+          "def": "to involve someone in a difficult or complicated situation that is hard to escape from",
+          "vi": "làm dính líu, lôi kéo (vào chuyện rắc rối)",
+          "ex": [
+            {
+              "en": "The company became entangled in a long legal battle.",
+              "vi": "Công ty bị cuốn vào một cuộc chiến pháp lý kéo dài."
+            },
+            {
+              "en": "I don't want to get entangled in their family problems.",
+              "vi": "Tôi không muốn dính vào chuyện gia đình của họ."
+            }
+          ],
+          "pat": [
+            "be/become/get entangled in sth",
+            "be entangled with sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "entanglement (n)",
+    "entangled (adj)",
+    "disentangle (v)",
+    "tangle (n, v)"
+  ],
+  "syn": [
+    "tangle",
+    "involve",
+    "ensnare",
+    "trap"
+  ],
+  "opp": [
+    "disentangle",
+    "free",
+    "release"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "w": "decryption",
+  "uk": "/diːˈkrɪp.ʃən/",
+  "us": "/diːˈkrɪp.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CODE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of changing information in a secret code back into a form that can be read",
+          "vi": "sự giải mã",
+          "ex": [
+            {
+              "en": "Decryption is only possible with the correct key.",
+              "vi": "Chỉ giải mã được khi có đúng khóa."
+            },
+            {
+              "en": "The software handles encryption and decryption automatically.",
+              "vi": "Phần mềm tự động xử lý việc mã hóa và giải mã."
+            }
+          ],
+          "col": [
+            {
+              "t": "decryption + danh từ",
+              "w": [
+                "key",
+                "software",
+                "process"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decrypt (v)",
+    "encrypt (v)",
+    "encryption (n)"
+  ],
+  "syn": [
+    "decoding"
+  ],
+  "opp": [
+    "encryption"
+  ]
+}

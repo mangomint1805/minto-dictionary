@@ -1,0 +1,80 @@
+{
+  "w": "deployment",
+  "uk": "/dɪˈplɔɪ.mənt/",
+  "us": "/dɪˈplɔɪ.mənt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: deployments",
+      "senses": [
+        {
+          "gw": "SOLDIERS",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "the act of sending soldiers or weapons to a place so that they are ready to be used",
+          "vi": "sự điều động, sự triển khai (quân đội, vũ khí)",
+          "ex": [
+            {
+              "en": "The government approved the deployment of 500 troops.",
+              "vi": "Chính phủ đã phê duyệt việc điều động 500 binh sĩ."
+            },
+            {
+              "en": "Her husband is away on a six-month deployment.",
+              "vi": "Chồng cô ấy đang đi làm nhiệm vụ sáu tháng."
+            }
+          ],
+          "pat": [
+            "the deployment of sth"
+          ]
+        },
+        {
+          "gw": "USE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the use of something, such as people, money or equipment, for a particular purpose",
+          "vi": "sự bố trí, sự sử dụng (nguồn lực)",
+          "ex": [
+            {
+              "en": "Good managers think carefully about the deployment of staff.",
+              "vi": "Người quản lý giỏi cân nhắc kỹ việc bố trí nhân sự."
+            },
+            {
+              "en": "The deployment of new technology has cut costs.",
+              "vi": "Việc ứng dụng công nghệ mới đã giúp cắt giảm chi phí."
+            }
+          ]
+        },
+        {
+          "gw": "SOFTWARE",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "the process of putting new software or a new system into use",
+          "vi": "sự triển khai (phần mềm, hệ thống)",
+          "ex": [
+            {
+              "en": "The deployment of the new booking system is planned for March.",
+              "vi": "Việc triển khai hệ thống đặt chỗ mới được lên kế hoạch vào tháng Ba."
+            },
+            {
+              "en": "We test every update before deployment.",
+              "vi": "Chúng tôi kiểm thử mọi bản cập nhật trước khi triển khai."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deploy (v)",
+    "redeploy (v)"
+  ],
+  "syn": [
+    "placement",
+    "use",
+    "rollout"
+  ],
+  "opp": [
+    "withdrawal"
+  ]
+}

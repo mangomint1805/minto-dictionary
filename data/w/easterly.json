@@ -1,0 +1,89 @@
+{
+  "w": "easterly",
+  "uk": "/ˈiː.stəl.i/",
+  "us": "/ˈiː.stɚ.li/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "lv": "C2",
+          "def": "towards the east, or in the east",
+          "vi": "về phía đông, ở phía đông",
+          "ex": [
+            {
+              "en": "We drove in an easterly direction for two hours.",
+              "vi": "Chúng tôi lái xe về hướng đông suốt hai tiếng."
+            },
+            {
+              "en": "This is the most easterly point of the country.",
+              "vi": "Đây là điểm cực đông của đất nước."
+            }
+          ],
+          "col": [
+            {
+              "t": "easterly + danh từ",
+              "w": [
+                "direction",
+                "point",
+                "course",
+                "route"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WIND",
+          "lv": "C2",
+          "def": "(of a wind) blowing from the east",
+          "vi": "(gió) thổi từ hướng đông",
+          "ex": [
+            {
+              "en": "A cold easterly wind blew across the fields.",
+              "vi": "Một cơn gió đông lạnh buốt thổi qua cánh đồng."
+            },
+            {
+              "en": "Strong easterly winds are expected tomorrow.",
+              "vi": "Ngày mai dự báo có gió đông mạnh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: easterlies",
+      "senses": [
+        {
+          "gw": "WIND",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a wind that blows from the east",
+          "vi": "gió đông",
+          "ex": [
+            {
+              "en": "The easterlies brought heavy rain to the coast.",
+              "vi": "Những đợt gió đông mang mưa lớn vào vùng ven biển."
+            },
+            {
+              "en": "Sailors waited for the easterly to drop.",
+              "vi": "Các thủy thủ chờ gió đông lặng bớt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "east (n, adj, adv)",
+    "eastern (adj)",
+    "eastward(s) (adv)"
+  ],
+  "syn": [],
+  "opp": [
+    "westerly"
+  ],
+  "note": "Chú ý: \"an easterly wind\" là gió thổi TỪ hướng đông tới, còn \"an easterly direction\" là đi VỀ phía đông."
+}

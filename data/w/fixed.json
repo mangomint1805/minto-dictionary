@@ -1,0 +1,123 @@
+{
+  "w": "fixed",
+  "uk": "/fɪkst/",
+  "us": "/fɪkst/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ARRANGED",
+          "lv": "B1",
+          "def": "decided already and not able to be changed",
+          "vi": "cố định, ấn định sẵn",
+          "ex": [
+            {
+              "en": "The course costs a fixed fee of $200.",
+              "vi": "Khóa học có mức phí cố định là 200 đô."
+            },
+            {
+              "en": "Do you have a fixed date for the meeting yet?",
+              "vi": "Đã có ngày cố định cho cuộc họp chưa?"
+            },
+            {
+              "en": "They work fixed hours, from nine to five.",
+              "vi": "Họ làm giờ cố định, từ chín giờ sáng đến năm giờ chiều."
+            }
+          ],
+          "col": [
+            {
+              "t": "fixed + danh từ",
+              "w": [
+                "price",
+                "rate",
+                "fee",
+                "income",
+                "date",
+                "hours"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ATTACHED",
+          "lv": "B2",
+          "def": "attached firmly to something so that it cannot move",
+          "vi": "được gắn chặt, cố định một chỗ",
+          "ex": [
+            {
+              "en": "The shelves are fixed to the wall.",
+              "vi": "Những cái kệ được gắn chặt vào tường."
+            },
+            {
+              "en": "The camera is fixed in one position above the door.",
+              "vi": "Camera được gắn cố định ở một vị trí trên cửa."
+            }
+          ],
+          "pat": [
+            "fixed to/on sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + fixed",
+              "w": [
+                "firmly",
+                "securely",
+                "permanently"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT CHANGING",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "(of ideas or opinions) held strongly and not easily changed",
+          "vi": "(ý kiến, quan niệm) cố định, cứng nhắc, khó thay đổi",
+          "ex": [
+            {
+              "en": "He has very fixed ideas about how children should behave.",
+              "vi": "Ông ấy có những quan niệm rất cứng nhắc về cách trẻ con nên cư xử."
+            },
+            {
+              "en": "She had a fixed smile on her face all evening.",
+              "vi": "Cả buổi tối cô ấy giữ một nụ cười gượng trên mặt."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "of no fixed address/abode",
+          "def": "having no permanent place to live",
+          "vi": "không có nơi ở cố định",
+          "ex": "The man was of no fixed address."
+        },
+        {
+          "p": "fixed-term contract",
+          "def": "a work contract that ends on a particular date",
+          "vi": "hợp đồng có thời hạn",
+          "ex": "She was offered a one-year fixed-term contract."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fix (v)",
+    "fixture (n)",
+    "fixation (n)"
+  ],
+  "syn": [
+    "set",
+    "permanent",
+    "firm",
+    "rigid"
+  ],
+  "opp": [
+    "flexible",
+    "variable",
+    "movable"
+  ],
+  "note": "Đừng nhầm hai nghĩa: \"The price is fixed\" = giá cố định; \"The car is fixed\" = xe đã được sửa xong (quá khứ phân từ của fix)."
+}

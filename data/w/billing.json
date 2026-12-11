@@ -1,0 +1,72 @@
+{
+  "w": "billing",
+  "uk": "/ˈbɪl.ɪŋ/",
+  "us": "/ˈbɪl.ɪŋ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SENDING BILLS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the process of preparing and sending bills to customers",
+          "vi": "việc lập và gửi hóa đơn, thanh toán (cước)",
+          "ex": [
+            {
+              "en": "Please contact our billing department if you were charged twice.",
+              "vi": "Vui lòng liên hệ bộ phận thanh toán nếu bạn bị tính tiền hai lần."
+            },
+            {
+              "en": "Enter your billing address exactly as it appears on your card statement.",
+              "vi": "Hãy nhập địa chỉ thanh toán đúng như trên sao kê thẻ của bạn."
+            },
+            {
+              "en": "The new software has made billing much faster.",
+              "vi": "Phần mềm mới giúp việc lập hóa đơn nhanh hơn nhiều."
+            }
+          ],
+          "col": [
+            {
+              "t": "billing + danh từ",
+              "w": [
+                "address",
+                "department",
+                "cycle",
+                "period",
+                "system",
+                "error"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN A SHOW",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the way a performer is described or advertised, showing how important they are in a show",
+          "vi": "vị trí quảng bá (tên nghệ sĩ trên áp phích)",
+          "ex": [
+            {
+              "en": "The band got top billing at the festival.",
+              "vi": "Ban nhạc được xếp tên đầu tiên trên áp phích lễ hội."
+            }
+          ],
+          "pat": [
+            "top/star billing"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bill (n, v)"
+  ],
+  "syn": [
+    "invoicing",
+    "charging"
+  ],
+  "opp": [],
+  "note": "Billing address (TOEIC hay gặp) = địa chỉ đăng ký thẻ/thanh toán; shipping/delivery address = địa chỉ nhận hàng."
+}

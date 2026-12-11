@@ -1,0 +1,67 @@
+{
+  "w": "crawler",
+  "uk": "/ˈkrɔː.lər/",
+  "us": "/ˈkrɑː.lɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: crawlers",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who is too nice to people in authority because they want to get an advantage (UK, informal, disapproving)",
+          "vi": "kẻ nịnh bợ, kẻ xu nịnh (Anh-Anh, thân mật)",
+          "ex": [
+            {
+              "en": "Nobody likes him because he's such a crawler to the boss.",
+              "vi": "Chẳng ai ưa hắn vì hắn nịnh sếp quá lố."
+            },
+            {
+              "en": "Don't be a crawler — just do your job well.",
+              "vi": "Đừng nịnh bợ — cứ làm tốt việc của mình là được."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a computer program that visits websites automatically and collects information about them, for example for a search engine",
+          "vi": "trình thu thập dữ liệu web (crawler)",
+          "ex": [
+            {
+              "en": "Search engines use web crawlers to find new pages.",
+              "vi": "Các công cụ tìm kiếm dùng trình thu thập dữ liệu để tìm trang mới."
+            },
+            {
+              "en": "The crawler checks the site once a day.",
+              "vi": "Trình thu thập dữ liệu kiểm tra trang web mỗi ngày một lần."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + crawler",
+              "w": [
+                "web",
+                "search engine"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "crawl (v)",
+    "crawl (n)"
+  ],
+  "syn": [
+    "flatterer",
+    "creep",
+    "spider"
+  ],
+  "opp": []
+}

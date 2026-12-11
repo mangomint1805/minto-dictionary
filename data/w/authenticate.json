@@ -1,0 +1,71 @@
+{
+  "w": "authenticate",
+  "uk": "/ɔːˈθen.tɪ.keɪt/",
+  "us": "/ɑːˈθen.t̬ə.keɪt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "authenticated, authenticated, authenticating",
+      "senses": [
+        {
+          "gw": "PROVE REAL",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to prove that something is real, true or what people say it is",
+          "vi": "xác thực, chứng thực (là thật)",
+          "ex": [
+            {
+              "en": "Experts were asked to authenticate the painting.",
+              "vi": "Các chuyên gia được yêu cầu xác thực bức tranh."
+            },
+            {
+              "en": "The documents have not yet been authenticated.",
+              "vi": "Các giấy tờ vẫn chưa được chứng thực."
+            }
+          ],
+          "col": [
+            {
+              "t": "authenticate + danh từ",
+              "w": [
+                "a document",
+                "a painting",
+                "a signature",
+                "a claim"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to check that a user is who they say they are before letting them use a computer system",
+          "vi": "xác thực (danh tính người dùng)",
+          "ex": [
+            {
+              "en": "You need to authenticate your account with a code sent to your phone.",
+              "vi": "Bạn cần xác thực tài khoản bằng mã gửi về điện thoại."
+            },
+            {
+              "en": "The app uses your fingerprint to authenticate you.",
+              "vi": "Ứng dụng dùng vân tay để xác thực bạn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "authentic (adj)",
+    "authenticity (n)",
+    "authentication (n)",
+    "authentically (adv)"
+  ],
+  "syn": [
+    "verify",
+    "confirm",
+    "validate"
+  ],
+  "opp": []
+}

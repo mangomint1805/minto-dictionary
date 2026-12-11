@@ -1,0 +1,103 @@
+{
+  "w": "dependency",
+  "uk": "/dɪˈpen.dən.si/",
+  "us": "/dɪˈpen.dən.si/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dependencies",
+      "senses": [
+        {
+          "gw": "NEEDING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the state of needing something or someone so much that you cannot manage without them",
+          "vi": "sự phụ thuộc, sự lệ thuộc",
+          "ex": [
+            {
+              "en": "The country wants to reduce its dependency on imported oil.",
+              "vi": "Đất nước muốn giảm sự phụ thuộc vào dầu nhập khẩu."
+            },
+            {
+              "en": "Too much help can create dependency.",
+              "vi": "Giúp đỡ quá nhiều có thể tạo ra sự lệ thuộc."
+            }
+          ],
+          "pat": [
+            "dependency on sth"
+          ]
+        },
+        {
+          "gw": "ADDICTION",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a condition in which someone cannot stop taking a drug, drinking alcohol, etc.",
+          "vi": "sự nghiện (thuốc, rượu…)",
+          "ex": [
+            {
+              "en": "He was treated for drug dependency.",
+              "vi": "Anh ta được điều trị chứng nghiện ma tuý."
+            },
+            {
+              "en": "Some painkillers can lead to dependency.",
+              "vi": "Một số loại thuốc giảm đau có thể gây nghiện."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + dependency",
+              "w": [
+                "drug",
+                "alcohol",
+                "nicotine"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COUNTRY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a country or area that is controlled by another country",
+          "vi": "lãnh thổ phụ thuộc, thuộc địa",
+          "ex": [
+            {
+              "en": "The island is a British dependency.",
+              "vi": "Hòn đảo là một lãnh thổ phụ thuộc của Anh."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a piece of software that another program needs in order to work",
+          "vi": "thành phần phụ thuộc (phần mềm)",
+          "ex": [
+            {
+              "en": "Install all the dependencies before you run the app.",
+              "vi": "Hãy cài tất cả thành phần phụ thuộc trước khi chạy ứng dụng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dependence (n)",
+    "depend (v)",
+    "dependent (adj)",
+    "dependable (adj)",
+    "independence (n)"
+  ],
+  "syn": [
+    "dependence",
+    "reliance",
+    "addiction"
+  ],
+  "opp": [
+    "independence"
+  ],
+  "note": "dependency và dependence gần như cùng nghĩa (phụ thuộc, nghiện); chỉ dependency có nghĩa \"lãnh thổ phụ thuộc\" và đếm được (dependencies)."
+}

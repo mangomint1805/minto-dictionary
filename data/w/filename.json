@@ -1,0 +1,49 @@
+{
+  "w": "filename",
+  "uk": "/ˈfaɪl.neɪm/",
+  "us": "/ˈfaɪl.neɪm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: filenames",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the name that you give to a computer file so that you can find it again",
+          "vi": "tên tệp, tên file",
+          "ex": [
+            {
+              "en": "Please use your full name as the filename when you send your CV.",
+              "vi": "Vui lòng đặt tên file là họ tên đầy đủ của bạn khi gửi CV."
+            },
+            {
+              "en": "I can't remember the filename, so I can't find the document.",
+              "vi": "Tôi không nhớ tên file nên không tìm được tài liệu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + filename",
+              "w": [
+                "change",
+                "type",
+                "enter",
+                "save under"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "file (n)",
+    "file (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Cũng viết file name (hai chữ). Phần sau dấu chấm như .docx, .pdf gọi là file extension (đuôi file)."
+}
