@@ -13,7 +13,7 @@ window.MD_NEWS = [
   ] },
   { id: '2026-12-11g', date: '11/12/2026', title: 'Thêm các từ nhỏ dùng nhiều nhất', items: [
     'Thêm mục đầy đủ cho những từ gặp trong hầu như mọi câu: a, an, to, of, in, on, at, by, as, it, he, we, us, I, me, my, no, or, so, if, up.',
-    'Thêm Mr, Mrs, Ms, Dr, TV, etc., oh, hi, bye và khoảng 400 từ khác hay gặp trong các câu ví dụ của từ điển, như accent, forever, puppy, nonsense, revenge, useless, despair, heir, temptation, tragic, ironic.',
+    'Thêm Mr, Mrs, Ms, Dr, TV, etc., oh, hi, bye và khoảng 500 từ khác hay gặp trong các câu ví dụ của từ điển, như accent, forever, puppy, nonsense, revenge, useless, despair, heir, temptation, tragic, ironic.',
     'Phần ghi chú chỉ rõ các chỗ dễ nhầm: in, on hay at; a hay an; to + động từ nguyên mẫu hay to + V-ing.'
   ] },
   { id: '2026-12-11-kenh-tuthongdung', date: '11/12/2026', title: 'Thêm 884 từ quen thuộc trong đời sống', items: [

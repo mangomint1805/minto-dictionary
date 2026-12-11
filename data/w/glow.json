@@ -1,0 +1,74 @@
+{
+  "w": "glow",
+  "uk": "/ɡləʊ/",
+  "us": "/ɡloʊ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "glowed, glowed, glowing",
+      "senses": [
+        {
+          "gw": "SHINE",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to give out a soft, steady light, often without a flame",
+          "vi": "phát sáng (dịu), rực sáng",
+          "ex": [
+            { "en": "The stars on the ceiling glow in the dark.", "vi": "Mấy ngôi sao dán trên trần nhà phát sáng trong bóng tối." },
+            { "en": "The fire was still glowing when we went to bed.", "vi": "Lửa vẫn còn cháy đỏ hồng khi chúng tôi đi ngủ." },
+            { "en": "Lanterns glowed along the street during the festival.", "vi": "Những chiếc đèn lồng tỏa sáng dọc con phố trong lễ hội." }
+          ]
+        },
+        {
+          "gw": "LOOK HAPPY OR HEALTHY",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "if your face glows, it looks warm and bright because you are happy, healthy or excited",
+          "vi": "rạng rỡ, hồng hào",
+          "ex": [
+            { "en": "She was glowing with happiness on her wedding day.", "vi": "Cô ấy rạng rỡ hạnh phúc trong ngày cưới." },
+            { "en": "His face glowed after the long run.", "vi": "Mặt anh ấy hồng hào sau buổi chạy dài." }
+          ],
+          "pat": ["glow with sth (pride, happiness, health)"]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số ít",
+      "senses": [
+        {
+          "gw": "LIGHT",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a soft, steady light",
+          "vi": "ánh sáng dịu, ánh hồng",
+          "ex": [
+            { "en": "We could see the orange glow of the city lights from the hill.", "vi": "Từ trên đồi, chúng tôi thấy ánh sáng cam của đèn thành phố." },
+            { "en": "The room was lit by the warm glow of candles.", "vi": "Căn phòng được thắp sáng bởi ánh nến ấm áp." }
+          ],
+          "col": [
+            { "t": "Tính từ + glow", "w": ["warm", "soft", "orange", "faint", "golden"] }
+          ]
+        },
+        {
+          "gw": "FEELING",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a warm, pleasant feeling, or a healthy pink colour in your face",
+          "vi": "cảm giác ấm áp, vui sướng; vẻ hồng hào",
+          "ex": [
+            { "en": "Helping others gives me a warm glow.", "vi": "Giúp đỡ người khác cho tôi cảm giác ấm áp trong lòng." },
+            { "en": "She felt a glow of pride when her students passed the exam.", "vi": "Cô thấy dâng lên niềm tự hào khi học trò thi đỗ." }
+          ],
+          "pat": ["a glow of sth (pride, satisfaction)"]
+        }
+      ]
+    }
+  ],
+  "fam": ["glowing (adj)", "glow-in-the-dark (adj)"],
+  "syn": ["shine", "gleam", "radiance"],
+  "opp": [],
+  "note": "glow = sáng dịu, đều (như than hồng, đèn ngủ); shine = sáng rõ, chói; flash = lóe lên rồi tắt. \"glowing review\" = lời nhận xét khen ngợi hết lời."
+}

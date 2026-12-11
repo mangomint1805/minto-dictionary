@@ -1,0 +1,44 @@
+{
+  "w": "betray",
+  "uk": "/bɪˈtreɪ/",
+  "us": "/bɪˈtreɪ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "betrayed, betrayed, betraying",
+      "senses": [
+        {
+          "gw": "NOT LOYAL",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to hurt someone who trusts you by not being loyal to them, for example by telling their secrets or helping their enemies",
+          "vi": "phản bội",
+          "ex": [
+            { "en": "I trusted him, but he betrayed me.", "vi": "Tôi tin anh ta, nhưng anh ta đã phản bội tôi." },
+            { "en": "She felt betrayed when her best friend told everyone her secret.", "vi": "Cô ấy thấy bị phản bội khi bạn thân kể bí mật của mình cho mọi người." },
+            { "en": "The spy betrayed his country for money.", "vi": "Tên gián điệp đã phản bội đất nước vì tiền." }
+          ],
+          "pat": ["betray sb", "betray sb to sb", "feel betrayed"],
+          "col": [
+            { "t": "betray + danh từ", "w": ["sb's trust", "sb's confidence", "a friend", "your country"] }
+          ]
+        },
+        {
+          "gw": "SHOW FEELINGS",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to show a feeling or fact that you are trying to keep hidden, without meaning to",
+          "vi": "để lộ, làm lộ (cảm xúc, sự thật)",
+          "ex": [
+            { "en": "Her voice betrayed her nervousness.", "vi": "Giọng nói của cô ấy để lộ sự lo lắng." },
+            { "en": "He smiled, but his eyes betrayed his anger.", "vi": "Anh ấy mỉm cười, nhưng ánh mắt lại để lộ cơn giận." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["betrayal (n)", "betrayer (n)"],
+  "syn": ["deceive", "be disloyal to", "reveal", "give away"],
+  "opp": ["be loyal to", "protect"]
+}

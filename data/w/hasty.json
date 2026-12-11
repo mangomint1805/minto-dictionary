@@ -1,0 +1,47 @@
+{
+  "w": "hasty",
+  "uk": "/ˈheɪ.sti/",
+  "us": "/ˈheɪ.sti/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "hastier, hastiest",
+      "senses": [
+        {
+          "gw": "TOO QUICK",
+          "lv": "C1",
+          "def": "done or decided too quickly, without enough thought, so that it may be a mistake",
+          "vi": "vội vàng, hấp tấp",
+          "ex": [
+            { "en": "Let's not make a hasty decision – we can wait until Monday.", "vi": "Đừng quyết định vội vàng – chúng ta có thể đợi đến thứ Hai." },
+            { "en": "I think you were a bit hasty in sending that email.", "vi": "Tôi nghĩ bạn đã hơi hấp tấp khi gửi email đó." },
+            { "en": "The report was hasty and full of errors.", "vi": "Bản báo cáo làm vội nên đầy lỗi." }
+          ],
+          "pat": ["be hasty in doing sth"],
+          "col": [
+            { "t": "hasty + danh từ", "w": ["decision", "judgement", "conclusion", "reaction"] }
+          ]
+        },
+        {
+          "gw": "FAST",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "done very quickly because you are in a hurry",
+          "vi": "vội vã, gấp gáp",
+          "ex": [
+            { "en": "We had a hasty breakfast and ran to the bus stop.", "vi": "Chúng tôi ăn sáng vội vã rồi chạy ra trạm xe buýt." },
+            { "en": "When the boss walked in, he made a hasty exit.", "vi": "Khi sếp bước vào, anh ta vội vã chuồn ra ngoài." }
+          ],
+          "col": [
+            { "t": "hasty + danh từ", "w": ["exit", "retreat", "meal", "goodbye"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["haste (n)", "hastily (adv)", "hasten (v)"],
+  "syn": ["rushed", "hurried", "rash"],
+  "opp": ["careful", "slow", "considered"],
+  "note": "hasty thường mang ý chê (vội nên dễ sai), khác với quick chỉ trung tính. \"Don't jump to hasty conclusions\" = đừng vội kết luận."
+}

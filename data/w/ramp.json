@@ -1,0 +1,108 @@
+{
+  "w": "ramp",
+  "uk": "/ræmp/",
+  "us": "/ræmp/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ramps",
+      "senses": [
+        {
+          "gw": "SLOPE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a flat surface that slopes, used to move people or things between a higher and a lower level, especially instead of steps",
+          "vi": "đường dốc, lối đi dốc (thay cho bậc thang)",
+          "ex": [
+            {
+              "en": "The building has a ramp for wheelchair users.",
+              "vi": "Tòa nhà có lối đi dốc cho người dùng xe lăn."
+            },
+            {
+              "en": "They pushed the boxes up the ramp into the truck.",
+              "vi": "Họ đẩy các thùng hàng lên đường dốc vào xe tải."
+            },
+            {
+              "en": "All entrances now have ramps as well as stairs.",
+              "vi": "Giờ đây mọi lối vào đều có cả đường dốc lẫn cầu thang."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ / danh từ + X",
+              "w": [
+                "wheelchair ramp",
+                "loading ramp",
+                "access ramp",
+                "boat ramp"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ROAD",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(US) a short road used for driving onto or off a main road such as a highway",
+          "vi": "(Anh-Mỹ) đường nhánh dẫn lên/xuống đường cao tốc",
+          "ex": [
+            {
+              "en": "Take the next ramp and follow the signs to the airport.",
+              "vi": "Đi vào đường nhánh kế tiếp rồi theo biển chỉ dẫn ra sân bay."
+            },
+            {
+              "en": "There was an accident on the exit ramp.",
+              "vi": "Có một vụ tai nạn trên đường nhánh ra khỏi cao tốc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + X",
+              "w": [
+                "on-ramp",
+                "off-ramp",
+                "exit ramp",
+                "entrance ramp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "ramped, ramped, ramping",
+      "senses": [
+        {
+          "gw": "INCREASE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "ramp sth up: to increase the amount, speed or level of something, often quickly",
+          "vi": "tăng mạnh, đẩy mạnh (sản xuất, hoạt động…)",
+          "ex": [
+            {
+              "en": "The factory is ramping up production before the holidays.",
+              "vi": "Nhà máy đang đẩy mạnh sản xuất trước kỳ nghỉ lễ."
+            },
+            {
+              "en": "The company has ramped up its online advertising.",
+              "vi": "Công ty đã tăng mạnh quảng cáo trực tuyến."
+            }
+          ],
+          "pat": [
+            "ramp sth up",
+            "ramp up sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "slope",
+    "incline"
+  ],
+  "opp": [],
+  "note": "Trong TOEIC hay gặp cụm động từ ramp up (production/sales/efforts) = đẩy mạnh, tăng nhanh."
+}

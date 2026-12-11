@@ -1,0 +1,70 @@
+{
+  "w": "invalid",
+  "uk": "/ɪnˈvæl.ɪd/",
+  "us": "/ɪnˈvæl.ɪd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT ACCEPTED",
+          "lv": "B2",
+          "def": "not legally or officially acceptable, often because a date has passed or a rule was not followed",
+          "vi": "không hợp lệ, hết hiệu lực",
+          "ex": [
+            { "en": "Your passport is invalid because it expired last month.", "vi": "Hộ chiếu của bạn không còn hiệu lực vì đã hết hạn tháng trước." },
+            { "en": "The ticket is invalid without a stamp.", "vi": "Vé không hợp lệ nếu không có dấu." },
+            { "en": "The contract was declared invalid by the court.", "vi": "Hợp đồng bị tòa tuyên bố vô hiệu." }
+          ],
+          "col": [
+            { "t": "Động từ + invalid", "w": ["be", "become", "declare sth", "consider sth"] }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "B2",
+          "def": "not of the right type or form, so a computer cannot accept it",
+          "vi": "không hợp lệ (dữ liệu nhập vào)",
+          "ex": [
+            { "en": "The screen keeps saying 'Invalid password'.", "vi": "Màn hình cứ báo 'Mật khẩu không hợp lệ'." },
+            { "en": "Please check the code – it seems to be invalid.", "vi": "Vui lòng kiểm tra lại mã – có vẻ mã không hợp lệ." }
+          ]
+        },
+        {
+          "gw": "NOT CORRECT",
+          "lv": "C1",
+          "def": "not based on good reasons or correct facts",
+          "vi": "không có cơ sở, không đứng vững",
+          "ex": [
+            { "en": "His argument is invalid because the data is too old.", "vi": "Lập luận của anh ấy không có cơ sở vì số liệu đã quá cũ." },
+            { "en": "The results were invalid because the test was badly designed.", "vi": "Kết quả không có giá trị vì bài kiểm tra được thiết kế kém." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "uk": "/ˈɪn.və.lɪd/",
+      "us": "/ˈɪn.və.lɪd/",
+      "forms": "số nhiều: invalids",
+      "senses": [
+        {
+          "gw": "ILL PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who is ill or injured for a long time and needs others to look after them (now old-fashioned and can be offensive)",
+          "vi": "người tàn tật, người ốm liệt giường (cách nói cũ)",
+          "ex": [
+            { "en": "After the accident, he lived as an invalid for many years.", "vi": "Sau tai nạn, ông ấy sống cảnh tàn tật trong nhiều năm." },
+            { "en": "She spent her life caring for her invalid mother.", "vi": "Bà dành cả đời chăm sóc người mẹ ốm liệt giường." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["valid (adj)", "invalidate (v)", "validity (n)"],
+  "syn": ["void", "expired", "unacceptable"],
+  "opp": ["valid"],
+  "note": "Hai cách đọc: tính từ in-VAL-id (không hợp lệ); danh từ IN-va-lid (người tàn tật, cách nói cũ, dễ gây khó chịu — nên dùng \"a person with a disability\"). Trong TOEIC, gần như luôn gặp nghĩa tính từ: invalid ticket/passport/code."
+}

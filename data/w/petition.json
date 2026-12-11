@@ -1,0 +1,110 @@
+{
+  "w": "petition",
+  "uk": "/pəˈtɪʃ.ən/",
+  "us": "/pəˈtɪʃ.ən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: petitions",
+      "senses": [
+        {
+          "gw": "DOCUMENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a document signed by many people asking someone in power to do or change something",
+          "vi": "bản kiến nghị, đơn thỉnh nguyện (có nhiều chữ ký)",
+          "ex": [
+            {
+              "en": "More than 10,000 people signed a petition against the new road.",
+              "vi": "Hơn 10.000 người đã ký bản kiến nghị phản đối con đường mới."
+            },
+            {
+              "en": "Students started an online petition to keep the library open.",
+              "vi": "Sinh viên lập một bản kiến nghị trực tuyến để giữ thư viện mở cửa."
+            },
+            {
+              "en": "They handed the petition to the city council.",
+              "vi": "Họ nộp bản kiến nghị cho hội đồng thành phố."
+            }
+          ],
+          "pat": [
+            "a petition against/for sth",
+            "a petition to do sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + petition",
+              "w": [
+                "sign",
+                "start",
+                "launch",
+                "deliver",
+                "hand in"
+              ]
+            },
+            {
+              "t": "Tính từ + petition",
+              "w": [
+                "online",
+                "formal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LAW",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a formal written request to a court of law",
+          "vi": "đơn (gửi toà án)",
+          "ex": [
+            {
+              "en": "She filed a petition for divorce.",
+              "vi": "Cô ấy đã nộp đơn xin ly hôn."
+            }
+          ],
+          "pat": [
+            "a petition for sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "petitioned, petitioned, petitioning",
+      "senses": [
+        {
+          "gw": "ASK FORMALLY",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to make a formal request to someone in power, often with a petition",
+          "vi": "kiến nghị, thỉnh cầu",
+          "ex": [
+            {
+              "en": "Residents petitioned the government to stop the factory.",
+              "vi": "Cư dân kiến nghị chính phủ ngừng nhà máy."
+            },
+            {
+              "en": "Parents are petitioning for better school meals.",
+              "vi": "Phụ huynh đang kiến nghị để có bữa ăn ở trường tốt hơn."
+            }
+          ],
+          "pat": [
+            "petition sb to do sth",
+            "petition (sb) for/against sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "petitioner (n)"
+  ],
+  "syn": [
+    "appeal",
+    "request"
+  ],
+  "opp": [],
+  "note": "\"Ký kiến nghị\" là sign a petition (không phải \"write a petition\" khi bạn chỉ ký tên)."
+}
