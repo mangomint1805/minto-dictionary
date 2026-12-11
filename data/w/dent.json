@@ -1,0 +1,117 @@
+{
+  "w": "dent",
+  "uk": "/dent/",
+  "us": "/dent/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dents",
+      "senses": [
+        {
+          "gw": "HOLLOW",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small hollow mark in a hard surface, made when something hits it",
+          "vi": "vết lõm, chỗ móp",
+          "ex": [
+            {
+              "en": "There's a big dent in the car door.",
+              "vi": "Cửa xe có một vết móp lớn."
+            },
+            {
+              "en": "The ball left a dent in the metal fence.",
+              "vi": "Quả bóng để lại một vết lõm trên hàng rào kim loại."
+            }
+          ],
+          "pat": [
+            "a dent in sth"
+          ]
+        },
+        {
+          "gw": "REDUCTION",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "a reduction in the amount of something",
+          "vi": "sự hao hụt, sự sụt giảm",
+          "ex": [
+            {
+              "en": "The new TV made a big dent in our savings.",
+              "vi": "Chiếc TV mới làm khoản tiết kiệm của chúng tôi vơi đi đáng kể."
+            },
+            {
+              "en": "We've hardly made a dent in the work.",
+              "vi": "Chúng tôi gần như chưa làm vơi được bao nhiêu việc."
+            }
+          ],
+          "pat": [
+            "make a dent in sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "dented, dented, denting",
+      "senses": [
+        {
+          "gw": "MAKE A HOLLOW",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make a small hollow mark in a hard surface by hitting it",
+          "vi": "làm móp, làm lõm",
+          "ex": [
+            {
+              "en": "Someone dented my bike while it was parked.",
+              "vi": "Ai đó đã làm móp xe đạp của tôi khi nó đang đậu."
+            },
+            {
+              "en": "The box fell and dented the corner of the laptop.",
+              "vi": "Cái hộp rơi xuống làm móp góc chiếc laptop."
+            }
+          ]
+        },
+        {
+          "gw": "DAMAGE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make someone's confidence, hopes or reputation weaker",
+          "vi": "làm sứt mẻ, làm tổn hại (lòng tin, danh tiếng…)",
+          "ex": [
+            {
+              "en": "The defeat dented the team's confidence.",
+              "vi": "Trận thua làm sứt mẻ sự tự tin của đội."
+            },
+            {
+              "en": "The scandal badly dented the company's image.",
+              "vi": "Vụ bê bối làm tổn hại nặng hình ảnh công ty."
+            }
+          ],
+          "col": [
+            {
+              "t": "dent + danh từ",
+              "w": [
+                "confidence",
+                "pride",
+                "hopes",
+                "reputation"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dented (adj)"
+  ],
+  "syn": [
+    "hollow",
+    "damage",
+    "reduce"
+  ],
+  "opp": [
+    "boost"
+  ],
+  "note": "Dent khác dentist: dent nghĩa là vết móp, không liên quan đến răng."
+}

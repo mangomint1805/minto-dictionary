@@ -1,0 +1,107 @@
+{
+  "w": "stride",
+  "uk": "/straɪd/",
+  "us": "/straɪd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "strode, stridden, striding",
+      "senses": [
+        {
+          "gw": "WALK",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to walk somewhere quickly with long steps",
+          "vi": "sải bước, bước dài",
+          "ex": [
+            {
+              "en": "He strode into the office without knocking.",
+              "vi": "Anh ta sải bước vào văn phòng mà không gõ cửa."
+            },
+            {
+              "en": "She strode across the field towards us.",
+              "vi": "Cô ấy sải bước băng qua cánh đồng về phía chúng tôi."
+            }
+          ],
+          "pat": [
+            "stride across/into/towards somewhere"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: strides",
+      "senses": [
+        {
+          "gw": "PROGRESS",
+          "lv": "C1",
+          "gram": "[C usually plural]",
+          "def": "an improvement or step forward in something",
+          "vi": "bước tiến",
+          "ex": [
+            {
+              "en": "The country has made great strides in reducing poverty.",
+              "vi": "Đất nước đã có những bước tiến lớn trong việc giảm nghèo."
+            },
+            {
+              "en": "Medical science has made huge strides in the last fifty years.",
+              "vi": "Y học đã có những bước tiến vượt bậc trong năm mươi năm qua."
+            }
+          ],
+          "pat": [
+            "make strides in sth",
+            "make strides towards sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + strides",
+              "w": [
+                "great",
+                "huge",
+                "major",
+                "significant"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STEP",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a long step when you walk or run",
+          "vi": "bước dài, sải chân",
+          "ex": [
+            {
+              "en": "He reached the door in three strides.",
+              "vi": "Anh ấy chỉ ba bước dài là tới cửa."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "take sth in your stride",
+          "def": "(UK; US: take sth in stride) to deal calmly with a problem and not let it upset you",
+          "vi": "bình thản đón nhận, không nao núng",
+          "ex": "She's had a difficult year, but she takes everything in her stride."
+        },
+        {
+          "p": "get into your stride",
+          "def": "to start doing something well and confidently after a slow start",
+          "vi": "bắt nhịp, vào guồng",
+          "ex": "After a slow start, the team soon got into their stride."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "step",
+    "pace",
+    "progress"
+  ],
+  "opp": [],
+  "note": "Quá khứ của stride là strode (không phải \"strided\"). \"Có bước tiến\" là make strides (không nói \"do strides\")."
+}
