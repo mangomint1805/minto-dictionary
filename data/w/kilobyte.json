@@ -1,0 +1,40 @@
+{
+  "w": "kilobyte",
+  "uk": "/ˈkɪl.ə.baɪt/",
+  "us": "/ˈkɪl.ə.baɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: kilobytes",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a unit for measuring computer information, equal to 1,024 bytes (written KB)",
+          "vi": "kilobyte (KB)",
+          "ex": [
+            {
+              "en": "The text file is only 20 kilobytes.",
+              "vi": "Tệp văn bản chỉ nặng 20 kilobyte."
+            },
+            {
+              "en": "Old computers had just a few kilobytes of memory.",
+              "vi": "Máy tính đời cũ chỉ có vài kilobyte bộ nhớ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "byte (n)",
+    "megabyte (n)",
+    "gigabyte (n)"
+  ],
+  "syn": [
+    "KB"
+  ],
+  "opp": []
+}

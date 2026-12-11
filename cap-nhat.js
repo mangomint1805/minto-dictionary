@@ -3,6 +3,11 @@ window.MD_NEWS = [
   { id: '2026-12-12', date: '12/12/2026', title: 'Logo mới trên tab', items: [
     'Tab trình duyệt và biểu tượng khi thêm vào màn hình điện thoại giờ là bé Xoài đọc sách, không còn chữ M nữa.'
   ] },
+  { id: '2026-12-11-kenh-dot4', date: '11/12/2026', title: 'Thêm 1.025 từ về con vật, du lịch, thời tiết và đời sống', items: [
+    'Thêm 1.025 từ còn thiếu, như kitten, zebra, panda, jellyfish, motel, yacht, windscreen, dashboard, tornado, puddle, concierge, motorist.',
+    'Có thêm nhiều từ tả cảm xúc và tính chất như adorable, overwhelmed, intimidated, meticulous, bumpy, rechargeable.',
+    'Mỗi từ có nghĩa theo bậc CEFR, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-11-kenh-dot3', date: '11/12/2026', title: 'Thêm 588 từ về tính cách, công việc, pháp luật và trường học', items: [
     'Thêm 588 từ còn thiếu, như outgoing, laid-back, witty, interviewer, freelancer, insurer, recession, lawsuit, scholarship, kindergarten, whiteboard.',
     'Có thêm nhiều từ tả tính cách và cách nói chuyện như courageous, timid, sociable, boastful, forgetful, gossip.',

@@ -1,0 +1,69 @@
+{
+  "w": "firewall",
+  "uk": "/ˈfaɪə.wɔːl/",
+  "us": "/ˈfaɪr.wɑːl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: firewalls",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a system or program that protects a computer or network by stopping people or harmful programs from getting in",
+          "vi": "tường lửa",
+          "ex": [
+            {
+              "en": "Make sure your firewall is switched on.",
+              "vi": "Hãy chắc rằng tường lửa của bạn đang bật."
+            },
+            {
+              "en": "The company's firewall blocks some websites.",
+              "vi": "Tường lửa của công ty chặn một số trang web."
+            },
+            {
+              "en": "Hackers managed to get past the firewall.",
+              "vi": "Tin tặc đã vượt qua được tường lửa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + firewall",
+              "w": [
+                "install",
+                "turn on",
+                "get past",
+                "bypass"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BUILDING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a wall built to stop a fire from spreading from one part of a building to another",
+          "vi": "tường chống cháy",
+          "ex": [
+            {
+              "en": "A firewall separates the garage from the house.",
+              "vi": "Một bức tường chống cháy ngăn cách nhà để xe với ngôi nhà."
+            },
+            {
+              "en": "The fire was stopped by the firewall.",
+              "vi": "Đám cháy đã bị chặn lại nhờ tường chống cháy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fire (n)",
+    "wall (n)"
+  ],
+  "syn": [],
+  "opp": []
+}

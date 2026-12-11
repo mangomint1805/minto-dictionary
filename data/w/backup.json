@@ -1,0 +1,101 @@
+{
+  "w": "backup",
+  "uk": "/ˈbæk.ʌp/",
+  "us": "/ˈbæk.ʌp/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: backups",
+      "senses": [
+        {
+          "gw": "COPY",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a copy of information on a computer that you keep in case the original is lost or damaged",
+          "vi": "bản sao lưu, sự sao lưu",
+          "ex": [
+            {
+              "en": "Always make a backup of your important files.",
+              "vi": "Luôn sao lưu các tệp quan trọng của bạn."
+            },
+            {
+              "en": "Luckily, I had a backup on my USB drive.",
+              "vi": "May mà tôi có bản sao lưu trong USB."
+            },
+            {
+              "en": "The system does an automatic backup every night.",
+              "vi": "Hệ thống tự động sao lưu mỗi đêm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + backup",
+              "w": [
+                "make",
+                "keep",
+                "do",
+                "restore from"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUPPORT",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "extra help or support, especially from people who are ready to come if needed",
+          "vi": "sự hỗ trợ, lực lượng dự phòng",
+          "ex": [
+            {
+              "en": "The police officer called for backup.",
+              "vi": "Viên cảnh sát gọi thêm người hỗ trợ."
+            },
+            {
+              "en": "Don't worry, I'll be there as backup if you need me.",
+              "vi": "Đừng lo, tôi sẽ ở đó hỗ trợ nếu bạn cần."
+            }
+          ]
+        },
+        {
+          "gw": "SPARE THING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "something you keep ready to use if the main one does not work",
+          "vi": "phương án dự phòng, đồ dự phòng",
+          "ex": [
+            {
+              "en": "Bring a backup in case the projector doesn't work.",
+              "vi": "Mang theo đồ dự phòng phòng khi máy chiếu không chạy."
+            },
+            {
+              "en": "We need a backup plan if it rains.",
+              "vi": "Chúng ta cần một phương án dự phòng nếu trời mưa."
+            }
+          ],
+          "col": [
+            {
+              "t": "backup + danh từ",
+              "w": [
+                "plan",
+                "generator",
+                "copy",
+                "battery"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "back up (phrasal verb)"
+  ],
+  "syn": [
+    "copy",
+    "reserve",
+    "support"
+  ],
+  "opp": [],
+  "note": "backup (viết liền) là danh từ: make a backup. Động từ phải tách: back up your files."
+}

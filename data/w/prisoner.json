@@ -1,0 +1,96 @@
+{
+  "w": "prisoner",
+  "uk": "/ˈprɪz.ən.ər/",
+  "us": "/ˈprɪz.ən.ɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: prisoners",
+      "senses": [
+        {
+          "gw": "IN PRISON",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "someone who is kept in prison as a punishment",
+          "vi": "tù nhân, phạm nhân",
+          "ex": [
+            {
+              "en": "The prisoners are allowed one hour outside each day.",
+              "vi": "Tù nhân được ra ngoài một tiếng mỗi ngày."
+            },
+            {
+              "en": "Two prisoners escaped last night.",
+              "vi": "Hai phạm nhân đã trốn thoát đêm qua."
+            },
+            {
+              "en": "The prisoner was released after ten years.",
+              "vi": "Người tù được thả sau mười năm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + prisoner",
+              "w": [
+                "release",
+                "free",
+                "guard",
+                "escape"
+              ]
+            },
+            {
+              "t": "Tính từ + prisoner",
+              "w": [
+                "political",
+                "dangerous",
+                "former"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CAPTURED",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "someone who is caught and kept by an enemy or a criminal",
+          "vi": "tù binh, người bị bắt giữ",
+          "ex": [
+            {
+              "en": "He was taken prisoner during the war.",
+              "vi": "Ông bị bắt làm tù binh trong chiến tranh."
+            },
+            {
+              "en": "The gang held three people prisoner for a week.",
+              "vi": "Băng nhóm giam giữ ba người suốt một tuần."
+            }
+          ],
+          "pat": [
+            "take sb prisoner",
+            "hold/keep sb prisoner"
+          ],
+          "col": [
+            {
+              "t": "Cụm thường gặp",
+              "w": [
+                "prisoner of war",
+                "prisoner of conscience"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "prison (n)",
+    "imprison (v)",
+    "imprisonment (n)"
+  ],
+  "syn": [
+    "inmate",
+    "convict",
+    "captive"
+  ],
+  "opp": [],
+  "note": "Nhớ cấu trúc take sb prisoner (bắt ai làm tù binh) – không có \"a\": KHÔNG nói \"take him a prisoner\"."
+}

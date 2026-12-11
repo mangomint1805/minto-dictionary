@@ -1,0 +1,71 @@
+{
+  "w": "gust",
+  "uk": "/ɡʌst/",
+  "us": "/ɡʌst/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: gusts",
+      "senses": [
+        {
+          "gw": "WIND",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a sudden strong wind that lasts only a short time",
+          "vi": "cơn gió giật",
+          "ex": [
+            {
+              "en": "A gust of wind blew my umbrella inside out.",
+              "vi": "Một cơn gió giật thổi lật ngược cây dù của tôi."
+            },
+            {
+              "en": "Gusts of up to 90 km/h are possible.",
+              "vi": "Có thể có gió giật tới 90 km/giờ."
+            }
+          ],
+          "pat": [
+            "a gust of wind/air"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + gust",
+              "w": [
+                "sudden",
+                "strong",
+                "violent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "gusted, gusted, gusting",
+      "senses": [
+        {
+          "gw": "WIND",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of the wind) to blow strongly and suddenly",
+          "vi": "thổi giật",
+          "ex": [
+            {
+              "en": "The wind was gusting to 70 km/h.",
+              "vi": "Gió giật đến 70 km/giờ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gusty (adj)"
+  ],
+  "syn": [
+    "blast",
+    "puff"
+  ],
+  "opp": []
+}

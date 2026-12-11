@@ -1,0 +1,75 @@
+{
+  "w": "disk",
+  "uk": "/dɪsk/",
+  "us": "/dɪsk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: disks",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a part inside or connected to a computer that stores information",
+          "vi": "ổ đĩa, đĩa (lưu dữ liệu máy tính)",
+          "ex": [
+            {
+              "en": "My hard disk is almost full.",
+              "vi": "Ổ cứng của tôi gần đầy rồi."
+            },
+            {
+              "en": "The files are saved on the disk, not online.",
+              "vi": "Các tệp được lưu trên ổ đĩa, không phải trên mạng."
+            },
+            {
+              "en": "You can free up disk space by deleting old videos.",
+              "vi": "Bạn có thể giải phóng dung lượng ổ đĩa bằng cách xóa video cũ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/tính từ + disk",
+              "w": [
+                "hard",
+                "external",
+                "floppy",
+                "full"
+              ]
+            },
+            {
+              "t": "disk + danh từ",
+              "w": [
+                "space",
+                "drive",
+                "error"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ROUND OBJECT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the usual American spelling of disc: a flat, round object",
+          "vi": "vật tròn dẹt (cách viết Anh-Mỹ của disc)",
+          "ex": [
+            {
+              "en": "The metal disk was about the size of a coin.",
+              "vi": "Miếng kim loại tròn to khoảng một đồng xu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "disc (n)"
+  ],
+  "syn": [
+    "drive"
+  ],
+  "opp": [],
+  "note": "Trong máy tính luôn viết disk (hard disk, disk space). Anh-Anh viết disc cho đĩa CD/DVD và vật tròn dẹt; Anh-Mỹ hay viết disk cho cả hai."
+}

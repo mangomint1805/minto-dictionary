@@ -1,0 +1,125 @@
+{
+  "w": "bounce",
+  "uk": "/baʊns/",
+  "us": "/baʊns/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bounced, bounced, bouncing",
+      "senses": [
+        {
+          "gw": "MOVE UP AND DOWN",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to hit a surface and move quickly away from it again; to make a ball do this",
+          "vi": "nảy, bật lên; đập (bóng) cho nảy",
+          "ex": [
+            {
+              "en": "The ball bounced twice before it went into the net.",
+              "vi": "Quả bóng nảy hai lần rồi mới vào lưới."
+            },
+            {
+              "en": "The kids were bouncing a ball against the wall.",
+              "vi": "Bọn trẻ đang đập bóng vào tường cho nảy lại."
+            }
+          ],
+          "pat": [
+            "bounce off sth",
+            "bounce sth against/on sth"
+          ]
+        },
+        {
+          "gw": "JUMP",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to jump up and down many times, especially on something soft",
+          "vi": "nhún nhảy, nhảy tưng tưng",
+          "ex": [
+            {
+              "en": "The children were bouncing on the bed.",
+              "vi": "Bọn trẻ đang nhảy tưng tưng trên giường."
+            },
+            {
+              "en": "She bounced into the room, full of energy.",
+              "vi": "Cô ấy nhún nhảy bước vào phòng, tràn đầy năng lượng."
+            }
+          ]
+        },
+        {
+          "gw": "EMAIL",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(of an email) to come back to you because it could not be delivered",
+          "vi": "(email) bị trả về",
+          "ex": [
+            {
+              "en": "My email bounced, so I must have the wrong address.",
+              "vi": "Email của tôi bị trả về, chắc tôi ghi sai địa chỉ rồi."
+            }
+          ]
+        },
+        {
+          "gw": "CHEQUE",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "(of a cheque) to be returned by a bank because there is not enough money in the account",
+          "vi": "(séc) bị ngân hàng trả lại vì không đủ tiền",
+          "ex": [
+            {
+              "en": "The cheque bounced and the supplier wasn't paid.",
+              "vi": "Tấm séc bị trả lại và nhà cung cấp không được thanh toán."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "bounce back",
+          "def": "to become healthy, successful or happy again after a difficult time",
+          "vi": "hồi phục, vực dậy",
+          "ex": "Sales fell last year but bounced back quickly."
+        },
+        {
+          "p": "bounce off sb",
+          "def": "to share ideas with someone to see what they think",
+          "vi": "đem (ý tưởng) ra hỏi ý kiến ai",
+          "ex": "Can I bounce a few ideas off you?"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bounces",
+      "senses": [
+        {
+          "gw": "MOVEMENT",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the movement of something hitting a surface and moving away again; the quality of being able to do this",
+          "vi": "cú nảy; độ nảy",
+          "ex": [
+            {
+              "en": "Catch the ball after one bounce.",
+              "vi": "Bắt bóng sau một lần nảy."
+            },
+            {
+              "en": "This ball has lost its bounce.",
+              "vi": "Quả bóng này không còn nảy nữa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bouncy (adj)",
+    "bouncer (n)"
+  ],
+  "syn": [
+    "rebound",
+    "spring",
+    "jump"
+  ],
+  "opp": []
+}

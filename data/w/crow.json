@@ -1,0 +1,80 @@
+{
+  "w": "crow",
+  "uk": "/krəʊ/",
+  "us": "/kroʊ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: crows",
+      "senses": [
+        {
+          "gw": "BIRD",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a large black bird with a loud, rough cry",
+          "vi": "con quạ",
+          "ex": [
+            {
+              "en": "A crow landed on the roof and cawed loudly.",
+              "vi": "Một con quạ đậu xuống mái nhà và kêu quang quác."
+            },
+            {
+              "en": "Crows are very clever birds.",
+              "vi": "Quạ là loài chim rất thông minh."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "as the crow flies",
+          "def": "measured in a straight line between two places",
+          "vi": "tính theo đường chim bay",
+          "ex": "The beach is only five kilometres away as the crow flies."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "crowed, crowed, crowing",
+      "senses": [
+        {
+          "gw": "COCK",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of a male chicken) to make its loud, high call, especially early in the morning",
+          "vi": "(gà trống) gáy",
+          "ex": [
+            {
+              "en": "The rooster crows at five every morning.",
+              "vi": "Con gà trống gáy lúc năm giờ mỗi sáng."
+            }
+          ]
+        },
+        {
+          "gw": "BOAST",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(disapproving) to talk proudly about something you have done, especially in a way that annoys others",
+          "vi": "khoe khoang, đắc chí",
+          "ex": [
+            {
+              "en": "He's always crowing about his high salary.",
+              "vi": "Anh ta lúc nào cũng khoe khoang về mức lương cao."
+            }
+          ],
+          "pat": [
+            "crow about/over sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "raven",
+    "boast"
+  ],
+  "opp": []
+}

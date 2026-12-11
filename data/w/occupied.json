@@ -1,0 +1,100 @@
+{
+  "w": "occupied",
+  "uk": "/ˈɒk.jə.paɪd/",
+  "us": "/ˈɑː.kjə.paɪd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN USE",
+          "lv": "B1",
+          "gram": "not before noun",
+          "def": "being used by someone, so you cannot use it",
+          "vi": "có người (đang dùng), đã có người ngồi",
+          "ex": [
+            {
+              "en": "Excuse me, is this seat occupied?",
+              "vi": "Xin lỗi, ghế này có ai ngồi chưa?"
+            },
+            {
+              "en": "The toilet is occupied — please wait.",
+              "vi": "Nhà vệ sinh đang có người — vui lòng đợi."
+            },
+            {
+              "en": "All the rooms on the top floor are occupied.",
+              "vi": "Tất cả phòng ở tầng trên cùng đều đã có người ở."
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + occupied",
+              "w": [
+                "fully",
+                "currently",
+                "already"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BUSY",
+          "lv": "B2",
+          "gram": "not before noun",
+          "def": "busy doing something",
+          "vi": "bận rộn, bận (làm gì)",
+          "ex": [
+            {
+              "en": "The puzzle kept the children occupied for an hour.",
+              "vi": "Trò ghép hình giữ cho bọn trẻ bận rộn suốt một tiếng."
+            },
+            {
+              "en": "She's occupied with her exams at the moment.",
+              "vi": "Hiện giờ cô ấy đang bận ôn thi."
+            }
+          ],
+          "pat": [
+            "be occupied with sth",
+            "be occupied (in) doing sth",
+            "keep sb occupied"
+          ]
+        },
+        {
+          "gw": "CONTROLLED",
+          "lv": "C1",
+          "def": "(of a country or area) controlled by a foreign army",
+          "vi": "bị chiếm đóng",
+          "ex": [
+            {
+              "en": "The city was occupied for five years during the war.",
+              "vi": "Thành phố bị chiếm đóng năm năm trong chiến tranh."
+            },
+            {
+              "en": "People in the occupied areas had little food.",
+              "vi": "Người dân ở các vùng bị chiếm đóng có rất ít lương thực."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "occupy (v)",
+    "occupation (n)",
+    "occupant (n)",
+    "unoccupied (adj)"
+  ],
+  "syn": [
+    "taken",
+    "in use",
+    "busy",
+    "engaged"
+  ],
+  "opp": [
+    "free",
+    "vacant",
+    "unoccupied"
+  ],
+  "note": "Biển báo nhà vệ sinh/phòng: OCCUPIED = có người, VACANT = trống. Hỏi chỗ ngồi: \"Is this seat taken/occupied?\" (không nói \"Is this seat busy?\")."
+}

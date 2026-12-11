@@ -1,0 +1,84 @@
+{
+  "w": "apt",
+  "uk": "/æpt/",
+  "us": "/æpt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SUITABLE",
+          "lv": "C2",
+          "def": "suitable or right for a particular situation",
+          "vi": "thích hợp, đúng, xác đáng",
+          "ex": [
+            {
+              "en": "\"Chaos\" is an apt word to describe our office on Monday mornings.",
+              "vi": "\"Hỗn loạn\" là từ rất đúng để tả văn phòng chúng tôi sáng thứ Hai."
+            },
+            {
+              "en": "The film's title is very apt.",
+              "vi": "Tên bộ phim rất phù hợp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + apt",
+              "w": [
+                "very",
+                "particularly",
+                "rather"
+              ]
+            },
+            {
+              "t": "apt + danh từ",
+              "w": [
+                "description",
+                "comment",
+                "name",
+                "comparison"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIKELY",
+          "lv": "C2",
+          "gram": "not before noun",
+          "def": "likely to do something, especially something bad, because it often happens",
+          "vi": "có xu hướng, hay (làm gì)",
+          "ex": [
+            {
+              "en": "This old printer is apt to jam when you use thick paper.",
+              "vi": "Cái máy in cũ này hay bị kẹt giấy khi dùng giấy dày."
+            },
+            {
+              "en": "People are apt to forget things when they are tired.",
+              "vi": "Người ta dễ quên khi mệt mỏi."
+            }
+          ],
+          "pat": [
+            "be apt to do sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "aptly (adv)",
+    "aptitude (n)",
+    "aptness (n)"
+  ],
+  "syn": [
+    "suitable",
+    "appropriate",
+    "fitting",
+    "likely"
+  ],
+  "opp": [
+    "inappropriate",
+    "unsuitable"
+  ],
+  "note": "be apt to do sth = có xu hướng/hay làm gì (gần nghĩa be likely to / tend to), thường nói về điều không hay."
+}

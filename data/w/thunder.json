@@ -1,0 +1,119 @@
+{
+  "w": "thunder",
+  "uk": "/ˈθʌn.dər/",
+  "us": "/ˈθʌn.dɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "STORM",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the loud noise you hear in the sky during a storm, usually after a flash of lightning",
+          "vi": "sấm",
+          "ex": [
+            {
+              "en": "We heard thunder in the distance.",
+              "vi": "Chúng tôi nghe thấy tiếng sấm từ xa."
+            },
+            {
+              "en": "The dog hides under the bed whenever there's thunder.",
+              "vi": "Hễ có sấm là con chó lại trốn dưới gầm giường."
+            },
+            {
+              "en": "A clap of thunder woke the baby.",
+              "vi": "Một tiếng sấm nổ làm em bé thức giấc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + thunder",
+              "w": [
+                "hear",
+                "rumble",
+                "roll"
+              ]
+            },
+            {
+              "t": "Danh từ + of thunder",
+              "w": [
+                "clap",
+                "crash",
+                "rumble"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LOUD NOISE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a very loud, deep noise like thunder",
+          "vi": "tiếng ầm ầm (như sấm)",
+          "ex": [
+            {
+              "en": "We could hear the thunder of the waterfall.",
+              "vi": "Chúng tôi nghe được tiếng nước thác đổ ầm ầm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "steal sb's thunder",
+          "def": "to get the attention or praise that someone else should have got, often by doing what they planned to do first",
+          "vi": "cướp công, cướp sự chú ý của ai",
+          "ex": "She stole my thunder by announcing her news at my party."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "thundered, thundered, thundering",
+      "senses": [
+        {
+          "gw": "STORM",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "if it thunders, there is thunder in the sky",
+          "vi": "có sấm, sấm rền",
+          "ex": [
+            {
+              "en": "It thundered all night.",
+              "vi": "Sấm rền suốt đêm."
+            }
+          ],
+          "pat": [
+            "it thunders"
+          ]
+        },
+        {
+          "gw": "MOVE NOISILY",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to move fast and make a very loud noise",
+          "vi": "chạy ầm ầm",
+          "ex": [
+            {
+              "en": "Trucks thundered past the house.",
+              "vi": "Xe tải chạy ầm ầm qua nhà."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "thunderstorm (n)",
+    "thunderous (adj)",
+    "thunderbolt (n)"
+  ],
+  "syn": [
+    "rumble",
+    "boom"
+  ],
+  "opp": [],
+  "note": "Phân biệt: thunder = tiếng sấm; lightning = tia chớp. Không nói 'thunder hit the tree' → nói 'lightning struck the tree'."
+}

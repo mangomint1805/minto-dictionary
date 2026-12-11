@@ -1,0 +1,93 @@
+{
+  "w": "cab",
+  "uk": "/kæb/",
+  "us": "/kæb/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cabs",
+      "senses": [
+        {
+          "gw": "TAXI",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a taxi",
+          "vi": "xe taxi",
+          "ex": [
+            {
+              "en": "Let's take a cab to the station.",
+              "vi": "Mình đi taxi ra ga đi."
+            },
+            {
+              "en": "I'll call you a cab.",
+              "vi": "Để tôi gọi taxi cho bạn."
+            },
+            {
+              "en": "It was raining, so we couldn't find a cab.",
+              "vi": "Trời mưa nên chúng tôi không bắt được taxi."
+            }
+          ],
+          "pat": [
+            "by cab",
+            "take a cab to + nơi chốn"
+          ],
+          "col": [
+            {
+              "t": "Động từ + cab",
+              "w": [
+                "take",
+                "call",
+                "get",
+                "hail",
+                "share"
+              ]
+            },
+            {
+              "t": "Cab + danh từ",
+              "w": [
+                "driver",
+                "fare",
+                "ride"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DRIVER'S PART",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the part at the front of a truck, bus or train where the driver sits",
+          "vi": "cabin, buồng lái (xe tải, tàu)",
+          "ex": [
+            {
+              "en": "The truck driver climbed down from his cab.",
+              "vi": "Bác tài xe tải leo xuống khỏi cabin."
+            },
+            {
+              "en": "Only staff are allowed in the driver's cab.",
+              "vi": "Chỉ nhân viên mới được vào buồng lái."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "hail a cab",
+          "def": "to wave your hand to make a taxi stop for you",
+          "vi": "vẫy taxi",
+          "ex": "She stood on the corner and hailed a cab."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cabbie (n)",
+    "taxicab (n)"
+  ],
+  "syn": [
+    "taxi"
+  ],
+  "opp": [],
+  "note": "\"cab\" và \"taxi\" nghĩa như nhau; Anh-Mỹ dùng \"cab\" nhiều hơn. Nói \"take a cab\" / \"by cab\", không nói \"by a cab\"."
+}

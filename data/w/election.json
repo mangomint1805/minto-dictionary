@@ -1,0 +1,103 @@
+{
+  "w": "election",
+  "uk": "/iˈlek.ʃən/",
+  "us": "/iˈlek.ʃən/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: elections",
+      "senses": [
+        {
+          "gw": "VOTING",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a time when people vote to choose someone for an official job, such as a member of parliament or a president",
+          "vi": "cuộc bầu cử, sự bầu cử",
+          "ex": [
+            {
+              "en": "The next general election will be held in May.",
+              "vi": "Cuộc tổng tuyển cử tiếp theo sẽ được tổ chức vào tháng Năm."
+            },
+            {
+              "en": "She won the election by a small margin.",
+              "vi": "Bà ấy thắng cử với cách biệt nhỏ."
+            },
+            {
+              "en": "Who are you going to vote for in the election?",
+              "vi": "Bạn định bầu cho ai trong cuộc bầu cử?"
+            }
+          ],
+          "pat": [
+            "hold an election",
+            "win/lose an election",
+            "an election for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + election",
+              "w": [
+                "hold",
+                "call",
+                "win",
+                "lose",
+                "stand in (Anh-Anh)",
+                "run in (Anh-Mỹ)"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + election",
+              "w": [
+                "general",
+                "presidential",
+                "local",
+                "free and fair"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BEING CHOSEN",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the fact of being chosen for a job by voting",
+          "vi": "việc đắc cử, được bầu",
+          "ex": [
+            {
+              "en": "Her election as mayor surprised many people.",
+              "vi": "Việc bà ấy được bầu làm thị trưởng khiến nhiều người bất ngờ."
+            },
+            {
+              "en": "He promised to cut taxes after his election.",
+              "vi": "Ông ấy hứa giảm thuế sau khi đắc cử."
+            }
+          ],
+          "pat": [
+            "election as/to sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "election campaign",
+          "def": "the activities that candidates do to persuade people to vote for them before an election",
+          "vi": "chiến dịch tranh cử",
+          "ex": "The election campaign lasted six weeks."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "elect (v)",
+    "elector (n)",
+    "electorate (n)",
+    "electoral (adj)"
+  ],
+  "syn": [
+    "vote",
+    "poll",
+    "ballot"
+  ],
+  "opp": [],
+  "note": "Nói \"thắng cử\" là win an election, \"ra tranh cử\" là stand for election (Anh-Anh) / run for election (Anh-Mỹ). Không nói \"join an election\"."
+}

@@ -1,0 +1,128 @@
+{
+  "w": "ballot",
+  "uk": "/ˈbæl.ət/",
+  "us": "/ˈbæl.ət/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ballots",
+      "senses": [
+        {
+          "gw": "VOTING",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a system or occasion of voting secretly, usually by writing on a piece of paper",
+          "vi": "cuộc bỏ phiếu (kín)",
+          "ex": [
+            {
+              "en": "The union will hold a ballot on whether to strike.",
+              "vi": "Công đoàn sẽ tổ chức bỏ phiếu về việc có đình công hay không."
+            },
+            {
+              "en": "The chair is chosen by secret ballot.",
+              "vi": "Chủ tịch được chọn bằng hình thức bỏ phiếu kín."
+            },
+            {
+              "en": "Members voted in a postal ballot.",
+              "vi": "Các thành viên đã bỏ phiếu qua đường bưu điện."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + ballot",
+              "w": [
+                "hold",
+                "call",
+                "win"
+              ]
+            },
+            {
+              "t": "Tính từ + ballot",
+              "w": [
+                "secret",
+                "postal",
+                "national"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PAPER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a piece of paper on which someone marks their vote",
+          "vi": "lá phiếu, phiếu bầu",
+          "ex": [
+            {
+              "en": "Voters put their ballots into a sealed box.",
+              "vi": "Cử tri bỏ lá phiếu vào một thùng niêm phong."
+            },
+            {
+              "en": "More than two million ballots were counted overnight.",
+              "vi": "Hơn hai triệu lá phiếu đã được kiểm trong đêm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + ballot",
+              "w": [
+                "cast",
+                "count",
+                "spoil"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "ballot box",
+          "def": "a box into which voters put their ballots; also used to mean the system of elections",
+          "vi": "thùng phiếu; (nghĩa rộng) lá phiếu bầu cử",
+          "ex": "The people will decide at the ballot box."
+        },
+        {
+          "p": "ballot paper",
+          "def": "a piece of paper used for voting",
+          "vi": "lá phiếu",
+          "ex": "Write a cross next to one name on the ballot paper."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "balloted, balloted, balloting",
+      "senses": [
+        {
+          "gw": "ASK TO VOTE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to ask a group of people to vote secretly about something",
+          "vi": "lấy phiếu, tổ chức bỏ phiếu (trong một nhóm)",
+          "ex": [
+            {
+              "en": "The union balloted its members on the pay offer.",
+              "vi": "Công đoàn đã lấy phiếu của các thành viên về đề xuất lương."
+            },
+            {
+              "en": "Staff will be balloted next month.",
+              "vi": "Nhân viên sẽ được lấy ý kiến bằng phiếu vào tháng sau."
+            }
+          ],
+          "pat": [
+            "ballot sb on/about sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "balloting (n)"
+  ],
+  "syn": [
+    "vote",
+    "poll"
+  ],
+  "opp": []
+}

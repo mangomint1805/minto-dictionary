@@ -1,0 +1,139 @@
+{
+  "w": "dim",
+  "uk": "/dɪm/",
+  "us": "/dɪm/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "dimmer, dimmest",
+      "senses": [
+        {
+          "gw": "NOT BRIGHT",
+          "lv": "B2",
+          "def": "(of light or a place) not bright, so it is hard to see",
+          "vi": "lờ mờ, tối mờ, (ánh sáng) yếu",
+          "ex": [
+            {
+              "en": "We had dinner in a quiet restaurant with dim lighting.",
+              "vi": "Chúng tôi ăn tối ở một nhà hàng yên tĩnh, ánh đèn mờ ảo."
+            },
+            {
+              "en": "It's hard to read in this dim light.",
+              "vi": "Khó đọc sách dưới ánh sáng lờ mờ thế này."
+            },
+            {
+              "en": "The corridor was long and dim.",
+              "vi": "Hành lang dài và tối mờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "dim + danh từ",
+              "w": [
+                "light",
+                "lighting",
+                "room",
+                "corridor",
+                "glow"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT CLEAR",
+          "lv": "C2",
+          "def": "not easy to see, hear or remember clearly",
+          "vi": "mờ nhạt, lờ mờ (khó thấy, khó nhớ)",
+          "ex": [
+            {
+              "en": "I have only a dim memory of my first school.",
+              "vi": "Tôi chỉ nhớ lờ mờ về ngôi trường đầu tiên."
+            },
+            {
+              "en": "We could see the dim shape of a ship in the fog.",
+              "vi": "Chúng tôi thấy lờ mờ hình dáng con tàu trong sương."
+            }
+          ]
+        },
+        {
+          "gw": "NOT LIKELY",
+          "lv": "C2",
+          "def": "(of chances or hopes) not likely to be successful",
+          "vi": "(triển vọng) mong manh, không sáng sủa",
+          "ex": [
+            {
+              "en": "The prospects for a quick recovery look dim.",
+              "vi": "Triển vọng hồi phục nhanh có vẻ mong manh."
+            },
+            {
+              "en": "Hopes of finding more survivors are growing dim.",
+              "vi": "Hy vọng tìm thêm người sống sót ngày càng mong manh."
+            }
+          ]
+        },
+        {
+          "gw": "STUPID",
+          "lv": "C2",
+          "def": "(informal) not intelligent",
+          "vi": "(khẩu ngữ) chậm hiểu, ngốc",
+          "ex": [
+            {
+              "en": "He's nice but a bit dim.",
+              "vi": "Anh ta tốt bụng nhưng hơi chậm hiểu."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "take a dim view of sth",
+          "def": "to disapprove of something",
+          "vi": "không tán thành, không hài lòng về điều gì",
+          "ex": "The company takes a dim view of staff using phones in meetings."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "dimmed, dimmed, dimming",
+      "senses": [
+        {
+          "gw": "LESS BRIGHT",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to become less bright, or to make a light less bright",
+          "vi": "làm mờ đi, giảm độ sáng; mờ đi",
+          "ex": [
+            {
+              "en": "Could you dim the lights, please?",
+              "vi": "Bạn giảm bớt đèn giúp tôi được không?"
+            },
+            {
+              "en": "The lights dimmed and the film began.",
+              "vi": "Đèn mờ dần và bộ phim bắt đầu."
+            },
+            {
+              "en": "Nothing could dim her enthusiasm.",
+              "vi": "Không gì có thể làm giảm sự nhiệt tình của cô ấy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dimly (adv)",
+    "dimness (n)",
+    "dimmer (n)"
+  ],
+  "syn": [
+    "dark",
+    "faint",
+    "gloomy"
+  ],
+  "opp": [
+    "bright",
+    "clear"
+  ]
+}

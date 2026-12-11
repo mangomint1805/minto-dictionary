@@ -1,0 +1,98 @@
+{
+  "w": "binary",
+  "uk": "/ˈbaɪ.nər.i/",
+  "us": "/ˈbaɪ.nɚ.i/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "def": "using only the two numbers 0 and 1, the system that computers use to store and process information",
+          "vi": "nhị phân",
+          "ex": [
+            {
+              "en": "Computers store all information in binary form.",
+              "vi": "Máy tính lưu mọi thông tin ở dạng nhị phân."
+            },
+            {
+              "en": "In binary code, the number 2 is written as 10.",
+              "vi": "Trong mã nhị phân, số 2 được viết là 10."
+            }
+          ],
+          "col": [
+            {
+              "t": "binary + danh từ",
+              "w": [
+                "code",
+                "number",
+                "system",
+                "digit",
+                "data"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TWO PARTS",
+          "lv": "C2",
+          "def": "having or involving only two parts, choices or possibilities",
+          "vi": "gồm hai phần, chỉ có hai lựa chọn",
+          "ex": [
+            {
+              "en": "Life is not always a binary choice between right and wrong.",
+              "vi": "Cuộc sống không phải lúc nào cũng chỉ là lựa chọn giữa đúng và sai."
+            },
+            {
+              "en": "The question was framed in a very binary way.",
+              "vi": "Câu hỏi được đặt ra theo kiểu chỉ có hai đáp án."
+            }
+          ],
+          "col": [
+            {
+              "t": "binary + danh từ",
+              "w": [
+                "choice",
+                "opposition",
+                "view"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the system of numbers that uses only 0 and 1",
+          "vi": "hệ nhị phân",
+          "ex": [
+            {
+              "en": "Can you write the number 5 in binary?",
+              "vi": "Bạn viết được số 5 ở hệ nhị phân không?"
+            },
+            {
+              "en": "Everything on your computer is stored as binary.",
+              "vi": "Mọi thứ trên máy tính của bạn đều được lưu dưới dạng nhị phân."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "non-binary (adj)"
+  ],
+  "syn": [
+    "two-part",
+    "dual"
+  ],
+  "opp": [],
+  "note": "Phát âm /ˈbaɪ.nər.i/ ('bai-nơ-ri'), không đọc 'bi-na-ri'."
+}

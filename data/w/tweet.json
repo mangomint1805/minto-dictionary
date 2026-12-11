@@ -1,0 +1,106 @@
+{
+  "w": "tweet",
+  "uk": "/twiːt/",
+  "us": "/twiːt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "tweeted, tweeted, tweeting",
+      "senses": [
+        {
+          "gw": "SOCIAL MEDIA",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to write and post a short message on X (formerly Twitter)",
+          "vi": "đăng tweet, đăng bài lên X (Twitter)",
+          "ex": [
+            {
+              "en": "The singer tweeted a photo from the concert.",
+              "vi": "Ca sĩ đăng một tấm ảnh từ buổi hòa nhạc lên Twitter."
+            },
+            {
+              "en": "He tweets about football every day.",
+              "vi": "Ngày nào anh ấy cũng đăng tweet về bóng đá."
+            },
+            {
+              "en": "The company tweeted an apology to its customers.",
+              "vi": "Công ty đăng lời xin lỗi khách hàng lên Twitter."
+            }
+          ]
+        },
+        {
+          "gw": "BIRD SOUND",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of a small bird) to make a short, high sound",
+          "vi": "(chim nhỏ) hót líu lo, kêu chíp chíp",
+          "ex": [
+            {
+              "en": "Little birds were tweeting in the trees.",
+              "vi": "Chim nhỏ hót líu lo trên cây."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tweets",
+      "senses": [
+        {
+          "gw": "SOCIAL MEDIA",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a short message posted on X (formerly Twitter)",
+          "vi": "bài tweet, bài đăng trên X (Twitter)",
+          "ex": [
+            {
+              "en": "Her tweet was shared thousands of times.",
+              "vi": "Bài tweet của cô ấy được chia sẻ hàng nghìn lần."
+            },
+            {
+              "en": "The minister deleted the tweet an hour later.",
+              "vi": "Bộ trưởng xóa bài tweet một giờ sau đó."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + tweet",
+              "w": [
+                "post",
+                "send",
+                "delete",
+                "share",
+                "retweet"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BIRD SOUND",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the short, high sound of a small bird",
+          "vi": "tiếng chim hót líu lo",
+          "ex": [
+            {
+              "en": "We woke up to the tweets of birds.",
+              "vi": "Chúng tôi thức dậy trong tiếng chim hót."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "retweet (v)",
+    "Twitter (n)"
+  ],
+  "syn": [
+    "post",
+    "chirp"
+  ],
+  "opp": [],
+  "note": "Mạng Twitter đã đổi tên thành X; nhiều người vẫn nói tweet, nhưng cũng hay dùng post (đăng bài)."
+}

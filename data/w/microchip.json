@@ -1,0 +1,81 @@
+{
+  "w": "microchip",
+  "uk": "/ˈmaɪ.krəʊ.tʃɪp/",
+  "us": "/ˈmaɪ.kroʊ.tʃɪp/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: microchips",
+      "senses": [
+        {
+          "gw": "ELECTRONIC PART",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a very small piece of material inside a computer or electronic device that contains the circuits that make it work",
+          "vi": "vi mạch, con chip",
+          "ex": [
+            {
+              "en": "Microchips are used in almost every modern device, from phones to cars.",
+              "vi": "Vi mạch được dùng trong hầu hết các thiết bị hiện đại, từ điện thoại đến ô tô."
+            },
+            {
+              "en": "A shortage of microchips slowed car production.",
+              "vi": "Tình trạng thiếu chip đã làm chậm việc sản xuất ô tô."
+            },
+            {
+              "en": "The pet has a microchip under its skin so it can be identified.",
+              "vi": "Con thú cưng có một con chip dưới da để có thể nhận dạng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + microchip",
+              "w": [
+                "make",
+                "produce",
+                "design",
+                "implant"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "microchipped, microchipped, microchipping",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to put a very small electronic chip under the skin of an animal so that it can be identified",
+          "vi": "gắn chip (cho vật nuôi)",
+          "ex": [
+            {
+              "en": "All dogs must be microchipped by the age of eight weeks.",
+              "vi": "Tất cả chó phải được gắn chip trước tám tuần tuổi."
+            },
+            {
+              "en": "We had our cat microchipped in case she gets lost.",
+              "vi": "Chúng tôi đã gắn chip cho mèo phòng khi nó đi lạc."
+            }
+          ],
+          "pat": [
+            "have sth microchipped",
+            "be microchipped"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "chip (n)"
+  ],
+  "syn": [
+    "chip",
+    "integrated circuit"
+  ],
+  "opp": []
+}

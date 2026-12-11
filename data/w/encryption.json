@@ -1,0 +1,64 @@
+{
+  "w": "encryption",
+  "uk": "/ɪnˈkrɪp.ʃən/",
+  "us": "/ɪnˈkrɪp.ʃən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CODE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the process of changing information into a secret code so that other people cannot read it",
+          "vi": "sự mã hóa",
+          "ex": [
+            {
+              "en": "Strong encryption protects your bank details online.",
+              "vi": "Mã hóa mạnh bảo vệ thông tin ngân hàng của bạn trên mạng."
+            },
+            {
+              "en": "The app uses end-to-end encryption, so nobody else can read your chats.",
+              "vi": "Ứng dụng dùng mã hóa đầu cuối nên không ai khác đọc được tin nhắn của bạn."
+            },
+            {
+              "en": "Without encryption, the data could easily be stolen.",
+              "vi": "Không có mã hóa, dữ liệu có thể dễ dàng bị đánh cắp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + encryption",
+              "w": [
+                "strong",
+                "end-to-end",
+                "data"
+              ]
+            },
+            {
+              "t": "encryption + danh từ",
+              "w": [
+                "key",
+                "software",
+                "technology"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "encrypt (v)",
+    "encrypted (adj)",
+    "decryption (n)"
+  ],
+  "syn": [
+    "coding",
+    "encoding"
+  ],
+  "opp": [
+    "decryption"
+  ]
+}

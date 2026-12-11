@@ -1,0 +1,96 @@
+{
+  "w": "mist",
+  "uk": "/mɪst/",
+  "us": "/mɪst/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mists",
+      "senses": [
+        {
+          "gw": "WEATHER",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a thin cloud of very small drops of water in the air near the ground, which makes it difficult to see far",
+          "vi": "sương mù (mỏng), làn sương",
+          "ex": [
+            {
+              "en": "The mountains were hidden in mist.",
+              "vi": "Những ngọn núi chìm trong sương."
+            },
+            {
+              "en": "An early morning mist hung over the lake.",
+              "vi": "Một làn sương sớm phủ trên mặt hồ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + mist",
+              "w": [
+                "thick",
+                "light",
+                "morning",
+                "early"
+              ]
+            },
+            {
+              "t": "mist + động từ",
+              "w": [
+                "rise",
+                "clear",
+                "lift",
+                "hang"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON A SURFACE",
+          "lv": "C1",
+          "gram": "[S or U]",
+          "def": "a thin layer of very small drops of water on a surface such as glass",
+          "vi": "lớp hơi nước (đọng trên kính…)",
+          "ex": [
+            {
+              "en": "There was a mist on the bathroom mirror.",
+              "vi": "Gương phòng tắm bị mờ hơi nước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "misted, misted, misting",
+      "senses": [
+        {
+          "gw": "COVER",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to become covered with very small drops of water, or to cover something in this way",
+          "vi": "phủ hơi nước, làm mờ",
+          "ex": [
+            {
+              "en": "My glasses misted up when I came inside.",
+              "vi": "Kính của tôi bị mờ hơi nước khi tôi vào trong nhà."
+            }
+          ],
+          "pat": [
+            "mist up/over"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "misty (adj)"
+  ],
+  "syn": [
+    "fog",
+    "haze",
+    "vapour"
+  ],
+  "opp": [],
+  "note": "Phân biệt: mist = sương mỏng, vẫn nhìn được khá xa; fog = sương mù dày, khó nhìn thấy đường."
+}

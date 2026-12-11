@@ -1,0 +1,110 @@
+{
+  "w": "disconnect",
+  "uk": "/ˌdɪs.kəˈnekt/",
+  "us": "/ˌdɪs.kəˈnekt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "disconnected, disconnected, disconnecting",
+      "senses": [
+        {
+          "gw": "SEPARATE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to separate a machine or device from a power supply, another machine, or the internet",
+          "vi": "ngắt kết nối, rút (dây, nguồn)",
+          "ex": [
+            {
+              "en": "Disconnect the printer before you move it.",
+              "vi": "Hãy ngắt kết nối máy in trước khi di chuyển nó."
+            },
+            {
+              "en": "My laptop keeps disconnecting from the Wi-Fi.",
+              "vi": "Laptop của tôi cứ bị ngắt kết nối Wi-Fi."
+            }
+          ],
+          "pat": [
+            "disconnect sth from sth",
+            "disconnect from sth"
+          ]
+        },
+        {
+          "gw": "STOP A SUPPLY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to stop the supply of gas, water, electricity or a phone service to a building",
+          "vi": "cắt (điện, nước, ga, điện thoại)",
+          "ex": [
+            {
+              "en": "Our electricity was disconnected because we forgot to pay the bill.",
+              "vi": "Nhà tôi bị cắt điện vì quên đóng tiền."
+            },
+            {
+              "en": "They threatened to disconnect the phone line.",
+              "vi": "Họ dọa sẽ cắt đường dây điện thoại."
+            }
+          ]
+        },
+        {
+          "gw": "PHONE CALL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to end a phone call or internet connection, often suddenly",
+          "vi": "(cuộc gọi) bị ngắt, bị cắt ngang",
+          "ex": [
+            {
+              "en": "We were disconnected in the middle of the call.",
+              "vi": "Chúng tôi bị ngắt giữa cuộc gọi."
+            },
+            {
+              "en": "I got disconnected from the online meeting twice.",
+              "vi": "Tôi bị văng khỏi cuộc họp trực tuyến hai lần."
+            }
+          ],
+          "pat": [
+            "be/get disconnected"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: disconnects",
+      "senses": [
+        {
+          "gw": "DIFFERENCE",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "a lack of connection or understanding between two things or groups",
+          "vi": "sự vênh nhau, khoảng cách (giữa hai bên)",
+          "ex": [
+            {
+              "en": "There's a disconnect between what managers say and what staff feel.",
+              "vi": "Có một khoảng cách giữa điều quản lý nói và điều nhân viên cảm thấy."
+            }
+          ],
+          "pat": [
+            "a disconnect between A and B"
+          ]
+        }
+      ],
+      "uk": "/ˈdɪs.kə.nekt/",
+      "us": "/ˈdɪs.kə.nekt/"
+    }
+  ],
+  "fam": [
+    "connect (v)",
+    "disconnection (n)",
+    "disconnected (adj)",
+    "connection (n)"
+  ],
+  "syn": [
+    "unplug",
+    "cut off"
+  ],
+  "opp": [
+    "connect",
+    "reconnect"
+  ]
+}

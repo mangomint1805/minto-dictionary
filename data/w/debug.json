@@ -1,0 +1,52 @@
+{
+  "w": "debug",
+  "uk": "/ˌdiːˈbʌɡ/",
+  "us": "/ˌdiːˈbʌɡ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "debugged, debugged, debugging",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to find and remove the mistakes in a computer program",
+          "vi": "gỡ lỗi, sửa lỗi (chương trình máy tính)",
+          "ex": [
+            {
+              "en": "It took the team two days to debug the new software.",
+              "vi": "Nhóm mất hai ngày để gỡ lỗi phần mềm mới."
+            },
+            {
+              "en": "Programmers spend a lot of time debugging their code.",
+              "vi": "Lập trình viên mất rất nhiều thời gian sửa lỗi mã."
+            }
+          ],
+          "col": [
+            {
+              "t": "debug + danh từ",
+              "w": [
+                "code",
+                "a program",
+                "software",
+                "an app"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bug (n)",
+    "debugger (n)",
+    "debugging (n)"
+  ],
+  "syn": [
+    "fix",
+    "troubleshoot"
+  ],
+  "opp": []
+}

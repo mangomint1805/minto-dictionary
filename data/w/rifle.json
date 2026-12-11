@@ -1,0 +1,89 @@
+{
+  "w": "rifle",
+  "uk": "/ˈraɪ.fəl/",
+  "us": "/ˈraɪ.fəl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rifles",
+      "senses": [
+        {
+          "gw": "GUN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a long gun that you hold against your shoulder when you shoot",
+          "vi": "súng trường",
+          "ex": [
+            {
+              "en": "The soldier carried a rifle on his back.",
+              "vi": "Người lính đeo một khẩu súng trường trên lưng."
+            },
+            {
+              "en": "He was a skilled hunter with a rifle.",
+              "vi": "Ông ấy là thợ săn giỏi dùng súng trường."
+            },
+            {
+              "en": "They heard rifle shots in the distance.",
+              "vi": "Họ nghe thấy tiếng súng trường từ xa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + rifle",
+              "w": [
+                "hunting",
+                "automatic",
+                "assault",
+                "air"
+              ]
+            },
+            {
+              "t": "Động từ + rifle",
+              "w": [
+                "fire",
+                "load",
+                "aim",
+                "carry"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "rifled, rifled, rifling",
+      "senses": [
+        {
+          "gw": "SEARCH",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to search quickly through something, often to steal from it",
+          "vi": "lục lọi (thường để lấy trộm)",
+          "ex": [
+            {
+              "en": "Someone had rifled through my bag while I was out.",
+              "vi": "Ai đó đã lục túi của tôi khi tôi ra ngoài."
+            },
+            {
+              "en": "The thief rifled the drawers looking for money.",
+              "vi": "Tên trộm lục tung các ngăn kéo để tìm tiền."
+            }
+          ],
+          "pat": [
+            "rifle through sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rifleman (n)"
+  ],
+  "syn": [
+    "gun",
+    "firearm"
+  ],
+  "opp": []
+}

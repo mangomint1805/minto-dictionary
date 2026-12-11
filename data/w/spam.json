@@ -1,0 +1,72 @@
+{
+  "w": "spam",
+  "uk": "/spæm/",
+  "us": "/spæm/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "EMAIL",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "emails or messages that you did not ask for, usually advertising, sent to a lot of people",
+          "vi": "thư rác, tin nhắn rác",
+          "ex": [
+            {
+              "en": "I get dozens of spam emails every day.",
+              "vi": "Ngày nào tôi cũng nhận hàng chục thư rác."
+            },
+            {
+              "en": "Check your spam folder if you can't find our reply.",
+              "vi": "Nếu không thấy thư trả lời, hãy kiểm tra thư mục thư rác."
+            }
+          ],
+          "col": [
+            {
+              "t": "spam + danh từ",
+              "w": [
+                "email",
+                "folder",
+                "filter",
+                "message"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "spammed, spammed, spamming",
+      "senses": [
+        {
+          "gw": "SEND MESSAGES",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to send the same message to many people, or many messages to one person, in an annoying way",
+          "vi": "gửi tin rác, spam",
+          "ex": [
+            {
+              "en": "Stop spamming the group chat with ads!",
+              "vi": "Đừng spam quảng cáo vào nhóm chat nữa!"
+            },
+            {
+              "en": "The company was fined for spamming customers.",
+              "vi": "Công ty bị phạt vì gửi tin rác cho khách hàng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "spammer (n)"
+  ],
+  "syn": [
+    "junk mail"
+  ],
+  "opp": []
+}

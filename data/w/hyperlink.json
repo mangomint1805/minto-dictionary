@@ -1,0 +1,61 @@
+{
+  "w": "hyperlink",
+  "uk": "/ˈhaɪ.pə.lɪŋk/",
+  "us": "/ˈhaɪ.pɚ.lɪŋk/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hyperlinks",
+      "senses": [
+        {
+          "gw": "INTERNET",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a word or picture on a webpage or document that you click to go to another page or file",
+          "vi": "siêu liên kết, đường link",
+          "ex": [
+            {
+              "en": "Click the hyperlink to download the form.",
+              "vi": "Bấm vào đường link để tải mẫu đơn."
+            },
+            {
+              "en": "The report includes hyperlinks to the original articles.",
+              "vi": "Bản báo cáo có siêu liên kết dẫn đến các bài báo gốc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "hyperlinked, hyperlinked, hyperlinking",
+      "senses": [
+        {
+          "gw": "INTERNET",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to add a link from a word or picture to another page or file",
+          "vi": "chèn đường link",
+          "ex": [
+            {
+              "en": "Each title is hyperlinked to the full article.",
+              "vi": "Mỗi tiêu đề đều được gắn link tới bài viết đầy đủ."
+            }
+          ],
+          "pat": [
+            "hyperlink sth to sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "link (n)",
+    "link (v)"
+  ],
+  "syn": [
+    "link"
+  ],
+  "opp": []
+}

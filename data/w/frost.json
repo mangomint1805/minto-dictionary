@@ -1,0 +1,96 @@
+{
+  "w": "frost",
+  "uk": "/frɒst/",
+  "us": "/frɑːst/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: frosts",
+      "senses": [
+        {
+          "gw": "ICE",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a thin white layer of ice that forms on surfaces outside when the weather is very cold",
+          "vi": "sương giá, băng giá",
+          "ex": [
+            {
+              "en": "The car windows were covered in frost this morning.",
+              "vi": "Sáng nay cửa kính ô tô phủ đầy sương giá."
+            },
+            {
+              "en": "The grass was white with frost.",
+              "vi": "Cỏ trắng xóa vì sương giá."
+            }
+          ]
+        },
+        {
+          "gw": "COLD WEATHER",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "weather when the temperature falls below 0°C",
+          "vi": "đợt rét đậm, thời tiết băng giá",
+          "ex": [
+            {
+              "en": "A hard frost killed many of the young plants.",
+              "vi": "Một đợt băng giá khắc nghiệt làm chết nhiều cây non."
+            },
+            {
+              "en": "Frost is expected in the hills tonight.",
+              "vi": "Đêm nay vùng đồi được dự báo có băng giá."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + frost",
+              "w": [
+                "hard",
+                "heavy",
+                "early",
+                "late"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "frosted, frosted, frosting",
+      "senses": [
+        {
+          "gw": "CAKE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "(US) to cover a cake with a sweet mixture made from sugar",
+          "vi": "phủ kem (bánh)",
+          "ex": [
+            {
+              "en": "She frosted the cake with chocolate cream.",
+              "vi": "Cô ấy phủ kem sô-cô-la lên bánh."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "frost over/up",
+          "def": "to become covered with a thin layer of ice",
+          "vi": "phủ băng, đóng sương giá",
+          "ex": "The windscreen had frosted over during the night."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "frosty (adj)",
+    "frostbite (n)",
+    "frosting (n)"
+  ],
+  "syn": [
+    "ice"
+  ],
+  "opp": [],
+  "note": "Phân biệt: frost = lớp băng/sương giá mỏng khi trời dưới 0°C; dew = sương đọng (giọt nước, không đóng băng); fog/mist = sương mù."
+}

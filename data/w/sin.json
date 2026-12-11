@@ -1,0 +1,101 @@
+{
+  "w": "sin",
+  "uk": "/sɪn/",
+  "us": "/sɪn/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sins",
+      "senses": [
+        {
+          "gw": "RELIGION",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "an action that breaks a religious or moral rule",
+          "vi": "tội, tội lỗi",
+          "ex": [
+            {
+              "en": "He asked God to forgive his sins.",
+              "vi": "Ông cầu xin Chúa tha thứ tội lỗi của mình."
+            },
+            {
+              "en": "Many religions teach that stealing is a sin.",
+              "vi": "Nhiều tôn giáo dạy rằng trộm cắp là tội lỗi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + sin",
+              "w": [
+                "commit",
+                "confess",
+                "forgive"
+              ]
+            },
+            {
+              "t": "Tính từ + sin",
+              "w": [
+                "deadly",
+                "mortal",
+                "original"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BAD ACTION",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "something you think is wrong or a waste (informal)",
+          "vi": "tội (cái việc làm dở/phí phạm)",
+          "ex": [
+            {
+              "en": "It's a sin to throw away good food.",
+              "vi": "Vứt đồ ăn ngon đi thì thật là tội."
+            },
+            {
+              "en": "It would be a sin to stay inside on such a sunny day.",
+              "vi": "Ngày nắng đẹp thế này mà ở trong nhà thì phí quá."
+            }
+          ],
+          "pat": [
+            "it's a sin to do sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "sinned, sinned, sinning",
+      "senses": [
+        {
+          "gw": "RELIGION",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to do something that breaks a religious or moral rule",
+          "vi": "phạm tội, làm điều tội lỗi",
+          "ex": [
+            {
+              "en": "Forgive me, for I have sinned.",
+              "vi": "Xin tha thứ cho con, vì con đã phạm tội."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sinner (n)",
+    "sinful (adj)"
+  ],
+  "syn": [
+    "wrongdoing",
+    "crime",
+    "evil"
+  ],
+  "opp": [
+    "virtue"
+  ],
+  "note": "Sin là tội theo tôn giáo/đạo đức; tội phạm theo pháp luật là crime."
+}

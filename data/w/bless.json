@@ -1,0 +1,76 @@
+{
+  "w": "bless",
+  "uk": "/bles/",
+  "us": "/bles/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "blessed, blessed, blessing",
+      "senses": [
+        {
+          "gw": "HOLY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to ask God to protect someone or something, or to make something holy, especially in a religious ceremony",
+          "vi": "ban phước, làm phép",
+          "ex": [
+            {
+              "en": "The priest blessed the new boat.",
+              "vi": "Cha xứ làm phép cho con thuyền mới."
+            },
+            {
+              "en": "The monk blessed each child with holy water.",
+              "vi": "Nhà sư rảy nước thánh ban phước cho từng đứa trẻ."
+            }
+          ]
+        },
+        {
+          "gw": "GIVE",
+          "lv": "C1",
+          "gram": "[T usually passive]",
+          "def": "to give someone something good, such as a skill or quality",
+          "vi": "phú cho, ban cho",
+          "ex": [
+            {
+              "en": "She is blessed with a beautiful voice.",
+              "vi": "Cô ấy được trời phú giọng hát hay."
+            },
+            {
+              "en": "The region is blessed with sunny weather.",
+              "vi": "Vùng này được thiên nhiên ưu đãi với thời tiết nắng ráo."
+            }
+          ],
+          "pat": [
+            "be blessed with sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "bless you!",
+          "def": "said to someone after they sneeze",
+          "vi": "cơm muối! (nói khi ai đó hắt hơi)",
+          "ex": "\"Atchoo!\" \"Bless you!\""
+        },
+        {
+          "p": "bless him/her",
+          "def": "said to show you like someone, often a child, and find them sweet",
+          "vi": "tội nghiệp/dễ thương chưa kìa",
+          "ex": "He made me a card, bless him."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "blessing (n)",
+    "blessed (adj)"
+  ],
+  "syn": [
+    "consecrate"
+  ],
+  "opp": [
+    "curse"
+  ],
+  "note": "Khi ai hắt hơi, người Anh/Mỹ nói Bless you! (hoặc God bless you). Người được chúc đáp Thank you."
+}

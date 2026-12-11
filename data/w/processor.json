@@ -1,0 +1,98 @@
+{
+  "w": "processor",
+  "uk": "/ˈprəʊ.ses.ər/",
+  "us": "/ˈprɑː.ses.ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: processors",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the main part of a computer that controls what it does and carries out its instructions",
+          "vi": "bộ xử lý, chip xử lý (CPU)",
+          "ex": [
+            {
+              "en": "This laptop has a fast processor, so games run smoothly.",
+              "vi": "Máy tính xách tay này có bộ xử lý nhanh nên chơi game rất mượt."
+            },
+            {
+              "en": "The new phone uses a more powerful processor.",
+              "vi": "Chiếc điện thoại mới dùng bộ xử lý mạnh hơn."
+            },
+            {
+              "en": "Video editing needs a lot of processor power.",
+              "vi": "Biên tập video cần sức mạnh xử lý lớn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + processor",
+              "w": [
+                "fast",
+                "powerful",
+                "quad-core",
+                "latest"
+              ]
+            },
+            {
+              "t": "processor + danh từ",
+              "w": [
+                "speed",
+                "power",
+                "chip"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE OR COMPANY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a machine, person or company that changes raw materials or deals with information in a particular way",
+          "vi": "máy chế biến; đơn vị xử lý/chế biến",
+          "ex": [
+            {
+              "en": "Chop the vegetables in a food processor.",
+              "vi": "Hãy cắt nhỏ rau bằng máy xay chế biến thực phẩm."
+            },
+            {
+              "en": "The factory is one of the country's largest seafood processors.",
+              "vi": "Nhà máy là một trong những đơn vị chế biến hải sản lớn nhất cả nước."
+            },
+            {
+              "en": "Payments are handled by an outside payment processor.",
+              "vi": "Việc thanh toán do một đơn vị xử lý thanh toán bên ngoài đảm nhận."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + processor",
+              "w": [
+                "food",
+                "word",
+                "data",
+                "payment"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "process (n)",
+    "process (v)",
+    "processing (n)",
+    "processed (adj)"
+  ],
+  "syn": [
+    "CPU",
+    "chip"
+  ],
+  "opp": [],
+  "note": "\"word processor\" = phần mềm soạn thảo văn bản (như Word); \"food processor\" = máy xay đa năng trong bếp."
+}

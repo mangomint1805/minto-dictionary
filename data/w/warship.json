@@ -1,0 +1,61 @@
+{
+  "w": "warship",
+  "uk": "/ˈwɔː.ʃɪp/",
+  "us": "/ˈwɔːr.ʃɪp/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: warships",
+      "senses": [
+        {
+          "gw": "SHIP",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a ship with weapons, used in war",
+          "vi": "tàu chiến",
+          "ex": [
+            {
+              "en": "Two warships were sent to protect the coast.",
+              "vi": "Hai tàu chiến được điều đến bảo vệ bờ biển."
+            },
+            {
+              "en": "The navy has more than fifty warships.",
+              "vi": "Hải quân có hơn năm mươi tàu chiến."
+            },
+            {
+              "en": "A warship sailed into the harbour this morning.",
+              "vi": "Sáng nay một chiếc tàu chiến đã tiến vào cảng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + warship",
+              "w": [
+                "send",
+                "deploy",
+                "build",
+                "sink"
+              ]
+            },
+            {
+              "t": "Tính từ + warship",
+              "w": [
+                "British",
+                "American",
+                "enemy",
+                "modern"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "battleship",
+    "naval vessel"
+  ],
+  "opp": []
+}

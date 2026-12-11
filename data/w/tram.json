@@ -1,0 +1,69 @@
+{
+  "w": "tram",
+  "uk": "/træm/",
+  "us": "/træm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: trams",
+      "senses": [
+        {
+          "gw": "VEHICLE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a long electric vehicle that carries passengers and runs on metal rails along the streets of a town",
+          "vi": "xe điện (chạy trên đường ray trong phố)",
+          "ex": [
+            {
+              "en": "You can get to the city centre by tram.",
+              "vi": "Bạn có thể vào trung tâm thành phố bằng xe điện."
+            },
+            {
+              "en": "The trams in Melbourne are free in the city centre.",
+              "vi": "Xe điện ở Melbourne miễn phí trong khu trung tâm."
+            },
+            {
+              "en": "We caught the number 6 tram to the museum.",
+              "vi": "Chúng tôi bắt chuyến xe điện số 6 đến bảo tàng."
+            }
+          ],
+          "pat": [
+            "by tram",
+            "on a/the tram"
+          ],
+          "col": [
+            {
+              "t": "Động từ + tram",
+              "w": [
+                "take",
+                "catch",
+                "get on",
+                "get off"
+              ]
+            },
+            {
+              "t": "Tram + danh từ",
+              "w": [
+                "stop",
+                "line",
+                "route",
+                "ticket"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tramline (n)",
+    "tramway (n)"
+  ],
+  "syn": [
+    "streetcar (Anh-Mỹ)",
+    "trolley (Anh-Mỹ)"
+  ],
+  "opp": [],
+  "note": "Anh-Anh dùng tram; Anh-Mỹ thường gọi là streetcar hoặc trolley."
+}

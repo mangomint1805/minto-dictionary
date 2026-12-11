@@ -1,0 +1,176 @@
+{
+  "w": "sting",
+  "uk": "/stɪŋ/",
+  "us": "/stɪŋ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "stung, stung, stinging",
+      "senses": [
+        {
+          "gw": "INSECT/PLANT",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "if an insect or plant stings you, it hurts you by pushing a sharp point into your skin, often with poison",
+          "vi": "đốt, chích",
+          "ex": [
+            {
+              "en": "I was stung by a bee on my hand.",
+              "vi": "Tôi bị ong đốt vào tay."
+            },
+            {
+              "en": "Do these jellyfish sting?",
+              "vi": "Mấy con sứa này có chích không?"
+            },
+            {
+              "en": "Be careful – that plant stings if you touch it.",
+              "vi": "Cẩn thận – cây đó chạm vào là bị ngứa rát đấy."
+            }
+          ],
+          "pat": [
+            "be stung by sth"
+          ]
+        },
+        {
+          "gw": "PAIN",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to cause or feel a sudden, sharp, burning pain",
+          "vi": "cay, rát, xót",
+          "ex": [
+            {
+              "en": "My eyes were stinging from the smoke.",
+              "vi": "Mắt tôi cay xè vì khói."
+            },
+            {
+              "en": "This cream might sting a little.",
+              "vi": "Kem này có thể hơi xót một chút."
+            },
+            {
+              "en": "The cold wind stung her face.",
+              "vi": "Gió lạnh quất rát mặt cô ấy."
+            }
+          ]
+        },
+        {
+          "gw": "UPSET",
+          "lv": "C1",
+          "gram": "[T usually passive]",
+          "def": "to make someone feel upset or angry, especially by criticizing them",
+          "vi": "làm tổn thương, chạm tự ái",
+          "ex": [
+            {
+              "en": "He was stung by her unkind remarks.",
+              "vi": "Anh ấy bị tổn thương bởi những lời nói khó nghe của cô ta."
+            },
+            {
+              "en": "The criticism stung the team into working harder.",
+              "vi": "Lời chỉ trích đã khiến cả đội bị chạm tự ái mà làm việc chăm hơn."
+            }
+          ],
+          "pat": [
+            "be stung by sth",
+            "sting sb into (doing) sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: stings",
+      "senses": [
+        {
+          "gw": "WOUND",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a painful wound or mark on your skin made by an insect or plant",
+          "vi": "vết đốt, vết chích",
+          "ex": [
+            {
+              "en": "A bee sting can be dangerous if you are allergic.",
+              "vi": "Vết ong đốt có thể nguy hiểm nếu bạn bị dị ứng."
+            },
+            {
+              "en": "Put some ice on the sting to stop the swelling.",
+              "vi": "Chườm đá lên vết đốt để bớt sưng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + sting",
+              "w": [
+                "bee",
+                "wasp",
+                "jellyfish",
+                "scorpion"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PAIN",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a sudden sharp pain, or a feeling of being hurt emotionally",
+          "vi": "cảm giác cay rát; nỗi đau, sự tổn thương",
+          "ex": [
+            {
+              "en": "I felt the sting of the cold air on my face.",
+              "vi": "Tôi thấy rát mặt vì không khí lạnh."
+            },
+            {
+              "en": "Winning the next game took away the sting of last week's defeat.",
+              "vi": "Thắng trận tiếp theo làm vơi đi nỗi đau thất bại tuần trước."
+            }
+          ],
+          "pat": [
+            "the sting of sth"
+          ]
+        },
+        {
+          "gw": "POLICE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a secret plan by the police to catch criminals by tricking them",
+          "vi": "vụ gài bẫy, phục kích (của cảnh sát)",
+          "ex": [
+            {
+              "en": "Twelve people were arrested in a police sting.",
+              "vi": "Mười hai người bị bắt trong một vụ gài bẫy của cảnh sát."
+            },
+            {
+              "en": "The sting operation lasted six months.",
+              "vi": "Chiến dịch gài bẫy kéo dài sáu tháng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a sting in the tail",
+          "def": "an unpleasant surprise at the end of something",
+          "vi": "cái kết bất ngờ khó chịu",
+          "ex": "The story has a sting in the tail."
+        },
+        {
+          "p": "take the sting out of sth",
+          "def": "to make something unpleasant less painful or upsetting",
+          "vi": "làm dịu bớt điều khó chịu",
+          "ex": "A small bonus took the sting out of the extra work."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "stinging (adj)",
+    "stinger (n)"
+  ],
+  "syn": [
+    "prick",
+    "burn",
+    "smart"
+  ],
+  "opp": [],
+  "note": "Ong, bọ cạp, sứa → sting; muỗi, kiến, chó, rắn → bite. Quá khứ là stung (KHÔNG phải \"stinged\")."
+}

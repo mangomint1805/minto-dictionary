@@ -1,0 +1,137 @@
+{
+  "w": "rap",
+  "uk": "/ræp/",
+  "us": "/ræp/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: raps",
+      "senses": [
+        {
+          "gw": "MUSIC",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "a type of popular music in which the words are spoken quickly in a rhythm over a strong beat",
+          "vi": "nhạc rap",
+          "ex": [
+            {
+              "en": "My younger brother listens to rap all day.",
+              "vi": "Em trai tôi nghe nhạc rap cả ngày."
+            },
+            {
+              "en": "Vietnamese rap has become very popular in recent years.",
+              "vi": "Rap Việt đã trở nên rất nổi tiếng trong những năm gần đây."
+            }
+          ],
+          "col": [
+            {
+              "t": "rap + danh từ",
+              "w": [
+                "music",
+                "artist",
+                "song",
+                "battle",
+                "star"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RAP SONG",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a song or piece of words performed in this style",
+          "vi": "bài rap, đoạn rap",
+          "ex": [
+            {
+              "en": "He wrote a rap about his hometown.",
+              "vi": "Anh ấy viết một bài rap về quê hương mình."
+            }
+          ]
+        },
+        {
+          "gw": "KNOCK",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a quick, light hit on a door or other hard surface",
+          "vi": "tiếng gõ nhẹ",
+          "ex": [
+            {
+              "en": "There was a sharp rap at the door.",
+              "vi": "Có tiếng gõ cửa đanh gọn."
+            }
+          ],
+          "pat": [
+            "a rap at/on sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "take the rap",
+          "def": "to be blamed or punished for something, often something someone else did (informal)",
+          "vi": "chịu tội thay, gánh trách nhiệm",
+          "ex": "His friends ran away and he had to take the rap."
+        },
+        {
+          "p": "a rap on/over the knuckles",
+          "def": "a mild criticism or punishment",
+          "vi": "lời khiển trách nhẹ",
+          "ex": "The team got a rap on the knuckles for arriving late."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "rapped, rapped, rapping",
+      "senses": [
+        {
+          "gw": "PERFORM MUSIC",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to speak words in a rhythm over a beat, as in rap music",
+          "vi": "đọc rap, hát rap",
+          "ex": [
+            {
+              "en": "He can rap really fast.",
+              "vi": "Anh ấy có thể rap rất nhanh."
+            },
+            {
+              "en": "She rapped a verse in English and a verse in Vietnamese.",
+              "vi": "Cô ấy rap một đoạn bằng tiếng Anh và một đoạn bằng tiếng Việt."
+            }
+          ]
+        },
+        {
+          "gw": "KNOCK",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to hit a hard surface quickly and lightly several times",
+          "vi": "gõ nhẹ, gõ cộc cộc",
+          "ex": [
+            {
+              "en": "The teacher rapped on the desk to get our attention.",
+              "vi": "Thầy giáo gõ lên bàn để cả lớp chú ý."
+            },
+            {
+              "en": "Someone rapped on the window.",
+              "vi": "Có ai đó gõ vào cửa sổ."
+            }
+          ],
+          "pat": [
+            "rap on/at sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rapper (n)"
+  ],
+  "syn": [
+    "knock",
+    "tap"
+  ],
+  "opp": []
+}

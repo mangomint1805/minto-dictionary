@@ -1,0 +1,63 @@
+{
+  "w": "encrypt",
+  "uk": "/ɪnˈkrɪpt/",
+  "us": "/ɪnˈkrɪpt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "encrypted, encrypted, encrypting",
+      "senses": [
+        {
+          "gw": "CODE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to change information into a secret code so that only people with the right key or password can read it",
+          "vi": "mã hóa",
+          "ex": [
+            {
+              "en": "All messages in the app are encrypted.",
+              "vi": "Mọi tin nhắn trong ứng dụng đều được mã hóa."
+            },
+            {
+              "en": "You should encrypt files that contain personal data.",
+              "vi": "Bạn nên mã hóa các tệp có chứa dữ liệu cá nhân."
+            },
+            {
+              "en": "The website encrypts your card details before sending them.",
+              "vi": "Trang web mã hóa thông tin thẻ của bạn trước khi gửi đi."
+            }
+          ],
+          "pat": [
+            "encrypt sth",
+            "be encrypted"
+          ],
+          "col": [
+            {
+              "t": "encrypt + danh từ",
+              "w": [
+                "data",
+                "files",
+                "messages",
+                "information"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "encryption (n)",
+    "encrypted (adj)",
+    "decrypt (v)"
+  ],
+  "syn": [
+    "encode",
+    "code"
+  ],
+  "opp": [
+    "decrypt",
+    "decode"
+  ]
+}

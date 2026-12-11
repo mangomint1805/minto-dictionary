@@ -1,0 +1,55 @@
+{
+  "w": "uninstall",
+  "uk": "/ˌʌn.ɪnˈstɔːl/",
+  "us": "/ˌʌn.ɪnˈstɑːl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "uninstalled, uninstalled, uninstalling",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to remove a program or app completely from a computer or phone",
+          "vi": "gỡ cài đặt (phần mềm, ứng dụng)",
+          "ex": [
+            {
+              "en": "If the app keeps crashing, uninstall it and download it again.",
+              "vi": "Nếu ứng dụng cứ bị lỗi, hãy gỡ nó ra rồi tải lại."
+            },
+            {
+              "en": "I uninstalled the game because it used too much space.",
+              "vi": "Tôi đã gỡ trò chơi vì nó chiếm quá nhiều dung lượng."
+            }
+          ],
+          "pat": [
+            "uninstall sth from sth"
+          ],
+          "col": [
+            {
+              "t": "uninstall + danh từ",
+              "w": [
+                "an app",
+                "a program",
+                "software",
+                "an update"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "install (v)",
+    "installation (n)"
+  ],
+  "syn": [
+    "remove"
+  ],
+  "opp": [
+    "install"
+  ]
+}

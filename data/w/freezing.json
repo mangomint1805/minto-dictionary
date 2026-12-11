@@ -1,0 +1,96 @@
+{
+  "w": "freezing",
+  "uk": "/ˈfriː.zɪŋ/",
+  "us": "/ˈfriː.zɪŋ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "VERY COLD",
+          "lv": "B1",
+          "def": "(informal) extremely cold",
+          "vi": "lạnh cóng, lạnh buốt",
+          "ex": [
+            {
+              "en": "Close the window — it's freezing in here!",
+              "vi": "Đóng cửa sổ lại đi, trong này lạnh cóng!"
+            },
+            {
+              "en": "My hands are freezing.",
+              "vi": "Tay tôi lạnh cóng rồi."
+            },
+            {
+              "en": "It was a freezing winter morning.",
+              "vi": "Đó là một buổi sáng mùa đông lạnh buốt."
+            }
+          ],
+          "pat": [
+            "freezing cold"
+          ],
+          "col": [
+            {
+              "t": "freezing + danh từ",
+              "w": [
+                "weather",
+                "temperatures",
+                "water",
+                "wind",
+                "fog"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "TEMPERATURE",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the temperature at which water becomes ice (0°C)",
+          "vi": "điểm đóng băng, nhiệt độ 0°C",
+          "ex": [
+            {
+              "en": "Temperatures will fall below freezing tonight.",
+              "vi": "Đêm nay nhiệt độ sẽ xuống dưới 0 độ."
+            },
+            {
+              "en": "It stayed just above freezing all day.",
+              "vi": "Cả ngày nhiệt độ chỉ nhỉnh hơn 0 độ một chút."
+            }
+          ],
+          "pat": [
+            "above/below freezing"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "freezing point",
+          "def": "the temperature at which a liquid becomes solid",
+          "vi": "điểm đóng băng",
+          "ex": "The freezing point of water is 0°C."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "freeze (v)",
+    "frozen (adj)",
+    "freezer (n)"
+  ],
+  "syn": [
+    "icy",
+    "frosty",
+    "bitter"
+  ],
+  "opp": [
+    "boiling",
+    "hot"
+  ],
+  "note": "\"I'm freezing\" = tôi lạnh cóng (cảm giác), không phải \"I'm frozen\" theo nghĩa bị đóng băng. Đừng dùng \"freezing\" khi chỉ hơi lạnh: hơi lạnh = cool / chilly."
+}

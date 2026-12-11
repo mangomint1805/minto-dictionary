@@ -1,0 +1,52 @@
+{
+  "w": "logout",
+  "uk": "/ˈlɒɡ.aʊt/",
+  "us": "/ˈlɑːɡ.aʊt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: logouts",
+      "senses": [
+        {
+          "gw": "ACT OF LEAVING",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the act of leaving a computer system or website when you have finished using it",
+          "vi": "sự đăng xuất",
+          "ex": [
+            {
+              "en": "The system does an automatic logout after 15 minutes.",
+              "vi": "Hệ thống tự động đăng xuất sau 15 phút."
+            },
+            {
+              "en": "Click the logout button at the top of the page.",
+              "vi": "Bấm nút đăng xuất ở đầu trang."
+            }
+          ],
+          "col": [
+            {
+              "t": "logout + danh từ",
+              "w": [
+                "button",
+                "link",
+                "page"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "log out (phrasal verb)",
+    "login (n)"
+  ],
+  "syn": [
+    "sign-out"
+  ],
+  "opp": [
+    "login"
+  ],
+  "note": "logout (viết liền) là danh từ. Động từ phải tách: \"Don't forget to log out\"."
+}

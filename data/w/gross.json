@@ -1,0 +1,154 @@
+{
+  "w": "gross",
+  "uk": "/ɡrəʊs/",
+  "us": "/ɡroʊs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TOTAL",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "a gross amount is the total amount before tax or other costs are taken away",
+          "vi": "tổng (trước thuế, trước khi trừ chi phí)",
+          "ex": [
+            {
+              "en": "Her gross salary is $4,000 a month.",
+              "vi": "Lương gộp của cô ấy là 4.000 đô một tháng."
+            },
+            {
+              "en": "The company's gross profit rose by 10%.",
+              "vi": "Lợi nhuận gộp của công ty tăng 10%."
+            },
+            {
+              "en": "Gross domestic product fell last quarter.",
+              "vi": "Tổng sản phẩm quốc nội giảm trong quý vừa rồi."
+            }
+          ],
+          "col": [
+            {
+              "t": "gross + danh từ",
+              "w": [
+                "income",
+                "salary",
+                "profit",
+                "revenue",
+                "weight"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DISGUSTING",
+          "lv": "B2",
+          "def": "very unpleasant to look at, smell, taste, etc. (informal)",
+          "vi": "kinh, ghê, tởm",
+          "ex": [
+            {
+              "en": "Eww, that's gross!",
+              "vi": "Eo ơi, ghê quá!"
+            },
+            {
+              "en": "The fridge smelled really gross.",
+              "vi": "Cái tủ lạnh có mùi kinh khủng."
+            }
+          ]
+        },
+        {
+          "gw": "SERIOUS",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "very obvious and unacceptable",
+          "vi": "nghiêm trọng, trắng trợn",
+          "ex": [
+            {
+              "en": "The report found gross mistakes in the accounts.",
+              "vi": "Bản báo cáo phát hiện những sai sót nghiêm trọng trong sổ sách."
+            },
+            {
+              "en": "He was fired for gross misconduct.",
+              "vi": "Anh ta bị sa thải vì hành vi sai phạm nghiêm trọng."
+            }
+          ],
+          "col": [
+            {
+              "t": "gross + danh từ",
+              "w": [
+                "misconduct",
+                "negligence",
+                "error",
+                "injustice"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "TOTAL",
+          "lv": "C1",
+          "def": "as a total amount, before tax or costs are taken away",
+          "vi": "(tính) gộp, trước thuế",
+          "ex": [
+            {
+              "en": "She earns $60,000 a year gross.",
+              "vi": "Cô ấy kiếm được 60.000 đô một năm trước thuế."
+            },
+            {
+              "en": "How much do you get paid gross?",
+              "vi": "Lương gộp của bạn là bao nhiêu?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "grossed, grossed, grossing",
+      "senses": [
+        {
+          "gw": "EARN",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to earn a particular amount of money in total, before tax or costs are taken away",
+          "vi": "thu về (tổng doanh thu)",
+          "ex": [
+            {
+              "en": "The film grossed $300 million worldwide.",
+              "vi": "Bộ phim thu về 300 triệu đô trên toàn thế giới."
+            },
+            {
+              "en": "The concert tour grossed more than expected.",
+              "vi": "Chuyến lưu diễn thu về nhiều hơn dự kiến."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "gross sb out",
+          "def": "to make someone feel disgusted (informal)",
+          "vi": "làm ai thấy ghê",
+          "ex": "Stop talking about that – you're grossing me out!"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "grossly (adv)"
+  ],
+  "syn": [
+    "total",
+    "disgusting",
+    "flagrant"
+  ],
+  "opp": [
+    "net"
+  ],
+  "note": "TOEIC hay gặp gross ≠ net: gross salary/profit = lương/lợi nhuận GỘP (trước thuế, chi phí); net = THỰC NHẬN (sau khi trừ)."
+}

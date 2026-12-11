@@ -1,0 +1,115 @@
+{
+  "w": "dial",
+  "uk": "/ˈdaɪ.əl/",
+  "us": "/ˈdaɪ.əl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "dialled, dialled, dialling (Anh-Anh); dialed, dialed, dialing (Anh-Mỹ)",
+      "senses": [
+        {
+          "gw": "PHONE",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to press the buttons or turn the numbers on a phone in order to call someone",
+          "vi": "bấm số, quay số (điện thoại)",
+          "ex": [
+            {
+              "en": "Dial 0 for the hotel reception.",
+              "vi": "Bấm số 0 để gọi lễ tân khách sạn."
+            },
+            {
+              "en": "I dialled the number, but nobody answered.",
+              "vi": "Tôi đã bấm số nhưng không ai nghe máy."
+            },
+            {
+              "en": "In an emergency, dial 115 for an ambulance.",
+              "vi": "Trong trường hợp khẩn cấp, gọi 115 để gọi xe cấp cứu."
+            }
+          ],
+          "pat": [
+            "dial a number",
+            "dial sb (US)"
+          ],
+          "col": [
+            {
+              "t": "dial + danh từ",
+              "w": [
+                "a number",
+                "the code",
+                "an extension"
+              ]
+            },
+            {
+              "t": "dial + trạng từ",
+              "w": [
+                "wrong (dial the wrong number)",
+                "directly"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "dial sth up/down",
+          "def": "(informal) to increase or reduce the amount or strength of something",
+          "vi": "tăng lên / giảm xuống",
+          "ex": "The team needs to dial up the pressure in the second half."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dials",
+      "senses": [
+        {
+          "gw": "CONTROL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a round part on a machine that you turn to change something, such as the volume or temperature",
+          "vi": "núm vặn, nút xoay",
+          "ex": [
+            {
+              "en": "Turn the dial to the right to make the oven hotter.",
+              "vi": "Xoay núm sang phải để lò nóng hơn."
+            },
+            {
+              "en": "He turned the radio dial to find another station.",
+              "vi": "Anh ấy xoay núm radio để tìm đài khác."
+            }
+          ]
+        },
+        {
+          "gw": "ON A CLOCK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the round face of a clock, watch or measuring instrument, with numbers or marks on it",
+          "vi": "mặt đồng hồ, mặt số",
+          "ex": [
+            {
+              "en": "The watch has a large white dial that is easy to read.",
+              "vi": "Chiếc đồng hồ có mặt số trắng lớn, dễ xem giờ."
+            },
+            {
+              "en": "Check the pressure dial before you start the machine.",
+              "vi": "Kiểm tra mặt đồng hồ đo áp suất trước khi khởi động máy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dial tone (n)",
+    "speed dial (n)"
+  ],
+  "syn": [
+    "call",
+    "ring (UK)",
+    "phone"
+  ],
+  "opp": [],
+  "note": "Anh-Anh nhân đôi l: dialled, dialling; Anh-Mỹ: dialed, dialing. \"dial tone\" = tiếng tút báo máy sẵn sàng."
+}

@@ -1,0 +1,82 @@
+{
+  "w": "asylum",
+  "uk": "/əˈsaɪ.ləm/",
+  "us": "/əˈsaɪ.ləm/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: asylums",
+      "senses": [
+        {
+          "gw": "PROTECTION",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "protection given by a government to someone who has left their own country because they were in danger",
+          "vi": "sự tị nạn, quyền tị nạn (chính trị)",
+          "ex": [
+            {
+              "en": "He asked for political asylum in Sweden.",
+              "vi": "Anh ấy xin tị nạn chính trị ở Thụy Điển."
+            },
+            {
+              "en": "The family was granted asylum after two years of waiting.",
+              "vi": "Gia đình đó được cho tị nạn sau hai năm chờ đợi."
+            },
+            {
+              "en": "Thousands of people seek asylum in Europe every year.",
+              "vi": "Hàng nghìn người xin tị nạn ở châu Âu mỗi năm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + asylum",
+              "w": [
+                "seek",
+                "apply for",
+                "claim",
+                "grant",
+                "refuse"
+              ]
+            },
+            {
+              "t": "Tính từ + asylum",
+              "w": [
+                "political"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HOSPITAL",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "in the past, a hospital for people with serious mental illness",
+          "vi": "(cũ) nhà thương điên, bệnh viện tâm thần",
+          "ex": [
+            {
+              "en": "The old building used to be an asylum.",
+              "vi": "Tòa nhà cũ ấy từng là một bệnh viện tâm thần."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "asylum seeker",
+          "def": "a person who has left their country and is asking another country for protection",
+          "vi": "người xin tị nạn",
+          "ex": "The asylum seekers are waiting for a decision on their cases."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "refuge",
+    "sanctuary",
+    "protection"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"nhà thương điên\" đã cũ và có thể gây xúc phạm; ngày nay nói psychiatric hospital."
+}

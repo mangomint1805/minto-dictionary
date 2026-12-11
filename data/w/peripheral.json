@@ -1,0 +1,82 @@
+{
+  "w": "peripheral",
+  "uk": "/pəˈrɪf.ər.əl/",
+  "us": "/pəˈrɪf.ɚ.əl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT IMPORTANT",
+          "lv": "C2",
+          "def": "not as important as the main part of something",
+          "vi": "thứ yếu, ngoài lề",
+          "ex": [
+            {
+              "en": "Let's focus on the main issue and leave the peripheral details for later.",
+              "vi": "Hãy tập trung vào vấn đề chính và để các chi tiết thứ yếu lại sau."
+            },
+            {
+              "en": "He played only a peripheral role in the project.",
+              "vi": "Anh ấy chỉ đóng vai trò ngoài lề trong dự án."
+            }
+          ],
+          "pat": [
+            "be peripheral to sth"
+          ]
+        },
+        {
+          "gw": "AT THE EDGE",
+          "lv": "C2",
+          "def": "at or near the edge of an area",
+          "vi": "ở rìa, ngoại vi",
+          "ex": [
+            {
+              "en": "New shopping centres are being built in the peripheral areas of the city.",
+              "vi": "Các trung tâm mua sắm mới đang được xây ở các khu vực ngoại vi thành phố."
+            },
+            {
+              "en": "Your peripheral vision lets you see things at the side.",
+              "vi": "Thị lực ngoại biên giúp bạn nhìn thấy vật ở hai bên."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: peripherals",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a piece of equipment, such as a printer or keyboard, that is connected to a computer",
+          "vi": "thiết bị ngoại vi (máy tính)",
+          "ex": [
+            {
+              "en": "The shop sells laptops and peripherals such as mice and webcams.",
+              "vi": "Cửa hàng bán máy tính xách tay và thiết bị ngoại vi như chuột và webcam."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "periphery (n)",
+    "peripherally (adv)"
+  ],
+  "syn": [
+    "minor",
+    "secondary",
+    "marginal",
+    "outer"
+  ],
+  "opp": [
+    "central",
+    "core",
+    "main"
+  ]
+}

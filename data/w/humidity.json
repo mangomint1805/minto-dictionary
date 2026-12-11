@@ -1,0 +1,65 @@
+{
+  "w": "humidity",
+  "uk": "/hjuːˈmɪd.ə.ti/",
+  "us": "/hjuːˈmɪd.ə.t̬i/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "WATER IN AIR",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the amount of water in the air",
+          "vi": "độ ẩm",
+          "ex": [
+            {
+              "en": "The humidity is very high today, so it feels hotter than it is.",
+              "vi": "Hôm nay độ ẩm rất cao nên cảm thấy nóng hơn thực tế."
+            },
+            {
+              "en": "Low humidity can make your skin dry.",
+              "vi": "Độ ẩm thấp có thể làm da bạn bị khô."
+            },
+            {
+              "en": "The museum keeps the temperature and humidity under control.",
+              "vi": "Bảo tàng kiểm soát nhiệt độ và độ ẩm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + humidity",
+              "w": [
+                "high",
+                "low",
+                "relative",
+                "90% (percent)"
+              ]
+            },
+            {
+              "t": "Động từ + humidity",
+              "w": [
+                "control",
+                "reduce",
+                "measure"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "humid (adj)",
+    "humidifier (n)"
+  ],
+  "syn": [
+    "moisture",
+    "dampness"
+  ],
+  "opp": [
+    "dryness"
+  ]
+}

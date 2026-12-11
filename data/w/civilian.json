@@ -1,0 +1,103 @@
+{
+  "w": "civilian",
+  "uk": "/sɪˈvɪl.i.ən/",
+  "us": "/səˈvɪl.jən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: civilians",
+      "senses": [
+        {
+          "gw": "NOT SOLDIER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who is not a member of the army, navy, air force or police",
+          "vi": "thường dân, dân thường",
+          "ex": [
+            {
+              "en": "Many civilians were injured in the attack.",
+              "vi": "Nhiều thường dân bị thương trong cuộc tấn công."
+            },
+            {
+              "en": "After the war, he returned to life as a civilian.",
+              "vi": "Sau chiến tranh, ông ấy trở về cuộc sống thường dân."
+            },
+            {
+              "en": "The army tried to protect civilians in the area.",
+              "vi": "Quân đội cố gắng bảo vệ dân thường trong khu vực."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + civilian",
+              "w": [
+                "innocent",
+                "unarmed",
+                "ordinary"
+              ]
+            },
+            {
+              "t": "Động từ + civilian",
+              "w": [
+                "protect",
+                "kill",
+                "evacuate"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT MILITARY",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "relating to ordinary people or activities, not the army or police",
+          "vi": "dân sự, thuộc về dân thường",
+          "ex": [
+            {
+              "en": "He wore civilian clothes instead of a uniform.",
+              "vi": "Anh ấy mặc thường phục thay vì quân phục."
+            },
+            {
+              "en": "The number of civilian deaths is still rising.",
+              "vi": "Số người dân thiệt mạng vẫn đang tăng."
+            },
+            {
+              "en": "The airport is used for both military and civilian flights.",
+              "vi": "Sân bay được dùng cho cả chuyến bay quân sự lẫn dân sự."
+            }
+          ],
+          "col": [
+            {
+              "t": "civilian + danh từ",
+              "w": [
+                "population",
+                "casualties",
+                "deaths",
+                "clothes",
+                "life",
+                "government"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "civil (adj)",
+    "civilization (n)"
+  ],
+  "syn": [
+    "non-combatant"
+  ],
+  "opp": [
+    "soldier",
+    "military"
+  ]
+}

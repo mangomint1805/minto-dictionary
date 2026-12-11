@@ -1,0 +1,93 @@
+{
+  "w": "ram",
+  "uk": "/ræm/",
+  "us": "/ræm/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rams",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an adult male sheep",
+          "vi": "cừu đực",
+          "ex": [
+            {
+              "en": "The ram has large curled horns.",
+              "vi": "Con cừu đực có cặp sừng xoắn to."
+            },
+            {
+              "en": "The farmer bought a new ram for his flock.",
+              "vi": "Người nông dân mua một con cừu đực mới cho đàn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "rammed, rammed, ramming",
+      "senses": [
+        {
+          "gw": "HIT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to hit something hard with a vehicle, often on purpose",
+          "vi": "đâm mạnh, tông vào",
+          "ex": [
+            {
+              "en": "The stolen car rammed a police van.",
+              "vi": "Chiếc xe bị đánh cắp đâm sầm vào xe cảnh sát."
+            },
+            {
+              "en": "The ship was rammed by another boat.",
+              "vi": "Con tàu bị một chiếc thuyền khác đâm vào."
+            }
+          ],
+          "pat": [
+            "ram into sth"
+          ]
+        },
+        {
+          "gw": "PUSH",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to push something somewhere with force",
+          "vi": "nhồi, ấn mạnh, nhét mạnh",
+          "ex": [
+            {
+              "en": "He rammed his clothes into the bag.",
+              "vi": "Anh ta nhồi quần áo vào túi."
+            },
+            {
+              "en": "She rammed the door shut.",
+              "vi": "Cô ấy đóng sầm cửa lại."
+            }
+          ],
+          "pat": [
+            "ram sth into/down sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "ram sth home",
+          "def": "to repeat or stress an idea so that people really understand it",
+          "vi": "nhấn mạnh để ai đó thấm",
+          "ex": "The teacher rammed home the importance of reading the question carefully."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "crash into",
+    "smash into",
+    "cram"
+  ],
+  "opp": [],
+  "note": "RAM viết hoa là bộ nhớ máy tính (random-access memory), một nghĩa riêng: My laptop has 16 GB of RAM."
+}

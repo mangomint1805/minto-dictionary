@@ -1,0 +1,71 @@
+{
+  "w": "voter",
+  "uk": "/ˈvəʊ.tər/",
+  "us": "/ˈvoʊ.t̬ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: voters",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who votes or has the right to vote in an election",
+          "vi": "cử tri, người bỏ phiếu",
+          "ex": [
+            {
+              "en": "Many voters are worried about the cost of living.",
+              "vi": "Nhiều cử tri lo lắng về chi phí sinh hoạt."
+            },
+            {
+              "en": "First-time voters can register online.",
+              "vi": "Cử tri lần đầu đi bầu có thể đăng ký trực tuyến."
+            },
+            {
+              "en": "The candidate spent the day meeting voters in the market.",
+              "vi": "Ứng viên dành cả ngày gặp gỡ cử tri ở chợ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + voter",
+              "w": [
+                "young",
+                "first-time",
+                "undecided",
+                "floating (Anh-Anh)",
+                "swing (Anh-Mỹ)"
+              ]
+            },
+            {
+              "t": "voter + danh từ",
+              "w": [
+                "turnout",
+                "registration",
+                "support"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "voter turnout",
+          "def": "the number or percentage of people who vote in an election",
+          "vi": "tỉ lệ cử tri đi bầu",
+          "ex": "Voter turnout was lower than expected."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "vote (v, n)",
+    "voting (n)"
+  ],
+  "syn": [
+    "elector"
+  ],
+  "opp": []
+}

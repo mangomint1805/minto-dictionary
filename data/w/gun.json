@@ -1,0 +1,152 @@
+{
+  "w": "gun",
+  "uk": "/ɡʌn/",
+  "us": "/ɡʌn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: guns",
+      "senses": [
+        {
+          "gw": "WEAPON",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a weapon that shoots bullets from a metal tube",
+          "vi": "súng",
+          "ex": [
+            {
+              "en": "The robber pointed a gun at the shop assistant.",
+              "vi": "Tên cướp chĩa súng vào người bán hàng."
+            },
+            {
+              "en": "Police officers in the UK do not usually carry guns.",
+              "vi": "Cảnh sát ở Anh thường không mang súng."
+            },
+            {
+              "en": "He fired the gun into the air.",
+              "vi": "Anh ta bắn súng chỉ thiên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + gun",
+              "w": [
+                "fire",
+                "carry",
+                "load",
+                "point",
+                "draw"
+              ]
+            },
+            {
+              "t": "gun + danh từ",
+              "w": [
+                "control",
+                "crime",
+                "violence",
+                "owner"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TOOL",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a tool that pushes something out with force",
+          "vi": "dụng cụ dạng súng (súng bắn keo, súng bắn ghim…)",
+          "ex": [
+            {
+              "en": "Use a glue gun to fix the pieces together.",
+              "vi": "Dùng súng bắn keo để gắn các mảnh lại với nhau."
+            },
+            {
+              "en": "The workers used a paint gun to paint the walls.",
+              "vi": "Công nhân dùng súng phun sơn để sơn tường."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + gun",
+              "w": [
+                "glue",
+                "staple",
+                "spray",
+                "nail"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "jump the gun",
+          "def": "to do something too early, before the right time",
+          "vi": "hấp tấp, làm vội trước thời điểm",
+          "ex": [
+            {
+              "en": "We jumped the gun by booking the hotel before the dates were fixed.",
+              "vi": "Chúng tôi hơi vội khi đặt khách sạn trước khi chốt ngày."
+            }
+          ]
+        },
+        {
+          "p": "stick to your guns",
+          "def": "to refuse to change your opinion even when others disagree",
+          "vi": "giữ vững lập trường",
+          "ex": [
+            {
+              "en": "Everyone criticised her plan, but she stuck to her guns.",
+              "vi": "Ai cũng chê kế hoạch của cô ấy, nhưng cô ấy vẫn giữ vững lập trường."
+            }
+          ]
+        },
+        {
+          "p": "under the gun",
+          "def": "(US) under a lot of pressure to finish something quickly",
+          "vi": "bị áp lực, bị hối thúc",
+          "ex": [
+            {
+              "en": "The team is under the gun to finish the report by Monday.",
+              "vi": "Cả nhóm đang bị áp lực phải xong báo cáo trước thứ Hai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "phrasal verb",
+      "forms": "gunned, gunned, gunning",
+      "senses": [
+        {
+          "gw": "SHOOT",
+          "lv": "C2",
+          "def": "gun sb down: to shoot someone and kill or badly injure them",
+          "vi": "bắn gục ai",
+          "ex": [
+            {
+              "en": "He was gunned down outside his home.",
+              "vi": "Ông ấy bị bắn gục ngay trước nhà."
+            },
+            {
+              "en": "The soldiers gunned down several people in the street.",
+              "vi": "Lính đã bắn gục nhiều người trên phố."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gunman (n)",
+    "gunfire (n)",
+    "gunshot (n)"
+  ],
+  "syn": [
+    "weapon",
+    "firearm"
+  ],
+  "opp": [],
+  "note": "\"Bắn súng\" là fire a gun / shoot a gun (không nói \"shoot the gun to sb\" → shoot at sb). \"Súng\" nói chung là gun; súng trường là rifle, súng ngắn là pistol/handgun."
+}

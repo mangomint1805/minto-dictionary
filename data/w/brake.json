@@ -1,0 +1,131 @@
+{
+  "w": "brake",
+  "uk": "/breɪk/",
+  "us": "/breɪk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: brakes",
+      "senses": [
+        {
+          "gw": "IN A VEHICLE",
+          "lv": "B2",
+          "gram": "[C usually plural]",
+          "def": "the part of a vehicle that makes it go slower or stop",
+          "vi": "cái phanh, cái thắng",
+          "ex": [
+            {
+              "en": "I put my foot on the brake.",
+              "vi": "Tôi đạp chân phanh."
+            },
+            {
+              "en": "The mechanic says the brakes need checking.",
+              "vi": "Thợ máy bảo phanh cần được kiểm tra."
+            },
+            {
+              "en": "She hit the brakes when a dog ran into the road.",
+              "vi": "Cô ấy đạp phanh gấp khi một con chó chạy ra đường."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + brake",
+              "w": [
+                "put on",
+                "apply",
+                "hit",
+                "slam on",
+                "release"
+              ]
+            },
+            {
+              "t": "Danh từ + brake",
+              "w": [
+                "emergency",
+                "hand (handbrake)",
+                "foot"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STOPPING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "something that slows down or stops a process",
+          "vi": "điều kìm hãm, phanh (nghĩa bóng)",
+          "ex": [
+            {
+              "en": "High interest rates act as a brake on spending.",
+              "vi": "Lãi suất cao đóng vai trò kìm hãm chi tiêu."
+            }
+          ],
+          "pat": [
+            "a brake on sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "slam on the brakes",
+          "def": "to stop a vehicle very suddenly",
+          "vi": "phanh gấp",
+          "ex": "The driver slammed on the brakes just in time."
+        },
+        {
+          "p": "put the brakes on sth",
+          "def": "to slow down or stop an activity or plan",
+          "vi": "kìm lại, ngăn lại (một việc gì)",
+          "ex": "The government has put the brakes on new building projects."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "braked, braked, braking",
+      "senses": [
+        {
+          "gw": "SLOW DOWN",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to make a vehicle go slower or stop by using its brake",
+          "vi": "phanh, thắng (xe)",
+          "ex": [
+            {
+              "en": "He braked hard to avoid the cyclist.",
+              "vi": "Anh ấy phanh mạnh để tránh người đi xe đạp."
+            },
+            {
+              "en": "Brake gently on wet roads.",
+              "vi": "Hãy phanh nhẹ khi đường ướt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Brake + trạng từ",
+              "w": [
+                "hard",
+                "sharply",
+                "suddenly",
+                "gently"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "braking (n)",
+    "handbrake (n)"
+  ],
+  "syn": [
+    "stop",
+    "slow down"
+  ],
+  "opp": [
+    "accelerate"
+  ],
+  "note": "brake (phanh) đọc giống hệt break (làm vỡ, giờ nghỉ) nhưng viết khác; quá khứ của brake là braked, còn của break là broke."
+}

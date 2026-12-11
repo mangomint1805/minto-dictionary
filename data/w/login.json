@@ -1,0 +1,75 @@
+{
+  "w": "login",
+  "uk": "/ˈlɒɡ.ɪn/",
+  "us": "/ˈlɑː.ɡɪn/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: logins",
+      "senses": [
+        {
+          "gw": "DETAILS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the name and password that you use to enter a computer system or website",
+          "vi": "thông tin đăng nhập, tài khoản đăng nhập",
+          "ex": [
+            {
+              "en": "Never share your login with anyone.",
+              "vi": "Đừng bao giờ chia sẻ thông tin đăng nhập với ai."
+            },
+            {
+              "en": "Enter your login details to continue.",
+              "vi": "Nhập thông tin đăng nhập để tiếp tục."
+            },
+            {
+              "en": "Each student gets a login for the online library.",
+              "vi": "Mỗi học viên được cấp một tài khoản để vào thư viện trực tuyến."
+            }
+          ],
+          "col": [
+            {
+              "t": "login + danh từ",
+              "w": [
+                "details",
+                "page",
+                "screen",
+                "name"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ACT OF ENTERING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the act of entering a computer system or website",
+          "vi": "sự đăng nhập, lần đăng nhập",
+          "ex": [
+            {
+              "en": "We noticed an unusual login from another country.",
+              "vi": "Chúng tôi phát hiện một lần đăng nhập bất thường từ nước khác."
+            },
+            {
+              "en": "Your last login was on Monday.",
+              "vi": "Lần đăng nhập gần nhất của bạn là vào thứ Hai."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "log in (phrasal verb)",
+    "logout (n)"
+  ],
+  "syn": [
+    "sign-in",
+    "username"
+  ],
+  "opp": [
+    "logout"
+  ],
+  "note": "login (viết liền) là DANH TỪ: my login, the login page. Động từ phải tách: log in → \"Please log in\", KHÔNG viết \"Please login\"."
+}

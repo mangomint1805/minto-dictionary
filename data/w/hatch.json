@@ -1,0 +1,100 @@
+{
+  "w": "hatch",
+  "uk": "/hætʃ/",
+  "us": "/hætʃ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hatched, hatched, hatching",
+      "senses": [
+        {
+          "gw": "EGG",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to come out of an egg, or (of an egg) to break open so that a baby bird, fish, etc. can come out",
+          "vi": "nở (trứng), ấp nở",
+          "ex": [
+            {
+              "en": "The chicks hatched this morning.",
+              "vi": "Sáng nay gà con đã nở."
+            },
+            {
+              "en": "Three of the eggs have already hatched.",
+              "vi": "Ba quả trứng đã nở rồi."
+            },
+            {
+              "en": "The hen hatched six chicks.",
+              "vi": "Con gà mái ấp nở được sáu con gà con."
+            }
+          ]
+        },
+        {
+          "gw": "PLAN",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make a plan, especially a secret one",
+          "vi": "ấp ủ, bày (kế hoạch, âm mưu)",
+          "ex": [
+            {
+              "en": "They hatched a plan to surprise their teacher.",
+              "vi": "Họ bày kế hoạch tạo bất ngờ cho thầy giáo."
+            },
+            {
+              "en": "The two men hatched a plot to steal the painting.",
+              "vi": "Hai người đàn ông nảy ra âm mưu đánh cắp bức tranh."
+            }
+          ],
+          "col": [
+            {
+              "t": "Hatch + danh từ",
+              "w": [
+                "a plan",
+                "a plot",
+                "a scheme",
+                "an idea"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "don't count your chickens (before they're hatched)",
+          "def": "do not feel sure that something will happen until it really has",
+          "vi": "đừng vội mừng khi chưa chắc chắn",
+          "ex": "I might get the job, but I'm not counting my chickens."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hatches",
+      "senses": [
+        {
+          "gw": "DOOR",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small door or opening in a floor, ceiling, wall, ship or aircraft",
+          "vi": "cửa sập, cửa nắp (trên sàn, trần, tàu thủy, máy bay)",
+          "ex": [
+            {
+              "en": "The sailor closed the hatch before the storm.",
+              "vi": "Người thủy thủ đóng cửa sập trước cơn bão."
+            },
+            {
+              "en": "You can get into the attic through a hatch in the ceiling.",
+              "vi": "Bạn có thể lên gác mái qua một cửa nắp trên trần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hatchery (n)",
+    "hatchling (n)"
+  ],
+  "syn": [],
+  "opp": []
+}

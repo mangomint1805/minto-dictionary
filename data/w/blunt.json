@@ -1,0 +1,102 @@
+{
+  "w": "blunt",
+  "uk": "/blʌnt/",
+  "us": "/blʌnt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "blunter, bluntest",
+      "senses": [
+        {
+          "gw": "DIRECT",
+          "lv": "C1",
+          "def": "saying what you think honestly, without trying to be polite",
+          "vi": "thẳng thừng, thẳng thắn, bộc trực",
+          "ex": [
+            {
+              "en": "To be blunt, your plan won't work.",
+              "vi": "Nói thẳng nhé, kế hoạch của bạn sẽ không thành đâu."
+            },
+            {
+              "en": "She gave me a blunt answer: \"No.\"",
+              "vi": "Cô ấy trả lời tôi thẳng thừng: \"Không.\""
+            },
+            {
+              "en": "My boss can be quite blunt, but he's fair.",
+              "vi": "Sếp tôi có thể khá thẳng thừng nhưng công bằng."
+            }
+          ],
+          "pat": [
+            "to be blunt, …"
+          ],
+          "col": [
+            {
+              "t": "blunt + danh từ",
+              "w": [
+                "answer",
+                "question",
+                "warning",
+                "message"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT SHARP",
+          "lv": "C1",
+          "def": "not sharp or pointed, so not able to cut well",
+          "vi": "cùn, không sắc",
+          "ex": [
+            {
+              "en": "This knife is too blunt to cut the bread.",
+              "vi": "Con dao này cùn quá, không cắt được bánh mì."
+            },
+            {
+              "en": "Use a pencil with a blunt end for the children.",
+              "vi": "Hãy dùng bút chì đầu tù cho bọn trẻ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "blunted, blunted, blunting",
+      "senses": [
+        {
+          "gw": "MAKE LESS STRONG",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make a feeling or effect less strong",
+          "vi": "làm giảm, làm cùn (cảm xúc, tác dụng)",
+          "ex": [
+            {
+              "en": "High prices have blunted demand for new cars.",
+              "vi": "Giá cao đã làm giảm nhu cầu mua ô tô mới."
+            },
+            {
+              "en": "Using a knife on glass will blunt it quickly.",
+              "vi": "Dùng dao cắt trên kính sẽ làm dao nhanh cùn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bluntly (adv)",
+    "bluntness (n)"
+  ],
+  "syn": [
+    "direct",
+    "frank",
+    "outspoken",
+    "dull"
+  ],
+  "opp": [
+    "tactful",
+    "diplomatic",
+    "sharp"
+  ]
+}

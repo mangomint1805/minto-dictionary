@@ -1,0 +1,122 @@
+{
+  "w": "alien",
+  "uk": "/ˈeɪ.li.ən/",
+  "us": "/ˈeɪ.li.ən/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: aliens",
+      "senses": [
+        {
+          "gw": "FROM SPACE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a creature from another planet",
+          "vi": "người ngoài hành tinh",
+          "ex": [
+            {
+              "en": "The film is about aliens who attack the Earth.",
+              "vi": "Bộ phim kể về người ngoài hành tinh tấn công Trái Đất."
+            },
+            {
+              "en": "Do you believe aliens have visited our planet?",
+              "vi": "Bạn có tin người ngoài hành tinh đã đến Trái Đất không?"
+            }
+          ]
+        },
+        {
+          "gw": "FOREIGNER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(formal or law) a person who lives in a country but is not a citizen of it",
+          "vi": "người nước ngoài, ngoại kiều (pháp lý)",
+          "ex": [
+            {
+              "en": "All aliens must register with the police.",
+              "vi": "Mọi ngoại kiều phải đăng ký với cảnh sát."
+            },
+            {
+              "en": "He was a legal alien working in the US.",
+              "vi": "Anh ấy là người nước ngoài cư trú hợp pháp, làm việc ở Mỹ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + alien",
+              "w": [
+                "illegal",
+                "legal",
+                "resident"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "STRANGE",
+          "lv": "C1",
+          "def": "strange and not familiar",
+          "vi": "xa lạ, lạ lẫm",
+          "ex": [
+            {
+              "en": "The customs of the city felt completely alien to her.",
+              "vi": "Phong tục ở thành phố đó hoàn toàn xa lạ với cô ấy."
+            },
+            {
+              "en": "Lying is alien to his nature.",
+              "vi": "Nói dối không phải bản tính của anh ấy."
+            }
+          ],
+          "pat": [
+            "be alien to sb/sth"
+          ]
+        },
+        {
+          "gw": "FROM SPACE",
+          "lv": "B2",
+          "def": "coming from another planet",
+          "vi": "(thuộc) ngoài hành tinh",
+          "ex": [
+            {
+              "en": "Scientists are searching for alien life.",
+              "vi": "Các nhà khoa học đang tìm kiếm sự sống ngoài hành tinh."
+            },
+            {
+              "en": "He claims he saw an alien spacecraft.",
+              "vi": "Anh ta khẳng định đã thấy tàu vũ trụ ngoài hành tinh."
+            }
+          ],
+          "col": [
+            {
+              "t": "alien + danh từ",
+              "w": [
+                "life",
+                "planet",
+                "spacecraft",
+                "species"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "alienate (v)",
+    "alienation (n)"
+  ],
+  "syn": [
+    "extraterrestrial",
+    "foreign",
+    "unfamiliar"
+  ],
+  "opp": [
+    "familiar",
+    "native"
+  ]
+}

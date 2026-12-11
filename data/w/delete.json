@@ -1,0 +1,92 @@
+{
+  "w": "delete",
+  "uk": "/dɪˈliːt/",
+  "us": "/dɪˈliːt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "deleted, deleted, deleting",
+      "senses": [
+        {
+          "gw": "REMOVE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to remove text, a file, a message, etc. from a computer, phone or document",
+          "vi": "xóa (tệp, tin nhắn, chữ…)",
+          "ex": [
+            {
+              "en": "I accidentally deleted all my photos.",
+              "vi": "Tôi lỡ tay xóa hết ảnh của mình."
+            },
+            {
+              "en": "Please delete this email after you read it.",
+              "vi": "Vui lòng xóa email này sau khi đọc."
+            },
+            {
+              "en": "You can delete your account at any time.",
+              "vi": "Bạn có thể xóa tài khoản bất cứ lúc nào."
+            }
+          ],
+          "pat": [
+            "delete sth from sth"
+          ],
+          "col": [
+            {
+              "t": "delete + danh từ",
+              "w": [
+                "a file",
+                "a message",
+                "an account",
+                "a post",
+                "data"
+              ]
+            },
+            {
+              "t": "Trạng từ + delete",
+              "w": [
+                "accidentally",
+                "permanently",
+                "automatically"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FROM A LIST",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to remove a word, name, etc. from a piece of writing or a list",
+          "vi": "gạch bỏ, bỏ (khỏi danh sách/văn bản)",
+          "ex": [
+            {
+              "en": "Delete the last sentence – it isn't needed.",
+              "vi": "Bỏ câu cuối đi – nó không cần thiết."
+            },
+            {
+              "en": "His name was deleted from the guest list.",
+              "vi": "Tên anh ấy đã bị gạch khỏi danh sách khách mời."
+            }
+          ],
+          "pat": [
+            "delete sth from sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deletion (n)"
+  ],
+  "syn": [
+    "remove",
+    "erase",
+    "wipe"
+  ],
+  "opp": [
+    "add",
+    "insert",
+    "restore"
+  ],
+  "note": "delete thường dùng cho dữ liệu, chữ, tệp. Xóa bảng/vết bẩn thì dùng wipe hoặc clean, không dùng delete."
+}
