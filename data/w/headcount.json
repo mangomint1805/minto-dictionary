@@ -1,0 +1,77 @@
+{
+  "w": "headcount",
+  "uk": "/ˈhed.kaʊnt/",
+  "us": "/ˈhed.kaʊnt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: headcounts",
+      "senses": [
+        {
+          "gw": "NUMBER OF STAFF",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the number of people who work for an organization",
+          "vi": "số lượng nhân viên, quân số (của công ty)",
+          "ex": [
+            {
+              "en": "The company plans to cut its headcount by 10%.",
+              "vi": "Công ty dự định cắt giảm 10% số nhân viên."
+            },
+            {
+              "en": "Our headcount has doubled in two years.",
+              "vi": "Số nhân viên của chúng tôi đã tăng gấp đôi trong hai năm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + headcount",
+              "w": [
+                "reduce",
+                "cut",
+                "increase",
+                "freeze"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COUNTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the act of counting how many people are present",
+          "vi": "việc đếm số người có mặt, điểm danh",
+          "ex": [
+            {
+              "en": "The teacher did a quick headcount before the bus left.",
+              "vi": "Cô giáo đếm nhanh số học sinh trước khi xe buýt chạy."
+            },
+            {
+              "en": "A headcount showed that two guests were missing.",
+              "vi": "Khi đếm lại thì thấy thiếu hai vị khách."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + headcount",
+              "w": [
+                "do",
+                "take",
+                "carry out"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "workforce",
+    "staff numbers",
+    "roll call"
+  ],
+  "opp": [],
+  "note": "Cũng viết head count (hai chữ). \"Headcount freeze\" = ngừng tuyển thêm người."
+}

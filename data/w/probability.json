@@ -1,0 +1,105 @@
+{
+  "w": "probability",
+  "uk": "/ˌprɒb.əˈbɪl.ə.ti/",
+  "us": "/ˌprɑː.bəˈbɪl.ə.t̬i/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: probabilities",
+      "senses": [
+        {
+          "gw": "LIKELY",
+          "lv": "B2",
+          "gram": "[S or U]",
+          "def": "how likely it is that something will happen",
+          "vi": "khả năng (xảy ra)",
+          "ex": [
+            {
+              "en": "There is a high probability that prices will rise next year.",
+              "vi": "Rất có khả năng giá sẽ tăng vào năm tới."
+            },
+            {
+              "en": "What's the probability of rain tomorrow?",
+              "vi": "Khả năng mai có mưa là bao nhiêu?"
+            },
+            {
+              "en": "The probability of winning the lottery is very small.",
+              "vi": "Khả năng trúng xổ số là rất nhỏ."
+            }
+          ],
+          "pat": [
+            "the probability of sth/doing sth",
+            "the probability that…"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + probability",
+              "w": [
+                "high",
+                "low",
+                "strong",
+                "reasonable"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIKELY EVENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "something that is likely to happen",
+          "vi": "điều có khả năng xảy ra",
+          "ex": [
+            {
+              "en": "A delay now looks like a real probability.",
+              "vi": "Việc bị chậm trễ giờ trông rất có khả năng xảy ra."
+            },
+            {
+              "en": "Job cuts are a strong probability.",
+              "vi": "Cắt giảm việc làm là điều rất có thể xảy ra."
+            }
+          ]
+        },
+        {
+          "gw": "MATHS",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a number that shows how likely something is to happen, or the branch of maths that studies this",
+          "vi": "xác suất",
+          "ex": [
+            {
+              "en": "The probability of getting a six when you throw a dice is one in six.",
+              "vi": "Xác suất tung xúc xắc ra mặt sáu là một phần sáu."
+            },
+            {
+              "en": "We studied probability and statistics last year.",
+              "vi": "Năm ngoái chúng tôi học xác suất thống kê."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in all probability",
+          "def": "very likely",
+          "vi": "rất có thể, nhiều khả năng",
+          "ex": "In all probability, the meeting will be cancelled."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "probable (adj)",
+    "probably (adv)",
+    "improbable (adj)"
+  ],
+  "syn": [
+    "likelihood",
+    "chance",
+    "possibility"
+  ],
+  "opp": [
+    "improbability"
+  ]
+}

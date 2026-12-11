@@ -1,0 +1,84 @@
+{
+  "w": "requisition",
+  "uk": "/ˌrek.wɪˈzɪʃ.ən/",
+  "us": "/ˌrek.wəˈzɪʃ.ən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: requisitions",
+      "senses": [
+        {
+          "gw": "REQUEST",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "an official written request for something, especially for goods or equipment needed by a department",
+          "vi": "phiếu yêu cầu, đơn đề nghị (cấp vật tư)",
+          "ex": [
+            {
+              "en": "Fill in a requisition form to order new printer ink.",
+              "vi": "Điền phiếu yêu cầu để đặt mực máy in mới."
+            },
+            {
+              "en": "The purchase requisition must be approved by your manager.",
+              "vi": "Phiếu đề nghị mua hàng phải được quản lý duyệt."
+            }
+          ],
+          "pat": [
+            "requisition for sth"
+          ],
+          "col": [
+            {
+              "t": "requisition + danh từ",
+              "w": [
+                "form",
+                "slip",
+                "order"
+              ]
+            },
+            {
+              "t": "Danh từ + requisition",
+              "w": [
+                "purchase",
+                "material",
+                "job"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "requisitioned, requisitioned, requisitioning",
+      "senses": [
+        {
+          "gw": "OFFICIALLY TAKE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to officially ask for or take something, especially when a government or army takes buildings or vehicles for its use",
+          "vi": "trưng dụng; yêu cầu cấp chính thức",
+          "ex": [
+            {
+              "en": "The army requisitioned the school as a hospital.",
+              "vi": "Quân đội trưng dụng ngôi trường làm bệnh viện."
+            },
+            {
+              "en": "She requisitioned two new laptops for her team.",
+              "vi": "Cô ấy làm đề nghị cấp hai máy tính xách tay mới cho nhóm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "request (n, v)"
+  ],
+  "syn": [
+    "request",
+    "order",
+    "demand"
+  ],
+  "opp": []
+}

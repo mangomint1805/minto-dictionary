@@ -1,0 +1,76 @@
+{
+  "w": "obtuse",
+  "uk": "/əbˈtjuːs/",
+  "us": "/əbˈtuːs/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ANGLE",
+          "lv": "C2",
+          "def": "an obtuse angle is between 90 and 180 degrees",
+          "vi": "tù (góc tù)",
+          "ex": [
+            {
+              "en": "An obtuse angle is bigger than a right angle.",
+              "vi": "Góc tù lớn hơn góc vuông."
+            },
+            {
+              "en": "This triangle has one obtuse angle.",
+              "vi": "Tam giác này có một góc tù."
+            }
+          ],
+          "col": [
+            {
+              "t": "obtuse + danh từ",
+              "w": [
+                "angle",
+                "triangle"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SLOW TO UNDERSTAND",
+          "lv": "C2",
+          "def": "slow to understand things, or pretending not to understand (formal, disapproving)",
+          "vi": "chậm hiểu, cố tình không hiểu",
+          "ex": [
+            {
+              "en": "Don't be so obtuse - you know exactly what I mean.",
+              "vi": "Đừng giả vờ không hiểu thế - anh biết thừa ý tôi mà."
+            },
+            {
+              "en": "He was being deliberately obtuse in the meeting.",
+              "vi": "Anh ta cố tình tỏ ra không hiểu trong cuộc họp."
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + obtuse",
+              "w": [
+                "deliberately",
+                "wilfully"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "obtuseness (n)",
+    "obtusely (adv)"
+  ],
+  "syn": [
+    "slow",
+    "dense"
+  ],
+  "opp": [
+    "acute",
+    "sharp"
+  ],
+  "note": "Các loại góc: acute angle (góc nhọn, < 90°), right angle (góc vuông), obtuse angle (góc tù, 90–180°), straight angle (góc bẹt)."
+}

@@ -1,0 +1,63 @@
+{
+  "w": "celsius",
+  "uk": "/ˈsel.si.əs/",
+  "us": "/ˈsel.si.əs/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "TEMPERATURE SCALE",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "a scale for measuring temperature, in which water freezes at 0 degrees and boils at 100 degrees (usually written Celsius, short form C)",
+          "vi": "độ C, thang nhiệt độ Celsius",
+          "ex": [
+            {
+              "en": "Temperatures are given in Celsius in Vietnam.",
+              "vi": "Ở Việt Nam, nhiệt độ được tính theo độ C."
+            },
+            {
+              "en": "Can you change this from Fahrenheit to Celsius?",
+              "vi": "Bạn đổi nhiệt độ này từ độ F sang độ C được không?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "MEASURED IN CELSIUS",
+          "lv": "B1",
+          "gram": "after noun",
+          "def": "measured using the Celsius scale",
+          "vi": "(tính bằng) độ C",
+          "ex": [
+            {
+              "en": "It was 38 degrees Celsius yesterday.",
+              "vi": "Hôm qua trời 38 độ C."
+            },
+            {
+              "en": "Water boils at 100 degrees Celsius.",
+              "vi": "Nước sôi ở 100 độ C."
+            }
+          ],
+          "pat": [
+            "số + degrees Celsius"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "centigrade"
+  ],
+  "opp": [],
+  "note": "Thường viết hoa: Celsius. Viết tắt 30°C, đọc là \"thirty degrees Celsius\" (không đọc \"thirty C degrees\")."
+}

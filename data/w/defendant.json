@@ -1,0 +1,60 @@
+{
+  "w": "defendant",
+  "uk": "/dɪˈfen.dənt/",
+  "us": "/dɪˈfen.dənt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: defendants",
+      "senses": [
+        {
+          "gw": "IN COURT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the person in a court who is accused of a crime or who is being sued",
+          "vi": "bị cáo (vụ hình sự), bị đơn (vụ dân sự)",
+          "ex": [
+            {
+              "en": "The defendant was found not guilty.",
+              "vi": "Bị cáo được tuyên vô tội."
+            },
+            {
+              "en": "The defendant denied all the charges against him.",
+              "vi": "Bị cáo phủ nhận mọi cáo buộc."
+            },
+            {
+              "en": "Both defendants will appear in court next month.",
+              "vi": "Cả hai bị đơn sẽ ra toà vào tháng tới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + defendant",
+              "w": [
+                "accuse",
+                "convict",
+                "acquit",
+                "sentence",
+                "represent"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "defend (v)",
+    "defence (n)",
+    "defense (n)"
+  ],
+  "syn": [
+    "the accused"
+  ],
+  "opp": [
+    "plaintiff",
+    "claimant",
+    "prosecution"
+  ]
+}

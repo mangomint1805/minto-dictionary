@@ -1,0 +1,57 @@
+{
+  "w": "burglar",
+  "uk": "/ˈbɜː.ɡlər/",
+  "us": "/ˈbɝː.ɡlɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: burglars",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person who goes into a building illegally to steal things",
+          "vi": "kẻ trộm (đột nhập nhà)",
+          "ex": [
+            {
+              "en": "The burglar got in through the kitchen window.",
+              "vi": "Tên trộm vào nhà qua cửa sổ nhà bếp."
+            },
+            {
+              "en": "A dog can help keep burglars away.",
+              "vi": "Một chú chó có thể giúp đuổi kẻ trộm."
+            }
+          ],
+          "col": [
+            {
+              "t": "burglar + danh từ",
+              "w": [
+                "alarm"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "burglar alarm",
+          "def": "a device that makes a loud noise when someone tries to get into a building illegally",
+          "vi": "chuông chống trộm",
+          "ex": "The burglar alarm went off in the middle of the night."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "burglary (n)",
+    "burgle (v, Anh-Anh)",
+    "burglarize (v, Anh-Mỹ)"
+  ],
+  "syn": [
+    "thief",
+    "intruder"
+  ],
+  "opp": []
+}

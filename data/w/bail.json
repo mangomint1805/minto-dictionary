@@ -1,0 +1,90 @@
+{
+  "w": "bail",
+  "uk": "/beɪl/",
+  "us": "/beɪl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "money paid to a court so that someone accused of a crime can stay out of prison until their trial",
+          "vi": "tiền bảo lãnh, sự tại ngoại",
+          "ex": [
+            {
+              "en": "She was released on bail.",
+              "vi": "Cô ấy được tại ngoại."
+            },
+            {
+              "en": "The judge set bail at $50,000.",
+              "vi": "Thẩm phán ấn định tiền bảo lãnh là 50.000 đô."
+            },
+            {
+              "en": "He was refused bail because he might leave the country.",
+              "vi": "Anh ta bị từ chối cho tại ngoại vì có thể bỏ trốn ra nước ngoài."
+            }
+          ],
+          "pat": [
+            "on bail"
+          ],
+          "col": [
+            {
+              "t": "Động từ + bail",
+              "w": [
+                "grant",
+                "refuse",
+                "set",
+                "pay",
+                "be released on"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bailed, bailed, bailing",
+      "senses": [
+        {
+          "gw": "RELEASE",
+          "lv": "C2",
+          "gram": "[T usually passive]",
+          "def": "to allow someone accused of a crime to stay out of prison until their trial, usually after money is paid",
+          "vi": "cho tại ngoại",
+          "ex": [
+            {
+              "en": "He was bailed to appear in court next month.",
+              "vi": "Anh ta được tại ngoại để ra tòa vào tháng sau."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "bail sb/sth out",
+          "def": "to help a person or company with money when they are in trouble",
+          "vi": "cứu (bằng tiền), giải cứu",
+          "ex": "The government bailed out the bank."
+        },
+        {
+          "p": "bail out",
+          "def": "to jump out of a plane, or to leave a difficult situation",
+          "vi": "nhảy dù thoát khỏi máy bay; bỏ cuộc giữa chừng",
+          "ex": "He bailed out of the project at the last minute."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bailout (n)"
+  ],
+  "syn": [
+    "bond"
+  ],
+  "opp": []
+}

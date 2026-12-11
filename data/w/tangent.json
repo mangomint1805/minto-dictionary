@@ -1,0 +1,69 @@
+{
+  "w": "tangent",
+  "uk": "/ˈtæn.dʒənt/",
+  "us": "/ˈtæn.dʒənt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tangents",
+      "senses": [
+        {
+          "gw": "DIFFERENT SUBJECT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a completely different subject or line of thought from the one you were talking about",
+          "vi": "chuyện lạc đề",
+          "ex": [
+            {
+              "en": "The teacher kept going off on tangents.",
+              "vi": "Thầy giáo cứ liên tục nói lạc đề."
+            },
+            {
+              "en": "Sorry, I've gone off on a tangent - where was I?",
+              "vi": "Xin lỗi, tôi lạc đề rồi - nãy tôi nói đến đâu nhỉ?"
+            }
+          ],
+          "pat": [
+            "go off on a tangent",
+            "fly off at a tangent (Anh-Anh)"
+          ]
+        },
+        {
+          "gw": "IN GEOMETRY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a straight line that touches a curve at one point but does not cross it",
+          "vi": "tiếp tuyến",
+          "ex": [
+            {
+              "en": "Draw a tangent to the circle at point P.",
+              "vi": "Vẽ tiếp tuyến của đường tròn tại điểm P."
+            }
+          ]
+        },
+        {
+          "gw": "IN TRIGONOMETRY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "in a triangle with a right angle, the length of the side opposite an angle divided by the length of the side next to it",
+          "vi": "tang (tan) của một góc",
+          "ex": [
+            {
+              "en": "Use a calculator to find the tangent of 30 degrees.",
+              "vi": "Dùng máy tính để tìm tan 30 độ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tangential (adj)",
+    "tangentially (adv)"
+  ],
+  "syn": [
+    "digression"
+  ],
+  "opp": []
+}

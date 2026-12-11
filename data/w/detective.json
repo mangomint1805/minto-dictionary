@@ -1,0 +1,71 @@
+{
+  "w": "detective",
+  "uk": "/dɪˈtek.tɪv/",
+  "us": "/dɪˈtek.tɪv/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: detectives",
+      "senses": [
+        {
+          "gw": "POLICE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a police officer whose job is to find out who committed a crime",
+          "vi": "thám tử, điều tra viên (cảnh sát)",
+          "ex": [
+            {
+              "en": "Detectives are questioning two men about the robbery.",
+              "vi": "Các điều tra viên đang thẩm vấn hai người đàn ông về vụ cướp."
+            },
+            {
+              "en": "She works as a detective in the city police.",
+              "vi": "Cô ấy làm điều tra viên ở sở cảnh sát thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "detective + danh từ",
+              "w": [
+                "story",
+                "novel",
+                "work",
+                "inspector"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRIVATE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "someone who is paid by people to find out information or solve a crime",
+          "vi": "thám tử tư",
+          "ex": [
+            {
+              "en": "He hired a private detective to find his missing brother.",
+              "vi": "Anh ấy thuê thám tử tư để tìm người anh mất tích."
+            },
+            {
+              "en": "Sherlock Holmes is the most famous detective in fiction.",
+              "vi": "Sherlock Holmes là thám tử nổi tiếng nhất trong văn học."
+            }
+          ],
+          "pat": [
+            "private detective"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "detect (v)",
+    "detection (n)"
+  ],
+  "syn": [
+    "investigator",
+    "private eye"
+  ],
+  "opp": []
+}

@@ -1,0 +1,86 @@
+{
+  "w": "decimal",
+  "uk": "/ˈdes.ɪ.məl/",
+  "us": "/ˈdes.ə.məl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NUMBERS",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "using a system of counting based on the number ten",
+          "vi": "thập phân",
+          "ex": [
+            {
+              "en": "The country changed to decimal currency in 1971.",
+              "vi": "Đất nước đó chuyển sang tiền tệ hệ thập phân năm 1971."
+            },
+            {
+              "en": "The metric system is a decimal system.",
+              "vi": "Hệ mét là một hệ thập phân."
+            }
+          ],
+          "col": [
+            {
+              "t": "decimal + danh từ",
+              "w": [
+                "system",
+                "point",
+                "place",
+                "currency"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "decimal point",
+          "def": "the dot used to separate whole numbers from parts of numbers, as in 3.5",
+          "vi": "dấu thập phân",
+          "ex": "Put the decimal point in the right place, or the price will be wrong."
+        },
+        {
+          "p": "decimal place",
+          "def": "the position of a number after the decimal point",
+          "vi": "chữ số thập phân (hàng sau dấu phẩy)",
+          "ex": "Round the answer to two decimal places."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: decimals",
+      "senses": [
+        {
+          "gw": "NUMBER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a number written with a dot to show parts of a whole, such as 0.5 or 3.25",
+          "vi": "số thập phân",
+          "ex": [
+            {
+              "en": "Write the fraction ¾ as a decimal.",
+              "vi": "Hãy viết phân số ¾ dưới dạng số thập phân."
+            },
+            {
+              "en": "Children usually learn decimals after fractions.",
+              "vi": "Trẻ em thường học số thập phân sau phân số."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decimalize (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "fraction"
+  ],
+  "note": "Tiếng Anh dùng DẤU CHẤM cho phần thập phân (3.5 = ba phẩy năm) và dấu phẩy để ngăn hàng nghìn (1,000 = một nghìn) — ngược với cách viết ở Việt Nam. Đọc 3.5 là \"three point five\"."
+}

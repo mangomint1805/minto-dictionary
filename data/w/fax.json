@@ -1,0 +1,96 @@
+{
+  "w": "fax",
+  "uk": "/fæks/",
+  "us": "/fæks/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: faxes",
+      "senses": [
+        {
+          "gw": "MESSAGE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a copy of a document sent through a telephone line and printed by a machine at the other end",
+          "vi": "bản fax",
+          "ex": [
+            {
+              "en": "I received your fax this morning.",
+              "vi": "Tôi đã nhận được bản fax của anh sáng nay."
+            },
+            {
+              "en": "Could you send the contract by fax?",
+              "vi": "Anh có thể gửi hợp đồng bằng fax không?"
+            }
+          ],
+          "pat": [
+            "by fax",
+            "a fax from/to sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + fax",
+              "w": [
+                "send",
+                "receive",
+                "get"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a machine used to send and receive copies of documents through a telephone line",
+          "vi": "máy fax",
+          "ex": [
+            {
+              "en": "The fax in the office isn't working.",
+              "vi": "Máy fax trong văn phòng không hoạt động."
+            },
+            {
+              "en": "Hardly anyone uses a fax machine these days.",
+              "vi": "Ngày nay hầu như không ai dùng máy fax nữa."
+            }
+          ],
+          "pat": [
+            "fax machine",
+            "fax number"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "faxed, faxed, faxing",
+      "senses": [
+        {
+          "gw": "SEND",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to send a document to someone using a fax machine",
+          "vi": "gửi fax",
+          "ex": [
+            {
+              "en": "I'll fax you the details this afternoon.",
+              "vi": "Chiều nay tôi sẽ fax cho anh thông tin chi tiết."
+            },
+            {
+              "en": "The form must be faxed to the head office.",
+              "vi": "Mẫu đơn phải được fax đến trụ sở chính."
+            }
+          ],
+          "pat": [
+            "fax sth to sb",
+            "fax sb sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": []
+}

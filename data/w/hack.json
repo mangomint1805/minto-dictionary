@@ -1,0 +1,142 @@
+{
+  "w": "hack",
+  "uk": "/hæk/",
+  "us": "/hæk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hacked, hacked, hacking",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to get into someone else's computer system or account without permission",
+          "vi": "xâm nhập trái phép (máy tính, tài khoản), hack",
+          "ex": [
+            {
+              "en": "Someone hacked my email account last night.",
+              "vi": "Tối qua có người đã hack tài khoản email của tôi."
+            },
+            {
+              "en": "They hacked into the company's database.",
+              "vi": "Họ xâm nhập trái phép vào cơ sở dữ liệu của công ty."
+            },
+            {
+              "en": "His social media account was hacked.",
+              "vi": "Tài khoản mạng xã hội của anh ấy bị hack."
+            }
+          ],
+          "pat": [
+            "hack into sth",
+            "have sth hacked"
+          ]
+        },
+        {
+          "gw": "CUT",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to cut something roughly with strong, hard movements",
+          "vi": "chặt, đốn, phát (mạnh tay)",
+          "ex": [
+            {
+              "en": "They hacked a path through the jungle.",
+              "vi": "Họ phát một lối đi xuyên rừng rậm."
+            },
+            {
+              "en": "He hacked at the branches with a knife.",
+              "vi": "Anh ta dùng dao chặt mạnh vào cành cây."
+            }
+          ],
+          "pat": [
+            "hack at sth",
+            "hack sth off/down"
+          ]
+        },
+        {
+          "gw": "MANAGE",
+          "lv": "C2",
+          "gram": "[T] informal",
+          "def": "to be able to deal with a difficult situation",
+          "vi": "chịu được, xoay xở được (khẩu ngữ)",
+          "ex": [
+            {
+              "en": "She couldn't hack the long hours and quit.",
+              "vi": "Cô ấy không chịu nổi giờ làm dài nên nghỉ việc."
+            }
+          ],
+          "pat": [
+            "can't hack it"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "hack off",
+          "def": "to make someone annoyed",
+          "vi": "làm ai bực mình (Anh-Anh, khẩu ngữ)",
+          "ex": "It really hacks me off when people are late."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hacks",
+      "senses": [
+        {
+          "gw": "TIP",
+          "lv": "B2",
+          "gram": "[C] informal",
+          "def": "a clever, simple way of doing something more easily",
+          "vi": "mẹo hay, mẹo vặt",
+          "ex": [
+            {
+              "en": "Here are ten kitchen hacks that will save you time.",
+              "vi": "Đây là mười mẹo nhà bếp giúp bạn tiết kiệm thời gian."
+            },
+            {
+              "en": "This study hack helped me remember new words.",
+              "vi": "Mẹo học này giúp tôi nhớ từ mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + hack",
+              "w": [
+                "life",
+                "kitchen",
+                "study",
+                "travel"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER ATTACK",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an act of getting into a computer system without permission",
+          "vi": "vụ xâm nhập (hệ thống máy tính)",
+          "ex": [
+            {
+              "en": "The hack exposed thousands of passwords.",
+              "vi": "Vụ xâm nhập làm lộ hàng nghìn mật khẩu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hacker (n)",
+    "hacking (n)"
+  ],
+  "syn": [
+    "break into",
+    "chop",
+    "tip"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"mẹo\" rất phổ biến trên mạng: life hack = mẹo vặt cuộc sống."
+}

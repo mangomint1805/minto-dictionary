@@ -1,0 +1,115 @@
+{
+  "w": "query",
+  "uk": "/ˈkwɪə.ri/",
+  "us": "/ˈkwɪr.i/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: queries",
+      "senses": [
+        {
+          "gw": "QUESTION",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a question, especially one you ask to get information or to check that something is right",
+          "vi": "câu hỏi, thắc mắc",
+          "ex": [
+            {
+              "en": "If you have any queries about your bill, please call us.",
+              "vi": "Nếu có thắc mắc về hoá đơn, vui lòng gọi cho chúng tôi."
+            },
+            {
+              "en": "Our support team answers customer queries within 24 hours.",
+              "vi": "Đội hỗ trợ trả lời thắc mắc của khách trong vòng 24 giờ."
+            },
+            {
+              "en": "I have a quick query about the meeting time.",
+              "vi": "Tôi có một câu hỏi nhanh về giờ họp."
+            }
+          ],
+          "pat": [
+            "a query about/regarding sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + query",
+              "w": [
+                "have",
+                "raise",
+                "answer",
+                "deal with",
+                "handle",
+                "respond to"
+              ]
+            },
+            {
+              "t": "Tính từ + query",
+              "w": [
+                "quick",
+                "customer",
+                "general"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "queried, queried, querying",
+      "senses": [
+        {
+          "gw": "ASK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to ask a question, especially to check something",
+          "vi": "hỏi, hỏi lại",
+          "ex": [
+            {
+              "en": "\"Are you sure?\" she queried.",
+              "vi": "\"Anh chắc chứ?\" cô ấy hỏi lại."
+            },
+            {
+              "en": "Several customers queried the new prices.",
+              "vi": "Một số khách hàng đã hỏi về giá mới."
+            }
+          ]
+        },
+        {
+          "gw": "DOUBT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to say that you think something may be wrong",
+          "vi": "nghi vấn, chất vấn",
+          "ex": [
+            {
+              "en": "The accountant queried two items on the invoice.",
+              "vi": "Kế toán đã chất vấn hai khoản trên hoá đơn."
+            },
+            {
+              "en": "Nobody queried his decision.",
+              "vi": "Không ai thắc mắc về quyết định của anh ấy."
+            }
+          ],
+          "pat": [
+            "query whether/why…"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "question (n, v)"
+  ],
+  "syn": [
+    "question",
+    "inquiry",
+    "enquiry"
+  ],
+  "opp": [
+    "answer",
+    "reply"
+  ],
+  "note": "Trong email công việc/TOEIC rất hay gặp: \"For any queries, please contact…\" = Mọi thắc mắc xin liên hệ…"
+}

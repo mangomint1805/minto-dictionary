@@ -1,0 +1,90 @@
+{
+  "w": "authorization",
+  "uk": "/ˌɔː.θər.aɪˈzeɪ.ʃən/",
+  "us": "/ˌɑː.θɚ.əˈzeɪ.ʃən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: authorizations",
+      "senses": [
+        {
+          "gw": "PERMISSION",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "official permission to do something",
+          "vi": "sự cho phép, sự ủy quyền (chính thức)",
+          "ex": [
+            {
+              "en": "You need written authorization to enter this area.",
+              "vi": "Bạn cần giấy phép bằng văn bản để vào khu vực này."
+            },
+            {
+              "en": "Staff cannot share customer data without authorization.",
+              "vi": "Nhân viên không được chia sẻ dữ liệu khách hàng khi chưa được cho phép."
+            },
+            {
+              "en": "We are waiting for authorization from head office.",
+              "vi": "Chúng tôi đang chờ phê duyệt từ trụ sở chính."
+            }
+          ],
+          "pat": [
+            "authorization to do sth",
+            "authorization for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + authorization",
+              "w": [
+                "give",
+                "grant",
+                "need",
+                "obtain",
+                "wait for"
+              ]
+            },
+            {
+              "t": "Tính từ + authorization",
+              "w": [
+                "written",
+                "official",
+                "prior"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DOCUMENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an official document that gives permission to do something",
+          "vi": "giấy phép, giấy ủy quyền",
+          "ex": [
+            {
+              "en": "Please bring the signed authorization to the bank.",
+              "vi": "Vui lòng mang giấy ủy quyền đã ký đến ngân hàng."
+            },
+            {
+              "en": "The payment authorization was rejected.",
+              "vi": "Lệnh cấp phép thanh toán bị từ chối."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "authorize (v)",
+    "authorized (adj)",
+    "unauthorized (adj)",
+    "authority (n)"
+  ],
+  "syn": [
+    "permission",
+    "approval",
+    "consent",
+    "clearance"
+  ],
+  "opp": [],
+  "note": "Anh-Anh cũng viết authorisation. Hay gặp trong TOEIC: payment authorization, authorization form."
+}

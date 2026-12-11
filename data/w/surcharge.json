@@ -1,0 +1,91 @@
+{
+  "w": "surcharge",
+  "uk": "/ˈsɜː.tʃɑːdʒ/",
+  "us": "/ˈsɝː.tʃɑːrdʒ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: surcharges",
+      "senses": [
+        {
+          "gw": "EXTRA CHARGE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an extra amount of money that you have to pay in addition to the usual price",
+          "vi": "phụ phí, phụ thu",
+          "ex": [
+            {
+              "en": "There is a 3% surcharge for paying by credit card.",
+              "vi": "Có phụ phí 3% khi thanh toán bằng thẻ tín dụng."
+            },
+            {
+              "en": "Airlines added a fuel surcharge to all tickets.",
+              "vi": "Các hãng bay cộng thêm phụ phí nhiên liệu vào mọi vé."
+            },
+            {
+              "en": "A surcharge applies to orders delivered at weekends.",
+              "vi": "Đơn hàng giao vào cuối tuần sẽ bị tính phụ phí."
+            }
+          ],
+          "pat": [
+            "surcharge on/for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + surcharge",
+              "w": [
+                "add",
+                "charge",
+                "pay",
+                "impose"
+              ]
+            },
+            {
+              "t": "Danh từ + surcharge",
+              "w": [
+                "fuel",
+                "peak",
+                "weekend",
+                "late"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "surcharged, surcharged, surcharging",
+      "senses": [
+        {
+          "gw": "CHARGE EXTRA",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make someone pay an extra amount of money",
+          "vi": "tính phụ phí",
+          "ex": [
+            {
+              "en": "Customers were surcharged for using a foreign card.",
+              "vi": "Khách hàng bị tính phụ phí vì dùng thẻ nước ngoài."
+            },
+            {
+              "en": "The hotel surcharges guests who check out late.",
+              "vi": "Khách sạn tính phụ phí với khách trả phòng muộn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "charge (n)(v)"
+  ],
+  "syn": [
+    "extra charge",
+    "additional fee"
+  ],
+  "opp": [
+    "discount"
+  ]
+}

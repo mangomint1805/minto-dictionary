@@ -1,0 +1,50 @@
+{
+  "w": "integer",
+  "uk": "/ˈɪn.tɪ.dʒər/",
+  "us": "/ˈɪn.t̬ə.dʒɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: integers",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a whole number such as 1, 7 or -3, not a number with a fraction or decimal part",
+          "vi": "số nguyên",
+          "ex": [
+            {
+              "en": "5 and -12 are integers, but 2.5 is not.",
+              "vi": "5 và -12 là số nguyên, nhưng 2,5 thì không."
+            },
+            {
+              "en": "Write a program that adds two integers.",
+              "vi": "Hãy viết một chương trình cộng hai số nguyên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + integer",
+              "w": [
+                "positive",
+                "negative",
+                "whole"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "integral (adj)"
+  ],
+  "syn": [
+    "whole number"
+  ],
+  "opp": [
+    "fraction"
+  ]
+}

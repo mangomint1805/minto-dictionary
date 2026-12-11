@@ -1,0 +1,110 @@
+{
+  "w": "slap",
+  "uk": "/slæp/",
+  "us": "/slæp/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "slapped, slapped, slapping",
+      "senses": [
+        {
+          "gw": "HIT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to hit someone or something with the flat inside part of your hand",
+          "vi": "tát, vỗ mạnh",
+          "ex": [
+            {
+              "en": "She slapped him across the face.",
+              "vi": "Cô ấy tát anh ta một cái vào mặt."
+            },
+            {
+              "en": "He slapped me on the back and laughed.",
+              "vi": "Anh ấy vỗ bộp vào lưng tôi rồi cười."
+            }
+          ],
+          "pat": [
+            "slap sb (across/in the face)",
+            "slap sb on the back"
+          ]
+        },
+        {
+          "gw": "PUT DOWN",
+          "lv": "C1",
+          "gram": "[T + adv/prep]",
+          "def": "to put something somewhere quickly and with force, often carelessly",
+          "vi": "đập (xuống), quăng (xuống), phết vội",
+          "ex": [
+            {
+              "en": "He slapped the money down on the table.",
+              "vi": "Anh ta đập tiền xuống bàn."
+            },
+            {
+              "en": "She slapped some paint on the wall.",
+              "vi": "Cô ấy quét vội ít sơn lên tường."
+            }
+          ],
+          "pat": [
+            "slap sth down/on sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "slap sth on sb/sth",
+          "def": "(informal) to suddenly put a tax, fine, rule, etc. on someone or something, often unfairly",
+          "vi": "áp đặt bất ngờ (thuế, phạt…)",
+          "ex": "The government slapped a new tax on imported cars."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: slaps",
+      "senses": [
+        {
+          "gw": "HIT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a hit with the flat inside part of the hand",
+          "vi": "cái tát, cái vỗ",
+          "ex": [
+            {
+              "en": "She gave him a slap.",
+              "vi": "Cô ấy cho anh ta một cái tát."
+            },
+            {
+              "en": "He felt a friendly slap on his shoulder.",
+              "vi": "Anh ấy thấy ai đó vỗ vai mình thân thiện."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a slap in the face",
+          "def": "an action that insults or upsets someone, especially when they expected support",
+          "vi": "cái tát vào mặt, sự sỉ nhục",
+          "ex": "Losing the job to a junior colleague was a real slap in the face."
+        },
+        {
+          "p": "a slap on the wrist",
+          "def": "a very small punishment",
+          "vi": "hình phạt nhẹ, khiển trách qua loa",
+          "ex": "The company got off with a slap on the wrist."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "smack",
+    "hit",
+    "strike"
+  ],
+  "opp": [
+    "pat"
+  ],
+  "note": "slap: dùng lòng bàn tay mở; punch: đấm bằng nắm tay. 'a slap in the face' thường là nghĩa bóng (bị xúc phạm), không nhất thiết có ai bị tát."
+}

@@ -1,0 +1,59 @@
+{
+  "w": "indemnify",
+  "uk": "/ɪnˈdem.nɪ.faɪ/",
+  "us": "/ɪnˈdem.nə.faɪ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "indemnified, indemnified, indemnifying",
+      "senses": [
+        {
+          "gw": "PROTECT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to promise to pay someone if they suffer damage or loss",
+          "vi": "cam kết bồi thường, bảo đảm (khỏi thiệt hại)",
+          "ex": [
+            {
+              "en": "The supplier agrees to indemnify the buyer against any legal claims.",
+              "vi": "Nhà cung cấp đồng ý bồi thường cho bên mua đối với mọi khiếu kiện pháp lý."
+            },
+            {
+              "en": "The contract indemnifies the company against losses caused by staff.",
+              "vi": "Hợp đồng bảo đảm cho công ty khỏi những thiệt hại do nhân viên gây ra."
+            }
+          ],
+          "pat": [
+            "indemnify sb against/for sth"
+          ]
+        },
+        {
+          "gw": "PAY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to pay someone money because of damage or loss they have suffered",
+          "vi": "bồi thường",
+          "ex": [
+            {
+              "en": "The insurer will indemnify you for the cost of repairs.",
+              "vi": "Công ty bảo hiểm sẽ bồi thường cho bạn chi phí sửa chữa."
+            }
+          ],
+          "pat": [
+            "indemnify sb for sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "indemnity (n)"
+  ],
+  "syn": [
+    "compensate",
+    "insure",
+    "reimburse"
+  ],
+  "opp": []
+}

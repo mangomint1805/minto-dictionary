@@ -1,0 +1,80 @@
+{
+  "w": "bribe",
+  "uk": "/braɪb/",
+  "us": "/braɪb/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bribes",
+      "senses": [
+        {
+          "gw": "PAYMENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "money or a gift that you give someone, usually secretly and illegally, to make them do something for you",
+          "vi": "tiền hối lộ, của đút lót",
+          "ex": [
+            {
+              "en": "The official was caught taking bribes.",
+              "vi": "Viên chức đó bị bắt quả tang nhận hối lộ."
+            },
+            {
+              "en": "He refused to pay a bribe to get the contract.",
+              "vi": "Anh ấy từ chối đưa hối lộ để có được hợp đồng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bribe",
+              "w": [
+                "take",
+                "accept",
+                "pay",
+                "offer",
+                "receive"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bribed, bribed, bribing",
+      "senses": [
+        {
+          "gw": "PAY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to try to make someone do something for you by giving them money or a gift",
+          "vi": "hối lộ, đút lót; dụ dỗ (bằng quà)",
+          "ex": [
+            {
+              "en": "They tried to bribe a police officer.",
+              "vi": "Chúng đã tìm cách hối lộ một cảnh sát."
+            },
+            {
+              "en": "We bribed the kids with ice cream to keep them quiet.",
+              "vi": "Chúng tôi dụ bọn trẻ bằng kem để chúng ngồi yên."
+            }
+          ],
+          "pat": [
+            "bribe sb to do sth",
+            "bribe sb into doing sth",
+            "bribe sb with sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bribery (n)"
+  ],
+  "syn": [
+    "pay off",
+    "buy off"
+  ],
+  "opp": [],
+  "note": "\"Nhận hối lộ\" là take/accept a bribe; \"đưa hối lộ\" là pay/offer a bribe hoặc dùng động từ bribe sb. KHÔNG nói \"bribe to sb\"."
+}

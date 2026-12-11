@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11-kenh-dot3', date: '11/12/2026', title: 'Thêm 588 từ về tính cách, công việc, pháp luật và trường học', items: [
+    'Thêm 588 từ còn thiếu, như outgoing, laid-back, witty, interviewer, freelancer, insurer, recession, lawsuit, scholarship, kindergarten, whiteboard.',
+    'Có thêm nhiều từ tả tính cách và cách nói chuyện như courageous, timid, sociable, boastful, forgetful, gossip.',
+    'Mỗi từ có nghĩa theo bậc CEFR, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-11-kenh-dot2', date: '11/12/2026', title: 'Thêm 442 từ về công việc, cảm xúc và đời sống hiện đại', items: [
     'Thêm 442 từ còn thiếu, như paycheck, layover, onboarding, workflow, takeout, voicemail, smartwatch, slideshow.',
     'Có thêm nhiều từ chỉ cảm xúc và tính cách: annoyed, furious, envious, ashamed, confused, bored, arrogant, humble, sincerity, kindness.',

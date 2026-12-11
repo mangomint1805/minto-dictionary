@@ -1,0 +1,121 @@
+{
+  "w": "pat",
+  "uk": "/pæt/",
+  "us": "/pæt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "patted, patted, patting",
+      "senses": [
+        {
+          "gw": "TOUCH GENTLY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to touch someone or something gently several times with your flat hand",
+          "vi": "vỗ nhẹ, vỗ về",
+          "ex": [
+            {
+              "en": "He patted the dog on the head.",
+              "vi": "Anh ấy vỗ nhẹ lên đầu con chó."
+            },
+            {
+              "en": "She patted my arm and said everything would be fine.",
+              "vi": "Cô ấy vỗ nhẹ tay tôi và nói mọi chuyện sẽ ổn thôi."
+            },
+            {
+              "en": "Pat your face dry with a towel.",
+              "vi": "Thấm nhẹ mặt cho khô bằng khăn."
+            }
+          ],
+          "pat": [
+            "pat sb on the back/head/shoulder",
+            "pat sth dry"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "pat sb on the back",
+          "def": "to praise someone for doing something well",
+          "vi": "khen ngợi, tán dương",
+          "ex": "The boss patted the team on the back for the great results."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pats",
+      "senses": [
+        {
+          "gw": "TOUCH",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a gentle touch with your flat hand",
+          "vi": "cái vỗ nhẹ",
+          "ex": [
+            {
+              "en": "He gave the horse a pat.",
+              "vi": "Anh ấy vỗ nhẹ con ngựa."
+            },
+            {
+              "en": "She felt a pat on her shoulder.",
+              "vi": "Cô ấy cảm thấy có ai vỗ nhẹ vào vai."
+            }
+          ]
+        },
+        {
+          "gw": "BUTTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a small flat piece of butter",
+          "vi": "miếng bơ nhỏ",
+          "ex": [
+            {
+              "en": "Put a pat of butter on the hot potatoes.",
+              "vi": "Đặt một miếng bơ nhỏ lên khoai tây nóng."
+            }
+          ],
+          "pat": [
+            "a pat of butter"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a pat on the back",
+          "def": "praise for something you have done well",
+          "vi": "lời khen",
+          "ex": "You all deserve a pat on the back."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TOO EASY",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "(disapproving) said too quickly and easily, so it does not seem honest or carefully thought about",
+          "vi": "trơn tru, trả lời sẵn (thiếu suy nghĩ)",
+          "ex": [
+            {
+              "en": "He gave a pat answer to every question.",
+              "vi": "Anh ta trả lời câu nào cũng trơn tru như học thuộc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "tap",
+    "stroke"
+  ],
+  "opp": [
+    "slap"
+  ],
+  "note": "pat = vỗ nhẹ, thân thiện; slap = tát/đập mạnh bằng lòng bàn tay. 'a pat on the back' (lời khen) khác hẳn 'a stab in the back' (đâm sau lưng)."
+}

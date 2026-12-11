@@ -1,0 +1,115 @@
+{
+  "w": "corrupt",
+  "uk": "/kəˈrʌpt/",
+  "us": "/kəˈrʌpt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DISHONEST",
+          "lv": "C1",
+          "def": "willing to act dishonestly or illegally, especially for money or personal advantage",
+          "vi": "tham nhũng, thối nát, đồi bại",
+          "ex": [
+            {
+              "en": "The corrupt mayor was finally removed from office.",
+              "vi": "Viên thị trưởng tham nhũng cuối cùng cũng bị cách chức."
+            },
+            {
+              "en": "People are tired of corrupt politicians.",
+              "vi": "Người dân mệt mỏi với các chính trị gia tham nhũng."
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + corrupt",
+              "w": [
+                "deeply",
+                "totally",
+                "morally"
+              ]
+            },
+            {
+              "t": "corrupt + danh từ",
+              "w": [
+                "official",
+                "politician",
+                "government",
+                "practices"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "def": "(of computer files or data) damaged so that they cannot be used correctly",
+          "vi": "bị hỏng, bị lỗi (tệp, dữ liệu)",
+          "ex": [
+            {
+              "en": "The file is corrupt and won't open.",
+              "vi": "Tệp bị lỗi và không mở được."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "corrupted, corrupted, corrupting",
+      "senses": [
+        {
+          "gw": "MAKE DISHONEST",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make someone start behaving dishonestly or immorally",
+          "vi": "làm hư hỏng, làm tha hóa",
+          "ex": [
+            {
+              "en": "Power corrupts people.",
+              "vi": "Quyền lực làm con người tha hóa."
+            },
+            {
+              "en": "Some parents worry that violent games will corrupt their children.",
+              "vi": "Một số phụ huynh lo trò chơi bạo lực sẽ làm hư con họ."
+            }
+          ]
+        },
+        {
+          "gw": "DAMAGE DATA",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to damage computer data so that it can no longer be used correctly",
+          "vi": "làm hỏng (dữ liệu, tệp)",
+          "ex": [
+            {
+              "en": "A virus corrupted all the files on my laptop.",
+              "vi": "Một con virus đã làm hỏng toàn bộ tệp trên laptop của tôi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "power corrupts",
+          "def": "having power often makes people behave badly or dishonestly",
+          "vi": "quyền lực làm tha hóa con người",
+          "ex": "Power corrupts, and absolute power corrupts absolutely."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "corruption (n)",
+    "corruptible (adj)"
+  ],
+  "syn": [
+    "dishonest",
+    "crooked"
+  ],
+  "opp": [
+    "honest"
+  ]
+}

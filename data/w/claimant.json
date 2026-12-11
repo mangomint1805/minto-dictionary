@@ -1,0 +1,65 @@
+{
+  "w": "claimant",
+  "uk": "/ˈkleɪ.mənt/",
+  "us": "/ˈkleɪ.mənt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: claimants",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who asks officially for money that they think they have a right to, for example from the government or an insurance company",
+          "vi": "người yêu cầu bồi thường, người xin trợ cấp",
+          "ex": [
+            {
+              "en": "Claimants must fill in the form within 30 days.",
+              "vi": "Người yêu cầu bồi thường phải điền đơn trong vòng 30 ngày."
+            },
+            {
+              "en": "The number of benefit claimants has risen.",
+              "vi": "Số người xin trợ cấp đã tăng."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + claimant",
+              "w": [
+                "benefit",
+                "insurance",
+                "pension"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COURT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(in British law) the person who starts a legal case against someone",
+          "vi": "nguyên đơn",
+          "ex": [
+            {
+              "en": "The claimant is asking for £50,000 in damages.",
+              "vi": "Nguyên đơn đòi 50.000 bảng tiền bồi thường thiệt hại."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "claim (v)",
+    "claim (n)"
+  ],
+  "syn": [
+    "applicant",
+    "plaintiff"
+  ],
+  "opp": [
+    "defendant"
+  ]
+}

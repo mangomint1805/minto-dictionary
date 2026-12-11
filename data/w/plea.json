@@ -1,0 +1,98 @@
+{
+  "w": "plea",
+  "uk": "/pliː/",
+  "us": "/pliː/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pleas",
+      "senses": [
+        {
+          "gw": "REQUEST",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a strong, emotional request for something",
+          "vi": "lời khẩn cầu, lời kêu gọi",
+          "ex": [
+            {
+              "en": "The family made a plea for help on television.",
+              "vi": "Gia đình đã kêu gọi sự giúp đỡ trên truyền hình."
+            },
+            {
+              "en": "Her pleas for mercy were ignored.",
+              "vi": "Những lời van xin khoan hồng của cô ấy bị phớt lờ."
+            }
+          ],
+          "pat": [
+            "plea for sth",
+            "plea to sb to do sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + plea",
+              "w": [
+                "make",
+                "issue",
+                "ignore"
+              ]
+            },
+            {
+              "t": "Tính từ + plea",
+              "w": [
+                "desperate",
+                "urgent",
+                "emotional"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COURT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the answer a person gives in court when asked if they are guilty or not guilty",
+          "vi": "lời nhận tội hoặc không nhận tội (trước tòa)",
+          "ex": [
+            {
+              "en": "He entered a plea of not guilty.",
+              "vi": "Anh ta khai không nhận tội."
+            },
+            {
+              "en": "She changed her plea to guilty.",
+              "vi": "Bà ấy đổi lời khai sang nhận tội."
+            }
+          ],
+          "pat": [
+            "a plea of guilty/not guilty"
+          ],
+          "col": [
+            {
+              "t": "Động từ + plea",
+              "w": [
+                "enter",
+                "change"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "plea bargain",
+          "def": "an agreement in which someone admits a smaller crime to get a lighter punishment",
+          "vi": "thỏa thuận nhận tội (để được giảm án)",
+          "ex": "He accepted a plea bargain and got two years."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "plead (v)"
+  ],
+  "syn": [
+    "appeal",
+    "request"
+  ],
+  "opp": []
+}

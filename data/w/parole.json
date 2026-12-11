@@ -1,0 +1,78 @@
+{
+  "w": "parole",
+  "uk": "/pəˈrəʊl/",
+  "us": "/pəˈroʊl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "EARLY RELEASE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "permission for a prisoner to leave prison early if they promise to behave well",
+          "vi": "sự tạm tha, ân xá có điều kiện",
+          "ex": [
+            {
+              "en": "He was released on parole after serving five years.",
+              "vi": "Anh ta được tạm tha sau khi thụ án năm năm."
+            },
+            {
+              "en": "She will be eligible for parole in 2030.",
+              "vi": "Bà ấy sẽ đủ điều kiện được tạm tha vào năm 2030."
+            }
+          ],
+          "pat": [
+            "on parole"
+          ],
+          "col": [
+            {
+              "t": "Động từ + parole",
+              "w": [
+                "grant",
+                "deny",
+                "be released on",
+                "break"
+              ]
+            },
+            {
+              "t": "parole + danh từ",
+              "w": [
+                "board",
+                "officer",
+                "hearing"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "paroled, paroled, paroling",
+      "senses": [
+        {
+          "gw": "RELEASE",
+          "lv": "C2",
+          "gram": "[T usually passive]",
+          "def": "to let a prisoner leave prison early on parole",
+          "vi": "tạm tha (tù nhân)",
+          "ex": [
+            {
+              "en": "He was paroled after ten years in prison.",
+              "vi": "Ông ta được tạm tha sau mười năm tù."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "early release"
+  ],
+  "opp": [],
+  "note": "Phân biệt: on bail = tại ngoại TRƯỚC khi xử; on parole = được tha sớm SAU khi đã ngồi tù một thời gian."
+}

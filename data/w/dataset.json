@@ -1,0 +1,65 @@
+{
+  "w": "dataset",
+  "uk": "/ˈdeɪ.tə.set/",
+  "us": "/ˈdeɪ.t̬ə.set/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: datasets",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a collection of related information, usually stored on a computer and used for research",
+          "vi": "bộ dữ liệu, tập dữ liệu",
+          "ex": [
+            {
+              "en": "The researchers analysed a large dataset of hospital records.",
+              "vi": "Các nhà nghiên cứu phân tích một bộ dữ liệu lớn gồm hồ sơ bệnh viện."
+            },
+            {
+              "en": "This dataset includes sales figures from 2015 to 2025.",
+              "vi": "Bộ dữ liệu này gồm số liệu bán hàng từ năm 2015 đến năm 2025."
+            },
+            {
+              "en": "The AI model was trained on a huge dataset.",
+              "vi": "Mô hình AI được huấn luyện trên một bộ dữ liệu khổng lồ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + dataset",
+              "w": [
+                "large",
+                "huge",
+                "complete",
+                "public"
+              ]
+            },
+            {
+              "t": "Động từ + dataset",
+              "w": [
+                "analyse",
+                "collect",
+                "build",
+                "use"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "data (n)",
+    "database (n)"
+  ],
+  "syn": [
+    "data set",
+    "data"
+  ],
+  "opp": [],
+  "note": "Cũng viết tách: data set. data thường là danh từ không đếm được (the data is/are), còn dataset đếm được: a dataset, two datasets."
+}

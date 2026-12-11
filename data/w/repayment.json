@@ -1,0 +1,81 @@
+{
+  "w": "repayment",
+  "uk": "/rɪˈpeɪ.mənt/",
+  "us": "/rɪˈpeɪ.mənt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: repayments",
+      "senses": [
+        {
+          "gw": "PAYING BACK",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the act of paying back money that you have borrowed",
+          "vi": "việc trả nợ, hoàn trả",
+          "ex": [
+            {
+              "en": "Repayment of the loan begins next month.",
+              "vi": "Việc trả khoản vay bắt đầu từ tháng sau."
+            },
+            {
+              "en": "The bank offers flexible repayment terms.",
+              "vi": "Ngân hàng đưa ra điều khoản trả nợ linh hoạt."
+            }
+          ],
+          "pat": [
+            "repayment of sth"
+          ]
+        },
+        {
+          "gw": "AMOUNT",
+          "lv": "C1",
+          "gram": "[C usually plural]",
+          "def": "an amount of money that you pay regularly to pay back a loan",
+          "vi": "khoản tiền trả góp (định kỳ)",
+          "ex": [
+            {
+              "en": "Monthly repayments on the car are $300.",
+              "vi": "Tiền trả góp xe hằng tháng là 300 đô."
+            },
+            {
+              "en": "He fell behind with his mortgage repayments.",
+              "vi": "Anh ấy chậm trả các khoản góp tiền vay mua nhà."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + repayments",
+              "w": [
+                "monthly",
+                "mortgage",
+                "loan",
+                "minimum"
+              ]
+            },
+            {
+              "t": "Động từ + repayments",
+              "w": [
+                "make",
+                "meet",
+                "miss",
+                "fall behind with"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "repay (v)",
+    "pay (v)"
+  ],
+  "syn": [
+    "payment",
+    "reimbursement",
+    "refund"
+  ],
+  "opp": []
+}

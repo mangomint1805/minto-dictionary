@@ -1,0 +1,79 @@
+{
+  "w": "levy",
+  "uk": "/ˈlev.i/",
+  "us": "/ˈlev.i/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: levies",
+      "senses": [
+        {
+          "gw": "TAX",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an amount of money, such as a tax, that you have to pay to a government or organization",
+          "vi": "khoản thuế, khoản phí (bắt buộc)",
+          "ex": [
+            {
+              "en": "The city added a levy on plastic bags.",
+              "vi": "Thành phố áp một khoản phí với túi ni lông."
+            },
+            {
+              "en": "Hotels charge a small tourist levy per night.",
+              "vi": "Khách sạn thu một khoản phí du lịch nhỏ mỗi đêm."
+            }
+          ],
+          "pat": [
+            "levy on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + levy",
+              "w": [
+                "impose",
+                "introduce",
+                "pay",
+                "raise"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "levied, levied, levying",
+      "senses": [
+        {
+          "gw": "OFFICIALLY CHARGE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to officially ask people to pay a tax or charge",
+          "vi": "đánh (thuế), thu (phí)",
+          "ex": [
+            {
+              "en": "A new tax will be levied on sugary drinks.",
+              "vi": "Một loại thuế mới sẽ được đánh vào đồ uống có đường."
+            },
+            {
+              "en": "The council levies a fee for rubbish collection.",
+              "vi": "Hội đồng thu phí thu gom rác."
+            }
+          ],
+          "pat": [
+            "levy sth on sb/sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "tax",
+    "duty",
+    "charge",
+    "impose"
+  ],
+  "opp": []
+}

@@ -1,0 +1,66 @@
+{
+  "w": "regulator",
+  "uk": "/ˈreɡ.jə.leɪ.tər/",
+  "us": "/ˈreɡ.jə.leɪ.t̬ɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: regulators",
+      "senses": [
+        {
+          "gw": "ORGANIZATION",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person or organization whose job is to make sure that companies in an industry follow the rules",
+          "vi": "cơ quan quản lý, cơ quan giám sát",
+          "ex": [
+            {
+              "en": "The energy regulator has ordered the company to cut its prices.",
+              "vi": "Cơ quan quản lý năng lượng đã yêu cầu công ty giảm giá."
+            },
+            {
+              "en": "Banking regulators are investigating the deal.",
+              "vi": "Các cơ quan giám sát ngân hàng đang điều tra thương vụ."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + regulator",
+              "w": [
+                "banking",
+                "financial",
+                "energy",
+                "industry",
+                "media"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEVICE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a device that controls things such as the speed, temperature or pressure of a machine",
+          "vi": "bộ điều chỉnh, bộ điều áp",
+          "ex": [
+            {
+              "en": "The gas regulator keeps the pressure steady.",
+              "vi": "Bộ điều áp giữ cho áp suất khí ổn định."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "regulate (v)",
+    "regulation (n)",
+    "regulatory (adj)"
+  ],
+  "syn": [
+    "watchdog",
+    "authority"
+  ],
+  "opp": []
+}

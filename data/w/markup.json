@@ -1,0 +1,69 @@
+{
+  "w": "markup",
+  "uk": "/ˈmɑːk.ʌp/",
+  "us": "/ˈmɑːrk.ʌp/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: markups",
+      "senses": [
+        {
+          "gw": "PRICE",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "the amount by which a seller increases the price of something above what it cost them",
+          "vi": "phần tiền lời cộng thêm vào giá vốn, mức tăng giá",
+          "ex": [
+            {
+              "en": "The shop adds a 30% markup to all its products.",
+              "vi": "Cửa hàng cộng thêm 30% vào giá vốn của mọi sản phẩm."
+            },
+            {
+              "en": "Restaurants often have a high markup on wine.",
+              "vi": "Nhà hàng thường bán rượu vang với giá chênh rất cao."
+            }
+          ],
+          "pat": [
+            "markup on sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + markup",
+              "w": [
+                "high",
+                "huge",
+                "small",
+                "average"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "special codes added to a text so that a computer knows how to show it",
+          "vi": "mã đánh dấu (định dạng văn bản)",
+          "ex": [
+            {
+              "en": "HTML is a markup language used to build web pages.",
+              "vi": "HTML là ngôn ngữ đánh dấu dùng để làm trang web."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mark up (phrasal verb)"
+  ],
+  "syn": [
+    "margin",
+    "price increase"
+  ],
+  "opp": [
+    "markdown"
+  ],
+  "note": "Động từ là cụm mark up (viết rời): They mark up the price by 20%. Danh từ viết liền: markup (hoặc mark-up)."
+}

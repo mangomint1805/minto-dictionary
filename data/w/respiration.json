@@ -1,0 +1,74 @@
+{
+  "w": "respiration",
+  "uk": "/ˌres.pəˈreɪ.ʃən/",
+  "us": "/ˌres.pəˈreɪ.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "BREATHING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the act of breathing in and out",
+          "vi": "sự hô hấp, sự thở",
+          "ex": [
+            {
+              "en": "The nurse checked the patient's pulse and respiration.",
+              "vi": "Y tá kiểm tra mạch và nhịp thở của bệnh nhân."
+            },
+            {
+              "en": "Fast respiration can be a sign of fever.",
+              "vi": "Thở nhanh có thể là dấu hiệu của sốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + respiration",
+              "w": [
+                "artificial",
+                "rapid",
+                "normal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BIOLOGY",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process by which living things use oxygen to produce energy from food",
+          "vi": "sự hô hấp (tế bào)",
+          "ex": [
+            {
+              "en": "Plants carry out respiration day and night.",
+              "vi": "Thực vật hô hấp cả ngày lẫn đêm."
+            },
+            {
+              "en": "Respiration releases energy and produces carbon dioxide.",
+              "vi": "Quá trình hô hấp giải phóng năng lượng và tạo ra khí CO2."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "artificial respiration",
+          "def": "a way of helping someone breathe again by blowing air into their mouth",
+          "vi": "hô hấp nhân tạo",
+          "ex": "The lifeguard gave him artificial respiration on the beach."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "respiratory (adj)",
+    "respire (v)"
+  ],
+  "syn": [
+    "breathing"
+  ],
+  "opp": []
+}

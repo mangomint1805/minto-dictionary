@@ -1,0 +1,86 @@
+{
+  "w": "collateral",
+  "uk": "/kəˈlæt.ər.əl/",
+  "us": "/kəˈlæt̬.ɚ.əl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "FOR A LOAN",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "property or other valuable things that you promise to give to a lender if you cannot pay back the money you borrowed",
+          "vi": "tài sản thế chấp, vật bảo đảm (khoản vay)",
+          "ex": [
+            {
+              "en": "She used her house as collateral for the business loan.",
+              "vi": "Cô ấy dùng căn nhà làm tài sản thế chấp cho khoản vay kinh doanh."
+            },
+            {
+              "en": "The bank asked for collateral before approving the loan.",
+              "vi": "Ngân hàng yêu cầu tài sản thế chấp trước khi duyệt khoản vay."
+            }
+          ],
+          "pat": [
+            "collateral for sth",
+            "use/offer sth as collateral"
+          ],
+          "col": [
+            {
+              "t": "Động từ + collateral",
+              "w": [
+                "provide",
+                "offer",
+                "put up",
+                "require"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT INTENDED",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "happening as an extra, usually bad, result of something, not as the main aim",
+          "vi": "phụ, ngoài ý muốn (thiệt hại kèm theo)",
+          "ex": [
+            {
+              "en": "The price war caused collateral damage to small shops nearby.",
+              "vi": "Cuộc chiến giá cả gây thiệt hại kèm theo cho các cửa hàng nhỏ gần đó."
+            },
+            {
+              "en": "Many workers became collateral victims of the merger.",
+              "vi": "Nhiều nhân viên trở thành nạn nhân ngoài ý muốn của vụ sáp nhập."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "collateral damage",
+          "def": "harm caused to people or things that were not the main target",
+          "vi": "thiệt hại ngoài ý muốn, thiệt hại kèm theo",
+          "ex": "The new policy caused a lot of collateral damage."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "collateralize (v)"
+  ],
+  "syn": [
+    "security",
+    "guarantee",
+    "surety"
+  ],
+  "opp": [],
+  "note": "Trong TOEIC, collateral thường đi với loan/bank: 'put up collateral' = đưa tài sản ra thế chấp."
+}

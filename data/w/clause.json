@@ -1,0 +1,88 @@
+{
+  "w": "clause",
+  "uk": "/klɔːz/",
+  "us": "/klɑːz/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: clauses",
+      "senses": [
+        {
+          "gw": "LEGAL DOCUMENT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a separate part of a legal document such as a contract, which says what people must or must not do",
+          "vi": "điều khoản",
+          "ex": [
+            {
+              "en": "There is a clause in the contract that lets either side cancel it.",
+              "vi": "Có một điều khoản trong hợp đồng cho phép bên nào cũng có thể huỷ."
+            },
+            {
+              "en": "Please read clause 5 carefully before you sign.",
+              "vi": "Vui lòng đọc kỹ điều khoản 5 trước khi ký."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + clause",
+              "w": [
+                "include",
+                "add",
+                "insert",
+                "remove",
+                "breach"
+              ]
+            },
+            {
+              "t": "danh từ + clause",
+              "w": [
+                "confidentiality",
+                "termination",
+                "penalty",
+                "escape"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GRAMMAR",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a group of words containing a subject and a verb, which forms a sentence or part of a sentence",
+          "vi": "mệnh đề",
+          "ex": [
+            {
+              "en": "In \"I left because I was tired\", \"because I was tired\" is a clause.",
+              "vi": "Trong câu \"I left because I was tired\", \"because I was tired\" là một mệnh đề."
+            },
+            {
+              "en": "A relative clause gives more information about a noun.",
+              "vi": "Mệnh đề quan hệ cung cấp thêm thông tin về danh từ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + clause",
+              "w": [
+                "main",
+                "relative",
+                "subordinate",
+                "conditional"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "provision",
+    "term",
+    "condition"
+  ],
+  "opp": [],
+  "note": "Ngữ pháp: clause (mệnh đề) có chủ ngữ + động từ; phrase (cụm từ) thì không. Ví dụ: \"because of the rain\" là phrase, \"because it rained\" là clause."
+}

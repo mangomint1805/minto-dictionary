@@ -1,0 +1,160 @@
+{
+  "w": "fault",
+  "uk": "/fɒlt/",
+  "us": "/fɑːlt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: faults",
+      "senses": [
+        {
+          "gw": "RESPONSIBILITY",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "if something bad is your fault, you made it happen and you are responsible for it",
+          "vi": "lỗi (trách nhiệm về việc xấu đã xảy ra)",
+          "ex": [
+            {
+              "en": "I'm sorry we're late. It's my fault.",
+              "vi": "Xin lỗi vì chúng ta đến muộn. Là lỗi của tôi."
+            },
+            {
+              "en": "It wasn't your fault that the order arrived late.",
+              "vi": "Đơn hàng đến trễ không phải lỗi của bạn."
+            },
+            {
+              "en": "Whose fault was the accident?",
+              "vi": "Vụ tai nạn là lỗi của ai?"
+            }
+          ],
+          "pat": [
+            "sb's fault",
+            "be sb's fault (that)…",
+            "it's sb's own fault"
+          ]
+        },
+        {
+          "gw": "PROBLEM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "something that is wrong with a machine, system or piece of work, so that it does not work correctly",
+          "vi": "lỗi, trục trặc, hỏng hóc (của máy móc, hệ thống)",
+          "ex": [
+            {
+              "en": "The flight was delayed because of a technical fault.",
+              "vi": "Chuyến bay bị hoãn do trục trặc kỹ thuật."
+            },
+            {
+              "en": "Please report any faults to the IT department.",
+              "vi": "Vui lòng báo mọi sự cố cho phòng IT."
+            },
+            {
+              "en": "There's a fault in the wiring.",
+              "vi": "Hệ thống dây điện có chỗ bị lỗi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fault",
+              "w": [
+                "technical",
+                "electrical",
+                "minor",
+                "serious",
+                "mechanical"
+              ]
+            },
+            {
+              "t": "Động từ + fault",
+              "w": [
+                "find",
+                "report",
+                "repair",
+                "fix",
+                "detect"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WEAKNESS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a bad part of someone's character",
+          "vi": "khuyết điểm, tật xấu (trong tính cách)",
+          "ex": [
+            {
+              "en": "He has his faults, but he's very honest.",
+              "vi": "Anh ấy có khuyết điểm, nhưng rất trung thực."
+            },
+            {
+              "en": "Her biggest fault is that she never listens.",
+              "vi": "Tật xấu lớn nhất của cô ấy là không bao giờ chịu lắng nghe."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at fault",
+          "def": "responsible for something bad that has happened",
+          "vi": "có lỗi, chịu trách nhiệm",
+          "ex": "The driver who was at fault had to pay for the damage."
+        },
+        {
+          "p": "find fault with sb/sth",
+          "def": "to criticize someone or something, often about small things",
+          "vi": "bới lông tìm vết, chê bai",
+          "ex": "My manager always finds fault with my reports."
+        },
+        {
+          "p": "through no fault of your own",
+          "def": "although you did nothing wrong",
+          "vi": "dù không phải lỗi của mình",
+          "ex": "Many workers lost their jobs through no fault of their own."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "faulted, faulted, faulting",
+      "senses": [
+        {
+          "gw": "CRITICIZE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to find a reason to criticize someone or something; usually used in negative sentences to say something is very good",
+          "vi": "chê, tìm ra điểm sai (thường dùng câu phủ định: không chê vào đâu được)",
+          "ex": [
+            {
+              "en": "You can't fault the service at this hotel.",
+              "vi": "Dịch vụ ở khách sạn này không chê vào đâu được."
+            },
+            {
+              "en": "I couldn't fault her work on the project.",
+              "vi": "Tôi không thể tìm ra điểm nào để chê công việc của cô ấy trong dự án."
+            }
+          ],
+          "pat": [
+            "can't fault sb/sth",
+            "fault sb for sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "faulty (adj)",
+    "faultless (adj)",
+    "faultlessly (adv)"
+  ],
+  "syn": [
+    "mistake",
+    "error",
+    "defect",
+    "flaw"
+  ],
+  "opp": [],
+  "note": "Phân biệt: fault = trách nhiệm về việc xấu (It's my fault) hoặc trục trặc của máy; mistake = điều làm sai, hiểu sai (make a mistake). KHÔNG nói \"make a fault\" khi muốn nói phạm sai lầm."
+}

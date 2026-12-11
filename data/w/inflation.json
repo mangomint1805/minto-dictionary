@@ -1,0 +1,85 @@
+{
+  "w": "inflation",
+  "uk": "/ɪnˈfleɪ.ʃən/",
+  "us": "/ɪnˈfleɪ.ʃən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "PRICES",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a general rise in prices, or the rate at which prices rise",
+          "vi": "lạm phát",
+          "ex": [
+            {
+              "en": "Inflation reached 5% last year.",
+              "vi": "Lạm phát đạt 5% vào năm ngoái."
+            },
+            {
+              "en": "Wages have not kept up with inflation.",
+              "vi": "Lương không theo kịp lạm phát."
+            },
+            {
+              "en": "The central bank raised interest rates to control inflation.",
+              "vi": "Ngân hàng trung ương tăng lãi suất để kiểm soát lạm phát."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + inflation",
+              "w": [
+                "control",
+                "reduce",
+                "keep up with",
+                "fight"
+              ]
+            },
+            {
+              "t": "Tính từ + inflation",
+              "w": [
+                "high",
+                "low",
+                "rising"
+              ]
+            },
+            {
+              "t": "inflation + danh từ",
+              "w": [
+                "rate",
+                "target"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AIR",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the act of filling something with air or gas",
+          "vi": "sự bơm phồng",
+          "ex": [
+            {
+              "en": "Check the tyre inflation before a long trip.",
+              "vi": "Kiểm tra độ căng của lốp trước chuyến đi xa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "inflate (v)",
+    "inflated (adj)",
+    "inflationary (adj)"
+  ],
+  "syn": [
+    "price rise"
+  ],
+  "opp": [
+    "deflation"
+  ]
+}

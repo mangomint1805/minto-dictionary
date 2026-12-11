@@ -1,0 +1,84 @@
+{
+  "w": "median",
+  "uk": "/ˈmiː.di.ən/",
+  "us": "/ˈmiː.di.ən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MIDDLE",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "in the middle of a set of numbers arranged in order",
+          "vi": "trung vị, ở giữa",
+          "ex": [
+            {
+              "en": "The median income in the city has risen slightly.",
+              "vi": "Thu nhập trung vị của thành phố đã tăng nhẹ."
+            },
+            {
+              "en": "The median age of the workers is 34.",
+              "vi": "Độ tuổi trung vị của công nhân là 34."
+            }
+          ],
+          "col": [
+            {
+              "t": "median + danh từ",
+              "w": [
+                "income",
+                "age",
+                "price",
+                "salary"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: medians",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the middle number in a set of numbers that have been arranged in order",
+          "vi": "số trung vị",
+          "ex": [
+            {
+              "en": "The median of 3, 5 and 9 is 5.",
+              "vi": "Số trung vị của 3, 5 và 9 là 5."
+            },
+            {
+              "en": "The median is often more useful than the average when a few values are very high.",
+              "vi": "Số trung vị thường hữu ích hơn số trung bình khi có vài giá trị rất cao."
+            }
+          ]
+        },
+        {
+          "gw": "ROAD",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a strip of land in the middle of a large road that separates traffic going in opposite directions (American English)",
+          "vi": "dải phân cách (giữa đường, Anh-Mỹ)",
+          "ex": [
+            {
+              "en": "The car hit the median and stopped.",
+              "vi": "Chiếc xe đâm vào dải phân cách rồi dừng lại."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "middle",
+    "midpoint"
+  ],
+  "opp": [],
+  "note": "median (trung vị) là số ở chính giữa dãy đã sắp xếp; average/mean (trung bình) là tổng chia cho số lượng. Hai số này thường khác nhau — hay gặp trong bài đọc biểu đồ."
+}

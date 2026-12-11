@@ -1,0 +1,58 @@
+{
+  "w": "compute",
+  "uk": "/kəmˈpjuːt/",
+  "us": "/kəmˈpjuːt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "computed, computed, computing",
+      "senses": [
+        {
+          "gw": "CALCULATE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to calculate an answer or amount, often using a machine",
+          "vi": "tính toán",
+          "ex": [
+            {
+              "en": "The system computes the total cost automatically.",
+              "vi": "Hệ thống tự động tính tổng chi phí."
+            },
+            {
+              "en": "Losses from the flood were computed at $5 million.",
+              "vi": "Thiệt hại do lũ được tính là 5 triệu đô."
+            },
+            {
+              "en": "It is difficult to compute exactly how many people will come.",
+              "vi": "Rất khó tính chính xác sẽ có bao nhiêu người đến."
+            }
+          ],
+          "pat": [
+            "compute sth at sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "not compute",
+          "def": "used informally to say that something does not make sense",
+          "vi": "không hiểu nổi, vô lý",
+          "ex": "He said he was rich but always borrowed money — it just didn't compute."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "computer (n)",
+    "computation (n)",
+    "computing (n)",
+    "computational (adj)"
+  ],
+  "syn": [
+    "calculate",
+    "work out",
+    "count"
+  ],
+  "opp": []
+}

@@ -1,0 +1,64 @@
+{
+  "w": "overdraft",
+  "uk": "/ˈəʊ.və.drɑːft/",
+  "us": "/ˈoʊ.vɚ.dræft/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: overdrafts",
+      "senses": [
+        {
+          "gw": "BANK",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an amount of money that a bank allows you to spend when there is no money left in your account, which you must pay back",
+          "vi": "khoản thấu chi (tiêu quá số dư được ngân hàng cho phép)",
+          "ex": [
+            {
+              "en": "I have an overdraft of £500 on my current account.",
+              "vi": "Tôi có hạn mức thấu chi 500 bảng trên tài khoản thanh toán."
+            },
+            {
+              "en": "The bank charges a fee if you go over your overdraft limit.",
+              "vi": "Ngân hàng thu phí nếu bạn vượt hạn mức thấu chi."
+            },
+            {
+              "en": "She took out an overdraft to pay the rent.",
+              "vi": "Cô ấy dùng khoản thấu chi để trả tiền nhà."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + overdraft",
+              "w": [
+                "have",
+                "arrange",
+                "pay off",
+                "take out"
+              ]
+            },
+            {
+              "t": "overdraft + danh từ",
+              "w": [
+                "limit",
+                "fee",
+                "facility",
+                "charge"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "overdraw (v)",
+    "overdrawn (adj)"
+  ],
+  "syn": [
+    "credit",
+    "loan"
+  ],
+  "opp": []
+}

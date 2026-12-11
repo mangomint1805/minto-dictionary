@@ -1,0 +1,80 @@
+{
+  "w": "diagonal",
+  "uk": "/daɪˈæɡ.ən.əl/",
+  "us": "/daɪˈæɡ.ən.əl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SLOPING",
+          "lv": "C1",
+          "def": "going in a straight sloping line, not straight across or straight up",
+          "vi": "chéo, xiên",
+          "ex": [
+            {
+              "en": "The shirt has diagonal stripes.",
+              "vi": "Chiếc áo có sọc chéo."
+            },
+            {
+              "en": "Take a diagonal path across the park.",
+              "vi": "Đi theo lối chéo băng qua công viên."
+            }
+          ]
+        },
+        {
+          "gw": "CORNER TO CORNER",
+          "lv": "C1",
+          "def": "joining two opposite corners of a square or other shape",
+          "vi": "(nối) chéo góc",
+          "ex": [
+            {
+              "en": "Draw a diagonal line from one corner to the other.",
+              "vi": "Vẽ một đường chéo từ góc này sang góc kia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: diagonals",
+      "senses": [
+        {
+          "gw": "LINE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a straight line that joins two opposite corners of a shape, or any sloping line",
+          "vi": "đường chéo",
+          "ex": [
+            {
+              "en": "A rectangle has two diagonals of equal length.",
+              "vi": "Hình chữ nhật có hai đường chéo bằng nhau."
+            },
+            {
+              "en": "Cut the sandwich along the diagonal.",
+              "vi": "Cắt chiếc bánh mì kẹp theo đường chéo."
+            }
+          ],
+          "pat": [
+            "on/along the diagonal"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "diagonally (adv)"
+  ],
+  "syn": [
+    "slanting",
+    "sloping",
+    "oblique"
+  ],
+  "opp": [
+    "straight",
+    "vertical",
+    "horizontal"
+  ]
+}

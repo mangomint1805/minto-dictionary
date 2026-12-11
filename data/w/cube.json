@@ -1,0 +1,120 @@
+{
+  "w": "cube",
+  "uk": "/kjuːb/",
+  "us": "/kjuːb/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cubes",
+      "senses": [
+        {
+          "gw": "SHAPE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a solid shape with six square sides of equal size",
+          "vi": "hình lập phương, khối vuông",
+          "ex": [
+            {
+              "en": "A dice is a small cube with dots on each side.",
+              "vi": "Con xúc xắc là một khối lập phương nhỏ có chấm trên mỗi mặt."
+            },
+            {
+              "en": "The building looks like a giant glass cube.",
+              "vi": "Tòa nhà trông như một khối kính lập phương khổng lồ."
+            }
+          ]
+        },
+        {
+          "gw": "PIECE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small piece of food or another substance with six square sides",
+          "vi": "viên, miếng (hình vuông nhỏ)",
+          "ex": [
+            {
+              "en": "Add two ice cubes to the drink.",
+              "vi": "Cho hai viên đá vào đồ uống."
+            },
+            {
+              "en": "Cut the potatoes into small cubes.",
+              "vi": "Thái khoai tây thành những miếng vuông nhỏ."
+            },
+            {
+              "en": "She put a stock cube into the soup.",
+              "vi": "Cô ấy cho một viên nước dùng vào súp."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + cube",
+              "w": [
+                "ice",
+                "sugar",
+                "stock"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MATHS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the number you get when you multiply a number by itself twice",
+          "vi": "lập phương (của một số)",
+          "ex": [
+            {
+              "en": "The cube of 3 is 27.",
+              "vi": "Lập phương của 3 là 27."
+            }
+          ],
+          "pat": [
+            "the cube of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "cubed, cubed, cubing",
+      "senses": [
+        {
+          "gw": "CUT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to cut food into small cubes",
+          "vi": "thái hạt lựu",
+          "ex": [
+            {
+              "en": "Cube the cheese and add it to the salad.",
+              "vi": "Thái pho mát hạt lựu rồi cho vào món salad."
+            }
+          ]
+        },
+        {
+          "gw": "MATHS",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to multiply a number by itself twice",
+          "vi": "lũy thừa ba, lập phương",
+          "ex": [
+            {
+              "en": "2 cubed is 8.",
+              "vi": "2 lập phương bằng 8."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cubic (adj)",
+    "cubed (adj)"
+  ],
+  "syn": [
+    "block",
+    "square"
+  ],
+  "opp": [],
+  "note": "\"cubic metre\" (mét khối, m³) dùng tính từ cubic, không nói *cube metre."
+}

@@ -1,0 +1,107 @@
+{
+  "w": "suspend",
+  "uk": "/səˈspend/",
+  "us": "/səˈspend/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "suspended, suspended, suspending",
+      "senses": [
+        {
+          "gw": "STOP FOR A TIME",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to stop something from happening or being used for a period of time",
+          "vi": "tạm dừng, tạm ngưng, đình chỉ",
+          "ex": [
+            {
+              "en": "Train services were suspended because of the flood.",
+              "vi": "Các chuyến tàu bị tạm ngưng vì lũ lụt."
+            },
+            {
+              "en": "The company has suspended production at the factory.",
+              "vi": "Công ty đã tạm dừng sản xuất tại nhà máy."
+            },
+            {
+              "en": "The match was suspended after heavy rain.",
+              "vi": "Trận đấu bị tạm hoãn sau trận mưa lớn."
+            }
+          ],
+          "col": [
+            {
+              "t": "suspend + danh từ",
+              "w": [
+                "service",
+                "production",
+                "operations",
+                "payments",
+                "trading"
+              ]
+            },
+            {
+              "t": "trạng từ + suspend",
+              "w": [
+                "temporarily",
+                "immediately",
+                "indefinitely"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PUNISH",
+          "lv": "B2",
+          "gram": "[T often passive]",
+          "def": "to stop someone from going to school or work for a period of time as a punishment",
+          "vi": "đình chỉ (học, công tác)",
+          "ex": [
+            {
+              "en": "She was suspended from school for a week.",
+              "vi": "Cô ấy bị đình chỉ học một tuần."
+            },
+            {
+              "en": "The officer was suspended while the case was investigated.",
+              "vi": "Viên cảnh sát bị đình chỉ công tác trong thời gian vụ việc được điều tra."
+            }
+          ],
+          "pat": [
+            "suspend sb from sth",
+            "be suspended for (doing) sth"
+          ]
+        },
+        {
+          "gw": "HANG",
+          "lv": "C1",
+          "gram": "[T usually passive]",
+          "def": "to hang something from somewhere",
+          "vi": "treo lơ lửng",
+          "ex": [
+            {
+              "en": "A large lamp was suspended from the ceiling.",
+              "vi": "Một chiếc đèn lớn được treo từ trần nhà xuống."
+            }
+          ],
+          "pat": [
+            "be suspended from sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "suspension (n)",
+    "suspense (n)",
+    "suspended (adj)"
+  ],
+  "syn": [
+    "halt",
+    "postpone",
+    "interrupt"
+  ],
+  "opp": [
+    "resume",
+    "continue"
+  ],
+  "note": "suspend = tạm dừng (sau này sẽ tiếp tục); cancel = hủy hẳn. Trong TOEIC hay gặp: services/operations will be suspended."
+}

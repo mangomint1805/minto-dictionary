@@ -1,0 +1,112 @@
+{
+  "w": "poll",
+  "uk": "/pəʊl/",
+  "us": "/poʊl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: polls",
+      "senses": [
+        {
+          "gw": "OPINION",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a study in which many people are asked the same questions to find out what most people think",
+          "vi": "cuộc thăm dò ý kiến",
+          "ex": [
+            {
+              "en": "A recent poll shows most people support the plan.",
+              "vi": "Một cuộc thăm dò gần đây cho thấy đa số người dân ủng hộ kế hoạch."
+            },
+            {
+              "en": "We ran a quick poll among our staff.",
+              "vi": "Chúng tôi làm một cuộc thăm dò nhanh trong nhân viên."
+            },
+            {
+              "en": "According to the poll, 60% of users prefer the new design.",
+              "vi": "Theo cuộc thăm dò, 60% người dùng thích thiết kế mới."
+            }
+          ],
+          "pat": [
+            "poll of sb",
+            "poll on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + poll",
+              "w": [
+                "carry out",
+                "conduct",
+                "run",
+                "take"
+              ]
+            },
+            {
+              "t": "Danh từ + poll",
+              "w": [
+                "opinion",
+                "online",
+                "exit"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ELECTION",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an election, or the number of votes in an election; the polls: the place where people vote",
+          "vi": "cuộc bỏ phiếu, bầu cử; số phiếu",
+          "ex": [
+            {
+              "en": "Voters go to the polls next Sunday.",
+              "vi": "Cử tri sẽ đi bỏ phiếu vào Chủ nhật tới."
+            },
+            {
+              "en": "The party is leading in the polls.",
+              "vi": "Đảng này đang dẫn đầu trong các cuộc thăm dò/bỏ phiếu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "polled, polled, polling",
+      "senses": [
+        {
+          "gw": "ASK OPINIONS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to ask a lot of people the same question to find out what they think",
+          "vi": "thăm dò ý kiến",
+          "ex": [
+            {
+              "en": "We polled 500 customers about their shopping habits.",
+              "vi": "Chúng tôi thăm dò 500 khách hàng về thói quen mua sắm."
+            },
+            {
+              "en": "Half of those polled said they would buy it.",
+              "vi": "Một nửa số người được hỏi nói họ sẽ mua nó."
+            }
+          ],
+          "pat": [
+            "poll sb on/about sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "polling (n)",
+    "pollster (n)"
+  ],
+  "syn": [
+    "survey",
+    "vote",
+    "ballot"
+  ],
+  "opp": [],
+  "note": "Đừng nhầm poll /pəʊl/ (thăm dò) với pole /pəʊl/ (cột) – đọc giống nhau nhưng viết khác."
+}

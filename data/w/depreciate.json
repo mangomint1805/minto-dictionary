@@ -1,0 +1,61 @@
+{
+  "w": "depreciate",
+  "uk": "/dɪˈpriː.ʃi.eɪt/",
+  "us": "/dɪˈpriː.ʃi.eɪt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "depreciated, depreciated, depreciating",
+      "senses": [
+        {
+          "gw": "LOSE VALUE",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to become less valuable over time",
+          "vi": "mất giá, giảm giá trị, khấu hao",
+          "ex": [
+            {
+              "en": "A new car depreciates as soon as you drive it away.",
+              "vi": "Một chiếc xe mới bị mất giá ngay khi bạn lái nó ra khỏi cửa hàng."
+            },
+            {
+              "en": "The local currency depreciated by 10% against the dollar.",
+              "vi": "Đồng nội tệ mất giá 10% so với đồng đô la."
+            }
+          ],
+          "pat": [
+            "depreciate by + %",
+            "depreciate against sth"
+          ]
+        },
+        {
+          "gw": "ACCOUNTING",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to reduce the value of equipment, buildings, etc. in a company's accounts over a period of time",
+          "vi": "khấu hao (tài sản trong sổ sách kế toán)",
+          "ex": [
+            {
+              "en": "The company depreciates its computers over three years.",
+              "vi": "Công ty khấu hao máy tính trong ba năm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "depreciation (n)",
+    "appreciate (v)"
+  ],
+  "syn": [
+    "lose value",
+    "devalue",
+    "fall"
+  ],
+  "opp": [
+    "appreciate"
+  ],
+  "note": "appreciate ngoài nghĩa \"trân trọng\" còn có nghĩa \"tăng giá trị\" — là từ trái nghĩa của depreciate."
+}

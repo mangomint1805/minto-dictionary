@@ -1,0 +1,75 @@
+{
+  "w": "liquidate",
+  "uk": "/ˈlɪk.wɪ.deɪt/",
+  "us": "/ˈlɪk.wə.deɪt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "liquidated, liquidated, liquidating",
+      "senses": [
+        {
+          "gw": "CLOSE BUSINESS",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to close a business and sell everything it owns in order to pay its debts",
+          "vi": "giải thể, thanh lý (công ty)",
+          "ex": [
+            {
+              "en": "The court ordered the company to be liquidated.",
+              "vi": "Tòa án ra lệnh giải thể công ty."
+            },
+            {
+              "en": "The owners decided to liquidate rather than borrow more money.",
+              "vi": "Các chủ sở hữu quyết định giải thể thay vì vay thêm tiền."
+            }
+          ]
+        },
+        {
+          "gw": "SELL",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to sell property, shares, etc. so that you have money",
+          "vi": "bán lấy tiền mặt, thanh lý (tài sản)",
+          "ex": [
+            {
+              "en": "He had to liquidate some of his shares to pay the bill.",
+              "vi": "Anh ấy phải bán bớt cổ phiếu để trả hóa đơn."
+            },
+            {
+              "en": "The store is liquidating its old stock at half price.",
+              "vi": "Cửa hàng đang thanh lý hàng tồn với giá một nửa."
+            }
+          ],
+          "pat": [
+            "liquidate assets/stock/shares"
+          ]
+        },
+        {
+          "gw": "PAY DEBT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to pay a debt completely",
+          "vi": "trả hết, thanh toán xong (nợ)",
+          "ex": [
+            {
+              "en": "The money from the sale was used to liquidate the loan.",
+              "vi": "Tiền bán hàng được dùng để trả hết khoản vay."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "liquidation (n)",
+    "liquidator (n)",
+    "liquid (adj)"
+  ],
+  "syn": [
+    "wind up",
+    "close down",
+    "sell off"
+  ],
+  "opp": []
+}

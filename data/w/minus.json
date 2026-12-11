@@ -1,0 +1,139 @@
+{
+  "w": "minus",
+  "uk": "/ˈmaɪ.nəs/",
+  "us": "/ˈmaɪ.nəs/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "SUBTRACT",
+          "lv": "A2",
+          "def": "used when you take one number away from another",
+          "vi": "trừ",
+          "ex": [
+            {
+              "en": "Ten minus four is six.",
+              "vi": "Mười trừ bốn bằng sáu."
+            },
+            {
+              "en": "What's 50 minus 18?",
+              "vi": "50 trừ 18 bằng bao nhiêu?"
+            }
+          ]
+        },
+        {
+          "gw": "WITHOUT",
+          "lv": "B2",
+          "def": "without something that you had before or that should be there",
+          "vi": "thiếu, không có",
+          "ex": [
+            {
+              "en": "He came back from the trip minus his passport.",
+              "vi": "Anh ta trở về sau chuyến đi mà bị mất hộ chiếu."
+            },
+            {
+              "en": "Your salary, minus tax, is about $2,000 a month.",
+              "vi": "Lương của bạn, sau khi trừ thuế, khoảng 2.000 đô một tháng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BELOW ZERO",
+          "lv": "B1",
+          "def": "less than zero",
+          "vi": "âm (dưới không)",
+          "ex": [
+            {
+              "en": "Last night the temperature fell to minus ten degrees.",
+              "vi": "Đêm qua nhiệt độ xuống âm mười độ."
+            },
+            {
+              "en": "A minus number times a minus number gives a plus number.",
+              "vi": "Số âm nhân số âm thì ra số dương."
+            }
+          ]
+        },
+        {
+          "gw": "GRADE",
+          "lv": "B1",
+          "gram": "after noun",
+          "def": "used after a grade to show it is slightly lower than that grade",
+          "vi": "trừ (điểm, như B-)",
+          "ex": [
+            {
+              "en": "I got a B minus for my essay.",
+              "vi": "Bài luận của tôi được điểm B trừ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: minuses",
+      "senses": [
+        {
+          "gw": "DISADVANTAGE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a disadvantage or problem",
+          "vi": "điểm trừ, nhược điểm",
+          "ex": [
+            {
+              "en": "The flat is small, which is a minus, but the location is great.",
+              "vi": "Căn hộ nhỏ, đó là một điểm trừ, nhưng vị trí thì tuyệt."
+            },
+            {
+              "en": "Let's list the pluses and minuses of each plan.",
+              "vi": "Hãy liệt kê ưu điểm và nhược điểm của từng kế hoạch."
+            }
+          ]
+        },
+        {
+          "gw": "SIGN",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the sign −, used to show subtraction or a number below zero",
+          "vi": "dấu trừ",
+          "ex": [
+            {
+              "en": "Don't forget the minus in front of the number.",
+              "vi": "Đừng quên dấu trừ trước con số."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "minus sign",
+          "def": "the symbol − used in mathematics",
+          "vi": "dấu trừ",
+          "ex": "Put a minus sign before negative numbers."
+        },
+        {
+          "p": "plus or minus",
+          "def": "used to show that a number may be slightly more or less",
+          "vi": "cộng trừ, xê dịch",
+          "ex": "The results are accurate to plus or minus 3%."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "minimum (n)"
+  ],
+  "syn": [
+    "drawback",
+    "disadvantage"
+  ],
+  "opp": [
+    "plus"
+  ]
+}

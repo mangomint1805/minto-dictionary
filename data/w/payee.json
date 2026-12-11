@@ -1,0 +1,44 @@
+{
+  "w": "payee",
+  "uk": "/peɪˈiː/",
+  "us": "/peɪˈiː/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: payees",
+      "senses": [
+        {
+          "gw": "PERSON PAID",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person or organization that money is paid to",
+          "vi": "người nhận tiền, người được thanh toán",
+          "ex": [
+            {
+              "en": "Write the name of the payee on the cheque.",
+              "vi": "Ghi tên người nhận tiền lên tờ séc."
+            },
+            {
+              "en": "You can add a new payee in the banking app.",
+              "vi": "Bạn có thể thêm người nhận mới trong ứng dụng ngân hàng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pay (v)",
+    "payer (n)",
+    "payment (n)"
+  ],
+  "syn": [
+    "recipient",
+    "beneficiary"
+  ],
+  "opp": [
+    "payer"
+  ],
+  "note": "Hậu tố -ee chỉ người nhận hành động (payee, employee, trainee); -er chỉ người làm (payer, employer, trainer)."
+}

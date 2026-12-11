@@ -1,0 +1,87 @@
+{
+  "w": "benchmark",
+  "uk": "/ˈbentʃ.mɑːk/",
+  "us": "/ˈbentʃ.mɑːrk/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: benchmarks",
+      "senses": [
+        {
+          "gw": "STANDARD",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a level of quality or performance that other things can be measured or compared against",
+          "vi": "chuẩn mực, tiêu chuẩn để so sánh, thước đo",
+          "ex": [
+            {
+              "en": "The new phone has set a benchmark for battery life.",
+              "vi": "Chiếc điện thoại mới đã tạo ra chuẩn mực về thời lượng pin."
+            },
+            {
+              "en": "Last year's sales figures will be used as a benchmark.",
+              "vi": "Doanh số năm ngoái sẽ được dùng làm mốc so sánh."
+            },
+            {
+              "en": "A score of 600 is the benchmark for this job.",
+              "vi": "Điểm 600 là mức chuẩn cho công việc này."
+            }
+          ],
+          "pat": [
+            "a benchmark for sth",
+            "a benchmark against which sth is measured"
+          ],
+          "col": [
+            {
+              "t": "Động từ + benchmark",
+              "w": [
+                "set",
+                "establish",
+                "provide",
+                "use sth as",
+                "serve as"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "benchmarked, benchmarked, benchmarking",
+      "senses": [
+        {
+          "gw": "COMPARE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to measure the quality or performance of something by comparing it with others",
+          "vi": "so sánh đối chuẩn, đánh giá bằng cách so với chuẩn",
+          "ex": [
+            {
+              "en": "We benchmark our prices against our main competitors.",
+              "vi": "Chúng tôi so giá của mình với các đối thủ chính."
+            },
+            {
+              "en": "The study benchmarked hospitals across the country.",
+              "vi": "Nghiên cứu đã đánh giá, so sánh các bệnh viện trên toàn quốc."
+            }
+          ],
+          "pat": [
+            "benchmark sth against sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "benchmarking (n)"
+  ],
+  "syn": [
+    "standard",
+    "yardstick",
+    "reference point",
+    "criterion"
+  ],
+  "opp": []
+}

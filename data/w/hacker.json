@@ -1,0 +1,74 @@
+{
+  "w": "hacker",
+  "uk": "/ˈhæk.ər/",
+  "us": "/ˈhæk.ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hackers",
+      "senses": [
+        {
+          "gw": "COMPUTERS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "someone who gets into other people's computer systems without permission, often to steal information or cause damage",
+          "vi": "tin tặc, hacker",
+          "ex": [
+            {
+              "en": "Hackers stole the personal data of millions of customers.",
+              "vi": "Tin tặc đánh cắp dữ liệu cá nhân của hàng triệu khách hàng."
+            },
+            {
+              "en": "The bank's website was attacked by hackers.",
+              "vi": "Trang web của ngân hàng bị tin tặc tấn công."
+            },
+            {
+              "en": "Use a strong password to protect your account from hackers.",
+              "vi": "Hãy dùng mật khẩu mạnh để bảo vệ tài khoản khỏi tin tặc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + hacker",
+              "w": [
+                "be attacked by",
+                "protect against",
+                "stop"
+              ]
+            },
+            {
+              "t": "Tính từ + hacker",
+              "w": [
+                "skilled",
+                "criminal",
+                "ethical"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SKILLED USER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "someone who is very good at using and changing computer programs",
+          "vi": "người rất giỏi lập trình, dân mê máy tính",
+          "ex": [
+            {
+              "en": "He was a teenage hacker who later started his own software company.",
+              "vi": "Anh ấy từng là dân mê máy tính từ tuổi thiếu niên, sau này lập công ty phần mềm riêng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hack (v)",
+    "hacking (n)"
+  ],
+  "syn": [
+    "cybercriminal"
+  ],
+  "opp": []
+}

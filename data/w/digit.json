@@ -1,0 +1,79 @@
+{
+  "w": "digit",
+  "uk": "/ˈdɪdʒ.ɪt/",
+  "us": "/ˈdɪdʒ.ɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: digits",
+      "senses": [
+        {
+          "gw": "NUMBER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "any one of the ten numbers 0 to 9",
+          "vi": "chữ số",
+          "ex": [
+            {
+              "en": "Your PIN must have four digits.",
+              "vi": "Mã PIN của bạn phải có bốn chữ số."
+            },
+            {
+              "en": "Enter the last six digits of your card number.",
+              "vi": "Nhập sáu chữ số cuối của số thẻ."
+            },
+            {
+              "en": "Inflation has reached double digits.",
+              "vi": "Lạm phát đã lên đến hai con số."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + digit",
+              "w": [
+                "single",
+                "double",
+                "last",
+                "first"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BODY PART",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a finger, thumb or toe (a formal or medical word)",
+          "vi": "ngón tay, ngón chân (từ trang trọng/y học)",
+          "ex": [
+            {
+              "en": "The injury affected two digits on his left hand.",
+              "vi": "Vết thương ảnh hưởng hai ngón trên bàn tay trái của anh ấy."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "double-digit",
+          "def": "used to describe a number between 10 and 99",
+          "vi": "hai chữ số (từ 10 đến 99)",
+          "ex": "The company reported double-digit growth this year."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "digital (adj)",
+    "digitally (adv)",
+    "digitize (v)"
+  ],
+  "syn": [
+    "number",
+    "figure",
+    "numeral"
+  ],
+  "opp": [],
+  "note": "digit là từng chữ số (0–9): số 2026 có bốn digits. Đừng dùng digit để chỉ cả con số; khi đó dùng number hoặc figure."
+}

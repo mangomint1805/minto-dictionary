@@ -1,0 +1,117 @@
+{
+  "w": "murder",
+  "uk": "/ˈmɜː.dər/",
+  "us": "/ˈmɝː.dɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: murders",
+      "senses": [
+        {
+          "gw": "CRIME",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the crime of killing a person on purpose",
+          "vi": "tội giết người, vụ án mạng",
+          "ex": [
+            {
+              "en": "He was found guilty of murder.",
+              "vi": "Anh ta bị kết tội giết người."
+            },
+            {
+              "en": "The police are investigating the murder of a young woman.",
+              "vi": "Cảnh sát đang điều tra vụ sát hại một phụ nữ trẻ."
+            },
+            {
+              "en": "There were three murders in the city last year.",
+              "vi": "Năm ngoái thành phố có ba vụ giết người."
+            }
+          ],
+          "pat": [
+            "the murder of sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + murder",
+              "w": [
+                "commit",
+                "investigate",
+                "be accused of",
+                "be charged with"
+              ]
+            },
+            {
+              "t": "murder + danh từ",
+              "w": [
+                "case",
+                "trial",
+                "victim",
+                "weapon"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DIFFICULT",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "something that is very difficult or unpleasant",
+          "vi": "cực hình, cực kỳ khó chịu (khẩu ngữ)",
+          "ex": [
+            {
+              "en": "Driving in the city at rush hour is murder.",
+              "vi": "Lái xe trong thành phố giờ cao điểm đúng là cực hình."
+            },
+            {
+              "en": "These new shoes are murder on my feet.",
+              "vi": "Đôi giày mới này làm chân tôi đau khủng khiếp."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "get away with murder",
+          "def": "to be allowed to do bad things without being punished",
+          "vi": "làm gì sai cũng không bị phạt",
+          "ex": "Her kids get away with murder."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "murdered, murdered, murdering",
+      "senses": [
+        {
+          "gw": "KILL",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to kill a person on purpose",
+          "vi": "giết, sát hại",
+          "ex": [
+            {
+              "en": "The man was murdered in his own home.",
+              "vi": "Người đàn ông bị sát hại ngay tại nhà mình."
+            },
+            {
+              "en": "She was accused of murdering her business partner.",
+              "vi": "Bà ta bị buộc tội giết người cộng sự."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "murderer (n)",
+    "murderous (adj)"
+  ],
+  "syn": [
+    "killing",
+    "homicide",
+    "kill"
+  ],
+  "opp": [],
+  "note": "murder là cố ý giết người; vô ý làm chết người là manslaughter. Kẻ giết người: murderer (không phải \"murder\")."
+}

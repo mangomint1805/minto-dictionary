@@ -1,0 +1,71 @@
+{
+  "w": "depreciation",
+  "uk": "/dɪˌpriː.ʃiˈeɪ.ʃən/",
+  "us": "/dɪˌpriː.ʃiˈeɪ.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LOSS OF VALUE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a fall in the value of something, such as a currency or a car, over time",
+          "vi": "sự mất giá, sự giảm giá trị",
+          "ex": [
+            {
+              "en": "Depreciation is one of the biggest costs of owning a car.",
+              "vi": "Mất giá là một trong những chi phí lớn nhất khi sở hữu ô tô."
+            },
+            {
+              "en": "The depreciation of the yen helped exporters.",
+              "vi": "Sự mất giá của đồng yên đã giúp các nhà xuất khẩu."
+            }
+          ],
+          "pat": [
+            "depreciation of sth"
+          ]
+        },
+        {
+          "gw": "ACCOUNTING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the amount by which a company reduces the value of its equipment, buildings, etc. in its accounts each year",
+          "vi": "khấu hao (trong kế toán)",
+          "ex": [
+            {
+              "en": "Profit before depreciation rose by 8%.",
+              "vi": "Lợi nhuận trước khấu hao tăng 8%."
+            },
+            {
+              "en": "The machines are written off through depreciation over five years.",
+              "vi": "Máy móc được khấu hao dần trong năm năm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + depreciation",
+              "w": [
+                "calculate",
+                "charge",
+                "allow for"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "depreciate (v)",
+    "appreciation (n)"
+  ],
+  "syn": [
+    "devaluation",
+    "decline"
+  ],
+  "opp": [
+    "appreciation"
+  ]
+}

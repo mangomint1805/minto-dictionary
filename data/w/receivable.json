@@ -1,0 +1,70 @@
+{
+  "w": "receivable",
+  "uk": "/rɪˈsiː.və.bəl/",
+  "us": "/rɪˈsiː.və.bəl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "OWED",
+          "lv": "C2",
+          "gram": "not before noun",
+          "def": "(of money) that is owed to a business and is waiting to be paid",
+          "vi": "phải thu, chưa thu được (tiền)",
+          "ex": [
+            {
+              "en": "The firm has $40,000 in accounts receivable.",
+              "vi": "Công ty có 40.000 đô khoản phải thu."
+            },
+            {
+              "en": "All amounts receivable are listed in the report.",
+              "vi": "Tất cả các khoản phải thu đều được liệt kê trong báo cáo."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "accounts receivable",
+          "def": "money that customers owe a business; also the department that collects it",
+          "vi": "các khoản phải thu; bộ phận công nợ phải thu",
+          "ex": "Please send the invoice to accounts receivable."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: receivables (thường dùng số nhiều)",
+      "senses": [
+        {
+          "gw": "MONEY OWED",
+          "lv": "C2",
+          "gram": "[plural]",
+          "def": "money that is owed to a business by its customers",
+          "vi": "các khoản phải thu",
+          "ex": [
+            {
+              "en": "The company's receivables grew as more customers paid late.",
+              "vi": "Các khoản phải thu của công ty tăng lên khi nhiều khách hàng trả chậm."
+            },
+            {
+              "en": "We need to collect our receivables faster.",
+              "vi": "Chúng ta cần thu hồi các khoản phải thu nhanh hơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "receive (v)",
+    "receipt (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "payable"
+  ],
+  "note": "Trong kế toán: accounts receivable = khoản phải THU (khách nợ mình); accounts payable = khoản phải TRẢ (mình nợ người khác)."
+}

@@ -1,0 +1,78 @@
+{
+  "w": "binding",
+  "uk": "/ˈbaɪn.dɪŋ/",
+  "us": "/ˈbaɪn.dɪŋ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MUST BE OBEYED",
+          "lv": "C1",
+          "def": "(of an agreement or decision) that must be obeyed because it is legal or official",
+          "vi": "có tính ràng buộc (pháp lý)",
+          "ex": [
+            {
+              "en": "Once you sign, the contract is legally binding.",
+              "vi": "Khi bạn đã ký, hợp đồng có hiệu lực ràng buộc về mặt pháp lý."
+            },
+            {
+              "en": "The court's decision is binding on both companies.",
+              "vi": "Phán quyết của tòa án có tính ràng buộc đối với cả hai công ty."
+            },
+            {
+              "en": "This offer is not binding until we confirm it in writing.",
+              "vi": "Lời đề nghị này chưa có tính ràng buộc cho đến khi chúng tôi xác nhận bằng văn bản."
+            }
+          ],
+          "pat": [
+            "be binding on sb"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + binding",
+              "w": [
+                "legally",
+                "contractually"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bindings",
+      "senses": [
+        {
+          "gw": "BOOK COVER",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "the cover that holds the pages of a book together",
+          "vi": "bìa sách, gáy sách (phần đóng sách)",
+          "ex": [
+            {
+              "en": "The old book has a leather binding.",
+              "vi": "Cuốn sách cũ có bìa bằng da."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bind (v)",
+    "binder (n)"
+  ],
+  "syn": [
+    "obligatory",
+    "compulsory",
+    "mandatory"
+  ],
+  "opp": [
+    "non-binding",
+    "optional"
+  ],
+  "note": "legally binding = có giá trị pháp lý ràng buộc; non-binding agreement = thỏa thuận không ràng buộc."
+}

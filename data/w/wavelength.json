@@ -1,0 +1,72 @@
+{
+  "w": "wavelength",
+  "uk": "/ˈweɪv.leŋθ/",
+  "us": "/ˈweɪv.leŋθ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: wavelengths",
+      "senses": [
+        {
+          "gw": "SCIENCE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the distance between two waves of energy such as light or sound that are next to each other",
+          "vi": "bước sóng",
+          "ex": [
+            {
+              "en": "Red light has a longer wavelength than blue light.",
+              "vi": "Ánh sáng đỏ có bước sóng dài hơn ánh sáng xanh lam."
+            },
+            {
+              "en": "The device measures the wavelength of the signal.",
+              "vi": "Thiết bị đo bước sóng của tín hiệu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + wavelength",
+              "w": [
+                "long",
+                "short",
+                "different"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RADIO",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the size of radio wave that a radio station uses to send out its programmes",
+          "vi": "bước sóng (của đài phát thanh), tần số",
+          "ex": [
+            {
+              "en": "The station broadcasts on a different wavelength at night.",
+              "vi": "Đài phát trên một bước sóng khác vào ban đêm."
+            },
+            {
+              "en": "I can't find the right wavelength for that channel.",
+              "vi": "Tôi không dò được đúng tần số của kênh đó."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be on the same wavelength",
+          "def": "to understand each other well because you think in a similar way",
+          "vi": "hợp ý nhau, hiểu ý nhau",
+          "ex": "My sister and I are on the same wavelength about most things."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wave (n)",
+    "length (n)"
+  ],
+  "syn": [],
+  "opp": []
+}
