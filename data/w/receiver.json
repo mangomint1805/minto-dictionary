@@ -1,0 +1,114 @@
+{
+  "w": "receiver",
+  "uk": "/rɪˈsiː.vər/",
+  "us": "/rɪˈsiː.vɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: receivers",
+      "senses": [
+        {
+          "gw": "PHONE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the part of a phone that you hold to your ear and mouth",
+          "vi": "ống nghe (điện thoại bàn)",
+          "ex": [
+            {
+              "en": "She picked up the receiver and dialled the number.",
+              "vi": "Cô ấy nhấc ống nghe lên và bấm số."
+            },
+            {
+              "en": "He put the receiver down without saying goodbye.",
+              "vi": "Anh ta đặt ống nghe xuống mà không chào tạm biệt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + receiver",
+              "w": [
+                "pick up",
+                "lift",
+                "put down",
+                "replace"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EQUIPMENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a piece of equipment that receives radio or television signals",
+          "vi": "máy thu, bộ thu (tín hiệu)",
+          "ex": [
+            {
+              "en": "We need a new satellite receiver for the TV.",
+              "vi": "Chúng ta cần một bộ thu vệ tinh mới cho ti vi."
+            },
+            {
+              "en": "The GPS receiver lost its signal in the tunnel.",
+              "vi": "Bộ thu GPS mất tín hiệu trong đường hầm."
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person who receives something",
+          "vi": "người nhận",
+          "ex": [
+            {
+              "en": "The sender and the receiver must both sign the form.",
+              "vi": "Cả người gửi và người nhận đều phải ký vào mẫu đơn."
+            },
+            {
+              "en": "In this game, the receiver has to catch the ball.",
+              "vi": "Trong trò chơi này, người nhận phải bắt được bóng."
+            }
+          ],
+          "pat": [
+            "receiver of sth"
+          ]
+        },
+        {
+          "gw": "BUSINESS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an official who is put in control of a company that cannot pay its debts",
+          "vi": "người quản lý tài sản (của công ty phá sản)",
+          "ex": [
+            {
+              "en": "The company has been placed in the hands of receivers.",
+              "vi": "Công ty đã được giao cho người quản lý tài sản tiếp quản."
+            },
+            {
+              "en": "The receivers are trying to sell the factory.",
+              "vi": "Những người quản lý tài sản đang tìm cách bán nhà máy."
+            }
+          ],
+          "pat": [
+            "call in the receivers"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "receive (v)",
+    "receipt (n)",
+    "reception (n)",
+    "recipient (n)"
+  ],
+  "syn": [
+    "handset",
+    "recipient"
+  ],
+  "opp": [
+    "sender",
+    "transmitter"
+  ],
+  "note": "Người nhận thư/quà trong văn viết trang trọng thường dùng recipient; receiver hay dùng cho ống nghe điện thoại và máy thu tín hiệu."
+}

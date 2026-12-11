@@ -1,0 +1,123 @@
+{
+  "w": "trek",
+  "uk": "/trek/",
+  "us": "/trek/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: treks",
+      "senses": [
+        {
+          "gw": "LONG WALK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a long, hard journey on foot, especially through mountains or forests",
+          "vi": "chuyến đi bộ đường dài, chuyến leo núi băng rừng",
+          "ex": [
+            {
+              "en": "We went on a three-day trek through the mountains of Sa Pa.",
+              "vi": "Chúng tôi tham gia một chuyến đi bộ ba ngày xuyên núi Sa Pa."
+            },
+            {
+              "en": "The trek to the waterfall takes about four hours.",
+              "vi": "Chuyến đi bộ đến thác mất khoảng bốn tiếng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + trek",
+              "w": [
+                "go on",
+                "do",
+                "make",
+                "complete"
+              ]
+            },
+            {
+              "t": "Tính từ + trek",
+              "w": [
+                "long",
+                "hard",
+                "three-day",
+                "mountain"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TIRING TRIP",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a long or tiring trip somewhere, especially when you do not want to make it",
+          "vi": "quãng đường đi vất vả",
+          "ex": [
+            {
+              "en": "It's a bit of a trek to the nearest supermarket.",
+              "vi": "Đi đến siêu thị gần nhất khá là xa và mệt."
+            },
+            {
+              "en": "The daily trek to the office takes over an hour.",
+              "vi": "Quãng đường đến văn phòng mỗi ngày mất hơn một tiếng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "trekked, trekked, trekking",
+      "senses": [
+        {
+          "gw": "WALK FAR",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to walk a long way, especially through mountains or forests for pleasure",
+          "vi": "đi bộ đường dài, leo núi (trekking)",
+          "ex": [
+            {
+              "en": "They trekked across the desert for five days.",
+              "vi": "Họ đi bộ băng qua sa mạc suốt năm ngày."
+            },
+            {
+              "en": "We're going trekking in Nepal next summer.",
+              "vi": "Hè tới chúng tôi sẽ đi trekking ở Nepal."
+            }
+          ],
+          "pat": [
+            "go trekking",
+            "trek across/through/up sth"
+          ]
+        },
+        {
+          "gw": "GO WITH EFFORT",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to go somewhere, especially when it is far or tiring",
+          "vi": "lặn lội đi (đến đâu đó)",
+          "ex": [
+            {
+              "en": "I had to trek all the way back to the hotel for my passport.",
+              "vi": "Tôi phải lặn lội quay lại khách sạn để lấy hộ chiếu."
+            },
+            {
+              "en": "Fans trekked across the city to see the concert.",
+              "vi": "Người hâm mộ lặn lội băng qua thành phố để xem buổi hòa nhạc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "trekker (n)",
+    "trekking (n)"
+  ],
+  "syn": [
+    "hike",
+    "journey",
+    "walk"
+  ],
+  "opp": [],
+  "note": "\"Đi trekking\" là go trekking (không có \"to\"), giống go hiking, go swimming. Trekking thường dài và vất vả hơn hiking."
+}

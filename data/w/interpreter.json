@@ -1,0 +1,81 @@
+{
+  "w": "interpreter",
+  "uk": "/ɪnˈtɜː.prɪ.tər/",
+  "us": "/ɪnˈtɝː.prə.t̬ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: interpreters",
+      "senses": [
+        {
+          "gw": "LANGUAGE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person whose job is to change what someone is saying into another language as they speak",
+          "vi": "phiên dịch viên, thông dịch viên",
+          "ex": [
+            {
+              "en": "The meeting was held in English with a Vietnamese interpreter.",
+              "vi": "Cuộc họp diễn ra bằng tiếng Anh với một phiên dịch viên tiếng Việt."
+            },
+            {
+              "en": "She works as an interpreter at international conferences.",
+              "vi": "Cô ấy làm phiên dịch tại các hội nghị quốc tế."
+            },
+            {
+              "en": "He spoke to the police through an interpreter.",
+              "vi": "Anh ấy nói chuyện với cảnh sát thông qua một phiên dịch viên."
+            }
+          ],
+          "pat": [
+            "through an interpreter",
+            "interpreter for sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + interpreter",
+              "w": [
+                "need",
+                "hire",
+                "use",
+                "work as",
+                "act as"
+              ]
+            },
+            {
+              "t": "Tính từ + interpreter",
+              "w": [
+                "professional",
+                "official",
+                "sign language"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a computer program that changes instructions into a form the computer can carry out, one line at a time",
+          "vi": "trình thông dịch (máy tính)",
+          "ex": [
+            {
+              "en": "Python code is usually run by an interpreter.",
+              "vi": "Mã Python thường được chạy bằng một trình thông dịch."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "interpret (v)",
+    "interpretation (n)"
+  ],
+  "syn": [
+    "translator"
+  ],
+  "opp": [],
+  "note": "interpreter dịch NÓI (thường dịch ngay lúc người khác đang nói); translator dịch VIẾT (văn bản, sách). Tiếng Việt hay gọi chung là \"phiên dịch\" nên dễ dùng lẫn."
+}

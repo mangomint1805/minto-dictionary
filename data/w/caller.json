@@ -1,0 +1,75 @@
+{
+  "w": "caller",
+  "uk": "/ˈkɔː.lər/",
+  "us": "/ˈkɑː.lɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: callers",
+      "senses": [
+        {
+          "gw": "PHONE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person who is making a phone call",
+          "vi": "người gọi (điện thoại)",
+          "ex": [
+            {
+              "en": "The caller didn't leave a name.",
+              "vi": "Người gọi không để lại tên."
+            },
+            {
+              "en": "The radio show takes questions from callers.",
+              "vi": "Chương trình radio nhận câu hỏi từ thính giả gọi đến."
+            },
+            {
+              "en": "The first ten callers will win free tickets.",
+              "vi": "Mười người gọi đến đầu tiên sẽ được vé miễn phí."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + caller",
+              "w": [
+                "anonymous",
+                "unknown",
+                "first",
+                "regular"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "VISITOR",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person who comes to a house for a short visit",
+          "vi": "khách đến thăm",
+          "ex": [
+            {
+              "en": "We don't get many callers out here in the countryside.",
+              "vi": "Ở vùng quê này chúng tôi ít khi có khách đến thăm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "caller ID",
+          "def": "a phone service that shows the number or name of the person who is calling you",
+          "vi": "hiển thị số người gọi",
+          "ex": "I didn't answer because the caller ID showed an unknown number."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "call (v)",
+    "call (n)"
+  ],
+  "syn": [
+    "visitor"
+  ],
+  "opp": []
+}

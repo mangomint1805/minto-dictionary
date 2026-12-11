@@ -1,0 +1,115 @@
+{
+  "w": "conditional",
+  "uk": "/kənˈdɪʃ.ən.əl/",
+  "us": "/kənˈdɪʃ.ən.əl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DEPENDING",
+          "lv": "C1",
+          "def": "only happening or agreed if something else happens or is done first",
+          "vi": "có điều kiện, phụ thuộc vào điều kiện",
+          "ex": [
+            {
+              "en": "The job offer is conditional on a successful health check.",
+              "vi": "Lời mời làm việc chỉ có hiệu lực nếu bạn qua được buổi kiểm tra sức khỏe."
+            },
+            {
+              "en": "They made a conditional offer to buy the house.",
+              "vi": "Họ đưa ra một đề nghị mua nhà có điều kiện."
+            },
+            {
+              "en": "Our funding is conditional upon meeting these targets.",
+              "vi": "Khoản tài trợ của chúng tôi phụ thuộc vào việc đạt được các chỉ tiêu này."
+            }
+          ],
+          "pat": [
+            "be conditional on/upon sth"
+          ],
+          "col": [
+            {
+              "t": "conditional + danh từ",
+              "w": [
+                "offer",
+                "approval",
+                "acceptance",
+                "discharge"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GRAMMAR",
+          "lv": "B1",
+          "def": "used to describe a sentence or clause, often starting with 'if', that says what happens or would happen in a particular situation",
+          "vi": "(câu/mệnh đề) điều kiện",
+          "ex": [
+            {
+              "en": "'If it rains, we'll stay home' is a conditional sentence.",
+              "vi": "'Nếu trời mưa, chúng ta sẽ ở nhà' là một câu điều kiện."
+            },
+            {
+              "en": "We studied conditional clauses in today's lesson.",
+              "vi": "Hôm nay chúng tôi học mệnh đề điều kiện."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: conditionals",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "lv": "B1",
+          "gram": "[S or C]",
+          "def": "a sentence or verb form that talks about what happens or would happen if something else happens",
+          "vi": "câu điều kiện, thể điều kiện",
+          "ex": [
+            {
+              "en": "We use the second conditional for unreal situations.",
+              "vi": "Chúng ta dùng câu điều kiện loại 2 cho những tình huống không có thật."
+            },
+            {
+              "en": "'Would' is often used in the conditional.",
+              "vi": "'Would' thường được dùng trong câu điều kiện."
+            },
+            {
+              "en": "This exercise practises the first and third conditionals.",
+              "vi": "Bài tập này luyện câu điều kiện loại 1 và loại 3."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + conditional",
+              "w": [
+                "first",
+                "second",
+                "third",
+                "zero",
+                "mixed"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "condition (n)",
+    "conditionally (adv)",
+    "unconditional (adj)"
+  ],
+  "syn": [
+    "dependent",
+    "subject to"
+  ],
+  "opp": [
+    "unconditional"
+  ],
+  "note": "Giới từ đi sau là ON/UPON: conditional on sth (KHÔNG nói conditional to/of). Trong ngữ pháp: zero/first/second/third conditional = câu điều kiện loại 0/1/2/3."
+}

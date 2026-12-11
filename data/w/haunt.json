@@ -1,0 +1,83 @@
+{
+  "w": "haunt",
+  "uk": "/hɔːnt/",
+  "us": "/hɑːnt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "haunted, haunted, haunting",
+      "senses": [
+        {
+          "gw": "GHOST",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "If a ghost haunts a place, it appears there often.",
+          "vi": "(ma) ám, hiện về",
+          "ex": [
+            {
+              "en": "People say the old hotel is haunted by a woman in white.",
+              "vi": "Người ta nói khách sạn cũ bị ám bởi một người phụ nữ áo trắng."
+            },
+            {
+              "en": "The ghost of a soldier is said to haunt the castle.",
+              "vi": "Người ta đồn hồn ma một người lính hiện về trong lâu đài."
+            }
+          ]
+        },
+        {
+          "gw": "WORRY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "If something bad haunts you, you keep thinking about it and it makes you unhappy for a long time.",
+          "vi": "ám ảnh",
+          "ex": [
+            {
+              "en": "The memory of the accident still haunts him.",
+              "vi": "Ký ức về vụ tai nạn vẫn ám ảnh anh ấy."
+            },
+            {
+              "en": "That mistake came back to haunt the company years later.",
+              "vi": "Sai lầm đó quay lại gây rắc rối cho công ty nhiều năm sau."
+            }
+          ],
+          "pat": [
+            "come back to haunt sb"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: haunts",
+      "senses": [
+        {
+          "gw": "PLACE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a place that a person or group of people likes to visit often",
+          "vi": "chỗ hay lui tới",
+          "ex": [
+            {
+              "en": "This café is a favourite haunt of local students.",
+              "vi": "Quán cà phê này là chỗ sinh viên địa phương hay lui tới."
+            },
+            {
+              "en": "He returned to his old haunts in the city centre.",
+              "vi": "Anh ấy quay lại những chỗ quen thuộc ngày xưa ở trung tâm thành phố."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "haunted (adj)",
+    "haunting (adj)"
+  ],
+  "syn": [
+    "torment",
+    "obsess"
+  ],
+  "opp": []
+}

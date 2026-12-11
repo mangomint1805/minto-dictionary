@@ -1,0 +1,106 @@
+{
+  "w": "metric",
+  "uk": "/ˈmet.rɪk/",
+  "us": "/ˈmet̬.rɪk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MEASURING",
+          "lv": "B2",
+          "def": "using a system of measurement based on metres, kilograms and litres",
+          "vi": "(thuộc) hệ mét",
+          "ex": [
+            {
+              "en": "Most countries use metric units.",
+              "vi": "Hầu hết các quốc gia dùng đơn vị hệ mét."
+            },
+            {
+              "en": "Please give all measurements in metric.",
+              "vi": "Vui lòng ghi mọi số đo theo hệ mét."
+            }
+          ],
+          "col": [
+            {
+              "t": "metric + danh từ",
+              "w": [
+                "system",
+                "unit",
+                "measurement",
+                "ton/tonne"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the metric system",
+          "def": "the system of measurement that uses metres, kilograms and litres",
+          "vi": "hệ mét",
+          "ex": "Vietnam uses the metric system, so we buy fruit by the kilo."
+        },
+        {
+          "p": "metric ton (also metric tonne)",
+          "def": "a unit of weight equal to 1,000 kilograms",
+          "vi": "tấn (1.000 kg)",
+          "ex": "The factory produces 500 metric tons of rice a month."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: metrics",
+      "senses": [
+        {
+          "gw": "MEASURE OF RESULTS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a number or way of measuring something, used to judge how well a business, system, etc. is doing",
+          "vi": "chỉ số (đo lường hiệu quả)",
+          "ex": [
+            {
+              "en": "Customer satisfaction is a key metric for our team.",
+              "vi": "Mức độ hài lòng của khách hàng là chỉ số quan trọng của nhóm chúng tôi."
+            },
+            {
+              "en": "We track several metrics, such as sales and website visits.",
+              "vi": "Chúng tôi theo dõi nhiều chỉ số, như doanh số và lượt truy cập trang web."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + metric",
+              "w": [
+                "key",
+                "important",
+                "performance",
+                "financial"
+              ]
+            },
+            {
+              "t": "Động từ + metric",
+              "w": [
+                "track",
+                "measure",
+                "use",
+                "improve"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "metre (n)",
+    "metrication (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "imperial"
+  ],
+  "note": "Trong TOEIC/kinh doanh, metrics (số nhiều) = các chỉ số đo hiệu quả, như KPI. Đừng nhầm với matrix (ma trận)."
+}

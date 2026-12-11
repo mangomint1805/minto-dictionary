@@ -1,0 +1,61 @@
+{
+  "w": "antivirus",
+  "uk": "/ˌæn.tiˈvaɪə.rəs/",
+  "us": "/ˌæn.t̬iˈvaɪ.rəs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTERS",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "made to find and remove computer viruses and protect a computer from them",
+          "vi": "diệt vi-rút, chống vi-rút (máy tính)",
+          "ex": [
+            {
+              "en": "Make sure your antivirus software is up to date.",
+              "vi": "Hãy chắc chắn phần mềm diệt vi-rút của bạn được cập nhật."
+            },
+            {
+              "en": "The antivirus program found two dangerous files.",
+              "vi": "Chương trình diệt vi-rút đã tìm thấy hai tệp nguy hiểm."
+            },
+            {
+              "en": "All company laptops must have antivirus protection.",
+              "vi": "Tất cả máy tính xách tay của công ty phải có bảo vệ chống vi-rút."
+            }
+          ],
+          "col": [
+            {
+              "t": "antivirus + danh từ",
+              "w": [
+                "software",
+                "program",
+                "protection",
+                "scan"
+              ]
+            },
+            {
+              "t": "Động từ + antivirus software",
+              "w": [
+                "install",
+                "run",
+                "update"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "virus (n)"
+  ],
+  "syn": [
+    "anti-malware"
+  ],
+  "opp": [],
+  "note": "Văn nói thân mật có thể dùng như danh từ: install an antivirus. Trong văn viết trang trọng nên nói antivirus software/program. Cũng có cách viết anti-virus."
+}

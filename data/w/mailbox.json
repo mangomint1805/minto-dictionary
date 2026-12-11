@@ -1,0 +1,72 @@
+{
+  "w": "mailbox",
+  "uk": "/ˈmeɪl.bɒks/",
+  "us": "/ˈmeɪl.bɑːks/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mailboxes",
+      "senses": [
+        {
+          "gw": "EMAIL",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the place on a computer or phone where your emails are kept",
+          "vi": "hộp thư (điện tử)",
+          "ex": [
+            {
+              "en": "My mailbox is full, so I need to delete some old emails.",
+              "vi": "Hộp thư của tôi đầy rồi nên tôi cần xóa bớt email cũ."
+            },
+            {
+              "en": "Please check your mailbox for the confirmation email.",
+              "vi": "Vui lòng kiểm tra hộp thư để xem email xác nhận."
+            },
+            {
+              "en": "She opens her work mailbox first thing every morning.",
+              "vi": "Sáng nào việc đầu tiên cô ấy làm là mở hộp thư công việc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + mailbox",
+              "w": [
+                "check",
+                "clear",
+                "empty"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FOR LETTERS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a box outside a house where letters are delivered, or a public box where you post letters (US English; British English: letter box, postbox)",
+          "vi": "hộp thư (trước nhà); thùng thư công cộng",
+          "ex": [
+            {
+              "en": "The postman left a package next to our mailbox.",
+              "vi": "Người đưa thư để một gói hàng cạnh hộp thư nhà tôi."
+            },
+            {
+              "en": "I dropped the letter in the mailbox on the corner.",
+              "vi": "Tôi bỏ lá thư vào thùng thư ở góc phố."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mail (n, v)"
+  ],
+  "syn": [
+    "inbox",
+    "letter box (Anh-Anh)",
+    "postbox (Anh-Anh)"
+  ],
+  "opp": [],
+  "note": "Anh-Anh: letter box (khe/hộp thư ở nhà), postbox (thùng thư công cộng); Anh-Mỹ dùng chung mailbox."
+}

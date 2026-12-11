@@ -1,0 +1,57 @@
+{
+  "w": "username",
+  "uk": "/ˈjuː.zə.neɪm/",
+  "us": "/ˈjuː.zɚ.neɪm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: usernames",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the name you use to identify yourself when you log in to a computer system, website or app",
+          "vi": "tên đăng nhập, tên người dùng",
+          "ex": [
+            {
+              "en": "Enter your username and password.",
+              "vi": "Nhập tên đăng nhập và mật khẩu của bạn."
+            },
+            {
+              "en": "Sorry, that username is already taken.",
+              "vi": "Rất tiếc, tên người dùng đó đã có người sử dụng."
+            },
+            {
+              "en": "I forgot my username, so I couldn't log in.",
+              "vi": "Tôi quên tên đăng nhập nên không đăng nhập được."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + username",
+              "w": [
+                "enter",
+                "choose",
+                "create",
+                "forget",
+                "change"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "user (n)",
+    "use (v)"
+  ],
+  "syn": [
+    "user ID",
+    "login"
+  ],
+  "opp": [],
+  "note": "Viết liền (username), đôi khi gặp user name. Thường đi cặp: username and password."
+}
