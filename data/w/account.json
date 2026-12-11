@@ -1,0 +1,221 @@
+{
+  "w": "account",
+  "uk": "/əˈkaʊnt/",
+  "us": "/əˈkaʊnt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BANK",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an arrangement with a bank to keep your money there and take it out when you need it",
+          "vi": "tài khoản (ngân hàng)",
+          "ex": [
+            {
+              "en": "I'd like to open a bank account.",
+              "vi": "Tôi muốn mở một tài khoản ngân hàng."
+            },
+            {
+              "en": "My salary is paid into my account every month.",
+              "vi": "Lương được chuyển vào tài khoản của tôi hằng tháng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + account",
+              "w": [
+                "open",
+                "close",
+                "have",
+                "pay money into",
+                "take money out of"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + account",
+              "w": [
+                "bank",
+                "savings",
+                "current",
+                "joint"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ONLINE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an arrangement that lets you use a website, app or computer service",
+          "vi": "tài khoản (trực tuyến)",
+          "ex": [
+            {
+              "en": "You need to create an account to buy tickets.",
+              "vi": "Bạn cần tạo tài khoản để mua vé."
+            },
+            {
+              "en": "Someone hacked my email account.",
+              "vi": "Ai đó đã hack tài khoản email của tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + account",
+              "w": [
+                "create",
+                "set up",
+                "log in to",
+                "delete"
+              ]
+            },
+            {
+              "t": "Danh từ + account",
+              "w": [
+                "email",
+                "user",
+                "Facebook",
+                "Instagram"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DESCRIPTION",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a written or spoken description of something that happened",
+          "vi": "lời kể, bản tường thuật",
+          "ex": [
+            {
+              "en": "She gave the police a full account of the accident.",
+              "vi": "Cô ấy kể lại toàn bộ vụ tai nạn cho cảnh sát."
+            }
+          ],
+          "pat": [
+            "an account of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + account",
+              "w": [
+                "give",
+                "write",
+                "provide"
+              ]
+            },
+            {
+              "t": "Tính từ + account",
+              "w": [
+                "detailed",
+                "full",
+                "first-hand",
+                "eyewitness"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RECORD OF MONEY",
+          "lv": "B2",
+          "gram": "accounts [plural]",
+          "def": "a record of all the money a business or person has received and spent",
+          "vi": "sổ sách kế toán",
+          "ex": [
+            {
+              "en": "The company's accounts show a big profit.",
+              "vi": "Sổ sách của công ty cho thấy lợi nhuận lớn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + accounts",
+              "w": [
+                "keep",
+                "check",
+                "prepare"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "take sth into account",
+          "def": "to think about something when you make a decision",
+          "vi": "tính đến, xem xét",
+          "ex": "You should take the cost into account."
+        },
+        {
+          "p": "on account of sth",
+          "def": "because of something",
+          "vi": "vì, do",
+          "ex": "The match was cancelled on account of the rain."
+        },
+        {
+          "p": "on no account",
+          "def": "not for any reason",
+          "vi": "tuyệt đối không",
+          "ex": "On no account should you open this door."
+        },
+        {
+          "p": "by all accounts",
+          "def": "according to what everyone says",
+          "vi": "theo như mọi người nói",
+          "ex": "By all accounts, the party was great."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "accounted, accounted, accounting",
+      "senses": [
+        {
+          "gw": "FORM PART",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "account for sth: to form a particular part of something",
+          "vi": "chiếm (tỉ lệ)",
+          "ex": [
+            {
+              "en": "Women account for 60% of our students.",
+              "vi": "Nữ chiếm 60% số học viên của chúng tôi."
+            }
+          ],
+          "pat": [
+            "account for sth"
+          ]
+        },
+        {
+          "gw": "EXPLAIN",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "account for sth: to explain the reason for something",
+          "vi": "giải thích (lý do)",
+          "ex": [
+            {
+              "en": "How do you account for the missing money?",
+              "vi": "Anh giải thích thế nào về số tiền bị thiếu?"
+            }
+          ],
+          "pat": [
+            "account for sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "accountant (n)",
+    "accounting (n)",
+    "accountable (adj)"
+  ],
+  "syn": [
+    "description",
+    "report"
+  ],
+  "opp": [],
+  "note": "account for = chiếm (bao nhiêu phần) hoặc giải thích: \"Tourism accounts for 10% of jobs.\" take sth into account = tính đến; on account of = because of. \"Mở tài khoản\" = open an account (KHÔNG \"make an account\"; với tài khoản mạng có thể nói create an account)."
+}

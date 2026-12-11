@@ -1,0 +1,117 @@
+{
+  "w": "since",
+  "uk": "/sɪns/",
+  "us": "/sɪns/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "FROM A TIME",
+          "lv": "A2",
+          "def": "from a time in the past until now",
+          "vi": "từ (khi)",
+          "ex": [
+            {
+              "en": "I've lived here since 2018.",
+              "vi": "Tôi sống ở đây từ năm 2018."
+            },
+            {
+              "en": "She hasn't eaten since breakfast.",
+              "vi": "Cô ấy chưa ăn gì từ bữa sáng."
+            }
+          ],
+          "pat": [
+            "since + mốc thời gian (2018, Monday, last year)",
+            "thường đi với thì hiện tại hoàn thành"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "conjunction",
+      "senses": [
+        {
+          "gw": "FROM A TIME",
+          "lv": "A2",
+          "def": "from a time in the past when something happened until now",
+          "vi": "từ khi",
+          "ex": [
+            {
+              "en": "I've known her since I was ten.",
+              "vi": "Tôi quen cô ấy từ khi tôi mười tuổi."
+            },
+            {
+              "en": "It's been two years since we last met.",
+              "vi": "Đã hai năm kể từ lần cuối chúng ta gặp nhau."
+            }
+          ],
+          "pat": [
+            "since + mệnh đề quá khứ đơn",
+            "It's (been) + time + since …"
+          ]
+        },
+        {
+          "gw": "BECAUSE",
+          "lv": "B1",
+          "def": "because; as",
+          "vi": "vì, bởi vì",
+          "ex": [
+            {
+              "en": "Since it's raining, let's stay inside.",
+              "vi": "Vì trời mưa, chúng ta ở trong nhà đi."
+            },
+            {
+              "en": "We took a taxi, since we were late.",
+              "vi": "Chúng tôi đi taxi vì bị muộn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "FROM THEN",
+          "lv": "B1",
+          "def": "from a time in the past until now",
+          "vi": "từ đó (đến nay)",
+          "ex": [
+            {
+              "en": "He left in 2020 and I haven't seen him since.",
+              "vi": "Anh ấy đi năm 2020 và từ đó tôi không gặp lại."
+            },
+            {
+              "en": "She has since moved to Da Nang.",
+              "vi": "Từ đó cô ấy đã chuyển vào Đà Nẵng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "ever since",
+          "def": "continuously from a time in the past until now",
+          "vi": "kể từ đó, suốt từ khi",
+          "ex": "We've been friends ever since we met."
+        },
+        {
+          "p": "long since",
+          "def": "a long time ago",
+          "vi": "từ lâu",
+          "ex": "The old shop has long since closed."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "because",
+    "as",
+    "from"
+  ],
+  "opp": [],
+  "note": "since + MỐC thời gian (since Monday, since 2010); for + KHOẢNG thời gian (for three days). KHÔNG nói “since three days”. Câu chính thường dùng hiện tại hoàn thành: I have lived here since… (KHÔNG “I live here since…”)."
+}

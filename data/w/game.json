@@ -1,0 +1,175 @@
+{
+  "w": "game",
+  "uk": "/ɡeɪm/",
+  "us": "/ɡeɪm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ACTIVITY",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "an activity or sport with rules that people play for fun",
+          "vi": "trò chơi",
+          "ex": [
+            {
+              "en": "Chess is a game for two players.",
+              "vi": "Cờ vua là trò chơi cho hai người."
+            },
+            {
+              "en": "The kids are playing a game in the garden.",
+              "vi": "Bọn trẻ đang chơi trò chơi trong vườn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + game",
+              "w": [
+                "play",
+                "win",
+                "lose",
+                "watch"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + game",
+              "w": [
+                "board",
+                "card",
+                "video",
+                "computer",
+                "online"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MATCH",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a single match of a sport",
+          "vi": "trận đấu",
+          "ex": [
+            {
+              "en": "Did you watch the game last night?",
+              "vi": "Tối qua bạn có xem trận đấu không?"
+            },
+            {
+              "en": "We won the game 3–1.",
+              "vi": "Chúng tôi thắng trận 3–1."
+            }
+          ]
+        },
+        {
+          "gw": "PART OF MATCH",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "one part of a competition such as tennis",
+          "vi": "ván, game (trong quần vợt)",
+          "ex": [
+            {
+              "en": "She won the first three games.",
+              "vi": "Cô ấy thắng ba game đầu."
+            },
+            {
+              "en": "It's game point.",
+              "vi": "Đây là điểm quyết định ván."
+            }
+          ]
+        },
+        {
+          "gw": "SKILL",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "the way someone plays a sport",
+          "vi": "lối chơi, phong độ",
+          "ex": [
+            {
+              "en": "He needs to improve his game.",
+              "vi": "Anh ấy cần nâng cao lối chơi."
+            },
+            {
+              "en": "She was at the top of her game.",
+              "vi": "Cô ấy đang ở đỉnh cao phong độ."
+            }
+          ]
+        },
+        {
+          "gw": "ANIMALS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "wild animals and birds that are hunted for sport or food",
+          "vi": "thú săn",
+          "ex": [
+            {
+              "en": "There's a lot of game in these forests.",
+              "vi": "Rừng này có nhiều thú săn."
+            },
+            {
+              "en": "We went to a game park in Kenya.",
+              "vi": "Chúng tôi đến một khu bảo tồn thú hoang ở Kenya."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the Olympic Games",
+          "def": "the international sports event held every four years",
+          "vi": "Thế vận hội",
+          "ex": "She competed in the Olympic Games."
+        },
+        {
+          "p": "give the game away",
+          "def": "to let a secret be known by mistake",
+          "vi": "để lộ bí mật",
+          "ex": "His smile gave the game away."
+        },
+        {
+          "p": "game over",
+          "def": "used to say something has ended and cannot change",
+          "vi": "hết rồi, xong rồi",
+          "ex": "If we miss this train, it's game over."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WILLING",
+          "lv": "C2",
+          "gram": "not before noun",
+          "def": "willing to try something new or difficult",
+          "vi": "sẵn sàng, chịu chơi",
+          "ex": [
+            {
+              "en": "“Shall we try the snake soup?” “I'm game!”",
+              "vi": "“Thử súp rắn không?” “Chơi luôn!”"
+            },
+            {
+              "en": "She's game for anything.",
+              "vi": "Cô ấy cái gì cũng dám thử."
+            }
+          ],
+          "pat": [
+            "be game (for sth / to do sth)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gamer (n)",
+    "gaming (n)"
+  ],
+  "syn": [
+    "match",
+    "sport",
+    "contest"
+  ],
+  "opp": [],
+  "note": "“Chơi game” nói play games / play video games (KHÔNG “play game” không có mạo từ hay số nhiều). Trong Anh-Anh, trận bóng đá thường gọi là match; Anh-Mỹ dùng game."
+}

@@ -1,0 +1,225 @@
+{
+  "w": "claim",
+  "uk": "/kleɪm/",
+  "us": "/kleɪm/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "claimed, claimed, claiming",
+      "senses": [
+        {
+          "gw": "SAY IS TRUE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to say that something is true, although there is no proof",
+          "vi": "khẳng định, cho rằng, tự nhận",
+          "ex": [
+            {
+              "en": "He claims that he saw a ghost.",
+              "vi": "Anh ta khẳng định đã nhìn thấy ma."
+            },
+            {
+              "en": "She claims to know the president.",
+              "vi": "Cô ta tự nhận là quen tổng thống."
+            },
+            {
+              "en": "The company claims its product is the best.",
+              "vi": "Công ty cho rằng sản phẩm của họ là tốt nhất."
+            }
+          ],
+          "pat": [
+            "claim (that)…",
+            "claim to do/be sth",
+            "be claimed to do sth"
+          ]
+        },
+        {
+          "gw": "ASK FOR",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to ask for something that belongs to you or that you have a right to",
+          "vi": "đòi, yêu cầu (bồi thường, quyền lợi), nhận",
+          "ex": [
+            {
+              "en": "You can claim your travel costs from the company.",
+              "vi": "Bạn có thể yêu cầu công ty hoàn trả chi phí đi lại."
+            },
+            {
+              "en": "Please claim your bags at belt 4.",
+              "vi": "Vui lòng nhận hành lý ở băng chuyền số 4."
+            }
+          ],
+          "pat": [
+            "claim sth (from sb)",
+            "claim (for) sth"
+          ],
+          "col": [
+            {
+              "t": "claim + danh từ",
+              "w": [
+                "compensation",
+                "benefits",
+                "expenses",
+                "money",
+                "a prize"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TAKE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "if an accident or disaster claims lives, people die because of it",
+          "vi": "cướp đi (sinh mạng)",
+          "ex": [
+            {
+              "en": "The storm claimed more than 50 lives.",
+              "vi": "Cơn bão cướp đi hơn 50 sinh mạng."
+            }
+          ],
+          "pat": [
+            "claim (sb's) life/lives"
+          ]
+        },
+        {
+          "gw": "SAY YOU DID",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to say that you are responsible for something",
+          "vi": "nhận (trách nhiệm, công)",
+          "ex": [
+            {
+              "en": "No group has claimed responsibility for the attack.",
+              "vi": "Chưa nhóm nào nhận trách nhiệm về vụ tấn công."
+            }
+          ],
+          "pat": [
+            "claim responsibility/credit for sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: claims",
+      "senses": [
+        {
+          "gw": "STATEMENT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a statement that something is true, although there is no proof",
+          "vi": "lời khẳng định, tuyên bố",
+          "ex": [
+            {
+              "en": "Nobody believed his claim that he was innocent.",
+              "vi": "Không ai tin lời khẳng định anh ta vô tội."
+            },
+            {
+              "en": "The advert makes false claims about the product.",
+              "vi": "Quảng cáo đưa ra những lời quảng cáo sai sự thật về sản phẩm."
+            }
+          ],
+          "pat": [
+            "a claim that…",
+            "a claim about sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + claim",
+              "w": [
+                "make",
+                "deny",
+                "support",
+                "reject",
+                "investigate"
+              ]
+            },
+            {
+              "t": "Tính từ + claim",
+              "w": [
+                "false",
+                "strong",
+                "serious"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REQUEST",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an official request for money that you think you have a right to",
+          "vi": "đơn yêu cầu (bồi thường, bảo hiểm)",
+          "ex": [
+            {
+              "en": "I made an insurance claim after the accident.",
+              "vi": "Tôi đã làm đơn yêu cầu bảo hiểm sau tai nạn."
+            }
+          ],
+          "pat": [
+            "a claim for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + claim",
+              "w": [
+                "make",
+                "put in",
+                "file",
+                "accept",
+                "reject"
+              ]
+            },
+            {
+              "t": "Danh từ + claim",
+              "w": [
+                "insurance",
+                "pay",
+                "compensation"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RIGHT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a right to have something",
+          "vi": "quyền đòi hỏi, quyền sở hữu",
+          "ex": [
+            {
+              "en": "Both countries have a claim to the islands.",
+              "vi": "Cả hai nước đều tuyên bố chủ quyền đối với quần đảo."
+            }
+          ],
+          "pat": [
+            "a claim to/on sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "claim to fame",
+          "def": "something that makes a person or place famous (often humorous)",
+          "vi": "điểm nổi tiếng (duy nhất)",
+          "ex": "My town's only claim to fame is a big pineapple."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "claimant (n)",
+    "reclaim (v)"
+  ],
+  "syn": [
+    "state",
+    "assert",
+    "demand"
+  ],
+  "opp": [
+    "deny"
+  ],
+  "note": "'Claim' KHÔNG có nghĩa 'phàn nàn' (complain) như nhiều bạn hiểu từ 'khiếu nại'. 'Claim' = khẳng định điều chưa có bằng chứng, hoặc đòi quyền lợi. Nhận hành lý ở sân bay: baggage claim."
+}

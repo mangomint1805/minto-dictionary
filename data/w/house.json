@@ -1,0 +1,191 @@
+{
+  "w": "house",
+  "uk": "/haʊs/",
+  "us": "/haʊs/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: houses /ˈhaʊ.zɪz/",
+      "senses": [
+        {
+          "gw": "HOME",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a building that people live in, usually one family",
+          "vi": "ngôi nhà, căn nhà",
+          "ex": [
+            {
+              "en": "They live in a big house near the beach.",
+              "vi": "Họ sống trong một ngôi nhà lớn gần biển."
+            },
+            {
+              "en": "Let's have the party at my house.",
+              "vi": "Mình tổ chức tiệc ở nhà mình nhé."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + house",
+              "w": [
+                "buy",
+                "rent",
+                "build",
+                "move",
+                "clean",
+                "sell"
+              ]
+            },
+            {
+              "t": "Tính từ + house",
+              "w": [
+                "big",
+                "small",
+                "new",
+                "old",
+                "detached",
+                "empty"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PEOPLE IN HOUSE",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "all the people living in a house",
+          "vi": "cả nhà",
+          "ex": [
+            {
+              "en": "Be quiet or you'll wake the whole house!",
+              "vi": "Nhỏ tiếng thôi không cả nhà dậy hết!"
+            },
+            {
+              "en": "The whole house was asleep.",
+              "vi": "Cả nhà đã ngủ."
+            }
+          ]
+        },
+        {
+          "gw": "BUILDING FOR USE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a building used for a particular purpose",
+          "vi": "nhà (dùng cho mục đích riêng)",
+          "ex": [
+            {
+              "en": "We went to the opera house.",
+              "vi": "Chúng tôi đến nhà hát."
+            },
+            {
+              "en": "There's a coffee house on the corner.",
+              "vi": "Có một quán cà phê ở góc phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + house",
+              "w": [
+                "opera",
+                "coffee",
+                "guest",
+                "farm",
+                "tree"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "POLITICS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "one of the groups that make laws in some countries",
+          "vi": "viện (quốc hội)",
+          "ex": [
+            {
+              "en": "The bill was passed by both houses.",
+              "vi": "Dự luật được cả hai viện thông qua."
+            },
+            {
+              "en": "He was elected to the House of Commons.",
+              "vi": "Ông được bầu vào Hạ viện Anh."
+            }
+          ]
+        },
+        {
+          "gw": "COMPANY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a company of a particular type",
+          "vi": "hãng, nhà (xuất bản, thời trang)",
+          "ex": [
+            {
+              "en": "She works for a publishing house.",
+              "vi": "Cô ấy làm cho một nhà xuất bản."
+            },
+            {
+              "en": "Chanel is a famous fashion house.",
+              "vi": "Chanel là một hãng thời trang nổi tiếng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on the house",
+          "def": "free, paid for by the restaurant or bar",
+          "vi": "nhà hàng mời, miễn phí",
+          "ex": "The drinks are on the house tonight."
+        },
+        {
+          "p": "move house",
+          "def": "to go to live in a different home (UK)",
+          "vi": "chuyển nhà",
+          "ex": "We're moving house next month."
+        },
+        {
+          "p": "full house",
+          "def": "a theatre or event where all seats are taken",
+          "vi": "kín chỗ",
+          "ex": "The concert played to a full house."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "housed /haʊzd/, housed, housing",
+      "senses": [
+        {
+          "gw": "PROVIDE HOME",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to give someone a place to live; to contain or keep something",
+          "vi": "cung cấp chỗ ở; chứa, đặt (ở đâu)",
+          "ex": [
+            {
+              "en": "The new building will house 200 students.",
+              "vi": "Toà nhà mới sẽ là chỗ ở cho 200 sinh viên."
+            },
+            {
+              "en": "The museum houses many old paintings.",
+              "vi": "Bảo tàng lưu giữ nhiều bức tranh cổ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "housing (n)",
+    "household (n)",
+    "housework (n)",
+    "housewife (n)"
+  ],
+  "syn": [
+    "home",
+    "building",
+    "residence"
+  ],
+  "opp": [],
+  "note": "house = toà nhà, công trình; home = nơi mình sống, tổ ấm. Nói at my house hoặc at home (KHÔNG “at my home house”). Động từ house đọc /haʊz/, khác danh từ /haʊs/. “Việc nhà” là housework (không đếm được), KHÔNG “house works”."
+}

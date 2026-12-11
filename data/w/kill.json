@@ -1,0 +1,136 @@
+{
+  "w": "kill",
+  "uk": "/kɪl/",
+  "us": "/kɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "killed, killed, killing",
+      "senses": [
+        {
+          "gw": "CAUSE DEATH",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to make someone or something die",
+          "vi": "giết, làm chết",
+          "ex": [
+            {
+              "en": "Three people were killed in the crash.",
+              "vi": "Ba người thiệt mạng trong vụ tai nạn."
+            },
+            {
+              "en": "This spray kills insects.",
+              "vi": "Bình xịt này diệt côn trùng."
+            }
+          ],
+          "pat": [
+            "kill sb/sth",
+            "be killed in sth"
+          ]
+        },
+        {
+          "gw": "BE ANGRY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "used to say that someone will be very angry with you (informal)",
+          "vi": "giết (nói quá: giận lắm)",
+          "ex": [
+            {
+              "en": "My mum will kill me if I'm late again.",
+              "vi": "Mẹ tôi sẽ giết tôi mất nếu tôi lại về muộn."
+            }
+          ]
+        },
+        {
+          "gw": "STOP",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to stop or destroy something",
+          "vi": "dập tắt, làm tiêu tan",
+          "ex": [
+            {
+              "en": "The doctor gave her something to kill the pain.",
+              "vi": "Bác sĩ cho cô ấy thuốc giảm đau."
+            },
+            {
+              "en": "The bad news killed our hopes.",
+              "vi": "Tin xấu dập tắt hy vọng của chúng tôi."
+            }
+          ]
+        },
+        {
+          "gw": "HURT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to cause a lot of pain (informal)",
+          "vi": "đau chết đi được",
+          "ex": [
+            {
+              "en": "My feet are killing me.",
+              "vi": "Chân tôi đau chết đi được."
+            }
+          ]
+        },
+        {
+          "gw": "TIME",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "kill time: to do something while you are waiting",
+          "vi": "giết thời gian",
+          "ex": [
+            {
+              "en": "We played cards to kill time at the airport.",
+              "vi": "Chúng tôi chơi bài để giết thời gian ở sân bay."
+            }
+          ],
+          "pat": [
+            "kill time"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "kill two birds with one stone",
+          "def": "to achieve two things with one action",
+          "vi": "một công đôi việc",
+          "ex": "I visited my aunt and did some shopping – killing two birds with one stone."
+        },
+        {
+          "p": "kill sth off",
+          "def": "to destroy something completely",
+          "vi": "tiêu diệt, xoá sổ",
+          "ex": "The cold weather killed off the plants."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "the act of killing an animal, or an animal that has been killed",
+          "vi": "sự giết, con mồi",
+          "ex": [
+            {
+              "en": "The lion returned to its kill.",
+              "vi": "Con sư tử quay về chỗ con mồi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "killer (n)",
+    "killing (n)"
+  ],
+  "syn": [
+    "murder",
+    "destroy"
+  ],
+  "opp": [],
+  "note": "Chết vì tai nạn/chiến tranh dùng bị động: \"He was killed in an accident\" (KHÔNG \"He died by an accident\" hay \"was died\"). kill là làm chết nói chung; murder là cố ý giết người."
+}

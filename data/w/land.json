@@ -1,0 +1,180 @@
+{
+  "w": "land",
+  "uk": "/lænd/",
+  "us": "/lænd/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NOT SEA",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the surface of the Earth that is not covered by water",
+          "vi": "đất liền",
+          "ex": [
+            {
+              "en": "After two weeks at sea, we finally saw land.",
+              "vi": "Sau hai tuần lênh đênh, cuối cùng chúng tôi cũng thấy đất liền."
+            },
+            {
+              "en": "Frogs live on land and in water.",
+              "vi": "Ếch sống cả trên cạn lẫn dưới nước."
+            }
+          ],
+          "pat": [
+            "on land",
+            "by land"
+          ]
+        },
+        {
+          "gw": "AREA",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "an area of ground, especially one used for farming or building",
+          "vi": "đất, đất đai",
+          "ex": [
+            {
+              "en": "They bought a piece of land to build a house.",
+              "vi": "Họ mua một mảnh đất để xây nhà."
+            },
+            {
+              "en": "Most of the land here is used for farming.",
+              "vi": "Phần lớn đất ở đây dùng để trồng trọt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + land",
+              "w": [
+                "buy",
+                "own",
+                "sell",
+                "farm"
+              ]
+            },
+            {
+              "t": "Tính từ + land",
+              "w": [
+                "agricultural",
+                "farm",
+                "private",
+                "empty",
+                "public"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COUNTRY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a country (literary)",
+          "vi": "đất nước, xứ sở",
+          "ex": [
+            {
+              "en": "He returned to his native land after thirty years.",
+              "vi": "Ông trở về quê hương sau ba mươi năm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "by land",
+          "def": "travelling on land, not by sea or air",
+          "vi": "bằng đường bộ",
+          "ex": "The goods were sent by land."
+        },
+        {
+          "p": "land on your feet",
+          "def": "to be lucky and get out of a difficult situation",
+          "vi": "may mắn thoát khỏi khó khăn",
+          "ex": "Don't worry about him – he always lands on his feet."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "landed, landed, landing",
+      "senses": [
+        {
+          "gw": "ARRIVE",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to arrive on the ground after flying",
+          "vi": "hạ cánh",
+          "ex": [
+            {
+              "en": "Our plane landed in Da Nang at 9 p.m.",
+              "vi": "Máy bay của chúng tôi hạ cánh ở Đà Nẵng lúc 9 giờ tối."
+            }
+          ]
+        },
+        {
+          "gw": "FALL",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to come down to the ground after falling or jumping",
+          "vi": "rơi xuống, tiếp đất",
+          "ex": [
+            {
+              "en": "The ball landed on the roof.",
+              "vi": "Quả bóng rơi lên mái nhà."
+            }
+          ],
+          "pat": [
+            "land on/in sth"
+          ]
+        },
+        {
+          "gw": "GET",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to succeed in getting something good, especially a job",
+          "vi": "giành được, kiếm được",
+          "ex": [
+            {
+              "en": "She landed a job with a big company.",
+              "vi": "Cô ấy kiếm được việc ở một công ty lớn."
+            }
+          ]
+        },
+        {
+          "gw": "CAUSE TROUBLE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "land sb in sth: to cause someone to be in a difficult situation",
+          "vi": "đẩy ai vào (rắc rối)",
+          "ex": [
+            {
+              "en": "His jokes landed him in trouble.",
+              "vi": "Những câu đùa của anh ta đã khiến anh ta gặp rắc rối."
+            }
+          ],
+          "pat": [
+            "land sb in sth",
+            "land up somewhere"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "landing (n)",
+    "landscape (n)",
+    "landlord (n)",
+    "landmark (n)"
+  ],
+  "syn": [
+    "ground",
+    "earth",
+    "country"
+  ],
+  "opp": [
+    "sea",
+    "take off"
+  ],
+  "note": "land (đất đai) không đếm được: \"a piece of land\" (KHÔNG \"a land\" khi nói mảnh đất). Máy bay hạ cánh = land; cất cánh = take off."
+}

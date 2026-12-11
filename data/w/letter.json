@@ -1,0 +1,115 @@
+{
+  "w": "letter",
+  "uk": "/ˈlet.ər/",
+  "us": "/ˈlet̬.ɚ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: letters",
+      "senses": [
+        {
+          "gw": "MESSAGE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a written message that you send by post",
+          "vi": "bức thư, lá thư",
+          "ex": [
+            {
+              "en": "I wrote a letter to my grandmother.",
+              "vi": "Tôi viết thư cho bà."
+            },
+            {
+              "en": "Did you get my letter?",
+              "vi": "Bạn nhận được thư của tôi chưa?"
+            },
+            {
+              "en": "The school sent a letter to all parents.",
+              "vi": "Nhà trường gửi thư cho tất cả phụ huynh."
+            }
+          ],
+          "pat": [
+            "a letter to/from sb",
+            "a letter about sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + letter",
+              "w": [
+                "write",
+                "send",
+                "receive",
+                "get",
+                "post",
+                "sign"
+              ]
+            },
+            {
+              "t": "Tính từ/Danh từ + letter",
+              "w": [
+                "formal",
+                "informal",
+                "cover",
+                "thank-you",
+                "love"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SYMBOL",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a written symbol used for a sound in a language",
+          "vi": "chữ cái",
+          "ex": [
+            {
+              "en": "The English alphabet has 26 letters.",
+              "vi": "Bảng chữ cái tiếng Anh có 26 chữ cái."
+            },
+            {
+              "en": "Write your name in capital letters.",
+              "vi": "Viết tên bạn bằng chữ in hoa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + letter",
+              "w": [
+                "capital",
+                "small",
+                "first",
+                "silent",
+                "block"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "to the letter",
+          "def": "doing exactly what you are told",
+          "vi": "răm rắp, đúng từng chữ",
+          "ex": "She followed the instructions to the letter."
+        },
+        {
+          "p": "cover letter",
+          "def": "a letter you send with your CV when you apply for a job",
+          "vi": "thư xin việc (kèm CV)",
+          "ex": "Your cover letter should be short."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lettering (n)"
+  ],
+  "syn": [
+    "message",
+    "note",
+    "character"
+  ],
+  "opp": [],
+  "note": "'Thư điện tử' = email, không dùng 'letter'. 'Chữ in hoa' = capital letters."
+}
