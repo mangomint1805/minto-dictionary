@@ -1,0 +1,203 @@
+{
+  "w": "step",
+  "uk": "/step/",
+  "us": "/step/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: steps",
+      "senses": [
+        {
+          "gw": "MOVEMENT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "the act of putting one foot in front of the other when walking",
+          "vi": "bước, bước chân",
+          "ex": [
+            {
+              "en": "She took a step forward.",
+              "vi": "Cô ấy bước lên một bước."
+            },
+            {
+              "en": "I heard steps outside the door.",
+              "vi": "Tôi nghe tiếng bước chân ngoài cửa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + step",
+              "w": [
+                "take",
+                "hear"
+              ]
+            },
+            {
+              "t": "Tính từ + step",
+              "w": [
+                "first",
+                "small",
+                "big",
+                "backward"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STAGE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "one of a series of things that you do to achieve something",
+          "vi": "bước, giai đoạn",
+          "ex": [
+            {
+              "en": "Follow these steps to install the app.",
+              "vi": "Làm theo các bước sau để cài ứng dụng."
+            },
+            {
+              "en": "Winning the semi-final was a big step towards the title.",
+              "vi": "Thắng bán kết là một bước tiến lớn tới chức vô địch."
+            }
+          ],
+          "pat": [
+            "step towards sth",
+            "step by step"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + step",
+              "w": [
+                "first",
+                "next",
+                "important",
+                "big",
+                "major"
+              ]
+            },
+            {
+              "t": "Động từ + step",
+              "w": [
+                "take",
+                "follow",
+                "complete"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STAIR",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "one of a set of surfaces you walk on to go up or down",
+          "vi": "bậc (thang, thềm)",
+          "ex": [
+            {
+              "en": "She sat on the front steps.",
+              "vi": "Cô ấy ngồi trên bậc thềm trước nhà."
+            },
+            {
+              "en": "Mind the step!",
+              "vi": "Cẩn thận bậc thang!"
+            }
+          ]
+        },
+        {
+          "gw": "ACTION",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an action taken to deal with a problem",
+          "vi": "biện pháp",
+          "ex": [
+            {
+              "en": "The government is taking steps to reduce pollution.",
+              "vi": "Chính phủ đang có biện pháp giảm ô nhiễm."
+            }
+          ],
+          "pat": [
+            "take steps to do sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "step by step",
+          "def": "doing one thing after another",
+          "vi": "từng bước một",
+          "ex": "Let's go through the process step by step."
+        },
+        {
+          "p": "watch your step",
+          "def": "to be careful where you walk; to be careful how you behave",
+          "vi": "cẩn thận (bước đi; cách cư xử)",
+          "ex": "Watch your step – the floor is wet."
+        },
+        {
+          "p": "in step / out of step",
+          "def": "doing things the same way as / differently from others",
+          "vi": "đồng bộ / lệch nhịp",
+          "ex": "His ideas are out of step with modern thinking."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "stepped, stepped, stepping",
+      "senses": [
+        {
+          "gw": "MOVE FOOT",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to put your foot down or move a short distance",
+          "vi": "bước, giẫm",
+          "ex": [
+            {
+              "en": "Step inside, please.",
+              "vi": "Mời vào trong."
+            },
+            {
+              "en": "Ouch! You stepped on my foot!",
+              "vi": "Ái! Bạn giẫm lên chân tôi!"
+            }
+          ],
+          "pat": [
+            "step on/in sth",
+            "step forward/back/aside"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "step down",
+          "def": "to leave an important job",
+          "vi": "từ chức",
+          "ex": "The CEO stepped down last month."
+        },
+        {
+          "p": "step in",
+          "def": "to become involved to help or stop something",
+          "vi": "can thiệp",
+          "ex": "The teacher stepped in to stop the fight."
+        },
+        {
+          "p": "step up",
+          "def": "to increase the amount or speed of something",
+          "vi": "đẩy mạnh, tăng cường",
+          "ex": "Police have stepped up security."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "footstep (n)",
+    "stepmother (n)",
+    "stepfather (n)"
+  ],
+  "syn": [
+    "pace",
+    "stage",
+    "stair",
+    "measure"
+  ],
+  "opp": [],
+  "note": "Nói \"take a step\" (bước một bước), \"take steps to do sth\" (có biện pháp), không nói \"make steps\"."
+}

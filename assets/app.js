@@ -9,6 +9,8 @@
   function J(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
   function S(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var CAP = /^(january|february|march|april|may|june|july|august|september|october|november|december|monday|tuesday|wednesday|thursday|friday|saturday|sunday|english|british|american|german|french|chinese|japanese|vietnamese|england|china|japan|america|europe|european|asia|asian|africa|african|christmas|internet)$/;
+  function disp(w, d) { if (w === 'china' && d) return 'China / china'; if (w === 'may' || w === 'march') return w; return CAP.test(w) ? w.charAt(0).toUpperCase() + w.slice(1) : w; }
   function link(w) { return '?w=' + encodeURIComponent(w); }
   function toast(m) { var t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = m; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 2200); }
   function norm(s) { return String(s || '').toLowerCase().trim().replace(/\s+/g, ' '); }
@@ -94,14 +96,14 @@
   function words(list) { return (list || []).map(function (x) { var w = x.replace(/\s*\(.*\)\s*$/, '').trim(); return HAS[w.toLowerCase()] ? '<a href="' + link(w.toLowerCase()) + '">' + esc(x) + '</a>' : '<span style="margin-right:8px">' + esc(x) + '</span>'; }).join(' '); }
   function renderRich(d) {
     var saved = !!cards()[d.w];
-    var h = '<article><header class="head"><h1>' + esc(d.w) + '</h1><div class="prons">' +
+    var h = '<article><header class="head"><h1>' + esc(disp(d.w, 1)) + '</h1><div class="prons">' +
       '<span class="pron"><span class="rg">UK</span><button class="say uk" type="button" data-say="' + esc(d.w) + '" data-rg="uk" aria-label="Nghe giọng Anh">🔊</button><span class="ipa">' + esc(d.uk) + '</span></span>' +
       '<span class="pron"><span class="rg">US</span><button class="say" type="button" data-say="' + esc(d.w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">🔊</button><span class="ipa">' + esc(d.us) + '</span></span>' +
       '<span class="lvl ' + esc(d.lv) + '" title="Bậc CEFR">' + esc(d.lv) + '</span></div>' +
       '<div class="tools"><button class="btn' + (saved ? ' on' : '') + '" type="button" id="sv">' + (saved ? '★ Đã lưu' : '☆ Lưu flashcard') + '</button><a class="btn" href="https://mangomint1805.github.io/cam/flashcards.html">🃏 Ôn flashcard</a></div>' +
       (d.entries.length > 1 ? '<nav class="posnav" aria-label="Từ loại">' + d.entries.map(function (e, i) { return '<a href="#p' + i + '">' + esc(e.pos) + '</a>'; }).join('') + '</nav>' : '') + '</header>';
     d.entries.forEach(function (e, i) {
-      h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(d.w) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + (e.forms ? '<span class="forms">' + esc(e.forms) + '</span>' : '') + '</div>';
+      h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(disp(d.w)) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + (e.forms ? '<span class="forms">' + esc(e.forms) + '</span>' : '') + '</div>';
       h += e.senses.map(function (s, j) { return senseHtml(s, j, e.senses.length); }).join('');
       if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { return '<div class="phr"><b>' + esc(p.p) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
       h += '</section>';
