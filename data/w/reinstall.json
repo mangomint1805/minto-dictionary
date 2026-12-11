@@ -1,0 +1,60 @@
+{
+  "w": "reinstall",
+  "uk": "/ˌriː.ɪnˈstɔːl/",
+  "us": "/ˌriː.ɪnˈstɑːl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "reinstalled, reinstalled, reinstalling",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to put a computer program onto a computer or phone again, often to fix a problem",
+          "vi": "cài đặt lại (phần mềm)",
+          "ex": [
+            {
+              "en": "If the app keeps crashing, try deleting it and reinstalling it.",
+              "vi": "Nếu ứng dụng cứ bị treo, hãy thử xóa đi rồi cài lại."
+            },
+            {
+              "en": "The technician reinstalled the operating system on my laptop.",
+              "vi": "Kỹ thuật viên đã cài lại hệ điều hành cho máy tính xách tay của tôi."
+            }
+          ]
+        },
+        {
+          "gw": "EQUIPMENT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put a piece of equipment or furniture back in position",
+          "vi": "lắp đặt lại",
+          "ex": [
+            {
+              "en": "The old lights were removed and reinstalled after the ceiling was painted.",
+              "vi": "Đèn cũ được tháo xuống và lắp lại sau khi trần nhà được sơn."
+            },
+            {
+              "en": "Workers will reinstall the air conditioner next week.",
+              "vi": "Thợ sẽ lắp đặt lại máy lạnh vào tuần sau."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "install (v)",
+    "installation (n)",
+    "reinstallation (n)"
+  ],
+  "syn": [
+    "reload",
+    "reset"
+  ],
+  "opp": [
+    "uninstall"
+  ]
+}

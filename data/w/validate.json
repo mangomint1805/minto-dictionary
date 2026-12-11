@@ -1,0 +1,113 @@
+{
+  "w": "validate",
+  "uk": "/ˈvæl.ɪ.deɪt/",
+  "us": "/ˈvæl.ə.deɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "validated, validated, validating",
+      "senses": [
+        {
+          "gw": "PROVE TRUE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to prove that something is true or correct",
+          "vi": "xác nhận, chứng thực (là đúng)",
+          "ex": [
+            {
+              "en": "Further research is needed to validate these results.",
+              "vi": "Cần thêm nghiên cứu để xác nhận những kết quả này."
+            },
+            {
+              "en": "The data validated our theory.",
+              "vi": "Dữ liệu đã chứng thực giả thuyết của chúng tôi."
+            },
+            {
+              "en": "The system validates your email address before sending.",
+              "vi": "Hệ thống kiểm tra tính hợp lệ của địa chỉ email trước khi gửi."
+            }
+          ],
+          "col": [
+            {
+              "t": "validate + danh từ",
+              "w": [
+                "results",
+                "data",
+                "a theory",
+                "findings",
+                "a method"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MAKE OFFICIAL",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make a document, ticket, etc. officially acceptable, often by stamping or checking it",
+          "vi": "làm cho có hiệu lực, xác thực (vé, giấy tờ)",
+          "ex": [
+            {
+              "en": "Please validate your ticket before boarding the train.",
+              "vi": "Vui lòng xác thực vé trước khi lên tàu."
+            },
+            {
+              "en": "The parking ticket must be validated at reception.",
+              "vi": "Vé gửi xe phải được xác nhận tại quầy lễ tân."
+            },
+            {
+              "en": "The contract is not valid until it has been validated by both parties.",
+              "vi": "Hợp đồng chỉ có hiệu lực khi được cả hai bên xác nhận."
+            }
+          ],
+          "col": [
+            {
+              "t": "validate + danh từ",
+              "w": [
+                "a ticket",
+                "a passport",
+                "a document",
+                "parking"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FEELINGS",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make someone feel that their ideas or feelings are reasonable and worth taking seriously",
+          "vi": "công nhận, thừa nhận (cảm xúc, giá trị của ai)",
+          "ex": [
+            {
+              "en": "Good teachers validate their students' feelings.",
+              "vi": "Giáo viên giỏi biết công nhận cảm xúc của học sinh."
+            },
+            {
+              "en": "Winning the award validated years of hard work.",
+              "vi": "Giành giải thưởng là sự công nhận cho bao năm làm việc chăm chỉ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "valid (adj)",
+    "validity (n)",
+    "validation (n)",
+    "invalidate (v)"
+  ],
+  "syn": [
+    "confirm",
+    "verify",
+    "prove",
+    "authenticate"
+  ],
+  "opp": [
+    "invalidate",
+    "disprove"
+  ],
+  "note": "valid là tính từ (còn hiệu lực, hợp lệ), validate là động từ (làm cho hợp lệ/xác nhận). Ví dụ: Your passport is valid. ≠ Validate your ticket."
+}

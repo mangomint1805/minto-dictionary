@@ -1,0 +1,82 @@
+{
+  "w": "diagnostic",
+  "uk": "/ˌdaɪ.əɡˈnɒs.tɪk/",
+  "us": "/ˌdaɪ.əɡˈnɑː.stɪk/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FINDING PROBLEMS",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "used for finding out what is wrong with someone or something, or what level someone is at",
+          "vi": "(thuộc) chẩn đoán; để đánh giá, kiểm tra",
+          "ex": [
+            {
+              "en": "The hospital has bought new diagnostic equipment.",
+              "vi": "Bệnh viện đã mua thiết bị chẩn đoán mới."
+            },
+            {
+              "en": "All students take a diagnostic test at the start of the course.",
+              "vi": "Tất cả học viên làm một bài kiểm tra đánh giá năng lực khi bắt đầu khóa học."
+            },
+            {
+              "en": "The mechanic used a diagnostic tool to check the engine.",
+              "vi": "Thợ máy dùng một dụng cụ chẩn đoán để kiểm tra động cơ."
+            }
+          ],
+          "col": [
+            {
+              "t": "diagnostic + danh từ",
+              "w": [
+                "test",
+                "tool",
+                "equipment",
+                "check",
+                "procedure"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: diagnostics",
+      "senses": [
+        {
+          "gw": "TEST",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a test or computer program used to find a problem, especially in a machine or computer",
+          "vi": "chương trình/bài kiểm tra tìm lỗi",
+          "ex": [
+            {
+              "en": "The technician ran a diagnostic on my laptop.",
+              "vi": "Kỹ thuật viên đã chạy chương trình kiểm tra lỗi trên máy tính của tôi."
+            },
+            {
+              "en": "Run the diagnostics to find out why the printer isn't working.",
+              "vi": "Hãy chạy kiểm tra lỗi để tìm hiểu tại sao máy in không hoạt động."
+            }
+          ],
+          "pat": [
+            "run a diagnostic on sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "diagnose (v)",
+    "diagnosis (n)"
+  ],
+  "syn": [
+    "analytical",
+    "investigative"
+  ],
+  "opp": [],
+  "note": "Diagnostic test trong lớp học là bài kiểm tra đầu vào/đánh giá trình độ, không phải bài thi lấy điểm."
+}

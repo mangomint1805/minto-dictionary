@@ -1,0 +1,76 @@
+{
+  "w": "regression",
+  "uk": "/rɪˈɡreʃ.ən/",
+  "us": "/rɪˈɡreʃ.ən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: regressions",
+      "senses": [
+        {
+          "gw": "GOING BACK",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "a return to an earlier and usually worse or less developed condition",
+          "vi": "sự thụt lùi, sự quay về tình trạng kém hơn",
+          "ex": [
+            {
+              "en": "Some experts saw the new law as a regression in workers' rights.",
+              "vi": "Một số chuyên gia coi luật mới là bước thụt lùi về quyền lợi của người lao động."
+            },
+            {
+              "en": "After the stressful move, the child showed signs of regression.",
+              "vi": "Sau lần chuyển nhà căng thẳng, đứa trẻ có dấu hiệu thoái lùi."
+            }
+          ],
+          "pat": [
+            "regression to/into sth"
+          ]
+        },
+        {
+          "gw": "STATISTICS",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a method in statistics for measuring how one thing changes when another thing changes",
+          "vi": "(thống kê) hồi quy",
+          "ex": [
+            {
+              "en": "The researchers used regression to study the link between income and health.",
+              "vi": "Các nhà nghiên cứu dùng phương pháp hồi quy để nghiên cứu mối liên hệ giữa thu nhập và sức khỏe."
+            }
+          ],
+          "col": [
+            {
+              "t": "Từ + regression",
+              "w": [
+                "linear",
+                "multiple"
+              ]
+            },
+            {
+              "t": "regression + danh từ",
+              "w": [
+                "analysis",
+                "model"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "regress (v)",
+    "regressive (adj)"
+  ],
+  "syn": [
+    "decline",
+    "deterioration",
+    "relapse"
+  ],
+  "opp": [
+    "progress",
+    "improvement"
+  ]
+}

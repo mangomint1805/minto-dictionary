@@ -1,0 +1,55 @@
+{
+  "w": "barcode",
+  "uk": "/ˈbɑː.kəʊd/",
+  "us": "/ˈbɑːr.koʊd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: barcodes",
+      "senses": [
+        {
+          "gw": "ON PRODUCTS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a group of black lines printed on a product, which a machine reads to find its price and other information",
+          "vi": "mã vạch",
+          "ex": [
+            {
+              "en": "The cashier scanned the barcode on each item.",
+              "vi": "Nhân viên thu ngân quét mã vạch trên từng món hàng."
+            },
+            {
+              "en": "Every package has a barcode so it can be tracked.",
+              "vi": "Mỗi kiện hàng đều có mã vạch để theo dõi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + barcode",
+              "w": [
+                "scan",
+                "read",
+                "print"
+              ]
+            },
+            {
+              "t": "barcode + danh từ",
+              "w": [
+                "scanner",
+                "reader",
+                "label"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "bar code"
+  ],
+  "opp": [],
+  "note": "Mã QR là QR code, không phải barcode. Có thể viết bar code."
+}

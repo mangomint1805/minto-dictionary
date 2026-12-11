@@ -1,0 +1,86 @@
+{
+  "w": "workspace",
+  "uk": "/ˈwɜːk.speɪs/",
+  "us": "/ˈwɝːk.speɪs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: workspaces",
+      "senses": [
+        {
+          "gw": "AREA",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "an area, room or desk where someone works, or space in a building for people to work in",
+          "vi": "không gian làm việc, chỗ làm việc",
+          "ex": [
+            {
+              "en": "Keep your workspace tidy so you can find things quickly.",
+              "vi": "Hãy giữ chỗ làm việc gọn gàng để tìm đồ nhanh hơn."
+            },
+            {
+              "en": "The building offers shared workspace for small businesses.",
+              "vi": "Tòa nhà cung cấp không gian làm việc chung cho các doanh nghiệp nhỏ."
+            },
+            {
+              "en": "Each employee has their own workspace with a desk and a lamp.",
+              "vi": "Mỗi nhân viên có chỗ làm việc riêng với bàn và đèn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + workspace",
+              "w": [
+                "shared",
+                "open",
+                "quiet",
+                "flexible",
+                "comfortable"
+              ]
+            },
+            {
+              "t": "Động từ + workspace",
+              "w": [
+                "rent",
+                "share",
+                "organize",
+                "set up"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a part of a computer program or online service where a group of people can keep and share their files and work together",
+          "vi": "không gian làm việc (trên phần mềm/mạng)",
+          "ex": [
+            {
+              "en": "I've invited you to our team's online workspace.",
+              "vi": "Tôi đã mời bạn vào không gian làm việc trực tuyến của nhóm."
+            },
+            {
+              "en": "All project files are saved in the shared workspace.",
+              "vi": "Mọi tệp dự án đều được lưu trong không gian làm việc chung."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "work (n)",
+    "space (n)",
+    "workplace (n)",
+    "workstation (n)"
+  ],
+  "syn": [
+    "office",
+    "workplace",
+    "workstation"
+  ],
+  "opp": [],
+  "note": "workspace = chỗ/khu vực bạn ngồi làm việc; workplace = nơi làm việc nói chung (công ty, văn phòng)."
+}

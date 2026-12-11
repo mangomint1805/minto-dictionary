@@ -1,0 +1,75 @@
+{
+  "w": "unprotected",
+  "uk": "/ˌʌn.prəˈtek.tɪd/",
+  "us": "/ˌʌn.prəˈtek.tɪd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT SAFE",
+          "lv": "C1",
+          "def": "not kept safe from harm, damage or attack",
+          "vi": "không được bảo vệ, không có che chắn",
+          "ex": [
+            {
+              "en": "Never leave your laptop unprotected in a public place.",
+              "vi": "Đừng bao giờ để laptop không ai trông ở nơi công cộng."
+            },
+            {
+              "en": "Your skin is unprotected if you forget to put on sunscreen.",
+              "vi": "Da bạn sẽ không được bảo vệ nếu bạn quên bôi kem chống nắng."
+            },
+            {
+              "en": "Many of the old buildings are unprotected by law.",
+              "vi": "Nhiều tòa nhà cổ không được pháp luật bảo vệ."
+            }
+          ],
+          "col": [
+            {
+              "t": "unprotected + danh từ",
+              "w": [
+                "area",
+                "file",
+                "network",
+                "skin",
+                "workers"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "def": "(of a computer file or system) not having a password or other security",
+          "vi": "(máy tính, tệp) không có bảo mật, không đặt mật khẩu",
+          "ex": [
+            {
+              "en": "The data was stored on an unprotected server.",
+              "vi": "Dữ liệu được lưu trên một máy chủ không có bảo mật."
+            },
+            {
+              "en": "Hackers can easily get into unprotected Wi-Fi networks.",
+              "vi": "Tin tặc có thể dễ dàng xâm nhập mạng Wi-Fi không đặt mật khẩu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "protect (v)",
+    "protection (n)",
+    "protected (adj)"
+  ],
+  "syn": [
+    "exposed",
+    "vulnerable",
+    "unguarded"
+  ],
+  "opp": [
+    "protected",
+    "safe"
+  ]
+}

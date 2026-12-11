@@ -1,0 +1,57 @@
+{
+  "w": "reconfigure",
+  "uk": "/ˌriː.kənˈfɪɡ.ər/",
+  "us": "/ˌriː.kənˈfɪɡ.jɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "reconfigured, reconfigured, reconfiguring",
+      "senses": [
+        {
+          "gw": "CHANGE SETUP",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to change the way the parts of something, such as a computer system or a room, are arranged or set up",
+          "vi": "cấu hình lại, sắp xếp lại",
+          "ex": [
+            {
+              "en": "You may need to reconfigure your router after the update.",
+              "vi": "Bạn có thể cần cấu hình lại bộ định tuyến sau khi cập nhật."
+            },
+            {
+              "en": "The office was reconfigured to create more meeting rooms.",
+              "vi": "Văn phòng được bố trí lại để có thêm phòng họp."
+            },
+            {
+              "en": "The airline reconfigured its planes to add more seats.",
+              "vi": "Hãng bay đã sắp xếp lại khoang máy bay để thêm ghế."
+            }
+          ],
+          "col": [
+            {
+              "t": "reconfigure + danh từ",
+              "w": [
+                "system",
+                "network",
+                "settings",
+                "space"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "configure (v)",
+    "configuration (n)",
+    "reconfiguration (n)"
+  ],
+  "syn": [
+    "rearrange",
+    "reorganize",
+    "reset"
+  ],
+  "opp": []
+}

@@ -1,0 +1,81 @@
+{
+  "w": "analytics",
+  "uk": "/ˌæn.əˈlɪt.ɪks/",
+  "us": "/ˌæn.əˈlɪt̬.ɪks/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "STUDYING DATA",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the process of studying large amounts of data to find useful patterns and information, usually with computers",
+          "vi": "phân tích dữ liệu",
+          "ex": [
+            {
+              "en": "The company uses data analytics to understand what customers buy.",
+              "vi": "Công ty dùng phân tích dữ liệu để hiểu khách hàng mua gì."
+            },
+            {
+              "en": "She works in the analytics team at a bank.",
+              "vi": "Cô ấy làm trong nhóm phân tích dữ liệu của một ngân hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ / tính từ + analytics",
+              "w": [
+                "data",
+                "web",
+                "business",
+                "marketing",
+                "predictive"
+              ]
+            },
+            {
+              "t": "analytics + danh từ",
+              "w": [
+                "tool",
+                "software",
+                "team",
+                "platform"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RESULTS",
+          "lv": "C1",
+          "gram": "[plural]",
+          "def": "the information and numbers that come from this kind of study, for example about visitors to a website",
+          "vi": "số liệu phân tích, số liệu thống kê",
+          "ex": [
+            {
+              "en": "Our website analytics show that most visitors use phones.",
+              "vi": "Số liệu phân tích website cho thấy phần lớn khách truy cập dùng điện thoại."
+            },
+            {
+              "en": "Check the analytics before you plan the next campaign.",
+              "vi": "Hãy xem số liệu thống kê trước khi lên kế hoạch cho chiến dịch tiếp theo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "analyse (v)",
+    "analysis (n)",
+    "analyst (n)",
+    "analytical (adj)"
+  ],
+  "syn": [
+    "data analysis",
+    "statistics"
+  ],
+  "opp": [],
+  "note": "analytics có -s nhưng thường là danh từ không đếm được; có thể đi với động từ số ít hoặc số nhiều. Đừng nhầm với analysis (sự phân tích nói chung) hay analyst (người phân tích)."
+}

@@ -1,0 +1,96 @@
+{
+  "w": "installment",
+  "uk": "/ɪnˈstɔːl.mənt/",
+  "us": "/ɪnˈstɑːl.mənt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: installments",
+      "senses": [
+        {
+          "gw": "PAYMENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "one of several regular payments that you make over a period of time until you have paid the whole amount",
+          "vi": "khoản trả góp, đợt thanh toán",
+          "ex": [
+            {
+              "en": "You can pay for the laptop in 12 monthly installments.",
+              "vi": "Bạn có thể trả góp chiếc laptop trong 12 tháng."
+            },
+            {
+              "en": "The first installment is due on 1 March.",
+              "vi": "Đợt thanh toán đầu tiên đến hạn vào ngày 1 tháng 3."
+            },
+            {
+              "en": "They missed two installments on their car loan.",
+              "vi": "Họ đã trễ hai kỳ trả góp khoản vay mua xe."
+            }
+          ],
+          "pat": [
+            "pay (for sth) in installments",
+            "an installment on sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + installment",
+              "w": [
+                "monthly",
+                "first",
+                "final",
+                "equal"
+              ]
+            },
+            {
+              "t": "Động từ + installment",
+              "w": [
+                "pay",
+                "miss",
+                "make"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PART OF STORY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "one of several parts of a story, series, etc. that are published or shown separately",
+          "vi": "phần, tập (của truyện, phim, loạt bài)",
+          "ex": [
+            {
+              "en": "The final installment of the series comes out next year.",
+              "vi": "Phần cuối của loạt phim sẽ ra mắt vào năm sau."
+            },
+            {
+              "en": "I'm waiting for the next installment of the manga.",
+              "vi": "Tôi đang chờ chương tiếp theo của bộ truyện tranh."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + installment",
+              "w": [
+                "latest",
+                "next",
+                "final",
+                "second"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "install (v)"
+  ],
+  "syn": [
+    "payment",
+    "episode",
+    "part"
+  ],
+  "opp": [],
+  "note": "Anh-Mỹ viết installment, Anh-Anh viết instalment (một chữ l). Nghĩa trả góp: \"pay in installments\" (KHÔNG nói \"pay by installment\")."
+}

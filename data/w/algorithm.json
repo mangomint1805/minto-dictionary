@@ -1,0 +1,64 @@
+{
+  "w": "algorithm",
+  "uk": "/ˈæl.ɡə.rɪ.ðəm/",
+  "us": "/ˈæl.ɡə.rɪ.ðəm/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: algorithms",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a set of steps or rules that a computer follows to solve a problem or make a decision",
+          "vi": "thuật toán",
+          "ex": [
+            {
+              "en": "The app uses an algorithm to suggest songs you might like.",
+              "vi": "Ứng dụng dùng thuật toán để gợi ý bài hát bạn có thể thích."
+            },
+            {
+              "en": "Social media algorithms decide which posts we see.",
+              "vi": "Thuật toán mạng xã hội quyết định chúng ta thấy những bài đăng nào."
+            },
+            {
+              "en": "Engineers are working to improve the search algorithm.",
+              "vi": "Các kỹ sư đang cải thiện thuật toán tìm kiếm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + algorithm",
+              "w": [
+                "complex",
+                "simple",
+                "search",
+                "machine-learning"
+              ]
+            },
+            {
+              "t": "Động từ + algorithm",
+              "w": [
+                "use",
+                "develop",
+                "design",
+                "train"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "algorithmic (adj)"
+  ],
+  "syn": [
+    "procedure",
+    "formula"
+  ],
+  "opp": [],
+  "note": "Phát âm /ˈæl.ɡə.rɪ.ðəm/: âm 'th' là /ð/ như trong this, không đọc 'rít-thừm'."
+}

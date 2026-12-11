@@ -1,0 +1,76 @@
+{
+  "w": "downtime",
+  "uk": "/ˈdaʊn.taɪm/",
+  "us": "/ˈdaʊn.taɪm/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "NOT WORKING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "a period of time when a machine or computer system is not working or cannot be used",
+          "vi": "thời gian ngừng hoạt động",
+          "ex": [
+            {
+              "en": "The website will have two hours of downtime for maintenance tonight.",
+              "vi": "Tối nay trang web sẽ ngừng hoạt động hai tiếng để bảo trì."
+            },
+            {
+              "en": "The new machines should help us reduce downtime in the factory.",
+              "vi": "Máy móc mới sẽ giúp chúng tôi giảm thời gian ngừng máy trong nhà máy."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + downtime",
+              "w": [
+                "reduce",
+                "minimize",
+                "avoid",
+                "cause"
+              ]
+            },
+            {
+              "t": "Tính từ + downtime",
+              "w": [
+                "scheduled",
+                "planned",
+                "unplanned"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RELAXING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "time when you are not working or busy and can relax",
+          "vi": "thời gian rảnh, thời gian nghỉ ngơi",
+          "ex": [
+            {
+              "en": "I spend most of my downtime reading or watching films.",
+              "vi": "Tôi dành phần lớn thời gian rảnh để đọc sách hoặc xem phim."
+            },
+            {
+              "en": "Everyone needs some downtime after a busy week.",
+              "vi": "Ai cũng cần nghỉ ngơi một chút sau một tuần bận rộn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "break",
+    "free time",
+    "rest"
+  ],
+  "opp": [
+    "uptime"
+  ]
+}

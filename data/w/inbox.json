@@ -1,0 +1,76 @@
+{
+  "w": "inbox",
+  "uk": "/ˈɪn.bɒks/",
+  "us": "/ˈɪn.bɑːks/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: inboxes",
+      "senses": [
+        {
+          "gw": "EMAIL",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the place on a computer or phone where new emails or messages arrive",
+          "vi": "hộp thư đến",
+          "ex": [
+            {
+              "en": "I have over 200 unread emails in my inbox.",
+              "vi": "Tôi có hơn 200 email chưa đọc trong hộp thư đến."
+            },
+            {
+              "en": "Please check your inbox for the confirmation email.",
+              "vi": "Vui lòng kiểm tra hộp thư đến để xem email xác nhận."
+            },
+            {
+              "en": "The report should arrive in your inbox by noon.",
+              "vi": "Báo cáo sẽ đến hộp thư của bạn trước buổi trưa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + inbox",
+              "w": [
+                "check",
+                "clear",
+                "empty",
+                "fill up"
+              ]
+            },
+            {
+              "t": "inbox + giới từ",
+              "w": [
+                "in your inbox",
+                "into sb's inbox"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON A DESK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a container on a desk where letters and documents that need to be dealt with are put",
+          "vi": "khay đựng giấy tờ cần xử lý",
+          "ex": [
+            {
+              "en": "Leave the forms in my inbox and I'll sign them later.",
+              "vi": "Cứ để các mẫu đơn vào khay của tôi, lát nữa tôi ký."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "outbox (n)"
+  ],
+  "syn": [
+    "in-tray"
+  ],
+  "opp": [
+    "outbox"
+  ],
+  "note": "Anh-Anh có thể gọi khay giấy tờ trên bàn là \"in-tray\". Nói \"in my inbox\" (KHÔNG dùng \"on my inbox\")."
+}

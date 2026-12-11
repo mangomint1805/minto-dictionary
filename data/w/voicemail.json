@@ -1,0 +1,90 @@
+{
+  "w": "voicemail",
+  "uk": "/ˈvɔɪs.meɪl/",
+  "us": "/ˈvɔɪs.meɪl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: voicemails",
+      "senses": [
+        {
+          "gw": "SYSTEM",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "a phone system that records spoken messages when the person you call does not answer",
+          "vi": "hộp thư thoại, dịch vụ thư thoại",
+          "ex": [
+            {
+              "en": "I called her twice, but it went straight to voicemail.",
+              "vi": "Tôi gọi cô ấy hai lần nhưng đều bị chuyển thẳng vào hộp thư thoại."
+            },
+            {
+              "en": "Please check your voicemail when you get back to the office.",
+              "vi": "Khi về văn phòng, vui lòng kiểm tra hộp thư thoại."
+            },
+            {
+              "en": "Our voicemail is available 24 hours a day.",
+              "vi": "Hệ thống thư thoại của chúng tôi hoạt động 24 giờ mỗi ngày."
+            }
+          ],
+          "pat": [
+            "go to voicemail",
+            "on sb's voicemail"
+          ],
+          "col": [
+            {
+              "t": "Động từ + voicemail",
+              "w": [
+                "check",
+                "go to",
+                "set up",
+                "get"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MESSAGE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a spoken message that someone leaves on a phone system",
+          "vi": "tin nhắn thoại",
+          "ex": [
+            {
+              "en": "I left a voicemail asking him to call me back.",
+              "vi": "Tôi để lại tin nhắn thoại nhờ anh ấy gọi lại."
+            },
+            {
+              "en": "She had three voicemails from the client.",
+              "vi": "Cô ấy có ba tin nhắn thoại từ khách hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + voicemail",
+              "w": [
+                "leave",
+                "listen to",
+                "get",
+                "delete",
+                "return"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "voice (n)",
+    "mail (n)",
+    "email (n)"
+  ],
+  "syn": [
+    "answering machine",
+    "voice message"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong TOEIC Part 4 (\"This is a message for…\"). Nói \"leave a voicemail/message\", KHÔNG nói \"send a voicemail\" khi gọi nhỡ."
+}

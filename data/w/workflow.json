@@ -1,0 +1,81 @@
+{
+  "w": "workflow",
+  "uk": "/ˈwɜːk.fləʊ/",
+  "us": "/ˈwɝːk.floʊ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: workflows",
+      "senses": [
+        {
+          "gw": "ORDER OF STEPS",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the order of the stages in a piece of work, from the beginning to the end, and the way work moves between people or teams",
+          "vi": "quy trình làm việc, luồng công việc",
+          "ex": [
+            {
+              "en": "The new software will improve our workflow and save time.",
+              "vi": "Phần mềm mới sẽ cải thiện quy trình làm việc và tiết kiệm thời gian."
+            },
+            {
+              "en": "Let's review the approval workflow for expense reports.",
+              "vi": "Hãy xem lại quy trình phê duyệt báo cáo chi phí."
+            },
+            {
+              "en": "Too many meetings can interrupt the team's workflow.",
+              "vi": "Quá nhiều cuộc họp có thể làm gián đoạn luồng công việc của nhóm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + workflow",
+              "w": [
+                "improve",
+                "streamline",
+                "manage",
+                "automate",
+                "disrupt"
+              ]
+            },
+            {
+              "t": "Tính từ + workflow",
+              "w": [
+                "efficient",
+                "smooth",
+                "daily",
+                "digital"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AMOUNT OF WORK",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the amount of work that comes in and has to be done over a period of time",
+          "vi": "lượng công việc (đổ về)",
+          "ex": [
+            {
+              "en": "We hire extra staff to handle the workflow in December.",
+              "vi": "Chúng tôi thuê thêm nhân viên để xử lý lượng công việc vào tháng Mười Hai."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "work (n)",
+    "flow (n)",
+    "workload (n)"
+  ],
+  "syn": [
+    "process",
+    "procedure",
+    "system"
+  ],
+  "opp": [],
+  "note": "Đừng nhầm với workload (khối lượng việc một người phải làm). workflow nhấn vào cách các bước nối tiếp nhau."
+}

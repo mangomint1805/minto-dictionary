@@ -1,0 +1,76 @@
+{
+  "w": "correlate",
+  "uk": "/ˈkɒr.ə.leɪt/",
+  "us": "/ˈkɔːr.ə.leɪt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "correlated, correlated, correlating",
+      "senses": [
+        {
+          "gw": "CONNECTED",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "if two things correlate, there is a connection between them, so that when one changes, the other changes too",
+          "vi": "tương quan, có liên hệ với nhau",
+          "ex": [
+            {
+              "en": "Income often correlates with level of education.",
+              "vi": "Thu nhập thường có tương quan với trình độ học vấn."
+            },
+            {
+              "en": "Sleep quality was found to correlate closely with mood.",
+              "vi": "Chất lượng giấc ngủ được phát hiện có liên hệ chặt chẽ với tâm trạng."
+            },
+            {
+              "en": "Exam results correlate strongly with attendance.",
+              "vi": "Kết quả thi có tương quan mạnh với việc đi học đầy đủ."
+            }
+          ],
+          "pat": [
+            "correlate with sth",
+            "be correlated with sth"
+          ],
+          "col": [
+            {
+              "t": "correlate + trạng từ",
+              "w": [
+                "strongly",
+                "closely",
+                "positively",
+                "negatively"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPARE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to compare two or more sets of information to show the connection between them",
+          "vi": "đối chiếu, so sánh tương quan",
+          "ex": [
+            {
+              "en": "Researchers correlated the survey results with sales figures.",
+              "vi": "Các nhà nghiên cứu đối chiếu kết quả khảo sát với số liệu bán hàng."
+            }
+          ],
+          "pat": [
+            "correlate sth with sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "correlation (n)"
+  ],
+  "syn": [
+    "connect",
+    "relate",
+    "link"
+  ],
+  "opp": [],
+  "note": "Đi với giới từ with: correlate with sth. Tương quan không có nghĩa là nguyên nhân (correlation is not causation)."
+}

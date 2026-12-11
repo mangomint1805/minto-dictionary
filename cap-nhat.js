@@ -1,5 +1,11 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11-kenh-dot2', date: '11/12/2026', title: 'Thêm 442 từ về công việc, cảm xúc và đời sống hiện đại', items: [
+    'Thêm 442 từ còn thiếu, như paycheck, layover, onboarding, workflow, takeout, voicemail, smartwatch, slideshow.',
+    'Có thêm nhiều từ chỉ cảm xúc và tính cách: annoyed, furious, envious, ashamed, confused, bored, arrogant, humble, sincerity, kindness.',
+    'Từ viết kiểu Anh hay kiểu Mỹ (như paycheque/paycheck, organisational/organizational) gõ cách nào cũng ra cùng một trang.',
+    'Mỗi từ có nghĩa theo bậc CEFR, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-11g', date: '11/12/2026', title: 'Thêm các từ nhỏ dùng nhiều nhất', items: [
     'Thêm mục đầy đủ cho những từ gặp trong hầu như mọi câu: a, an, to, of, in, on, at, by, as, it, he, we, us, I, me, my, no, or, so, if, up.',
     'Thêm Mr, Mrs, Ms, Dr, TV, etc., oh, hi, bye và khoảng 400 từ khác hay gặp trong các câu ví dụ của từ điển, như accent, forever, puppy, nonsense, revenge, useless, despair, heir, temptation, tragic, ironic.',

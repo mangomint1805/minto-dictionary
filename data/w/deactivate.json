@@ -1,0 +1,73 @@
+{
+  "w": "deactivate",
+  "uk": "/diˈæk.tɪ.veɪt/",
+  "us": "/diˈæk.tə.veɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "deactivated, deactivated, deactivating",
+      "senses": [
+        {
+          "gw": "SWITCH OFF",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to stop a machine, system or device from working, often by switching it off",
+          "vi": "tắt, vô hiệu hóa (máy móc, hệ thống)",
+          "ex": [
+            {
+              "en": "Please deactivate the alarm when you arrive in the morning.",
+              "vi": "Vui lòng tắt chuông báo động khi bạn đến vào buổi sáng."
+            },
+            {
+              "en": "Police safely deactivated the bomb.",
+              "vi": "Cảnh sát đã vô hiệu hóa quả bom an toàn."
+            }
+          ]
+        },
+        {
+          "gw": "ACCOUNT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to stop an online account, card, etc. from being used",
+          "vi": "vô hiệu hóa, hủy kích hoạt (tài khoản, thẻ)",
+          "ex": [
+            {
+              "en": "I deactivated my social media account for a month.",
+              "vi": "Tôi đã tạm khóa tài khoản mạng xã hội của mình trong một tháng."
+            },
+            {
+              "en": "Your card will be deactivated if you report it stolen.",
+              "vi": "Thẻ của bạn sẽ bị vô hiệu hóa nếu bạn báo mất cắp."
+            }
+          ],
+          "col": [
+            {
+              "t": "deactivate + danh từ",
+              "w": [
+                "account",
+                "card",
+                "alarm",
+                "feature"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "activate (v)",
+    "deactivation (n)",
+    "active (adj)"
+  ],
+  "syn": [
+    "disable",
+    "switch off",
+    "turn off"
+  ],
+  "opp": [
+    "activate",
+    "enable"
+  ]
+}
