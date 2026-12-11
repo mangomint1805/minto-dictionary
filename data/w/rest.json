@@ -1,0 +1,193 @@
+{
+  "w": "rest",
+  "uk": "/rest/",
+  "us": "/rest/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WHAT IS LEFT",
+          "lv": "A2",
+          "gram": "[S]",
+          "def": "the rest: the part that is left, or the other people or things",
+          "vi": "phần còn lại, những người/cái còn lại",
+          "ex": [
+            {
+              "en": "I'll spend the rest of the day at home.",
+              "vi": "Tôi sẽ ở nhà suốt phần còn lại của ngày."
+            },
+            {
+              "en": "Lan is here, but where are the rest of the students?",
+              "vi": "Lan ở đây rồi, những bạn còn lại đâu?"
+            }
+          ],
+          "pat": [
+            "the rest of sth"
+          ]
+        },
+        {
+          "gw": "RELAX",
+          "lv": "A2",
+          "gram": "[C or U]",
+          "def": "a period of time when you relax or sleep",
+          "vi": "sự nghỉ ngơi",
+          "ex": [
+            {
+              "en": "You look tired – you need a rest.",
+              "vi": "Trông bạn mệt quá, bạn cần nghỉ ngơi."
+            },
+            {
+              "en": "Let's stop and have a rest.",
+              "vi": "Mình dừng lại nghỉ chút đi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + rest",
+              "w": [
+                "have",
+                "take",
+                "need",
+                "get"
+              ]
+            },
+            {
+              "t": "Tính từ + rest",
+              "w": [
+                "good",
+                "short",
+                "well-earned",
+                "complete"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT MOVING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a state of not moving",
+          "vi": "trạng thái đứng yên",
+          "ex": [
+            {
+              "en": "The car rolled down the hill and came to rest by a tree.",
+              "vi": "Chiếc xe lăn xuống dốc và dừng lại cạnh một cái cây."
+            }
+          ]
+        },
+        {
+          "gw": "SUPPORT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an object that is used to support something",
+          "vi": "chỗ tựa, giá đỡ",
+          "ex": [
+            {
+              "en": "Each seat has an arm rest.",
+              "vi": "Mỗi ghế đều có chỗ gác tay."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "put/set sb's mind at rest",
+          "def": "to stop someone worrying",
+          "vi": "làm ai yên tâm",
+          "ex": "The doctor's words put my mind at rest."
+        },
+        {
+          "p": "and the rest",
+          "def": "used to say that the real number or amount is larger",
+          "vi": "còn hơn thế nữa",
+          "ex": "\"It'll cost 2 million.\" \"And the rest!\""
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "rested, rested, resting",
+      "senses": [
+        {
+          "gw": "RELAX",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to stop working or doing something in order to relax or sleep",
+          "vi": "nghỉ ngơi",
+          "ex": [
+            {
+              "en": "The doctor told me to rest for a few days.",
+              "vi": "Bác sĩ bảo tôi nghỉ ngơi vài ngày."
+            },
+            {
+              "en": "Close your eyes and rest them for a minute.",
+              "vi": "Nhắm mắt lại cho mắt nghỉ một phút."
+            }
+          ]
+        },
+        {
+          "gw": "SUPPORT",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to put something on or against something so that it is supported",
+          "vi": "tựa, đặt",
+          "ex": [
+            {
+              "en": "She rested her head on my shoulder.",
+              "vi": "Cô ấy tựa đầu vào vai tôi."
+            }
+          ],
+          "pat": [
+            "rest sth on/against sth"
+          ]
+        },
+        {
+          "gw": "DEPEND",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "rest on/with sb/sth: to depend on, or be the responsibility of",
+          "vi": "dựa vào; thuộc trách nhiệm",
+          "ex": [
+            {
+              "en": "The final decision rests with you.",
+              "vi": "Quyết định cuối cùng nằm ở bạn."
+            }
+          ],
+          "pat": [
+            "rest on sth",
+            "rest with sb"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "rest assured",
+          "def": "used to tell someone not to worry",
+          "vi": "hãy yên tâm",
+          "ex": "Rest assured, we'll find your bag."
+        },
+        {
+          "p": "rest in peace",
+          "def": "said or written about a dead person",
+          "vi": "an nghỉ",
+          "ex": "May he rest in peace."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "restful (adj)",
+    "restless (adj)"
+  ],
+  "syn": [
+    "break",
+    "relax",
+    "remainder"
+  ],
+  "opp": [
+    "work"
+  ],
+  "note": "the rest of + danh từ số nhiều → động từ số nhiều: \"The rest of the students ARE here\"; + danh từ không đếm được → số ít: \"The rest of the money IS yours\". \"Nghỉ ngơi\" = have/take a rest (KHÔNG \"make a rest\")."
+}

@@ -1,0 +1,123 @@
+{
+  "w": "tax",
+  "uk": "/tæks/",
+  "us": "/tæks/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: taxes",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "money that people and businesses must pay to the government",
+          "vi": "thuế",
+          "ex": [
+            {
+              "en": "Everyone has to pay tax on their income.",
+              "vi": "Mọi người đều phải nộp thuế thu nhập."
+            },
+            {
+              "en": "The government plans to raise taxes.",
+              "vi": "Chính phủ dự định tăng thuế."
+            }
+          ],
+          "pat": [
+            "tax on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + tax",
+              "w": [
+                "pay",
+                "raise",
+                "increase",
+                "cut",
+                "avoid"
+              ]
+            },
+            {
+              "t": "Danh từ/tính từ + tax",
+              "w": [
+                "income",
+                "sales",
+                "high",
+                "low",
+                "road"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "before/after tax",
+          "def": "before/after tax has been taken away",
+          "vi": "trước thuế / sau thuế",
+          "ex": "He earns 20 million a month after tax."
+        },
+        {
+          "p": "tax-free",
+          "def": "not taxed",
+          "vi": "miễn thuế",
+          "ex": "You can buy tax-free goods at the airport."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "taxed, taxed, taxing",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make someone pay a tax",
+          "vi": "đánh thuế",
+          "ex": [
+            {
+              "en": "Cigarettes are heavily taxed.",
+              "vi": "Thuốc lá bị đánh thuế nặng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + tax",
+              "w": [
+                "heavily",
+                "highly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NEED EFFORT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to need a lot of physical or mental effort",
+          "vi": "làm hao tổn, đòi hỏi nhiều sức",
+          "ex": [
+            {
+              "en": "The puzzle didn't tax my brain much.",
+              "vi": "Câu đố không làm tôi phải nghĩ nhiều."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "taxation (n)",
+    "taxpayer (n)",
+    "taxing (adj)"
+  ],
+  "syn": [
+    "duty",
+    "charge",
+    "tariff"
+  ],
+  "opp": [],
+  "note": "Nói \"pay tax ON sth\" (nộp thuế cho cái gì), không nói \"pay tax for sth\". taxi và tax là hai từ khác nhau."
+}

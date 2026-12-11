@@ -1,0 +1,159 @@
+{
+  "w": "voice",
+  "uk": "/vɔɪs/",
+  "us": "/vɔɪs/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "A2",
+          "gram": "[C or U]",
+          "def": "the sounds that a person makes when they speak or sing",
+          "vi": "giọng nói, giọng hát",
+          "ex": [
+            {
+              "en": "She has a beautiful voice.",
+              "vi": "Cô ấy có giọng hát rất hay."
+            },
+            {
+              "en": "Please keep your voice down – the baby is sleeping.",
+              "vi": "Nói nhỏ thôi – em bé đang ngủ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + voice",
+              "w": [
+                "loud",
+                "soft",
+                "quiet",
+                "deep",
+                "beautiful",
+                "angry"
+              ]
+            },
+            {
+              "t": "Động từ + voice",
+              "w": [
+                "raise",
+                "lower",
+                "lose",
+                "hear",
+                "recognize"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "OPINION",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the right to express your opinion, or an opinion that is expressed",
+          "vi": "tiếng nói, quyền phát biểu",
+          "ex": [
+            {
+              "en": "Students should have a voice in school decisions.",
+              "vi": "Học sinh nên có tiếng nói trong các quyết định của trường."
+            },
+            {
+              "en": "She is an important voice in the debate.",
+              "vi": "Cô ấy là một tiếng nói quan trọng trong cuộc tranh luận."
+            }
+          ],
+          "pat": [
+            "have a voice in sth",
+            "give voice to sth"
+          ]
+        },
+        {
+          "gw": "GRAMMAR",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "(in grammar) the form of a verb that shows whether the subject does the action (active) or receives it (passive)",
+          "vi": "thể (chủ động/bị động)",
+          "ex": [
+            {
+              "en": "Change these sentences into the passive voice.",
+              "vi": "Chuyển các câu này sang thể bị động."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + voice",
+              "w": [
+                "active",
+                "passive"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at the top of your voice",
+          "def": "very loudly",
+          "vi": "nói/hét thật to",
+          "ex": "He shouted at the top of his voice."
+        },
+        {
+          "p": "lose your voice",
+          "def": "to be unable to speak because of illness",
+          "vi": "mất giọng, khản tiếng",
+          "ex": "I've lost my voice from singing all night."
+        },
+        {
+          "p": "raise your voice",
+          "def": "to speak loudly, especially because you are angry",
+          "vi": "lớn tiếng",
+          "ex": "Don't raise your voice at me!"
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "voiced, voiced, voicing",
+      "senses": [
+        {
+          "gw": "EXPRESS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to express a feeling or opinion",
+          "vi": "bày tỏ, nói lên",
+          "ex": [
+            {
+              "en": "Many parents voiced concerns about the new rules.",
+              "vi": "Nhiều phụ huynh bày tỏ lo ngại về quy định mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "voice + danh từ",
+              "w": [
+                "concern",
+                "opinion",
+                "support",
+                "doubts",
+                "anger"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "vocal (adj)",
+    "voiceless (adj)"
+  ],
+  "syn": [
+    "tone",
+    "sound",
+    "opinion",
+    "say"
+  ],
+  "opp": [],
+  "note": "\"Nói nhỏ lại\" = keep your voice down / lower your voice. \"Giọng\" cao/trầm dùng high/deep (KHÔNG \"big voice\")."
+}

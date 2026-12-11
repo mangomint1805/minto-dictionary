@@ -1,0 +1,160 @@
+{
+  "w": "result",
+  "uk": "/rɪˈzʌlt/",
+  "us": "/rɪˈzʌlt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "INFORMATION",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "information you get from a test, exam, competition, election, etc.",
+          "vi": "kết quả (thi, xét nghiệm, bầu cử…)",
+          "ex": [
+            {
+              "en": "When will we get our exam results?",
+              "vi": "Khi nào có kết quả thi?"
+            },
+            {
+              "en": "The test results were normal.",
+              "vi": "Kết quả xét nghiệm bình thường."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + result(s)",
+              "w": [
+                "exam",
+                "test",
+                "election",
+                "final"
+              ]
+            },
+            {
+              "t": "Động từ + result(s)",
+              "w": [
+                "get",
+                "announce",
+                "publish",
+                "wait for"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EFFECT",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "something that happens or exists because of something else",
+          "vi": "kết quả, hậu quả",
+          "ex": [
+            {
+              "en": "The accident was the result of careless driving.",
+              "vi": "Vụ tai nạn là hậu quả của việc lái xe ẩu."
+            },
+            {
+              "en": "He was ill and, as a result, missed the exam.",
+              "vi": "Anh ấy bị ốm nên đã lỡ kỳ thi."
+            }
+          ],
+          "pat": [
+            "the result of sth",
+            "as a result (of sth)"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + result",
+              "w": [
+                "direct",
+                "end",
+                "final",
+                "inevitable",
+                "positive"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUCCESS",
+          "lv": "B2",
+          "gram": "results [plural]",
+          "def": "good effects or success",
+          "vi": "thành quả, hiệu quả",
+          "ex": [
+            {
+              "en": "This new method really gets results.",
+              "vi": "Phương pháp mới này thực sự hiệu quả."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + results",
+              "w": [
+                "get",
+                "achieve",
+                "produce",
+                "see"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "as a result",
+          "def": "because of this",
+          "vi": "kết quả là, vì thế",
+          "ex": "It rained all week. As a result, the match was cancelled."
+        },
+        {
+          "p": "end result",
+          "def": "the final result of a process",
+          "vi": "kết quả cuối cùng",
+          "ex": "The end result was worth all the hard work."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "resulted, resulted, resulting",
+      "senses": [
+        {
+          "gw": "HAPPEN",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to happen or exist because of something else, or to cause something",
+          "vi": "dẫn đến; là hậu quả của",
+          "ex": [
+            {
+              "en": "Too much sugar can result in health problems.",
+              "vi": "Ăn quá nhiều đường có thể dẫn đến các vấn đề sức khoẻ."
+            },
+            {
+              "en": "Most accidents result from carelessness.",
+              "vi": "Phần lớn tai nạn xảy ra do bất cẩn."
+            }
+          ],
+          "pat": [
+            "result in sth",
+            "result from sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "resultant (adj)"
+  ],
+  "syn": [
+    "outcome",
+    "consequence",
+    "effect"
+  ],
+  "opp": [
+    "cause"
+  ],
+  "note": "result IN = dẫn đến (kết quả đứng sau); result FROM = do (nguyên nhân đứng sau): \"Smoking can result in cancer\" / \"Cancer can result from smoking\". \"Kết quả là…\" = As a result, … (KHÔNG \"As the result\")."
+}

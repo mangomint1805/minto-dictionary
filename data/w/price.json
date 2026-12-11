@@ -1,0 +1,140 @@
+{
+  "w": "price",
+  "uk": "/praɪs/",
+  "us": "/praɪs/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "A1",
+          "gram": "[C or U]",
+          "def": "the amount of money you pay to buy something",
+          "vi": "giá, giá cả",
+          "ex": [
+            {
+              "en": "What's the price of this jacket?",
+              "vi": "Cái áo khoác này giá bao nhiêu?"
+            },
+            {
+              "en": "Food prices have gone up a lot this year.",
+              "vi": "Giá thực phẩm năm nay tăng nhiều."
+            }
+          ],
+          "pat": [
+            "the price of sth",
+            "at a price of + money"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + price",
+              "w": [
+                "high",
+                "low",
+                "reasonable",
+                "full",
+                "half",
+                "retail"
+              ]
+            },
+            {
+              "t": "price + động từ",
+              "w": [
+                "rise",
+                "fall",
+                "go up",
+                "come down"
+              ]
+            },
+            {
+              "t": "Động từ + price",
+              "w": [
+                "raise",
+                "cut",
+                "reduce",
+                "pay"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BAD RESULT",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "something unpleasant that you must accept or suffer in order to get something",
+          "vi": "cái giá (phải trả)",
+          "ex": [
+            {
+              "en": "Losing your privacy is the price of fame.",
+              "vi": "Mất sự riêng tư là cái giá của sự nổi tiếng."
+            },
+            {
+              "en": "He paid a high price for his mistake.",
+              "vi": "Anh ấy đã phải trả giá đắt cho sai lầm của mình."
+            }
+          ],
+          "pat": [
+            "the price of sth",
+            "pay a/the price (for sth)"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at any price",
+          "def": "whatever it costs or whatever you must do",
+          "vi": "bằng mọi giá",
+          "ex": "They want to win at any price."
+        },
+        {
+          "p": "at a price",
+          "def": "for a lot of money; with bad results",
+          "vi": "với giá đắt; phải trả giá",
+          "ex": "You can get tickets – at a price."
+        },
+        {
+          "p": "price tag",
+          "def": "a label showing the price of something",
+          "vi": "nhãn giá",
+          "ex": "Did you see the price tag on that car?"
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "priced, priced, pricing",
+      "senses": [
+        {
+          "gw": "DECIDE PRICE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to decide how much something will cost",
+          "vi": "định giá",
+          "ex": [
+            {
+              "en": "The new phone is priced at $999.",
+              "vi": "Điện thoại mới được định giá 999 đô."
+            }
+          ],
+          "pat": [
+            "be priced at + money"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pricey (adj)",
+    "priceless (adj)",
+    "pricing (n)"
+  ],
+  "syn": [
+    "cost",
+    "charge",
+    "fee"
+  ],
+  "opp": [],
+  "note": "Giá cao/thấp: high/low price (KHÔNG \"expensive price\" hay \"cheap price\"). Hỏi giá: \"What's the price of…?\" hoặc \"How much is…?\"."
+}

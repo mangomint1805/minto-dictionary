@@ -1,0 +1,129 @@
+{
+  "w": "amount",
+  "uk": "/əˈmaʊnt/",
+  "us": "/əˈmaʊnt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: amounts",
+      "senses": [
+        {
+          "gw": "QUANTITY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "how much there is of something",
+          "vi": "lượng, số lượng",
+          "ex": [
+            {
+              "en": "The amount of homework is too much.",
+              "vi": "Lượng bài tập về nhà quá nhiều."
+            },
+            {
+              "en": "She spends a huge amount of time on her phone.",
+              "vi": "Cô ấy dành rất nhiều thời gian cho điện thoại."
+            }
+          ],
+          "pat": [
+            "amount of + danh từ không đếm được"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + amount",
+              "w": [
+                "large",
+                "huge",
+                "small",
+                "certain",
+                "enormous",
+                "equal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a sum of money",
+          "vi": "số tiền, khoản tiền",
+          "ex": [
+            {
+              "en": "Please pay the full amount by Friday.",
+              "vi": "Vui lòng thanh toán đủ số tiền trước thứ Sáu."
+            },
+            {
+              "en": "They lost a large amount of money.",
+              "vi": "Họ mất một khoản tiền lớn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + amount",
+              "w": [
+                "total",
+                "full",
+                "small",
+                "large"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "amounted, amounted, amounting",
+      "senses": [
+        {
+          "gw": "ADD UP TO",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to become a particular total",
+          "vi": "lên tới, tổng cộng là",
+          "ex": [
+            {
+              "en": "The cost amounted to 10 million dong.",
+              "vi": "Chi phí lên tới 10 triệu đồng."
+            }
+          ],
+          "pat": [
+            "amount to sth"
+          ]
+        },
+        {
+          "gw": "BE THE SAME AS",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to be the same as something, or have the same effect",
+          "vi": "tương đương với, chẳng khác gì",
+          "ex": [
+            {
+              "en": "His answer amounted to a refusal.",
+              "vi": "Câu trả lời của anh ta chẳng khác gì lời từ chối."
+            }
+          ],
+          "pat": [
+            "amount to sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "not amount to much",
+          "def": "to not be very important or successful",
+          "vi": "chẳng ra gì, không đáng kể",
+          "ex": "His plan didn't amount to much."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "quantity",
+    "sum",
+    "total"
+  ],
+  "opp": [],
+  "note": "amount dùng với danh từ KHÔNG đếm được (amount of money/time/water); với danh từ đếm được dùng number (a number of students), không nói \"an amount of students\"."
+}

@@ -1,0 +1,205 @@
+{
+  "w": "rate",
+  "uk": "/reɪt/",
+  "us": "/reɪt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rates",
+      "senses": [
+        {
+          "gw": "HOW OFTEN",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "how often something happens, or how many people something affects, often shown as a number or percentage",
+          "vi": "tỷ lệ",
+          "ex": [
+            {
+              "en": "The unemployment rate has fallen.",
+              "vi": "Tỷ lệ thất nghiệp đã giảm."
+            },
+            {
+              "en": "The country has a low crime rate.",
+              "vi": "Nước này có tỷ lệ tội phạm thấp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + rate",
+              "w": [
+                "birth",
+                "death",
+                "crime",
+                "unemployment",
+                "success",
+                "divorce"
+              ]
+            },
+            {
+              "t": "Tính từ + rate",
+              "w": [
+                "high",
+                "low",
+                "average",
+                "national"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPEED",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the speed at which something happens",
+          "vi": "tốc độ",
+          "ex": [
+            {
+              "en": "Prices are rising at an alarming rate.",
+              "vi": "Giá cả đang tăng với tốc độ đáng báo động."
+            },
+            {
+              "en": "Your heart rate goes up when you exercise.",
+              "vi": "Nhịp tim tăng khi bạn tập thể dục."
+            }
+          ],
+          "pat": [
+            "at a … rate",
+            "at the rate of…"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + rate",
+              "w": [
+                "fast",
+                "rapid",
+                "slow",
+                "steady",
+                "alarming"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRICE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an amount of money charged or paid for something",
+          "vi": "mức giá, mức phí, lãi suất",
+          "ex": [
+            {
+              "en": "The hotel offers special rates for students.",
+              "vi": "Khách sạn có giá ưu đãi cho sinh viên."
+            },
+            {
+              "en": "Interest rates are going up.",
+              "vi": "Lãi suất đang tăng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + rate",
+              "w": [
+                "interest",
+                "exchange",
+                "hourly",
+                "tax"
+              ]
+            },
+            {
+              "t": "Tính từ + rate",
+              "w": [
+                "cheap",
+                "reduced",
+                "special",
+                "fixed"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at any rate",
+          "def": "used to say that something is true whatever else happens",
+          "vi": "dù sao đi nữa",
+          "ex": "At any rate, we'll know the result tomorrow."
+        },
+        {
+          "p": "at this rate",
+          "def": "if things continue as they are now",
+          "vi": "cứ đà này",
+          "ex": "At this rate, we'll never finish on time."
+        },
+        {
+          "p": "first-rate",
+          "def": "excellent",
+          "vi": "hạng nhất, xuất sắc",
+          "ex": "She's a first-rate teacher."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "rated, rated, rating",
+      "senses": [
+        {
+          "gw": "JUDGE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to judge how good or important someone or something is",
+          "vi": "đánh giá, xếp hạng",
+          "ex": [
+            {
+              "en": "How would you rate the service?",
+              "vi": "Bạn đánh giá dịch vụ thế nào?"
+            },
+            {
+              "en": "She's rated as one of the best players in the world.",
+              "vi": "Cô ấy được đánh giá là một trong những tay vợt giỏi nhất thế giới."
+            }
+          ],
+          "pat": [
+            "rate sb/sth as sth",
+            "rate sb/sth highly"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + rate",
+              "w": [
+                "highly",
+                "poorly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STARS",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to give a number of stars or points to show how good something is",
+          "vi": "chấm điểm, cho sao",
+          "ex": [
+            {
+              "en": "I rated the app five stars.",
+              "vi": "Tôi cho ứng dụng năm sao."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rating (n)",
+    "overrated (adj)",
+    "underrated (adj)"
+  ],
+  "syn": [
+    "speed",
+    "percentage",
+    "price",
+    "judge"
+  ],
+  "opp": [],
+  "note": "\"at a rate of\" (với tốc độ), không nói \"with a rate of\". exchange rate = tỷ giá; interest rate = lãi suất."
+}
