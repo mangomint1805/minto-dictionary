@@ -1,0 +1,153 @@
+{
+  "w": "stain",
+  "uk": "/steɪn/",
+  "us": "/steɪn/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: stains",
+      "senses": [
+        {
+          "gw": "DIRTY MARK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a dirty mark on something that is difficult to remove",
+          "vi": "vết bẩn, vết ố",
+          "ex": [
+            {
+              "en": "There's a coffee stain on my white shirt.",
+              "vi": "Có một vết cà phê trên áo sơ mi trắng của tôi."
+            },
+            {
+              "en": "This powder removes even the toughest stains.",
+              "vi": "Loại bột này tẩy được cả những vết bẩn cứng đầu nhất."
+            },
+            {
+              "en": "Red wine leaves a stain if you don't clean it quickly.",
+              "vi": "Rượu vang đỏ sẽ để lại vết ố nếu bạn không lau ngay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + stain",
+              "w": [
+                "remove",
+                "leave",
+                "get out",
+                "clean"
+              ]
+            },
+            {
+              "t": "Tính từ + stain",
+              "w": [
+                "stubborn",
+                "tough",
+                "permanent",
+                "dark"
+              ]
+            },
+            {
+              "t": "Danh từ + stain",
+              "w": [
+                "coffee",
+                "ink",
+                "grease",
+                "blood"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON REPUTATION",
+          "lv": "C2",
+          "gram": "[C usually singular]",
+          "def": "something that spoils the good opinion people have of someone or something",
+          "vi": "vết nhơ, điều làm hoen ố (danh tiếng)",
+          "ex": [
+            {
+              "en": "The scandal left a stain on the company's reputation.",
+              "vi": "Vụ bê bối để lại một vết nhơ cho danh tiếng của công ty."
+            },
+            {
+              "en": "He wanted to clear the stain on his family's name.",
+              "vi": "Anh ấy muốn xóa vết nhơ trên danh dự gia đình mình."
+            }
+          ],
+          "pat": [
+            "a stain on sth"
+          ]
+        },
+        {
+          "gw": "FOR WOOD",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "a liquid used to change the colour of wood",
+          "vi": "thuốc nhuộm gỗ, chất màu gỗ",
+          "ex": [
+            {
+              "en": "We used a dark stain on the new bookshelves.",
+              "vi": "Chúng tôi dùng chất nhuộm màu sẫm cho những kệ sách mới."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "stained, stained, staining",
+      "senses": [
+        {
+          "gw": "MAKE DIRTY",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to leave a mark on something that is difficult to remove, or to become marked in this way",
+          "vi": "làm bẩn, làm ố; bị dính bẩn",
+          "ex": [
+            {
+              "en": "The tea had stained the tablecloth brown.",
+              "vi": "Trà đã làm khăn trải bàn bị ố nâu."
+            },
+            {
+              "en": "Be careful – this fabric stains easily.",
+              "vi": "Cẩn thận – loại vải này dễ bị bẩn."
+            },
+            {
+              "en": "Years of smoking had stained his teeth yellow.",
+              "vi": "Nhiều năm hút thuốc đã làm răng anh ấy ố vàng."
+            }
+          ],
+          "pat": [
+            "stain sth + màu sắc",
+            "be stained with sth"
+          ]
+        },
+        {
+          "gw": "CHANGE COLOUR",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to change the colour of something, especially wood, using a special liquid",
+          "vi": "nhuộm màu (gỗ…)",
+          "ex": [
+            {
+              "en": "He stained the table to make it look older.",
+              "vi": "Anh ấy nhuộm màu cái bàn cho nó trông cũ hơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "stained (adj)",
+    "stainless (adj)"
+  ],
+  "syn": [
+    "mark",
+    "spot",
+    "smudge",
+    "blemish"
+  ],
+  "opp": [],
+  "note": "stainless steel = thép không gỉ (inox). Nói \"vết bẩn trên áo\" dùng a stain ON the shirt, không dùng \"in\"."
+}

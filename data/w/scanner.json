@@ -1,0 +1,83 @@
+{
+  "w": "scanner",
+  "uk": "/ˈskæn.ər/",
+  "us": "/ˈskæn.ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: scanners",
+      "senses": [
+        {
+          "gw": "FOR DOCUMENTS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a machine that copies a document or picture so that you can store it on a computer",
+          "vi": "máy quét, máy scan",
+          "ex": [
+            {
+              "en": "Put the document face down on the scanner.",
+              "vi": "Đặt tài liệu úp mặt xuống máy scan."
+            },
+            {
+              "en": "The office scanner can copy both sides of a page.",
+              "vi": "Máy scan của văn phòng có thể quét cả hai mặt giấy."
+            }
+          ]
+        },
+        {
+          "gw": "READING CODES",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a device that reads information such as barcodes, tickets or fingerprints",
+          "vi": "máy đọc mã, máy quét (mã vạch, vé, vân tay)",
+          "ex": [
+            {
+              "en": "The cashier passed each item over the scanner.",
+              "vi": "Thu ngân đưa từng món hàng qua máy quét mã vạch."
+            },
+            {
+              "en": "Hold your boarding pass under the scanner at the gate.",
+              "vi": "Đưa thẻ lên máy bay vào dưới máy quét ở cửa ra máy bay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + scanner",
+              "w": [
+                "barcode",
+                "fingerprint",
+                "airport",
+                "body",
+                "document"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEDICAL",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a large machine in a hospital that produces pictures of the inside of the body",
+          "vi": "máy chụp chiếu (CT, MRI)",
+          "ex": [
+            {
+              "en": "The patient lay still inside the scanner.",
+              "vi": "Bệnh nhân nằm yên bên trong máy chụp."
+            },
+            {
+              "en": "The hospital has bought a new brain scanner.",
+              "vi": "Bệnh viện đã mua một máy chụp não mới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "scan (v)",
+    "scan (n)"
+  ],
+  "syn": [],
+  "opp": []
+}

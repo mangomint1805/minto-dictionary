@@ -1,0 +1,84 @@
+{
+  "w": "malicious",
+  "uk": "/məˈlɪʃ.əs/",
+  "us": "/məˈlɪʃ.əs/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WANTING TO HARM",
+          "lv": "C2",
+          "def": "intended to hurt or upset someone, or wanting to cause harm",
+          "vi": "có ác ý, hiểm độc",
+          "ex": [
+            {
+              "en": "She was upset by the malicious gossip about her.",
+              "vi": "Cô ấy buồn vì những lời đồn ác ý về mình."
+            },
+            {
+              "en": "He was charged with causing malicious damage to a car.",
+              "vi": "Anh ta bị buộc tội cố ý phá hoại một chiếc ô tô."
+            }
+          ],
+          "col": [
+            {
+              "t": "malicious + danh từ",
+              "w": [
+                "gossip",
+                "rumours",
+                "intent",
+                "damage",
+                "lies"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTERS",
+          "lv": "C2",
+          "def": "(of computer programs, links, etc.) made to damage computers or steal information",
+          "vi": "độc hại (phần mềm, đường link…)",
+          "ex": [
+            {
+              "en": "Do not click on links in emails from people you don't know – they may be malicious.",
+              "vi": "Đừng bấm vào đường link trong email từ người lạ – chúng có thể độc hại."
+            },
+            {
+              "en": "The antivirus program found malicious software on my laptop.",
+              "vi": "Phần mềm diệt virus phát hiện mã độc trên laptop của tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "malicious + danh từ",
+              "w": [
+                "software",
+                "code",
+                "link",
+                "attack"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "malice (n)",
+    "maliciously (adv)"
+  ],
+  "syn": [
+    "spiteful",
+    "nasty",
+    "hostile",
+    "harmful"
+  ],
+  "opp": [
+    "kind",
+    "harmless",
+    "well-meaning"
+  ],
+  "note": "malware chính là viết tắt của malicious software (phần mềm độc hại)."
+}

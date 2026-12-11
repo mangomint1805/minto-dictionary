@@ -1,0 +1,91 @@
+{
+  "w": "telegraph",
+  "uk": "/ˈtel.ɪ.ɡrɑːf/",
+  "us": "/ˈtel.ə.ɡræf/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được (hệ thống); số nhiều: telegraphs (máy)",
+      "senses": [
+        {
+          "gw": "SYSTEM",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "an old system for sending messages over long distances using electric signals along wires",
+          "vi": "điện báo",
+          "ex": [
+            {
+              "en": "News of the victory was sent by telegraph.",
+              "vi": "Tin chiến thắng được gửi bằng điện báo."
+            },
+            {
+              "en": "The telegraph changed how people communicated in the 1800s.",
+              "vi": "Điện báo đã thay đổi cách con người liên lạc vào thế kỷ 19."
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a machine used for sending messages by telegraph",
+          "vi": "máy điện báo",
+          "ex": [
+            {
+              "en": "The old telegraph is now in a museum.",
+              "vi": "Chiếc máy điện báo cũ giờ nằm trong bảo tàng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "telegraph pole",
+          "def": "a tall wooden post that holds telephone or electricity wires",
+          "vi": "cột điện thoại, cột dây điện",
+          "ex": "A bird was sitting on top of a telegraph pole."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "telegraphed, telegraphed, telegraphing",
+      "senses": [
+        {
+          "gw": "SEND",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to send a message by telegraph",
+          "vi": "đánh điện, gửi điện tín",
+          "ex": [
+            {
+              "en": "He telegraphed his family to say he was safe.",
+              "vi": "Anh ấy đánh điện về cho gia đình báo mình an toàn."
+            }
+          ]
+        },
+        {
+          "gw": "SHOW",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to show clearly, often without meaning to, what you are going to do",
+          "vi": "để lộ ý định, báo trước",
+          "ex": [
+            {
+              "en": "The player telegraphed his pass, and it was easily stopped.",
+              "vi": "Cầu thủ để lộ ý đồ chuyền bóng nên bị chặn dễ dàng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "telegram (n)",
+    "telegraphic (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Telegraph là hệ thống/máy điện báo; bức điện gửi đi gọi là telegram."
+}

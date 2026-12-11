@@ -1,0 +1,75 @@
+{
+  "w": "bombard",
+  "uk": "/bɒmˈbɑːd/",
+  "us": "/bɑːmˈbɑːrd/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bombarded, bombarded, bombarding",
+      "senses": [
+        {
+          "gw": "TOO MUCH",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to direct a very large amount of something, such as questions or information, at someone",
+          "vi": "dồn dập, tới tấp (câu hỏi, thông tin…)",
+          "ex": [
+            {
+              "en": "Reporters bombarded the singer with questions.",
+              "vi": "Phóng viên hỏi dồn dập ca sĩ."
+            },
+            {
+              "en": "We are bombarded with adverts every day.",
+              "vi": "Mỗi ngày chúng ta bị quảng cáo dội tới tấp."
+            },
+            {
+              "en": "After the post went viral, she was bombarded with messages.",
+              "vi": "Sau khi bài đăng lan truyền, cô ấy nhận tin nhắn tới tấp."
+            }
+          ],
+          "pat": [
+            "bombard sb with sth",
+            "be bombarded with/by sth"
+          ],
+          "col": [
+            {
+              "t": "bombard sb with + danh từ",
+              "w": [
+                "questions",
+                "information",
+                "emails",
+                "requests",
+                "adverts"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ATTACK",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to attack a place with bombs or large guns for a long time",
+          "vi": "ném bom, pháo kích liên tục",
+          "ex": [
+            {
+              "en": "The city was bombarded for weeks during the war.",
+              "vi": "Thành phố bị oanh tạc nhiều tuần liền trong chiến tranh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bombardment (n)",
+    "bomb (n, v)"
+  ],
+  "syn": [
+    "flood",
+    "overwhelm",
+    "shell",
+    "attack"
+  ],
+  "opp": []
+}

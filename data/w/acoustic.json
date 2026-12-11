@@ -1,0 +1,81 @@
+{
+  "w": "acoustic",
+  "uk": "/əˈkuː.stɪk/",
+  "us": "/əˈkuː.stɪk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MUSICAL INSTRUMENT",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "an acoustic instrument does not use electricity to make its sound louder",
+          "vi": "(nhạc cụ) mộc, không dùng điện",
+          "ex": [
+            {
+              "en": "He played an acoustic guitar at the café.",
+              "vi": "Anh ấy chơi đàn guitar mộc ở quán cà phê."
+            },
+            {
+              "en": "The band released an acoustic version of their hit song.",
+              "vi": "Ban nhạc ra mắt phiên bản acoustic (mộc) của bài hát nổi tiếng."
+            }
+          ]
+        },
+        {
+          "gw": "SOUND",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "connected with sound or with the sense of hearing",
+          "vi": "thuộc về âm thanh, âm học",
+          "ex": [
+            {
+              "en": "The walls are covered with acoustic panels to reduce echo.",
+              "vi": "Tường được phủ tấm cách âm để giảm tiếng vang."
+            },
+            {
+              "en": "Engineers tested the acoustic quality of the new hall.",
+              "vi": "Các kỹ sư kiểm tra chất lượng âm thanh của hội trường mới."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "acoustics: dùng như số nhiều",
+      "senses": [
+        {
+          "gw": "HOW SOUND TRAVELS",
+          "lv": "C1",
+          "gram": "[plural]",
+          "def": "acoustics: the way that sound travels in a room or building, which affects how well you can hear",
+          "vi": "âm hưởng, chất lượng âm thanh (của phòng, hội trường)",
+          "ex": [
+            {
+              "en": "The concert hall has excellent acoustics.",
+              "vi": "Phòng hòa nhạc có âm hưởng tuyệt vời."
+            },
+            {
+              "en": "The acoustics in the old church were poor, so we used microphones.",
+              "vi": "Âm thanh trong nhà thờ cũ không tốt nên chúng tôi dùng micro."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "acoustics (n)",
+    "acoustically (adv)"
+  ],
+  "syn": [
+    "unplugged"
+  ],
+  "opp": [
+    "electric"
+  ],
+  "note": "Khi nói về âm thanh của một căn phòng, dùng danh từ số nhiều acoustics (The acoustics ARE good)."
+}

@@ -1,0 +1,76 @@
+{
+  "w": "purify",
+  "uk": "/ˈpjʊə.rɪ.faɪ/",
+  "us": "/ˈpjʊr.ə.faɪ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "purified, purified, purifying",
+      "senses": [
+        {
+          "gw": "MAKE CLEAN",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to remove dirty, harmful or unwanted substances from something",
+          "vi": "lọc sạch, làm sạch, tinh chế",
+          "ex": [
+            {
+              "en": "This filter purifies tap water so you can drink it.",
+              "vi": "Bộ lọc này làm sạch nước máy để bạn có thể uống."
+            },
+            {
+              "en": "Some houseplants can help purify the air.",
+              "vi": "Một số cây trồng trong nhà có thể giúp lọc không khí."
+            },
+            {
+              "en": "The salt is purified before it is sold.",
+              "vi": "Muối được tinh chế trước khi bán."
+            }
+          ],
+          "col": [
+            {
+              "t": "purify + danh từ",
+              "w": [
+                "water",
+                "the air",
+                "the blood",
+                "metal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPIRITUAL",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make someone free from evil or bad thoughts, especially in a religious ceremony",
+          "vi": "thanh tẩy (tâm hồn)",
+          "ex": [
+            {
+              "en": "Pilgrims bathe in the river to purify themselves.",
+              "vi": "Người hành hương tắm sông để thanh tẩy bản thân."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pure (adj)",
+    "purity (n)",
+    "purification (n)",
+    "purifier (n)"
+  ],
+  "syn": [
+    "clean",
+    "filter",
+    "cleanse",
+    "refine"
+  ],
+  "opp": [
+    "pollute",
+    "contaminate"
+  ],
+  "note": "Máy lọc không khí là air purifier; máy lọc nước là water purifier (hoặc water filter)."
+}

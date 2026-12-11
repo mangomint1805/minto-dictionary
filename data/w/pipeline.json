@@ -1,0 +1,83 @@
+{
+  "w": "pipeline",
+  "uk": "/ˈpaɪp.laɪn/",
+  "us": "/ˈpaɪp.laɪn/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pipelines",
+      "senses": [
+        {
+          "gw": "PIPES",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a long line of connected pipes, often under the ground, used to carry oil, gas or water over long distances",
+          "vi": "đường ống dẫn (dầu, khí, nước)",
+          "ex": [
+            {
+              "en": "A new gas pipeline will connect the two countries.",
+              "vi": "Một đường ống dẫn khí mới sẽ nối hai quốc gia."
+            },
+            {
+              "en": "The oil pipeline was damaged during the storm.",
+              "vi": "Đường ống dẫn dầu bị hư hại trong cơn bão."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + pipeline",
+              "w": [
+                "build",
+                "lay",
+                "construct",
+                "repair"
+              ]
+            },
+            {
+              "t": "Danh từ + pipeline",
+              "w": [
+                "oil",
+                "gas",
+                "water"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PROCESS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a series of stages that something goes through, or a supply of things or people waiting to be used",
+          "vi": "quy trình nối tiếp; nguồn (khách hàng, sản phẩm) đang chờ",
+          "ex": [
+            {
+              "en": "The company has a strong pipeline of new products.",
+              "vi": "Công ty có sẵn một loạt sản phẩm mới đang chuẩn bị ra mắt."
+            },
+            {
+              "en": "We need to keep a steady pipeline of talented graduates.",
+              "vi": "Chúng ta cần duy trì nguồn sinh viên tốt nghiệp giỏi đều đặn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in the pipeline",
+          "def": "being planned or prepared and expected to happen soon",
+          "vi": "đang được chuẩn bị, sắp triển khai",
+          "ex": "Several changes to the timetable are in the pipeline."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pipe (n)"
+  ],
+  "syn": [
+    "pipe",
+    "conduit"
+  ],
+  "opp": []
+}

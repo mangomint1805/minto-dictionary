@@ -1,0 +1,111 @@
+{
+  "w": "hum",
+  "uk": "/hʌm/",
+  "us": "/hʌm/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hummed, hummed, humming",
+      "senses": [
+        {
+          "gw": "SING",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to sing a tune with your lips closed, without words",
+          "vi": "ngân nga, hát ngâm nga (khép miệng)",
+          "ex": [
+            {
+              "en": "She hummed a song while she was cooking.",
+              "vi": "Cô ấy ngân nga một bài hát trong lúc nấu ăn."
+            },
+            {
+              "en": "If you don't know the words, just hum along.",
+              "vi": "Nếu không thuộc lời thì cứ ngân nga theo."
+            }
+          ],
+          "pat": [
+            "hum (sth) to yourself",
+            "hum along"
+          ]
+        },
+        {
+          "gw": "LOW NOISE",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to make a low, steady sound that continues for a long time",
+          "vi": "kêu ù ù, kêu vo vo",
+          "ex": [
+            {
+              "en": "The fridge hums all night.",
+              "vi": "Cái tủ lạnh kêu ù ù suốt đêm."
+            },
+            {
+              "en": "Bees were humming among the flowers.",
+              "vi": "Ong bay vo ve giữa những bông hoa."
+            }
+          ]
+        },
+        {
+          "gw": "BUSY",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to be full of activity and busy",
+          "vi": "nhộn nhịp, sôi động",
+          "ex": [
+            {
+              "en": "The office was humming with activity before the deadline.",
+              "vi": "Văn phòng nhộn nhịp hẳn lên trước hạn chót."
+            }
+          ],
+          "pat": [
+            "hum with sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "hum and haw",
+          "def": "(UK) to take a long time to decide something or to give an answer",
+          "vi": "ậm à ậm ừ, lưỡng lự",
+          "ex": "Stop humming and hawing and tell me what you think."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LOW NOISE",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a low, steady sound that continues for a long time",
+          "vi": "tiếng ù ù, tiếng rì rầm",
+          "ex": [
+            {
+              "en": "We could hear the hum of traffic from the hotel room.",
+              "vi": "Từ phòng khách sạn, chúng tôi nghe thấy tiếng xe cộ rì rầm."
+            },
+            {
+              "en": "There was a quiet hum of conversation in the restaurant.",
+              "vi": "Trong nhà hàng có tiếng nói chuyện rì rầm."
+            }
+          ],
+          "pat": [
+            "the hum of sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "humming (n)"
+  ],
+  "syn": [
+    "buzz",
+    "drone",
+    "murmur"
+  ],
+  "opp": [],
+  "note": "hum là hát/ngân nga khi khép miệng, không có lời; whistle là huýt sáo; sing là hát có lời."
+}

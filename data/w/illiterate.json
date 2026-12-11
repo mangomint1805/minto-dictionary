@@ -1,0 +1,78 @@
+{
+  "w": "illiterate",
+  "uk": "/ɪˈlɪt.ər.ət/",
+  "us": "/ɪˈlɪt̬.ɚ.ət/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CANNOT READ",
+          "lv": "C1",
+          "def": "not able to read or write",
+          "vi": "mù chữ",
+          "ex": [
+            {
+              "en": "Many of the villagers were illiterate fifty years ago.",
+              "vi": "Năm mươi năm trước, nhiều người trong làng bị mù chữ."
+            },
+            {
+              "en": "The charity runs classes for illiterate adults.",
+              "vi": "Tổ chức từ thiện mở lớp học cho người lớn mù chữ."
+            }
+          ]
+        },
+        {
+          "gw": "NO KNOWLEDGE",
+          "lv": "C2",
+          "def": "knowing very little about a particular subject",
+          "vi": "mù tịt, không biết gì (về lĩnh vực nào đó)",
+          "ex": [
+            {
+              "en": "My grandfather is completely computer illiterate.",
+              "vi": "Ông tôi hoàn toàn mù tịt về máy tính."
+            },
+            {
+              "en": "Many people are financially illiterate and don't know how to save.",
+              "vi": "Nhiều người thiếu hiểu biết về tài chính và không biết cách tiết kiệm."
+            }
+          ],
+          "pat": [
+            "computer/financially/scientifically illiterate"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: illiterates",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who cannot read or write",
+          "vi": "người mù chữ",
+          "ex": [
+            {
+              "en": "The program helped thousands of illiterates learn to read.",
+              "vi": "Chương trình đã giúp hàng nghìn người mù chữ biết đọc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "illiteracy (n)",
+    "literate (adj)",
+    "literacy (n)"
+  ],
+  "syn": [
+    "uneducated"
+  ],
+  "opp": [
+    "literate"
+  ]
+}

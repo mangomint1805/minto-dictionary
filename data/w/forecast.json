@@ -1,0 +1,128 @@
+{
+  "w": "forecast",
+  "uk": "/ˈfɔː.kɑːst/",
+  "us": "/ˈfɔːr.kæst/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: forecasts",
+      "senses": [
+        {
+          "gw": "WEATHER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a statement about what the weather will be like in the next hours or days",
+          "vi": "dự báo thời tiết",
+          "ex": [
+            {
+              "en": "The forecast says it will rain this afternoon.",
+              "vi": "Dự báo nói chiều nay trời sẽ mưa."
+            },
+            {
+              "en": "Did you check the weather forecast before the trip?",
+              "vi": "Bạn đã xem dự báo thời tiết trước chuyến đi chưa?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + forecast",
+              "w": [
+                "weather",
+                "five-day",
+                "long-range"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PREDICTION",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a statement about what is likely to happen in the future, especially with money, sales or the economy, based on information you have now",
+          "vi": "bản dự báo, con số dự báo",
+          "ex": [
+            {
+              "en": "Sales this quarter were well above the forecast.",
+              "vi": "Doanh số quý này cao hơn nhiều so với dự báo."
+            },
+            {
+              "en": "The bank has revised its growth forecast for next year.",
+              "vi": "Ngân hàng đã điều chỉnh dự báo tăng trưởng cho năm tới."
+            },
+            {
+              "en": "Please send me the budget forecast by Friday.",
+              "vi": "Vui lòng gửi tôi bản dự báo ngân sách trước thứ Sáu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + forecast",
+              "w": [
+                "make",
+                "issue",
+                "revise",
+                "exceed",
+                "fall short of"
+              ]
+            },
+            {
+              "t": "Danh từ + forecast",
+              "w": [
+                "sales",
+                "economic",
+                "growth",
+                "budget"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "forecast/forecasted, forecast/forecasted, forecasting",
+      "senses": [
+        {
+          "gw": "PREDICT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to say what you expect to happen in the future, using the information you have",
+          "vi": "dự báo, dự đoán",
+          "ex": [
+            {
+              "en": "Experts forecast that prices will rise next year.",
+              "vi": "Các chuyên gia dự báo giá sẽ tăng vào năm sau."
+            },
+            {
+              "en": "Heavy snow is forecast for the weekend.",
+              "vi": "Dự báo sẽ có tuyết rơi dày vào cuối tuần."
+            },
+            {
+              "en": "The company is forecast to make a profit this year.",
+              "vi": "Công ty được dự báo sẽ có lãi trong năm nay."
+            }
+          ],
+          "pat": [
+            "forecast that…",
+            "forecast sth",
+            "be forecast to do sth",
+            "sth is forecast for…"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "forecaster (n)",
+    "forecasting (n)"
+  ],
+  "syn": [
+    "prediction",
+    "projection",
+    "predict",
+    "estimate"
+  ],
+  "opp": [],
+  "note": "Quá khứ thường giữ nguyên là forecast (\"They forecast rain yesterday\"), dạng forecasted cũng được chấp nhận. Trong TOEIC hay gặp \"sales forecast\", \"exceed the forecast\", \"revise the forecast\"."
+}

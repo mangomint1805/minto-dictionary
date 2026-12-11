@@ -1,5 +1,9 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11-kenh', date: '11/12/2026', title: 'Thêm 571 từ ít gặp hơn trong đề Cambridge', items: [
+    'Song song với đợt thêm từ thông dụng, từ điển có thêm 571 từ hay xuất hiện trong bài đọc, bài nghe của đề Cambridge: souvenir, refrigerator, workplace, backpack, password, intersection, masterpiece…',
+    'Mỗi từ có đủ nghĩa theo bậc CEFR, ví dụ kèm dịch, cấu trúc và từ hay đi kèm, nghe được giọng Anh và giọng Mỹ.'
+  ] },
   { id: '2026-12-11f', date: '11/12/2026', title: 'Đang thêm từ thông dụng lên gần 7.000 từ', items: [
     'Từ điển đang được bổ sung dần các từ hay gặp trong đề thi Cambridge, mục tiêu gần 7.000 từ có mục đầy đủ như danh sách từ cho người học của Cambridge.',
     'Đã có thêm 844 từ, kể cả những từ nhỏ mà quan trọng như the, be, do, have, can, will, would, which, although, while, ever, neither.',

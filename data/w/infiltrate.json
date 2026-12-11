@@ -1,0 +1,74 @@
+{
+  "w": "infiltrate",
+  "uk": "/ˈɪn.fɪl.treɪt/",
+  "us": "/ˈɪn.fɪl.treɪt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "infiltrated, infiltrated, infiltrating",
+      "senses": [
+        {
+          "gw": "ENTER SECRETLY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to secretly become part of a group or enter a place in order to get information or cause damage",
+          "vi": "thâm nhập, xâm nhập (bí mật)",
+          "ex": [
+            {
+              "en": "The police officer spent two years infiltrating the gang.",
+              "vi": "Viên cảnh sát mất hai năm để thâm nhập vào băng nhóm."
+            },
+            {
+              "en": "Hackers infiltrated the company's computer system.",
+              "vi": "Tin tặc đã xâm nhập vào hệ thống máy tính của công ty."
+            }
+          ],
+          "pat": [
+            "infiltrate sth",
+            "infiltrate into sth"
+          ],
+          "col": [
+            {
+              "t": "infiltrate + danh từ",
+              "w": [
+                "a group",
+                "a gang",
+                "an organization",
+                "a network",
+                "a system"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPREAD INTO",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to slowly get into or through something, such as a liquid getting into a material",
+          "vi": "thấm vào, len lỏi vào",
+          "ex": [
+            {
+              "en": "Water had infiltrated the walls of the old house.",
+              "vi": "Nước đã thấm vào tường của ngôi nhà cũ."
+            },
+            {
+              "en": "Western ideas slowly infiltrated the local culture.",
+              "vi": "Những tư tưởng phương Tây dần len lỏi vào văn hóa địa phương."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "infiltration (n)",
+    "infiltrator (n)"
+  ],
+  "syn": [
+    "penetrate",
+    "enter",
+    "get into"
+  ],
+  "opp": []
+}

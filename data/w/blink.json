@@ -1,0 +1,107 @@
+{
+  "w": "blink",
+  "uk": "/blɪŋk/",
+  "us": "/blɪŋk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "blinked, blinked, blinking",
+      "senses": [
+        {
+          "gw": "EYES",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to close and open your eyes very quickly",
+          "vi": "chớp mắt",
+          "ex": [
+            {
+              "en": "She blinked in the bright sunlight.",
+              "vi": "Cô ấy chớp mắt dưới ánh nắng chói."
+            },
+            {
+              "en": "Try not to blink when I take the photo.",
+              "vi": "Cố đừng chớp mắt khi tôi chụp ảnh."
+            },
+            {
+              "en": "He blinked back tears as he said goodbye.",
+              "vi": "Anh ấy chớp mắt cố ngăn nước mắt khi nói lời tạm biệt."
+            }
+          ],
+          "pat": [
+            "blink back tears"
+          ]
+        },
+        {
+          "gw": "LIGHT",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(of a light) to go on and off quickly",
+          "vi": "nhấp nháy",
+          "ex": [
+            {
+              "en": "A red light was blinking on the printer.",
+              "vi": "Một đèn đỏ đang nhấp nháy trên máy in."
+            },
+            {
+              "en": "The cursor blinks where you can start typing.",
+              "vi": "Con trỏ nhấp nháy ở chỗ bạn có thể bắt đầu gõ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "without blinking (an eye)",
+          "def": "without showing any surprise or worry",
+          "vi": "không chớp mắt, thản nhiên",
+          "ex": "She paid the huge bill without blinking an eye."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: blinks",
+      "senses": [
+        {
+          "gw": "EYES",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the act of closing and opening your eyes very quickly",
+          "vi": "cái chớp mắt",
+          "ex": [
+            {
+              "en": "The camera caught him in mid-blink.",
+              "vi": "Máy ảnh chụp đúng lúc anh ấy đang chớp mắt."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in the blink of an eye",
+          "def": "extremely quickly",
+          "vi": "trong chớp mắt",
+          "ex": "The tickets sold out in the blink of an eye."
+        },
+        {
+          "p": "on the blink",
+          "def": "(UK, informal) not working correctly",
+          "vi": "trục trặc, chập chờn",
+          "ex": "The TV's on the blink again."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "blinking (adj)",
+    "blinker (n)"
+  ],
+  "syn": [
+    "wink",
+    "flash",
+    "flicker"
+  ],
+  "opp": [],
+  "note": "blink là chớp cả hai mắt (thường tự nhiên); wink là nháy một mắt (để ra hiệu, đùa)."
+}

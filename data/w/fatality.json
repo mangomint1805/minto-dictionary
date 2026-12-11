@@ -1,0 +1,79 @@
+{
+  "w": "fatality",
+  "uk": "/fəˈtæl.ə.ti/",
+  "us": "/fəˈtæl.ə.t̬i/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fatalities",
+      "senses": [
+        {
+          "gw": "DEATH",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a death caused by an accident, war, violence or disease",
+          "vi": "người chết, ca tử vong (do tai nạn, chiến tranh…)",
+          "ex": [
+            {
+              "en": "There were three fatalities in the motorway crash.",
+              "vi": "Vụ tai nạn trên đường cao tốc có ba người chết."
+            },
+            {
+              "en": "Road fatalities have fallen since the new speed limits were introduced.",
+              "vi": "Số ca tử vong do tai nạn giao thông đã giảm kể từ khi áp dụng giới hạn tốc độ mới."
+            },
+            {
+              "en": "The storm caused widespread damage but no fatalities.",
+              "vi": "Cơn bão gây thiệt hại trên diện rộng nhưng không có ai thiệt mạng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fatality",
+              "w": [
+                "road",
+                "traffic",
+                "civilian"
+              ]
+            },
+            {
+              "t": "Động từ + fatality",
+              "w": [
+                "cause",
+                "result in",
+                "reduce",
+                "report"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHANCE OF DEATH",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the fact that a disease or situation can cause death",
+          "vi": "khả năng gây tử vong, tỉ lệ tử vong",
+          "ex": [
+            {
+              "en": "Doctors are studying the fatality rate of the new virus.",
+              "vi": "Các bác sĩ đang nghiên cứu tỉ lệ tử vong của loại virus mới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fatal (adj)",
+    "fatally (adv)"
+  ],
+  "syn": [
+    "death",
+    "casualty"
+  ],
+  "opp": [
+    "survivor"
+  ],
+  "note": "casualty gồm cả người chết và người bị thương; fatality chỉ người chết. Trong tin tức thường gặp dạng số nhiều fatalities."
+}

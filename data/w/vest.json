@@ -1,0 +1,82 @@
+{
+  "w": "vest",
+  "uk": "/vest/",
+  "us": "/vest/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: vests",
+      "senses": [
+        {
+          "gw": "UNDERWEAR",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(UK) a piece of underwear without sleeves worn on the top part of the body (US undershirt)",
+          "vi": "áo lót ba lỗ (Anh-Anh)",
+          "ex": [
+            {
+              "en": "He wore a white vest under his shirt.",
+              "vi": "Anh ấy mặc áo ba lỗ trắng bên trong áo sơ mi."
+            },
+            {
+              "en": "It's cold today, so put a vest on.",
+              "vi": "Hôm nay lạnh, mặc áo lót vào nhé."
+            }
+          ]
+        },
+        {
+          "gw": "WAISTCOAT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(US) a piece of clothing without sleeves, with buttons at the front, often worn over a shirt and under a jacket (UK waistcoat)",
+          "vi": "áo gi-lê (Anh-Mỹ)",
+          "ex": [
+            {
+              "en": "The groom wore a grey suit with a matching vest.",
+              "vi": "Chú rể mặc bộ vest xám với áo gi-lê cùng màu."
+            }
+          ]
+        },
+        {
+          "gw": "PROTECTIVE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a piece of clothing without sleeves worn for safety or protection",
+          "vi": "áo bảo hộ, áo phản quang",
+          "ex": [
+            {
+              "en": "Workers on the site must wear high-visibility vests.",
+              "vi": "Công nhân ở công trường phải mặc áo phản quang."
+            },
+            {
+              "en": "The police officers were wearing bulletproof vests.",
+              "vi": "Các cảnh sát mặc áo chống đạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + vest",
+              "w": [
+                "safety",
+                "high-visibility",
+                "bulletproof",
+                "life"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "vested (adj)"
+  ],
+  "syn": [
+    "undershirt",
+    "waistcoat",
+    "tank top"
+  ],
+  "opp": [],
+  "note": "BẪY: \"áo vest\" trong tiếng Việt (áo khoác com-lê) tiếng Anh là jacket hoặc suit jacket, KHÔNG phải vest. Vest ở Anh là áo lót ba lỗ, ở Mỹ là áo gi-lê."
+}

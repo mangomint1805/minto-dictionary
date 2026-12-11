@@ -1,0 +1,110 @@
+{
+  "w": "void",
+  "uk": "/vɔɪd/",
+  "us": "/vɔɪd/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: voids",
+      "senses": [
+        {
+          "gw": "EMPTY FEELING",
+          "lv": "C2",
+          "gram": "[C usually singular]",
+          "def": "a feeling of emptiness or a sense that something important is missing, especially after a loss",
+          "vi": "khoảng trống (trong lòng)",
+          "ex": [
+            {
+              "en": "After her grandfather died, there was a void in her life.",
+              "vi": "Sau khi ông mất, cuộc sống của cô ấy có một khoảng trống."
+            },
+            {
+              "en": "He tried to fill the void with work.",
+              "vi": "Anh ấy cố lấp khoảng trống bằng công việc."
+            }
+          ],
+          "pat": [
+            "fill a/the void"
+          ]
+        },
+        {
+          "gw": "EMPTY SPACE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a large empty space or a gap",
+          "vi": "khoảng không, khoảng trống",
+          "ex": [
+            {
+              "en": "The rocket disappeared into the void of space.",
+              "vi": "Tên lửa biến mất vào khoảng không vũ trụ."
+            },
+            {
+              "en": "The company's closure left a void in the local economy.",
+              "vi": "Việc công ty đóng cửa để lại một khoảng trống trong nền kinh tế địa phương."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT VALID",
+          "lv": "C2",
+          "def": "(of a contract, ticket, result, etc.) not legally valid or no longer able to be used",
+          "vi": "vô hiệu, không còn giá trị",
+          "ex": [
+            {
+              "en": "The contract was declared void because it had not been signed.",
+              "vi": "Hợp đồng bị tuyên bố vô hiệu vì chưa được ký."
+            },
+            {
+              "en": "Tickets are void if they are damaged.",
+              "vi": "Vé bị hư hỏng sẽ không còn giá trị."
+            }
+          ]
+        },
+        {
+          "gw": "WITHOUT",
+          "lv": "C2",
+          "gram": "not before noun",
+          "def": "void of sth: completely without something (formal)",
+          "vi": "hoàn toàn không có",
+          "ex": [
+            {
+              "en": "His face was void of any emotion.",
+              "vi": "Mặt anh ta hoàn toàn không biểu lộ cảm xúc gì."
+            }
+          ],
+          "pat": [
+            "void of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "null and void",
+          "def": "having no legal force; not valid",
+          "vi": "vô hiệu, không có giá trị pháp lý",
+          "ex": "The agreement is now null and void."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "void (v)",
+    "voidness (n)"
+  ],
+  "syn": [
+    "emptiness",
+    "gap",
+    "vacuum",
+    "invalid"
+  ],
+  "opp": [
+    "valid"
+  ],
+  "note": "Trong hóa đơn/vé, \"VOID\" in trên giấy nghĩa là \"đã hủy, không còn giá trị\"."
+}

@@ -1,0 +1,60 @@
+{
+  "w": "voltage",
+  "uk": "/ˈvəʊl.tɪdʒ/",
+  "us": "/ˈvoʊl.t̬ɪdʒ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: voltages",
+      "senses": [
+        {
+          "gw": "ELECTRICITY",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the force of an electric current, measured in volts",
+          "vi": "điện áp, hiệu điện thế",
+          "ex": [
+            {
+              "en": "Check the voltage before you plug in a device bought abroad.",
+              "vi": "Hãy kiểm tra điện áp trước khi cắm thiết bị mua ở nước ngoài."
+            },
+            {
+              "en": "The standard voltage in Vietnam is 220 volts.",
+              "vi": "Điện áp tiêu chuẩn ở Việt Nam là 220 vôn."
+            },
+            {
+              "en": "Do not touch the high-voltage cables.",
+              "vi": "Đừng chạm vào dây cáp cao thế."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + voltage",
+              "w": [
+                "high",
+                "low",
+                "standard",
+                "mains"
+              ]
+            },
+            {
+              "t": "voltage + danh từ",
+              "w": [
+                "drop",
+                "level",
+                "supply",
+                "converter"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "volt (n)"
+  ],
+  "syn": [],
+  "opp": []
+}

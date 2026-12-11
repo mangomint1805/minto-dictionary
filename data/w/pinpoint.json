@@ -1,0 +1,87 @@
+{
+  "w": "pinpoint",
+  "uk": "/ˈpɪn.pɔɪnt/",
+  "us": "/ˈpɪn.pɔɪnt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "pinpointed, pinpointed, pinpointing",
+      "senses": [
+        {
+          "gw": "FIND EXACTLY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to discover or explain exactly what or why something is",
+          "vi": "xác định chính xác (nguyên nhân, vấn đề)",
+          "ex": [
+            {
+              "en": "Engineers are still trying to pinpoint the cause of the fault.",
+              "vi": "Các kỹ sư vẫn đang cố xác định chính xác nguyên nhân gây ra lỗi."
+            },
+            {
+              "en": "It is hard to pinpoint exactly when the problem started.",
+              "vi": "Thật khó để xác định chính xác vấn đề bắt đầu từ khi nào."
+            },
+            {
+              "en": "The survey helped us pinpoint what customers really want.",
+              "vi": "Cuộc khảo sát giúp chúng tôi xác định rõ khách hàng thật sự muốn gì."
+            }
+          ],
+          "pat": [
+            "pinpoint sth",
+            "pinpoint what/why/when/where…"
+          ]
+        },
+        {
+          "gw": "EXACT PLACE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to find or show the exact position of something",
+          "vi": "xác định chính xác vị trí",
+          "ex": [
+            {
+              "en": "The app can pinpoint your location within a few metres.",
+              "vi": "Ứng dụng có thể xác định vị trí của bạn chính xác đến vài mét."
+            },
+            {
+              "en": "Rescuers used the phone signal to pinpoint where the climbers were.",
+              "vi": "Đội cứu hộ dùng tín hiệu điện thoại để xác định chính xác vị trí của những người leo núi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "VERY EXACT",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "very exact and accurate",
+          "vi": "cực kỳ chính xác",
+          "ex": [
+            {
+              "en": "The missile hit the target with pinpoint accuracy.",
+              "vi": "Tên lửa đánh trúng mục tiêu với độ chính xác tuyệt đối."
+            },
+            {
+              "en": "Her passes are known for their pinpoint precision.",
+              "vi": "Những đường chuyền của cô nổi tiếng vì độ chính xác cao."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "identify",
+    "locate",
+    "specify",
+    "determine"
+  ],
+  "opp": [],
+  "note": "pinpoint thường dùng trong văn bản kỹ thuật/kinh doanh, nghĩa mạnh hơn find: \"pinpoint the problem\" = chỉ ra đúng chỗ có vấn đề."
+}

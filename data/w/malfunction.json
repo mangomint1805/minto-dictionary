@@ -1,0 +1,84 @@
+{
+  "w": "malfunction",
+  "uk": "/ˌmælˈfʌŋk.ʃən/",
+  "us": "/ˌmælˈfʌŋk.ʃən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: malfunctions",
+      "senses": [
+        {
+          "gw": "FAULT",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a failure of a machine or system to work correctly",
+          "vi": "sự trục trặc, sự hỏng hóc",
+          "ex": [
+            {
+              "en": "The delay was caused by a technical malfunction.",
+              "vi": "Sự chậm trễ là do trục trặc kỹ thuật."
+            },
+            {
+              "en": "Please report any equipment malfunction to the IT team.",
+              "vi": "Vui lòng báo mọi sự cố thiết bị cho bộ phận IT."
+            },
+            {
+              "en": "A malfunction in the alarm system set it off at midnight.",
+              "vi": "Hệ thống báo động bị trục trặc nên kêu lúc nửa đêm."
+            }
+          ],
+          "pat": [
+            "a malfunction in sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + malfunction",
+              "w": [
+                "technical",
+                "mechanical",
+                "equipment",
+                "computer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "malfunctioned, malfunctioned, malfunctioning",
+      "senses": [
+        {
+          "gw": "NOT WORK",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to stop working correctly",
+          "vi": "bị trục trặc, hoạt động sai",
+          "ex": [
+            {
+              "en": "The printer malfunctioned in the middle of the job.",
+              "vi": "Máy in bị trục trặc giữa chừng."
+            },
+            {
+              "en": "If the sensor malfunctions, the door will not open.",
+              "vi": "Nếu cảm biến bị lỗi, cửa sẽ không mở."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "function (n, v)",
+    "functional (adj)"
+  ],
+  "syn": [
+    "breakdown",
+    "fault",
+    "failure",
+    "glitch"
+  ],
+  "opp": [],
+  "note": "Trong TOEIC hay thay bằng từ đồng nghĩa: malfunction = not working properly / out of order / broken down."
+}

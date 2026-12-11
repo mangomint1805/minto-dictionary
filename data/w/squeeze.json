@@ -1,0 +1,185 @@
+{
+  "w": "squeeze",
+  "uk": "/skwiːz/",
+  "us": "/skwiːz/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "squeezed, squeezed, squeezing",
+      "senses": [
+        {
+          "gw": "PRESS",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to press something firmly from both sides, often with your hand",
+          "vi": "bóp, siết, nắm chặt",
+          "ex": [
+            {
+              "en": "She squeezed my hand to show she understood.",
+              "vi": "Cô ấy siết tay tôi để cho thấy cô hiểu."
+            },
+            {
+              "en": "Squeeze the tube gently to get the toothpaste out.",
+              "vi": "Bóp nhẹ tuýp để kem đánh răng ra."
+            },
+            {
+              "en": "He squeezed the ball as hard as he could.",
+              "vi": "Anh ấy bóp quả bóng hết sức có thể."
+            }
+          ]
+        },
+        {
+          "gw": "GET LIQUID",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to get liquid out of something by pressing it",
+          "vi": "vắt, ép",
+          "ex": [
+            {
+              "en": "Squeeze some lemon juice over the fish.",
+              "vi": "Vắt ít nước chanh lên cá."
+            },
+            {
+              "en": "I squeezed fresh oranges for breakfast.",
+              "vi": "Tôi vắt cam tươi cho bữa sáng."
+            }
+          ],
+          "pat": [
+            "squeeze sth from/out of sth"
+          ]
+        },
+        {
+          "gw": "FIT INTO SPACE",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to go into or through a small space, or to push something into a small space or short time",
+          "vi": "chen, lách, nhét vào",
+          "ex": [
+            {
+              "en": "Five of us squeezed into the back of the taxi.",
+              "vi": "Năm người chúng tôi chen nhau ngồi ở ghế sau taxi."
+            },
+            {
+              "en": "Can you squeeze one more book into your bag?",
+              "vi": "Bạn có thể nhét thêm một cuốn sách vào túi không?"
+            }
+          ],
+          "pat": [
+            "squeeze into/through sth",
+            "squeeze sth into sth"
+          ]
+        },
+        {
+          "gw": "REDUCE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to reduce the amount of money, profit, etc. that someone has",
+          "vi": "cắt giảm, bóp nghẹt (tiền, lợi nhuận)",
+          "ex": [
+            {
+              "en": "Rising costs are squeezing small businesses.",
+              "vi": "Chi phí tăng đang bóp nghẹt các doanh nghiệp nhỏ."
+            },
+            {
+              "en": "Profits have been squeezed by competition.",
+              "vi": "Lợi nhuận bị thu hẹp do cạnh tranh."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "squeeze sb/sth in",
+          "def": "to find time for someone or something even though you are very busy",
+          "vi": "cố sắp xếp thời gian cho ai/việc gì",
+          "ex": "The doctor can squeeze you in at 4.30 this afternoon."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: squeezes",
+      "senses": [
+        {
+          "gw": "PRESS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an act of pressing something firmly",
+          "vi": "cái siết, cái bóp",
+          "ex": [
+            {
+              "en": "He gave her hand a gentle squeeze.",
+              "vi": "Anh ấy siết nhẹ tay cô ấy."
+            }
+          ]
+        },
+        {
+          "gw": "SMALL AMOUNT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small amount of liquid you get by pressing something",
+          "vi": "một ít (nước vắt)",
+          "ex": [
+            {
+              "en": "Add a squeeze of lime to the soup.",
+              "vi": "Thêm một ít nước cốt chanh vào canh."
+            }
+          ]
+        },
+        {
+          "gw": "TIGHT SPACE",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a situation in which there is only just enough space for people or things",
+          "vi": "sự chật chội",
+          "ex": [
+            {
+              "en": "Six people in the car is a bit of a tight squeeze.",
+              "vi": "Sáu người trong một xe thì hơi chật."
+            }
+          ],
+          "pat": [
+            "a tight squeeze"
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "C2",
+          "gram": "[C usually singular]",
+          "def": "a situation in which money, credit or supplies are reduced",
+          "vi": "sự thắt chặt, sự cắt giảm",
+          "ex": [
+            {
+              "en": "The budget squeeze means no new staff this year.",
+              "vi": "Ngân sách bị thắt chặt nên năm nay không tuyển thêm người."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + squeeze",
+              "w": [
+                "budget",
+                "credit",
+                "cash"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "squeezer (n)",
+    "squeezable (adj)"
+  ],
+  "syn": [
+    "press",
+    "grip",
+    "squash",
+    "cram"
+  ],
+  "opp": [
+    "release"
+  ]
+}

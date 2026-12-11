@@ -1,0 +1,96 @@
+{
+  "w": "lag",
+  "uk": "/læɡ/",
+  "us": "/læɡ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: lags",
+      "senses": [
+        {
+          "gw": "DELAY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a period of time between two connected events",
+          "vi": "độ trễ, khoảng chậm (giữa hai sự việc)",
+          "ex": [
+            {
+              "en": "There is often a time lag between ordering and delivery.",
+              "vi": "Thường có độ trễ giữa lúc đặt hàng và lúc giao."
+            },
+            {
+              "en": "The video call had a two-second lag.",
+              "vi": "Cuộc gọi video bị trễ hai giây."
+            },
+            {
+              "en": "After a lag of several months, prices began to fall.",
+              "vi": "Sau vài tháng chậm trễ, giá bắt đầu giảm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + lag",
+              "w": [
+                "time",
+                "short",
+                "long"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "jet lag",
+          "def": "the tired feeling you have after a long flight across time zones",
+          "vi": "mệt do lệch múi giờ",
+          "ex": "I had terrible jet lag after flying to London."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "lagged, lagged, lagging",
+      "senses": [
+        {
+          "gw": "BE SLOWER",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to move or develop more slowly than others",
+          "vi": "tụt lại, chậm hơn",
+          "ex": [
+            {
+              "en": "Rural areas still lag behind cities in internet access.",
+              "vi": "Vùng nông thôn vẫn tụt hậu so với thành phố về truy cập internet."
+            },
+            {
+              "en": "Our sales lagged behind our competitors last quarter.",
+              "vi": "Doanh số quý trước của chúng tôi thua đối thủ."
+            },
+            {
+              "en": "The youngest child lagged behind on the walk.",
+              "vi": "Đứa nhỏ nhất đi tụt lại phía sau."
+            }
+          ],
+          "pat": [
+            "lag behind (sb/sth)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "laggard (n)"
+  ],
+  "syn": [
+    "delay",
+    "fall behind",
+    "trail"
+  ],
+  "opp": [
+    "lead",
+    "keep up"
+  ],
+  "note": "Game thủ hay nói \"lag\" = mạng giật/trễ. Trong bài đọc TOEIC/IELTS, lag behind = tụt hậu so với."
+}

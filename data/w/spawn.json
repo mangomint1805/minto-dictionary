@@ -1,0 +1,97 @@
+{
+  "w": "spawn",
+  "uk": "/spɔːn/",
+  "us": "/spɑːn/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "spawned, spawned, spawning",
+      "senses": [
+        {
+          "gw": "CAUSE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make a lot of new things or a new situation start to exist",
+          "vi": "sinh ra, làm nảy sinh (nhiều thứ mới)",
+          "ex": [
+            {
+              "en": "The film was so popular that it spawned three sequels.",
+              "vi": "Bộ phim nổi tiếng đến mức sinh ra ba phần tiếp theo."
+            },
+            {
+              "en": "The new technology has spawned hundreds of small companies.",
+              "vi": "Công nghệ mới đã làm nảy sinh hàng trăm công ty nhỏ."
+            }
+          ]
+        },
+        {
+          "gw": "FISH",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "(of fish, frogs, etc.) to lay a large number of eggs",
+          "vi": "đẻ trứng (cá, ếch…)",
+          "ex": [
+            {
+              "en": "Salmon swim back up the river to spawn.",
+              "vi": "Cá hồi bơi ngược dòng sông để đẻ trứng."
+            },
+            {
+              "en": "Frogs spawn in the pond every spring.",
+              "vi": "Ếch đẻ trứng trong ao mỗi mùa xuân."
+            }
+          ]
+        },
+        {
+          "gw": "IN GAMES",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "(in a video game) to appear, or to make a character or object appear, in the game world",
+          "vi": "xuất hiện, hồi sinh (nhân vật, vật phẩm trong game)",
+          "ex": [
+            {
+              "en": "Enemies spawn again a few seconds after you kill them.",
+              "vi": "Kẻ địch xuất hiện lại vài giây sau khi bạn hạ chúng."
+            },
+            {
+              "en": "The game spawns a new item at random places on the map.",
+              "vi": "Trò chơi tạo ra vật phẩm mới ở các vị trí ngẫu nhiên trên bản đồ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "EGGS",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the eggs of fish, frogs and similar animals",
+          "vi": "trứng (cá, ếch)",
+          "ex": [
+            {
+              "en": "The children collected frog spawn from the pond.",
+              "vi": "Bọn trẻ vớt trứng ếch từ cái ao."
+            },
+            {
+              "en": "Fish spawn is often eaten by birds.",
+              "vi": "Trứng cá thường bị chim ăn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "generate",
+    "produce",
+    "give rise to",
+    "create"
+  ],
+  "opp": [],
+  "note": "Trong game, \"spawn point\" là điểm hồi sinh/xuất hiện của nhân vật; trong văn viết trang trọng, spawn = gây ra, sinh ra hàng loạt."
+}

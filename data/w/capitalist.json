@@ -1,0 +1,83 @@
+{
+  "w": "capitalist",
+  "uk": "/ˈkæp.ɪ.təl.ɪst/",
+  "us": "/ˈkæp.ə.t̬əl.ɪst/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: capitalists",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "someone who believes in capitalism, or a rich person who owns businesses and uses money to make more money",
+          "vi": "nhà tư bản; người ủng hộ chủ nghĩa tư bản",
+          "ex": [
+            {
+              "en": "He started as a factory worker and became a wealthy capitalist.",
+              "vi": "Ông ấy khởi đầu là công nhân nhà máy rồi trở thành nhà tư bản giàu có."
+            },
+            {
+              "en": "Capitalists invest money in the hope of making a profit.",
+              "vi": "Các nhà tư bản đầu tư tiền với hy vọng thu lợi nhuận."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "venture capitalist",
+          "def": "a person who invests money in new companies that might fail but could earn a lot",
+          "vi": "nhà đầu tư mạo hiểm",
+          "ex": "The start-up got funding from two venture capitalists."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SYSTEM",
+          "lv": "C1",
+          "def": "based on or supporting capitalism",
+          "vi": "(thuộc) tư bản chủ nghĩa",
+          "ex": [
+            {
+              "en": "Most Western countries have capitalist economies.",
+              "vi": "Hầu hết các nước phương Tây có nền kinh tế tư bản chủ nghĩa."
+            },
+            {
+              "en": "The film criticizes capitalist values.",
+              "vi": "Bộ phim phê phán các giá trị tư bản chủ nghĩa."
+            }
+          ],
+          "col": [
+            {
+              "t": "capitalist + danh từ",
+              "w": [
+                "economy",
+                "system",
+                "society",
+                "country"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "capital (n)",
+    "capitalism (n)"
+  ],
+  "syn": [
+    "investor",
+    "financier"
+  ],
+  "opp": [
+    "socialist",
+    "communist"
+  ]
+}

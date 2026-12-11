@@ -1,0 +1,126 @@
+{
+  "w": "dummy",
+  "uk": "/ˈdʌm.i/",
+  "us": "/ˈdʌm.i/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dummies",
+      "senses": [
+        {
+          "gw": "MODEL",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a model of a human body, used for example to show clothes in a shop or to test the safety of cars",
+          "vi": "hình nhân, ma-nơ-canh",
+          "ex": [
+            {
+              "en": "The shop dummy in the window was wearing a red coat.",
+              "vi": "Ma-nơ-canh trong tủ kính mặc một chiếc áo khoác đỏ."
+            },
+            {
+              "en": "Car makers use crash test dummies to check safety.",
+              "vi": "Các hãng xe dùng hình nhân thử va chạm để kiểm tra độ an toàn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + dummy",
+              "w": [
+                "crash test",
+                "shop",
+                "tailor's"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COPY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an object made to look like a real one but that does not work",
+          "vi": "đồ giả, vật làm mẫu",
+          "ex": [
+            {
+              "en": "The cameras in the car park are just dummies.",
+              "vi": "Mấy chiếc camera ở bãi đỗ xe chỉ là đồ giả."
+            }
+          ]
+        },
+        {
+          "gw": "FOR BABY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(UK) a small rubber object that a baby sucks to stay calm (US pacifier)",
+          "vi": "núm vú giả (cho em bé)",
+          "ex": [
+            {
+              "en": "The baby stopped crying as soon as she had her dummy.",
+              "vi": "Em bé nín khóc ngay khi được ngậm núm vú giả."
+            }
+          ]
+        },
+        {
+          "gw": "STUPID PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(informal) a stupid person",
+          "vi": "đồ ngốc (thân mật)",
+          "ex": [
+            {
+              "en": "Don't be such a dummy — the door is open!",
+              "vi": "Đừng ngốc thế, cửa mở mà!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT REAL",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "made to look real or used for practice, but not real",
+          "vi": "giả, thử, làm mẫu",
+          "ex": [
+            {
+              "en": "They did a dummy run before the real event.",
+              "vi": "Họ chạy thử một lần trước sự kiện thật."
+            },
+            {
+              "en": "The website shows dummy text until the real content is ready.",
+              "vi": "Trang web hiển thị chữ mẫu cho đến khi nội dung thật sẵn sàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "dummy + danh từ",
+              "w": [
+                "run",
+                "text",
+                "account",
+                "data"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dumb (adj)"
+  ],
+  "syn": [
+    "mannequin",
+    "model",
+    "fake",
+    "pacifier"
+  ],
+  "opp": [
+    "real"
+  ],
+  "note": "\"For Dummies\" trên bìa sách (ví dụ Excel for Dummies) nghĩa là \"cho người mới bắt đầu\", không mang ý xúc phạm."
+}
