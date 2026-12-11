@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11f', date: '11/12/2026', title: 'Từ điển đã vượt 7.000 từ', items: [
+    'Từ điển giờ có hơn 7.200 từ có mục đầy đủ, nhiều hơn danh sách gần 7.000 từ cho người học của Cambridge.',
+    'Đợt từ thông dụng này thêm khoảng 2.250 từ, kể cả những từ nhỏ mà quan trọng như the, be, do, have, can, will, would, which, although, while, ever, neither.',
+    'Mỗi từ đều có nghĩa, ví dụ kèm dịch và phát âm giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-11-gop-chinh-ta', date: '11/12/2026', title: 'Gộp các từ viết khác nhau giữa Anh-Anh và Anh-Mỹ', items: [
     'Những từ chỉ khác cách viết như colour/color, centre/center, analyse/analyze, grey/gray, theatre/theater… giờ chỉ còn một trang, không bị lặp hai lần.',
     'Gõ cách viết nào cũng ra đúng trang đó, và phần Lưu ý ghi rõ cách viết Anh-Anh và Anh-Mỹ.'
@@ -21,11 +26,6 @@ window.MD_NEWS = [
   { id: '2026-12-11-kenh', date: '11/12/2026', title: 'Thêm 1.606 từ hay gặp trong đề Cambridge', items: [
     'Song song với đợt thêm từ thông dụng, từ điển có thêm 1.606 từ hay xuất hiện trong bài đọc, bài nghe của đề Cambridge: souvenir, pedestrian, postpone, spreadsheet, umbrella, sustainability, resilience, masterpiece…',
     'Mỗi từ có đủ nghĩa theo bậc CEFR, ví dụ kèm dịch, cấu trúc và từ hay đi kèm, nghe được giọng Anh và giọng Mỹ.'
-  ] },
-  { id: '2026-12-11f', date: '11/12/2026', title: 'Đang thêm từ thông dụng lên gần 7.000 từ', items: [
-    'Từ điển đang được bổ sung dần các từ hay gặp trong đề thi Cambridge, mục tiêu gần 7.000 từ có mục đầy đủ như danh sách từ cho người học của Cambridge.',
-    'Đã có thêm 1.975 từ, kể cả những từ nhỏ mà quan trọng như the, be, do, have, can, will, would, which, although, while, ever, neither.',
-    'Mỗi từ đều có nghĩa, ví dụ kèm dịch và phát âm giọng Anh, giọng Mỹ.'
   ] },
   { id: '2026-12-11e', date: '11/12/2026', title: 'Thêm 183 từ vựng TOEIC', items: [
     'Thêm 183 từ hay gặp trong đề TOEIC về công sở, mua bán, giao hàng, tuyển dụng, du lịch: invoice, refund, itinerary, warranty, reimburse, supplier, shipment, vacancy…',

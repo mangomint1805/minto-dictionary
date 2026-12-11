@@ -1,0 +1,83 @@
+{
+  "w": "interrupt",
+  "uk": "/ˌɪn.təˈrʌpt/",
+  "us": "/ˌɪn.t̬əˈrʌpt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "interrupted, interrupted, interrupting",
+      "senses": [
+        {
+          "gw": "WHILE SPEAKING",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to stop someone while they are speaking or doing something by saying or doing something yourself",
+          "vi": "ngắt lời, cắt ngang",
+          "ex": [
+            {
+              "en": "Sorry to interrupt, but there's a call for you.",
+              "vi": "Xin lỗi đã ngắt lời, nhưng có điện thoại cho anh."
+            },
+            {
+              "en": "Please don't interrupt me when I'm talking.",
+              "vi": "Làm ơn đừng ngắt lời khi tôi đang nói."
+            },
+            {
+              "en": "He kept interrupting the teacher with silly questions.",
+              "vi": "Cậu ta cứ cắt ngang lời giáo viên bằng những câu hỏi ngớ ngẩn."
+            }
+          ],
+          "pat": [
+            "interrupt sb",
+            "sorry to interrupt, but…"
+          ]
+        },
+        {
+          "gw": "STOP FOR A TIME",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to stop something from continuing for a short time",
+          "vi": "làm gián đoạn",
+          "ex": [
+            {
+              "en": "The game was interrupted by heavy rain.",
+              "vi": "Trận đấu bị gián đoạn vì mưa lớn."
+            },
+            {
+              "en": "Power cuts interrupted production for two days.",
+              "vi": "Những lần cúp điện làm gián đoạn sản xuất trong hai ngày."
+            },
+            {
+              "en": "We interrupt this programme for some breaking news.",
+              "vi": "Chúng tôi tạm ngừng chương trình để đưa tin nóng."
+            }
+          ],
+          "col": [
+            {
+              "t": "interrupt + danh từ",
+              "w": [
+                "a meeting",
+                "a conversation",
+                "service",
+                "production"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "interruption (n)",
+    "uninterrupted (adj)"
+  ],
+  "syn": [
+    "cut in",
+    "break in",
+    "disrupt",
+    "disturb"
+  ],
+  "opp": [],
+  "note": "interrupt là ngoại động từ: interrupt sb (KHÔNG nói \"interrupt to sb\"). Câu lịch sự hay dùng: \"Sorry to interrupt, but…\"."
+}

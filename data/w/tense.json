@@ -1,0 +1,162 @@
+{
+  "w": "tense",
+  "uk": "/tens/",
+  "us": "/tens/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "tenser, tensest",
+      "senses": [
+        {
+          "gw": "NERVOUS",
+          "lv": "B2",
+          "def": "nervous and worried, so that you cannot relax",
+          "vi": "căng thẳng, lo lắng",
+          "ex": [
+            {
+              "en": "She was very tense before her job interview.",
+              "vi": "Cô ấy rất căng thẳng trước buổi phỏng vấn xin việc."
+            },
+            {
+              "en": "Try to relax – you look really tense.",
+              "vi": "Thư giãn đi – trông bạn căng thẳng quá."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + tense",
+              "w": [
+                "very",
+                "a bit",
+                "increasingly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SITUATION",
+          "lv": "B2",
+          "def": "making people feel nervous or worried because something bad might happen",
+          "vi": "căng thẳng, gay cấn (tình hình, không khí)",
+          "ex": [
+            {
+              "en": "There was a tense atmosphere in the meeting room.",
+              "vi": "Không khí trong phòng họp rất căng thẳng."
+            },
+            {
+              "en": "The final minutes of the match were really tense.",
+              "vi": "Những phút cuối của trận đấu thật gay cấn."
+            }
+          ],
+          "col": [
+            {
+              "t": "tense + danh từ",
+              "w": [
+                "atmosphere",
+                "situation",
+                "moment",
+                "relationship"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MUSCLE",
+          "lv": "C1",
+          "def": "tight and not relaxed",
+          "vi": "căng (cơ)",
+          "ex": [
+            {
+              "en": "My shoulders get tense when I sit at a computer all day.",
+              "vi": "Vai tôi bị căng cứng khi ngồi máy tính cả ngày."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "tensed, tensed, tensing",
+      "senses": [
+        {
+          "gw": "MUSCLE",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to make your muscles tight, or to become tight",
+          "vi": "căng (cơ), gồng (người)",
+          "ex": [
+            {
+              "en": "He tensed his arm muscles before lifting the box.",
+              "vi": "Anh ấy gồng cơ tay trước khi nhấc chiếc hộp lên."
+            },
+            {
+              "en": "Don't tense up – just breathe slowly.",
+              "vi": "Đừng gồng người lên – cứ thở chậm thôi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "tense up",
+          "def": "to become nervous or to make your body tight",
+          "vi": "căng thẳng, gồng cứng người",
+          "ex": "I always tense up when I have to speak in public."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tenses",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a form of a verb that shows the time of an action, such as past, present or future",
+          "vi": "thì (ngữ pháp)",
+          "ex": [
+            {
+              "en": "'Went' is the past tense of 'go'.",
+              "vi": "'Went' là dạng quá khứ của 'go'."
+            },
+            {
+              "en": "Be careful to use the correct tense in your writing.",
+              "vi": "Hãy cẩn thận dùng đúng thì trong bài viết."
+            },
+            {
+              "en": "We are studying the present perfect tense this week.",
+              "vi": "Tuần này chúng ta học thì hiện tại hoàn thành."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + tense",
+              "w": [
+                "present",
+                "past",
+                "future",
+                "perfect",
+                "continuous"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tension (n)"
+  ],
+  "syn": [
+    "nervous",
+    "anxious",
+    "stressed"
+  ],
+  "opp": [
+    "relaxed",
+    "calm"
+  ],
+  "note": "Cùng một chữ: danh từ tense = \"thì\" (present tense), tính từ tense = \"căng thẳng\". Danh từ của tính từ là tension (sự căng thẳng)."
+}

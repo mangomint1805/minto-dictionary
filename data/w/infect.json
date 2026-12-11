@@ -1,0 +1,80 @@
+{
+  "w": "infect",
+  "uk": "/ɪnˈfekt/",
+  "us": "/ɪnˈfekt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "infected, infected, infecting",
+      "senses": [
+        {
+          "gw": "DISEASE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to give a disease to a person, animal or plant",
+          "vi": "lây bệnh (cho), làm nhiễm bệnh",
+          "ex": [
+            {
+              "en": "The virus has infected thousands of people.",
+              "vi": "Vi-rút đã lây nhiễm cho hàng nghìn người."
+            },
+            {
+              "en": "If you have the flu, stay at home so you don't infect others.",
+              "vi": "Nếu bị cúm, hãy ở nhà để không lây cho người khác."
+            },
+            {
+              "en": "The cut became infected because it wasn't cleaned.",
+              "vi": "Vết cắt bị nhiễm trùng vì không được rửa sạch."
+            }
+          ],
+          "pat": [
+            "infect sb/sth with sth",
+            "be/become infected (with sth)"
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "if a computer virus infects a computer, it gets into it and causes damage",
+          "vi": "nhiễm (vi-rút máy tính)",
+          "ex": [
+            {
+              "en": "The malware infected more than 10,000 office computers.",
+              "vi": "Phần mềm độc hại đã lây nhiễm hơn 10.000 máy tính văn phòng."
+            },
+            {
+              "en": "Don't open that file – it may infect your laptop.",
+              "vi": "Đừng mở tệp đó – nó có thể làm máy tính của bạn bị nhiễm vi-rút."
+            }
+          ]
+        },
+        {
+          "gw": "FEELING",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make other people feel the same strong emotion as you",
+          "vi": "lan sang, truyền (cảm xúc) cho",
+          "ex": [
+            {
+              "en": "Her enthusiasm soon infected the whole class.",
+              "vi": "Sự nhiệt tình của cô ấy nhanh chóng lan sang cả lớp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "infection (n)",
+    "infectious (adj)",
+    "infected (adj)"
+  ],
+  "syn": [
+    "contaminate",
+    "spread to"
+  ],
+  "opp": [],
+  "note": "\"Bị nhiễm bệnh/vi-rút\" thường dùng bị động: be infected WITH + tên bệnh/vi-rút. Tính từ infected hay gặp: an infected wound (vết thương bị nhiễm trùng)."
+}

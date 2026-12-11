@@ -1,0 +1,120 @@
+{
+  "w": "queue",
+  "uk": "/kjuː/",
+  "us": "/kjuː/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: queues",
+      "senses": [
+        {
+          "gw": "LINE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a line of people or vehicles waiting for something (Anh-Anh)",
+          "vi": "hàng (người, xe) chờ",
+          "ex": [
+            {
+              "en": "There was a long queue at the ticket office.",
+              "vi": "Có một hàng dài ở quầy bán vé."
+            },
+            {
+              "en": "We waited in a queue for over an hour.",
+              "vi": "Chúng tôi xếp hàng chờ hơn một tiếng."
+            },
+            {
+              "en": "Please join the queue and wait your turn.",
+              "vi": "Vui lòng xếp vào hàng và chờ đến lượt."
+            }
+          ],
+          "pat": [
+            "a queue for sth",
+            "in a queue"
+          ],
+          "col": [
+            {
+              "t": "Động từ + queue",
+              "w": [
+                "join",
+                "stand in",
+                "wait in",
+                "form"
+              ]
+            },
+            {
+              "t": "Tính từ + queue",
+              "w": [
+                "long",
+                "short",
+                "endless"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a list of jobs that a computer will do in order",
+          "vi": "hàng đợi",
+          "ex": [
+            {
+              "en": "Your document is third in the print queue.",
+              "vi": "Tài liệu của bạn đứng thứ ba trong hàng đợi in."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "jump the queue",
+          "def": "to go in front of people who were waiting before you",
+          "vi": "chen hàng, chen ngang",
+          "ex": "It's rude to jump the queue."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "queued, queued, queuing/queueing",
+      "senses": [
+        {
+          "gw": "WAIT IN LINE",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to wait in a line of people or vehicles (Anh-Anh)",
+          "vi": "xếp hàng",
+          "ex": [
+            {
+              "en": "We had to queue for tickets.",
+              "vi": "Chúng tôi phải xếp hàng mua vé."
+            },
+            {
+              "en": "Hundreds of fans queued outside the stadium all night.",
+              "vi": "Hàng trăm người hâm mộ xếp hàng bên ngoài sân vận động suốt đêm."
+            }
+          ],
+          "pat": [
+            "queue (up) for sth",
+            "queue (up) to do sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "queue up",
+          "def": "to stand in a line waiting for something",
+          "vi": "xếp hàng",
+          "ex": "People queued up to buy the new phone."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "line (Anh-Mỹ)"
+  ],
+  "opp": [],
+  "note": "Anh-Anh dùng queue, Anh-Mỹ dùng line (stand in line). Phát âm /kjuː/ giống chữ cái \"Q\" – bốn chữ \"ueue\" phía sau không đọc riêng."
+}

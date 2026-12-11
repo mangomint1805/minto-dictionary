@@ -1,0 +1,96 @@
+{
+  "w": "reclaim",
+  "uk": "/rɪˈkleɪm/",
+  "us": "/rɪˈkleɪm/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "reclaimed, reclaimed, reclaiming",
+      "senses": [
+        {
+          "gw": "GET BACK",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to get back something that was yours or that was taken from you",
+          "vi": "đòi lại, lấy lại",
+          "ex": [
+            {
+              "en": "You can reclaim the tax you paid on these goods.",
+              "vi": "Bạn có thể lấy lại khoản thuế đã trả cho số hàng này."
+            },
+            {
+              "en": "Passengers can reclaim their luggage in Hall B.",
+              "vi": "Hành khách có thể nhận lại hành lý ở sảnh B."
+            },
+            {
+              "en": "The champion is hoping to reclaim her title.",
+              "vi": "Nhà vô địch đang hy vọng giành lại danh hiệu."
+            }
+          ],
+          "col": [
+            {
+              "t": "reclaim + danh từ",
+              "w": [
+                "tax",
+                "expenses",
+                "luggage",
+                "the title",
+                "control"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LAND",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make land suitable for building or farming, for example by taking water away from it",
+          "vi": "khai hoang, lấn biển, cải tạo đất",
+          "ex": [
+            {
+              "en": "The airport was built on land reclaimed from the sea.",
+              "vi": "Sân bay được xây trên đất lấn biển."
+            },
+            {
+              "en": "Farmers reclaimed the swamp to grow rice.",
+              "vi": "Nông dân cải tạo vùng đầm lầy để trồng lúa."
+            }
+          ],
+          "pat": [
+            "reclaim land from the sea"
+          ]
+        },
+        {
+          "gw": "REUSE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to take useful materials from waste so that they can be used again",
+          "vi": "tái chế, thu hồi (vật liệu)",
+          "ex": [
+            {
+              "en": "The factory reclaims metal from old cars.",
+              "vi": "Nhà máy thu hồi kim loại từ ô tô cũ."
+            },
+            {
+              "en": "Reclaimed wood is popular for modern furniture.",
+              "vi": "Gỗ tái chế được ưa chuộng để làm đồ nội thất hiện đại."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reclamation (n)",
+    "claim (v, n)"
+  ],
+  "syn": [
+    "recover",
+    "regain",
+    "retrieve",
+    "recycle"
+  ],
+  "opp": [],
+  "note": "baggage reclaim (Anh-Anh) = khu nhận hành lý ở sân bay (Anh-Mỹ: baggage claim)."
+}

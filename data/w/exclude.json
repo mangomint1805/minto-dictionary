@@ -1,0 +1,101 @@
+{
+  "w": "exclude",
+  "uk": "/ɪkˈskluːd/",
+  "us": "/ɪkˈskluːd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "excluded, excluded, excluding",
+      "senses": [
+        {
+          "gw": "KEEP OUT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to not allow someone to take part in something or to enter a place",
+          "vi": "loại trừ, không cho tham gia, gạt ra",
+          "ex": [
+            {
+              "en": "Women were once excluded from voting.",
+              "vi": "Phụ nữ từng không được quyền bầu cử."
+            },
+            {
+              "en": "She felt excluded because nobody talked to her.",
+              "vi": "Cô ấy cảm thấy bị gạt ra ngoài vì không ai nói chuyện với cô."
+            },
+            {
+              "en": "Two players were excluded from the team for breaking the rules.",
+              "vi": "Hai cầu thủ bị loại khỏi đội vì vi phạm nội quy."
+            }
+          ],
+          "pat": [
+            "exclude sb from sth"
+          ]
+        },
+        {
+          "gw": "NOT INCLUDE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to deliberately not include something",
+          "vi": "không tính, không bao gồm",
+          "ex": [
+            {
+              "en": "The price excludes tax.",
+              "vi": "Giá này chưa bao gồm thuế."
+            },
+            {
+              "en": "Breakfast is excluded from the room rate.",
+              "vi": "Bữa sáng không bao gồm trong giá phòng."
+            }
+          ],
+          "pat": [
+            "exclude sth from sth"
+          ]
+        },
+        {
+          "gw": "POSSIBILITY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to decide that something is not possible or not worth thinking about",
+          "vi": "loại trừ (khả năng)",
+          "ex": [
+            {
+              "en": "The police have not excluded the possibility of murder.",
+              "vi": "Cảnh sát chưa loại trừ khả năng đây là án mạng."
+            },
+            {
+              "en": "We can't exclude the chance of rain tomorrow.",
+              "vi": "Chúng ta không thể loại trừ khả năng mai có mưa."
+            }
+          ],
+          "col": [
+            {
+              "t": "exclude + danh từ",
+              "w": [
+                "the possibility",
+                "the option"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "exclusion (n)",
+    "exclusive (adj)",
+    "excluding (prep)",
+    "exclusively (adv)"
+  ],
+  "syn": [
+    "leave out",
+    "ban",
+    "omit",
+    "rule out"
+  ],
+  "opp": [
+    "include",
+    "admit"
+  ],
+  "note": "Trong TOEIC hay gặp \"excluding tax\" / \"tax excluded\" = chưa gồm thuế, ngược với \"including tax\"."
+}

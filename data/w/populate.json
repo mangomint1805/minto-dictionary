@@ -1,0 +1,80 @@
+{
+  "w": "populate",
+  "uk": "/ˈpɒp.jə.leɪt/",
+  "us": "/ˈpɑː.pjə.leɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "populated, populated, populating",
+      "senses": [
+        {
+          "gw": "LIVE IN",
+          "lv": "C1",
+          "gram": "[T usually passive]",
+          "def": "to live in a place and form its population; to fill a place with people or animals",
+          "vi": "cư trú, sinh sống ở; đưa dân đến ở",
+          "ex": [
+            {
+              "en": "The island is populated mainly by fishermen.",
+              "vi": "Hòn đảo chủ yếu là ngư dân sinh sống."
+            },
+            {
+              "en": "Hong Kong is one of the most densely populated places in the world.",
+              "vi": "Hồng Kông là một trong những nơi đông dân nhất thế giới."
+            },
+            {
+              "en": "The forest is populated by many rare birds.",
+              "vi": "Khu rừng là nơi sinh sống của nhiều loài chim quý."
+            }
+          ],
+          "pat": [
+            "be populated by/with sb/sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + populated",
+              "w": [
+                "densely",
+                "heavily",
+                "sparsely",
+                "thinly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FILL WITH DATA",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to add data or information to a document, table, form, etc., often automatically",
+          "vi": "điền dữ liệu (vào bảng, biểu mẫu)",
+          "ex": [
+            {
+              "en": "The system populates the form with your saved details.",
+              "vi": "Hệ thống tự điền thông tin đã lưu của bạn vào biểu mẫu."
+            },
+            {
+              "en": "We need to populate the database before the launch.",
+              "vi": "Chúng ta cần nhập dữ liệu vào cơ sở dữ liệu trước khi ra mắt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "population (n)",
+    "populated (adj)",
+    "populous (adj)"
+  ],
+  "syn": [
+    "inhabit",
+    "occupy",
+    "settle"
+  ],
+  "opp": [
+    "depopulate"
+  ],
+  "note": "Thường dùng ở bị động: \"a densely populated area\" (khu vực đông dân), KHÔNG nói \"a much population area\"."
+}

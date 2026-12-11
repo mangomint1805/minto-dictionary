@@ -1,0 +1,84 @@
+{
+  "w": "cat",
+  "uk": "/kæt/",
+  "us": "/kæt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cats",
+      "senses": [
+        {
+          "gw": "PET",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a small animal with soft fur, four legs and a tail, often kept as a pet",
+          "vi": "con mèo",
+          "ex": [
+            {
+              "en": "We have two cats at home.",
+              "vi": "Nhà tôi có hai con mèo."
+            },
+            {
+              "en": "My cat sleeps on my bed every night.",
+              "vi": "Con mèo của tôi tối nào cũng ngủ trên giường tôi."
+            },
+            {
+              "en": "Do you prefer cats or dogs?",
+              "vi": "Bạn thích mèo hay chó hơn?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + cat",
+              "w": [
+                "have",
+                "keep",
+                "feed",
+                "stroke"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WILD ANIMAL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "any wild animal of the cat family, such as a lion or a tiger",
+          "vi": "loài thuộc họ mèo (sư tử, hổ, báo…)",
+          "ex": [
+            {
+              "en": "Lions, tigers and leopards are big cats.",
+              "vi": "Sư tử, hổ và báo là những loài mèo lớn."
+            }
+          ],
+          "pat": [
+            "big cat"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "let the cat out of the bag",
+          "def": "to tell a secret by mistake",
+          "vi": "lỡ miệng để lộ bí mật",
+          "ex": "We planned a surprise party, but my brother let the cat out of the bag."
+        },
+        {
+          "p": "rain cats and dogs",
+          "def": "to rain very heavily (old-fashioned)",
+          "vi": "mưa như trút nước",
+          "ex": "It was raining cats and dogs, so we stayed at home."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "kitten (n)"
+  ],
+  "syn": [
+    "kitty (informal)"
+  ],
+  "opp": [],
+  "note": "\"Mèo con\" là kitten. Câu \"It's raining cats and dogs\" nghe khá cổ; người bản ngữ ngày nay hay nói \"It's pouring (down)\"."
+}

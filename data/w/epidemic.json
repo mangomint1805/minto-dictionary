@@ -1,0 +1,88 @@
+{
+  "w": "epidemic",
+  "uk": "/ˌep.ɪˈdem.ɪk/",
+  "us": "/ˌep.əˈdem.ɪk/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: epidemics",
+      "senses": [
+        {
+          "gw": "DISEASE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a situation in which a large number of people in one area catch the same disease at the same time",
+          "vi": "dịch bệnh, bệnh dịch",
+          "ex": [
+            {
+              "en": "A flu epidemic forced many schools to close.",
+              "vi": "Một đợt dịch cúm buộc nhiều trường học phải đóng cửa."
+            },
+            {
+              "en": "Health workers are trying to stop the epidemic from spreading.",
+              "vi": "Nhân viên y tế đang cố ngăn dịch bệnh lây lan."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + epidemic",
+              "w": [
+                "cause",
+                "control",
+                "prevent",
+                "fight"
+              ]
+            },
+            {
+              "t": "danh từ + epidemic",
+              "w": [
+                "flu",
+                "cholera",
+                "measles"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BAD SITUATION",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a sudden, fast increase in something bad that affects a lot of people",
+          "vi": "nạn, làn sóng (vấn đề xấu lan rộng)",
+          "ex": [
+            {
+              "en": "Doctors are warning of an obesity epidemic among children.",
+              "vi": "Các bác sĩ đang cảnh báo về nạn béo phì lan rộng ở trẻ em."
+            },
+            {
+              "en": "The city is facing an epidemic of car thefts.",
+              "vi": "Thành phố đang đối mặt với làn sóng trộm xe hơi."
+            }
+          ],
+          "pat": [
+            "an epidemic of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "reach epidemic proportions",
+          "def": "to become very common and serious",
+          "vi": "lan rộng ở mức báo động",
+          "ex": "Online fraud has reached epidemic proportions."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "epidemiology (n)",
+    "epidemiologist (n)"
+  ],
+  "syn": [
+    "outbreak",
+    "plague"
+  ],
+  "opp": [],
+  "note": "Phân biệt: outbreak (đợt bùng phát, thường nhỏ) → epidemic (dịch lan rộng trong một vùng/nước) → pandemic (đại dịch toàn cầu, như COVID-19)."
+}

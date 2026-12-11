@@ -1,0 +1,186 @@
+{
+  "w": "grasp",
+  "uk": "/ɡrɑːsp/",
+  "us": "/ɡræsp/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "grasped, grasped, grasping",
+      "senses": [
+        {
+          "gw": "UNDERSTAND",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to understand something, especially something difficult",
+          "vi": "hiểu, nắm được",
+          "ex": [
+            {
+              "en": "It took me a while to grasp how the new system works.",
+              "vi": "Tôi mất một lúc mới hiểu hệ thống mới hoạt động ra sao."
+            },
+            {
+              "en": "Some students find it hard to grasp the difference between the two tenses.",
+              "vi": "Một số học viên thấy khó nắm được sự khác nhau giữa hai thì này."
+            },
+            {
+              "en": "He failed to grasp the seriousness of the problem.",
+              "vi": "Anh ta không hiểu được mức độ nghiêm trọng của vấn đề."
+            }
+          ],
+          "pat": [
+            "grasp sth",
+            "grasp what/how/why…",
+            "grasp that…"
+          ]
+        },
+        {
+          "gw": "HOLD",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to take hold of something quickly and hold it firmly",
+          "vi": "nắm chặt, túm lấy",
+          "ex": [
+            {
+              "en": "She grasped my arm to stop herself from falling.",
+              "vi": "Cô ấy túm lấy tay tôi để khỏi ngã."
+            },
+            {
+              "en": "Grasp the handle firmly and pull.",
+              "vi": "Nắm chặt tay cầm rồi kéo."
+            }
+          ]
+        },
+        {
+          "gw": "CHANCE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to take an opportunity quickly and eagerly",
+          "vi": "nắm bắt (cơ hội)",
+          "ex": [
+            {
+              "en": "You should grasp this chance to work abroad.",
+              "vi": "Bạn nên nắm lấy cơ hội làm việc ở nước ngoài này."
+            },
+            {
+              "en": "The company grasped the opportunity to enter the Asian market.",
+              "vi": "Công ty đã nắm bắt cơ hội gia nhập thị trường châu Á."
+            }
+          ],
+          "col": [
+            {
+              "t": "grasp + danh từ",
+              "w": [
+                "opportunity",
+                "chance"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "grasp at sth",
+          "def": "to try very hard to get or hold something, often when it is unlikely to help",
+          "vi": "cố bám víu vào điều gì",
+          "ex": "She was grasping at any excuse to stay home."
+        },
+        {
+          "p": "grasp the nettle",
+          "def": "(UK) to deal with a difficult problem quickly and bravely",
+          "vi": "dũng cảm đối mặt với việc khó",
+          "ex": "It's time to grasp the nettle and talk to your boss."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "UNDERSTANDING",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "the understanding you have of something",
+          "vi": "sự hiểu biết, sự nắm vững",
+          "ex": [
+            {
+              "en": "She has a good grasp of English grammar.",
+              "vi": "Cô ấy nắm vững ngữ pháp tiếng Anh."
+            },
+            {
+              "en": "His grasp of the facts was weak.",
+              "vi": "Anh ấy nắm thông tin khá lơ mơ."
+            }
+          ],
+          "pat": [
+            "a grasp of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + grasp",
+              "w": [
+                "good",
+                "firm",
+                "basic",
+                "poor"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HOLD",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "a firm hold of something with your hand",
+          "vi": "cái nắm chặt",
+          "ex": [
+            {
+              "en": "The glass slipped from his grasp.",
+              "vi": "Cái ly tuột khỏi tay anh ấy."
+            },
+            {
+              "en": "She held the rope in a tight grasp.",
+              "vi": "Cô ấy nắm chặt sợi dây."
+            }
+          ]
+        },
+        {
+          "gw": "ABLE TO GET",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the power or ability to get or achieve something",
+          "vi": "tầm với, khả năng đạt được",
+          "ex": [
+            {
+              "en": "Victory was within their grasp.",
+              "vi": "Chiến thắng đã nằm trong tầm tay họ."
+            },
+            {
+              "en": "The dream job seemed beyond my grasp.",
+              "vi": "Công việc mơ ước dường như vượt quá tầm với của tôi."
+            }
+          ],
+          "pat": [
+            "within sb's grasp",
+            "beyond sb's grasp"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "grasping (adj)"
+  ],
+  "syn": [
+    "grip",
+    "seize",
+    "understand",
+    "comprehend"
+  ],
+  "opp": [
+    "release",
+    "misunderstand"
+  ],
+  "note": "\"Nắm vững\" kiến thức: have a good grasp OF sth (không dùng about). Động từ grasp không cần giới từ: grasp the idea (không nói grasp about the idea)."
+}

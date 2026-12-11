@@ -1,0 +1,85 @@
+{
+  "w": "temp",
+  "uk": "/temp/",
+  "us": "/temp/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: temps",
+      "senses": [
+        {
+          "gw": "WORKER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person who works for a company for a short time, often while a regular worker is away, usually through an agency",
+          "vi": "nhân viên thời vụ, nhân viên tạm thời",
+          "ex": [
+            {
+              "en": "We hired a temp while Lan was on maternity leave.",
+              "vi": "Chúng tôi thuê một nhân viên tạm thời trong lúc Lan nghỉ thai sản."
+            },
+            {
+              "en": "The agency sends temps to offices all over the city.",
+              "vi": "Công ty môi giới gửi nhân viên thời vụ đến các văn phòng khắp thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "Từ đi kèm",
+              "w": [
+                "temp agency",
+                "temp work",
+                "temp job"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TEMPERATURE",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "an informal short form of temperature",
+          "vi": "nhiệt độ (cách nói thân mật)",
+          "ex": [
+            {
+              "en": "Daytime temps will reach 35 degrees this week.",
+              "vi": "Nhiệt độ ban ngày tuần này sẽ lên tới 35 độ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "temped, temped, temping",
+      "senses": [
+        {
+          "gw": "WORK",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to work as a temp",
+          "vi": "làm nhân viên thời vụ",
+          "ex": [
+            {
+              "en": "She temped for a few months before she found a full-time job.",
+              "vi": "Cô ấy làm thời vụ vài tháng trước khi tìm được việc toàn thời gian."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "temporary (adj)",
+    "temporarily (adv)"
+  ],
+  "syn": [
+    "temporary worker",
+    "casual worker"
+  ],
+  "opp": [
+    "permanent employee"
+  ],
+  "note": "Trong TOEIC, temp thường đi với agency (công ty cung ứng lao động thời vụ): a temp agency."
+}

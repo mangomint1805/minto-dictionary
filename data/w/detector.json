@@ -1,0 +1,57 @@
+{
+  "w": "detector",
+  "uk": "/dɪˈtek.tər/",
+  "us": "/dɪˈtek.tɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: detectors",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a machine or piece of equipment that finds or notices the presence of something, such as smoke, metal or movement",
+          "vi": "máy dò, thiết bị phát hiện",
+          "ex": [
+            {
+              "en": "Every apartment must have a working smoke detector.",
+              "vi": "Mỗi căn hộ phải có một máy báo khói hoạt động tốt."
+            },
+            {
+              "en": "Passengers walk through a metal detector at the airport.",
+              "vi": "Hành khách đi qua cổng dò kim loại ở sân bay."
+            },
+            {
+              "en": "The motion detector turns the lights on automatically.",
+              "vi": "Cảm biến chuyển động tự động bật đèn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + detector",
+              "w": [
+                "smoke",
+                "metal",
+                "lie",
+                "motion",
+                "carbon monoxide"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "detect (v)",
+    "detection (n)",
+    "detective (n)"
+  ],
+  "syn": [
+    "sensor",
+    "scanner"
+  ],
+  "opp": []
+}

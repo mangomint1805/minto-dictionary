@@ -1,0 +1,92 @@
+{
+  "w": "ferry",
+  "uk": "/ˈfer.i/",
+  "us": "/ˈfer.i/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ferries",
+      "senses": [
+        {
+          "gw": "BOAT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a boat that carries people, and often vehicles, across a river or a short area of sea, usually as a regular service",
+          "vi": "phà, tàu phà",
+          "ex": [
+            {
+              "en": "We took the ferry from Rach Gia to Phu Quoc.",
+              "vi": "Chúng tôi đi tàu từ Rạch Giá ra Phú Quốc."
+            },
+            {
+              "en": "The ferry leaves every hour from the main pier.",
+              "vi": "Phà khởi hành mỗi giờ từ bến chính."
+            },
+            {
+              "en": "There's a regular ferry service between the two islands.",
+              "vi": "Có tuyến phà thường xuyên giữa hai hòn đảo."
+            }
+          ],
+          "pat": [
+            "by ferry",
+            "on the ferry"
+          ],
+          "col": [
+            {
+              "t": "Động từ + ferry",
+              "w": [
+                "take",
+                "catch",
+                "miss",
+                "get on",
+                "get off"
+              ]
+            },
+            {
+              "t": "ferry + danh từ",
+              "w": [
+                "service",
+                "terminal",
+                "crossing",
+                "ticket"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "ferried, ferried, ferrying",
+      "senses": [
+        {
+          "gw": "CARRY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to carry people or things a short distance from one place to another, often regularly",
+          "vi": "chở, đưa đón",
+          "ex": [
+            {
+              "en": "A shuttle bus ferries guests between the hotel and the airport.",
+              "vi": "Xe buýt đưa đón khách giữa khách sạn và sân bay."
+            },
+            {
+              "en": "I spend my weekends ferrying the kids to football practice.",
+              "vi": "Cuối tuần tôi toàn chở bọn trẻ đi tập bóng đá."
+            }
+          ],
+          "pat": [
+            "ferry sb/sth to/from/between sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "boat"
+  ],
+  "opp": [],
+  "note": "\"Đi phà\" là take the ferry hoặc go by ferry – sau by KHÔNG có \"the\" (by ferry, by bus, by train)."
+}
