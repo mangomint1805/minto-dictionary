@@ -1,0 +1,52 @@
+{
+  "w": "biometric",
+  "uk": "/ˌbaɪ.əʊˈmet.rɪk/",
+  "us": "/ˌbaɪ.oʊˈmet.rɪk/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BODY DATA",
+          "lv": "C2",
+          "gram": "usually before noun",
+          "def": "using measurements of a person's body, such as fingerprints, face or eyes, to check who they are",
+          "vi": "sinh trắc học (dùng vân tay, khuôn mặt, mống mắt… để nhận dạng)",
+          "ex": [
+            {
+              "en": "You need a biometric passport to enter the country without a visa.",
+              "vi": "Bạn cần hộ chiếu sinh trắc học để nhập cảnh nước đó mà không cần thị thực."
+            },
+            {
+              "en": "The bank now uses biometric checks such as face scans.",
+              "vi": "Ngân hàng giờ dùng xác thực sinh trắc học như quét khuôn mặt."
+            },
+            {
+              "en": "Employees clock in using a biometric fingerprint reader.",
+              "vi": "Nhân viên chấm công bằng máy đọc vân tay."
+            }
+          ],
+          "col": [
+            {
+              "t": "biometric + danh từ",
+              "w": [
+                "data",
+                "passport",
+                "authentication",
+                "scanner",
+                "identification"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "biometrics (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Khi nói về ngành/kỹ thuật thì dùng danh từ biometrics (có -s nhưng thường đi với động từ số ít): Biometrics is used in airports."
+}

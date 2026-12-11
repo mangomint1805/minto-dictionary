@@ -1,0 +1,63 @@
+{
+  "w": "geolocation",
+  "uk": "/ˌdʒiː.əʊ.ləʊˈkeɪ.ʃən/",
+  "us": "/ˌdʒiː.oʊ.loʊˈkeɪ.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "FINDING PLACE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of finding out where a phone, computer or other device is, usually using GPS or the internet",
+          "vi": "định vị (xác định vị trí địa lý của thiết bị)",
+          "ex": [
+            {
+              "en": "The app uses geolocation to show restaurants near you.",
+              "vi": "Ứng dụng dùng định vị để hiển thị các nhà hàng gần bạn."
+            },
+            {
+              "en": "You can turn off geolocation in your phone's settings.",
+              "vi": "Bạn có thể tắt định vị trong phần cài đặt của điện thoại."
+            },
+            {
+              "en": "Some websites use geolocation to show prices in your local currency.",
+              "vi": "Một số trang web dùng định vị để hiện giá theo tiền tệ nơi bạn ở."
+            }
+          ],
+          "col": [
+            {
+              "t": "geolocation + danh từ",
+              "w": [
+                "data",
+                "service",
+                "feature",
+                "tracking"
+              ]
+            },
+            {
+              "t": "Động từ + geolocation",
+              "w": [
+                "use",
+                "enable",
+                "turn off",
+                "disable"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "locate (v)",
+    "location (n)"
+  ],
+  "syn": [
+    "location tracking"
+  ],
+  "opp": []
+}

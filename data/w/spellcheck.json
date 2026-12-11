@@ -1,0 +1,75 @@
+{
+  "w": "spellcheck",
+  "uk": "/ˈspel.tʃek/",
+  "us": "/ˈspel.tʃek/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "spellchecked, spellchecked, spellchecking",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to use a computer program to find and correct spelling mistakes in a text",
+          "vi": "kiểm tra chính tả (bằng máy tính)",
+          "ex": [
+            {
+              "en": "Always spellcheck your CV before you send it.",
+              "vi": "Luôn kiểm tra chính tả CV trước khi gửi."
+            },
+            {
+              "en": "I spellchecked the email but still missed a wrong word.",
+              "vi": "Tôi đã kiểm tra chính tả email nhưng vẫn sót một từ dùng sai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: spellchecks",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a check of the spelling in a text done by a computer program; also the program itself",
+          "vi": "sự kiểm tra chính tả; trình kiểm tra chính tả",
+          "ex": [
+            {
+              "en": "Run a spellcheck before you print the report.",
+              "vi": "Chạy kiểm tra chính tả trước khi in báo cáo."
+            },
+            {
+              "en": "The spellcheck didn't notice that I wrote 'form' instead of 'from'.",
+              "vi": "Trình kiểm tra chính tả không phát hiện tôi viết \"form\" thay vì \"from\"."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + spellcheck",
+              "w": [
+                "run",
+                "do",
+                "use",
+                "turn off"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "spell (v)",
+    "spelling (n)",
+    "spellchecker (n)"
+  ],
+  "syn": [
+    "proofread"
+  ],
+  "opp": [],
+  "note": "Cũng viết spell-check hoặc spell check. Chương trình còn gọi là spellchecker. Máy chỉ bắt lỗi chính tả, không bắt được từ đúng chính tả nhưng dùng sai (their/there, form/from)."
+}

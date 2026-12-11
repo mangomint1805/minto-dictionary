@@ -1,0 +1,54 @@
+{
+  "w": "ransomware",
+  "uk": "/ˈræn.səm.weər/",
+  "us": "/ˈræn.səm.wer/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "COMPUTER ATTACK",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "harmful software that locks the files on a computer until the owner pays money to the attacker",
+          "vi": "mã độc tống tiền (khoá dữ liệu máy tính để đòi tiền chuộc)",
+          "ex": [
+            {
+              "en": "A ransomware attack shut down the hospital's computer system.",
+              "vi": "Một cuộc tấn công mã độc tống tiền đã làm sập hệ thống máy tính của bệnh viện."
+            },
+            {
+              "en": "Back up your files regularly to protect yourself from ransomware.",
+              "vi": "Hãy sao lưu tệp thường xuyên để phòng mã độc tống tiền."
+            },
+            {
+              "en": "The hackers demanded $50,000 to unlock the files encrypted by the ransomware.",
+              "vi": "Tin tặc đòi 50.000 đô để mở khoá các tệp bị mã độc tống tiền mã hoá."
+            }
+          ],
+          "col": [
+            {
+              "t": "ransomware + danh từ",
+              "w": [
+                "attack",
+                "gang",
+                "infection",
+                "payment"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ransom (n)",
+    "malware (n)",
+    "software (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Không đếm được: nói a ransomware attack, không nói \"a ransomware\"."
+}

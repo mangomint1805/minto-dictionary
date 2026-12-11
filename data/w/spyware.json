@@ -1,0 +1,55 @@
+{
+  "w": "spyware",
+  "uk": "/ˈspaɪ.weər/",
+  "us": "/ˈspaɪ.wer/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SOFTWARE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "software that is secretly put on a computer or phone to collect information about the person using it",
+          "vi": "phần mềm gián điệp",
+          "ex": [
+            {
+              "en": "The app was found to contain spyware.",
+              "vi": "Người ta phát hiện ứng dụng đó có chứa phần mềm gián điệp."
+            },
+            {
+              "en": "Install good security software to protect your laptop from spyware.",
+              "vi": "Hãy cài phần mềm bảo mật tốt để bảo vệ laptop khỏi phần mềm gián điệp."
+            },
+            {
+              "en": "Hackers used spyware to steal people's passwords.",
+              "vi": "Tin tặc dùng phần mềm gián điệp để đánh cắp mật khẩu của người dùng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + spyware",
+              "w": [
+                "install",
+                "detect",
+                "remove",
+                "contain"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "spy (n, v)",
+    "software (n)",
+    "malware (n)"
+  ],
+  "syn": [
+    "malware"
+  ],
+  "opp": [],
+  "note": "Danh từ không đếm được: nói some spyware / a piece of spyware, KHÔNG nói \"a spyware\" hay \"spywares\"."
+}
