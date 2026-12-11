@@ -1,0 +1,85 @@
+{
+  "w": "download",
+  "uk": "/ˌdaʊnˈləʊd/",
+  "us": "/ˈdaʊn.loʊd/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "downloaded, downloaded, downloading",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to copy information or programs from the internet onto your computer or phone",
+          "vi": "tải xuống",
+          "ex": [
+            {
+              "en": "You can download the app for free.",
+              "vi": "Bạn có thể tải ứng dụng miễn phí."
+            },
+            {
+              "en": "I downloaded the file onto my laptop.",
+              "vi": "Tôi đã tải tập tin về laptop."
+            }
+          ],
+          "pat": [
+            "download sth from sth",
+            "download sth onto/to sth"
+          ],
+          "col": [
+            {
+              "t": "download + danh từ",
+              "w": [
+                "app",
+                "file",
+                "music",
+                "document"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: downloads",
+      "senses": [
+        {
+          "gw": "FILE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a file or program that you have downloaded",
+          "vi": "tập tin tải về",
+          "ex": [
+            {
+              "en": "The game is available as a free download.",
+              "vi": "Trò chơi có sẵn để tải miễn phí."
+            }
+          ]
+        },
+        {
+          "gw": "ACTION",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the act of downloading something",
+          "vi": "sự tải xuống",
+          "ex": [
+            {
+              "en": "The download took ten minutes.",
+              "vi": "Việc tải xuống mất mười phút."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "downloadable (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "upload"
+  ]
+}

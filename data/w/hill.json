@@ -1,0 +1,78 @@
+{
+  "w": "hill",
+  "uk": "/hɪl/",
+  "us": "/hɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hills",
+      "senses": [
+        {
+          "gw": "HIGH LAND",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an area of land that is higher than the land around it, but not as high as a mountain",
+          "vi": "đồi",
+          "ex": [
+            {
+              "en": "We climbed to the top of the hill.",
+              "vi": "Chúng tôi leo lên đỉnh đồi."
+            },
+            {
+              "en": "The village is surrounded by hills.",
+              "vi": "Ngôi làng được bao quanh bởi đồi núi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + hill",
+              "w": [
+                "steep",
+                "high",
+                "green",
+                "rolling"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SLOPE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a slope on a road",
+          "vi": "con dốc",
+          "ex": [
+            {
+              "en": "Walk your bike down the hill.",
+              "vi": "Dắt xe đạp xuống dốc."
+            }
+          ],
+          "pat": [
+            "up/down the hill"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "over the hill",
+          "def": "too old to do something well",
+          "vi": "đã quá thời, già rồi",
+          "ex": "At 30, he's not over the hill yet."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hilly (adj)",
+    "hillside (n)",
+    "hilltop (n)"
+  ],
+  "syn": [
+    "mound",
+    "slope"
+  ],
+  "opp": [
+    "valley"
+  ]
+}

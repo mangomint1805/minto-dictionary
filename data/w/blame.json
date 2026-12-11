@@ -1,0 +1,106 @@
+{
+  "w": "blame",
+  "uk": "/bleɪm/",
+  "us": "/bleɪm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "blamed, blamed, blaming",
+      "senses": [
+        {
+          "gw": "SAY SB IS RESPONSIBLE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to say or think that someone or something caused something bad",
+          "vi": "đổ lỗi, trách",
+          "ex": [
+            {
+              "en": "Don't blame me – it wasn't my fault!",
+              "vi": "Đừng đổ lỗi cho tôi – đâu phải lỗi của tôi!"
+            },
+            {
+              "en": "Police blamed the accident on the bad weather.",
+              "vi": "Cảnh sát cho rằng tai nạn là do thời tiết xấu."
+            },
+            {
+              "en": "She blamed herself for the mistake.",
+              "vi": "Cô ấy tự trách mình vì lỗi đó."
+            }
+          ],
+          "pat": [
+            "blame sb for sth",
+            "blame sth on sb/sth",
+            "be to blame (for sth)"
+          ]
+        },
+        {
+          "gw": "UNDERSTAND",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "used in negative sentences to say that someone's action is reasonable",
+          "vi": "trách (ai) được (dùng phủ định)",
+          "ex": [
+            {
+              "en": "I don't blame you for being angry.",
+              "vi": "Tôi không trách bạn khi bạn tức giận đâu."
+            },
+            {
+              "en": "He left early – and who can blame him?",
+              "vi": "Anh ấy về sớm – mà ai trách được chứ?"
+            }
+          ],
+          "pat": [
+            "not blame sb (for doing sth)"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "RESPONSIBILITY",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the fact of being responsible for something bad",
+          "vi": "lỗi, trách nhiệm (về việc xấu)",
+          "ex": [
+            {
+              "en": "He took the blame for the broken window.",
+              "vi": "Anh ấy nhận lỗi về cái cửa sổ bị vỡ."
+            },
+            {
+              "en": "Don't try to put the blame on others.",
+              "vi": "Đừng cố đổ lỗi cho người khác."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + blame",
+              "w": [
+                "take",
+                "accept",
+                "put",
+                "share",
+                "get"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "blameless (adj)"
+  ],
+  "syn": [
+    "accuse",
+    "criticize",
+    "fault"
+  ],
+  "opp": [
+    "praise"
+  ],
+  "note": "Hai cấu trúc: blame SB for STH = blame STH on SB. KHÔNG nói 'blame sb about sth'. 'Who is to blame?' = Ai có lỗi?"
+}

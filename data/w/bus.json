@@ -1,0 +1,87 @@
+{
+  "w": "bus",
+  "uk": "/bʌs/",
+  "us": "/bʌs/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: buses",
+      "senses": [
+        {
+          "gw": "VEHICLE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a large vehicle that carries many passengers along a fixed route",
+          "vi": "xe buýt",
+          "ex": [
+            {
+              "en": "I go to school by bus.",
+              "vi": "Tôi đi học bằng xe buýt."
+            },
+            {
+              "en": "We missed the last bus.",
+              "vi": "Chúng tôi lỡ chuyến xe buýt cuối."
+            },
+            {
+              "en": "She got on the bus at the market.",
+              "vi": "Cô ấy lên xe buýt ở chợ."
+            }
+          ],
+          "pat": [
+            "by bus",
+            "on the bus"
+          ],
+          "col": [
+            {
+              "t": "Động từ + bus",
+              "w": [
+                "take",
+                "catch",
+                "get on",
+                "get off",
+                "miss",
+                "wait for"
+              ]
+            },
+            {
+              "t": "bus + danh từ",
+              "w": [
+                "stop",
+                "station",
+                "driver",
+                "ticket",
+                "route"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bused/bussed, busing/bussing",
+      "senses": [
+        {
+          "gw": "TRANSPORT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to take people somewhere by bus",
+          "vi": "chở bằng xe buýt",
+          "ex": [
+            {
+              "en": "The students were bussed to the stadium.",
+              "vi": "Học sinh được chở bằng xe buýt đến sân vận động."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "coach"
+  ],
+  "opp": [],
+  "note": "Nói \"by bus\" (KHÔNG \"by a bus\") và \"get on/off the bus\" (KHÔNG \"get in\"). Xe khách đường dài ở Anh thường gọi là \"coach\"."
+}

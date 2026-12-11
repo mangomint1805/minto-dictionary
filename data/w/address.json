@@ -1,0 +1,198 @@
+{
+  "w": "address",
+  "uk": "/əˈdres/",
+  "us": "/ˈæd.res/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: addresses",
+      "senses": [
+        {
+          "gw": "WHERE YOU LIVE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "the number of the building and the name of the street and town where someone lives or works",
+          "vi": "địa chỉ",
+          "ex": [
+            {
+              "en": "What's your address?",
+              "vi": "Địa chỉ của bạn là gì?"
+            },
+            {
+              "en": "Please write your name and address here.",
+              "vi": "Vui lòng ghi tên và địa chỉ ở đây."
+            }
+          ],
+          "pat": [
+            "at an address"
+          ],
+          "col": [
+            {
+              "t": "Động từ + address",
+              "w": [
+                "give",
+                "write down",
+                "change",
+                "have"
+              ]
+            },
+            {
+              "t": "Tính từ + address",
+              "w": [
+                "home",
+                "work",
+                "full",
+                "new"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ELECTRONIC",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a series of letters and symbols that you use to send email or find a website",
+          "vi": "địa chỉ (email, trang web)",
+          "ex": [
+            {
+              "en": "Can I have your email address?",
+              "vi": "Cho mình xin địa chỉ email của bạn nhé?"
+            },
+            {
+              "en": "Type the web address into your browser.",
+              "vi": "Gõ địa chỉ trang web vào trình duyệt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + address",
+              "w": [
+                "email",
+                "web",
+                "IP"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPEECH",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a formal speech",
+          "vi": "bài diễn văn, bài phát biểu",
+          "ex": [
+            {
+              "en": "The president gave an address to the nation.",
+              "vi": "Tổng thống có bài phát biểu trước toàn dân."
+            }
+          ],
+          "pat": [
+            "an address to sb"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "addressed, addressed, addressing",
+      "senses": [
+        {
+          "gw": "DEAL WITH",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to try to deal with a problem",
+          "vi": "giải quyết, xử lý (vấn đề)",
+          "ex": [
+            {
+              "en": "We need to address the problem of traffic jams.",
+              "vi": "Chúng ta cần giải quyết vấn đề kẹt xe."
+            },
+            {
+              "en": "The report addresses several key issues.",
+              "vi": "Báo cáo đề cập tới một số vấn đề then chốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Address + danh từ",
+              "w": [
+                "a problem",
+                "an issue",
+                "a concern",
+                "a question",
+                "the needs of sb"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WRITE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to write a name and address on an envelope or parcel",
+          "vi": "ghi địa chỉ",
+          "ex": [
+            {
+              "en": "The letter was addressed to my father.",
+              "vi": "Bức thư được gửi tới bố tôi."
+            }
+          ],
+          "pat": [
+            "address sth to sb"
+          ]
+        },
+        {
+          "gw": "SPEAK TO",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to speak or write to someone; to give a speech to a group",
+          "vi": "nói với, phát biểu trước",
+          "ex": [
+            {
+              "en": "She addressed the crowd for twenty minutes.",
+              "vi": "Bà ấy phát biểu trước đám đông trong hai mươi phút."
+            },
+            {
+              "en": "Please address your questions to the manager.",
+              "vi": "Vui lòng gửi câu hỏi tới người quản lý."
+            }
+          ],
+          "pat": [
+            "address sb",
+            "address sth to sb"
+          ]
+        },
+        {
+          "gw": "CALL BY NAME",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to use a particular name or title when speaking to someone",
+          "vi": "xưng hô, gọi",
+          "ex": [
+            {
+              "en": "How should I address your teacher?",
+              "vi": "Tôi nên xưng hô với thầy của bạn thế nào?"
+            }
+          ],
+          "pat": [
+            "address sb as sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "addressee (n)"
+  ],
+  "syn": [
+    "location",
+    "speech",
+    "tackle",
+    "deal with"
+  ],
+  "opp": [
+    "ignore"
+  ],
+  "note": "Danh từ: Anh-Anh nhấn âm 2 /əˈdres/, Anh-Mỹ thường nhấn âm 1 /ˈæd.res/; động từ luôn nhấn âm 2. Động từ address KHÔNG đi với giới từ: \"address the problem\" (KHÔNG nói \"address to the problem\")."
+}

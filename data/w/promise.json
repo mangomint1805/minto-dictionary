@@ -1,0 +1,129 @@
+{
+  "w": "promise",
+  "uk": "/ˈprɒm.ɪs/",
+  "us": "/ˈprɑː.mɪs/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "promised, promised, promising",
+      "senses": [
+        {
+          "gw": "SAY YOU WILL",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to tell someone that you will certainly do something",
+          "vi": "hứa",
+          "ex": [
+            {
+              "en": "I promise I'll call you tomorrow.",
+              "vi": "Anh hứa mai sẽ gọi cho em."
+            },
+            {
+              "en": "He promised to help me with my homework.",
+              "vi": "Anh ấy hứa sẽ giúp tôi làm bài tập."
+            }
+          ],
+          "pat": [
+            "promise to do sth",
+            "promise (sb) (that)…",
+            "promise sb sth"
+          ]
+        },
+        {
+          "gw": "SHOW",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to show signs that something will happen",
+          "vi": "hứa hẹn, báo hiệu",
+          "ex": [
+            {
+              "en": "The game promises to be exciting.",
+              "vi": "Trận đấu hứa hẹn sẽ rất hấp dẫn."
+            }
+          ],
+          "pat": [
+            "promise to be sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: promises",
+      "senses": [
+        {
+          "gw": "STATEMENT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "something you say you will certainly do",
+          "vi": "lời hứa",
+          "ex": [
+            {
+              "en": "You must keep your promise.",
+              "vi": "Bạn phải giữ lời hứa."
+            },
+            {
+              "en": "He broke his promise to his son.",
+              "vi": "Anh ta đã thất hứa với con trai."
+            }
+          ],
+          "pat": [
+            "a promise to do sth",
+            "a promise that…"
+          ],
+          "col": [
+            {
+              "t": "Động từ + promise",
+              "w": [
+                "make",
+                "keep",
+                "break",
+                "fulfil"
+              ]
+            },
+            {
+              "t": "Tính từ + promise",
+              "w": [
+                "empty",
+                "firm",
+                "solemn"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUCCESS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "signs that someone or something will be successful in the future",
+          "vi": "triển vọng",
+          "ex": [
+            {
+              "en": "The young player shows great promise.",
+              "vi": "Cầu thủ trẻ cho thấy nhiều triển vọng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + promise",
+              "w": [
+                "show",
+                "hold"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "promising (adj)"
+  ],
+  "syn": [
+    "pledge",
+    "guarantee"
+  ],
+  "opp": [],
+  "note": "Giữ lời hứa = keep a promise; thất hứa = break a promise (không dùng \"lose a promise\")."
+}

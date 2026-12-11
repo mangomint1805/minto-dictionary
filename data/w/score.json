@@ -1,0 +1,198 @@
+{
+  "w": "score",
+  "uk": "/skɔːr/",
+  "us": "/skɔːr/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: scores",
+      "senses": [
+        {
+          "gw": "IN GAME",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "the number of points, goals, etc. that each team or player has in a game",
+          "vi": "tỉ số, số điểm (trận đấu)",
+          "ex": [
+            {
+              "en": "What's the score?",
+              "vi": "Tỉ số bao nhiêu rồi?"
+            },
+            {
+              "en": "The final score was 2–1.",
+              "vi": "Tỉ số chung cuộc là 2–1."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + score",
+              "w": [
+                "final",
+                "half-time",
+                "high",
+                "low"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN TEST",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the number of points someone gets in a test or competition",
+          "vi": "điểm (bài thi)",
+          "ex": [
+            {
+              "en": "She got a high score in IELTS.",
+              "vi": "Cô ấy đạt điểm cao IELTS."
+            },
+            {
+              "en": "What's the average score?",
+              "vi": "Điểm trung bình là bao nhiêu?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + score",
+              "w": [
+                "get",
+                "achieve",
+                "improve",
+                "raise"
+              ]
+            },
+            {
+              "t": "Tính từ + score",
+              "w": [
+                "high",
+                "perfect",
+                "average",
+                "test"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MUSIC",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the written form of a piece of music, or the music for a film",
+          "vi": "bản nhạc, nhạc phim",
+          "ex": [
+            {
+              "en": "He wrote the score for the film.",
+              "vi": "Ông ấy viết nhạc cho bộ phim."
+            }
+          ]
+        },
+        {
+          "gw": "TWENTY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(old use) twenty, or about twenty",
+          "vi": "hai mươi; (scores of) rất nhiều",
+          "ex": [
+            {
+              "en": "Scores of people were waiting outside.",
+              "vi": "Rất nhiều người đang đợi bên ngoài."
+            }
+          ],
+          "pat": [
+            "scores of sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on that score",
+          "def": "about the thing that has just been mentioned",
+          "vi": "về chuyện đó",
+          "ex": "Don't worry on that score."
+        },
+        {
+          "p": "settle a score",
+          "def": "to do something bad to someone who has hurt you before",
+          "vi": "trả thù, thanh toán ân oán",
+          "ex": "He came back to settle an old score."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "scored, scored, scoring",
+      "senses": [
+        {
+          "gw": "WIN POINTS",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to get a goal or point in a game or competition",
+          "vi": "ghi (bàn, điểm)",
+          "ex": [
+            {
+              "en": "Ronaldo scored in the last minute.",
+              "vi": "Ronaldo ghi bàn ở phút cuối."
+            },
+            {
+              "en": "He scored two goals.",
+              "vi": "Anh ấy ghi hai bàn."
+            }
+          ],
+          "col": [
+            {
+              "t": "score + danh từ",
+              "w": [
+                "a goal",
+                "a point",
+                "a try",
+                "a run"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN TEST",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to get a particular number of points in a test",
+          "vi": "đạt (điểm)",
+          "ex": [
+            {
+              "en": "She scored 8.0 in the speaking test.",
+              "vi": "Cô ấy đạt 8.0 bài thi nói."
+            },
+            {
+              "en": "He scored highly in maths.",
+              "vi": "Cậu ấy được điểm cao môn toán."
+            }
+          ]
+        },
+        {
+          "gw": "SUCCEED",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to succeed or get an advantage",
+          "vi": "thành công, giành được",
+          "ex": [
+            {
+              "en": "The film scored a big hit with teenagers.",
+              "vi": "Bộ phim thành công lớn với giới trẻ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "scorer (n)",
+    "scoreboard (n)",
+    "scoreless (adj)"
+  ],
+  "syn": [
+    "mark",
+    "grade",
+    "result"
+  ],
+  "opp": [],
+  "note": "Điểm thi: Anh-Anh hay dùng \"mark\" (điểm do giáo viên chấm), \"score\" cho điểm bài thi chuẩn hóa (IELTS score). Ghi bàn: score a goal, KHÔNG \"make a goal\"."
+}

@@ -1,0 +1,102 @@
+{
+  "w": "proof",
+  "uk": "/pruːf/",
+  "us": "/pruːf/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: proofs",
+      "senses": [
+        {
+          "gw": "EVIDENCE",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a fact or a piece of information that shows something is true",
+          "vi": "bằng chứng, chứng cứ",
+          "ex": [
+            {
+              "en": "Do you have any proof that he took the money?",
+              "vi": "Bạn có bằng chứng nào cho thấy anh ta lấy tiền không?"
+            },
+            {
+              "en": "You need proof of identity to open a bank account.",
+              "vi": "Bạn cần giấy tờ tùy thân để mở tài khoản ngân hàng."
+            }
+          ],
+          "pat": [
+            "proof of sth",
+            "proof that…"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + proof",
+              "w": [
+                "clear",
+                "final",
+                "scientific",
+                "living"
+              ]
+            },
+            {
+              "t": "Động từ + proof",
+              "w": [
+                "have",
+                "need",
+                "show",
+                "provide"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRINTING",
+          "lv": "C2",
+          "gram": "[C usually plural]",
+          "def": "a copy of a text that is checked before it is printed",
+          "vi": "bản in thử",
+          "ex": [
+            {
+              "en": "The author is checking the proofs of her new book.",
+              "vi": "Tác giả đang soát bản in thử cuốn sách mới."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PROTECTED",
+          "lv": "C1",
+          "gram": "not before noun",
+          "def": "able to resist something; used mainly in compounds",
+          "vi": "chống (được), không thấm",
+          "ex": [
+            {
+              "en": "This watch is waterproof.",
+              "vi": "Chiếc đồng hồ này chống nước."
+            },
+            {
+              "en": "The window is made of bulletproof glass.",
+              "vi": "Cửa sổ làm bằng kính chống đạn."
+            }
+          ],
+          "pat": [
+            "-proof: waterproof, soundproof, fireproof"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "prove (v)",
+    "proven (adj)"
+  ],
+  "syn": [
+    "evidence"
+  ],
+  "opp": [],
+  "note": "proof là danh từ (bằng chứng), prove là động từ (chứng minh): \"Can you prove it?\" – \"Do you have any proof?\". proof thường không đếm được: KHÔNG nói \"a proof that he lied\" trong văn nói thường, nói \"proof that he lied\"."
+}

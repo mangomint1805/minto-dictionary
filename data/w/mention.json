@@ -1,0 +1,119 @@
+{
+  "w": "mention",
+  "uk": "/ˈmen.ʃən/",
+  "us": "/ˈmen.ʃən/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "mentioned, mentioned, mentioning",
+      "senses": [
+        {
+          "gw": "SPEAK ABOUT",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to speak or write about something quickly, without giving many details",
+          "vi": "nhắc đến, đề cập",
+          "ex": [
+            {
+              "en": "She didn't mention her new job.",
+              "vi": "Cô ấy không nhắc gì đến công việc mới."
+            },
+            {
+              "en": "He mentioned that he was moving to Da Nang.",
+              "vi": "Anh ấy có nói là sắp chuyển vào Đà Nẵng."
+            },
+            {
+              "en": "Did I mention I'm getting married?",
+              "vi": "Tôi đã kể là tôi sắp cưới chưa nhỉ?"
+            }
+          ],
+          "pat": [
+            "mention sth (to sb)",
+            "mention that…",
+            "mention doing sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + mention",
+              "w": [
+                "briefly",
+                "only",
+                "just",
+                "casually"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "don't mention it",
+          "def": "a polite reply when someone thanks you",
+          "vi": "không có gì",
+          "ex": "\"Thanks for your help.\" \"Don't mention it.\""
+        },
+        {
+          "p": "not to mention",
+          "def": "used to add something that makes your point stronger",
+          "vi": "chưa kể đến",
+          "ex": "The hotel was expensive, not to mention noisy."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mentions",
+      "senses": [
+        {
+          "gw": "ACT OF MENTIONING",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a short remark about someone or something",
+          "vi": "sự nhắc đến",
+          "ex": [
+            {
+              "en": "There was no mention of the accident in the news.",
+              "vi": "Bản tin không hề nhắc đến vụ tai nạn."
+            },
+            {
+              "en": "The mere mention of food made me hungry.",
+              "vi": "Chỉ nghe nhắc đến đồ ăn là tôi thấy đói."
+            }
+          ],
+          "pat": [
+            "mention of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + mention",
+              "w": [
+                "make",
+                "deserve",
+                "get"
+              ]
+            },
+            {
+              "t": "Tính từ + mention",
+              "w": [
+                "brief",
+                "special",
+                "honourable"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "aforementioned (adj)"
+  ],
+  "syn": [
+    "refer to",
+    "bring up",
+    "note"
+  ],
+  "opp": [],
+  "note": "Mention là ngoại động từ, KHÔNG có \"about\": mention the problem (KHÔNG \"mention about the problem\")."
+}

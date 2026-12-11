@@ -1,0 +1,201 @@
+{
+  "w": "feed",
+  "uk": "/fiːd/",
+  "us": "/fiːd/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "fed, fed, feeding",
+      "senses": [
+        {
+          "gw": "GIVE FOOD",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to give food to a person or animal",
+          "vi": "cho ăn",
+          "ex": [
+            {
+              "en": "Don't forget to feed the cat.",
+              "vi": "Đừng quên cho mèo ăn."
+            },
+            {
+              "en": "She fed the baby with a spoon.",
+              "vi": "Cô ấy đút cho em bé ăn bằng thìa."
+            },
+            {
+              "en": "What do you feed your dog?",
+              "vi": "Bạn cho chó ăn gì?"
+            }
+          ],
+          "pat": [
+            "feed sb/sth",
+            "feed sth to sb/sth",
+            "feed sb/sth on/with sth"
+          ]
+        },
+        {
+          "gw": "PROVIDE FOR",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to provide enough food for a group of people",
+          "vi": "nuôi, nuôi sống",
+          "ex": [
+            {
+              "en": "He works two jobs to feed his family.",
+              "vi": "Anh ấy làm hai công việc để nuôi gia đình."
+            },
+            {
+              "en": "This dish can feed six people.",
+              "vi": "Món này đủ cho sáu người ăn."
+            }
+          ]
+        },
+        {
+          "gw": "EAT",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of an animal or baby) to eat",
+          "vi": "ăn (động vật, em bé)",
+          "ex": [
+            {
+              "en": "Cows feed mainly on grass.",
+              "vi": "Bò chủ yếu ăn cỏ."
+            },
+            {
+              "en": "Owls feed at night.",
+              "vi": "Cú đi kiếm ăn vào ban đêm."
+            }
+          ],
+          "pat": [
+            "feed on sth"
+          ]
+        },
+        {
+          "gw": "SUPPLY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to supply something, such as information or material, to a person, system or machine",
+          "vi": "cung cấp, đưa vào",
+          "ex": [
+            {
+              "en": "The data is fed into the computer every hour.",
+              "vi": "Dữ liệu được đưa vào máy tính mỗi giờ."
+            },
+            {
+              "en": "Someone has been feeding information to the press.",
+              "vi": "Ai đó đã cung cấp thông tin cho báo chí."
+            }
+          ],
+          "pat": [
+            "feed sth into sth",
+            "feed sb sth",
+            "feed sth to sb"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be fed up (with sth)",
+          "def": "to be bored, annoyed or unhappy about something that has lasted too long",
+          "vi": "chán ngấy, phát ngán",
+          "ex": "I'm fed up with this rain."
+        },
+        {
+          "p": "feed on sth",
+          "def": "(of a feeling or situation) to become stronger because of something",
+          "vi": "được nuôi dưỡng bởi, lớn lên nhờ",
+          "ex": "Fear feeds on rumours."
+        },
+        {
+          "p": "feed back",
+          "def": "to give an opinion about something so it can be improved",
+          "vi": "phản hồi, góp ý",
+          "ex": "Teachers fed back their comments to the students."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: feeds",
+      "senses": [
+        {
+          "gw": "ANIMAL FOOD",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "food for animals that are kept on farms",
+          "vi": "thức ăn chăn nuôi",
+          "ex": [
+            {
+              "en": "The price of chicken feed has gone up.",
+              "vi": "Giá thức ăn cho gà đã tăng."
+            },
+            {
+              "en": "They buy animal feed in large bags.",
+              "vi": "Họ mua thức ăn gia súc theo bao lớn."
+            }
+          ]
+        },
+        {
+          "gw": "ONLINE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a list of new posts, news or updates on a website or app",
+          "vi": "bảng tin, luồng tin",
+          "ex": [
+            {
+              "en": "I saw his photo in my news feed.",
+              "vi": "Tôi thấy ảnh của anh ấy trên bảng tin của mình."
+            },
+            {
+              "en": "The app shows a live feed of the match.",
+              "vi": "Ứng dụng phát trực tiếp diễn biến trận đấu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + feed",
+              "w": [
+                "news",
+                "live",
+                "Twitter",
+                "RSS"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEAL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a meal of milk for a baby",
+          "vi": "cữ bú, bữa ăn (em bé)",
+          "ex": [
+            {
+              "en": "The baby has a feed every three hours.",
+              "vi": "Em bé bú ba tiếng một cữ."
+            },
+            {
+              "en": "It's time for her night feed.",
+              "vi": "Đến cữ bú đêm của bé rồi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "food (n)",
+    "feeding (n)",
+    "feedback (n)"
+  ],
+  "syn": [
+    "nourish",
+    "supply",
+    "provide"
+  ],
+  "opp": [
+    "starve"
+  ],
+  "note": "Quá khứ là \"fed\" (KHÔNG \"feeded\"). \"I'm fed up\" = tôi chán lắm rồi, chứ không phải \"tôi ăn no\"."
+}

@@ -1,0 +1,127 @@
+{
+  "w": "factor",
+  "uk": "/ˈfæk.tər/",
+  "us": "/ˈfæk.tɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: factors",
+      "senses": [
+        {
+          "gw": "CAUSE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "one of the things that cause or influence a situation or result",
+          "vi": "yếu tố, nhân tố",
+          "ex": [
+            {
+              "en": "Price is an important factor when choosing a phone.",
+              "vi": "Giá là một yếu tố quan trọng khi chọn điện thoại."
+            },
+            {
+              "en": "Several factors led to the company's failure.",
+              "vi": "Nhiều nhân tố dẫn đến sự thất bại của công ty."
+            },
+            {
+              "en": "Stress is a major factor in heart disease.",
+              "vi": "Căng thẳng là một yếu tố chính gây bệnh tim."
+            }
+          ],
+          "pat": [
+            "a factor in sth/doing sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + factor",
+              "w": [
+                "important",
+                "key",
+                "major",
+                "deciding",
+                "risk"
+              ]
+            },
+            {
+              "t": "Động từ + factor",
+              "w": [
+                "consider",
+                "take into account",
+                "be influenced by"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AMOUNT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the amount by which something increases or decreases",
+          "vi": "hệ số, lần",
+          "ex": [
+            {
+              "en": "Prices rose by a factor of three.",
+              "vi": "Giá tăng lên gấp ba lần."
+            },
+            {
+              "en": "The risk is reduced by a factor of ten.",
+              "vi": "Rủi ro giảm đi mười lần."
+            }
+          ]
+        },
+        {
+          "gw": "MATHS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a number that divides into another number exactly",
+          "vi": "ước số, thừa số",
+          "ex": [
+            {
+              "en": "2, 3 and 4 are all factors of 12.",
+              "vi": "2, 3 và 4 đều là ước của 12."
+            },
+            {
+              "en": "Find the common factors of 18 and 24.",
+              "vi": "Hãy tìm các ước chung của 18 và 24."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "factors, factored, factoring",
+      "senses": [
+        {
+          "gw": "INCLUDE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to include something when you calculate or plan something",
+          "vi": "tính đến, tính vào",
+          "ex": [
+            {
+              "en": "Remember to factor in the cost of transport.",
+              "vi": "Nhớ tính cả chi phí đi lại vào."
+            },
+            {
+              "en": "Delays have been factored into the schedule.",
+              "vi": "Những sự chậm trễ đã được tính vào lịch trình."
+            }
+          ],
+          "pat": [
+            "factor sth in",
+            "factor sth into sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "element",
+    "cause",
+    "influence",
+    "consideration"
+  ],
+  "opp": []
+}

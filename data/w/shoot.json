@@ -1,0 +1,208 @@
+{
+  "w": "shoot",
+  "uk": "/ʃuːt/",
+  "us": "/ʃuːt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "shot, shot, shooting",
+      "senses": [
+        {
+          "gw": "WEAPON",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to fire a gun or other weapon; to hurt or kill a person or animal with a gun",
+          "vi": "bắn",
+          "ex": [
+            {
+              "en": "Don't shoot!",
+              "vi": "Đừng bắn!"
+            },
+            {
+              "en": "He was shot in the leg.",
+              "vi": "Anh ta bị bắn vào chân."
+            },
+            {
+              "en": "They went into the forest to shoot birds.",
+              "vi": "Họ vào rừng bắn chim."
+            }
+          ],
+          "pat": [
+            "shoot at sb/sth",
+            "shoot sb in the leg/arm…",
+            "shoot sb dead"
+          ]
+        },
+        {
+          "gw": "SPORT",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to try to kick, hit or throw a ball into a goal",
+          "vi": "sút, ném (bóng vào khung thành, rổ)",
+          "ex": [
+            {
+              "en": "He shot from 30 metres and scored.",
+              "vi": "Anh ấy sút từ 30 mét và ghi bàn."
+            },
+            {
+              "en": "She shoots the ball really well.",
+              "vi": "Cô ấy ném bóng rất chuẩn."
+            }
+          ]
+        },
+        {
+          "gw": "FILM / PHOTO",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to make a film or take photographs",
+          "vi": "quay (phim), chụp (ảnh)",
+          "ex": [
+            {
+              "en": "The movie was shot in Vietnam.",
+              "vi": "Bộ phim được quay tại Việt Nam."
+            },
+            {
+              "en": "They're shooting a music video on the beach.",
+              "vi": "Họ đang quay video ca nhạc trên bãi biển."
+            }
+          ]
+        },
+        {
+          "gw": "MOVE FAST",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to move somewhere very quickly",
+          "vi": "lao vụt, phóng",
+          "ex": [
+            {
+              "en": "A car shot past us.",
+              "vi": "Một chiếc xe vụt qua chúng tôi."
+            },
+            {
+              "en": "Prices shot up last year.",
+              "vi": "Năm ngoái giá cả tăng vọt."
+            }
+          ],
+          "pat": [
+            "shoot past/up/out/across"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "shoot up",
+          "def": "to increase very quickly; to grow taller quickly",
+          "vi": "tăng vọt; lớn vổng lên",
+          "ex": "Your son has really shot up this year!"
+        },
+        {
+          "p": "shoot sb/sth down",
+          "def": "to make an aircraft fall by firing at it; to criticize an idea strongly",
+          "vi": "bắn rơi; bác bỏ thẳng thừng",
+          "ex": "My boss shot down my idea immediately."
+        },
+        {
+          "p": "shoot yourself in the foot",
+          "def": "to do something that harms your own chances",
+          "vi": "tự làm hại mình",
+          "ex": "By being rude to the interviewer, he shot himself in the foot."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shoots",
+      "senses": [
+        {
+          "gw": "PLANT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the first part of a plant that grows above the ground, or a new part on a plant",
+          "vi": "chồi, mầm, măng",
+          "ex": [
+            {
+              "en": "Bamboo shoots are popular in Vietnamese cooking.",
+              "vi": "Măng được dùng phổ biến trong món ăn Việt."
+            },
+            {
+              "en": "Green shoots appeared in spring.",
+              "vi": "Những mầm xanh nhú lên vào mùa xuân."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + shoot",
+              "w": [
+                "bamboo",
+                "new",
+                "young",
+                "green"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PHOTOS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an occasion when someone takes photographs or makes a film",
+          "vi": "buổi chụp hình, buổi quay",
+          "ex": [
+            {
+              "en": "She has a photo shoot for a magazine today.",
+              "vi": "Hôm nay cô ấy có buổi chụp hình cho tạp chí."
+            },
+            {
+              "en": "The shoot lasted all day.",
+              "vi": "Buổi quay kéo dài cả ngày."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + shoot",
+              "w": [
+                "photo",
+                "fashion",
+                "film"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "exclamation",
+      "senses": [
+        {
+          "gw": "ANNOYED",
+          "lv": "B2",
+          "def": "(US, informal) used when you are annoyed or surprised",
+          "vi": "chết thật!, ôi trời!",
+          "ex": [
+            {
+              "en": "Shoot! I forgot my keys.",
+              "vi": "Chết thật! Tôi quên chìa khoá rồi."
+            },
+            {
+              "en": "Oh, shoot – we're late.",
+              "vi": "Ôi trời – mình trễ rồi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shot (n)",
+    "shooting (n)",
+    "shooter (n)"
+  ],
+  "syn": [
+    "fire",
+    "film",
+    "dash"
+  ],
+  "opp": [],
+  "note": "shoot (bắn trúng) ≠ shoot at (bắn vào, chưa chắc trúng). Quá khứ là shot (không phải \"shooted\")."
+}

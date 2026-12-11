@@ -1,0 +1,96 @@
+{
+  "w": "male",
+  "uk": "/meɪl/",
+  "us": "/meɪl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SEX",
+          "lv": "B1",
+          "def": "belonging to the sex that cannot give birth to babies or produce eggs",
+          "vi": "(thuộc) nam, đực, trống",
+          "ex": [
+            {
+              "en": "Most of the workers in the factory are male.",
+              "vi": "Hầu hết công nhân trong nhà máy là nam."
+            },
+            {
+              "en": "a male cat",
+              "vi": "con mèo đực"
+            },
+            {
+              "en": "Please write the number of male and female students.",
+              "vi": "Hãy ghi số học sinh nam và nữ."
+            }
+          ],
+          "col": [
+            {
+              "t": "male + danh từ",
+              "w": [
+                "student",
+                "nurse",
+                "voice",
+                "colleague",
+                "animal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TYPICAL OF MEN",
+          "lv": "B2",
+          "def": "typical of or relating to men or boys",
+          "vi": "của nam giới, mang tính nam",
+          "ex": [
+            {
+              "en": "The club was a mainly male world in the past.",
+              "vi": "Câu lạc bộ trước đây chủ yếu là thế giới của đàn ông."
+            },
+            {
+              "en": "male hormones",
+              "vi": "hoóc-môn nam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: males",
+      "senses": [
+        {
+          "gw": "PERSON/ANIMAL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a male person or animal",
+          "vi": "con đực, người nam",
+          "ex": [
+            {
+              "en": "The male of this bird species has bright feathers.",
+              "vi": "Con trống của loài chim này có bộ lông sặc sỡ."
+            },
+            {
+              "en": "The suspect is a white male in his thirties.",
+              "vi": "Nghi phạm là một người đàn ông da trắng khoảng ba mươi tuổi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "masculine (adj)",
+    "maleness (n)"
+  ],
+  "syn": [
+    "masculine",
+    "man"
+  ],
+  "opp": [
+    "female"
+  ],
+  "note": "male/female thường dùng trong văn bản khoa học, thống kê, biểu mẫu. Nói chuyện hằng ngày về người, dùng man/woman, boy/girl tự nhiên hơn."
+}

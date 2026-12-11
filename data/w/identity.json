@@ -1,0 +1,130 @@
+{
+  "w": "identity",
+  "uk": "/aɪˈden.tə.ti/",
+  "us": "/aɪˈden.t̬ə.t̬i/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: identities",
+      "senses": [
+        {
+          "gw": "WHO SB IS",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "who a person is, or what their name is",
+          "vi": "danh tính, nhân thân",
+          "ex": [
+            {
+              "en": "The police have not revealed the identity of the victim.",
+              "vi": "Cảnh sát chưa công bố danh tính nạn nhân."
+            },
+            {
+              "en": "You need to show proof of identity.",
+              "vi": "Bạn cần xuất trình giấy tờ tùy thân."
+            },
+            {
+              "en": "He was arrested for identity theft.",
+              "vi": "Anh ta bị bắt vì tội đánh cắp danh tính."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + identity",
+              "w": [
+                "reveal",
+                "confirm",
+                "hide",
+                "check",
+                "prove"
+              ]
+            },
+            {
+              "t": "identity + danh từ",
+              "w": [
+                "card",
+                "theft",
+                "check"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHARACTER",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the qualities and beliefs that make a person, group or place different from others",
+          "vi": "bản sắc, bản ngã",
+          "ex": [
+            {
+              "en": "Language is an important part of national identity.",
+              "vi": "Ngôn ngữ là phần quan trọng của bản sắc dân tộc."
+            },
+            {
+              "en": "Teenagers often struggle with their identity.",
+              "vi": "Thanh thiếu niên thường gặp khó khăn trong việc định hình bản thân."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + identity",
+              "w": [
+                "national",
+                "cultural",
+                "personal",
+                "sexual",
+                "brand"
+              ]
+            },
+            {
+              "t": "Động từ + identity",
+              "w": [
+                "lose",
+                "keep",
+                "find",
+                "express"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SAMENESS",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the state of being exactly the same",
+          "vi": "sự đồng nhất, giống hệt",
+          "ex": [
+            {
+              "en": "There is an identity of interests between the two groups.",
+              "vi": "Hai nhóm có lợi ích đồng nhất."
+            },
+            {
+              "en": "The identity of the two signatures was clear.",
+              "vi": "Hai chữ ký rõ ràng giống hệt nhau."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "mistaken identity",
+          "def": "a situation in which someone is wrongly thought to be another person",
+          "vi": "nhận nhầm người",
+          "ex": "He was arrested in a case of mistaken identity."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "identify (v)",
+    "identical (adj)",
+    "identification (n)"
+  ],
+  "syn": [
+    "name",
+    "character",
+    "individuality"
+  ],
+  "opp": [],
+  "note": "Căn cước công dân = identity card / ID card. Phân biệt identity (danh tính, bản sắc) và identification (sự nhận dạng; giấy tờ tùy thân)."
+}

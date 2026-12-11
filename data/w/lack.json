@@ -1,0 +1,93 @@
+{
+  "w": "lack",
+  "uk": "/læk/",
+  "us": "/læk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NOT ENOUGH",
+          "lv": "B2",
+          "gram": "[S or U]",
+          "def": "the situation of not having something, or not having enough of it",
+          "vi": "sự thiếu, sự thiếu hụt",
+          "ex": [
+            {
+              "en": "The project failed because of a lack of money.",
+              "vi": "Dự án thất bại vì thiếu tiền."
+            },
+            {
+              "en": "Lack of sleep makes you tired and stressed.",
+              "vi": "Thiếu ngủ khiến bạn mệt mỏi và căng thẳng."
+            }
+          ],
+          "pat": [
+            "a/the lack of sth",
+            "for lack of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + lack",
+              "w": [
+                "complete",
+                "total",
+                "general",
+                "serious"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "no lack of sth",
+          "def": "plenty of something",
+          "vi": "không thiếu",
+          "ex": "There's no lack of things to do here."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "lacked, lacked, lacking",
+      "senses": [
+        {
+          "gw": "NOT HAVE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to not have something, or not have enough of something",
+          "vi": "thiếu, không có",
+          "ex": [
+            {
+              "en": "He lacks confidence.",
+              "vi": "Anh ấy thiếu tự tin."
+            },
+            {
+              "en": "The room lacked a window.",
+              "vi": "Căn phòng không có cửa sổ."
+            }
+          ],
+          "pat": [
+            "lack sth",
+            "be lacking in sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lacking (adj)"
+  ],
+  "syn": [
+    "shortage",
+    "absence",
+    "need"
+  ],
+  "opp": [
+    "abundance",
+    "plenty"
+  ],
+  "note": "Động từ lack KHÔNG đi với of: \"He lacks experience\" (đúng), \"He lacks of experience\" (sai). Nhưng danh từ thì có of: \"a lack of experience\". Cũng có thể nói \"be lacking in confidence\"."
+}

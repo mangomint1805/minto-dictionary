@@ -1,0 +1,92 @@
+{
+  "w": "till",
+  "uk": "/tɪl/",
+  "us": "/tɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "UNTIL",
+          "lv": "A2",
+          "def": "up to a particular time; until",
+          "vi": "cho đến, tới (lúc)",
+          "ex": [
+            {
+              "en": "The shop is open till 9 p.m.",
+              "vi": "Cửa hàng mở cửa đến 9 giờ tối."
+            },
+            {
+              "en": "I'll wait till Friday.",
+              "vi": "Tôi sẽ đợi đến thứ Sáu."
+            },
+            {
+              "en": "We worked from morning till night.",
+              "vi": "Chúng tôi làm từ sáng đến tối."
+            }
+          ],
+          "pat": [
+            "from … till …",
+            "not till…"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "conjunction",
+      "senses": [
+        {
+          "gw": "UNTIL",
+          "lv": "A2",
+          "def": "until",
+          "vi": "cho đến khi",
+          "ex": [
+            {
+              "en": "Wait here till I come back.",
+              "vi": "Đợi ở đây cho đến khi tôi quay lại."
+            },
+            {
+              "en": "I didn't know about it till you told me.",
+              "vi": "Tôi không biết chuyện đó cho đến khi bạn kể."
+            }
+          ],
+          "pat": [
+            "till + mệnh đề (thì hiện tại cho tương lai)"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tills",
+      "senses": [
+        {
+          "gw": "IN A SHOP",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(UK) the machine or drawer where money is kept in a shop; the place where you pay",
+          "vi": "quầy thu ngân, ngăn kéo đựng tiền",
+          "ex": [
+            {
+              "en": "Please pay at the till.",
+              "vi": "Vui lòng thanh toán ở quầy thu ngân."
+            },
+            {
+              "en": "There was a long queue at the till.",
+              "vi": "Có một hàng dài ở quầy thu ngân."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "until",
+    "checkout (n)",
+    "cash register (n, Anh-Mỹ)"
+  ],
+  "opp": [],
+  "note": "'till' thân mật hơn 'until', không dùng ở đầu câu trang trọng. Sau 'till' dùng thì hiện tại cho tương lai: till I come back (KHÔNG 'till I will come')."
+}

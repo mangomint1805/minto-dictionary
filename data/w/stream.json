@@ -1,0 +1,130 @@
+{
+  "w": "stream",
+  "uk": "/striːm/",
+  "us": "/striːm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: streams",
+      "senses": [
+        {
+          "gw": "RIVER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a small, narrow river",
+          "vi": "dòng suối, con suối",
+          "ex": [
+            {
+              "en": "We crossed a small stream.",
+              "vi": "Chúng tôi băng qua một con suối nhỏ."
+            },
+            {
+              "en": "The children played by the stream.",
+              "vi": "Lũ trẻ chơi đùa bên bờ suối."
+            }
+          ]
+        },
+        {
+          "gw": "CONTINUOUS FLOW",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a continuous flow of liquid, people, cars, etc.",
+          "vi": "dòng (chảy liên tục)",
+          "ex": [
+            {
+              "en": "a stream of traffic",
+              "vi": "dòng xe cộ nối đuôi nhau"
+            },
+            {
+              "en": "We received a steady stream of emails.",
+              "vi": "Chúng tôi nhận được email liên tục."
+            }
+          ],
+          "pat": [
+            "a stream of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + stream",
+              "w": [
+                "steady",
+                "constant",
+                "endless",
+                "continuous"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ONLINE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "video or audio sent over the internet that you watch or listen to as it arrives",
+          "vi": "buổi phát trực tiếp, luồng phát",
+          "ex": [
+            {
+              "en": "Over 10,000 people watched her live stream.",
+              "vi": "Hơn 10.000 người đã xem buổi phát trực tiếp của cô ấy."
+            },
+            {
+              "en": "The stream kept stopping.",
+              "vi": "Luồng phát cứ bị dừng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "streamed, streamed, streaming",
+      "senses": [
+        {
+          "gw": "INTERNET",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to send or receive video or audio over the internet as it is playing",
+          "vi": "phát trực tuyến, xem/nghe trực tuyến",
+          "ex": [
+            {
+              "en": "You can stream the film on your phone.",
+              "vi": "Bạn có thể xem phim trực tuyến trên điện thoại."
+            },
+            {
+              "en": "The concert will be streamed live.",
+              "vi": "Buổi hòa nhạc sẽ được phát trực tiếp."
+            }
+          ]
+        },
+        {
+          "gw": "FLOW",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to flow or move continuously in one direction",
+          "vi": "chảy, tuôn",
+          "ex": [
+            {
+              "en": "Tears streamed down her face.",
+              "vi": "Nước mắt tuôn rơi trên mặt cô ấy."
+            },
+            {
+              "en": "Fans streamed out of the stadium.",
+              "vi": "Người hâm mộ ùa ra khỏi sân vận động."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "streaming (n)",
+    "streamer (n)",
+    "mainstream (n, adj)"
+  ],
+  "syn": [
+    "brook",
+    "creek",
+    "flow"
+  ],
+  "opp": []
+}

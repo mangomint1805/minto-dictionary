@@ -1,0 +1,97 @@
+{
+  "w": "citizen",
+  "uk": "/ˈsɪt.ɪ.zən/",
+  "us": "/ˈsɪt̬.ə.zən/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: citizens",
+      "senses": [
+        {
+          "gw": "OF A COUNTRY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "someone who legally belongs to a country and has rights and duties there",
+          "vi": "công dân",
+          "ex": [
+            {
+              "en": "She became a Canadian citizen last year.",
+              "vi": "Cô ấy trở thành công dân Canada năm ngoái."
+            },
+            {
+              "en": "All citizens have the right to vote.",
+              "vi": "Mọi công dân đều có quyền bầu cử."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + citizen",
+              "w": [
+                "ordinary",
+                "law-abiding",
+                "full",
+                "foreign",
+                "good"
+              ]
+            },
+            {
+              "t": "Động từ + citizen",
+              "w": [
+                "become",
+                "protect"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "OF A TOWN",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "someone who lives in a particular town or city",
+          "vi": "cư dân, người dân (thành phố)",
+          "ex": [
+            {
+              "en": "The citizens of Hanoi enjoy walking around the lake.",
+              "vi": "Người dân Hà Nội thích đi dạo quanh hồ."
+            },
+            {
+              "en": "The mayor wrote a letter to the city's citizens.",
+              "vi": "Thị trưởng viết thư gửi người dân thành phố."
+            }
+          ],
+          "pat": [
+            "citizen of somewhere"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "senior citizen",
+          "def": "an old person, especially one who has stopped working",
+          "vi": "người cao tuổi",
+          "ex": "Senior citizens travel free on buses."
+        },
+        {
+          "p": "second-class citizen",
+          "def": "someone who is treated as less important than others",
+          "vi": "công dân hạng hai",
+          "ex": "She felt like a second-class citizen at work."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "citizenship (n)",
+    "citizenry (n)"
+  ],
+  "syn": [
+    "national",
+    "resident",
+    "inhabitant"
+  ],
+  "opp": [
+    "foreigner",
+    "alien"
+  ]
+}

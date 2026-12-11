@@ -1,0 +1,129 @@
+{
+  "w": "weather",
+  "uk": "/ˈweð.ər/",
+  "us": "/ˈweð.ɚ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không có số nhiều",
+      "senses": [
+        {
+          "gw": "CONDITIONS",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "the conditions in the air, for example whether it is hot, cold, sunny or rainy",
+          "vi": "thời tiết",
+          "ex": [
+            {
+              "en": "What's the weather like in Hanoi today?",
+              "vi": "Hôm nay thời tiết Hà Nội thế nào?"
+            },
+            {
+              "en": "The weather was terrible, so we stayed home.",
+              "vi": "Thời tiết tệ quá nên chúng tôi ở nhà."
+            },
+            {
+              "en": "We had lovely weather on holiday.",
+              "vi": "Chúng tôi gặp thời tiết đẹp trong kỳ nghỉ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + weather",
+              "w": [
+                "good",
+                "bad",
+                "hot",
+                "cold",
+                "wet",
+                "sunny"
+              ]
+            },
+            {
+              "t": "weather + danh từ",
+              "w": [
+                "forecast",
+                "conditions",
+                "report"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "under the weather",
+          "def": "feeling slightly ill",
+          "vi": "hơi mệt, không được khỏe",
+          "ex": "I'm feeling a bit under the weather today."
+        },
+        {
+          "p": "in all weathers",
+          "def": "in all kinds of weather",
+          "vi": "bất kể mưa nắng",
+          "ex": "He cycles to work in all weathers."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "weathered, weathered, weathering",
+      "senses": [
+        {
+          "gw": "SURVIVE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to deal with or survive a difficult situation",
+          "vi": "vượt qua (khó khăn)",
+          "ex": [
+            {
+              "en": "The company weathered the economic crisis.",
+              "vi": "Công ty đã vượt qua khủng hoảng kinh tế."
+            },
+            {
+              "en": "They have weathered many storms together.",
+              "vi": "Họ đã cùng nhau vượt qua nhiều sóng gió."
+            }
+          ],
+          "col": [
+            {
+              "t": "weather + danh từ",
+              "w": [
+                "the storm",
+                "the crisis",
+                "the recession"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHANGE",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to change in colour or shape over time because of the sun, wind or rain",
+          "vi": "phong hóa, bạc màu (do thời tiết)",
+          "ex": [
+            {
+              "en": "The wooden door has weathered to a soft grey.",
+              "vi": "Cánh cửa gỗ đã bạc thành màu xám nhạt."
+            },
+            {
+              "en": "Wind and rain have weathered the rocks.",
+              "vi": "Gió và mưa đã bào mòn những tảng đá."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "weathered (adj)"
+  ],
+  "syn": [
+    "climate",
+    "conditions"
+  ],
+  "opp": [],
+  "note": "weather KHÔNG đếm được: KHÔNG nói 'a nice weather'. Đúng: What nice weather! / The weather is nice. Đừng nhầm với whether (liệu, có… không) – phát âm giống nhau."
+}

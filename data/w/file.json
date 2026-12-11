@@ -1,0 +1,183 @@
+{
+  "w": "file",
+  "uk": "/faɪl/",
+  "us": "/faɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: files",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a collection of information, such as a document or picture, stored on a computer under one name",
+          "vi": "tệp, tập tin",
+          "ex": [
+            {
+              "en": "Save the file before you close the program.",
+              "vi": "Hãy lưu tệp trước khi đóng chương trình."
+            },
+            {
+              "en": "Can you send me the file by email?",
+              "vi": "Bạn có thể gửi tôi tệp đó qua email không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + file",
+              "w": [
+                "open",
+                "save",
+                "delete",
+                "download",
+                "attach",
+                "share"
+              ]
+            },
+            {
+              "t": "Danh từ + file",
+              "w": [
+                "PDF",
+                "audio",
+                "image",
+                "text"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DOCUMENTS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a box or folder for keeping papers, or a collection of papers about a person or subject",
+          "vi": "hồ sơ, bìa đựng tài liệu",
+          "ex": [
+            {
+              "en": "The police keep a file on every case.",
+              "vi": "Cảnh sát lưu hồ sơ cho mọi vụ án."
+            },
+            {
+              "en": "Put these letters in the blue file.",
+              "vi": "Hãy cho những lá thư này vào bìa hồ sơ màu xanh."
+            }
+          ],
+          "pat": [
+            "a file on sb/sth",
+            "on file"
+          ]
+        },
+        {
+          "gw": "TOOL",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a metal tool with a rough surface, used to make things smooth",
+          "vi": "cái giũa",
+          "ex": [
+            {
+              "en": "She shaped her nails with a nail file.",
+              "vi": "Cô ấy giũa móng tay bằng một cái giũa."
+            },
+            {
+              "en": "Use a file to smooth the edges of the metal.",
+              "vi": "Dùng giũa để làm nhẵn mép kim loại."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in single file",
+          "def": "in a line, one behind another",
+          "vi": "đi thành một hàng dọc",
+          "ex": "The children walked in single file across the bridge."
+        },
+        {
+          "p": "on file",
+          "def": "kept in an official record",
+          "vi": "có trong hồ sơ",
+          "ex": "We will keep your CV on file."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "filed, filed, filing",
+      "senses": [
+        {
+          "gw": "STORE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to put documents in a particular place so you can find them easily",
+          "vi": "sắp xếp, lưu (hồ sơ)",
+          "ex": [
+            {
+              "en": "Please file these invoices by date.",
+              "vi": "Hãy sắp xếp các hoá đơn này theo ngày."
+            },
+            {
+              "en": "All the reports are filed in that cabinet.",
+              "vi": "Tất cả báo cáo được cất trong tủ hồ sơ kia."
+            }
+          ],
+          "pat": [
+            "file sth under sth"
+          ]
+        },
+        {
+          "gw": "OFFICIAL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to officially send a complaint, request or legal document to a court or organization",
+          "vi": "nộp (đơn), đệ (đơn)",
+          "ex": [
+            {
+              "en": "She filed a complaint against the company.",
+              "vi": "Cô ấy đã nộp đơn khiếu nại công ty."
+            },
+            {
+              "en": "They filed for divorce last year.",
+              "vi": "Họ đã nộp đơn ly hôn năm ngoái."
+            }
+          ],
+          "pat": [
+            "file a complaint/claim/lawsuit",
+            "file for sth"
+          ]
+        },
+        {
+          "gw": "WALK",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to walk in a line, one after another",
+          "vi": "đi nối đuôi nhau",
+          "ex": [
+            {
+              "en": "The students filed into the hall.",
+              "vi": "Học sinh nối đuôi nhau đi vào hội trường."
+            },
+            {
+              "en": "Fans filed out of the stadium after the match.",
+              "vi": "Cổ động viên lần lượt ra khỏi sân sau trận đấu."
+            }
+          ],
+          "pat": [
+            "file into/out of sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "filing (n)",
+    "filename (n)"
+  ],
+  "syn": [
+    "document",
+    "folder",
+    "record"
+  ],
+  "opp": [],
+  "note": "Phân biệt file (tệp/hồ sơ) và folder (thư mục, bìa kẹp chứa nhiều file)."
+}

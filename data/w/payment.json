@@ -1,0 +1,109 @@
+{
+  "w": "payment",
+  "uk": "/ˈpeɪ.mənt/",
+  "us": "/ˈpeɪ.mənt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: payments",
+      "senses": [
+        {
+          "gw": "ACT OF PAYING",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the act of paying money for something",
+          "vi": "sự thanh toán, sự trả tiền",
+          "ex": [
+            {
+              "en": "We accept payment by card or bank transfer.",
+              "vi": "Chúng tôi nhận thanh toán bằng thẻ hoặc chuyển khoản."
+            },
+            {
+              "en": "Payment must be made within 30 days.",
+              "vi": "Phải thanh toán trong vòng 30 ngày."
+            },
+            {
+              "en": "They refused payment for their help.",
+              "vi": "Họ không nhận tiền công giúp đỡ."
+            }
+          ],
+          "pat": [
+            "payment for sth",
+            "payment by card/cash"
+          ],
+          "col": [
+            {
+              "t": "Động từ + payment",
+              "w": [
+                "make",
+                "receive",
+                "accept",
+                "delay",
+                "demand"
+              ]
+            },
+            {
+              "t": "payment + danh từ",
+              "w": [
+                "method",
+                "system",
+                "date"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AMOUNT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an amount of money that is paid",
+          "vi": "khoản thanh toán, khoản tiền",
+          "ex": [
+            {
+              "en": "I make monthly payments on my motorbike.",
+              "vi": "Tôi trả góp xe máy hàng tháng."
+            },
+            {
+              "en": "The first payment is due next week.",
+              "vi": "Khoản thanh toán đầu tiên đến hạn vào tuần sau."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + payment",
+              "w": [
+                "monthly",
+                "late",
+                "cash",
+                "online",
+                "down"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in payment for sth",
+          "def": "as a way of paying for something",
+          "vi": "để trả cho",
+          "ex": "He gave me a book in payment for my help."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pay (v, n)",
+    "payable (adj)",
+    "payer (n)"
+  ],
+  "syn": [
+    "pay",
+    "fee",
+    "charge",
+    "instalment"
+  ],
+  "opp": [],
+  "note": "Phân biệt payment (khoản/việc thanh toán) và pay (tiền lương). \"Trả góp\" = pay in instalments / make monthly payments."
+}

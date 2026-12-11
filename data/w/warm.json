@@ -1,0 +1,167 @@
+{
+  "w": "warm",
+  "uk": "/wɔːm/",
+  "us": "/wɔːrm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "warmer, warmest",
+      "senses": [
+        {
+          "gw": "TEMPERATURE",
+          "lv": "A1",
+          "def": "slightly hot, in a pleasant way",
+          "vi": "ấm, ấm áp",
+          "ex": [
+            {
+              "en": "It's warm and sunny today.",
+              "vi": "Hôm nay trời ấm và nắng."
+            },
+            {
+              "en": "Drink some warm water.",
+              "vi": "Uống chút nước ấm đi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + warm",
+              "w": [
+                "nice and",
+                "quite",
+                "pleasantly"
+              ]
+            },
+            {
+              "t": "warm + danh từ",
+              "w": [
+                "weather",
+                "water",
+                "day",
+                "clothes"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CLOTHES",
+          "lv": "A2",
+          "def": "keeping you warm",
+          "vi": "(quần áo) giữ ấm",
+          "ex": [
+            {
+              "en": "Bring a warm coat – it's cold in the mountains.",
+              "vi": "Mang áo khoác ấm nhé – trên núi lạnh lắm."
+            }
+          ]
+        },
+        {
+          "gw": "FRIENDLY",
+          "lv": "B1",
+          "def": "friendly and kind",
+          "vi": "nồng hậu, thân thiện",
+          "ex": [
+            {
+              "en": "They gave us a warm welcome.",
+              "vi": "Họ chào đón chúng tôi nồng nhiệt."
+            },
+            {
+              "en": "She has a warm smile.",
+              "vi": "Cô ấy có nụ cười ấm áp."
+            }
+          ],
+          "col": [
+            {
+              "t": "warm + danh từ",
+              "w": [
+                "welcome",
+                "smile",
+                "heart",
+                "person"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COLOUR",
+          "lv": "B2",
+          "def": "(of colours) containing red, orange or yellow, which make you feel comfortable",
+          "vi": "(màu) ấm",
+          "ex": [
+            {
+              "en": "The room is painted in warm colours.",
+              "vi": "Căn phòng được sơn màu ấm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "warmed, warmed, warming",
+      "senses": [
+        {
+          "gw": "HEAT",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to make someone or something warm, or to become warm",
+          "vi": "làm ấm, hâm nóng",
+          "ex": [
+            {
+              "en": "Come and warm your hands by the fire.",
+              "vi": "Lại đây hơ tay cho ấm bên đống lửa."
+            },
+            {
+              "en": "I'll warm some milk for you.",
+              "vi": "Mẹ hâm sữa cho con nhé."
+            }
+          ]
+        },
+        {
+          "gw": "START TO LIKE",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to start to like someone or something",
+          "vi": "bắt đầu có cảm tình",
+          "ex": [
+            {
+              "en": "The kids soon warmed to their new teacher.",
+              "vi": "Lũ trẻ nhanh chóng quý cô giáo mới."
+            }
+          ],
+          "pat": [
+            "warm to/towards sb/sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "warm up",
+          "def": "to prepare your body for exercise by doing gentle movements",
+          "vi": "khởi động",
+          "ex": "Always warm up before you run."
+        },
+        {
+          "p": "warm sth up",
+          "def": "to make food hot again",
+          "vi": "hâm nóng lại",
+          "ex": "I'll warm up the soup."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "warmth (n)",
+    "warmly (adv)",
+    "warming (n)"
+  ],
+  "syn": [
+    "hot",
+    "friendly"
+  ],
+  "opp": [
+    "cool",
+    "cold",
+    "unfriendly"
+  ]
+}

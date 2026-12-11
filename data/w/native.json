@@ -1,0 +1,109 @@
+{
+  "w": "native",
+  "uk": "/ˈneɪ.tɪv/",
+  "us": "/ˈneɪ.t̬ɪv/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PLACE OF BIRTH",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "connected with the place where you were born",
+          "vi": "(thuộc) quê hương, bản xứ",
+          "ex": [
+            {
+              "en": "She returned to her native country after 20 years.",
+              "vi": "Bà trở về quê hương sau 20 năm."
+            },
+            {
+              "en": "Vietnamese is my native language.",
+              "vi": "Tiếng Việt là tiếng mẹ đẻ của tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "native + danh từ",
+              "w": [
+                "language",
+                "country",
+                "speaker",
+                "town",
+                "tongue"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PLANTS/ANIMALS",
+          "lv": "B2",
+          "def": "growing or living naturally in a place",
+          "vi": "(động/thực vật) bản địa",
+          "ex": [
+            {
+              "en": "The kangaroo is native to Australia.",
+              "vi": "Chuột túi là loài bản địa của Úc."
+            }
+          ],
+          "pat": [
+            "native to + place"
+          ]
+        },
+        {
+          "gw": "ORIGINAL PEOPLE",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "connected with the people who lived in a place before others came",
+          "vi": "(người) bản địa, thổ dân",
+          "ex": [
+            {
+              "en": "They are studying the culture of native peoples.",
+              "vi": "Họ đang nghiên cứu văn hóa của các dân tộc bản địa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: natives",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person who was born in a particular place",
+          "vi": "người sinh ra ở (đâu), người bản xứ",
+          "ex": [
+            {
+              "en": "He's a native of Hue.",
+              "vi": "Anh ấy là người gốc Huế."
+            },
+            {
+              "en": "She speaks English like a native.",
+              "vi": "Cô ấy nói tiếng Anh như người bản xứ."
+            }
+          ],
+          "pat": [
+            "a native of + place"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "nation (n)",
+    "nationality (n)"
+  ],
+  "syn": [
+    "local",
+    "indigenous"
+  ],
+  "opp": [
+    "foreign",
+    "foreigner"
+  ],
+  "note": "\"native speaker\" = người bản ngữ. Dùng \"natives\" chỉ dân bản địa có thể bị coi là thiếu lịch sự; nên nói \"local people\"."
+}

@@ -1,0 +1,131 @@
+{
+  "w": "shop",
+  "uk": "/ʃɒp/",
+  "us": "/ʃɑːp/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shops",
+      "senses": [
+        {
+          "gw": "STORE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "(mainly UK) a building or part of a building where you can buy things",
+          "vi": "cửa hàng, tiệm",
+          "ex": [
+            {
+              "en": "Is there a shop near here?",
+              "vi": "Gần đây có cửa hàng nào không?"
+            },
+            {
+              "en": "I'm going to the shops to buy some milk.",
+              "vi": "Tôi ra cửa hàng mua ít sữa."
+            },
+            {
+              "en": "She opened a small coffee shop.",
+              "vi": "Cô ấy mở một quán cà phê nhỏ."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + shop",
+              "w": [
+                "coffee",
+                "book",
+                "gift",
+                "clothes",
+                "corner"
+              ]
+            },
+            {
+              "t": "Động từ + shop",
+              "w": [
+                "open",
+                "run",
+                "close",
+                "go to"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WORKSHOP",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a place where things are made or repaired",
+          "vi": "xưởng",
+          "ex": [
+            {
+              "en": "He works in a repair shop.",
+              "vi": "Anh ấy làm ở một xưởng sửa chữa."
+            },
+            {
+              "en": "The car is in the shop.",
+              "vi": "Chiếc xe đang ở xưởng sửa."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "talk shop",
+          "def": "to talk about your work with people you work with, especially at a social event",
+          "vi": "nói chuyện công việc",
+          "ex": "Let's not talk shop at the party."
+        },
+        {
+          "p": "set up shop",
+          "def": "to start a business",
+          "vi": "mở cửa hàng, khởi nghiệp",
+          "ex": "She set up shop as a photographer."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "shopped, shopped, shopping",
+      "senses": [
+        {
+          "gw": "BUY",
+          "lv": "A1",
+          "gram": "[I]",
+          "def": "to go to shops to buy things",
+          "vi": "mua sắm, đi chợ",
+          "ex": [
+            {
+              "en": "I usually shop online.",
+              "vi": "Tôi thường mua sắm trực tuyến."
+            },
+            {
+              "en": "We shopped for new clothes all afternoon.",
+              "vi": "Chúng tôi đi mua quần áo mới cả buổi chiều."
+            }
+          ],
+          "pat": [
+            "shop for sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "shop around",
+          "def": "to compare prices in different shops before buying",
+          "vi": "so sánh giá trước khi mua",
+          "ex": "It pays to shop around for a new phone."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shopping (n)",
+    "shopper (n)",
+    "shopkeeper (n)"
+  ],
+  "syn": [
+    "store"
+  ],
+  "opp": [],
+  "note": "Anh-Anh hay dùng shop, Anh-Mỹ hay dùng store. 'Đi mua sắm' = go shopping (KHÔNG 'go to shopping')."
+}

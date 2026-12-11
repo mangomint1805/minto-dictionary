@@ -1,0 +1,174 @@
+{
+  "w": "square",
+  "uk": "/skweər/",
+  "us": "/skwer/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: squares",
+      "senses": [
+        {
+          "gw": "SHAPE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a flat shape with four equal sides and four right angles",
+          "vi": "hình vuông, ô vuông",
+          "ex": [
+            {
+              "en": "Draw a square and colour it red.",
+              "vi": "Vẽ một hình vuông và tô màu đỏ."
+            },
+            {
+              "en": "Cut the cake into squares.",
+              "vi": "Cắt bánh thành từng miếng vuông."
+            }
+          ]
+        },
+        {
+          "gw": "OPEN AREA",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "an open area with buildings around it in a town",
+          "vi": "quảng trường",
+          "ex": [
+            {
+              "en": "We met in the main square.",
+              "vi": "Chúng tôi gặp nhau ở quảng trường chính."
+            },
+            {
+              "en": "Ba Dinh Square is in Hanoi.",
+              "vi": "Quảng trường Ba Đình ở Hà Nội."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + square",
+              "w": [
+                "main",
+                "town",
+                "market",
+                "central"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MATHS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the number you get when you multiply a number by itself",
+          "vi": "bình phương",
+          "ex": [
+            {
+              "en": "The square of 4 is 16.",
+              "vi": "Bình phương của 4 là 16."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "back to square one",
+          "def": "back to the beginning, after making no progress",
+          "vi": "quay về vạch xuất phát",
+          "ex": "The plan failed, so we're back to square one."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "squarer, squarest",
+      "senses": [
+        {
+          "gw": "SHAPE",
+          "lv": "A2",
+          "def": "having four equal sides and four right angles",
+          "vi": "vuông",
+          "ex": [
+            {
+              "en": "a square table",
+              "vi": "một cái bàn vuông"
+            },
+            {
+              "en": "The room is almost square.",
+              "vi": "Căn phòng gần như vuông."
+            }
+          ]
+        },
+        {
+          "gw": "MEASUREMENT",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "used for measuring area",
+          "vi": "vuông (đơn vị diện tích)",
+          "ex": [
+            {
+              "en": "The flat is 80 square metres.",
+              "vi": "Căn hộ rộng 80 mét vuông."
+            }
+          ],
+          "pat": [
+            "square metre/kilometre/foot"
+          ]
+        },
+        {
+          "gw": "EQUAL",
+          "lv": "C1",
+          "gram": "not before noun",
+          "def": "(informal) not owing money to each other",
+          "vi": "sòng phẳng, huề",
+          "ex": [
+            {
+              "en": "You paid for lunch, so now we're square.",
+              "vi": "Cậu trả tiền bữa trưa rồi nên giờ mình huề nhé."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a square meal",
+          "def": "a good, big meal",
+          "vi": "bữa ăn no đủ",
+          "ex": "He hasn't had a square meal for days."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "squared, squared, squaring",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to multiply a number by itself",
+          "vi": "bình phương",
+          "ex": [
+            {
+              "en": "Three squared is nine.",
+              "vi": "Ba bình phương bằng chín."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "square up",
+          "def": "to pay what you owe",
+          "vi": "thanh toán sòng phẳng",
+          "ex": "Let's square up before we leave."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "squarely (adv)"
+  ],
+  "syn": [
+    "plaza"
+  ],
+  "opp": [],
+  "note": "Diện tích: \"50 square metres\" (50 m²), KHÔNG \"50 metres square\" (= hình vuông cạnh 50 m)."
+}

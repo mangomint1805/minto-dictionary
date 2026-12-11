@@ -1,0 +1,200 @@
+{
+  "w": "finish",
+  "uk": "/ˈfɪn.ɪʃ/",
+  "us": "/ˈfɪn.ɪʃ/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "finished, finished, finishing",
+      "senses": [
+        {
+          "gw": "COMPLETE",
+          "lv": "A1",
+          "gram": "[I or T]",
+          "def": "to complete something or come to the end of an activity",
+          "vi": "hoàn thành, làm xong",
+          "ex": [
+            {
+              "en": "Have you finished your homework?",
+              "vi": "Con làm xong bài tập chưa?"
+            },
+            {
+              "en": "I'll call you when I finish work.",
+              "vi": "Khi nào tan làm anh sẽ gọi em."
+            }
+          ],
+          "pat": [
+            "finish sth",
+            "finish doing sth"
+          ],
+          "col": [
+            {
+              "t": "Finish + danh từ",
+              "w": [
+                "work",
+                "school",
+                "homework",
+                "a meal",
+                "a project"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "END",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to end",
+          "vi": "kết thúc",
+          "ex": [
+            {
+              "en": "The film finishes at ten o'clock.",
+              "vi": "Phim kết thúc lúc mười giờ."
+            },
+            {
+              "en": "The meeting finished early.",
+              "vi": "Cuộc họp kết thúc sớm."
+            }
+          ]
+        },
+        {
+          "gw": "USE ALL",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to eat, drink or use all of something",
+          "vi": "ăn/uống/dùng hết",
+          "ex": [
+            {
+              "en": "Finish your milk before you go.",
+              "vi": "Uống hết sữa rồi hãy đi."
+            },
+            {
+              "en": "Who finished the coffee?",
+              "vi": "Ai uống hết cà phê rồi?"
+            }
+          ],
+          "pat": [
+            "finish sth (off/up)"
+          ]
+        },
+        {
+          "gw": "IN RACE",
+          "lv": "B1",
+          "gram": "[I or L]",
+          "def": "to be in a particular position at the end of a race or competition",
+          "vi": "về đích, kết thúc (ở vị trí)",
+          "ex": [
+            {
+              "en": "She finished second in the race.",
+              "vi": "Cô ấy về nhì trong cuộc đua."
+            },
+            {
+              "en": "The team finished the season in fourth place.",
+              "vi": "Đội kết thúc mùa giải ở vị trí thứ tư."
+            }
+          ],
+          "pat": [
+            "finish first/second/last"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "finish off",
+          "def": "to complete the last part of something",
+          "vi": "làm nốt, hoàn tất",
+          "ex": "I need to finish off this report."
+        },
+        {
+          "p": "finish up",
+          "def": "to be in a place or situation at the end, without planning it",
+          "vi": "rốt cuộc lại (ở đâu)",
+          "ex": "We finished up in a small café near the river."
+        },
+        {
+          "p": "finish with sb/sth",
+          "def": "to stop using something, or to end a relationship",
+          "vi": "dùng xong; chia tay",
+          "ex": "Have you finished with the scissors?"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: finishes",
+      "senses": [
+        {
+          "gw": "END",
+          "lv": "B1",
+          "gram": "[C usually singular]",
+          "def": "the end of a race or of an activity",
+          "vi": "đích, phần kết thúc",
+          "ex": [
+            {
+              "en": "It was a close finish.",
+              "vi": "Đó là một màn về đích sát nút."
+            },
+            {
+              "en": "I enjoyed the film from start to finish.",
+              "vi": "Tôi thích bộ phim từ đầu đến cuối."
+            }
+          ],
+          "pat": [
+            "from start to finish"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + finish",
+              "w": [
+                "close",
+                "exciting",
+                "strong",
+                "photo"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SURFACE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the way the surface of something looks or feels",
+          "vi": "lớp hoàn thiện, nước sơn",
+          "ex": [
+            {
+              "en": "The table has a shiny finish.",
+              "vi": "Cái bàn có lớp phủ bóng loáng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + finish",
+              "w": [
+                "glossy",
+                "matt",
+                "smooth",
+                "shiny"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "finished (adj)",
+    "final (adj)",
+    "unfinished (adj)"
+  ],
+  "syn": [
+    "complete",
+    "end",
+    "stop"
+  ],
+  "opp": [
+    "start",
+    "begin"
+  ],
+  "note": "Sau finish dùng V-ing, KHÔNG dùng to V: \"I finished writing\" (đúng), \"I finished to write\" (sai)."
+}

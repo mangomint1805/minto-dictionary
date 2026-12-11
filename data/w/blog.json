@@ -1,0 +1,89 @@
+{
+  "w": "blog",
+  "uk": "/blɒɡ/",
+  "us": "/blɑːɡ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: blogs",
+      "senses": [
+        {
+          "gw": "WEBSITE",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a website where someone regularly writes about their experiences, opinions or interests",
+          "vi": "blog, nhật ký trên mạng",
+          "ex": [
+            {
+              "en": "She writes a blog about travel in Vietnam.",
+              "vi": "Cô ấy viết blog về du lịch Việt Nam."
+            },
+            {
+              "en": "I read his blog every week.",
+              "vi": "Tôi đọc blog của anh ấy mỗi tuần."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + blog",
+              "w": [
+                "write",
+                "start",
+                "read",
+                "update",
+                "follow"
+              ]
+            },
+            {
+              "t": "Danh từ + blog",
+              "w": [
+                "travel",
+                "food",
+                "fashion",
+                "personal"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "blogged, blogged, blogging",
+      "senses": [
+        {
+          "gw": "WRITE",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to write or keep a blog",
+          "vi": "viết blog",
+          "ex": [
+            {
+              "en": "He blogs about cooking.",
+              "vi": "Anh ấy viết blog về nấu ăn."
+            },
+            {
+              "en": "She has been blogging for ten years.",
+              "vi": "Cô ấy viết blog được mười năm rồi."
+            }
+          ],
+          "pat": [
+            "blog about sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "blogger (n)",
+    "blogging (n)",
+    "blog post (n)"
+  ],
+  "syn": [
+    "online diary",
+    "vlog"
+  ],
+  "opp": [],
+  "note": "Một bài viết trên blog gọi là a blog post (không gọi là \"a blog\")."
+}

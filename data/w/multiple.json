@@ -1,0 +1,81 @@
+{
+  "w": "multiple",
+  "uk": "/ˈmʌl.tɪ.pəl/",
+  "us": "/ˈmʌl.t̬ə.pəl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MANY",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "very many, or involving many different parts or people",
+          "vi": "nhiều, đa",
+          "ex": [
+            {
+              "en": "The driver suffered multiple injuries.",
+              "vi": "Người lái xe bị nhiều vết thương."
+            },
+            {
+              "en": "You can choose multiple answers.",
+              "vi": "Bạn có thể chọn nhiều đáp án."
+            }
+          ],
+          "col": [
+            {
+              "t": "Multiple + danh từ",
+              "w": [
+                "choice",
+                "injuries",
+                "times",
+                "options",
+                "sources",
+                "users"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: multiples",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a number that can be divided by another number exactly",
+          "vi": "bội số",
+          "ex": [
+            {
+              "en": "12 is a multiple of 3.",
+              "vi": "12 là bội số của 3."
+            }
+          ],
+          "pat": [
+            "a multiple of X"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "multiply (v)",
+    "multiplication (n)",
+    "multiplied (adj)"
+  ],
+  "syn": [
+    "many",
+    "several",
+    "numerous",
+    "various"
+  ],
+  "opp": [
+    "single",
+    "one"
+  ],
+  "note": "\"multiple choice\" = trắc nghiệm nhiều lựa chọn. multiple chỉ đứng trước danh từ số nhiều: \"multiple times\" (nhiều lần)."
+}

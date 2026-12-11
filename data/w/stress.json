@@ -1,0 +1,198 @@
+{
+  "w": "stress",
+  "uk": "/stres/",
+  "us": "/stres/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: stresses",
+      "senses": [
+        {
+          "gw": "WORRY",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a feeling of great worry caused by difficult situations or too much work",
+          "vi": "căng thẳng, áp lực",
+          "ex": [
+            {
+              "en": "She's been under a lot of stress at work.",
+              "vi": "Dạo này cô ấy chịu nhiều áp lực ở chỗ làm."
+            },
+            {
+              "en": "Exercise is a good way to relieve stress.",
+              "vi": "Tập thể dục là cách tốt để giải toả căng thẳng."
+            }
+          ],
+          "pat": [
+            "under stress"
+          ],
+          "col": [
+            {
+              "t": "Động từ + stress",
+              "w": [
+                "cause",
+                "reduce",
+                "relieve",
+                "cope with",
+                "suffer from"
+              ]
+            },
+            {
+              "t": "Tính từ + stress",
+              "w": [
+                "great",
+                "emotional",
+                "work-related",
+                "exam"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EMPHASIS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "special attention or importance given to something",
+          "vi": "sự nhấn mạnh, coi trọng",
+          "ex": [
+            {
+              "en": "The school puts great stress on discipline.",
+              "vi": "Trường đặt nặng tính kỷ luật."
+            },
+            {
+              "en": "There is too much stress on exam results.",
+              "vi": "Người ta quá coi trọng điểm thi."
+            }
+          ],
+          "pat": [
+            "put/lay stress on sth"
+          ]
+        },
+        {
+          "gw": "PRONUNCIATION",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the extra force you give to a word or part of a word when you say it",
+          "vi": "trọng âm",
+          "ex": [
+            {
+              "en": "In 'banana', the stress is on the second syllable.",
+              "vi": "Trong từ 'banana', trọng âm rơi vào âm tiết thứ hai."
+            },
+            {
+              "en": "Word stress is important in English.",
+              "vi": "Trọng âm từ rất quan trọng trong tiếng Anh."
+            }
+          ],
+          "pat": [
+            "stress on the first/second syllable"
+          ]
+        },
+        {
+          "gw": "FORCE",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "physical pressure on an object or part of the body",
+          "vi": "sức ép, áp lực (vật lý)",
+          "ex": [
+            {
+              "en": "Running puts stress on your knees.",
+              "vi": "Chạy bộ gây áp lực lên đầu gối."
+            },
+            {
+              "en": "The bridge can't take much more stress.",
+              "vi": "Cây cầu không chịu thêm sức ép được nữa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "stressed, stressed, stressing",
+      "senses": [
+        {
+          "gw": "EMPHASIZE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to give particular importance to something",
+          "vi": "nhấn mạnh",
+          "ex": [
+            {
+              "en": "The teacher stressed the importance of reading.",
+              "vi": "Giáo viên nhấn mạnh tầm quan trọng của việc đọc."
+            },
+            {
+              "en": "He stressed that the plan was not final.",
+              "vi": "Ông ấy nhấn mạnh rằng kế hoạch chưa phải cuối cùng."
+            }
+          ],
+          "pat": [
+            "stress (that)…",
+            "stress the importance of sth"
+          ]
+        },
+        {
+          "gw": "PRONUNCIATION",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to say part of a word more strongly than other parts",
+          "vi": "nhấn trọng âm",
+          "ex": [
+            {
+              "en": "You should stress the first syllable of 'happy'.",
+              "vi": "Bạn nên nhấn âm tiết đầu của từ 'happy'."
+            },
+            {
+              "en": "Which syllable is stressed?",
+              "vi": "Âm tiết nào được nhấn trọng âm?"
+            }
+          ]
+        },
+        {
+          "gw": "WORRY",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(informal) to feel worried",
+          "vi": "lo lắng, căng thẳng",
+          "ex": [
+            {
+              "en": "Stop stressing about the exam!",
+              "vi": "Đừng lo lắng về kỳ thi nữa!"
+            },
+            {
+              "en": "Don't stress – we'll finish on time.",
+              "vi": "Đừng căng thẳng – chúng ta sẽ xong đúng hạn."
+            }
+          ],
+          "pat": [
+            "stress about/over sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "stress sb out",
+          "def": "(informal) to make someone very worried",
+          "vi": "làm ai căng thẳng",
+          "ex": "Traffic jams really stress me out."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "stressed (adj)",
+    "stressful (adj)",
+    "stressed out (adj)"
+  ],
+  "syn": [
+    "pressure",
+    "tension",
+    "emphasize"
+  ],
+  "opp": [
+    "relaxation"
+  ],
+  "note": "stressed (người cảm thấy) ≠ stressful (công việc, tình huống gây căng thẳng): I'm stressed. My job is stressful."
+}

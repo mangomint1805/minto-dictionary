@@ -1,0 +1,199 @@
+{
+  "w": "copy",
+  "uk": "/ˈkɒp.i/",
+  "us": "/ˈkɑː.pi/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: copies",
+      "senses": [
+        {
+          "gw": "SAME THING",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "something made to look exactly like something else",
+          "vi": "bản sao",
+          "ex": [
+            {
+              "en": "Can you make a copy of this letter?",
+              "vi": "Bạn có thể sao một bản lá thư này không?"
+            },
+            {
+              "en": "Keep a copy of your passport.",
+              "vi": "Hãy giữ một bản sao hộ chiếu."
+            },
+            {
+              "en": "The painting is a copy, not the original.",
+              "vi": "Bức tranh là bản sao, không phải bản gốc."
+            }
+          ],
+          "pat": [
+            "a copy of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + copy",
+              "w": [
+                "make",
+                "keep",
+                "send",
+                "print"
+              ]
+            },
+            {
+              "t": "Tính từ + copy",
+              "w": [
+                "hard",
+                "paper",
+                "digital",
+                "exact",
+                "back-up"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ONE OF MANY",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "one example of a book, newspaper, CD, etc. of which many have been made",
+          "vi": "bản, cuốn (sách, báo)",
+          "ex": [
+            {
+              "en": "The book sold a million copies.",
+              "vi": "Cuốn sách bán được một triệu bản."
+            },
+            {
+              "en": "Have you got a copy of today's paper?",
+              "vi": "Bạn có tờ báo hôm nay không?"
+            }
+          ]
+        },
+        {
+          "gw": "TEXT",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "written text to be printed, e.g. in an advertisement",
+          "vi": "bài viết, nội dung quảng cáo",
+          "ex": [
+            {
+              "en": "She writes copy for an advertising agency.",
+              "vi": "Cô ấy viết nội dung quảng cáo cho một công ty quảng cáo."
+            },
+            {
+              "en": "The copy needs checking before printing.",
+              "vi": "Bản thảo cần được kiểm tra trước khi in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "copied, copied, copying",
+      "senses": [
+        {
+          "gw": "PRODUCE AGAIN",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to make something that is the same as something else",
+          "vi": "sao chép, chép lại",
+          "ex": [
+            {
+              "en": "Copy the words into your notebook.",
+              "vi": "Chép các từ vào vở của bạn."
+            },
+            {
+              "en": "Could you copy this file to my USB?",
+              "vi": "Bạn chép tệp này vào USB của tôi được không?"
+            }
+          ],
+          "pat": [
+            "copy sth into/onto sth",
+            "copy and paste sth"
+          ]
+        },
+        {
+          "gw": "CHEAT",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to cheat by looking at and using someone else's work",
+          "vi": "chép bài, quay cóp",
+          "ex": [
+            {
+              "en": "He was caught copying in the exam.",
+              "vi": "Cậu ấy bị bắt quả tang quay cóp trong giờ thi."
+            },
+            {
+              "en": "Don't copy your friend's homework.",
+              "vi": "Đừng chép bài tập về nhà của bạn."
+            }
+          ],
+          "pat": [
+            "copy from/off sb"
+          ]
+        },
+        {
+          "gw": "BEHAVE THE SAME",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to behave or do something in the same way as someone else",
+          "vi": "bắt chước",
+          "ex": [
+            {
+              "en": "Children often copy their parents.",
+              "vi": "Trẻ em thường bắt chước bố mẹ."
+            },
+            {
+              "en": "Other companies copied the idea.",
+              "vi": "Các công ty khác đã bắt chước ý tưởng."
+            }
+          ]
+        },
+        {
+          "gw": "EMAIL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to send someone a copy of an email or letter that you send to someone else",
+          "vi": "gửi kèm, CC",
+          "ex": [
+            {
+              "en": "Please copy me in on that email.",
+              "vi": "Vui lòng CC cho tôi trong email đó."
+            },
+            {
+              "en": "I copied the manager on my reply.",
+              "vi": "Tôi đã CC quản lý trong thư trả lời."
+            }
+          ],
+          "pat": [
+            "copy sb in (on sth)"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "copy sth down/out",
+          "def": "to write something exactly as it is written somewhere else",
+          "vi": "chép lại",
+          "ex": "She copied down the address."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "copier (n)",
+    "photocopy (n, v)",
+    "copyright (n)"
+  ],
+  "syn": [
+    "duplicate",
+    "reproduce",
+    "imitate"
+  ],
+  "opp": [
+    "original"
+  ],
+  "note": "'copy' = sao chép/chép; 'photocopy' = photo (bằng máy). Chép bài của ai: copy FROM/OFF sb."
+}

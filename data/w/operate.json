@@ -1,0 +1,102 @@
+{
+  "w": "operate",
+  "uk": "/ˈɒp.ər.eɪt/",
+  "us": "/ˈɑː.pə.reɪt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "operated, operated, operating",
+      "senses": [
+        {
+          "gw": "USE MACHINE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to make a machine or piece of equipment work",
+          "vi": "vận hành, điều khiển (máy)",
+          "ex": [
+            {
+              "en": "Do you know how to operate this machine?",
+              "vi": "Bạn có biết vận hành cái máy này không?"
+            },
+            {
+              "en": "The crane is operated by one person.",
+              "vi": "Cần cẩu do một người điều khiển."
+            }
+          ]
+        },
+        {
+          "gw": "WORK",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of a machine or system) to work or be in action",
+          "vi": "hoạt động, chạy",
+          "ex": [
+            {
+              "en": "The lift isn't operating today.",
+              "vi": "Hôm nay thang máy không hoạt động."
+            },
+            {
+              "en": "The new system operates on solar power.",
+              "vi": "Hệ thống mới chạy bằng năng lượng mặt trời."
+            }
+          ]
+        },
+        {
+          "gw": "BUSINESS",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "(of a business or organization) to do business or work in a particular place or way",
+          "vi": "hoạt động, kinh doanh, điều hành",
+          "ex": [
+            {
+              "en": "The company operates in 30 countries.",
+              "vi": "Công ty hoạt động ở 30 quốc gia."
+            },
+            {
+              "en": "The airline operates daily flights to Seoul.",
+              "vi": "Hãng hàng không khai thác các chuyến bay hằng ngày đến Seoul."
+            }
+          ],
+          "pat": [
+            "operate in/from somewhere"
+          ]
+        },
+        {
+          "gw": "MEDICAL",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to cut someone's body in order to repair or remove a damaged part",
+          "vi": "phẫu thuật, mổ",
+          "ex": [
+            {
+              "en": "The doctors decided to operate immediately.",
+              "vi": "Các bác sĩ quyết định mổ ngay lập tức."
+            },
+            {
+              "en": "She was operated on for a knee injury.",
+              "vi": "Cô ấy được phẫu thuật vì chấn thương đầu gối."
+            }
+          ],
+          "pat": [
+            "operate on sb/sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "operation (n)",
+    "operator (n)",
+    "operating (adj)",
+    "operational (adj)"
+  ],
+  "syn": [
+    "run",
+    "work",
+    "control",
+    "manage"
+  ],
+  "opp": [],
+  "note": "\"Mổ cho ai\" là operate ON sb: The doctor operated on my father (không \"operated my father\")."
+}

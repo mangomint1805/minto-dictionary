@@ -1,0 +1,127 @@
+{
+  "w": "fund",
+  "uk": "/fʌnd/",
+  "us": "/fʌnd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: funds",
+      "senses": [
+        {
+          "gw": "MONEY FOR PURPOSE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an amount of money saved or collected for a particular purpose",
+          "vi": "quỹ",
+          "ex": [
+            {
+              "en": "They set up a fund to help poor students.",
+              "vi": "Họ lập quỹ giúp học sinh nghèo."
+            },
+            {
+              "en": "a pension fund",
+              "vi": "quỹ hưu trí"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + fund",
+              "w": [
+                "set up",
+                "raise money for",
+                "contribute to"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "B2",
+          "gram": "[plural]",
+          "def": "money that is available to be spent",
+          "vi": "tiền, kinh phí",
+          "ex": [
+            {
+              "en": "The school is short of funds.",
+              "vi": "Trường đang thiếu kinh phí."
+            },
+            {
+              "en": "We're raising funds for a new library.",
+              "vi": "Chúng tôi đang gây quỹ xây thư viện mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + funds",
+              "w": [
+                "raise",
+                "provide",
+                "lack",
+                "cut"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUPPLY",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a large supply of something",
+          "vi": "kho, nguồn dồi dào",
+          "ex": [
+            {
+              "en": "He has a fund of funny stories.",
+              "vi": "Anh ấy có cả kho chuyện vui."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "funded, funded, funding",
+      "senses": [
+        {
+          "gw": "PAY FOR",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to provide money for something",
+          "vi": "tài trợ, cấp vốn",
+          "ex": [
+            {
+              "en": "The project is funded by the government.",
+              "vi": "Dự án được chính phủ tài trợ."
+            },
+            {
+              "en": "Who will fund the research?",
+              "vi": "Ai sẽ cấp kinh phí cho nghiên cứu?"
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + fund",
+              "w": [
+                "publicly",
+                "privately",
+                "fully",
+                "partly"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "funding (n)",
+    "fundraising (n)",
+    "refund (n, v)"
+  ],
+  "syn": [
+    "finance",
+    "sponsor",
+    "money"
+  ],
+  "opp": []
+}

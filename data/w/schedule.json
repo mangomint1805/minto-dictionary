@@ -1,0 +1,135 @@
+{
+  "w": "schedule",
+  "uk": "/ˈʃedʒ.uːl/",
+  "us": "/ˈskedʒ.uːl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: schedules",
+      "senses": [
+        {
+          "gw": "PLAN",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "a plan that lists the times when things will be done",
+          "vi": "lịch trình, thời gian biểu",
+          "ex": [
+            {
+              "en": "I have a busy schedule this week.",
+              "vi": "Tuần này tôi có lịch rất kín."
+            },
+            {
+              "en": "The project is behind schedule.",
+              "vi": "Dự án đang chậm so với kế hoạch."
+            },
+            {
+              "en": "Everything went according to schedule.",
+              "vi": "Mọi việc diễn ra đúng lịch trình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + schedule",
+              "w": [
+                "busy",
+                "tight",
+                "full",
+                "flexible",
+                "daily"
+              ]
+            },
+            {
+              "t": "Động từ + schedule",
+              "w": [
+                "have",
+                "fit into",
+                "stick to",
+                "change"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TIMETABLE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(especially US) a list of the times when buses, trains, etc. leave and arrive",
+          "vi": "bảng giờ (tàu xe)",
+          "ex": [
+            {
+              "en": "Check the train schedule before you go.",
+              "vi": "Xem bảng giờ tàu trước khi đi nhé."
+            },
+            {
+              "en": "The bus schedule has changed.",
+              "vi": "Lịch xe buýt đã thay đổi."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on schedule",
+          "def": "at the planned time",
+          "vi": "đúng tiến độ, đúng giờ",
+          "ex": "The plane landed on schedule."
+        },
+        {
+          "p": "ahead of schedule",
+          "def": "earlier than planned",
+          "vi": "sớm hơn dự kiến",
+          "ex": "They finished the bridge ahead of schedule."
+        },
+        {
+          "p": "behind schedule",
+          "def": "later than planned",
+          "vi": "chậm tiến độ",
+          "ex": "We are two weeks behind schedule."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "schedules, scheduled, scheduling",
+      "senses": [
+        {
+          "gw": "ARRANGE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to arrange for something to happen at a particular time",
+          "vi": "lên lịch, sắp xếp",
+          "ex": [
+            {
+              "en": "The meeting is scheduled for 9 a.m. on Monday.",
+              "vi": "Cuộc họp được lên lịch lúc 9 giờ sáng thứ Hai."
+            },
+            {
+              "en": "The concert is scheduled to start at eight.",
+              "vi": "Buổi hòa nhạc dự kiến bắt đầu lúc tám giờ."
+            },
+            {
+              "en": "Can we schedule a call next week?",
+              "vi": "Tuần sau mình hẹn một cuộc gọi được không?"
+            }
+          ],
+          "pat": [
+            "schedule sth for + thời gian",
+            "be scheduled to do sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "scheduled (adj)"
+  ],
+  "syn": [
+    "timetable",
+    "plan",
+    "agenda",
+    "programme"
+  ],
+  "opp": [],
+  "note": "Phát âm: Anh-Anh /ˈʃedʒ-/, Anh-Mỹ /ˈskedʒ-/. \"behind schedule\" = trễ tiến độ (KHÔNG \"late schedule\")."
+}

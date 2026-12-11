@@ -1,0 +1,90 @@
+{
+  "w": "agency",
+  "uk": "/ˈeɪ.dʒən.si/",
+  "us": "/ˈeɪ.dʒən.si/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: agencies",
+      "senses": [
+        {
+          "gw": "BUSINESS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a business that provides a particular service, often by arranging things for other people",
+          "vi": "công ty dịch vụ, đại lý, hãng",
+          "ex": [
+            {
+              "en": "I booked the trip through a travel agency.",
+              "vi": "Tôi đặt chuyến đi qua một công ty du lịch."
+            },
+            {
+              "en": "She works for an advertising agency.",
+              "vi": "Cô ấy làm cho một công ty quảng cáo."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + agency",
+              "w": [
+                "travel",
+                "advertising",
+                "employment",
+                "dating",
+                "news"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ORGANIZATION",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a government department or organization that provides a particular service",
+          "vi": "cơ quan",
+          "ex": [
+            {
+              "en": "The UN refugee agency helped thousands of families.",
+              "vi": "Cơ quan tị nạn Liên Hợp Quốc đã giúp hàng nghìn gia đình."
+            },
+            {
+              "en": "a government agency",
+              "vi": "một cơ quan chính phủ"
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + agency",
+              "w": [
+                "government",
+                "international",
+                "aid",
+                "federal"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "through the agency of sb/sth",
+          "def": "with the help of someone or something",
+          "vi": "nhờ sự giúp đỡ/tác động của",
+          "ex": "The deal was arranged through the agency of a lawyer."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "agent (n)"
+  ],
+  "syn": [
+    "company",
+    "organization",
+    "bureau",
+    "office"
+  ],
+  "opp": [],
+  "note": "agency là công ty/cơ quan; agent là NGƯỜI làm đại diện (travel agent = nhân viên/đại lý du lịch)."
+}

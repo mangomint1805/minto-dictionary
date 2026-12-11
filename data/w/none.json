@@ -1,0 +1,106 @@
+{
+  "w": "none",
+  "uk": "/nʌn/",
+  "us": "/nʌn/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "NOT ANY",
+          "lv": "A2",
+          "def": "not one of a group, or not any of something",
+          "vi": "không ai, không cái nào, không chút nào",
+          "ex": [
+            {
+              "en": "None of my friends came to the party.",
+              "vi": "Không người bạn nào của tôi đến bữa tiệc."
+            },
+            {
+              "en": "I wanted some cake, but there was none left.",
+              "vi": "Tôi muốn ăn bánh nhưng chẳng còn miếng nào."
+            }
+          ],
+          "pat": [
+            "none of + the/my/these + noun",
+            "none of us/them",
+            "none at all"
+          ]
+        },
+        {
+          "gw": "NOBODY",
+          "lv": "B2",
+          "def": "no person (formal or literary)",
+          "vi": "không một ai",
+          "ex": [
+            {
+              "en": "None could have done it better.",
+              "vi": "Không ai có thể làm tốt hơn thế."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "none other than",
+          "def": "used to show surprise that it is a particular famous person",
+          "vi": "chính là, không ai khác hơn",
+          "ex": "The guest was none other than the president."
+        },
+        {
+          "p": "none the worse/wiser",
+          "def": "not affected by something; not understanding more",
+          "vi": "chẳng sao cả; chẳng hiểu thêm gì",
+          "ex": "I read the instructions, but I'm none the wiser."
+        },
+        {
+          "p": "have none of sth",
+          "def": "to refuse to accept something",
+          "vi": "không chấp nhận, không chịu",
+          "ex": "I offered to pay, but he would have none of it."
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "NOT AT ALL",
+          "lv": "C1",
+          "def": "not at all (used with 'the' + comparative or 'too')",
+          "vi": "chẳng hề, không chút nào",
+          "ex": [
+            {
+              "en": "The instructions were none too clear.",
+              "vi": "Hướng dẫn chẳng rõ ràng chút nào."
+            },
+            {
+              "en": "He seems none the worse for his fall.",
+              "vi": "Anh ấy có vẻ chẳng sao sau cú ngã."
+            }
+          ],
+          "pat": [
+            "none the + comparative",
+            "none too + adjective"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "no (det)",
+    "nobody (pron)",
+    "nothing (pron)"
+  ],
+  "syn": [
+    "not any",
+    "no one",
+    "nothing"
+  ],
+  "opp": [
+    "all",
+    "some"
+  ],
+  "note": "\"None of + danh từ số nhiều\" có thể đi với động từ số ít (trang trọng) hoặc số nhiều (thân mật): \"None of them is/are here.\" Dùng none of khi có the/my/these…; KHÔNG nói \"none students\" → nói \"no students\"."
+}

@@ -1,0 +1,186 @@
+{
+  "w": "wear",
+  "uk": "/weər/",
+  "us": "/wer/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "wore, worn, wearing",
+      "senses": [
+        {
+          "gw": "CLOTHES",
+          "lv": "A1",
+          "gram": "[T]",
+          "def": "to have clothes, shoes, jewellery, etc. on your body",
+          "vi": "mặc, đội, đeo, đi (quần áo, giày, đồ trang sức…)",
+          "ex": [
+            {
+              "en": "She's wearing a red dress.",
+              "vi": "Cô ấy đang mặc một chiếc váy đỏ."
+            },
+            {
+              "en": "Do you wear glasses?",
+              "vi": "Bạn có đeo kính không?"
+            }
+          ],
+          "pat": [
+            "wear sth"
+          ],
+          "col": [
+            {
+              "t": "Wear + danh từ",
+              "w": [
+                "a dress",
+                "glasses",
+                "a hat",
+                "a helmet",
+                "a uniform",
+                "jewellery"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HAIR / FACE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to have your hair in a particular style, or to have a particular expression on your face",
+          "vi": "để (kiểu tóc); mang (vẻ mặt)",
+          "ex": [
+            {
+              "en": "She wears her hair long.",
+              "vi": "Cô ấy để tóc dài."
+            },
+            {
+              "en": "He wore a worried look.",
+              "vi": "Anh ấy mang vẻ mặt lo lắng."
+            }
+          ],
+          "pat": [
+            "wear your hair long/short",
+            "wear a smile/look"
+          ]
+        },
+        {
+          "gw": "DAMAGE",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to become thinner or damaged because of being used a lot, or to make something do this",
+          "vi": "mòn, sờn, làm mòn",
+          "ex": [
+            {
+              "en": "The carpet has worn thin in places.",
+              "vi": "Tấm thảm đã mòn mỏng ở vài chỗ."
+            },
+            {
+              "en": "He wore a hole in his jeans.",
+              "vi": "Anh ấy làm thủng một lỗ trên quần jean."
+            }
+          ],
+          "pat": [
+            "wear thin",
+            "wear a hole in sth"
+          ]
+        },
+        {
+          "gw": "LAST",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to stay in good condition after a lot of use",
+          "vi": "bền, dùng lâu",
+          "ex": [
+            {
+              "en": "This material wears well.",
+              "vi": "Chất liệu này rất bền."
+            }
+          ],
+          "pat": [
+            "wear well"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "wear off",
+          "def": "to gradually disappear",
+          "vi": "mất dần, hết dần (tác dụng)",
+          "ex": "The pain will wear off in an hour."
+        },
+        {
+          "p": "wear out",
+          "def": "to use something so much that it is damaged; to make someone very tired",
+          "vi": "làm mòn, làm hỏng; làm kiệt sức",
+          "ex": "These shoes are worn out. / The kids wore me out."
+        },
+        {
+          "p": "wear down",
+          "def": "to make someone weaker or less determined",
+          "vi": "làm suy yếu, làm nản",
+          "ex": "The long negotiations wore him down."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CLOTHES",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "clothes of a particular type or for a particular purpose",
+          "vi": "quần áo, trang phục (loại nào)",
+          "ex": [
+            {
+              "en": "The shop sells children's wear.",
+              "vi": "Cửa hàng bán quần áo trẻ em."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + wear",
+              "w": [
+                "children's",
+                "evening",
+                "casual",
+                "sports",
+                "outdoor"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DAMAGE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "damage from being used a lot",
+          "vi": "sự hao mòn",
+          "ex": [
+            {
+              "en": "The sofa shows signs of wear.",
+              "vi": "Ghế sofa có dấu hiệu hao mòn."
+            }
+          ],
+          "pat": [
+            "wear and tear"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "worn (adj)",
+    "wearable (adj)",
+    "worn-out (adj)"
+  ],
+  "syn": [
+    "have on",
+    "dress in",
+    "erode"
+  ],
+  "opp": [
+    "take off",
+    "remove"
+  ],
+  "note": "wear = đang mặc/đeo (trạng thái); put on = hành động mặc vào; dress = mặc quần áo (cho mình/ai). \"She is wearing a hat\" (đang đội), \"Put on your hat\" (đội mũ vào). Tiếng Việt dùng nhiều động từ (mặc, đội, đeo, đi) nhưng tiếng Anh chỉ cần wear."
+}

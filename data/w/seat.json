@@ -1,0 +1,171 @@
+{
+  "w": "seat",
+  "uk": "/siːt/",
+  "us": "/siːt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: seats",
+      "senses": [
+        {
+          "gw": "FOR SITTING",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "something that you sit on, such as a chair, especially in a vehicle or theatre",
+          "vi": "chỗ ngồi, ghế",
+          "ex": [
+            {
+              "en": "Please take a seat.",
+              "vi": "Mời anh ngồi."
+            },
+            {
+              "en": "Is this seat free?",
+              "vi": "Ghế này có ai ngồi chưa?"
+            },
+            {
+              "en": "I booked two seats for the film.",
+              "vi": "Tôi đã đặt hai chỗ xem phim."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + seat",
+              "w": [
+                "take",
+                "have",
+                "book",
+                "reserve",
+                "give up"
+              ]
+            },
+            {
+              "t": "Tính từ + seat",
+              "w": [
+                "front",
+                "back",
+                "window",
+                "aisle",
+                "empty"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PART OF CHAIR",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the flat part of a chair that you sit on",
+          "vi": "mặt ghế",
+          "ex": [
+            {
+              "en": "The seat of this chair is broken.",
+              "vi": "Mặt ghế này bị hỏng."
+            }
+          ]
+        },
+        {
+          "gw": "POLITICS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a position as a member of a parliament or committee",
+          "vi": "ghế (trong quốc hội, ủy ban)",
+          "ex": [
+            {
+              "en": "The party won 50 seats.",
+              "vi": "Đảng giành được 50 ghế."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + seat",
+              "w": [
+                "win",
+                "lose",
+                "hold"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CENTRE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the place where an activity or organization is based",
+          "vi": "trụ sở, trung tâm",
+          "ex": [
+            {
+              "en": "Washington is the seat of the US government.",
+              "vi": "Washington là nơi đặt trụ sở chính phủ Mỹ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "take a back seat",
+          "def": "to choose to have a less important role",
+          "vi": "lùi về phía sau, nhường vai trò",
+          "ex": "She took a back seat and let her son run the business."
+        },
+        {
+          "p": "on the edge of your seat",
+          "def": "very excited and interested in what will happen",
+          "vi": "hồi hộp, nín thở theo dõi",
+          "ex": "The film kept me on the edge of my seat."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "seated, seated, seating",
+      "senses": [
+        {
+          "gw": "SIT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "(formal) to sit down or make someone sit somewhere",
+          "vi": "ngồi; xếp chỗ ngồi",
+          "ex": [
+            {
+              "en": "Please be seated.",
+              "vi": "Xin mời quý vị ngồi."
+            },
+            {
+              "en": "The waiter seated us by the window.",
+              "vi": "Người phục vụ xếp chúng tôi ngồi cạnh cửa sổ."
+            }
+          ],
+          "pat": [
+            "be seated",
+            "seat yourself"
+          ]
+        },
+        {
+          "gw": "HOLD",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to have enough seats for a particular number of people",
+          "vi": "có đủ chỗ ngồi cho",
+          "ex": [
+            {
+              "en": "The stadium seats 40,000 people.",
+              "vi": "Sân vận động có sức chứa 40.000 người."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "seating (n)",
+    "seated (adj)",
+    "seatbelt (n)"
+  ],
+  "syn": [
+    "chair",
+    "place"
+  ],
+  "opp": [],
+  "note": "\"Take a seat\" = mời ngồi (lịch sự). Thắt dây an toàn: fasten your seatbelt."
+}

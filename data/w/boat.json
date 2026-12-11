@@ -1,0 +1,88 @@
+{
+  "w": "boat",
+  "uk": "/bəʊt/",
+  "us": "/boʊt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: boats",
+      "senses": [
+        {
+          "gw": "ON WATER",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a small vehicle for travelling on water",
+          "vi": "thuyền, tàu nhỏ",
+          "ex": [
+            {
+              "en": "We took a boat across the lake.",
+              "vi": "Chúng tôi đi thuyền qua hồ."
+            },
+            {
+              "en": "Fishing boats leave the harbour early in the morning.",
+              "vi": "Thuyền đánh cá rời cảng từ sáng sớm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + boat",
+              "w": [
+                "take",
+                "sail",
+                "row",
+                "get on",
+                "get off"
+              ]
+            },
+            {
+              "t": "Danh từ + boat",
+              "w": [
+                "fishing",
+                "rowing",
+                "sailing",
+                "speed"
+              ]
+            },
+            {
+              "t": "by + boat",
+              "w": [
+                "travel by boat",
+                "go by boat"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in the same boat",
+          "def": "in the same difficult situation as other people",
+          "vi": "cùng chung cảnh ngộ",
+          "ex": "Don't worry, we're all in the same boat."
+        },
+        {
+          "p": "rock the boat",
+          "def": "to cause problems by changing a situation that is fine",
+          "vi": "gây xáo trộn, làm sóng gió",
+          "ex": "He didn't want to rock the boat by complaining."
+        },
+        {
+          "p": "miss the boat",
+          "def": "to lose a chance by being too slow",
+          "vi": "lỡ mất cơ hội",
+          "ex": "Tickets sold out quickly and I missed the boat."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "boating (n)"
+  ],
+  "syn": [
+    "ship",
+    "vessel"
+  ],
+  "opp": [],
+  "note": "boat thường là thuyền/tàu nhỏ; tàu lớn chở khách hoặc hàng thường gọi là ship. Đi bằng thuyền: by boat (không có \"the\")."
+}

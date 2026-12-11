@@ -1,0 +1,217 @@
+{
+  "w": "raise",
+  "uk": "/reɪz/",
+  "us": "/reɪz/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "raised, raised, raising",
+      "senses": [
+        {
+          "gw": "LIFT",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to lift something to a higher position",
+          "vi": "nâng lên, giơ lên",
+          "ex": [
+            {
+              "en": "Raise your hand if you know the answer.",
+              "vi": "Giơ tay nếu em biết câu trả lời."
+            },
+            {
+              "en": "She raised her glass and smiled.",
+              "vi": "Cô ấy nâng ly và mỉm cười."
+            }
+          ]
+        },
+        {
+          "gw": "INCREASE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to make an amount, level or quality higher",
+          "vi": "tăng (giá, lương, mức độ)",
+          "ex": [
+            {
+              "en": "They've raised the price of petrol again.",
+              "vi": "Họ lại tăng giá xăng."
+            },
+            {
+              "en": "The school wants to raise standards.",
+              "vi": "Trường muốn nâng cao chất lượng."
+            },
+            {
+              "en": "Don't raise your voice at me.",
+              "vi": "Đừng lớn tiếng với tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "raise + danh từ",
+              "w": [
+                "prices",
+                "taxes",
+                "standards",
+                "awareness",
+                "your voice"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to collect money for a particular purpose",
+          "vi": "quyên góp, gây quỹ, huy động (tiền)",
+          "ex": [
+            {
+              "en": "We're raising money for the children's hospital.",
+              "vi": "Chúng tôi đang quyên tiền cho bệnh viện nhi."
+            },
+            {
+              "en": "The company raised $2 million from investors.",
+              "vi": "Công ty huy động được 2 triệu đô từ nhà đầu tư."
+            }
+          ],
+          "pat": [
+            "raise money for sth"
+          ]
+        },
+        {
+          "gw": "CHILDREN",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to look after children until they are adults",
+          "vi": "nuôi dạy",
+          "ex": [
+            {
+              "en": "She raised three children on her own.",
+              "vi": "Bà ấy một mình nuôi ba đứa con."
+            },
+            {
+              "en": "I was born and raised in Hanoi.",
+              "vi": "Tôi sinh ra và lớn lên ở Hà Nội."
+            }
+          ]
+        },
+        {
+          "gw": "MENTION",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to start talking about a subject so that people discuss it",
+          "vi": "nêu ra, đưa ra (vấn đề)",
+          "ex": [
+            {
+              "en": "She raised an important question at the meeting.",
+              "vi": "Cô ấy nêu ra một câu hỏi quan trọng trong cuộc họp."
+            },
+            {
+              "en": "Several students raised concerns about the exam.",
+              "vi": "Nhiều học sinh bày tỏ lo ngại về bài thi."
+            }
+          ],
+          "col": [
+            {
+              "t": "raise + danh từ",
+              "w": [
+                "a question",
+                "an issue",
+                "concerns",
+                "doubts",
+                "a point"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ANIMALS/CROPS",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to keep animals or grow plants, usually on a farm",
+          "vi": "nuôi (gia súc), trồng (cây)",
+          "ex": [
+            {
+              "en": "They raise chickens and pigs.",
+              "vi": "Họ nuôi gà và lợn."
+            }
+          ]
+        },
+        {
+          "gw": "CAUSE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to cause a feeling or reaction",
+          "vi": "gây ra, khơi dậy (cảm xúc)",
+          "ex": [
+            {
+              "en": "The news raised hopes of peace.",
+              "vi": "Tin tức khơi dậy hy vọng về hòa bình."
+            },
+            {
+              "en": "His joke raised a laugh.",
+              "vi": "Câu đùa của anh ấy khiến mọi người bật cười."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "raise the alarm",
+          "def": "to warn people about danger",
+          "vi": "báo động",
+          "ex": "A neighbour saw the smoke and raised the alarm."
+        },
+        {
+          "p": "raise your eyebrows",
+          "def": "to show surprise or disapproval",
+          "vi": "nhướn mày (ngạc nhiên, không tán thành)",
+          "ex": "His decision raised a few eyebrows."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: raises",
+      "senses": [
+        {
+          "gw": "PAY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(US) an increase in the money you are paid for your work; (UK) rise",
+          "vi": "sự tăng lương",
+          "ex": [
+            {
+              "en": "I asked my boss for a raise.",
+              "vi": "Tôi đề nghị sếp tăng lương."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + raise",
+              "w": [
+                "get",
+                "ask for",
+                "give sb"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fundraising (n)",
+    "raised (adj)"
+  ],
+  "syn": [
+    "lift",
+    "increase",
+    "bring up"
+  ],
+  "opp": [
+    "lower",
+    "reduce"
+  ],
+  "note": "raise (ngoại động từ, cần tân ngữ): raise prices, raise your hand. rise (nội động từ, không có tân ngữ): Prices rose. KHÔNG nói \"The price raised\". Nuôi con: raise children = bring up children."
+}

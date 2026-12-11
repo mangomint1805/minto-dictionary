@@ -1,0 +1,95 @@
+{
+  "w": "domestic",
+  "uk": "/dəˈmes.tɪk/",
+  "us": "/dəˈmes.tɪk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COUNTRY",
+          "lv": "B2",
+          "def": "inside one country, not international",
+          "vi": "trong nước, nội địa",
+          "ex": [
+            {
+              "en": "We took a domestic flight from Hanoi to Hue.",
+              "vi": "Chúng tôi bay chuyến nội địa từ Hà Nội vào Huế."
+            },
+            {
+              "en": "The government wants to support domestic products.",
+              "vi": "Chính phủ muốn ủng hộ hàng trong nước."
+            }
+          ],
+          "col": [
+            {
+              "t": "domestic + danh từ",
+              "w": [
+                "flight",
+                "market",
+                "policy",
+                "product",
+                "tourism"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HOME",
+          "lv": "B2",
+          "def": "connected with the home and family",
+          "vi": "(thuộc) gia đình, việc nhà",
+          "ex": [
+            {
+              "en": "I share the domestic work with my husband.",
+              "vi": "Tôi chia sẻ việc nhà với chồng."
+            },
+            {
+              "en": "Domestic violence is a serious problem.",
+              "vi": "Bạo lực gia đình là một vấn đề nghiêm trọng."
+            }
+          ],
+          "col": [
+            {
+              "t": "domestic + danh từ",
+              "w": [
+                "work",
+                "chores",
+                "violence",
+                "life",
+                "appliance"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ANIMALS",
+          "lv": "B2",
+          "def": "(of animals) kept as pets or on farms",
+          "vi": "(vật) nuôi trong nhà",
+          "ex": [
+            {
+              "en": "Cats and dogs are domestic animals.",
+              "vi": "Mèo và chó là vật nuôi trong nhà."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "domestically (adv)",
+    "domesticate (v)"
+  ],
+  "syn": [
+    "national",
+    "internal",
+    "household"
+  ],
+  "opp": [
+    "foreign",
+    "international",
+    "wild"
+  ]
+}

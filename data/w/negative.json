@@ -1,0 +1,189 @@
+{
+  "w": "negative",
+  "uk": "/ˈneɡ.ə.tɪv/",
+  "us": "/ˈneɡ.ə.t̬ɪv/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BAD",
+          "lv": "B1",
+          "def": "bad or harmful",
+          "vi": "tiêu cực, có hại",
+          "ex": [
+            {
+              "en": "The new law had a negative effect on small businesses.",
+              "vi": "Luật mới có ảnh hưởng tiêu cực đến doanh nghiệp nhỏ."
+            },
+            {
+              "en": "There are both positive and negative sides to social media.",
+              "vi": "Mạng xã hội có cả mặt tích cực lẫn tiêu cực."
+            }
+          ],
+          "col": [
+            {
+              "t": "negative + danh từ",
+              "w": [
+                "effect",
+                "impact",
+                "consequence",
+                "experience",
+                "side"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT HOPEFUL",
+          "lv": "B1",
+          "def": "thinking only about bad things; not confident or hopeful",
+          "vi": "bi quan, tiêu cực (thái độ)",
+          "ex": [
+            {
+              "en": "Don't be so negative about your chances.",
+              "vi": "Đừng bi quan về cơ hội của mình như vậy."
+            },
+            {
+              "en": "She has a very negative attitude to work.",
+              "vi": "Cô ấy có thái độ rất tiêu cực với công việc."
+            }
+          ],
+          "pat": [
+            "be negative about sth"
+          ],
+          "col": [
+            {
+              "t": "negative + danh từ",
+              "w": [
+                "attitude",
+                "thinking",
+                "feelings",
+                "comments"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SAYING NO",
+          "lv": "B2",
+          "def": "expressing 'no'",
+          "vi": "phủ định, từ chối",
+          "ex": [
+            {
+              "en": "We received a negative answer.",
+              "vi": "Chúng tôi nhận được câu trả lời từ chối."
+            },
+            {
+              "en": "'Not' is used to make a negative sentence.",
+              "vi": "'Not' dùng để tạo câu phủ định."
+            }
+          ],
+          "col": [
+            {
+              "t": "negative + danh từ",
+              "w": [
+                "answer",
+                "reply",
+                "sentence",
+                "form"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEDICAL TEST",
+          "lv": "B2",
+          "def": "showing that a disease or substance is not present",
+          "vi": "âm tính",
+          "ex": [
+            {
+              "en": "My COVID test was negative.",
+              "vi": "Xét nghiệm COVID của tôi âm tính."
+            },
+            {
+              "en": "He tested negative for drugs.",
+              "vi": "Anh ấy có kết quả xét nghiệm ma tuý âm tính."
+            }
+          ],
+          "pat": [
+            "test negative (for sth)"
+          ]
+        },
+        {
+          "gw": "NUMBER",
+          "lv": "B2",
+          "def": "less than zero",
+          "vi": "âm (số)",
+          "ex": [
+            {
+              "en": "Minus five is a negative number.",
+              "vi": "Âm năm là số âm."
+            },
+            {
+              "en": "The temperature was negative all week.",
+              "vi": "Nhiệt độ âm cả tuần."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: negatives",
+      "senses": [
+        {
+          "gw": "BAD SIDE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a bad feature or aspect of something",
+          "vi": "mặt hạn chế, điểm tiêu cực",
+          "ex": [
+            {
+              "en": "The only negative is the price.",
+              "vi": "Điểm trừ duy nhất là giá cả."
+            },
+            {
+              "en": "Let's look at the positives and negatives.",
+              "vi": "Hãy xem xét mặt tốt và mặt xấu."
+            }
+          ]
+        },
+        {
+          "gw": "GRAMMAR",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a word or sentence that means 'no' or 'not'",
+          "vi": "từ/câu phủ định",
+          "ex": [
+            {
+              "en": "'Never' is a negative.",
+              "vi": "'Never' là một từ phủ định."
+            },
+            {
+              "en": "Answer in the negative.",
+              "vi": "Trả lời ở dạng phủ định."
+            }
+          ],
+          "pat": [
+            "in the negative"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "negatively (adv)",
+    "negativity (n)"
+  ],
+  "syn": [
+    "harmful",
+    "pessimistic",
+    "bad"
+  ],
+  "opp": [
+    "positive"
+  ],
+  "note": "Lưu ý trái nghĩa trong y tế: 'negative' = âm tính (thường là tin TỐT), 'positive' = dương tính."
+}

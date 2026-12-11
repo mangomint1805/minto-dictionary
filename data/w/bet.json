@@ -1,0 +1,155 @@
+{
+  "w": "bet",
+  "uk": "/bet/",
+  "us": "/bet/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bet, bet, betting",
+      "senses": [
+        {
+          "gw": "RISK MONEY",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to risk money on the result of a race, game or event, hoping to win more",
+          "vi": "cá cược, đánh cược",
+          "ex": [
+            {
+              "en": "He bet £20 on the horse.",
+              "vi": "Anh ấy cược 20 bảng vào con ngựa đó."
+            },
+            {
+              "en": "I never bet on football.",
+              "vi": "Tôi không bao giờ cá độ bóng đá."
+            },
+            {
+              "en": "She bet me ten dollars that it would rain.",
+              "vi": "Cô ấy cược với tôi mười đô là trời sẽ mưa."
+            }
+          ],
+          "pat": [
+            "bet (money) on sth",
+            "bet sb (money) that…"
+          ],
+          "col": [
+            {
+              "t": "bet + danh từ",
+              "w": [
+                "money",
+                "heavily"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BE SURE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "(informal) used to say you are almost certain about something",
+          "vi": "dám chắc, chắc chắn là (thân mật)",
+          "ex": [
+            {
+              "en": "I bet he's forgotten again.",
+              "vi": "Tôi dám chắc là anh ấy lại quên rồi."
+            },
+            {
+              "en": "I bet you're tired after that long trip.",
+              "vi": "Chắc chắn bạn mệt lắm sau chuyến đi dài đó."
+            }
+          ],
+          "pat": [
+            "I bet (that)…",
+            "I'll bet…"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "you bet!",
+          "def": "(informal) certainly; of course",
+          "vi": "chắc chắn rồi!",
+          "ex": "'Are you coming tonight?' 'You bet!'"
+        },
+        {
+          "p": "I wouldn't bet on it",
+          "def": "I don't think it will happen",
+          "vi": "tôi không tin đâu",
+          "ex": "He says he'll be on time, but I wouldn't bet on it."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bets",
+      "senses": [
+        {
+          "gw": "MONEY RISKED",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an amount of money that you risk on the result of an event",
+          "vi": "tiền cược, vụ cá cược",
+          "ex": [
+            {
+              "en": "He placed a bet on the final.",
+              "vi": "Anh ấy đặt cược vào trận chung kết."
+            },
+            {
+              "en": "I lost the bet and had to buy dinner.",
+              "vi": "Tôi thua cược và phải mời bữa tối."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bet",
+              "w": [
+                "place",
+                "make",
+                "win",
+                "lose",
+                "have"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHOICE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a choice or opinion about what is likely to happen or be best",
+          "vi": "lựa chọn, phỏng đoán",
+          "ex": [
+            {
+              "en": "Your best bet is to take the early train.",
+              "vi": "Lựa chọn tốt nhất của bạn là đi chuyến tàu sớm."
+            },
+            {
+              "en": "My bet is that they'll win the election.",
+              "vi": "Tôi đoán là họ sẽ thắng cử."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + bet",
+              "w": [
+                "best",
+                "safe",
+                "good"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "betting (n)",
+    "bettor (n)"
+  ],
+  "syn": [
+    "gamble",
+    "wager"
+  ],
+  "opp": [],
+  "note": "Quá khứ của bet vẫn là 'bet' (không thêm -ed). 'a safe bet' = điều gần như chắc chắn."
+}

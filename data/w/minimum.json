@@ -1,0 +1,108 @@
+{
+  "w": "minimum",
+  "uk": "/ˈmɪn.ɪ.məm/",
+  "us": "/ˈmɪn.ə.məm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SMALLEST",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "the smallest amount or number that is allowed or possible",
+          "vi": "tối thiểu",
+          "ex": [
+            {
+              "en": "The minimum age for driving is 18.",
+              "vi": "Tuổi tối thiểu để lái xe là 18."
+            },
+            {
+              "en": "The government raised the minimum wage.",
+              "vi": "Chính phủ tăng mức lương tối thiểu."
+            }
+          ],
+          "col": [
+            {
+              "t": "minimum + danh từ",
+              "w": [
+                "wage",
+                "age",
+                "requirement",
+                "temperature",
+                "order"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: minimums hoặc minima",
+      "senses": [
+        {
+          "gw": "SMALLEST AMOUNT",
+          "lv": "B1",
+          "gram": "[C usually singular]",
+          "def": "the smallest amount or number that is allowed or possible",
+          "vi": "mức tối thiểu",
+          "ex": [
+            {
+              "en": "You need a minimum of 60 points to pass.",
+              "vi": "Bạn cần tối thiểu 60 điểm để đỗ."
+            },
+            {
+              "en": "Keep costs to a minimum.",
+              "vi": "Hãy giữ chi phí ở mức thấp nhất."
+            }
+          ],
+          "pat": [
+            "a minimum of + number",
+            "keep/reduce sth to a minimum"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + minimum",
+              "w": [
+                "absolute",
+                "bare"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "AT LEAST",
+          "lv": "B2",
+          "def": "(informal) at least",
+          "vi": "tối thiểu, ít nhất",
+          "ex": [
+            {
+              "en": "It'll take three hours minimum.",
+              "vi": "Sẽ mất ít nhất ba tiếng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "minimal (adj)",
+    "minimize (v)",
+    "minimally (adv)"
+  ],
+  "syn": [
+    "least",
+    "lowest"
+  ],
+  "opp": [
+    "maximum"
+  ],
+  "note": "\"at least\" và \"minimum\" gần nghĩa, nhưng minimum hay dùng cho quy định, con số chính thức: minimum wage, minimum age."
+}

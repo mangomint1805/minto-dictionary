@@ -1,0 +1,93 @@
+{
+  "w": "injury",
+  "uk": "/ˈɪn.dʒər.i/",
+  "us": "/ˈɪn.dʒɚ.i/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: injuries",
+      "senses": [
+        {
+          "gw": "HARM",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "physical harm or damage to someone's body caused by an accident or attack",
+          "vi": "vết thương, chấn thương",
+          "ex": [
+            {
+              "en": "He suffered serious injuries in the crash.",
+              "vi": "Anh ấy bị thương nặng trong vụ tai nạn."
+            },
+            {
+              "en": "She missed the match because of a knee injury.",
+              "vi": "Cô ấy lỡ trận đấu vì chấn thương đầu gối."
+            }
+          ],
+          "pat": [
+            "injury to sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + injury",
+              "w": [
+                "serious",
+                "minor",
+                "head",
+                "knee",
+                "sports"
+              ]
+            },
+            {
+              "t": "Động từ + injury",
+              "w": [
+                "suffer",
+                "receive",
+                "cause",
+                "recover from",
+                "avoid"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FEELINGS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "harm to someone's feelings or reputation",
+          "vi": "sự tổn thương, xúc phạm",
+          "ex": [
+            {
+              "en": "The comments caused injury to her reputation.",
+              "vi": "Những lời bình luận làm tổn hại danh tiếng của cô ấy."
+            },
+            {
+              "en": "He felt the injury to his pride.",
+              "vi": "Anh ấy cảm thấy lòng tự trọng bị tổn thương."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "add insult to injury",
+          "def": "to make a bad situation even worse",
+          "vi": "đã khó lại càng khó, thêm dầu vào lửa",
+          "ex": "It rained all day, and to add insult to injury, I lost my umbrella."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "injure (v)",
+    "injured (adj)",
+    "injurious (adj)"
+  ],
+  "syn": [
+    "wound",
+    "harm",
+    "damage"
+  ],
+  "opp": [],
+  "note": "injury (do tai nạn, thể thao) khác wound (vết thương do dao, súng). Động từ: suffer an injury / be injured (không nói \"get an injure\")."
+}

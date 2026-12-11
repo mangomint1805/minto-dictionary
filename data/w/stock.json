@@ -1,0 +1,230 @@
+{
+  "w": "stock",
+  "uk": "/stɒk/",
+  "us": "/stɑːk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: stocks",
+      "senses": [
+        {
+          "gw": "IN SHOP",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "the goods that a shop has available to sell",
+          "vi": "hàng (trong kho), hàng có sẵn",
+          "ex": [
+            {
+              "en": "Sorry, that size is out of stock.",
+              "vi": "Xin lỗi, cỡ đó hết hàng rồi."
+            },
+            {
+              "en": "We have plenty of rice in stock.",
+              "vi": "Chúng tôi còn nhiều gạo trong kho."
+            }
+          ],
+          "pat": [
+            "in stock",
+            "out of stock"
+          ],
+          "col": [
+            {
+              "t": "Động từ + stock",
+              "w": [
+                "have",
+                "keep",
+                "hold",
+                "run out of"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUPPLY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a supply of something that is kept to be used later",
+          "vi": "nguồn dự trữ",
+          "ex": [
+            {
+              "en": "We keep a stock of food in case of storms.",
+              "vi": "Chúng tôi dự trữ thức ăn phòng khi có bão."
+            },
+            {
+              "en": "Fish stocks in the sea are falling.",
+              "vi": "Trữ lượng cá ngoài biển đang giảm."
+            }
+          ],
+          "pat": [
+            "a stock of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + stock",
+              "w": [
+                "build up",
+                "keep",
+                "run down"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FINANCE",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a share in a company, or the value of a company divided into shares",
+          "vi": "cổ phiếu, cổ phần",
+          "ex": [
+            {
+              "en": "He made a lot of money buying stocks.",
+              "vi": "Anh ấy kiếm nhiều tiền nhờ mua cổ phiếu."
+            },
+            {
+              "en": "Stock prices fell sharply today.",
+              "vi": "Giá cổ phiếu hôm nay giảm mạnh."
+            }
+          ],
+          "col": [
+            {
+              "t": "Stock + danh từ",
+              "w": [
+                "market",
+                "exchange",
+                "price",
+                "broker"
+              ]
+            },
+            {
+              "t": "Động từ + stocks",
+              "w": [
+                "buy",
+                "sell",
+                "invest in",
+                "own"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SOUP",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "a liquid made by boiling meat, bones or vegetables, used to make soups",
+          "vi": "nước dùng, nước hầm",
+          "ex": [
+            {
+              "en": "Add a litre of chicken stock.",
+              "vi": "Thêm một lít nước dùng gà."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + stock",
+              "w": [
+                "chicken",
+                "beef",
+                "vegetable",
+                "fish"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "take stock (of sth)",
+          "def": "to think carefully about a situation before deciding what to do",
+          "vi": "nhìn lại, đánh giá lại (tình hình)",
+          "ex": "After losing his job, he took stock of his life."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "stocked, stocked, stocking",
+      "senses": [
+        {
+          "gw": "HAVE GOODS",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to have something available for people to buy",
+          "vi": "có bán, nhập hàng",
+          "ex": [
+            {
+              "en": "Does this shop stock printer paper?",
+              "vi": "Cửa hàng này có bán giấy in không?"
+            }
+          ]
+        },
+        {
+          "gw": "FILL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to fill a place with goods or food",
+          "vi": "chất đầy, trữ đầy",
+          "ex": [
+            {
+              "en": "The fridge is stocked with drinks.",
+              "vi": "Tủ lạnh chất đầy đồ uống."
+            }
+          ],
+          "pat": [
+            "stock sth with sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "stock up (on sth)",
+          "def": "to buy a lot of something to use later",
+          "vi": "mua tích trữ",
+          "ex": "People stocked up on water before the typhoon."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "USUAL",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "used so often that it is not new or interesting",
+          "vi": "quen thuộc, nhàm (vì dùng mãi)",
+          "ex": [
+            {
+              "en": "'No comment' was his stock answer.",
+              "vi": "\"Miễn bình luận\" là câu trả lời quen thuộc của anh ta."
+            }
+          ],
+          "col": [
+            {
+              "t": "Stock + danh từ",
+              "w": [
+                "answer",
+                "phrase",
+                "response",
+                "character"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "stockpile (n, v)",
+    "stockholder (n)",
+    "well-stocked (adj)"
+  ],
+  "syn": [
+    "supply",
+    "goods",
+    "shares",
+    "store"
+  ],
+  "opp": [],
+  "note": "\"out of stock\" = hết hàng; \"in stock\" = còn hàng. stock (Anh-Mỹ hay dùng) và share (Anh-Anh hay dùng) đều có thể chỉ cổ phiếu; \"stock market\" = thị trường chứng khoán."
+}

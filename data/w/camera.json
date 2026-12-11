@@ -1,0 +1,87 @@
+{
+  "w": "camera",
+  "uk": "/ˈkæm.rə/",
+  "us": "/ˈkæm.rə/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cameras",
+      "senses": [
+        {
+          "gw": "PHOTOS",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a device for taking photographs or making films and videos",
+          "vi": "máy ảnh, máy quay",
+          "ex": [
+            {
+              "en": "I left my camera on the bus.",
+              "vi": "Tôi để quên máy ảnh trên xe buýt."
+            },
+            {
+              "en": "My phone has a really good camera.",
+              "vi": "Điện thoại của tôi có camera rất tốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + camera",
+              "w": [
+                "digital",
+                "video",
+                "security",
+                "phone",
+                "hidden"
+              ]
+            },
+            {
+              "t": "Động từ + camera",
+              "w": [
+                "point",
+                "hold",
+                "turn on",
+                "look into"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON TV",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "used to talk about being filmed for television",
+          "vi": "ống kính (truyền hình)",
+          "ex": [
+            {
+              "en": "She's very relaxed in front of the camera.",
+              "vi": "Cô ấy rất thoải mái trước ống kính."
+            },
+            {
+              "en": "The robbery was caught on camera.",
+              "vi": "Vụ cướp đã bị camera ghi lại."
+            }
+          ],
+          "pat": [
+            "on camera",
+            "in front of the camera"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "off camera",
+          "def": "not being filmed",
+          "vi": "ngoài ống kính, không quay",
+          "ex": "Off camera, the actor is very quiet."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cameraman (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "'Camera an ninh/giám sát' là security camera hoặc CCTV (Anh-Anh). 'Chụp ảnh' = take a photo (KHÔNG 'shoot a camera')."
+}

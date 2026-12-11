@@ -1,0 +1,173 @@
+{
+  "w": "reserve",
+  "uk": "/rɪˈzɜːv/",
+  "us": "/rɪˈzɝːv/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "reserved, reserved, reserving",
+      "senses": [
+        {
+          "gw": "BOOK",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to arrange to have a seat, room, table, etc. kept for you to use later",
+          "vi": "đặt trước, giữ chỗ",
+          "ex": [
+            {
+              "en": "I've reserved a table for two at 7 p.m.",
+              "vi": "Tôi đã đặt bàn cho hai người lúc 7 giờ tối."
+            },
+            {
+              "en": "This seat is reserved.",
+              "vi": "Ghế này đã có người đặt."
+            }
+          ],
+          "pat": [
+            "reserve sth for sb"
+          ]
+        },
+        {
+          "gw": "KEEP",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to keep something for a particular person or purpose",
+          "vi": "dành riêng, để dành",
+          "ex": [
+            {
+              "en": "These seats are reserved for elderly people.",
+              "vi": "Những ghế này dành riêng cho người cao tuổi."
+            },
+            {
+              "en": "Reserve some energy for the last part of the race.",
+              "vi": "Hãy để dành sức cho chặng cuối cuộc đua."
+            }
+          ],
+          "pat": [
+            "reserve sth for sb/sth"
+          ]
+        },
+        {
+          "gw": "RIGHT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to have or keep a right or power",
+          "vi": "bảo lưu (quyền)",
+          "ex": [
+            {
+              "en": "The shop reserves the right to refuse service.",
+              "vi": "Cửa hàng có quyền từ chối phục vụ."
+            },
+            {
+              "en": "I reserve judgement until I know more.",
+              "vi": "Tôi bảo lưu nhận xét cho đến khi biết thêm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: reserves",
+      "senses": [
+        {
+          "gw": "SUPPLY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a supply of something that is kept to be used if needed",
+          "vi": "nguồn dự trữ",
+          "ex": [
+            {
+              "en": "The country has large oil reserves.",
+              "vi": "Đất nước có trữ lượng dầu lớn."
+            },
+            {
+              "en": "Keep some money in reserve.",
+              "vi": "Hãy để dành một ít tiền dự phòng."
+            }
+          ],
+          "pat": [
+            "in reserve"
+          ],
+          "col": [
+            {
+              "t": "Loại",
+              "w": [
+                "oil",
+                "gas",
+                "cash",
+                "water",
+                "emergency"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AREA OF LAND",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an area of land where animals and plants are protected",
+          "vi": "khu bảo tồn",
+          "ex": [
+            {
+              "en": "a nature reserve",
+              "vi": "khu bảo tồn thiên nhiên"
+            },
+            {
+              "en": "They saw elephants in the game reserve.",
+              "vi": "Họ thấy voi trong khu bảo tồn động vật."
+            }
+          ]
+        },
+        {
+          "gw": "PERSONALITY",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the quality of not showing your feelings or opinions",
+          "vi": "tính dè dặt, kín đáo",
+          "ex": [
+            {
+              "en": "She lost her reserve after a few drinks.",
+              "vi": "Cô ấy bớt dè dặt sau vài ly."
+            },
+            {
+              "en": "British reserve",
+              "vi": "tính kín đáo của người Anh"
+            }
+          ]
+        },
+        {
+          "gw": "SPORT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an extra player who can play if needed",
+          "vi": "cầu thủ dự bị",
+          "ex": [
+            {
+              "en": "He started the match as a reserve.",
+              "vi": "Anh ấy bắt đầu trận đấu ở vị trí dự bị."
+            },
+            {
+              "en": "the reserve team",
+              "vi": "đội dự bị"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reservation (n)",
+    "reserved (adj)",
+    "reservoir (n)"
+  ],
+  "syn": [
+    "book",
+    "keep",
+    "save",
+    "stock"
+  ],
+  "opp": [],
+  "note": "'reserve' và 'book' đều là đặt trước; 'book' phổ biến hơn trong giao tiếp. Danh từ đặt chỗ là 'reservation' (KHÔNG 'reserve')."
+}

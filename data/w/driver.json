@@ -1,0 +1,110 @@
+{
+  "w": "driver",
+  "uk": "/ˈdraɪ.vər/",
+  "us": "/ˈdraɪ.vɚ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: drivers",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "someone who drives a vehicle, especially as their job",
+          "vi": "người lái xe, tài xế",
+          "ex": [
+            {
+              "en": "The bus driver stopped to let us get on.",
+              "vi": "Bác tài xe buýt dừng lại cho chúng tôi lên."
+            },
+            {
+              "en": "My sister is a very careful driver.",
+              "vi": "Chị tôi là người lái xe rất cẩn thận."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + driver",
+              "w": [
+                "bus",
+                "taxi",
+                "truck",
+                "racing"
+              ]
+            },
+            {
+              "t": "Tính từ + driver",
+              "w": [
+                "careful",
+                "safe",
+                "dangerous",
+                "experienced",
+                "drunk"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a program that lets a computer work with a piece of equipment such as a printer",
+          "vi": "trình điều khiển (driver) phần cứng",
+          "ex": [
+            {
+              "en": "You need to install a new driver for the printer.",
+              "vi": "Bạn cần cài driver mới cho máy in."
+            },
+            {
+              "en": "The sound stopped working after I updated the drivers.",
+              "vi": "Âm thanh ngừng hoạt động sau khi tôi cập nhật driver."
+            }
+          ]
+        },
+        {
+          "gw": "CAUSE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "something that causes something else to happen or grow",
+          "vi": "động lực, yếu tố thúc đẩy",
+          "ex": [
+            {
+              "en": "Tourism is a key driver of the local economy.",
+              "vi": "Du lịch là động lực chính của kinh tế địa phương."
+            },
+            {
+              "en": "Low prices were the main driver of sales.",
+              "vi": "Giá thấp là yếu tố thúc đẩy doanh số chính."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in the driver's seat",
+          "def": "in control of a situation",
+          "vi": "nắm quyền kiểm soát",
+          "ex": "With the new contract, we are in the driver's seat now."
+        },
+        {
+          "p": "driver's licence (UK) / driver's license (US)",
+          "def": "an official document that allows you to drive",
+          "vi": "bằng lái xe",
+          "ex": "Can I see your driver's licence, please?"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "drive (v, n)",
+    "driving (n, adj)",
+    "driverless (adj)"
+  ],
+  "syn": [
+    "motorist",
+    "chauffeur"
+  ],
+  "opp": []
+}

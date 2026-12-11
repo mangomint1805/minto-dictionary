@@ -1,0 +1,193 @@
+{
+  "w": "pack",
+  "uk": "/pæk/",
+  "us": "/pæk/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "packs, packed, packing",
+      "senses": [
+        {
+          "gw": "FOR TRIP",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to put things into a bag, suitcase, etc. so that you can take them with you",
+          "vi": "đóng gói, xếp đồ (vào vali)",
+          "ex": [
+            {
+              "en": "Have you packed your suitcase yet?",
+              "vi": "Bạn xếp vali chưa?"
+            },
+            {
+              "en": "I need to pack for my trip tomorrow.",
+              "vi": "Tôi cần soạn đồ cho chuyến đi ngày mai."
+            },
+            {
+              "en": "Don't forget to pack your passport.",
+              "vi": "Đừng quên mang theo hộ chiếu."
+            }
+          ],
+          "pat": [
+            "pack sth",
+            "pack (for sth)",
+            "pack sth in/into sth"
+          ]
+        },
+        {
+          "gw": "PUT IN CONTAINER",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to put things into boxes or containers so they can be stored, sold or sent",
+          "vi": "đóng gói, đóng hộp",
+          "ex": [
+            {
+              "en": "The fruit is packed in boxes for export.",
+              "vi": "Trái cây được đóng thùng để xuất khẩu."
+            },
+            {
+              "en": "The plates were packed in newspaper.",
+              "vi": "Đĩa được gói trong giấy báo."
+            }
+          ]
+        },
+        {
+          "gw": "FILL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "(of a lot of people) to fill a place",
+          "vi": "chen chúc, làm chật kín",
+          "ex": [
+            {
+              "en": "Thousands of fans packed the stadium.",
+              "vi": "Hàng nghìn cổ động viên làm chật kín sân vận động."
+            },
+            {
+              "en": "The bus was packed with tourists.",
+              "vi": "Xe buýt chật cứng khách du lịch."
+            }
+          ],
+          "pat": [
+            "be packed with sb/sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "pack up",
+          "def": "to put your things into a bag before you leave; or to stop working",
+          "vi": "thu dọn đồ; ngừng làm việc",
+          "ex": "It's time to pack up and go home."
+        },
+        {
+          "p": "pack sth in",
+          "def": "to stop doing something; or to fit a lot into a short time",
+          "vi": "bỏ (việc gì); nhồi nhét",
+          "ex": "We packed in a lot of sightseeing."
+        },
+        {
+          "p": "send sb packing",
+          "def": "to tell someone to leave",
+          "vi": "đuổi đi",
+          "ex": "The salesman was sent packing."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: packs",
+      "senses": [
+        {
+          "gw": "CONTAINER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a small container, usually made of paper or plastic, with things inside",
+          "vi": "gói, hộp, bao",
+          "ex": [
+            {
+              "en": "He bought a pack of cigarettes.",
+              "vi": "Anh ấy mua một bao thuốc lá."
+            },
+            {
+              "en": "We bought a pack of six bottles of water.",
+              "vi": "Chúng tôi mua một lốc sáu chai nước."
+            }
+          ],
+          "pat": [
+            "a pack of sth"
+          ]
+        },
+        {
+          "gw": "BAG",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a bag that you carry on your back",
+          "vi": "ba lô",
+          "ex": [
+            {
+              "en": "She carried a heavy pack up the mountain.",
+              "vi": "Cô ấy đeo một chiếc ba lô nặng lên núi."
+            },
+            {
+              "en": "Put your water bottle in your pack.",
+              "vi": "Bỏ chai nước vào ba lô đi."
+            }
+          ]
+        },
+        {
+          "gw": "GROUP",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a group of animals that live and hunt together, or a group of similar people or things",
+          "vi": "bầy, đàn, nhóm",
+          "ex": [
+            {
+              "en": "Wolves hunt in packs.",
+              "vi": "Chó sói săn mồi theo bầy."
+            },
+            {
+              "en": "A pack of journalists waited outside.",
+              "vi": "Một đám nhà báo chờ bên ngoài."
+            }
+          ],
+          "pat": [
+            "a pack of sth"
+          ]
+        },
+        {
+          "gw": "CARDS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(UK) a complete set of playing cards",
+          "vi": "bộ bài",
+          "ex": [
+            {
+              "en": "Shuffle the pack before you deal.",
+              "vi": "Xáo bộ bài trước khi chia."
+            },
+            {
+              "en": "A pack has 52 cards.",
+              "vi": "Một bộ bài có 52 lá."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "package (n)",
+    "packet (n)",
+    "packed (adj)",
+    "packing (n)",
+    "unpack (v)"
+  ],
+  "syn": [
+    "wrap",
+    "bundle",
+    "packet"
+  ],
+  "opp": [
+    "unpack"
+  ],
+  "note": "Phân biệt: pack (to, ví dụ ba lô, bầy) – packet (gói nhỏ: a packet of crisps) – package (bưu kiện). \"I'm packed\" = tôi soạn xong đồ rồi."
+}

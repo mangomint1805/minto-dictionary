@@ -1,0 +1,138 @@
+{
+  "w": "port",
+  "uk": "/pɔːt/",
+  "us": "/pɔːrt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ports",
+      "senses": [
+        {
+          "gw": "HARBOUR",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a town or area by the sea where ships load and unload goods or passengers",
+          "vi": "cảng, hải cảng",
+          "ex": [
+            {
+              "en": "Hai Phong is one of the biggest ports in Vietnam.",
+              "vi": "Hải Phòng là một trong những cảng lớn nhất Việt Nam."
+            },
+            {
+              "en": "The ship arrived in port this morning.",
+              "vi": "Con tàu cập cảng sáng nay."
+            }
+          ],
+          "pat": [
+            "in port",
+            "a port of call"
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + port",
+              "w": [
+                "major",
+                "busy",
+                "fishing",
+                "container",
+                "sea"
+              ]
+            },
+            {
+              "t": "Động từ + port",
+              "w": [
+                "arrive in",
+                "leave",
+                "enter",
+                "reach"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a place on a computer or other device where you can connect a cable or other equipment",
+          "vi": "cổng (kết nối)",
+          "ex": [
+            {
+              "en": "Plug the cable into the USB port.",
+              "vi": "Cắm dây vào cổng USB."
+            },
+            {
+              "en": "This laptop has two charging ports.",
+              "vi": "Laptop này có hai cổng sạc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + port",
+              "w": [
+                "USB",
+                "charging",
+                "HDMI",
+                "serial"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LEFT SIDE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the left side of a ship or aircraft when you face forward",
+          "vi": "mạn trái (tàu, máy bay)",
+          "ex": [
+            {
+              "en": "The boat turned to port.",
+              "vi": "Con thuyền rẽ sang trái."
+            },
+            {
+              "en": "Lifeboats are on the port side.",
+              "vi": "Xuồng cứu sinh ở mạn trái."
+            }
+          ]
+        },
+        {
+          "gw": "WINE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "a strong sweet red wine from Portugal",
+          "vi": "rượu vang Bồ Đào Nha (rượu port)",
+          "ex": [
+            {
+              "en": "They drank port after dinner.",
+              "vi": "Họ uống rượu port sau bữa tối."
+            },
+            {
+              "en": "A glass of port, please.",
+              "vi": "Cho tôi một ly rượu port."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "any port in a storm",
+          "def": "when you are in trouble, you accept any help",
+          "vi": "túng thì phải tính, có còn hơn không",
+          "ex": "The hotel wasn't great, but any port in a storm."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "porter (n)",
+    "airport (n)",
+    "passport (n)"
+  ],
+  "syn": [
+    "harbour",
+    "dock",
+    "socket"
+  ],
+  "opp": [],
+  "note": "port (thành phố/khu cảng, cả hoạt động thương mại) ≠ harbour (vùng nước kín gió nơi tàu neo đậu)."
+}

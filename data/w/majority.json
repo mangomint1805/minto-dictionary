@@ -1,0 +1,107 @@
+{
+  "w": "majority",
+  "uk": "/məˈdʒɒr.ə.ti/",
+  "us": "/məˈdʒɔːr.ə.t̬i/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: majorities",
+      "senses": [
+        {
+          "gw": "LARGER PART",
+          "lv": "B1",
+          "gram": "[S]",
+          "def": "more than half of a group of people or things",
+          "vi": "phần lớn, đa số",
+          "ex": [
+            {
+              "en": "The majority of students live near the school.",
+              "vi": "Phần lớn học sinh sống gần trường."
+            },
+            {
+              "en": "In the majority of cases, the illness is not serious.",
+              "vi": "Trong đa số trường hợp, bệnh không nghiêm trọng."
+            }
+          ],
+          "pat": [
+            "the majority of + plural noun",
+            "the vast majority"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + majority",
+              "w": [
+                "vast",
+                "great",
+                "large",
+                "overwhelming"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN ELECTION",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "the difference between the number of votes for the winner and for other people",
+          "vi": "đa số phiếu, số phiếu chênh lệch",
+          "ex": [
+            {
+              "en": "The party won by a majority of 30 seats.",
+              "vi": "Đảng thắng với cách biệt 30 ghế."
+            },
+            {
+              "en": "She won a clear majority.",
+              "vi": "Bà ấy giành được đa số rõ ràng."
+            }
+          ],
+          "pat": [
+            "a majority of X",
+            "in the majority"
+          ],
+          "col": [
+            {
+              "t": "Động từ + majority",
+              "w": [
+                "win",
+                "have",
+                "get",
+                "lose"
+              ]
+            },
+            {
+              "t": "Tính từ + majority",
+              "w": [
+                "clear",
+                "small",
+                "large",
+                "absolute"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be in the majority",
+          "def": "to be the larger group",
+          "vi": "chiếm đa số",
+          "ex": "Women are in the majority in this class."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "major (adj)"
+  ],
+  "syn": [
+    "most",
+    "bulk",
+    "greater part"
+  ],
+  "opp": [
+    "minority"
+  ],
+  "note": "\"The majority of + danh từ số nhiều\" thường đi với động từ số nhiều: \"The majority of people ARE…\". Không dùng majority với danh từ không đếm được (\"the majority of the money\" → nên dùng \"most of the money\")."
+}

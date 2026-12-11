@@ -1,0 +1,169 @@
+{
+  "w": "jump",
+  "uk": "/dʒʌmp/",
+  "us": "/dʒʌmp/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "jumped, jumped, jumping",
+      "senses": [
+        {
+          "gw": "PUSH UP",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to push yourself off the ground and into the air using your legs",
+          "vi": "nhảy",
+          "ex": [
+            {
+              "en": "The children jumped up and down with excitement.",
+              "vi": "Lũ trẻ nhảy cẫng lên vì phấn khích."
+            },
+            {
+              "en": "The horse jumped the fence.",
+              "vi": "Con ngựa nhảy qua hàng rào."
+            }
+          ],
+          "pat": [
+            "jump over/into/off sth",
+            "jump sth"
+          ],
+          "col": [
+            {
+              "t": "jump + trạng từ/giới từ",
+              "w": [
+                "up",
+                "down",
+                "over",
+                "into",
+                "out of"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MOVE QUICKLY",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to move somewhere suddenly and quickly",
+          "vi": "nhảy (lên, ra), lao",
+          "ex": [
+            {
+              "en": "He jumped into a taxi.",
+              "vi": "Anh ấy nhảy lên taxi."
+            },
+            {
+              "en": "She jumped out of bed when the alarm rang.",
+              "vi": "Cô ấy bật dậy khỏi giường khi chuông báo thức reo."
+            }
+          ]
+        },
+        {
+          "gw": "FRIGHT",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to make a sudden movement because you are surprised or frightened",
+          "vi": "giật mình",
+          "ex": [
+            {
+              "en": "The loud noise made me jump.",
+              "vi": "Tiếng động lớn làm tôi giật mình."
+            }
+          ]
+        },
+        {
+          "gw": "INCREASE",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to suddenly increase by a large amount",
+          "vi": "tăng vọt",
+          "ex": [
+            {
+              "en": "Prices jumped by 20% last month.",
+              "vi": "Giá tăng vọt 20% vào tháng trước."
+            }
+          ],
+          "pat": [
+            "jump by + %",
+            "jump from X to Y"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "jump to conclusions",
+          "def": "to decide something too quickly without knowing all the facts",
+          "vi": "vội kết luận",
+          "ex": "Don't jump to conclusions – let him explain."
+        },
+        {
+          "p": "jump the queue",
+          "def": "(Anh-Anh) to go ahead of people who were waiting before you",
+          "vi": "chen ngang, chen hàng",
+          "ex": "It's rude to jump the queue."
+        },
+        {
+          "p": "jump at sth",
+          "def": "to accept a chance eagerly",
+          "vi": "chộp lấy (cơ hội)",
+          "ex": "She jumped at the chance to work abroad."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: jumps",
+      "senses": [
+        {
+          "gw": "ACTION",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the act of jumping",
+          "vi": "cú nhảy, bước nhảy",
+          "ex": [
+            {
+              "en": "He won with a jump of 8 metres.",
+              "vi": "Anh ấy thắng với cú nhảy 8 mét."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + jump",
+              "w": [
+                "high",
+                "long",
+                "big"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INCREASE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a sudden large increase",
+          "vi": "sự tăng vọt",
+          "ex": [
+            {
+              "en": "There has been a big jump in house prices.",
+              "vi": "Giá nhà đã tăng vọt."
+            }
+          ],
+          "pat": [
+            "a jump in sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "jumper (n)",
+    "jumpy (adj)"
+  ],
+  "syn": [
+    "leap",
+    "hop",
+    "rise"
+  ],
+  "opp": []
+}

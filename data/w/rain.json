@@ -1,0 +1,121 @@
+{
+  "w": "rain",
+  "uk": "/reɪn/",
+  "us": "/reɪn/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WATER",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "water that falls from clouds in small drops",
+          "vi": "mưa",
+          "ex": [
+            {
+              "en": "We got caught in the rain.",
+              "vi": "Chúng tôi bị mắc mưa."
+            },
+            {
+              "en": "Heavy rain is expected tomorrow.",
+              "vi": "Ngày mai dự báo có mưa lớn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + rain",
+              "w": [
+                "heavy",
+                "light",
+                "pouring",
+                "constant"
+              ]
+            },
+            {
+              "t": "Động từ + rain",
+              "w": [
+                "get caught in",
+                "shelter from"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SEASON",
+          "lv": "B1",
+          "gram": "the rains [plural]",
+          "def": "the season of heavy rain in tropical countries",
+          "vi": "mùa mưa",
+          "ex": [
+            {
+              "en": "The rains usually start in May.",
+              "vi": "Mùa mưa thường bắt đầu vào tháng Năm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "rain or shine",
+          "def": "whatever the weather is like",
+          "vi": "dù mưa hay nắng",
+          "ex": "The market opens every day, rain or shine."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "rained, rained, raining",
+      "senses": [
+        {
+          "gw": "WEATHER",
+          "lv": "A1",
+          "gram": "[I]",
+          "def": "when it rains, water falls from the sky",
+          "vi": "mưa",
+          "ex": [
+            {
+              "en": "It's raining again.",
+              "vi": "Trời lại mưa rồi."
+            },
+            {
+              "en": "It rained all night.",
+              "vi": "Trời mưa suốt đêm."
+            }
+          ],
+          "pat": [
+            "it rains",
+            "it's raining"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "rain cats and dogs",
+          "def": "to rain very heavily",
+          "vi": "mưa như trút nước",
+          "ex": "It's raining cats and dogs outside."
+        },
+        {
+          "p": "be rained off (Anh-Anh) / rained out (Anh-Mỹ)",
+          "def": "(of an event) to be stopped because of rain",
+          "vi": "bị hoãn vì mưa",
+          "ex": "The match was rained off."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rainy (adj)",
+    "rainfall (n)",
+    "rainbow (n)",
+    "raincoat (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "sunshine"
+  ],
+  "note": "Động từ rain luôn có chủ ngữ \"it\": It's raining (không nói \"Rain is raining\"). Tính từ là rainy: a rainy day."
+}

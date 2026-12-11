@@ -1,0 +1,190 @@
+{
+  "w": "hurt",
+  "uk": "/hɜːt/",
+  "us": "/hɝːt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hurt, hurt, hurting",
+      "senses": [
+        {
+          "gw": "INJURE",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to cause pain or injury to yourself or someone else",
+          "vi": "làm đau, làm bị thương",
+          "ex": [
+            {
+              "en": "I hurt my back lifting the box.",
+              "vi": "Tôi bị đau lưng khi nhấc cái hộp."
+            },
+            {
+              "en": "Be careful with that knife or you'll hurt yourself.",
+              "vi": "Cẩn thận con dao đó kẻo đứt tay."
+            }
+          ],
+          "pat": [
+            "hurt sb/sth",
+            "hurt yourself"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + hurt",
+              "w": [
+                "badly",
+                "seriously",
+                "slightly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BE PAINFUL",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to feel painful",
+          "vi": "đau",
+          "ex": [
+            {
+              "en": "My feet hurt after the long walk.",
+              "vi": "Chân tôi đau sau chuyến đi bộ dài."
+            },
+            {
+              "en": "Does it hurt when I touch here?",
+              "vi": "Tôi chạm vào đây có đau không?"
+            }
+          ]
+        },
+        {
+          "gw": "UPSET",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to make someone feel unhappy or upset",
+          "vi": "làm tổn thương, làm buồn lòng",
+          "ex": [
+            {
+              "en": "His words really hurt me.",
+              "vi": "Lời anh ấy nói làm tôi rất tổn thương."
+            },
+            {
+              "en": "I didn't mean to hurt your feelings.",
+              "vi": "Tôi không cố ý làm bạn buồn."
+            }
+          ],
+          "pat": [
+            "hurt sb's feelings",
+            "it hurts (sb) to do sth"
+          ]
+        },
+        {
+          "gw": "DAMAGE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to have a bad effect on something",
+          "vi": "gây hại, ảnh hưởng xấu",
+          "ex": [
+            {
+              "en": "The bad weather hurt sales this summer.",
+              "vi": "Thời tiết xấu làm giảm doanh số mùa hè này."
+            },
+            {
+              "en": "It wouldn't hurt to ask.",
+              "vi": "Hỏi thử cũng chẳng mất gì."
+            }
+          ],
+          "pat": [
+            "it won't/wouldn't hurt (sb) to do sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "INJURED",
+          "lv": "A2",
+          "gram": "not before noun",
+          "def": "injured or in pain",
+          "vi": "bị thương, bị đau",
+          "ex": [
+            {
+              "en": "Was anyone hurt in the accident?",
+              "vi": "Có ai bị thương trong vụ tai nạn không?"
+            },
+            {
+              "en": "She was badly hurt.",
+              "vi": "Cô ấy bị thương nặng."
+            }
+          ],
+          "pat": [
+            "be/get hurt"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + hurt",
+              "w": [
+                "badly",
+                "seriously",
+                "slightly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UPSET",
+          "lv": "B1",
+          "def": "upset or unhappy because of what someone has said or done",
+          "vi": "bị tổn thương, buồn",
+          "ex": [
+            {
+              "en": "She felt hurt that nobody remembered her birthday.",
+              "vi": "Cô ấy buồn vì chẳng ai nhớ sinh nhật mình."
+            },
+            {
+              "en": "He gave me a hurt look.",
+              "vi": "Anh ấy nhìn tôi với vẻ tổn thương."
+            }
+          ],
+          "pat": [
+            "feel hurt",
+            "hurt that…"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "UNHAPPINESS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a feeling of being upset because of something someone did",
+          "vi": "nỗi đau (tinh thần)",
+          "ex": [
+            {
+              "en": "It took a long time to get over the hurt.",
+              "vi": "Mất rất lâu mới nguôi được nỗi đau."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hurtful (adj)",
+    "unhurt (adj)"
+  ],
+  "syn": [
+    "injure",
+    "harm",
+    "upset",
+    "ache"
+  ],
+  "opp": [
+    "heal"
+  ],
+  "note": "Quá khứ và quá khứ phân từ của hurt vẫn là hurt (KHÔNG có \"hurted\"). Phân biệt: hurt (đau/làm đau nói chung), injure (bị thương do tai nạn), ache (đau âm ỉ: headache)."
+}

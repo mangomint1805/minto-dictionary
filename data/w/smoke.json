@@ -1,0 +1,169 @@
+{
+  "w": "smoke",
+  "uk": "/sməʊk/",
+  "us": "/smoʊk/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FROM FIRE",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the grey or black gas that you see in the air when something burns",
+          "vi": "khói",
+          "ex": [
+            {
+              "en": "Smoke was coming out of the kitchen.",
+              "vi": "Khói bốc ra từ nhà bếp."
+            },
+            {
+              "en": "The room was full of cigarette smoke.",
+              "vi": "Căn phòng đầy khói thuốc lá."
+            },
+            {
+              "en": "Black smoke rose from the factory.",
+              "vi": "Khói đen bốc lên từ nhà máy."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + smoke",
+              "w": [
+                "thick",
+                "black",
+                "cigarette",
+                "toxic"
+              ]
+            },
+            {
+              "t": "Động từ + smoke",
+              "w": [
+                "give off",
+                "breathe in",
+                "smell"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CIGARETTE",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "the act of smoking a cigarette",
+          "vi": "điếu thuốc, sự hút thuốc",
+          "ex": [
+            {
+              "en": "He went outside for a smoke.",
+              "vi": "Anh ấy ra ngoài hút điếu thuốc."
+            },
+            {
+              "en": "Do you fancy a smoke?",
+              "vi": "Hút điếu thuốc không?"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "go up in smoke",
+          "def": "to be destroyed by fire; or to fail completely",
+          "vi": "cháy rụi; tan thành mây khói",
+          "ex": "All his plans went up in smoke."
+        },
+        {
+          "p": "there's no smoke without fire",
+          "def": "if people say something bad, it is probably partly true",
+          "vi": "không có lửa làm sao có khói",
+          "ex": "I don't know if it's true, but there's no smoke without fire."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "smokes, smoked, smoking",
+      "senses": [
+        {
+          "gw": "CIGARETTE",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to breathe smoke from a cigarette, pipe, etc. into your mouth and let it out again",
+          "vi": "hút thuốc",
+          "ex": [
+            {
+              "en": "Do you smoke?",
+              "vi": "Bạn có hút thuốc không?"
+            },
+            {
+              "en": "He smokes twenty cigarettes a day.",
+              "vi": "Anh ấy hút hai mươi điếu thuốc mỗi ngày."
+            },
+            {
+              "en": "You can't smoke in here.",
+              "vi": "Không được hút thuốc ở đây."
+            }
+          ],
+          "col": [
+            {
+              "t": "smoke + trạng từ",
+              "w": [
+                "heavily"
+              ]
+            },
+            {
+              "t": "smoke + danh từ",
+              "w": [
+                "cigarettes",
+                "a pipe"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GIVE OFF SMOKE",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to send out smoke",
+          "vi": "bốc khói",
+          "ex": [
+            {
+              "en": "The engine began to smoke.",
+              "vi": "Động cơ bắt đầu bốc khói."
+            },
+            {
+              "en": "The chimney was smoking.",
+              "vi": "Ống khói đang bốc khói."
+            }
+          ]
+        },
+        {
+          "gw": "FOOD",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to give fish or meat a special taste by hanging it in smoke",
+          "vi": "hun khói, xông khói",
+          "ex": [
+            {
+              "en": "They smoke the fish over a wood fire.",
+              "vi": "Họ hun khói cá trên bếp củi."
+            },
+            {
+              "en": "I love smoked salmon.",
+              "vi": "Tôi rất thích cá hồi hun khói."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "smoker (n)",
+    "smoking (n)",
+    "smoky (adj)",
+    "non-smoker (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Lỗi hay gặp: \"drink smoke\" là dịch sát từ tiếng Việt – sai. Phải nói smoke (a cigarette). \"Bỏ thuốc\" = quit/give up smoking."
+}

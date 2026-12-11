@@ -1,0 +1,82 @@
+{
+  "w": "maximum",
+  "uk": "/ˈmæk.sɪ.məm/",
+  "us": "/ˈmæk.sə.məm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "LARGEST",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "being the largest amount, size, speed, etc. that is possible or allowed",
+          "vi": "tối đa, lớn nhất",
+          "ex": [
+            {
+              "en": "The maximum speed on this road is 60 km/h.",
+              "vi": "Tốc độ tối đa trên con đường này là 60 km/h."
+            },
+            {
+              "en": "You can get a maximum score of 100.",
+              "vi": "Bạn có thể đạt điểm tối đa là 100."
+            }
+          ],
+          "col": [
+            {
+              "t": "maximum + danh từ",
+              "w": [
+                "speed",
+                "temperature",
+                "number",
+                "amount",
+                "score"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: maximums hoặc maxima",
+      "senses": [
+        {
+          "gw": "LARGEST AMOUNT",
+          "lv": "B1",
+          "gram": "[C usually singular]",
+          "def": "the largest amount, number or level that is possible or allowed",
+          "vi": "mức tối đa",
+          "ex": [
+            {
+              "en": "The room can hold a maximum of 30 people.",
+              "vi": "Căn phòng chứa tối đa 30 người."
+            },
+            {
+              "en": "The temperature reached a maximum of 38°C.",
+              "vi": "Nhiệt độ lên đến tối đa 38°C."
+            }
+          ],
+          "pat": [
+            "a maximum of + number",
+            "to the maximum"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "maximize (v)",
+    "max (n, informal)"
+  ],
+  "syn": [
+    "highest",
+    "top",
+    "greatest"
+  ],
+  "opp": [
+    "minimum"
+  ],
+  "note": "Viết tắt thân mật: max. 'Tối đa 5 người' = a maximum of five people (KHÔNG 'maximum five peoples')."
+}

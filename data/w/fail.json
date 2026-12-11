@@ -1,0 +1,178 @@
+{
+  "w": "fail",
+  "uk": "/feɪl/",
+  "us": "/feɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "failed, failed, failing",
+      "senses": [
+        {
+          "gw": "EXAM",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to not pass a test or exam",
+          "vi": "trượt, thi rớt",
+          "ex": [
+            {
+              "en": "He failed his driving test.",
+              "vi": "Anh ấy thi trượt bằng lái."
+            },
+            {
+              "en": "Two students failed.",
+              "vi": "Hai học sinh bị trượt."
+            }
+          ],
+          "col": [
+            {
+              "t": "fail + danh từ",
+              "w": [
+                "an exam",
+                "a test",
+                "a course"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT SUCCEED",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to not succeed in what you are trying to do",
+          "vi": "thất bại",
+          "ex": [
+            {
+              "en": "The plan failed.",
+              "vi": "Kế hoạch thất bại."
+            },
+            {
+              "en": "He failed in his attempt to break the record.",
+              "vi": "Anh ấy thất bại trong nỗ lực phá kỷ lục."
+            }
+          ],
+          "pat": [
+            "fail in sth"
+          ]
+        },
+        {
+          "gw": "NOT DO",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to not do something that you should do or are expected to do",
+          "vi": "không làm được, không (làm điều cần làm)",
+          "ex": [
+            {
+              "en": "She failed to arrive on time.",
+              "vi": "Cô ấy đã không đến đúng giờ."
+            },
+            {
+              "en": "The letter failed to arrive.",
+              "vi": "Lá thư đã không tới."
+            }
+          ],
+          "pat": [
+            "fail to do sth"
+          ]
+        },
+        {
+          "gw": "STOP WORKING",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of a machine or part of the body) to stop working",
+          "vi": "hỏng, ngừng hoạt động, suy (tim, gan…)",
+          "ex": [
+            {
+              "en": "The brakes failed.",
+              "vi": "Phanh bị hỏng."
+            },
+            {
+              "en": "His heart was failing.",
+              "vi": "Tim ông ấy đang suy."
+            }
+          ]
+        },
+        {
+          "gw": "NOT HELP",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to not help someone when they need you",
+          "vi": "làm (ai) thất vọng, phụ lòng",
+          "ex": [
+            {
+              "en": "I feel I've failed my children.",
+              "vi": "Tôi cảm thấy mình đã phụ lòng các con."
+            }
+          ]
+        },
+        {
+          "gw": "BUSINESS",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of a business) to be unable to continue because of money problems",
+          "vi": "phá sản, sập tiệm",
+          "ex": [
+            {
+              "en": "Many small shops failed during the crisis.",
+              "vi": "Nhiều cửa hàng nhỏ phá sản trong cuộc khủng hoảng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "never fail to do sth",
+          "def": "to always do something",
+          "vi": "không bao giờ không…, luôn luôn",
+          "ex": "She never fails to make me laugh."
+        },
+        {
+          "p": "I fail to see/understand",
+          "def": "used to show you are annoyed",
+          "vi": "tôi không hiểu nổi (bực bội)",
+          "ex": "I fail to see why this is my fault."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fails",
+      "senses": [
+        {
+          "gw": "EXAM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a failed result in an exam",
+          "vi": "điểm trượt",
+          "ex": [
+            {
+              "en": "I got a fail in chemistry.",
+              "vi": "Tôi bị trượt môn hóa."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "without fail",
+          "def": "always, or definitely",
+          "vi": "chắc chắn, đều đặn không sót",
+          "ex": "He calls his mother every Sunday without fail."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "failure (n)",
+    "failing (n, adj)"
+  ],
+  "syn": [
+    "flunk",
+    "be unsuccessful"
+  ],
+  "opp": [
+    "pass",
+    "succeed"
+  ],
+  "note": "Thi trượt: fail an exam (KHÔNG \"fail in an exam\" trong Anh-Anh hiện đại). \"Fail to do sth\" = không làm được / đã không làm, KHÔNG dùng với nghĩa \"thất bại trong việc\" + V-ing."
+}

@@ -1,0 +1,100 @@
+{
+  "w": "false",
+  "uk": "/fɔːls/",
+  "us": "/fɑːls/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT TRUE",
+          "lv": "A2",
+          "def": "not true or correct",
+          "vi": "sai, không đúng",
+          "ex": [
+            {
+              "en": "Decide if the sentences are true or false.",
+              "vi": "Hãy xác định các câu là đúng hay sai."
+            },
+            {
+              "en": "He gave the police a false name.",
+              "vi": "Anh ta khai tên giả với cảnh sát."
+            }
+          ],
+          "col": [
+            {
+              "t": "false + danh từ",
+              "w": [
+                "information",
+                "statement",
+                "name",
+                "claim",
+                "impression"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT REAL",
+          "lv": "B1",
+          "def": "not real, but made to look real",
+          "vi": "giả",
+          "ex": [
+            {
+              "en": "She wore false eyelashes.",
+              "vi": "Cô ấy đeo lông mi giả."
+            },
+            {
+              "en": "The bag had a false bottom.",
+              "vi": "Chiếc túi có một đáy giả."
+            }
+          ]
+        },
+        {
+          "gw": "NOT SINCERE",
+          "lv": "C1",
+          "def": "not sincere or honest",
+          "vi": "giả tạo",
+          "ex": [
+            {
+              "en": "She gave him a false smile.",
+              "vi": "Cô ấy cười giả tạo với anh ta."
+            },
+            {
+              "en": "I don't trust his false friendliness.",
+              "vi": "Tôi không tin vẻ thân thiện giả tạo của hắn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "false alarm",
+          "vi": "báo động giả",
+          "ex": "Everyone left the building, but it was a false alarm."
+        },
+        {
+          "p": "a false start",
+          "vi": "khởi đầu hỏng (phải làm lại)",
+          "ex": "After a few false starts, the project went well."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "falsely (adv)",
+    "falsify (v)",
+    "falsehood (n)"
+  ],
+  "syn": [
+    "untrue",
+    "incorrect",
+    "fake"
+  ],
+  "opp": [
+    "true",
+    "real",
+    "genuine"
+  ]
+}

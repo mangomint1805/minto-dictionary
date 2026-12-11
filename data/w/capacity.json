@@ -1,0 +1,100 @@
+{
+  "w": "capacity",
+  "uk": "/kəˈpæs.ə.ti/",
+  "us": "/kəˈpæs.ə.t̬i/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: capacities",
+      "senses": [
+        {
+          "gw": "AMOUNT",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the total amount that something can hold or contain",
+          "vi": "sức chứa, dung tích",
+          "ex": [
+            {
+              "en": "The stadium has a capacity of 50,000 people.",
+              "vi": "Sân vận động có sức chứa 50.000 người."
+            },
+            {
+              "en": "The hall was filled to capacity.",
+              "vi": "Hội trường chật kín người."
+            }
+          ],
+          "pat": [
+            "a capacity of + number",
+            "filled to capacity"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + capacity",
+              "w": [
+                "full",
+                "maximum",
+                "seating",
+                "storage"
+              ]
+            },
+            {
+              "t": "Động từ + capacity",
+              "w": [
+                "increase",
+                "reach",
+                "have",
+                "double"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ABILITY",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the ability to do or understand something",
+          "vi": "khả năng, năng lực",
+          "ex": [
+            {
+              "en": "Children have a great capacity for learning languages.",
+              "vi": "Trẻ em có khả năng học ngoại ngữ rất lớn."
+            },
+            {
+              "en": "The factory is working at full capacity.",
+              "vi": "Nhà máy đang hoạt động hết công suất."
+            }
+          ],
+          "pat": [
+            "capacity for sth",
+            "capacity to do sth"
+          ]
+        },
+        {
+          "gw": "ROLE",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "a particular position or job",
+          "vi": "tư cách, vai trò",
+          "ex": [
+            {
+              "en": "She spoke in her capacity as team leader.",
+              "vi": "Cô ấy phát biểu với tư cách trưởng nhóm."
+            }
+          ],
+          "pat": [
+            "in sb's capacity as sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "volume",
+    "size",
+    "ability"
+  ],
+  "opp": [],
+  "note": "\"at full capacity\" = hết công suất (nhà máy, máy móc); \"filled to capacity\" = chật kín."
+}

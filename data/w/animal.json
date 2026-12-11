@@ -1,0 +1,108 @@
+{
+  "w": "animal",
+  "uk": "/ˈæn.ɪ.məl/",
+  "us": "/ˈæn.ə.məl/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: animals",
+      "senses": [
+        {
+          "gw": "CREATURE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a living thing that can move and feel, such as a dog, a bird or a fish, but not a person",
+          "vi": "động vật, con vật",
+          "ex": [
+            {
+              "en": "What's your favourite animal?",
+              "vi": "Con vật yêu thích của bạn là gì?"
+            },
+            {
+              "en": "Many wild animals live in this forest.",
+              "vi": "Nhiều động vật hoang dã sống trong khu rừng này."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + animal",
+              "w": [
+                "wild",
+                "farm",
+                "domestic",
+                "endangered"
+              ]
+            },
+            {
+              "t": "Động từ + animal",
+              "w": [
+                "keep",
+                "feed",
+                "protect",
+                "hunt"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT HUMAN",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "any living creature, including humans, that is not a plant",
+          "vi": "động vật (nói chung, kể cả con người)",
+          "ex": [
+            {
+              "en": "Humans are social animals.",
+              "vi": "Con người là động vật sống theo bầy đàn."
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who behaves in a rough, violent or unpleasant way",
+          "vi": "kẻ thô lỗ, đồ súc vật (chê bai)",
+          "ex": [
+            {
+              "en": "He's an animal when he's been drinking.",
+              "vi": "Hắn như con thú mỗi khi uống rượu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "OF ANIMALS",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "relating to animals, or coming from animals",
+          "vi": "thuộc về động vật",
+          "ex": [
+            {
+              "en": "Animal rights are important to her.",
+              "vi": "Quyền động vật rất quan trọng với cô ấy."
+            },
+            {
+              "en": "This soap contains no animal fat.",
+              "vi": "Xà phòng này không có mỡ động vật."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "animalistic (adj)"
+  ],
+  "syn": [
+    "creature",
+    "beast"
+  ],
+  "opp": [],
+  "note": "\"Animal\" trong tiếng Anh thường dùng cho thú vật; gọi người là \"animal\" là xúc phạm. Phân biệt \"pet\" (thú cưng nuôi trong nhà) với \"animal\" (động vật nói chung)."
+}

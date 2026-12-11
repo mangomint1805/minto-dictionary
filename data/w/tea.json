@@ -1,0 +1,131 @@
+{
+  "w": "tea",
+  "uk": "/tiː/",
+  "us": "/tiː/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: teas",
+      "senses": [
+        {
+          "gw": "DRINK",
+          "lv": "A1",
+          "gram": "[C or U]",
+          "def": "a hot drink made by pouring boiling water onto dried leaves; a cup of this drink",
+          "vi": "trà, chè",
+          "ex": [
+            {
+              "en": "Would you like a cup of tea?",
+              "vi": "Bạn uống một tách trà nhé?"
+            },
+            {
+              "en": "Two teas, please.",
+              "vi": "Cho hai cốc trà."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + tea",
+              "w": [
+                "green",
+                "black",
+                "hot",
+                "iced",
+                "herbal"
+              ]
+            },
+            {
+              "t": "Động từ + tea",
+              "w": [
+                "make",
+                "drink",
+                "have",
+                "pour",
+                "brew"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LEAVES",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "the dried leaves used to make tea",
+          "vi": "lá trà",
+          "ex": [
+            {
+              "en": "Thai Nguyen is famous for its tea.",
+              "vi": "Thái Nguyên nổi tiếng về chè."
+            },
+            {
+              "en": "We grow tea on the hills.",
+              "vi": "Chúng tôi trồng chè trên đồi."
+            }
+          ],
+          "col": [
+            {
+              "t": "tea + danh từ",
+              "w": [
+                "leaves",
+                "plantation",
+                "bag"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEAL",
+          "lv": "B1",
+          "gram": "[C or U]",
+          "def": "(UK) a small meal in the afternoon with cakes and tea; or (in some areas) the main evening meal",
+          "vi": "bữa trà chiều; (Anh) bữa tối",
+          "ex": [
+            {
+              "en": "We had afternoon tea at a hotel.",
+              "vi": "Chúng tôi dùng trà chiều tại một khách sạn."
+            },
+            {
+              "en": "What's for tea, Mum?",
+              "vi": "Mẹ ơi, tối nay ăn gì ạ?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + tea",
+              "w": [
+                "afternoon",
+                "cream",
+                "high"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "not my cup of tea",
+          "def": "not something I like",
+          "vi": "không phải sở thích của tôi",
+          "ex": "Horror films are not my cup of tea."
+        },
+        {
+          "p": "not for all the tea in China",
+          "def": "not for any reason",
+          "vi": "có cho vàng cũng không",
+          "ex": "I wouldn't do that job for all the tea in China."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "teapot (n)",
+    "teacup (n)",
+    "teaspoon (n)"
+  ],
+  "syn": [
+    "chai"
+  ],
+  "opp": [],
+  "note": "\"Trà đá\" = iced tea; \"pha trà\" = make tea (không nói \"cook tea\")."
+}

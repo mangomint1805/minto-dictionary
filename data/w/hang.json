@@ -1,0 +1,149 @@
+{
+  "w": "hang",
+  "uk": "/hæŋ/",
+  "us": "/hæŋ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hung, hung, hanging; nghĩa 'treo cổ': hanged, hanged",
+      "senses": [
+        {
+          "gw": "ATTACH AT TOP",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to fix something at its top so that the lower part is free, or to be fixed in this way",
+          "vi": "treo, mắc",
+          "ex": [
+            {
+              "en": "Hang your coat on the hook.",
+              "vi": "Treo áo khoác lên móc."
+            },
+            {
+              "en": "A picture of her family hung on the wall.",
+              "vi": "Một bức ảnh gia đình cô ấy treo trên tường."
+            }
+          ],
+          "pat": [
+            "hang sth on/from sth"
+          ]
+        },
+        {
+          "gw": "KILL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to kill someone by hanging them from a rope around their neck",
+          "vi": "treo cổ",
+          "ex": [
+            {
+              "en": "He was hanged for murder.",
+              "vi": "Hắn bị treo cổ vì tội giết người."
+            },
+            {
+              "en": "She hanged herself.",
+              "vi": "Bà ta treo cổ tự tử."
+            }
+          ]
+        },
+        {
+          "gw": "STAY IN AIR",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to stay in the air for a long time",
+          "vi": "lơ lửng, bao phủ",
+          "ex": [
+            {
+              "en": "Smoke hung over the city.",
+              "vi": "Khói bao phủ thành phố."
+            },
+            {
+              "en": "A heavy smell hung in the air.",
+              "vi": "Một mùi nặng nề lơ lửng trong không khí."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "if a computer hangs, it stops working",
+          "vi": "bị treo (máy tính)",
+          "ex": [
+            {
+              "en": "My laptop keeps hanging.",
+              "vi": "Máy tính xách tay của tôi cứ bị treo."
+            },
+            {
+              "en": "The app hung and I lost my work.",
+              "vi": "Ứng dụng bị treo và tôi mất hết bài."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "hang out",
+          "vi": "đi chơi, la cà",
+          "ex": "We hang out at the café after class."
+        },
+        {
+          "p": "hang on",
+          "vi": "chờ một chút; bám chặt",
+          "ex": "Hang on, I'll be ready in a minute."
+        },
+        {
+          "p": "hang up",
+          "vi": "cúp máy (điện thoại)",
+          "ex": "She hung up before I could explain."
+        },
+        {
+          "p": "hang around",
+          "vi": "lảng vảng, quanh quẩn",
+          "ex": "Some teenagers were hanging around outside the shop."
+        },
+        {
+          "p": "hang in there",
+          "def": "informal",
+          "vi": "cố lên, đừng bỏ cuộc",
+          "ex": "Hang in there – the exam is nearly over!"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SKILL",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "get the hang of sth: to learn how to do something",
+          "vi": "nắm được cách làm",
+          "ex": [
+            {
+              "en": "Driving is hard at first, but you'll get the hang of it.",
+              "vi": "Lúc đầu lái xe khó, nhưng bạn sẽ quen tay thôi."
+            },
+            {
+              "en": "I'm finally getting the hang of this software.",
+              "vi": "Cuối cùng tôi cũng nắm được cách dùng phần mềm này."
+            }
+          ],
+          "pat": [
+            "get the hang of sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hanger (n)",
+    "hanging (n)"
+  ],
+  "syn": [
+    "suspend",
+    "attach",
+    "dangle"
+  ],
+  "opp": [],
+  "note": "Hai dạng quá khứ: treo đồ vật → hung (I hung the picture); treo cổ người → hanged (He was hanged)."
+}

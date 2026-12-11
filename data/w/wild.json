@@ -1,0 +1,199 @@
+{
+  "w": "wild",
+  "uk": "/waɪld/",
+  "us": "/waɪld/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "wilder, wildest",
+      "senses": [
+        {
+          "gw": "NATURAL",
+          "lv": "A2",
+          "def": "living or growing in natural conditions, not kept or grown by people",
+          "vi": "hoang dã, mọc hoang",
+          "ex": [
+            {
+              "en": "Wild animals can be dangerous.",
+              "vi": "Động vật hoang dã có thể nguy hiểm."
+            },
+            {
+              "en": "We picked wild flowers in the field.",
+              "vi": "Chúng tôi hái hoa dại trên cánh đồng."
+            },
+            {
+              "en": "There are wild horses on the island.",
+              "vi": "Trên đảo có ngựa hoang."
+            }
+          ],
+          "col": [
+            {
+              "t": "wild + danh từ",
+              "w": [
+                "animal",
+                "flower",
+                "bird",
+                "plant",
+                "horse"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LAND",
+          "lv": "B1",
+          "def": "natural and not used by people for farming or building",
+          "vi": "hoang sơ, hoang vu",
+          "ex": [
+            {
+              "en": "The north of the country is wild and beautiful.",
+              "vi": "Miền bắc đất nước hoang sơ và đẹp."
+            },
+            {
+              "en": "They walked across wild moorland.",
+              "vi": "Họ đi bộ băng qua vùng đồng hoang."
+            }
+          ]
+        },
+        {
+          "gw": "UNCONTROLLED",
+          "lv": "B1",
+          "def": "very excited, noisy or out of control",
+          "vi": "cuồng nhiệt, náo loạn, mất kiểm soát",
+          "ex": [
+            {
+              "en": "The crowd went wild when the band appeared.",
+              "vi": "Đám đông phát cuồng khi ban nhạc xuất hiện."
+            },
+            {
+              "en": "They had a wild party last night.",
+              "vi": "Tối qua họ đã có một bữa tiệc náo loạn."
+            }
+          ],
+          "pat": [
+            "go wild"
+          ]
+        },
+        {
+          "gw": "NOT SENSIBLE",
+          "lv": "B2",
+          "def": "not carefully thought about; not likely to be correct",
+          "vi": "bừa, liều, thiếu cân nhắc",
+          "ex": [
+            {
+              "en": "It was just a wild guess.",
+              "vi": "Đó chỉ là đoán bừa thôi."
+            },
+            {
+              "en": "He makes wild claims about his business.",
+              "vi": "Anh ta đưa ra những tuyên bố liều lĩnh về công việc kinh doanh."
+            }
+          ],
+          "col": [
+            {
+              "t": "wild + danh từ",
+              "w": [
+                "guess",
+                "claim",
+                "idea",
+                "accusation"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIKING",
+          "lv": "B2",
+          "gram": "not before noun",
+          "def": "(informal) very enthusiastic about something or someone",
+          "vi": "mê, phát cuồng vì (thân mật)",
+          "ex": [
+            {
+              "en": "I'm not wild about horror films.",
+              "vi": "Tôi không mê phim kinh dị lắm."
+            },
+            {
+              "en": "She's wild about her new boyfriend.",
+              "vi": "Cô ấy mê mệt bạn trai mới."
+            }
+          ],
+          "pat": [
+            "be wild about sth/sb"
+          ]
+        },
+        {
+          "gw": "WEATHER",
+          "lv": "B2",
+          "def": "with strong wind and rough sea",
+          "vi": "dữ dội (thời tiết)",
+          "ex": [
+            {
+              "en": "It was a wild night with heavy rain.",
+              "vi": "Đó là một đêm mưa gió dữ dội."
+            },
+            {
+              "en": "The sea was wild and grey.",
+              "vi": "Biển động dữ và xám xịt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NATURE",
+          "lv": "B2",
+          "gram": "the wild [S]",
+          "def": "a natural environment that is not controlled by people",
+          "vi": "môi trường hoang dã, tự nhiên",
+          "ex": [
+            {
+              "en": "These animals are rarely seen in the wild.",
+              "vi": "Hiếm khi thấy những loài vật này ngoài tự nhiên."
+            },
+            {
+              "en": "Pandas are difficult to breed outside the wild.",
+              "vi": "Gấu trúc khó sinh sản ngoài môi trường tự nhiên."
+            }
+          ],
+          "pat": [
+            "in the wild"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "beyond your wildest dreams",
+          "def": "much better than you imagined",
+          "vi": "vượt xa mọi mong đợi",
+          "ex": "The trip was beyond our wildest dreams."
+        },
+        {
+          "p": "run wild",
+          "def": "to behave freely without control",
+          "vi": "tự do quậy phá, không ai quản",
+          "ex": "The children were left to run wild."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wildly (adv)",
+    "wildlife (n)",
+    "wilderness (n)"
+  ],
+  "syn": [
+    "untamed",
+    "crazy",
+    "fierce"
+  ],
+  "opp": [
+    "tame",
+    "domestic",
+    "calm"
+  ],
+  "note": "'go wild' = phát cuồng vì phấn khích (không phải 'trở nên hoang dã'). 'wild guess' = đoán bừa."
+}

@@ -1,0 +1,87 @@
+{
+  "w": "learning",
+  "uk": "/ˈlɜː.nɪŋ/",
+  "us": "/ˈlɝː.nɪŋ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PROCESS",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the activity of getting knowledge or a skill by studying or practising",
+          "vi": "việc học, sự học tập",
+          "ex": [
+            {
+              "en": "Online learning has become very popular.",
+              "vi": "Học trực tuyến đã trở nên rất phổ biến."
+            },
+            {
+              "en": "Mistakes are part of learning.",
+              "vi": "Mắc lỗi là một phần của việc học."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + learning",
+              "w": [
+                "online",
+                "language",
+                "lifelong",
+                "distance",
+                "active"
+              ]
+            },
+            {
+              "t": "Learning + danh từ",
+              "w": [
+                "process",
+                "experience",
+                "difficulties",
+                "materials",
+                "curve"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "KNOWLEDGE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "knowledge that you get from reading and studying",
+          "vi": "học thức, kiến thức",
+          "ex": [
+            {
+              "en": "He was a man of great learning.",
+              "vi": "Ông ấy là người có học thức uyên bác."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "learning curve",
+          "def": "how quickly someone learns a new skill; a period of learning",
+          "vi": "quá trình làm quen, học hỏi",
+          "ex": "The new job has a steep learning curve."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "learn (v)",
+    "learner (n)",
+    "learned (adj)"
+  ],
+  "syn": [
+    "study",
+    "education",
+    "knowledge"
+  ],
+  "opp": [
+    "ignorance"
+  ],
+  "note": "learning (quá trình học) khác lesson (bài học, buổi học). \"Machine learning\" = học máy (công nghệ AI)."
+}

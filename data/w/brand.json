@@ -1,0 +1,110 @@
+{
+  "w": "brand",
+  "uk": "/brænd/",
+  "us": "/brænd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: brands",
+      "senses": [
+        {
+          "gw": "PRODUCT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a type of product made by a particular company, with its own name",
+          "vi": "nhãn hiệu, thương hiệu",
+          "ex": [
+            {
+              "en": "What brand of shampoo do you use?",
+              "vi": "Bạn dùng dầu gội hiệu gì?"
+            },
+            {
+              "en": "This is a well-known brand in Vietnam.",
+              "vi": "Đây là một thương hiệu nổi tiếng ở Việt Nam."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + brand",
+              "w": [
+                "popular",
+                "leading",
+                "famous",
+                "luxury",
+                "own"
+              ]
+            },
+            {
+              "t": "brand + danh từ",
+              "w": [
+                "name",
+                "image",
+                "loyalty"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TYPE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a particular type of something",
+          "vi": "kiểu, loại (đặc trưng)",
+          "ex": [
+            {
+              "en": "He has his own brand of humour.",
+              "vi": "Anh ấy có kiểu hài hước rất riêng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "branded, branded, branding",
+      "senses": [
+        {
+          "gw": "DESCRIBE BADLY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to describe someone or something as bad in a way that may be unfair",
+          "vi": "gán cho (tiếng xấu), bị coi là",
+          "ex": [
+            {
+              "en": "He was branded a liar.",
+              "vi": "Anh ta bị gán cho là kẻ nói dối."
+            }
+          ],
+          "pat": [
+            "brand sb (as) sth"
+          ]
+        },
+        {
+          "gw": "MARK",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to burn a mark on an animal to show who owns it",
+          "vi": "đóng dấu (bằng sắt nung)",
+          "ex": [
+            {
+              "en": "The cattle were branded.",
+              "vi": "Gia súc được đóng dấu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "branding (n)",
+    "branded (adj)"
+  ],
+  "syn": [
+    "make",
+    "label",
+    "trademark"
+  ],
+  "opp": [],
+  "note": "\"Brand new\" (adj) = mới tinh. Phân biệt \"brand\" (thương hiệu sản phẩm) với \"make\" (hãng xe, máy): What make is your car?"
+}

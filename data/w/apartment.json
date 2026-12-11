@@ -1,0 +1,88 @@
+{
+  "w": "apartment",
+  "uk": "/əˈpɑːt.mənt/",
+  "us": "/əˈpɑːrt.mənt/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: apartments",
+      "senses": [
+        {
+          "gw": "HOME",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "(especially US) a set of rooms for living in, usually on one floor of a large building",
+          "vi": "căn hộ",
+          "ex": [
+            {
+              "en": "They live in a small apartment in the city centre.",
+              "vi": "Họ sống trong một căn hộ nhỏ ở trung tâm thành phố."
+            },
+            {
+              "en": "We rented a two-bedroom apartment.",
+              "vi": "Chúng tôi thuê một căn hộ hai phòng ngủ."
+            },
+            {
+              "en": "The apartment has a great view of the lake.",
+              "vi": "Căn hộ có tầm nhìn đẹp ra hồ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + apartment",
+              "w": [
+                "rent",
+                "buy",
+                "share",
+                "move into"
+              ]
+            },
+            {
+              "t": "Tính từ + apartment",
+              "w": [
+                "small",
+                "luxury",
+                "one-bedroom",
+                "furnished"
+              ]
+            },
+            {
+              "t": "apartment + danh từ",
+              "w": [
+                "building",
+                "block",
+                "complex"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ROOMS",
+          "lv": "C1",
+          "gram": "[plural]",
+          "def": "(UK) a set of large rooms used by an important person",
+          "vi": "dãy phòng (của nhân vật quan trọng)",
+          "ex": [
+            {
+              "en": "The royal apartments are open to visitors.",
+              "vi": "Các dãy phòng hoàng gia mở cửa cho khách tham quan."
+            },
+            {
+              "en": "The queen's private apartments are closed to the public.",
+              "vi": "Dãy phòng riêng của nữ hoàng không mở cửa cho công chúng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "flat (Anh-Anh)",
+    "condo (Anh-Mỹ)",
+    "unit"
+  ],
+  "opp": [],
+  "note": "Anh-Mỹ: apartment; Anh-Anh: flat. Chung cư (tòa nhà) = apartment building / block of flats. Đừng nhầm với department (phòng ban)."
+}

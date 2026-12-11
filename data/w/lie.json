@@ -1,0 +1,193 @@
+{
+  "w": "lie",
+  "uk": "/laɪ/",
+  "us": "/laɪ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "nằm: lay, lain, lying; nói dối: lied, lied, lying",
+      "senses": [
+        {
+          "gw": "BE FLAT",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to be in a flat position on a surface, or to move into this position",
+          "vi": "nằm",
+          "ex": [
+            {
+              "en": "She was lying on the sofa.",
+              "vi": "Cô ấy đang nằm trên ghế sofa."
+            },
+            {
+              "en": "Lie down and get some rest.",
+              "vi": "Nằm xuống nghỉ một chút đi."
+            },
+            {
+              "en": "He lay awake all night.",
+              "vi": "Anh ấy nằm thao thức cả đêm."
+            }
+          ],
+          "pat": [
+            "lie on/in sth",
+            "lie down",
+            "lie awake/still"
+          ]
+        },
+        {
+          "gw": "NOT TRUTH",
+          "lv": "A2",
+          "gram": "[I]",
+          "def": "to say or write something that you know is not true",
+          "vi": "nói dối",
+          "ex": [
+            {
+              "en": "Don't lie to me!",
+              "vi": "Đừng nói dối anh!"
+            },
+            {
+              "en": "He lied about his age.",
+              "vi": "Anh ta khai gian tuổi."
+            },
+            {
+              "en": "She lied to her parents about where she had been.",
+              "vi": "Cô ấy nói dối bố mẹ về chỗ mình đã đi."
+            }
+          ],
+          "pat": [
+            "lie to sb",
+            "lie about sth"
+          ]
+        },
+        {
+          "gw": "BE IN PLACE",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to be in a particular place or position",
+          "vi": "nằm ở, ở (vị trí)",
+          "ex": [
+            {
+              "en": "The town lies on the coast.",
+              "vi": "Thị trấn nằm ven biển."
+            },
+            {
+              "en": "Papers were lying all over the floor.",
+              "vi": "Giấy tờ vương vãi khắp sàn."
+            }
+          ]
+        },
+        {
+          "gw": "EXIST",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of a problem, answer, reason) to exist or be found",
+          "vi": "nằm ở (vấn đề, câu trả lời…)",
+          "ex": [
+            {
+              "en": "The problem lies in the design.",
+              "vi": "Vấn đề nằm ở thiết kế."
+            },
+            {
+              "en": "The answer lies with the government.",
+              "vi": "Câu trả lời thuộc về chính phủ."
+            }
+          ],
+          "pat": [
+            "lie in sth",
+            "lie with sb"
+          ]
+        },
+        {
+          "gw": "STAY",
+          "lv": "B2",
+          "gram": "[L]",
+          "def": "to stay in a particular state",
+          "vi": "ở trong trạng thái",
+          "ex": [
+            {
+              "en": "The house has lain empty for years.",
+              "vi": "Ngôi nhà bỏ trống nhiều năm rồi."
+            }
+          ],
+          "pat": [
+            "lie + adjective (empty, still, hidden)"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "lie low",
+          "def": "to hide or avoid attention for a time",
+          "vi": "ẩn mình, im hơi lặng tiếng",
+          "ex": "He decided to lie low until the trouble was over."
+        },
+        {
+          "p": "lie in",
+          "def": "to stay in bed later than usual in the morning",
+          "vi": "ngủ nướng",
+          "ex": "I like to lie in on Sundays."
+        },
+        {
+          "p": "lie ahead",
+          "def": "to be going to happen in the future",
+          "vi": "đang chờ ở phía trước",
+          "ex": "Who knows what lies ahead?"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: lies",
+      "senses": [
+        {
+          "gw": "FALSE STATEMENT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "something that you say or write that you know is not true",
+          "vi": "lời nói dối",
+          "ex": [
+            {
+              "en": "Stop telling lies!",
+              "vi": "Đừng nói dối nữa!"
+            },
+            {
+              "en": "That's a lie and you know it.",
+              "vi": "Đó là lời dối trá và anh biết thế."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + lie",
+              "w": [
+                "tell",
+                "believe",
+                "spread"
+              ]
+            },
+            {
+              "t": "Tính từ + lie",
+              "w": [
+                "big",
+                "white",
+                "complete",
+                "outright"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "liar (n)",
+    "lying (adj, n)"
+  ],
+  "syn": [
+    "fib",
+    "untruth"
+  ],
+  "opp": [
+    "truth"
+  ],
+  "note": "Dễ nhầm: lie – lay – lain (nằm, nội động từ) / lay – laid – laid (đặt, đặt cái gì xuống) / lie – lied – lied (nói dối). Nói \"I lay in bed\" (quá khứ của nằm), \"I laid the book on the table\". \"A white lie\" = lời nói dối vô hại."
+}

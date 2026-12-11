@@ -1,0 +1,114 @@
+{
+  "w": "connect",
+  "uk": "/kəˈnekt/",
+  "us": "/kəˈnekt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "connected, connected, connecting",
+      "senses": [
+        {
+          "gw": "JOIN",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to join two things together",
+          "vi": "nối, kết nối",
+          "ex": [
+            {
+              "en": "Connect the printer to your computer.",
+              "vi": "Kết nối máy in với máy tính."
+            },
+            {
+              "en": "A bridge connects the two islands.",
+              "vi": "Một cây cầu nối hai hòn đảo."
+            }
+          ],
+          "pat": [
+            "connect A to/with B",
+            "connect A and B"
+          ]
+        },
+        {
+          "gw": "INTERNET",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to join a computer or phone to the internet or a network",
+          "vi": "kết nối (mạng)",
+          "ex": [
+            {
+              "en": "I can't connect to the Wi-Fi.",
+              "vi": "Tôi không kết nối được wifi."
+            }
+          ],
+          "pat": [
+            "connect to sth"
+          ]
+        },
+        {
+          "gw": "RELATE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to see or show that two things or people are related",
+          "vi": "liên hệ, liên tưởng",
+          "ex": [
+            {
+              "en": "Police are connecting the two crimes.",
+              "vi": "Cảnh sát đang liên hệ hai vụ án với nhau."
+            },
+            {
+              "en": "I never connected her with that company.",
+              "vi": "Tôi chưa bao giờ nghĩ cô ấy có liên quan đến công ty đó."
+            }
+          ],
+          "pat": [
+            "connect sb/sth with sth"
+          ]
+        },
+        {
+          "gw": "TRANSPORT",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of trains, planes etc.) to arrive at a time when passengers can change to another one",
+          "vi": "nối chuyến",
+          "ex": [
+            {
+              "en": "This flight connects with a flight to Paris.",
+              "vi": "Chuyến bay này nối với chuyến đi Paris."
+            }
+          ]
+        },
+        {
+          "gw": "UNDERSTAND",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to understand and feel close to someone",
+          "vi": "đồng cảm, kết nối (về tình cảm)",
+          "ex": [
+            {
+              "en": "She really connects with her students.",
+              "vi": "Cô ấy thật sự gắn kết được với học sinh."
+            }
+          ],
+          "pat": [
+            "connect with sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "connection (n)",
+    "connected (adj)",
+    "disconnect (v)"
+  ],
+  "syn": [
+    "link",
+    "join",
+    "attach"
+  ],
+  "opp": [
+    "disconnect",
+    "separate"
+  ]
+}

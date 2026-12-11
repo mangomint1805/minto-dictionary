@@ -1,0 +1,104 @@
+{
+  "w": "joint",
+  "uk": "/dʒɔɪnt/",
+  "us": "/dʒɔɪnt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SHARED",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "belonging to or done by two or more people",
+          "vi": "chung, cùng",
+          "ex": [
+            {
+              "en": "My parents have a joint bank account.",
+              "vi": "Bố mẹ tôi có một tài khoản ngân hàng chung."
+            },
+            {
+              "en": "The project was a joint effort by three schools.",
+              "vi": "Dự án là nỗ lực chung của ba trường."
+            }
+          ],
+          "col": [
+            {
+              "t": "joint + danh từ",
+              "w": [
+                "account",
+                "effort",
+                "decision",
+                "venture",
+                "owner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: joints",
+      "senses": [
+        {
+          "gw": "BODY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a place in your body where two bones meet, such as the knee or elbow",
+          "vi": "khớp (xương)",
+          "ex": [
+            {
+              "en": "My joints hurt when it's cold.",
+              "vi": "Các khớp của tôi đau khi trời lạnh."
+            },
+            {
+              "en": "The knee is the largest joint in the body.",
+              "vi": "Đầu gối là khớp lớn nhất trong cơ thể."
+            }
+          ]
+        },
+        {
+          "gw": "CONNECTION",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a place where two parts of something are joined",
+          "vi": "mối nối, chỗ nối",
+          "ex": [
+            {
+              "en": "Water was leaking from a joint in the pipe.",
+              "vi": "Nước rỉ ra từ một chỗ nối trên ống."
+            }
+          ]
+        },
+        {
+          "gw": "PLACE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(informal) a cheap bar, restaurant or club",
+          "vi": "quán (bình dân)",
+          "ex": [
+            {
+              "en": "There's a great burger joint near the station.",
+              "vi": "Có một quán burger ngon gần nhà ga."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "jointly (adv)",
+    "join (v)"
+  ],
+  "syn": [
+    "shared",
+    "common",
+    "mutual"
+  ],
+  "opp": [
+    "individual",
+    "separate"
+  ]
+}

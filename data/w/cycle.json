@@ -1,0 +1,129 @@
+{
+  "w": "cycle",
+  "uk": "/ˈsaɪ.kəl/",
+  "us": "/ˈsaɪ.kəl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cycles",
+      "senses": [
+        {
+          "gw": "SERIES",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a series of events that happen again and again in the same order",
+          "vi": "chu kỳ, vòng tuần hoàn",
+          "ex": [
+            {
+              "en": "the life cycle of a frog",
+              "vi": "vòng đời của con ếch"
+            },
+            {
+              "en": "It's hard to break the cycle of poverty.",
+              "vi": "Rất khó thoát khỏi vòng luẩn quẩn của đói nghèo."
+            }
+          ],
+          "col": [
+            {
+              "t": "Loại",
+              "w": [
+                "life",
+                "water",
+                "business",
+                "economic",
+                "vicious"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BICYCLE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a bicycle or motorcycle",
+          "vi": "xe đạp, xe máy",
+          "ex": [
+            {
+              "en": "He rode his cycle to school.",
+              "vi": "Cậu ấy đạp xe đến trường."
+            },
+            {
+              "en": "a cycle path",
+              "vi": "làn đường xe đạp"
+            }
+          ],
+          "col": [
+            {
+              "t": "cycle + danh từ",
+              "w": [
+                "path",
+                "lane",
+                "route",
+                "ride",
+                "helmet"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "one of the stages that a washing machine, etc. goes through",
+          "vi": "chu trình (máy)",
+          "ex": [
+            {
+              "en": "Put the clothes on a quick cycle.",
+              "vi": "Cho quần áo vào chế độ giặt nhanh."
+            },
+            {
+              "en": "The dishwasher has finished its cycle.",
+              "vi": "Máy rửa bát đã chạy xong chu trình."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "cycled, cycled, cycling",
+      "senses": [
+        {
+          "gw": "RIDE",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to ride a bicycle",
+          "vi": "đạp xe",
+          "ex": [
+            {
+              "en": "I cycle to work every day.",
+              "vi": "Tôi đạp xe đi làm mỗi ngày."
+            },
+            {
+              "en": "We cycled along the river.",
+              "vi": "Chúng tôi đạp xe dọc bờ sông."
+            }
+          ],
+          "pat": [
+            "cycle to somewhere"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cycling (n)",
+    "cyclist (n)",
+    "bicycle (n)",
+    "recycle (v)",
+    "cyclical (adj)"
+  ],
+  "syn": [
+    "bike",
+    "circle",
+    "sequence"
+  ],
+  "opp": [],
+  "note": "'go cycling' = đi đạp xe (giải trí). Người đạp xe là 'cyclist', KHÔNG phải 'cycler'."
+}

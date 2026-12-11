@@ -1,0 +1,121 @@
+{
+  "w": "cash",
+  "uk": "/kæʃ/",
+  "us": "/kæʃ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NOTES AND COINS",
+          "lv": "A2",
+          "gram": "[U]",
+          "def": "money in the form of notes and coins",
+          "vi": "tiền mặt",
+          "ex": [
+            {
+              "en": "Do you want to pay by card or in cash?",
+              "vi": "Bạn muốn trả bằng thẻ hay tiền mặt?"
+            },
+            {
+              "en": "I don't have any cash on me.",
+              "vi": "Tôi không mang theo tiền mặt."
+            }
+          ],
+          "pat": [
+            "in cash",
+            "pay cash"
+          ],
+          "col": [
+            {
+              "t": "Động từ + cash",
+              "w": [
+                "pay (in)",
+                "take out",
+                "withdraw",
+                "carry"
+              ]
+            },
+            {
+              "t": "Cash + danh từ",
+              "w": [
+                "machine",
+                "payment",
+                "prize",
+                "register"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "money in any form (informal)",
+          "vi": "tiền (nói chung)",
+          "ex": [
+            {
+              "en": "I'm a bit short of cash this month.",
+              "vi": "Tháng này tôi hơi thiếu tiền."
+            },
+            {
+              "en": "The company is running out of cash.",
+              "vi": "Công ty đang cạn tiền."
+            }
+          ],
+          "pat": [
+            "be short of cash",
+            "strapped for cash"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "cashed, cashed, cashing",
+      "senses": [
+        {
+          "gw": "GET MONEY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to exchange a cheque for money",
+          "vi": "đổi (séc) ra tiền mặt",
+          "ex": [
+            {
+              "en": "I need to cash this cheque.",
+              "vi": "Tôi cần đổi tấm séc này ra tiền mặt."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "cash in (on sth)",
+          "def": "to get money or an advantage from a situation",
+          "vi": "kiếm lời, lợi dụng (tình hình)",
+          "ex": "Shops are cashing in on the World Cup."
+        },
+        {
+          "p": "cash out",
+          "def": "to exchange something for money",
+          "vi": "rút tiền, quy ra tiền mặt",
+          "ex": "You can cash out your points at any time."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cashier (n)",
+    "cashless (adj)"
+  ],
+  "syn": [
+    "money",
+    "currency"
+  ],
+  "opp": [
+    "credit",
+    "card"
+  ],
+  "note": "cash là danh từ không đếm được: \"a lot of cash\", KHÔNG nói \"many cashes\". Trả bằng tiền mặt: \"pay in cash\" hoặc \"pay cash\" (KHÔNG nói \"pay by cash\" trong văn chuẩn)."
+}

@@ -1,0 +1,103 @@
+{
+  "w": "email",
+  "uk": "/ˈiː.meɪl/",
+  "us": "/ˈiː.meɪl/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: emails",
+      "senses": [
+        {
+          "gw": "SYSTEM",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "a system for sending messages from one computer or phone to another",
+          "vi": "thư điện tử, email",
+          "ex": [
+            {
+              "en": "You can contact us by email.",
+              "vi": "Bạn có thể liên hệ với chúng tôi qua email."
+            }
+          ],
+          "pat": [
+            "by email"
+          ]
+        },
+        {
+          "gw": "MESSAGE",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "a message sent by email",
+          "vi": "bức thư điện tử, email",
+          "ex": [
+            {
+              "en": "I got an email from my teacher.",
+              "vi": "Tôi nhận được email của thầy giáo."
+            },
+            {
+              "en": "Please reply to my email as soon as possible.",
+              "vi": "Vui lòng trả lời email của tôi sớm nhất có thể."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + email",
+              "w": [
+                "send",
+                "get",
+                "receive",
+                "reply to",
+                "forward",
+                "check"
+              ]
+            },
+            {
+              "t": "email + danh từ",
+              "w": [
+                "address",
+                "account",
+                "attachment"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "emailed, emailed, emailing",
+      "senses": [
+        {
+          "gw": "SEND",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to send a message to someone by email",
+          "vi": "gửi email",
+          "ex": [
+            {
+              "en": "I'll email you the details.",
+              "vi": "Tôi sẽ gửi email chi tiết cho bạn."
+            },
+            {
+              "en": "Email me when you arrive.",
+              "vi": "Đến nơi thì gửi email cho tôi nhé."
+            }
+          ],
+          "pat": [
+            "email sb",
+            "email sb sth",
+            "email sth to sb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "e-mail",
+    "mail"
+  ],
+  "opp": [],
+  "note": "Động từ email không cần \"to\": \"I'll email you\" (KHÔNG nói \"email to you\")."
+}

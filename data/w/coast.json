@@ -1,0 +1,100 @@
+{
+  "w": "coast",
+  "uk": "/kəʊst/",
+  "us": "/koʊst/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: coasts",
+      "senses": [
+        {
+          "gw": "LAND BY SEA",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the land next to or close to the sea",
+          "vi": "bờ biển, vùng duyên hải",
+          "ex": [
+            {
+              "en": "Vietnam has a long coast.",
+              "vi": "Việt Nam có đường bờ biển dài."
+            },
+            {
+              "en": "We spent a week on the coast.",
+              "vi": "Chúng tôi nghỉ một tuần ở vùng biển."
+            },
+            {
+              "en": "a small village on the south coast",
+              "vi": "một ngôi làng nhỏ trên bờ biển phía nam"
+            }
+          ],
+          "pat": [
+            "on the coast",
+            "off the coast (of…)"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + coast",
+              "w": [
+                "east",
+                "west",
+                "rocky",
+                "beautiful"
+              ]
+            },
+            {
+              "t": "Động từ + coast",
+              "w": [
+                "drive along",
+                "sail along",
+                "reach"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the coast is clear",
+          "def": "there is nobody around to see you",
+          "vi": "không có ai, an toàn rồi",
+          "ex": "Wait until the coast is clear, then run."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "coasted, coasted, coasting",
+      "senses": [
+        {
+          "gw": "MOVE EASILY",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to move forward without using power, or to succeed without effort",
+          "vi": "trôi, chạy không cần lực; đạt được dễ dàng",
+          "ex": [
+            {
+              "en": "The car coasted down the hill.",
+              "vi": "Chiếc xe trôi xuống dốc."
+            },
+            {
+              "en": "The team coasted to victory.",
+              "vi": "Đội bóng thắng một cách dễ dàng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "coastal (adj)",
+    "coastline (n)"
+  ],
+  "syn": [
+    "shore",
+    "seaside",
+    "coastline"
+  ],
+  "opp": [],
+  "note": "coast = vùng đất ven biển nói chung; beach = bãi cát cụ thể; shore = mép nước của biển/hồ. 'Ngoài khơi' = off the coast."
+}

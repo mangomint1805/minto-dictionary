@@ -1,0 +1,159 @@
+{
+  "w": "arm",
+  "uk": "/ɑːm/",
+  "us": "/ɑːrm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: arms",
+      "senses": [
+        {
+          "gw": "BODY PART",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "the long part of your body between your shoulder and your hand",
+          "vi": "cánh tay",
+          "ex": [
+            {
+              "en": "She broke her arm playing football.",
+              "vi": "Cô ấy bị gãy tay khi chơi bóng."
+            },
+            {
+              "en": "He put his arm around her.",
+              "vi": "Anh ấy quàng tay qua vai cô."
+            },
+            {
+              "en": "She was carrying a baby in her arms.",
+              "vi": "Cô ấy bế một em bé trên tay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + arm",
+              "w": [
+                "break",
+                "raise",
+                "fold",
+                "wave",
+                "stretch"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CLOTHING/FURNITURE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the part of a piece of clothing or a chair that covers or supports your arm",
+          "vi": "tay áo; tay vịn (ghế)",
+          "ex": [
+            {
+              "en": "the arm of the sofa",
+              "vi": "tay vịn ghế sofa"
+            }
+          ]
+        },
+        {
+          "gw": "WEAPONS",
+          "lv": "B2",
+          "gram": "[plural]",
+          "def": "weapons, especially guns",
+          "vi": "vũ khí",
+          "ex": [
+            {
+              "en": "The government stopped selling arms to that country.",
+              "vi": "Chính phủ ngừng bán vũ khí cho nước đó."
+            }
+          ],
+          "col": [
+            {
+              "t": "arms + danh từ",
+              "w": [
+                "trade",
+                "dealer",
+                "race",
+                "control"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PART OF ORGANIZATION",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a part of a large organization",
+          "vi": "chi nhánh, bộ phận",
+          "ex": [
+            {
+              "en": "the research arm of the company",
+              "vi": "bộ phận nghiên cứu của công ty"
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "arm in arm",
+          "def": "with your arm joined with someone else's",
+          "vi": "khoác tay nhau",
+          "ex": "They walked arm in arm along the beach."
+        },
+        {
+          "p": "cost an arm and a leg",
+          "def": "to be very expensive",
+          "vi": "đắt cắt cổ",
+          "ex": "That bag cost an arm and a leg."
+        },
+        {
+          "p": "with open arms",
+          "def": "in a very friendly way",
+          "vi": "dang tay chào đón",
+          "ex": "They welcomed us with open arms."
+        },
+        {
+          "p": "twist sb's arm",
+          "def": "to persuade someone to do something",
+          "vi": "nài ép ai",
+          "ex": "Okay, you've twisted my arm – I'll come."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "armed, armed, arming",
+      "senses": [
+        {
+          "gw": "GIVE WEAPONS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to give weapons to someone",
+          "vi": "vũ trang, trang bị vũ khí",
+          "ex": [
+            {
+              "en": "The soldiers were armed with rifles.",
+              "vi": "Binh lính được trang bị súng trường."
+            }
+          ],
+          "pat": [
+            "arm sb with sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "armed (adj)",
+    "army (n)",
+    "armchair (n)",
+    "armour (n)"
+  ],
+  "syn": [
+    "limb",
+    "weapons"
+  ],
+  "opp": [
+    "disarm"
+  ],
+  "note": "\"Arm\" là cả cánh tay; bàn tay là \"hand\". Tiếng Việt \"tay\" có thể là arm hoặc hand: \"đau tay\" (cổ tay, bàn tay) thường là \"my hand hurts\"."
+}

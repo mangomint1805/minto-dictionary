@@ -1,0 +1,92 @@
+{
+  "w": "destroy",
+  "uk": "/dɪˈstrɔɪ/",
+  "us": "/dɪˈstrɔɪ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "destroyed, destroyed, destroying",
+      "senses": [
+        {
+          "gw": "DAMAGE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to damage something so badly that it cannot be used or no longer exists",
+          "vi": "phá hủy, tàn phá",
+          "ex": [
+            {
+              "en": "The fire destroyed the whole building.",
+              "vi": "Ngọn lửa đã thiêu rụi toàn bộ tòa nhà."
+            },
+            {
+              "en": "Many homes were destroyed by the storm.",
+              "vi": "Nhiều ngôi nhà bị bão tàn phá."
+            }
+          ],
+          "col": [
+            {
+              "t": "destroy + trạng từ",
+              "w": [
+                "completely",
+                "totally",
+                "almost",
+                "partly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RUIN",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to ruin someone's life, hopes, reputation, etc.",
+          "vi": "làm tiêu tan, hủy hoại",
+          "ex": [
+            {
+              "en": "The scandal destroyed his career.",
+              "vi": "Vụ bê bối đã hủy hoại sự nghiệp của anh ta."
+            },
+            {
+              "en": "Don't let one mistake destroy your confidence.",
+              "vi": "Đừng để một lỗi sai làm tiêu tan sự tự tin của bạn."
+            }
+          ]
+        },
+        {
+          "gw": "ANIMAL",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to kill an animal, usually because it is sick or dangerous",
+          "vi": "giết (động vật bệnh/nguy hiểm)",
+          "ex": [
+            {
+              "en": "The injured horse had to be destroyed.",
+              "vi": "Con ngựa bị thương buộc phải bị giết."
+            },
+            {
+              "en": "Infected animals were destroyed.",
+              "vi": "Những con vật bị nhiễm bệnh đã bị tiêu hủy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "destruction (n)",
+    "destructive (adj)",
+    "destroyer (n)"
+  ],
+  "syn": [
+    "ruin",
+    "wreck",
+    "demolish"
+  ],
+  "opp": [
+    "build",
+    "create",
+    "repair"
+  ],
+  "note": "destroy = phá đến mức không còn dùng được; damage = làm hỏng một phần (có thể sửa)."
+}

@@ -1,0 +1,201 @@
+{
+  "w": "push",
+  "uk": "/pʊʃ/",
+  "us": "/pʊʃ/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "pushed, pushed, pushing",
+      "senses": [
+        {
+          "gw": "MOVE AWAY",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to use your hands or body to move something away from you",
+          "vi": "đẩy",
+          "ex": [
+            {
+              "en": "Push the door, don't pull it.",
+              "vi": "Đẩy cửa, đừng kéo."
+            },
+            {
+              "en": "He pushed his bike up the hill.",
+              "vi": "Anh ấy dắt (đẩy) xe đạp lên dốc."
+            },
+            {
+              "en": "Stop pushing! Wait your turn.",
+              "vi": "Đừng chen lấn! Chờ đến lượt đi."
+            }
+          ],
+          "col": [
+            {
+              "t": "push + trạng từ",
+              "w": [
+                "hard",
+                "gently",
+                "open",
+                "away"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRESS",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to press a button or switch",
+          "vi": "bấm, nhấn",
+          "ex": [
+            {
+              "en": "Push the green button to start.",
+              "vi": "Nhấn nút xanh để bắt đầu."
+            }
+          ]
+        },
+        {
+          "gw": "MOVE THROUGH",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to move forward through a group of people by pushing them",
+          "vi": "chen qua, len lỏi",
+          "ex": [
+            {
+              "en": "She pushed her way to the front.",
+              "vi": "Cô ấy chen lên phía trước."
+            }
+          ],
+          "pat": [
+            "push your way through/to sth"
+          ]
+        },
+        {
+          "gw": "PERSUADE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to try hard to persuade someone to do something",
+          "vi": "thúc ép, thúc giục",
+          "ex": [
+            {
+              "en": "My parents pushed me to study medicine.",
+              "vi": "Bố mẹ thúc ép tôi học y."
+            },
+            {
+              "en": "Don't push him too hard.",
+              "vi": "Đừng ép cậu ấy quá."
+            }
+          ],
+          "pat": [
+            "push sb to do sth",
+            "push sb into doing sth"
+          ]
+        },
+        {
+          "gw": "INCREASE/CHANGE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make something increase or change in a particular direction",
+          "vi": "đẩy (giá, mức) lên/xuống",
+          "ex": [
+            {
+              "en": "Bad weather pushed prices up.",
+              "vi": "Thời tiết xấu đẩy giá tăng lên."
+            }
+          ],
+          "pat": [
+            "push sth up/down"
+          ]
+        },
+        {
+          "gw": "PROMOTE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to try to make people accept an idea or buy a product",
+          "vi": "quảng bá, cổ xúy",
+          "ex": [
+            {
+              "en": "The company is pushing its new phone.",
+              "vi": "Công ty đang ra sức quảng bá điện thoại mới."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "push ahead/on",
+          "def": "to continue doing something with determination",
+          "vi": "tiếp tục tiến hành",
+          "ex": "They pushed ahead with the plan."
+        },
+        {
+          "p": "push sb around",
+          "def": "to tell someone what to do in a rude way",
+          "vi": "bắt nạt, sai khiến",
+          "ex": "Don't let your boss push you around."
+        },
+        {
+          "p": "push your luck",
+          "def": "to take a risk by trying to get more than you already have",
+          "vi": "được đằng chân lân đằng đầu",
+          "ex": "You got a day off – don't push your luck."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pushes",
+      "senses": [
+        {
+          "gw": "ACT OF PUSHING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the act of pushing",
+          "vi": "cú đẩy",
+          "ex": [
+            {
+              "en": "Give the door a push.",
+              "vi": "Đẩy cửa một cái."
+            }
+          ]
+        },
+        {
+          "gw": "EFFORT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a strong effort to achieve something",
+          "vi": "nỗ lực, sự thúc đẩy",
+          "ex": [
+            {
+              "en": "a push for better working conditions",
+              "vi": "nỗ lực đòi điều kiện làm việc tốt hơn"
+            }
+          ],
+          "pat": [
+            "push for sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at the push of a button",
+          "def": "very easily",
+          "vi": "chỉ bằng một nút bấm",
+          "ex": "You can order food at the push of a button."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pushy (adj)",
+    "pushed (adj)"
+  ],
+  "syn": [
+    "shove",
+    "press",
+    "urge"
+  ],
+  "opp": [
+    "pull"
+  ],
+  "note": "\"Push\" xe đạp/xe máy bằng tay tương đương \"dắt xe\" trong tiếng Việt. \"Pushy\" = hay ép người khác, tự đề cao (nghĩa xấu)."
+}

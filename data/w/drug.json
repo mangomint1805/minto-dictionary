@@ -1,0 +1,125 @@
+{
+  "w": "drug",
+  "uk": "/drʌɡ/",
+  "us": "/drʌɡ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: drugs",
+      "senses": [
+        {
+          "gw": "ILLEGAL",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an illegal substance that people take to make them feel happy or excited",
+          "vi": "ma túy, chất gây nghiện",
+          "ex": [
+            {
+              "en": "He was arrested for selling drugs.",
+              "vi": "Anh ta bị bắt vì bán ma túy."
+            },
+            {
+              "en": "The film shows the dangers of taking drugs.",
+              "vi": "Bộ phim cho thấy sự nguy hiểm của việc dùng ma túy."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + drugs",
+              "w": [
+                "take",
+                "use",
+                "sell",
+                "be on"
+              ]
+            },
+            {
+              "t": "drug + danh từ",
+              "w": [
+                "addict",
+                "dealer",
+                "abuse",
+                "use"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEDICINE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a chemical substance used as a medicine",
+          "vi": "thuốc, dược phẩm",
+          "ex": [
+            {
+              "en": "The new drug may help cancer patients.",
+              "vi": "Loại thuốc mới có thể giúp bệnh nhân ung thư."
+            },
+            {
+              "en": "The doctor prescribed a drug for her pain.",
+              "vi": "Bác sĩ kê thuốc giảm đau cho cô ấy."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + drug",
+              "w": [
+                "prescribe",
+                "develop",
+                "test"
+              ]
+            },
+            {
+              "t": "Tính từ + drug",
+              "w": [
+                "new",
+                "powerful",
+                "anti-cancer"
+              ]
+            },
+            {
+              "t": "drug + danh từ",
+              "w": [
+                "company",
+                "trial"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "drugged, drugged, drugging",
+      "senses": [
+        {
+          "gw": "GIVE DRUG",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to give someone a drug to make them sleep or become unconscious",
+          "vi": "đánh thuốc mê",
+          "ex": [
+            {
+              "en": "The thieves drugged the guard dogs.",
+              "vi": "Bọn trộm đánh thuốc mê lũ chó canh."
+            },
+            {
+              "en": "She believed her drink had been drugged.",
+              "vi": "Cô ấy tin rằng đồ uống của mình đã bị bỏ thuốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "drugstore (n)"
+  ],
+  "syn": [
+    "medicine",
+    "narcotic"
+  ],
+  "opp": [],
+  "note": "Hằng ngày nói 'thuốc chữa bệnh' nên dùng medicine; drug dễ hiểu nhầm là ma túy. Nhưng ngữ cảnh y khoa/công ty dược dùng drug bình thường."
+}

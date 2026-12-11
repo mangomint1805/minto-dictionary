@@ -1,0 +1,186 @@
+{
+  "w": "treat",
+  "uk": "/triːt/",
+  "us": "/triːt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "treated, treated, treating",
+      "senses": [
+        {
+          "gw": "DEAL WITH",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to behave towards someone or deal with something in a particular way",
+          "vi": "đối xử, đối đãi",
+          "ex": [
+            {
+              "en": "She treats her staff very well.",
+              "vi": "Cô ấy đối xử với nhân viên rất tốt."
+            },
+            {
+              "en": "Don't treat me like a child!",
+              "vi": "Đừng đối xử với tôi như trẻ con!"
+            }
+          ],
+          "pat": [
+            "treat sb well/badly",
+            "treat sb like/as sth"
+          ],
+          "col": [
+            {
+              "t": "treat sb + trạng từ",
+              "w": [
+                "well",
+                "badly",
+                "fairly",
+                "equally",
+                "with respect"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEDICAL",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to give medical care to someone or for an illness or injury",
+          "vi": "điều trị, chữa",
+          "ex": [
+            {
+              "en": "She was treated for a broken arm.",
+              "vi": "Cô ấy được điều trị gãy tay."
+            },
+            {
+              "en": "This disease can be treated with drugs.",
+              "vi": "Bệnh này có thể chữa bằng thuốc."
+            }
+          ],
+          "pat": [
+            "treat sb for sth",
+            "treat sth with sth"
+          ]
+        },
+        {
+          "gw": "CONSIDER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to consider something in a particular way",
+          "vi": "coi, xem như",
+          "ex": [
+            {
+              "en": "The police are treating the death as murder.",
+              "vi": "Cảnh sát đang xem cái chết là một vụ giết người."
+            },
+            {
+              "en": "He treated my question as a joke.",
+              "vi": "Anh ta coi câu hỏi của tôi như trò đùa."
+            }
+          ],
+          "pat": [
+            "treat sth as sth"
+          ]
+        },
+        {
+          "gw": "PAY FOR",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to buy or pay for something special for someone",
+          "vi": "đãi, khao",
+          "ex": [
+            {
+              "en": "I'll treat you to dinner.",
+              "vi": "Tôi sẽ đãi bạn bữa tối."
+            },
+            {
+              "en": "She treated herself to a new dress.",
+              "vi": "Cô ấy tự thưởng cho mình một chiếc váy mới."
+            }
+          ],
+          "pat": [
+            "treat sb to sth",
+            "treat yourself"
+          ]
+        },
+        {
+          "gw": "CHEMICAL",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to put a chemical on something to protect or clean it",
+          "vi": "xử lý (bằng hoá chất)",
+          "ex": [
+            {
+              "en": "The wood is treated to protect it from insects.",
+              "vi": "Gỗ được xử lý để chống côn trùng."
+            },
+            {
+              "en": "Waste water must be treated before it goes into the river.",
+              "vi": "Nước thải phải được xử lý trước khi xả ra sông."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: treats",
+      "senses": [
+        {
+          "gw": "SOMETHING SPECIAL",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "something special that you give someone or do for them",
+          "vi": "món quà, sự chiêu đãi, điều thú vị",
+          "ex": [
+            {
+              "en": "Let's go out for dinner – my treat.",
+              "vi": "Đi ăn tối đi – tôi khao."
+            },
+            {
+              "en": "A day at the beach is a real treat for the kids.",
+              "vi": "Một ngày ở biển là niềm vui thật sự với bọn trẻ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + treat",
+              "w": [
+                "special",
+                "real",
+                "little",
+                "birthday"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "work like a treat",
+          "def": "(UK) to work very well",
+          "vi": "hiệu quả tuyệt vời",
+          "ex": "The new medicine worked like a treat."
+        },
+        {
+          "p": "trick or treat",
+          "def": "what children say at Halloween when asking for sweets",
+          "vi": "cho kẹo hay bị ghẹo",
+          "ex": "The kids went trick or treating."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "treatment (n)",
+    "treatable (adj)",
+    "mistreat (v)"
+  ],
+  "syn": [
+    "handle",
+    "deal with",
+    "cure"
+  ],
+  "opp": [],
+  "note": "\"Đối xử với ai\" là treat sb (không cần \"with\"): ✗ treat with her well → ✓ treat her well."
+}

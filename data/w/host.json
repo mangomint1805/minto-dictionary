@@ -1,0 +1,191 @@
+{
+  "w": "host",
+  "uk": "/həʊst/",
+  "us": "/hoʊst/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hosts",
+      "senses": [
+        {
+          "gw": "AT A PARTY",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person who invites guests to a party or a meal",
+          "vi": "chủ nhà (tiếp khách), chủ tiệc",
+          "ex": [
+            {
+              "en": "Our host welcomed us at the door.",
+              "vi": "Chủ nhà đón chúng tôi ở cửa."
+            },
+            {
+              "en": "She's a wonderful host.",
+              "vi": "Cô ấy là một chủ nhà tuyệt vời."
+            }
+          ],
+          "col": [
+            {
+              "t": "host + danh từ",
+              "w": [
+                "family",
+                "country",
+                "city",
+                "nation"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON TV",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "someone who introduces guests and presents a TV or radio show",
+          "vi": "người dẫn chương trình",
+          "ex": [
+            {
+              "en": "He's the host of a popular quiz show.",
+              "vi": "Anh ấy dẫn một chương trình đố vui nổi tiếng."
+            },
+            {
+              "en": "The talk show host asked difficult questions.",
+              "vi": "Người dẫn talk show hỏi những câu khó."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + host",
+              "w": [
+                "TV",
+                "radio",
+                "talk show",
+                "game show"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EVENT PLACE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a country, city or organization that provides the place for a special event",
+          "vi": "nước/thành phố đăng cai",
+          "ex": [
+            {
+              "en": "Vietnam was the host of the SEA Games in 2021.",
+              "vi": "Việt Nam đăng cai SEA Games năm 2021."
+            },
+            {
+              "en": "The host city prepared for months.",
+              "vi": "Thành phố đăng cai đã chuẩn bị nhiều tháng."
+            }
+          ],
+          "pat": [
+            "play host to sth"
+          ]
+        },
+        {
+          "gw": "LARGE NUMBER",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "a large number of people or things",
+          "vi": "vô số, hàng loạt",
+          "ex": [
+            {
+              "en": "There's a host of reasons why I can't come.",
+              "vi": "Có cả đống lý do khiến tôi không đến được."
+            },
+            {
+              "en": "The app offers a whole host of features.",
+              "vi": "Ứng dụng có hàng loạt tính năng."
+            }
+          ],
+          "pat": [
+            "a (whole) host of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "hosted, hosted, hosting",
+      "senses": [
+        {
+          "gw": "ORGANIZE EVENT",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to provide the place and everything needed for an event, or to organize a party",
+          "vi": "tổ chức, đăng cai",
+          "ex": [
+            {
+              "en": "Which country will host the next World Cup?",
+              "vi": "Nước nào sẽ đăng cai World Cup tới?"
+            },
+            {
+              "en": "We're hosting a dinner party on Saturday.",
+              "vi": "Chúng tôi tổ chức tiệc tối vào thứ Bảy."
+            }
+          ],
+          "col": [
+            {
+              "t": "host + danh từ",
+              "w": [
+                "a party",
+                "an event",
+                "a conference",
+                "the Olympics"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRESENT SHOW",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to present a TV or radio programme",
+          "vi": "dẫn (chương trình)",
+          "ex": [
+            {
+              "en": "She hosts a morning radio show.",
+              "vi": "Cô ấy dẫn một chương trình phát thanh buổi sáng."
+            },
+            {
+              "en": "Who's hosting the awards tonight?",
+              "vi": "Ai dẫn lễ trao giải tối nay?"
+            }
+          ]
+        },
+        {
+          "gw": "WEBSITE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to store a website or data on a computer so people can access it on the internet",
+          "vi": "lưu trữ (trang web)",
+          "ex": [
+            {
+              "en": "The site is hosted in Singapore.",
+              "vi": "Trang web được lưu trữ ở Singapore."
+            },
+            {
+              "en": "We pay a company to host our website.",
+              "vi": "Chúng tôi trả tiền cho một công ty để lưu trữ trang web."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hostess (n)",
+    "hospitality (n)"
+  ],
+  "syn": [
+    "presenter",
+    "organizer",
+    "organize (v)"
+  ],
+  "opp": [
+    "guest"
+  ],
+  "note": "'host family' = gia đình bản xứ nhận học sinh ở cùng (du học). 'MC' trong tiếng Việt thường tương ứng 'host' hoặc 'presenter'."
+}

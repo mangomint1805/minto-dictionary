@@ -1,0 +1,161 @@
+{
+  "w": "wave",
+  "uk": "/weɪv/",
+  "us": "/weɪv/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "waved, waved, waving",
+      "senses": [
+        {
+          "gw": "HAND",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to raise your hand and move it from side to side to say hello or goodbye",
+          "vi": "vẫy tay",
+          "ex": [
+            {
+              "en": "She waved goodbye from the train.",
+              "vi": "Cô ấy vẫy tay tạm biệt từ trên tàu."
+            },
+            {
+              "en": "He waved at me across the street.",
+              "vi": "Anh ấy vẫy tay với tôi từ bên kia đường."
+            }
+          ],
+          "pat": [
+            "wave to/at sb",
+            "wave sb goodbye",
+            "wave goodbye to sb"
+          ]
+        },
+        {
+          "gw": "MOVE",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to move something from side to side in the air, or to move like this",
+          "vi": "vung, vẫy, phấp phới",
+          "ex": [
+            {
+              "en": "The children were waving flags.",
+              "vi": "Lũ trẻ đang vẫy cờ."
+            },
+            {
+              "en": "The flags waved in the wind.",
+              "vi": "Những lá cờ phấp phới trong gió."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: waves",
+      "senses": [
+        {
+          "gw": "WATER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a raised line of water that moves across the sea",
+          "vi": "sóng (nước)",
+          "ex": [
+            {
+              "en": "The waves were huge during the storm.",
+              "vi": "Sóng rất lớn trong cơn bão."
+            },
+            {
+              "en": "We watched the surfers riding the waves.",
+              "vi": "Chúng tôi xem những người lướt ván cưỡi sóng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + wave",
+              "w": [
+                "big",
+                "huge",
+                "giant",
+                "gentle"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HAND",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a movement of your hand from side to side",
+          "vi": "cái vẫy tay",
+          "ex": [
+            {
+              "en": "She gave us a wave as she drove off.",
+              "vi": "Cô ấy vẫy tay chào chúng tôi khi lái xe đi."
+            },
+            {
+              "en": "He answered with a wave of his hand.",
+              "vi": "Anh ấy trả lời bằng một cái vẫy tay."
+            }
+          ]
+        },
+        {
+          "gw": "SUDDEN INCREASE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a sudden increase in a feeling, activity or number of something",
+          "vi": "làn sóng, đợt",
+          "ex": [
+            {
+              "en": "a wave of protests",
+              "vi": "làn sóng biểu tình"
+            },
+            {
+              "en": "The country is having a heat wave.",
+              "vi": "Đất nước đang trải qua một đợt nắng nóng."
+            }
+          ],
+          "pat": [
+            "a wave of sth"
+          ],
+          "col": [
+            {
+              "t": "Loại",
+              "w": [
+                "heat",
+                "crime",
+                "second",
+                "new"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ENERGY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the form in which some types of energy, like sound and light, travel",
+          "vi": "sóng (vật lý)",
+          "ex": [
+            {
+              "en": "sound waves",
+              "vi": "sóng âm"
+            },
+            {
+              "en": "radio waves",
+              "vi": "sóng vô tuyến"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wavy (adj)",
+    "wavelength (n)"
+  ],
+  "syn": [
+    "gesture",
+    "surge"
+  ],
+  "opp": []
+}

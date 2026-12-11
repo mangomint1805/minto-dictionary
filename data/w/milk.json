@@ -1,0 +1,143 @@
+{
+  "w": "milk",
+  "uk": "/mɪlk/",
+  "us": "/mɪlk/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DRINK",
+          "lv": "A1",
+          "gram": "[U]",
+          "def": "the white liquid produced by cows, goats, etc. that people drink",
+          "vi": "sữa",
+          "ex": [
+            {
+              "en": "Do you take milk in your coffee?",
+              "vi": "Bạn có cho sữa vào cà phê không?"
+            },
+            {
+              "en": "I drink a glass of milk every morning.",
+              "vi": "Sáng nào tôi cũng uống một ly sữa."
+            },
+            {
+              "en": "We've run out of milk.",
+              "vi": "Nhà mình hết sữa rồi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + milk",
+              "w": [
+                "fresh",
+                "cow's",
+                "skimmed",
+                "soy",
+                "condensed"
+              ]
+            },
+            {
+              "t": "milk + danh từ",
+              "w": [
+                "tea",
+                "chocolate",
+                "carton",
+                "powder"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FROM MOTHER",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the white liquid that a woman or female animal produces to feed her babies",
+          "vi": "sữa (mẹ)",
+          "ex": [
+            {
+              "en": "Breast milk is best for babies.",
+              "vi": "Sữa mẹ là tốt nhất cho em bé."
+            },
+            {
+              "en": "The puppies drink their mother's milk.",
+              "vi": "Những chú chó con bú sữa mẹ."
+            }
+          ]
+        },
+        {
+          "gw": "FROM PLANTS",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a white liquid from some plants and nuts",
+          "vi": "nước cốt, sữa (thực vật)",
+          "ex": [
+            {
+              "en": "Add coconut milk to the curry.",
+              "vi": "Cho nước cốt dừa vào món cà ri."
+            },
+            {
+              "en": "I prefer almond milk.",
+              "vi": "Tôi thích sữa hạnh nhân hơn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "it's no use crying over spilt milk",
+          "def": "there is no point being upset about something that cannot be changed",
+          "vi": "chuyện đã rồi, tiếc cũng chẳng được gì",
+          "ex": "I failed the test, but it's no use crying over spilt milk."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "milks, milked, milking",
+      "senses": [
+        {
+          "gw": "GET MILK",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to take milk from a cow, goat, etc.",
+          "vi": "vắt sữa",
+          "ex": [
+            {
+              "en": "The farmer milks the cows twice a day.",
+              "vi": "Người nông dân vắt sữa bò hai lần một ngày."
+            },
+            {
+              "en": "Have you ever milked a goat?",
+              "vi": "Bạn đã bao giờ vắt sữa dê chưa?"
+            }
+          ]
+        },
+        {
+          "gw": "USE UNFAIRLY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to get as much money or advantage as possible from a situation, often unfairly",
+          "vi": "bòn rút, khai thác triệt để",
+          "ex": [
+            {
+              "en": "He milked the company for every penny.",
+              "vi": "Hắn bòn rút công ty từng đồng."
+            },
+            {
+              "en": "The media milked the story for weeks.",
+              "vi": "Truyền thông khai thác câu chuyện suốt nhiều tuần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "milky (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Milk là danh từ không đếm được: \"a glass/carton/bottle of milk\", KHÔNG \"a milk\" hay \"milks\". Sữa đặc = condensed milk."
+}

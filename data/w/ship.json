@@ -1,0 +1,123 @@
+{
+  "w": "ship",
+  "uk": "/ʃɪp/",
+  "us": "/ʃɪp/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ships",
+      "senses": [
+        {
+          "gw": "BOAT",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a large boat that carries people or goods by sea",
+          "vi": "tàu, tàu thuỷ",
+          "ex": [
+            {
+              "en": "The ship sailed from Hai Phong to Singapore.",
+              "vi": "Con tàu đi từ Hải Phòng tới Singapore."
+            },
+            {
+              "en": "They travelled by ship.",
+              "vi": "Họ đi bằng tàu thuỷ."
+            }
+          ],
+          "pat": [
+            "by ship",
+            "on (board) a ship"
+          ],
+          "col": [
+            {
+              "t": "Động từ + ship",
+              "w": [
+                "board",
+                "sail",
+                "sink",
+                "launch"
+              ]
+            },
+            {
+              "t": "Danh từ + ship",
+              "w": [
+                "cargo",
+                "cruise",
+                "passenger",
+                "war"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "jump ship",
+          "def": "to leave an organization suddenly, especially to join a competitor",
+          "vi": "nhảy việc, bỏ đi (sang chỗ khác)",
+          "ex": "Two managers jumped ship to a rival company."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "shipped, shipped, shipping",
+      "senses": [
+        {
+          "gw": "SEND",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to send goods somewhere, by ship, plane, truck, etc.",
+          "vi": "gửi, vận chuyển (hàng)",
+          "ex": [
+            {
+              "en": "We ship orders all over the world.",
+              "vi": "Chúng tôi giao hàng khắp thế giới."
+            },
+            {
+              "en": "The books were shipped from the US.",
+              "vi": "Sách được chuyển từ Mỹ sang."
+            }
+          ],
+          "pat": [
+            "ship sth to sb/somewhere"
+          ]
+        },
+        {
+          "gw": "SELL",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to be available to buy, or to make a product available",
+          "vi": "phát hành, tung ra (sản phẩm)",
+          "ex": [
+            {
+              "en": "The new game ships next month.",
+              "vi": "Trò chơi mới phát hành vào tháng sau."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "ship sb off",
+          "def": "to send someone somewhere, especially when they do not want to go",
+          "vi": "tống đi, gửi đi",
+          "ex": "They shipped him off to boarding school."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shipping (n)",
+    "shipment (n)",
+    "shipyard (n)"
+  ],
+  "syn": [
+    "boat",
+    "vessel",
+    "send",
+    "deliver"
+  ],
+  "opp": [],
+  "note": "ship thường to hơn boat. Động từ ship không chỉ là gửi bằng tàu mà là gửi hàng nói chung; \"shipping fee\" = phí vận chuyển (người Việt hay gọi \"phí ship\")."
+}

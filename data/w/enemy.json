@@ -1,0 +1,105 @@
+{
+  "w": "enemy",
+  "uk": "/ˈen.ə.mi/",
+  "us": "/ˈen.ə.mi/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: enemies",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person who hates you or wants to harm you",
+          "vi": "kẻ thù, kẻ địch",
+          "ex": [
+            {
+              "en": "He made a lot of enemies in politics.",
+              "vi": "Ông ấy gây thù chuốc oán với nhiều người trong chính trường."
+            },
+            {
+              "en": "They used to be enemies, but now they're friends.",
+              "vi": "Họ từng là kẻ thù nhưng giờ thành bạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + enemy",
+              "w": [
+                "make",
+                "have",
+                "defeat",
+                "fight"
+              ]
+            },
+            {
+              "t": "Tính từ + enemy",
+              "w": [
+                "old",
+                "bitter",
+                "common",
+                "worst"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN WAR",
+          "lv": "B2",
+          "gram": "the enemy [S, + sing/pl verb]",
+          "def": "the country or army that you are fighting in a war",
+          "vi": "quân địch, phe địch",
+          "ex": [
+            {
+              "en": "The enemy attacked at night.",
+              "vi": "Quân địch tấn công vào ban đêm."
+            }
+          ],
+          "col": [
+            {
+              "t": "enemy + danh từ",
+              "w": [
+                "forces",
+                "soldiers",
+                "territory",
+                "attack"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HARMFUL THING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "something that harms or stops something else",
+          "vi": "kẻ thù, thứ có hại",
+          "ex": [
+            {
+              "en": "Sugar is the enemy of healthy teeth.",
+              "vi": "Đường là kẻ thù của hàm răng khỏe mạnh."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be your own worst enemy",
+          "def": "to cause your own problems",
+          "vi": "tự hại chính mình",
+          "ex": "He's his own worst enemy – he never listens."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "opponent",
+    "rival"
+  ],
+  "opp": [
+    "friend",
+    "ally"
+  ]
+}

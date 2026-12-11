@@ -1,0 +1,131 @@
+{
+  "w": "crime",
+  "uk": "/kraɪm/",
+  "us": "/kraɪm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: crimes",
+      "senses": [
+        {
+          "gw": "ILLEGAL ACTS",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "illegal activities in general",
+          "vi": "tội phạm, tình trạng phạm tội",
+          "ex": [
+            {
+              "en": "Crime in the city has fallen this year.",
+              "vi": "Tình trạng tội phạm trong thành phố đã giảm năm nay."
+            },
+            {
+              "en": "The government promised to fight crime.",
+              "vi": "Chính phủ hứa sẽ đấu tranh chống tội phạm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + crime",
+              "w": [
+                "fight",
+                "reduce",
+                "prevent",
+                "tackle"
+              ]
+            },
+            {
+              "t": "Tính từ + crime",
+              "w": [
+                "violent",
+                "serious",
+                "organized",
+                "online"
+              ]
+            },
+            {
+              "t": "crime + danh từ",
+              "w": [
+                "rate",
+                "scene",
+                "prevention"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ONE ACT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "an action that is against the law",
+          "vi": "tội, tội ác",
+          "ex": [
+            {
+              "en": "He committed a crime and went to prison.",
+              "vi": "Anh ta phạm tội và phải vào tù."
+            },
+            {
+              "en": "Stealing a car is a serious crime.",
+              "vi": "Ăn trộm xe hơi là một tội nghiêm trọng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + crime",
+              "w": [
+                "commit",
+                "report",
+                "solve",
+                "investigate"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WRONG ACT",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "an action that is wrong or silly, but not illegal",
+          "vi": "điều tội lỗi, việc làm đáng trách",
+          "ex": [
+            {
+              "en": "It's a crime to waste so much food.",
+              "vi": "Phí phạm nhiều thức ăn như vậy thật là tội lỗi."
+            },
+            {
+              "en": "It would be a crime to stay inside on such a sunny day.",
+              "vi": "Ngồi trong nhà vào một ngày nắng đẹp thế này thì thật uổng."
+            }
+          ],
+          "pat": [
+            "it's a crime to do sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "a life of crime",
+          "def": "a way of living in which someone commits crimes",
+          "vi": "con đường phạm tội",
+          "ex": "He turned to a life of crime after losing his job."
+        },
+        {
+          "p": "partner in crime",
+          "def": "someone who helps you do something, often something naughty",
+          "vi": "đồng phạm (thường đùa: bạn đồng hành nghịch ngợm)",
+          "ex": "My sister was my partner in crime when we were kids."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "criminal (n, adj)",
+    "criminally (adv)"
+  ],
+  "syn": [
+    "offence",
+    "wrongdoing"
+  ],
+  "opp": [],
+  "note": "Động từ đi với crime là COMMIT (commit a crime), KHÔNG 'do a crime' hay 'make a crime'."
+}

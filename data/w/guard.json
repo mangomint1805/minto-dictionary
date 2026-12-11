@@ -1,0 +1,200 @@
+{
+  "w": "guard",
+  "uk": "/ɡɑːd/",
+  "us": "/ɡɑːrd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: guards",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "someone whose job is to protect a place or person, or to stop prisoners escaping",
+          "vi": "người bảo vệ, lính gác",
+          "ex": [
+            {
+              "en": "A security guard stopped us at the door.",
+              "vi": "Một nhân viên bảo vệ chặn chúng tôi ở cửa."
+            },
+            {
+              "en": "The prison guards searched every cell.",
+              "vi": "Cai ngục khám xét từng phòng giam."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + guard",
+              "w": [
+                "security",
+                "prison",
+                "border",
+                "armed",
+                "body"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WATCHING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the act of watching someone or something to protect or control them",
+          "vi": "sự canh gác, canh phòng",
+          "ex": [
+            {
+              "en": "Soldiers were on guard outside the palace.",
+              "vi": "Binh lính canh gác bên ngoài cung điện."
+            },
+            {
+              "en": "The prisoner was kept under guard.",
+              "vi": "Tù nhân bị canh giữ chặt chẽ."
+            }
+          ],
+          "pat": [
+            "on guard",
+            "under guard",
+            "stand guard"
+          ]
+        },
+        {
+          "gw": "PROTECTION",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a piece of equipment that covers something to protect it or to protect people",
+          "vi": "đồ bảo hộ, tấm che",
+          "ex": [
+            {
+              "en": "Football players wear shin guards.",
+              "vi": "Cầu thủ bóng đá đeo bọc ống quyển."
+            },
+            {
+              "en": "The machine has a safety guard.",
+              "vi": "Máy có tấm che an toàn."
+            }
+          ]
+        },
+        {
+          "gw": "TRAIN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(UK) someone who is in charge of a train and its passengers",
+          "vi": "nhân viên soát vé tàu, trưởng tàu",
+          "ex": [
+            {
+              "en": "The guard blew his whistle and the train left.",
+              "vi": "Nhân viên tàu thổi còi và tàu chạy."
+            },
+            {
+              "en": "Ask the guard if you need help.",
+              "vi": "Hãy hỏi nhân viên tàu nếu cần giúp."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be on your guard",
+          "def": "to be careful and ready to deal with a problem",
+          "vi": "cảnh giác, đề phòng",
+          "ex": "Be on your guard against pickpockets."
+        },
+        {
+          "p": "catch sb off guard",
+          "def": "to surprise someone when they are not ready",
+          "vi": "làm ai bất ngờ, trở tay không kịp",
+          "ex": "His question caught me off guard."
+        },
+        {
+          "p": "let your guard down",
+          "def": "to relax and stop being careful",
+          "vi": "mất cảnh giác",
+          "ex": "Don't let your guard down in the last minutes of the game."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "guarded, guarded, guarding",
+      "senses": [
+        {
+          "gw": "PROTECT",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to protect someone or something from attack or danger",
+          "vi": "canh gác, bảo vệ",
+          "ex": [
+            {
+              "en": "Two soldiers guard the entrance.",
+              "vi": "Hai người lính canh lối vào."
+            },
+            {
+              "en": "The dog guards the house at night.",
+              "vi": "Con chó canh nhà vào ban đêm."
+            }
+          ],
+          "pat": [
+            "guard sb/sth against/from sth"
+          ]
+        },
+        {
+          "gw": "PREVENT ESCAPE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to watch someone to stop them escaping",
+          "vi": "canh giữ",
+          "ex": [
+            {
+              "en": "The prisoners were guarded day and night.",
+              "vi": "Tù nhân bị canh giữ ngày đêm."
+            },
+            {
+              "en": "Police guarded the suspect in hospital.",
+              "vi": "Cảnh sát canh giữ nghi phạm ở bệnh viện."
+            }
+          ]
+        },
+        {
+          "gw": "KEEP SECRET",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to keep information secret or protect something carefully",
+          "vi": "giữ kín, giữ gìn",
+          "ex": [
+            {
+              "en": "She closely guarded her privacy.",
+              "vi": "Cô ấy giữ gìn đời tư rất kỹ."
+            },
+            {
+              "en": "It's a closely guarded secret.",
+              "vi": "Đó là một bí mật được giữ kín."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "guard against sth",
+          "def": "to try to prevent something bad from happening",
+          "vi": "đề phòng, phòng ngừa",
+          "ex": "Wash your hands to guard against infection."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "guardian (n)",
+    "guarded (adj)",
+    "safeguard (v, n)"
+  ],
+  "syn": [
+    "protect",
+    "defend",
+    "watch",
+    "sentry"
+  ],
+  "opp": [],
+  "note": "Phát âm /ɡɑːd/, chữ \"u\" câm. guard (người gác, canh gác) ≠ guide (hướng dẫn viên)."
+}

@@ -1,0 +1,147 @@
+{
+  "w": "command",
+  "uk": "/kəˈmɑːnd/",
+  "us": "/kəˈmænd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: commands",
+      "senses": [
+        {
+          "gw": "ORDER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an order, especially one given by someone in authority",
+          "vi": "mệnh lệnh",
+          "ex": [
+            {
+              "en": "The soldiers obeyed the officer's command.",
+              "vi": "Những người lính tuân theo mệnh lệnh của sĩ quan."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + command",
+              "w": [
+                "give",
+                "obey",
+                "follow",
+                "issue"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONTROL",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "control of people or a situation",
+          "vi": "sự chỉ huy, quyền kiểm soát",
+          "ex": [
+            {
+              "en": "Who is in command here?",
+              "vi": "Ai chỉ huy ở đây?"
+            },
+            {
+              "en": "He took command of the army.",
+              "vi": "Ông ấy nắm quyền chỉ huy quân đội."
+            }
+          ],
+          "pat": [
+            "in command (of sth)",
+            "take command of sth"
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an instruction given to a computer",
+          "vi": "lệnh (máy tính)",
+          "ex": [
+            {
+              "en": "Type the command and press Enter.",
+              "vi": "Gõ lệnh rồi nhấn Enter."
+            }
+          ]
+        },
+        {
+          "gw": "KNOWLEDGE",
+          "lv": "C1",
+          "gram": "[S or U]",
+          "def": "knowledge of a subject or skill in using it",
+          "vi": "sự thông thạo",
+          "ex": [
+            {
+              "en": "She has a good command of English.",
+              "vi": "Cô ấy thông thạo tiếng Anh."
+            }
+          ],
+          "pat": [
+            "a good/excellent command of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "commanded, commanded, commanding",
+      "senses": [
+        {
+          "gw": "ORDER",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to give someone an order",
+          "vi": "ra lệnh",
+          "ex": [
+            {
+              "en": "The general commanded his men to attack.",
+              "vi": "Vị tướng ra lệnh cho quân lính tấn công."
+            }
+          ],
+          "pat": [
+            "command sb to do sth"
+          ]
+        },
+        {
+          "gw": "LEAD",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to be in charge of a group, especially soldiers",
+          "vi": "chỉ huy",
+          "ex": [
+            {
+              "en": "He commanded a unit of 200 soldiers.",
+              "vi": "Ông chỉ huy một đơn vị 200 lính."
+            }
+          ]
+        },
+        {
+          "gw": "DESERVE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to deserve and get respect or attention",
+          "vi": "nhận được, giành được (sự tôn trọng…)",
+          "ex": [
+            {
+              "en": "She commands great respect from her staff.",
+              "vi": "Bà ấy rất được nhân viên kính trọng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "commander (n)",
+    "commanding (adj)"
+  ],
+  "syn": [
+    "order",
+    "instruction",
+    "control"
+  ],
+  "opp": [],
+  "note": "\"a good command of English\" là cụm rất hay gặp trong CV, có nghĩa là thông thạo tiếng Anh."
+}

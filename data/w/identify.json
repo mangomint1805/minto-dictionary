@@ -1,0 +1,94 @@
+{
+  "w": "identify",
+  "uk": "/aɪˈden.tɪ.faɪ/",
+  "us": "/aɪˈden.t̬ə.faɪ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "identified, identified, identifying",
+      "senses": [
+        {
+          "gw": "RECOGNIZE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to recognize someone or something and say who or what they are",
+          "vi": "nhận ra, nhận dạng",
+          "ex": [
+            {
+              "en": "Can you identify the man in this photo?",
+              "vi": "Bạn có nhận ra người đàn ông trong bức ảnh này không?"
+            },
+            {
+              "en": "The victim has not yet been identified.",
+              "vi": "Danh tính nạn nhân vẫn chưa được xác định."
+            }
+          ],
+          "pat": [
+            "identify sb/sth as sb/sth"
+          ]
+        },
+        {
+          "gw": "FIND",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to find or discover something",
+          "vi": "xác định, tìm ra",
+          "ex": [
+            {
+              "en": "We need to identify the cause of the problem.",
+              "vi": "Chúng ta cần xác định nguyên nhân của vấn đề."
+            },
+            {
+              "en": "Scientists have identified a new virus.",
+              "vi": "Các nhà khoa học đã phát hiện một loại virus mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "identify + danh từ",
+              "w": [
+                "the cause",
+                "the problem",
+                "the need",
+                "risks"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FEEL SIMILAR",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to feel that you understand and share someone's feelings",
+          "vi": "đồng cảm, thấy mình giống",
+          "ex": [
+            {
+              "en": "Many teenagers identify with the main character.",
+              "vi": "Nhiều thanh thiếu niên thấy mình giống nhân vật chính."
+            },
+            {
+              "en": "I can really identify with her problems.",
+              "vi": "Tôi thực sự đồng cảm với những khó khăn của cô ấy."
+            }
+          ],
+          "pat": [
+            "identify with sb/sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "identity (n)",
+    "identification (n)",
+    "identifiable (adj)"
+  ],
+  "syn": [
+    "recognize",
+    "name",
+    "pinpoint",
+    "determine"
+  ],
+  "opp": []
+}

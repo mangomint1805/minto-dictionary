@@ -1,0 +1,98 @@
+{
+  "w": "farm",
+  "uk": "/fɑːm/",
+  "us": "/fɑːrm/",
+  "lv": "A1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: farms",
+      "senses": [
+        {
+          "gw": "LAND",
+          "lv": "A1",
+          "gram": "[C]",
+          "def": "an area of land with buildings, used for growing crops or keeping animals",
+          "vi": "nông trại, trang trại",
+          "ex": [
+            {
+              "en": "My grandparents live on a farm in the countryside.",
+              "vi": "Ông bà tôi sống ở một trang trại ở nông thôn."
+            },
+            {
+              "en": "They keep cows and chickens on the farm.",
+              "vi": "Họ nuôi bò và gà ở trang trại."
+            }
+          ],
+          "pat": [
+            "on a farm"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + farm",
+              "w": [
+                "dairy",
+                "fish",
+                "pig",
+                "chicken",
+                "wind"
+              ]
+            },
+            {
+              "t": "Động từ + farm",
+              "w": [
+                "run",
+                "own",
+                "work on",
+                "live on"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "farmed, farmed, farming",
+      "senses": [
+        {
+          "gw": "GROW / KEEP",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to grow crops or keep animals on a piece of land",
+          "vi": "làm nông, canh tác, chăn nuôi",
+          "ex": [
+            {
+              "en": "His family has farmed this land for 100 years.",
+              "vi": "Gia đình anh ấy đã canh tác mảnh đất này 100 năm."
+            },
+            {
+              "en": "Fish are farmed in large ponds.",
+              "vi": "Cá được nuôi trong những ao lớn."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "farm sth out",
+          "def": "to send work to other people or companies to do",
+          "vi": "giao (việc) cho bên ngoài làm",
+          "ex": "We farm out the printing to another company."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "farmer (n)",
+    "farming (n)",
+    "farmland (n)",
+    "farmhouse (n)"
+  ],
+  "syn": [
+    "ranch",
+    "plantation"
+  ],
+  "opp": [],
+  "note": "Dùng giới từ \"on\": live/work ON a farm (không dùng \"in a farm\")."
+}
