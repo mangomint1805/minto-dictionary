@@ -11,6 +11,11 @@ window.MD_NEWS = [
     'Từ viết kiểu Anh hay kiểu Mỹ (như paycheque/paycheck, organisational/organizational) gõ cách nào cũng ra cùng một trang.',
     'Mỗi từ có nghĩa theo bậc CEFR, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
   ] },
+  { id: '2026-12-11h', date: '11/12/2026', title: 'Thêm từ theo chủ đề: tiền bạc, công việc, gia đình, tính cách', items: [
+    'Thêm khoảng 250 từ hay gặp trong đời sống và công việc, như deficit, shortlist, long-term, splurge, haggle, rip-off, babysitter, son-in-law, light-hearted, two-faced, frugal, awesome.',
+    'Nhiều từ ghép có gạch nối (well-off, sold-out, check-in…) giờ tra được đúng như cách viết.',
+    'Từ nào cũng có ví dụ kèm dịch và phát âm giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-11g', date: '11/12/2026', title: 'Thêm các từ nhỏ dùng nhiều nhất', items: [
     'Thêm mục đầy đủ cho những từ gặp trong hầu như mọi câu: a, an, to, of, in, on, at, by, as, it, he, we, us, I, me, my, no, or, so, if, up.',
     'Thêm Mr, Mrs, Ms, Dr, TV, etc., oh, hi, bye và khoảng 500 từ khác hay gặp trong các câu ví dụ của từ điển, như accent, forever, puppy, nonsense, revenge, useless, despair, heir, temptation, tragic, ironic.',

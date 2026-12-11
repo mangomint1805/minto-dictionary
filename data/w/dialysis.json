@@ -1,0 +1,58 @@
+{
+  "w": "dialysis",
+  "uk": "/daɪˈæl.ə.sɪs/",
+  "us": "/daɪˈæl.ə.sɪs/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "MEDICAL TREATMENT",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a medical treatment that uses a machine to clean the blood of people whose kidneys do not work properly",
+          "vi": "lọc máu, chạy thận nhân tạo",
+          "ex": [
+            {
+              "en": "My grandfather has dialysis three times a week.",
+              "vi": "Ông tôi chạy thận ba lần một tuần."
+            },
+            {
+              "en": "She has been on dialysis since her kidneys failed.",
+              "vi": "Cô ấy phải lọc máu từ khi bị suy thận."
+            },
+            {
+              "en": "The hospital opened a new dialysis unit last year.",
+              "vi": "Năm ngoái bệnh viện mở một khoa lọc máu mới."
+            }
+          ],
+          "pat": [
+            "be on dialysis",
+            "have/undergo dialysis"
+          ],
+          "col": [
+            {
+              "t": "Danh từ ghép",
+              "w": [
+                "dialysis machine",
+                "dialysis patient",
+                "dialysis unit",
+                "dialysis centre"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dialyse (v)"
+  ],
+  "syn": [
+    "haemodialysis"
+  ],
+  "opp": [],
+  "note": "\"Chạy thận\" trong tiếng Việt chính là dialysis (không nói \"run kidney\"). Trọng âm rơi vào âm tiết thứ hai: di-A-ly-sis."
+}

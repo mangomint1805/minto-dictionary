@@ -1,0 +1,79 @@
+{
+  "w": "barter",
+  "uk": "/ˈbɑː.tər/",
+  "us": "/ˈbɑːr.t̬ɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bartered, bartered, bartering",
+      "senses": [
+        {
+          "gw": "EXCHANGE",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to exchange goods or services for other goods or services, without using money",
+          "vi": "trao đổi hàng (lấy hàng), đổi chác",
+          "ex": [
+            {
+              "en": "The farmers bartered rice for tools.",
+              "vi": "Nông dân đổi gạo lấy dụng cụ."
+            },
+            {
+              "en": "In the past, people often bartered instead of using coins.",
+              "vi": "Ngày xưa người ta thường đổi chác thay vì dùng tiền xu."
+            },
+            {
+              "en": "I bartered my old guitar with a friend for a bike.",
+              "vi": "Tôi đổi cây đàn guitar cũ với một người bạn để lấy chiếc xe đạp."
+            }
+          ],
+          "pat": [
+            "barter sth for sth",
+            "barter (with sb)"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SYSTEM",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the system of exchanging goods or services instead of paying money",
+          "vi": "sự trao đổi hàng hóa (không dùng tiền)",
+          "ex": [
+            {
+              "en": "Before money existed, trade was based on barter.",
+              "vi": "Trước khi có tiền, buôn bán dựa trên việc đổi hàng."
+            },
+            {
+              "en": "The island still has a barter economy.",
+              "vi": "Hòn đảo vẫn còn nền kinh tế trao đổi hàng hóa."
+            }
+          ],
+          "col": [
+            {
+              "t": "barter + danh từ",
+              "w": [
+                "system",
+                "economy",
+                "trade"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "exchange",
+    "trade",
+    "swap"
+  ],
+  "opp": [],
+  "note": "Đừng nhầm barter (đổi hàng lấy hàng) với bargain (mặc cả, trả giá)."
+}

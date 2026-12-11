@@ -1,0 +1,118 @@
+{
+  "w": "generic",
+  "uk": "/dʒəˈner.ɪk/",
+  "us": "/dʒəˈner.ɪk/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "GENERAL",
+          "lv": "C1",
+          "def": "relating to a whole group of similar things, not to one particular thing",
+          "vi": "chung, tổng quát",
+          "ex": [
+            {
+              "en": "\"Furniture\" is a generic term for tables, chairs, beds, and so on.",
+              "vi": "\"Furniture\" là từ chung chỉ bàn, ghế, giường, v.v."
+            },
+            {
+              "en": "The software sends generic error messages that don't help users.",
+              "vi": "Phần mềm hiện thông báo lỗi chung chung, không giúp gì cho người dùng."
+            }
+          ],
+          "col": [
+            {
+              "t": "generic + danh từ",
+              "w": [
+                "term",
+                "name",
+                "category",
+                "message"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NO BRAND",
+          "lv": "C1",
+          "def": "not sold with a famous brand name and therefore usually cheaper",
+          "vi": "không có thương hiệu, (thuốc) gốc/generic",
+          "ex": [
+            {
+              "en": "Generic medicines work just as well as brand-name ones.",
+              "vi": "Thuốc generic có tác dụng tốt không kém thuốc biệt dược."
+            },
+            {
+              "en": "We save money by buying generic products at the supermarket.",
+              "vi": "Chúng tôi tiết kiệm bằng cách mua hàng không thương hiệu ở siêu thị."
+            }
+          ],
+          "col": [
+            {
+              "t": "generic + danh từ",
+              "w": [
+                "drug",
+                "medicine",
+                "product",
+                "brand",
+                "version"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT SPECIAL",
+          "lv": "C2",
+          "def": "ordinary and lacking anything special or interesting",
+          "vi": "chung chung, nhạt nhòa",
+          "ex": [
+            {
+              "en": "Avoid generic answers like \"I want to improve myself\" in your interview.",
+              "vi": "Trong buổi phỏng vấn, tránh những câu trả lời chung chung như \"Tôi muốn hoàn thiện bản thân\"."
+            },
+            {
+              "en": "The hotel room was clean but rather generic.",
+              "vi": "Phòng khách sạn sạch sẽ nhưng khá nhạt nhòa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: generics",
+      "senses": [
+        {
+          "gw": "MEDICINE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a medicine or product that is sold without a brand name",
+          "vi": "thuốc generic, hàng không thương hiệu",
+          "ex": [
+            {
+              "en": "Doctors are encouraged to prescribe generics to cut costs.",
+              "vi": "Bác sĩ được khuyến khích kê thuốc generic để giảm chi phí."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "generically (adv)"
+  ],
+  "syn": [
+    "general",
+    "unbranded",
+    "common",
+    "standard"
+  ],
+  "opp": [
+    "specific",
+    "particular",
+    "branded"
+  ],
+  "note": "Đừng nhầm generic /dʒəˈner.ɪk/ (chung, không thương hiệu) với genetic /dʒəˈnet.ɪk/ (thuộc về gen)."
+}
