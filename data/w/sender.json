@@ -1,0 +1,71 @@
+{
+  "w": "sender",
+  "uk": "/ˈsen.dər/",
+  "us": "/ˈsen.dɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: senders",
+      "senses": [
+        {
+          "gw": "PERSON WHO SENDS",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the person who sends a letter, parcel, email or message",
+          "vi": "người gửi",
+          "ex": [
+            {
+              "en": "If the parcel cannot be delivered, it will be returned to the sender.",
+              "vi": "Nếu không giao được, bưu kiện sẽ được trả lại cho người gửi."
+            },
+            {
+              "en": "Don't open attachments from unknown senders.",
+              "vi": "Đừng mở tệp đính kèm từ người gửi lạ."
+            },
+            {
+              "en": "Write the sender's address on the back of the envelope.",
+              "vi": "Ghi địa chỉ người gửi ở mặt sau phong bì."
+            }
+          ],
+          "col": [
+            {
+              "t": "sender's + danh từ",
+              "w": [
+                "address",
+                "name",
+                "details"
+              ]
+            },
+            {
+              "t": "Động từ + to the sender",
+              "w": [
+                "return",
+                "reply",
+                "send back"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "return to sender",
+          "def": "written on a letter or parcel to show it should go back to the person who sent it",
+          "vi": "hoàn trả người gửi",
+          "ex": "The letter came back marked 'return to sender'."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "send (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "recipient",
+    "receiver",
+    "addressee"
+  ],
+  "note": "Trong TOEIC (Part 7 email, thư), câu hỏi 'Who is the sender?' / 'What is the purpose of the sender?' rất hay gặp. Người nhận là recipient hoặc receiver."
+}

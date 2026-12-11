@@ -1,0 +1,111 @@
+{
+  "w": "seller",
+  "uk": "/ˈsel.ər/",
+  "us": "/ˈsel.ɚ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sellers",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person or company that sells something",
+          "vi": "người bán, bên bán",
+          "ex": [
+            {
+              "en": "The seller agreed to lower the price of the house.",
+              "vi": "Người bán đồng ý hạ giá căn nhà."
+            },
+            {
+              "en": "Check the seller's reviews before you buy online.",
+              "vi": "Hãy xem đánh giá của người bán trước khi mua hàng trên mạng."
+            },
+            {
+              "en": "He's a flower seller at the night market.",
+              "vi": "Anh ấy bán hoa ở chợ đêm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + seller",
+              "w": [
+                "online",
+                "private",
+                "street",
+                "reliable"
+              ]
+            },
+            {
+              "t": "danh từ + seller",
+              "w": [
+                "flower",
+                "ticket",
+                "book"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRODUCT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a product that sells in a particular way",
+          "vi": "món hàng bán (chạy/ế…)",
+          "ex": [
+            {
+              "en": "This model is our biggest seller.",
+              "vi": "Mẫu này là mặt hàng bán chạy nhất của chúng tôi."
+            },
+            {
+              "en": "The new flavour has been a slow seller.",
+              "vi": "Hương vị mới bán khá chậm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + seller",
+              "w": [
+                "big",
+                "top",
+                "good",
+                "slow"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "best-seller / bestseller",
+          "def": "a book or product that a very large number of people buy",
+          "vi": "sách/sản phẩm bán chạy nhất",
+          "ex": "Her first novel became an international best-seller."
+        },
+        {
+          "p": "seller's market",
+          "def": "a situation in which there are more buyers than things to buy, so sellers can ask high prices",
+          "vi": "thị trường có lợi cho người bán",
+          "ex": "With so few houses for sale, it's a seller's market."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sell (v)",
+    "sale (n)",
+    "best-selling (adj)"
+  ],
+  "syn": [
+    "vendor",
+    "dealer",
+    "retailer",
+    "supplier"
+  ],
+  "opp": [
+    "buyer",
+    "purchaser"
+  ]
+}

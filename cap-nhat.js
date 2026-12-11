@@ -14,8 +14,8 @@ window.MD_NEWS = [
     'Mỗi nghĩa có dòng "từ · loại từ · (NGHĨA CHÍNH)", nhãn bậc A1–C1, định nghĩa in đậm và ví dụ gạch đầu dòng, bên dưới có bản dịch.',
     'Cấu trúc câu và từ hay đi kèm gom vào khung màu kem, bấm dấu − / + để thu gọn hoặc mở ra.'
   ] },
-  { id: '2026-12-11-kenh', date: '11/12/2026', title: 'Thêm 571 từ ít gặp hơn trong đề Cambridge', items: [
-    'Song song với đợt thêm từ thông dụng, từ điển có thêm 571 từ hay xuất hiện trong bài đọc, bài nghe của đề Cambridge: souvenir, refrigerator, workplace, backpack, password, intersection, masterpiece…',
+  { id: '2026-12-11-kenh', date: '11/12/2026', title: 'Thêm 1.606 từ hay gặp trong đề Cambridge', items: [
+    'Song song với đợt thêm từ thông dụng, từ điển có thêm 1.606 từ hay xuất hiện trong bài đọc, bài nghe của đề Cambridge: souvenir, pedestrian, postpone, spreadsheet, umbrella, sustainability, resilience, masterpiece…',
     'Mỗi từ có đủ nghĩa theo bậc CEFR, ví dụ kèm dịch, cấu trúc và từ hay đi kèm, nghe được giọng Anh và giọng Mỹ.'
   ] },
   { id: '2026-12-11f', date: '11/12/2026', title: 'Đang thêm từ thông dụng lên gần 7.000 từ', items: [

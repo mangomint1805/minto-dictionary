@@ -1,0 +1,91 @@
+{
+  "w": "unlock",
+  "uk": "/ʌnˈlɒk/",
+  "us": "/ʌnˈlɑːk/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "unlocked, unlocked, unlocking",
+      "senses": [
+        {
+          "gw": "OPEN WITH KEY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to open the lock of a door, box, etc., usually with a key",
+          "vi": "mở khóa",
+          "ex": [
+            {
+              "en": "I couldn't unlock the door because I had the wrong key.",
+              "vi": "Tôi không mở khóa cửa được vì cầm nhầm chìa."
+            },
+            {
+              "en": "The manager unlocks the office at 7:30 every morning.",
+              "vi": "Quản lý mở khóa văn phòng lúc 7 giờ 30 mỗi sáng."
+            }
+          ]
+        },
+        {
+          "gw": "DEVICE",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to make a phone, computer, etc. ready to use, for example by entering a password or using your fingerprint",
+          "vi": "mở khóa (điện thoại, máy tính…)",
+          "ex": [
+            {
+              "en": "You can unlock the phone with your face.",
+              "vi": "Bạn có thể mở khóa điện thoại bằng khuôn mặt."
+            },
+            {
+              "en": "Enter your PIN to unlock the screen.",
+              "vi": "Nhập mã PIN để mở khóa màn hình."
+            }
+          ]
+        },
+        {
+          "gw": "RELEASE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make something available that was hidden or not used before",
+          "vi": "khai mở, giải phóng, khai thác",
+          "ex": [
+            {
+              "en": "Good training can unlock your team's potential.",
+              "vi": "Đào tạo tốt có thể khai mở tiềm năng của đội nhóm bạn."
+            },
+            {
+              "en": "Scientists hope the study will unlock the secrets of the brain.",
+              "vi": "Các nhà khoa học hy vọng nghiên cứu sẽ giải mã những bí ẩn của bộ não."
+            },
+            {
+              "en": "Finish level 5 to unlock a new character.",
+              "vi": "Hoàn thành màn 5 để mở khóa nhân vật mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "unlock + danh từ",
+              "w": [
+                "potential",
+                "the secret(s) of",
+                "value",
+                "growth"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lock (n)",
+    "lock (v)",
+    "unlocked (adj)"
+  ],
+  "syn": [
+    "open"
+  ],
+  "opp": [
+    "lock"
+  ]
+}

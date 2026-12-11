@@ -1,0 +1,109 @@
+{
+  "w": "damp",
+  "uk": "/dæmp/",
+  "us": "/dæmp/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "damper, dampest",
+      "senses": [
+        {
+          "gw": "SLIGHTLY WET",
+          "lv": "B2",
+          "def": "slightly wet, often in an unpleasant way",
+          "vi": "ẩm, ẩm ướt",
+          "ex": [
+            {
+              "en": "Wipe the table with a damp cloth.",
+              "vi": "Lau bàn bằng một miếng vải ẩm."
+            },
+            {
+              "en": "The house was cold and damp.",
+              "vi": "Ngôi nhà lạnh lẽo và ẩm thấp."
+            },
+            {
+              "en": "My clothes are still damp from the rain.",
+              "vi": "Quần áo tôi vẫn còn ẩm vì mưa."
+            }
+          ],
+          "col": [
+            {
+              "t": "damp + danh từ",
+              "w": [
+                "cloth",
+                "weather",
+                "walls",
+                "air",
+                "clothes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "WETNESS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "(UK) slight wetness in the air or on the walls of a building",
+          "vi": "sự ẩm thấp, hơi ẩm",
+          "ex": [
+            {
+              "en": "The old flat has a problem with damp.",
+              "vi": "Căn hộ cũ có vấn đề về ẩm mốc."
+            },
+            {
+              "en": "Damp was coming through the bathroom wall.",
+              "vi": "Hơi ẩm thấm qua bức tường phòng tắm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "damped, damped, damping",
+      "senses": [
+        {
+          "gw": "MAKE WET",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make something slightly wet",
+          "vi": "làm ẩm",
+          "ex": [
+            {
+              "en": "Damp the cloth before you clean the screen.",
+              "vi": "Làm ẩm miếng vải trước khi lau màn hình."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "damp sth down",
+          "def": "to make a fire burn more slowly, or to make a feeling less strong",
+          "vi": "làm dịu, làm giảm",
+          "ex": "The news damped down hopes of a quick recovery."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dampen (v)",
+    "dampness (n)"
+  ],
+  "syn": [
+    "moist",
+    "humid",
+    "wet"
+  ],
+  "opp": [
+    "dry"
+  ],
+  "note": "'damp' thường mang nghĩa ẩm khó chịu (nhà ẩm, quần áo ẩm); 'moist' là ẩm theo nghĩa tích cực (bánh ẩm mềm); 'humid' dùng cho thời tiết/không khí nóng ẩm."
+}

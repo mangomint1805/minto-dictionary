@@ -1,0 +1,101 @@
+{
+  "w": "pedestrian",
+  "uk": "/pəˈdes.tri.ən/",
+  "us": "/pəˈdes.tri.ən/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pedestrians",
+      "senses": [
+        {
+          "gw": "PERSON WALKING",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a person who is walking, especially in a town, and not travelling in a vehicle",
+          "vi": "người đi bộ",
+          "ex": [
+            {
+              "en": "Drivers must stop for pedestrians at the crossing.",
+              "vi": "Tài xế phải dừng lại nhường người đi bộ ở vạch qua đường."
+            },
+            {
+              "en": "The main street is now open to pedestrians only.",
+              "vi": "Con phố chính giờ chỉ dành cho người đi bộ."
+            },
+            {
+              "en": "A pedestrian was slightly injured in the accident.",
+              "vi": "Một người đi bộ bị thương nhẹ trong vụ tai nạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "pedestrian + danh từ",
+              "w": [
+                "crossing",
+                "zone",
+                "area",
+                "bridge",
+                "street"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "pedestrian crossing",
+          "def": "a marked place on a road where people can cross safely (US: crosswalk)",
+          "vi": "vạch sang đường cho người đi bộ",
+          "ex": "Always use the pedestrian crossing."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "FOR WALKING",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "used by or made for people who are walking",
+          "vi": "dành cho người đi bộ",
+          "ex": [
+            {
+              "en": "The city has created more pedestrian areas downtown.",
+              "vi": "Thành phố đã làm thêm nhiều khu đi bộ ở trung tâm."
+            },
+            {
+              "en": "A new pedestrian bridge links the two parks.",
+              "vi": "Một cây cầu đi bộ mới nối hai công viên."
+            }
+          ]
+        },
+        {
+          "gw": "BORING",
+          "lv": "C2",
+          "gram": "",
+          "def": "ordinary and not interesting or imaginative",
+          "vi": "tầm thường, tẻ nhạt",
+          "ex": [
+            {
+              "en": "The film's story was rather pedestrian.",
+              "vi": "Cốt truyện của bộ phim khá tẻ nhạt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "walker",
+    "foot passenger"
+  ],
+  "opp": [
+    "driver",
+    "motorist"
+  ],
+  "note": "Khu phố đi bộ: pedestrian zone / pedestrian street (Anh-Mỹ còn gọi pedestrian mall). Vạch qua đường: Anh-Anh pedestrian crossing / zebra crossing, Anh-Mỹ crosswalk."
+}

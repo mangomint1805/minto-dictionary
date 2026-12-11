@@ -1,0 +1,108 @@
+{
+  "w": "assurance",
+  "uk": "/əˈʃɔː.rəns/",
+  "us": "/əˈʃʊr.əns/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: assurances",
+      "senses": [
+        {
+          "gw": "PROMISE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a promise that something will certainly happen or is true, given to make someone less worried",
+          "vi": "sự cam đoan, lời bảo đảm",
+          "ex": [
+            {
+              "en": "The manager gave us an assurance that the problem would be fixed by Friday.",
+              "vi": "Quản lý cam đoan với chúng tôi rằng sự cố sẽ được khắc phục trước thứ Sáu."
+            },
+            {
+              "en": "Despite repeated assurances, the delivery still hasn't arrived.",
+              "vi": "Dù đã được bảo đảm nhiều lần, hàng vẫn chưa tới."
+            },
+            {
+              "en": "We need written assurance that the money will be returned.",
+              "vi": "Chúng tôi cần cam kết bằng văn bản rằng tiền sẽ được hoàn lại."
+            }
+          ],
+          "pat": [
+            "assurance that…",
+            "assurance of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + assurance",
+              "w": [
+                "give",
+                "receive",
+                "seek",
+                "offer"
+              ]
+            },
+            {
+              "t": "Tính từ + assurance",
+              "w": [
+                "written",
+                "repeated",
+                "personal",
+                "firm"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONFIDENCE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a feeling of confidence in yourself and your abilities",
+          "vi": "sự tự tin, sự chắc chắn",
+          "ex": [
+            {
+              "en": "She answered the interview questions with calm assurance.",
+              "vi": "Cô ấy trả lời phỏng vấn với vẻ điềm tĩnh, tự tin."
+            }
+          ]
+        },
+        {
+          "gw": "INSURANCE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a type of insurance, especially for life, where money is paid when someone dies (mainly UK)",
+          "vi": "bảo hiểm (nhân thọ) (Anh-Anh)",
+          "ex": [
+            {
+              "en": "He took out a life assurance policy when his daughter was born.",
+              "vi": "Anh ấy mua bảo hiểm nhân thọ khi con gái chào đời."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "quality assurance",
+          "def": "the work of checking that products or services meet the required standard",
+          "vi": "đảm bảo chất lượng (QA)",
+          "ex": "She works in the quality assurance department."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "assure (v)",
+    "assured (adj)",
+    "self-assurance (n)",
+    "reassurance (n)"
+  ],
+  "syn": [
+    "guarantee",
+    "promise",
+    "pledge",
+    "confidence"
+  ],
+  "opp": [
+    "doubt"
+  ]
+}

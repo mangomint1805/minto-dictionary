@@ -1,0 +1,93 @@
+{
+  "w": "desktop",
+  "uk": "/ˈdesk.tɒp/",
+  "us": "/ˈdesk.tɑːp/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: desktops",
+      "senses": [
+        {
+          "gw": "SCREEN",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the main screen of a computer, where you can see icons for files and programs",
+          "vi": "màn hình nền (desktop)",
+          "ex": [
+            {
+              "en": "Save the file to your desktop so you can find it easily.",
+              "vi": "Hãy lưu tệp ra màn hình nền để dễ tìm."
+            },
+            {
+              "en": "My desktop is covered with old documents.",
+              "vi": "Màn hình nền của tôi đầy tài liệu cũ."
+            }
+          ],
+          "col": [
+            {
+              "t": "desktop + danh từ",
+              "w": [
+                "icon",
+                "background",
+                "wallpaper",
+                "shortcut"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a computer that is designed to stay on a desk and is not easy to carry",
+          "vi": "máy tính để bàn",
+          "ex": [
+            {
+              "en": "I use a desktop at the office and a laptop at home.",
+              "vi": "Ở văn phòng tôi dùng máy tính bàn, ở nhà dùng laptop."
+            },
+            {
+              "en": "Desktop computers are usually cheaper to repair than laptops.",
+              "vi": "Máy tính để bàn thường sửa rẻ hơn laptop."
+            }
+          ],
+          "col": [
+            {
+              "t": "desktop + danh từ",
+              "w": [
+                "computer",
+                "PC",
+                "version",
+                "app"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DESK SURFACE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the top surface of a desk",
+          "vi": "mặt bàn làm việc",
+          "ex": [
+            {
+              "en": "Keep your desktop clear of papers at the end of the day.",
+              "vi": "Cuối ngày hãy dọn sạch giấy tờ trên mặt bàn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "PC",
+    "home screen"
+  ],
+  "opp": [
+    "laptop",
+    "mobile"
+  ],
+  "note": "desktop có thể là \"màn hình nền\" hoặc \"máy tính để bàn\" — dựa vào ngữ cảnh. \"Desktop version\" của web/app = phiên bản cho máy tính (khác mobile version)."
+}

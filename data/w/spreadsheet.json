@@ -1,0 +1,67 @@
+{
+  "w": "spreadsheet",
+  "uk": "/ˈspred.ʃiːt/",
+  "us": "/ˈspred.ʃiːt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: spreadsheets",
+      "senses": [
+        {
+          "gw": "COMPUTER PROGRAM",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a computer program or document that shows numbers in rows and columns, used for doing calculations and planning",
+          "vi": "bảng tính (Excel, Google Sheets…)",
+          "ex": [
+            {
+              "en": "I keep all our monthly expenses in a spreadsheet.",
+              "vi": "Tôi ghi toàn bộ chi tiêu hằng tháng vào một bảng tính."
+            },
+            {
+              "en": "Could you update the sales spreadsheet before the meeting?",
+              "vi": "Bạn có thể cập nhật bảng tính doanh số trước cuộc họp không?"
+            },
+            {
+              "en": "She created a spreadsheet to track the project budget.",
+              "vi": "Cô ấy lập một bảng tính để theo dõi ngân sách dự án."
+            }
+          ],
+          "pat": [
+            "in a spreadsheet",
+            "on a spreadsheet"
+          ],
+          "col": [
+            {
+              "t": "Động từ + spreadsheet",
+              "w": [
+                "create",
+                "update",
+                "open",
+                "share",
+                "fill in"
+              ]
+            },
+            {
+              "t": "spreadsheet + danh từ",
+              "w": [
+                "program",
+                "software",
+                "file",
+                "cell"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "worksheet",
+    "table"
+  ],
+  "opp": [],
+  "note": "Dữ liệu nằm 'trong' bảng tính: in/on a spreadsheet. Ô trong bảng tính là cell, hàng là row, cột là column."
+}

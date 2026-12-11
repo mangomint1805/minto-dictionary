@@ -1,0 +1,75 @@
+{
+  "w": "fib",
+  "uk": "/fɪb/",
+  "us": "/fɪb/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fibs",
+      "senses": [
+        {
+          "gw": "SMALL LIE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(informal) a small lie that is not very important",
+          "vi": "lời nói dối vặt (thân mật)",
+          "ex": [
+            {
+              "en": "Don't tell fibs — I know you ate the last cake.",
+              "vi": "Đừng nói dối — mẹ biết con ăn cái bánh cuối cùng rồi."
+            },
+            {
+              "en": "It was only a little fib to avoid hurting her feelings.",
+              "vi": "Đó chỉ là một lời nói dối nhỏ để khỏi làm cô ấy buồn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + fib",
+              "w": [
+                "tell"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "fibbed, fibbed, fibbing",
+      "senses": [
+        {
+          "gw": "LIE",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(informal) to tell a small lie that is not very important",
+          "vi": "nói dối vặt",
+          "ex": [
+            {
+              "en": "He fibbed about his age to get into the club.",
+              "vi": "Cậu ta nói dối tuổi để được vào câu lạc bộ."
+            },
+            {
+              "en": "I think she's fibbing about finishing her homework.",
+              "vi": "Tôi nghĩ con bé đang nói dối là đã làm xong bài tập."
+            }
+          ],
+          "pat": [
+            "fib about sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fibber (n)"
+  ],
+  "syn": [
+    "lie",
+    "white lie"
+  ],
+  "opp": [
+    "truth"
+  ]
+}

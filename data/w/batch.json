@@ -1,0 +1,90 @@
+{
+  "w": "batch",
+  "uk": "/bætʃ/",
+  "us": "/bætʃ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: batches",
+      "senses": [
+        {
+          "gw": "GROUP",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a number of things or people that are made, dealt with or sent together as a group",
+          "vi": "lô, mẻ, đợt",
+          "ex": [
+            {
+              "en": "I baked a batch of cookies for the office party.",
+              "vi": "Tôi nướng một mẻ bánh quy cho bữa tiệc ở văn phòng."
+            },
+            {
+              "en": "The first batch of orders will ship on Monday.",
+              "vi": "Lô đơn hàng đầu tiên sẽ được giao vào thứ Hai."
+            },
+            {
+              "en": "A new batch of trainees starts next month.",
+              "vi": "Một đợt thực tập sinh mới sẽ bắt đầu vào tháng sau."
+            }
+          ],
+          "pat": [
+            "a batch of sth",
+            "in batches"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + batch",
+              "w": [
+                "first",
+                "new",
+                "fresh",
+                "small",
+                "large"
+              ]
+            },
+            {
+              "t": "Động từ + batch",
+              "w": [
+                "bake",
+                "produce",
+                "process",
+                "ship"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a set of jobs or files that a computer deals with together, one after another",
+          "vi": "lô (xử lý hàng loạt trên máy tính)",
+          "ex": [
+            {
+              "en": "The system processes payments in batches every night.",
+              "vi": "Hệ thống xử lý các khoản thanh toán theo lô mỗi đêm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "batch number",
+          "def": "a number printed on a product that shows which group it was made in",
+          "vi": "số lô (sản phẩm)",
+          "ex": "Please check the batch number on the box before returning the item."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "lot",
+    "group",
+    "set",
+    "load"
+  ],
+  "opp": [],
+  "note": "TOEIC hay gặp \"batch number\" trong thông báo thu hồi sản phẩm (product recall) và \"in batches\" (theo từng đợt)."
+}

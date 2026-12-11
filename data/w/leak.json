@@ -1,0 +1,133 @@
+{
+  "w": "leak",
+  "uk": "/liːk/",
+  "us": "/liːk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "leaked, leaked, leaking",
+      "senses": [
+        {
+          "gw": "LIQUID/GAS",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "if a container or pipe leaks, liquid or gas gets out through a small hole or crack",
+          "vi": "rò rỉ, bị rỉ, bị dột",
+          "ex": [
+            {
+              "en": "The roof leaks every time it rains.",
+              "vi": "Mái nhà bị dột mỗi khi trời mưa."
+            },
+            {
+              "en": "Oil was leaking from the engine.",
+              "vi": "Dầu đang rỉ ra từ động cơ."
+            },
+            {
+              "en": "My water bottle leaked all over my books.",
+              "vi": "Chai nước của tôi bị rỉ làm ướt hết sách vở."
+            }
+          ],
+          "pat": [
+            "leak from/out of sth",
+            "leak into sth"
+          ]
+        },
+        {
+          "gw": "SECRET",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to give secret information to a newspaper, the public, etc. without permission",
+          "vi": "làm rò rỉ, tiết lộ (thông tin mật)",
+          "ex": [
+            {
+              "en": "Someone leaked the report to the press.",
+              "vi": "Ai đó đã làm lộ bản báo cáo cho báo chí."
+            },
+            {
+              "en": "Photos of the new phone were leaked online.",
+              "vi": "Ảnh chiếc điện thoại mới đã bị rò rỉ trên mạng."
+            }
+          ],
+          "pat": [
+            "leak sth to sb"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "leak out",
+          "def": "if secret information leaks out, people find out about it",
+          "vi": "bị lộ ra (tin tức)",
+          "ex": "News of the merger leaked out before the official announcement."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: leaks",
+      "senses": [
+        {
+          "gw": "HOLE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small hole or crack that liquid or gas can get through, or the liquid or gas that gets out",
+          "vi": "chỗ rò rỉ, chỗ dột; sự rò rỉ",
+          "ex": [
+            {
+              "en": "There's a leak in the kitchen pipe.",
+              "vi": "Ống nước trong bếp có chỗ bị rò."
+            },
+            {
+              "en": "A gas leak forced people to leave the building.",
+              "vi": "Một vụ rò rỉ khí ga buộc mọi người phải rời tòa nhà."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + leak",
+              "w": [
+                "gas",
+                "oil",
+                "water"
+              ]
+            },
+            {
+              "t": "Động từ + leak",
+              "w": [
+                "fix",
+                "repair",
+                "find",
+                "cause"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SECRET",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the act of giving secret information to the public without permission",
+          "vi": "sự rò rỉ thông tin",
+          "ex": [
+            {
+              "en": "The government is investigating the data leak.",
+              "vi": "Chính phủ đang điều tra vụ rò rỉ dữ liệu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "leakage (n)",
+    "leaky (adj)"
+  ],
+  "syn": [
+    "drip",
+    "seep",
+    "disclose"
+  ],
+  "opp": [],
+  "note": "\"Mái nhà bị dột\" = the roof leaks / the roof is leaking (không cần \"is leaked\")."
+}

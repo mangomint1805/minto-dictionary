@@ -1,0 +1,79 @@
+{
+  "w": "withhold",
+  "uk": "/wɪðˈhəʊld/",
+  "us": "/wɪðˈhoʊld/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "withheld, withheld, withholding",
+      "senses": [
+        {
+          "gw": "NOT GIVE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to refuse to give something, or to keep back something that someone wants or expects",
+          "vi": "giữ lại, không cung cấp, từ chối đưa",
+          "ex": [
+            {
+              "en": "The police withheld the man's name until his family was told.",
+              "vi": "Cảnh sát giữ kín tên người đàn ông cho đến khi gia đình anh ấy được báo tin."
+            },
+            {
+              "en": "The company may withhold payment until the work is finished.",
+              "vi": "Công ty có thể giữ lại khoản thanh toán cho đến khi công việc hoàn tất."
+            },
+            {
+              "en": "He was accused of withholding important information.",
+              "vi": "Anh ta bị cáo buộc che giấu thông tin quan trọng."
+            }
+          ],
+          "pat": [
+            "withhold sth from sb"
+          ],
+          "col": [
+            {
+              "t": "withhold + danh từ",
+              "w": [
+                "information",
+                "payment",
+                "consent",
+                "support",
+                "evidence",
+                "a name"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TAX",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "(mainly US) to take tax out of someone's pay before they receive it",
+          "vi": "khấu trừ (thuế) tại nguồn",
+          "ex": [
+            {
+              "en": "Income tax is withheld from your salary every month.",
+              "vi": "Thuế thu nhập được khấu trừ từ lương của bạn hằng tháng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "withholding (n)"
+  ],
+  "syn": [
+    "hold back",
+    "keep back",
+    "retain",
+    "refuse"
+  ],
+  "opp": [
+    "give",
+    "provide",
+    "release"
+  ],
+  "note": "Quá khứ và quá khứ phân từ là withheld (giống hold → held), không phải \"withholded\"."
+}

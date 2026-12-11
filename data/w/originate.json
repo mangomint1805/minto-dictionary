@@ -1,0 +1,81 @@
+{
+  "w": "originate",
+  "uk": "/əˈrɪdʒ.ɪ.neɪt/",
+  "us": "/əˈrɪdʒ.ə.neɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "originated, originated, originating",
+      "senses": [
+        {
+          "gw": "START",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to come from a particular place, time or situation; to begin to exist",
+          "vi": "bắt nguồn, khởi nguồn, có nguồn gốc",
+          "ex": [
+            {
+              "en": "Pho is believed to have originated in northern Vietnam.",
+              "vi": "Phở được cho là bắt nguồn từ miền Bắc Việt Nam."
+            },
+            {
+              "en": "The idea originated from a conversation over lunch.",
+              "vi": "Ý tưởng khởi nguồn từ một cuộc trò chuyện trong bữa trưa."
+            },
+            {
+              "en": "The fire originated in the kitchen.",
+              "vi": "Đám cháy bắt đầu từ nhà bếp."
+            }
+          ],
+          "pat": [
+            "originate in/from sth",
+            "originate with sb"
+          ],
+          "col": [
+            {
+              "t": "originate + giới từ",
+              "w": [
+                "in",
+                "from",
+                "with"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CREATE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "(formal) to create or start something new",
+          "vi": "khởi xướng, tạo ra",
+          "ex": [
+            {
+              "en": "Who originated this marketing plan?",
+              "vi": "Ai đã khởi xướng kế hoạch tiếp thị này?"
+            },
+            {
+              "en": "The design was originated by a small team in Hanoi.",
+              "vi": "Thiết kế này do một nhóm nhỏ ở Hà Nội tạo ra."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "origin (n)",
+    "original (adj, n)",
+    "originally (adv)",
+    "originality (n)",
+    "originator (n)"
+  ],
+  "syn": [
+    "begin",
+    "start",
+    "come from",
+    "arise"
+  ],
+  "opp": [],
+  "note": "originate là nội động từ ở nghĩa chính: không dùng bị động. Nói The festival originated in China (KHÔNG nói \"was originated in China\")."
+}

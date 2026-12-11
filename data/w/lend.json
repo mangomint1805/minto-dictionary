@@ -1,0 +1,144 @@
+{
+  "w": "lend",
+  "uk": "/lend/",
+  "us": "/lend/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "lent, lent, lending",
+      "senses": [
+        {
+          "gw": "LET SOMEONE USE",
+          "lv": "A2",
+          "gram": "[T]",
+          "def": "to give something to someone for a short time, expecting that they will give it back",
+          "vi": "cho mượn",
+          "ex": [
+            {
+              "en": "Could you lend me your pen for a minute?",
+              "vi": "Bạn cho mình mượn cây bút một lát được không?"
+            },
+            {
+              "en": "I lent my laptop to a colleague, and he still hasn't returned it.",
+              "vi": "Tôi cho một đồng nghiệp mượn laptop mà anh ấy vẫn chưa trả."
+            },
+            {
+              "en": "The museum lent several paintings to a gallery in Hanoi.",
+              "vi": "Bảo tàng đã cho một phòng tranh ở Hà Nội mượn vài bức tranh."
+            }
+          ],
+          "pat": [
+            "lend sb sth",
+            "lend sth to sb"
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "(of a bank or person) to give money to someone who will pay it back later, often with extra money added",
+          "vi": "cho vay (tiền)",
+          "ex": [
+            {
+              "en": "Can you lend me 200,000 dong until Friday?",
+              "vi": "Bạn cho mình vay 200.000 đồng đến thứ Sáu được không?"
+            },
+            {
+              "en": "The bank refused to lend them the money for the new factory.",
+              "vi": "Ngân hàng từ chối cho họ vay tiền xây nhà máy mới."
+            },
+            {
+              "en": "Banks are lending at lower interest rates this year.",
+              "vi": "Năm nay các ngân hàng cho vay với lãi suất thấp hơn."
+            }
+          ],
+          "pat": [
+            "lend sb money",
+            "lend money to sb"
+          ],
+          "col": [
+            {
+              "t": "lend + danh từ",
+              "w": [
+                "money",
+                "funds"
+              ]
+            },
+            {
+              "t": "Chủ ngữ + lend",
+              "w": [
+                "bank",
+                "lender"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ADD A QUALITY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to give a particular quality to something",
+          "vi": "tạo thêm, mang lại (một nét, một vẻ)",
+          "ex": [
+            {
+              "en": "The candles lent a warm atmosphere to the room.",
+              "vi": "Những ngọn nến mang lại không khí ấm cúng cho căn phòng."
+            },
+            {
+              "en": "Her experience lends weight to her argument.",
+              "vi": "Kinh nghiệm của cô ấy làm lập luận thêm sức nặng."
+            }
+          ],
+          "pat": [
+            "lend sth to sth"
+          ],
+          "col": [
+            {
+              "t": "lend + danh từ",
+              "w": [
+                "weight",
+                "support",
+                "credibility",
+                "an air of"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "lend (sb) a hand",
+          "def": "to help someone, especially with a practical job",
+          "vi": "giúp một tay",
+          "ex": "Can you lend me a hand with these boxes?"
+        },
+        {
+          "p": "lend your support (to sth)",
+          "def": "to say that you agree with and support something",
+          "vi": "ủng hộ (điều gì)",
+          "ex": "Many local businesses lent their support to the campaign."
+        },
+        {
+          "p": "lend itself to sth",
+          "def": "to be suitable for a particular use",
+          "vi": "phù hợp với (mục đích nào đó)",
+          "ex": "The large hall lends itself to concerts and conferences."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lender (n)",
+    "lending (n)",
+    "loan (n)"
+  ],
+  "syn": [
+    "loan",
+    "advance"
+  ],
+  "opp": [
+    "borrow"
+  ],
+  "note": "Lỗi rất hay gặp: lend = CHO mượn/vay, borrow = MƯỢN/vay CỦA ai. Can you lend me your book? = Can I borrow your book? KHÔNG nói \"Can you borrow me your book?\". Quá khứ là lent, không phải \"lended\"."
+}

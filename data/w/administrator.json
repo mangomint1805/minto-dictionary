@@ -1,0 +1,82 @@
+{
+  "w": "administrator",
+  "uk": "/ədˈmɪn.ɪ.streɪ.tər/",
+  "us": "/ədˈmɪn.ə.streɪ.t̬ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: administrators",
+      "senses": [
+        {
+          "gw": "MANAGER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "someone whose job is to organize and manage the work of a business, school, hospital, etc.",
+          "vi": "người quản lý, cán bộ hành chính",
+          "ex": [
+            {
+              "en": "She works as an administrator at the local hospital.",
+              "vi": "Cô ấy làm quản lý hành chính tại bệnh viện địa phương."
+            },
+            {
+              "en": "The school administrator handles all enrolment forms.",
+              "vi": "Nhân viên hành chính của trường xử lý mọi đơn nhập học."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + administrator",
+              "w": [
+                "school",
+                "hospital",
+                "office",
+                "project"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who is in charge of a computer system or network",
+          "vi": "quản trị viên (hệ thống)",
+          "ex": [
+            {
+              "en": "Contact your system administrator to reset your password.",
+              "vi": "Liên hệ quản trị viên hệ thống để đặt lại mật khẩu."
+            },
+            {
+              "en": "Only administrators can add new users.",
+              "vi": "Chỉ quản trị viên mới có thể thêm người dùng mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + administrator",
+              "w": [
+                "system",
+                "network",
+                "database",
+                "site"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "administer (v)",
+    "administration (n)",
+    "administrative (adj)"
+  ],
+  "syn": [
+    "manager",
+    "admin",
+    "director"
+  ],
+  "opp": [],
+  "note": "Văn nói hay rút gọn thành 'admin'. Trọng âm: ad-MIN-is-tra-tor."
+}

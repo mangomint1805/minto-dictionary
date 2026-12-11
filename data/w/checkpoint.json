@@ -1,0 +1,77 @@
+{
+  "w": "checkpoint",
+  "uk": "/ˈtʃek.pɔɪnt/",
+  "us": "/ˈtʃek.pɔɪnt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: checkpoints",
+      "senses": [
+        {
+          "gw": "PLACE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a place, often on a border or road, where people and vehicles are stopped and checked",
+          "vi": "trạm kiểm soát, chốt kiểm tra",
+          "ex": [
+            {
+              "en": "We were stopped at a police checkpoint.",
+              "vi": "Chúng tôi bị chặn lại ở một chốt kiểm tra của cảnh sát."
+            },
+            {
+              "en": "Passengers must show their passports at the security checkpoint.",
+              "vi": "Hành khách phải xuất trình hộ chiếu ở chốt kiểm tra an ninh."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + checkpoint",
+              "w": [
+                "police",
+                "border",
+                "security",
+                "military"
+              ]
+            },
+            {
+              "t": "Động từ + checkpoint",
+              "w": [
+                "set up",
+                "pass through",
+                "stop at"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STAGE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a point in a race, game or process where progress is checked or saved",
+          "vi": "điểm kiểm tra, điểm lưu (trong game)",
+          "ex": [
+            {
+              "en": "Runners must reach each checkpoint before the time limit.",
+              "vi": "Các vận động viên phải đến từng điểm kiểm tra trước thời hạn."
+            },
+            {
+              "en": "If you lose, the game starts again from the last checkpoint.",
+              "vi": "Nếu thua, trò chơi bắt đầu lại từ điểm lưu gần nhất."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "check (v)",
+    "check (n)"
+  ],
+  "syn": [
+    "roadblock",
+    "barrier",
+    "control point"
+  ],
+  "opp": []
+}

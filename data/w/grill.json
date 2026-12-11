@@ -1,0 +1,121 @@
+{
+  "w": "grill",
+  "uk": "/ɡrɪl/",
+  "us": "/ɡrɪl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: grills",
+      "senses": [
+        {
+          "gw": "COOKING EQUIPMENT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a frame of metal bars that you cook food on over a fire, or the part of a cooker that cooks food with strong heat from above",
+          "vi": "vỉ nướng, lò nướng, bếp nướng",
+          "ex": [
+            {
+              "en": "Put the sausages on the grill for ten minutes.",
+              "vi": "Cho xúc xích lên vỉ nướng khoảng mười phút."
+            },
+            {
+              "en": "We had chicken cooked on the grill in the garden.",
+              "vi": "Chúng tôi ăn gà nướng trên bếp nướng ngoài vườn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + grill",
+              "w": [
+                "charcoal",
+                "gas",
+                "electric",
+                "hot"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RESTAURANT",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a restaurant that serves food cooked on a grill",
+          "vi": "quán nướng, nhà hàng đồ nướng",
+          "ex": [
+            {
+              "en": "Let's have dinner at the new steak grill on Main Street.",
+              "vi": "Tối nay mình ăn ở quán bít tết nướng mới trên đường Main nhé."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "grilled, grilled, grilling",
+      "senses": [
+        {
+          "gw": "COOK",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to cook food over or under strong direct heat",
+          "vi": "nướng (vỉ)",
+          "ex": [
+            {
+              "en": "Grill the fish for about five minutes on each side.",
+              "vi": "Nướng cá khoảng năm phút mỗi mặt."
+            },
+            {
+              "en": "We grilled some vegetables for lunch.",
+              "vi": "Chúng tôi nướng ít rau củ cho bữa trưa."
+            }
+          ],
+          "col": [
+            {
+              "t": "grilled + danh từ",
+              "w": [
+                "chicken",
+                "fish",
+                "steak",
+                "cheese",
+                "vegetables"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "QUESTION",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to ask someone a lot of difficult questions for a long time (informal)",
+          "vi": "tra hỏi, hỏi dồn dập",
+          "ex": [
+            {
+              "en": "The police grilled him about where he had been that night.",
+              "vi": "Cảnh sát tra hỏi anh ta về việc đêm đó đã ở đâu."
+            },
+            {
+              "en": "My parents grilled me about my new boyfriend.",
+              "vi": "Bố mẹ hỏi dồn dập tôi về bạn trai mới."
+            }
+          ],
+          "pat": [
+            "grill sb about/on sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "grilled (adj)",
+    "grilling (n)"
+  ],
+  "syn": [
+    "barbecue",
+    "broil (Anh-Mỹ)",
+    "roast"
+  ],
+  "opp": [],
+  "note": "grill = nướng trên vỉ/lửa trực tiếp; bake = nướng trong lò (bánh mì, bánh ngọt); roast = quay/nướng trong lò với dầu mỡ (thịt, khoai). Thịt nướng thường nói grilled chicken, không phải \"baked chicken\"."
+}

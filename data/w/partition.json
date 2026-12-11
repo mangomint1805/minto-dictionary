@@ -1,0 +1,111 @@
+{
+  "w": "partition",
+  "uk": "/pɑːˈtɪʃ.ən/",
+  "us": "/pɑːrˈtɪʃ.ən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: partitions",
+      "senses": [
+        {
+          "gw": "WALL",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a thin wall or screen that divides a room or space into separate parts",
+          "vi": "vách ngăn",
+          "ex": [
+            {
+              "en": "A glass partition separates the manager's office from the rest of the room.",
+              "vi": "Một vách kính ngăn văn phòng quản lý với phần còn lại của căn phòng."
+            },
+            {
+              "en": "They put up partitions to create small meeting areas.",
+              "vi": "Họ dựng vách ngăn để tạo các khu họp nhỏ."
+            },
+            {
+              "en": "The partition between the flats is so thin that we can hear the neighbours.",
+              "vi": "Vách ngăn giữa hai căn hộ mỏng đến mức chúng tôi nghe được tiếng hàng xóm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + partition",
+              "w": [
+                "glass",
+                "wooden",
+                "thin",
+                "movable"
+              ]
+            },
+            {
+              "t": "Động từ + partition",
+              "w": [
+                "put up",
+                "take down",
+                "remove"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DIVIDING A COUNTRY",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the act of dividing a country into two or more separate countries",
+          "vi": "sự chia cắt (đất nước)",
+          "ex": [
+            {
+              "en": "The partition of the country led to years of conflict.",
+              "vi": "Việc chia cắt đất nước dẫn đến nhiều năm xung đột."
+            },
+            {
+              "en": "Millions of people moved after the partition.",
+              "vi": "Hàng triệu người đã di cư sau sự chia cắt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "partitioned, partitioned, partitioning",
+      "senses": [
+        {
+          "gw": "DIVIDE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to divide a room, area, country or computer disk into separate parts",
+          "vi": "chia, ngăn (phòng, đất nước, ổ đĩa)",
+          "ex": [
+            {
+              "en": "The large office was partitioned into smaller rooms.",
+              "vi": "Văn phòng lớn được ngăn thành các phòng nhỏ hơn."
+            },
+            {
+              "en": "You can partition the hard drive into two sections.",
+              "vi": "Bạn có thể chia ổ cứng thành hai phân vùng."
+            }
+          ],
+          "pat": [
+            "partition sth into sth",
+            "partition sth off"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "part (n)"
+  ],
+  "syn": [
+    "divider",
+    "screen",
+    "division",
+    "divide"
+  ],
+  "opp": [
+    "unification",
+    "unite"
+  ]
+}

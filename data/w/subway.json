@@ -1,0 +1,81 @@
+{
+  "w": "subway",
+  "uk": "/ˈsʌb.weɪ/",
+  "us": "/ˈsʌb.weɪ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subways",
+      "senses": [
+        {
+          "gw": "TRAIN",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(US) a system of trains that run under the ground in a city",
+          "vi": "tàu điện ngầm (Anh-Mỹ)",
+          "ex": [
+            {
+              "en": "It's faster to take the subway than a taxi in New York.",
+              "vi": "Ở New York đi tàu điện ngầm nhanh hơn đi taxi."
+            },
+            {
+              "en": "The nearest subway station is two blocks away.",
+              "vi": "Ga tàu điện ngầm gần nhất cách đây hai dãy nhà."
+            }
+          ],
+          "pat": [
+            "by subway",
+            "on the subway"
+          ],
+          "col": [
+            {
+              "t": "subway + danh từ",
+              "w": [
+                "station",
+                "line",
+                "train",
+                "map"
+              ]
+            },
+            {
+              "t": "Động từ + subway",
+              "w": [
+                "take",
+                "ride",
+                "get on",
+                "get off"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PATH",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(UK) a path that goes under a road so people can cross safely",
+          "vi": "đường hầm đi bộ (Anh-Anh)",
+          "ex": [
+            {
+              "en": "Use the subway to cross the main road.",
+              "vi": "Hãy đi qua đường hầm để băng qua đường lớn."
+            },
+            {
+              "en": "The subway under the roundabout is well lit.",
+              "vi": "Đường hầm dưới vòng xoay được chiếu sáng tốt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "underground (Anh-Anh)",
+    "metro",
+    "tube (Anh-Anh, London)",
+    "underpass"
+  ],
+  "opp": [],
+  "note": "Anh-Mỹ: subway = tàu điện ngầm. Anh-Anh: tàu điện ngầm là the underground / the tube, còn subway là đường hầm đi bộ dưới lòng đường."
+}

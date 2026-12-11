@@ -1,0 +1,126 @@
+{
+  "w": "brew",
+  "uk": "/bruː/",
+  "us": "/bruː/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "brewed, brewed, brewing",
+      "senses": [
+        {
+          "gw": "BEER",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make beer by mixing and keeping water, grain and other things until they become alcoholic",
+          "vi": "nấu (bia), ủ (bia)",
+          "ex": [
+            {
+              "en": "This beer is brewed in a small village in Belgium.",
+              "vi": "Loại bia này được ủ ở một ngôi làng nhỏ ở Bỉ."
+            },
+            {
+              "en": "They started brewing their own beer at home.",
+              "vi": "Họ bắt đầu tự nấu bia ở nhà."
+            }
+          ]
+        },
+        {
+          "gw": "TEA / COFFEE",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to make a hot drink of tea or coffee by pouring hot water on it; or (of tea or coffee) to be made in this way",
+          "vi": "pha (trà, cà phê); (trà) đang ngấm",
+          "ex": [
+            {
+              "en": "I'll brew a fresh pot of coffee for our guests.",
+              "vi": "Tôi sẽ pha một bình cà phê mới cho khách."
+            },
+            {
+              "en": "Let the tea brew for three minutes.",
+              "vi": "Để trà ngấm trong ba phút."
+            }
+          ],
+          "col": [
+            {
+              "t": "brew + danh từ",
+              "w": [
+                "coffee",
+                "tea",
+                "a pot"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PROBLEM COMING",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of something bad, such as trouble or a storm) to be starting to develop",
+          "vi": "đang hình thành, sắp xảy ra (chuyện xấu)",
+          "ex": [
+            {
+              "en": "A storm is brewing over the mountains.",
+              "vi": "Một cơn bão đang hình thành trên núi."
+            },
+            {
+              "en": "I could tell there was trouble brewing in the office.",
+              "vi": "Tôi có thể thấy rắc rối đang âm ỉ trong văn phòng."
+            }
+          ],
+          "pat": [
+            "be brewing"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: brews",
+      "senses": [
+        {
+          "gw": "DRINK",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a drink made by brewing, especially beer, tea or coffee",
+          "vi": "thức uống được ủ/pha (bia, trà, cà phê)",
+          "ex": [
+            {
+              "en": "This café serves its own house brew.",
+              "vi": "Quán cà phê này phục vụ thức uống tự pha của quán."
+            },
+            {
+              "en": "Fancy a quick brew before work?",
+              "vi": "Uống tách trà nhanh trước giờ làm không?"
+            }
+          ]
+        },
+        {
+          "gw": "MIXTURE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a mixture of different things or ideas",
+          "vi": "mớ hỗn hợp",
+          "ex": [
+            {
+              "en": "The film is a strange brew of comedy and horror.",
+              "vi": "Bộ phim là một sự pha trộn kỳ lạ giữa hài và kinh dị."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "brewery (n)",
+    "brewer (n)",
+    "brewing (n)"
+  ],
+  "syn": [
+    "make",
+    "prepare",
+    "develop"
+  ],
+  "opp": [],
+  "note": "Trong TOEIC, brew thường gặp ở ngữ cảnh quán cà phê, nhà máy bia (brewery) và cụm cold brew (cà phê ủ lạnh)."
+}

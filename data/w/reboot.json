@@ -1,0 +1,114 @@
+{
+  "w": "reboot",
+  "uk": "/ˌriːˈbuːt/",
+  "us": "/ˌriːˈbuːt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "rebooted, rebooted, rebooting",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to switch a computer off and then on again so that it starts working correctly",
+          "vi": "khởi động lại (máy tính)",
+          "ex": [
+            {
+              "en": "Save your work, then reboot the computer.",
+              "vi": "Lưu bài lại rồi khởi động lại máy tính."
+            },
+            {
+              "en": "My laptop rebooted by itself during the update.",
+              "vi": "Máy tính xách tay tự khởi động lại trong lúc cập nhật."
+            },
+            {
+              "en": "If the app freezes, try rebooting your phone.",
+              "vi": "Nếu ứng dụng bị treo, hãy thử khởi động lại điện thoại."
+            }
+          ],
+          "col": [
+            {
+              "t": "reboot + danh từ",
+              "w": [
+                "the computer",
+                "the system",
+                "the server",
+                "the device"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "START AGAIN",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to start something such as a film series or a plan again in a new way",
+          "vi": "làm lại, khởi động lại (phim, dự án) theo cách mới",
+          "ex": [
+            {
+              "en": "The studio decided to reboot the superhero series.",
+              "vi": "Hãng phim quyết định làm lại loạt phim siêu anh hùng."
+            },
+            {
+              "en": "The new manager wants to reboot the marketing campaign.",
+              "vi": "Quản lý mới muốn làm lại chiến dịch tiếp thị."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: reboots",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the act of switching a computer off and on again",
+          "vi": "sự khởi động lại",
+          "ex": [
+            {
+              "en": "A quick reboot fixed the problem.",
+              "vi": "Khởi động lại nhanh đã sửa được lỗi."
+            },
+            {
+              "en": "The update requires a reboot.",
+              "vi": "Bản cập nhật yêu cầu khởi động lại máy."
+            }
+          ]
+        },
+        {
+          "gw": "FILM",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a new version of a film, series or game that starts the story again",
+          "vi": "bản làm lại (reboot)",
+          "ex": [
+            {
+              "en": "The reboot was more popular than the original film.",
+              "vi": "Bản làm lại được yêu thích hơn phim gốc."
+            },
+            {
+              "en": "Fans are excited about the reboot of the game.",
+              "vi": "Người hâm mộ háo hức với bản làm lại của trò chơi."
+            }
+          ]
+        }
+      ],
+      "uk": "/ˈriː.buːt/",
+      "us": "/ˈriː.buːt/"
+    }
+  ],
+  "fam": [
+    "boot (v)"
+  ],
+  "syn": [
+    "restart",
+    "remake",
+    "relaunch"
+  ],
+  "opp": []
+}

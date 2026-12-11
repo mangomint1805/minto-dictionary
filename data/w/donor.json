@@ -1,0 +1,88 @@
+{
+  "w": "donor",
+  "uk": "/ˈdəʊ.nər/",
+  "us": "/ˈdoʊ.nɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: donors",
+      "senses": [
+        {
+          "gw": "GIVES MONEY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person or organization that gives money or goods to help a charity, school, political party, etc.",
+          "vi": "nhà tài trợ, người quyên góp",
+          "ex": [
+            {
+              "en": "An anonymous donor gave $1 million to the hospital.",
+              "vi": "Một nhà hảo tâm giấu tên đã tặng 1 triệu đô cho bệnh viện."
+            },
+            {
+              "en": "The charity sends a thank-you letter to every donor.",
+              "vi": "Tổ chức từ thiện gửi thư cảm ơn đến từng người quyên góp."
+            },
+            {
+              "en": "Foreign donors helped to build the new school.",
+              "vi": "Các nhà tài trợ nước ngoài đã giúp xây ngôi trường mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + donor",
+              "w": [
+                "generous",
+                "anonymous",
+                "private",
+                "major",
+                "regular"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GIVES BLOOD/ORGAN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a person who gives some of their blood or a part of their body to help someone who is ill",
+          "vi": "người hiến (máu, tạng)",
+          "ex": [
+            {
+              "en": "He has been a blood donor for ten years.",
+              "vi": "Anh ấy đã hiến máu được mười năm."
+            },
+            {
+              "en": "Doctors are still looking for a suitable kidney donor.",
+              "vi": "Các bác sĩ vẫn đang tìm người hiến thận phù hợp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + donor",
+              "w": [
+                "blood",
+                "organ",
+                "kidney",
+                "egg"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "donate (v)",
+    "donation (n)"
+  ],
+  "syn": [
+    "contributor",
+    "giver",
+    "sponsor",
+    "benefactor"
+  ],
+  "opp": [
+    "recipient"
+  ]
+}

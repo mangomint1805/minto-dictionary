@@ -1,0 +1,86 @@
+{
+  "w": "upload",
+  "uk": "/ʌpˈləʊd/",
+  "us": "/ʌpˈloʊd/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "uploaded, uploaded, uploading",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to copy or move files, pictures, etc. from your computer or phone to the internet or to another computer",
+          "vi": "tải lên",
+          "ex": [
+            {
+              "en": "Please upload your CV to our website before Friday.",
+              "vi": "Vui lòng tải CV của bạn lên trang web của chúng tôi trước thứ Sáu."
+            },
+            {
+              "en": "She uploads a new video to her channel every week.",
+              "vi": "Mỗi tuần cô ấy tải một video mới lên kênh của mình."
+            },
+            {
+              "en": "The photos are taking a long time to upload.",
+              "vi": "Ảnh tải lên mất nhiều thời gian quá."
+            }
+          ],
+          "pat": [
+            "upload sth to/onto sth"
+          ],
+          "col": [
+            {
+              "t": "upload + danh từ",
+              "w": [
+                "file",
+                "photo",
+                "video",
+                "document",
+                "data"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: uploads",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a file that has been uploaded, or the process of uploading something",
+          "vi": "tệp tải lên, việc tải lên",
+          "ex": [
+            {
+              "en": "The upload failed because the file was too large.",
+              "vi": "Việc tải lên thất bại vì tệp quá lớn."
+            },
+            {
+              "en": "Her latest upload got over a million views.",
+              "vi": "Video mới nhất cô ấy tải lên có hơn một triệu lượt xem."
+            }
+          ]
+        }
+      ],
+      "uk": "/ˈʌp.ləʊd/",
+      "us": "/ˈʌp.loʊd/"
+    }
+  ],
+  "fam": [
+    "download (v, n)"
+  ],
+  "syn": [
+    "post",
+    "send"
+  ],
+  "opp": [
+    "download"
+  ],
+  "note": "Động từ thường nhấn âm sau (up-LOAD), danh từ nhấn âm đầu (UP-load), dù trong giao tiếp nhiều người đọc động từ cũng nhấn âm đầu. Nhớ upload = đưa LÊN mạng, download = tải VỀ máy."
+}

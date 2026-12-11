@@ -1,0 +1,68 @@
+{
+  "w": "verification",
+  "uk": "/ˌver.ɪ.fɪˈkeɪ.ʃən/",
+  "us": "/ˌver.ə.fəˈkeɪ.ʃən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "CHECKING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the process of checking that something is true, correct or real",
+          "vi": "sự xác minh, sự kiểm chứng",
+          "ex": [
+            {
+              "en": "Please send a copy of your ID card for verification.",
+              "vi": "Vui lòng gửi bản sao căn cước công dân để xác minh."
+            },
+            {
+              "en": "The bank requires verification of your identity before opening an account.",
+              "vi": "Ngân hàng yêu cầu xác minh danh tính trước khi mở tài khoản."
+            },
+            {
+              "en": "You will receive a verification code by text message.",
+              "vi": "Bạn sẽ nhận được mã xác minh qua tin nhắn."
+            }
+          ],
+          "pat": [
+            "verification of sth"
+          ],
+          "col": [
+            {
+              "t": "verification + danh từ",
+              "w": [
+                "code",
+                "process",
+                "email",
+                "system"
+              ]
+            },
+            {
+              "t": "Tính từ + verification",
+              "w": [
+                "independent",
+                "further",
+                "online"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "verify (v)",
+    "verifiable (adj)"
+  ],
+  "syn": [
+    "confirmation",
+    "check",
+    "proof",
+    "validation"
+  ],
+  "opp": []
+}

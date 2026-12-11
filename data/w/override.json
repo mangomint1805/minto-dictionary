@@ -1,0 +1,111 @@
+{
+  "w": "override",
+  "uk": "/ˌəʊ.vəˈraɪd/",
+  "us": "/ˌoʊ.vɚˈraɪd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "overrode, overridden, overriding",
+      "senses": [
+        {
+          "gw": "CANCEL DECISION",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to use your power to cancel or reject someone else's decision or order",
+          "vi": "bác bỏ, gạt bỏ (quyết định của người khác)",
+          "ex": [
+            {
+              "en": "The manager overrode his team's decision.",
+              "vi": "Người quản lý đã bác bỏ quyết định của nhóm mình."
+            },
+            {
+              "en": "The president's veto was overridden by Congress.",
+              "vi": "Quyền phủ quyết của tổng thống đã bị Quốc hội bác bỏ."
+            }
+          ]
+        },
+        {
+          "gw": "BE MORE IMPORTANT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to be more important than something else",
+          "vi": "quan trọng hơn, được ưu tiên hơn",
+          "ex": [
+            {
+              "en": "Safety concerns override all other considerations.",
+              "vi": "Vấn đề an toàn được ưu tiên hơn mọi cân nhắc khác."
+            },
+            {
+              "en": "Her love for her children overrode her fear.",
+              "vi": "Tình yêu với con đã lấn át nỗi sợ của cô ấy."
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to stop an automatic system and control it yourself",
+          "vi": "vô hiệu hóa (chế độ tự động), điều khiển bằng tay",
+          "ex": [
+            {
+              "en": "The pilot overrode the autopilot and landed the plane manually.",
+              "vi": "Phi công tắt chế độ lái tự động và hạ cánh bằng tay."
+            },
+            {
+              "en": "You need a special code to override the alarm.",
+              "vi": "Bạn cần một mã đặc biệt để vô hiệu hóa hệ thống báo động."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: overrides",
+      "uk": "/ˈəʊ.və.raɪd/",
+      "us": "/ˈoʊ.vɚ.raɪd/",
+      "senses": [
+        {
+          "gw": "CONTROL",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a way of stopping an automatic system so that it can be controlled by hand",
+          "vi": "chế độ điều khiển thủ công, nút ghi đè",
+          "ex": [
+            {
+              "en": "The machine has a manual override in case of emergency.",
+              "vi": "Cỗ máy có chế độ điều khiển bằng tay phòng khi khẩn cấp."
+            },
+            {
+              "en": "Press the override button to stop the process.",
+              "vi": "Nhấn nút ghi đè để dừng quy trình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + override",
+              "w": [
+                "manual",
+                "emergency"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "overriding (adj)"
+  ],
+  "syn": [
+    "overrule",
+    "cancel",
+    "outweigh"
+  ],
+  "opp": [
+    "uphold"
+  ],
+  "note": "Dạng tính từ overriding (quan trọng nhất, hàng đầu) rất hay gặp: our overriding concern/priority is safety = mối quan tâm hàng đầu của chúng tôi là an toàn. Bất quy tắc: override – overrode – overridden."
+}

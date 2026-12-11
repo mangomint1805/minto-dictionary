@@ -1,0 +1,143 @@
+{
+  "w": "scout",
+  "uk": "/skaʊt/",
+  "us": "/skaʊt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: scouts",
+      "senses": [
+        {
+          "gw": "ORGANIZATION",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a member of the Scouts, an organization that teaches young people practical skills and helps them to be responsible",
+          "vi": "hướng đạo sinh",
+          "ex": [
+            {
+              "en": "My brother was a scout when he was at primary school.",
+              "vi": "Em trai tôi từng là hướng đạo sinh hồi học tiểu học."
+            },
+            {
+              "en": "The scouts learned how to put up a tent and light a fire.",
+              "vi": "Các hướng đạo sinh học cách dựng lều và nhóm lửa."
+            }
+          ]
+        },
+        {
+          "gw": "FINDING TALENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person whose job is to look for people with special skills, especially in sport or entertainment, and bring them to an organization",
+          "vi": "người tuyển chọn tài năng, tuyển trạch viên",
+          "ex": [
+            {
+              "en": "A scout from a big football club came to watch him play.",
+              "vi": "Một tuyển trạch viên của câu lạc bộ bóng đá lớn đã đến xem cậu ấy thi đấu."
+            },
+            {
+              "en": "She was discovered by a model scout at a shopping centre.",
+              "vi": "Cô ấy được một người săn người mẫu phát hiện ở trung tâm mua sắm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + scout",
+              "w": [
+                "talent",
+                "football",
+                "model"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SOLDIER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a soldier or other person sent ahead of a group to find out information about the area or the enemy",
+          "vi": "lính trinh sát, người đi trinh sát",
+          "ex": [
+            {
+              "en": "The army sent scouts ahead to check the road.",
+              "vi": "Quân đội cử lính trinh sát đi trước để kiểm tra con đường."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "scouted, scouted, scouting",
+      "senses": [
+        {
+          "gw": "SEARCH",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to look around an area carefully to find something or to get information about it",
+          "vi": "đi tìm, thăm dò, khảo sát",
+          "ex": [
+            {
+              "en": "We spent the morning scouting for a good place to have lunch.",
+              "vi": "Chúng tôi mất cả buổi sáng đi tìm chỗ ăn trưa ngon."
+            },
+            {
+              "en": "The film crew scouted several locations before choosing the beach.",
+              "vi": "Đoàn làm phim đã khảo sát nhiều địa điểm trước khi chọn bãi biển."
+            },
+            {
+              "en": "The company is scouting for new office space downtown.",
+              "vi": "Công ty đang tìm văn phòng mới ở trung tâm thành phố."
+            }
+          ],
+          "pat": [
+            "scout for sth",
+            "scout sth"
+          ]
+        },
+        {
+          "gw": "FIND TALENT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to watch people perform in order to find and choose those with special skills",
+          "vi": "tuyển chọn, săn (tài năng)",
+          "ex": [
+            {
+              "en": "He was scouted by a Japanese club at the age of sixteen.",
+              "vi": "Anh ấy được một câu lạc bộ Nhật Bản chiêu mộ năm 16 tuổi."
+            },
+            {
+              "en": "Big tech firms scout top students at university job fairs.",
+              "vi": "Các công ty công nghệ lớn săn sinh viên giỏi tại các hội chợ việc làm ở trường đại học."
+            }
+          ],
+          "pat": [
+            "scout sb",
+            "be scouted by sb"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "scout around/round (for sth)",
+          "def": "to search an area for something",
+          "vi": "đi lùng, lục tìm (cái gì)",
+          "ex": "I'll scout around for some cheaper hotels."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "scouting (n)",
+    "the Scouts (n)"
+  ],
+  "syn": [
+    "search",
+    "explore",
+    "look for",
+    "recruit"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"đi tìm/khảo sát\" thường đi với for: scout for a location, scout for talent. Talent scout = người săn tài năng (không phải \"hướng đạo sinh tài năng\")."
+}

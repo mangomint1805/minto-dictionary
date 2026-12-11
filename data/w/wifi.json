@@ -1,0 +1,74 @@
+{
+  "w": "wifi",
+  "uk": "/ˈwaɪ.faɪ/",
+  "us": "/ˈwaɪ.faɪ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "INTERNET",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "a system that lets computers, phones and other devices connect to the internet without wires",
+          "vi": "wifi, mạng không dây",
+          "ex": [
+            {
+              "en": "Does this café have free wifi?",
+              "vi": "Quán cà phê này có wifi miễn phí không?"
+            },
+            {
+              "en": "The hotel charges extra for wifi in the rooms.",
+              "vi": "Khách sạn tính thêm phí wifi trong phòng."
+            },
+            {
+              "en": "I can't connect to the wifi – what's the password?",
+              "vi": "Mình không kết nối được wifi – mật khẩu là gì vậy?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + wifi",
+              "w": [
+                "free",
+                "fast",
+                "slow",
+                "public"
+              ]
+            },
+            {
+              "t": "wifi + danh từ",
+              "w": [
+                "password",
+                "connection",
+                "network",
+                "signal",
+                "hotspot"
+              ]
+            },
+            {
+              "t": "Động từ + wifi",
+              "w": [
+                "connect to",
+                "use",
+                "have",
+                "offer"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wireless (adj)"
+  ],
+  "syn": [
+    "wireless internet",
+    "wireless network"
+  ],
+  "opp": [],
+  "note": "Cách viết chuẩn thường là Wi-Fi (viết hoa, có gạch nối); wifi/WiFi cũng rất phổ biến. Nói \"connect to the wifi\" (có to), không nói \"connect the wifi\". Người Việt hay đọc \"wai-phai\" là đúng; tránh đọc \"wi-phi\"."
+}

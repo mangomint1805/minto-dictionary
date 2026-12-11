@@ -1,0 +1,79 @@
+{
+  "w": "leakage",
+  "uk": "/ˈliː.kɪdʒ/",
+  "us": "/ˈliː.kɪdʒ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LIQUID OR GAS",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "the escape of a liquid or gas through a hole or crack; the amount that escapes",
+          "vi": "sự rò rỉ, lượng rò rỉ",
+          "ex": [
+            {
+              "en": "Check the pipes regularly for leakage.",
+              "vi": "Hãy kiểm tra đường ống thường xuyên xem có rò rỉ không."
+            },
+            {
+              "en": "A gas leakage caused the explosion.",
+              "vi": "Rò rỉ khí ga đã gây ra vụ nổ."
+            },
+            {
+              "en": "The container is sealed to prevent leakage.",
+              "vi": "Thùng chứa được bịt kín để tránh rò rỉ."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + leakage",
+              "w": [
+                "gas",
+                "water",
+                "oil",
+                "data"
+              ]
+            },
+            {
+              "t": "Động từ + leakage",
+              "w": [
+                "prevent",
+                "detect",
+                "reduce",
+                "check for"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INFORMATION",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the act of secret information becoming known to the public",
+          "vi": "sự rò rỉ (thông tin)",
+          "ex": [
+            {
+              "en": "The company is trying to stop data leakage.",
+              "vi": "Công ty đang cố ngăn chặn rò rỉ dữ liệu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "leak (v)",
+    "leak (n)",
+    "leaky (adj)"
+  ],
+  "syn": [
+    "leak",
+    "escape",
+    "seepage"
+  ],
+  "opp": [],
+  "note": "Leak thường chỉ chỗ thủng hoặc một vụ rò rỉ (đếm được: a leak); leakage nhấn vào quá trình hoặc lượng chất bị rò ra."
+}

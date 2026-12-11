@@ -1,0 +1,69 @@
+{
+  "w": "cubic",
+  "uk": "/ˈkjuː.bɪk/",
+  "us": "/ˈkjuː.bɪk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MEASUREMENT",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "used before units of length to show that you are measuring volume (the space inside something)",
+          "vi": "khối (đơn vị thể tích: mét khối, xăng-ti-mét khối…)",
+          "ex": [
+            {
+              "en": "The tank holds 2 cubic metres of water.",
+              "vi": "Bồn chứa được 2 mét khối nước."
+            },
+            {
+              "en": "The engine is 1,500 cubic centimetres.",
+              "vi": "Động cơ có dung tích 1.500 phân khối."
+            },
+            {
+              "en": "How many cubic feet of storage space do we need?",
+              "vi": "Chúng ta cần bao nhiêu feet khối không gian lưu trữ?"
+            }
+          ],
+          "col": [
+            {
+              "t": "cubic + danh từ",
+              "w": [
+                "metre/meter",
+                "centimetre",
+                "foot",
+                "inch",
+                "capacity"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SHAPE",
+          "lv": "C2",
+          "def": "having the shape of a cube, with six square sides",
+          "vi": "có hình lập phương",
+          "ex": [
+            {
+              "en": "The museum is a large cubic building made of glass.",
+              "vi": "Bảo tàng là một tòa nhà kính lớn hình khối lập phương."
+            },
+            {
+              "en": "Salt crystals have a cubic shape.",
+              "vi": "Tinh thể muối có dạng hình lập phương."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cube (n)",
+    "cube (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Viết tắt hay gặp: m³ đọc là \"cubic metres\", cc = cubic centimetres (phân khối xe máy). Đừng nhầm với square (vuông, diện tích): 20 square metres = 20 mét vuông."
+}

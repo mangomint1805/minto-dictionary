@@ -1,0 +1,126 @@
+{
+  "w": "owe",
+  "uk": "/əʊ/",
+  "us": "/oʊ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "owed, owed, owing",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to have to pay or give back money that you have borrowed or that someone has a right to",
+          "vi": "nợ (tiền)",
+          "ex": [
+            {
+              "en": "I still owe my brother 500,000 dong.",
+              "vi": "Tôi vẫn còn nợ anh trai 500.000 đồng."
+            },
+            {
+              "en": "How much do I owe you for the tickets?",
+              "vi": "Tôi nợ bạn bao nhiêu tiền vé?"
+            },
+            {
+              "en": "The company owes its suppliers millions of dollars.",
+              "vi": "Công ty đang nợ các nhà cung cấp hàng triệu đô la."
+            }
+          ],
+          "pat": [
+            "owe sb sth",
+            "owe sth to sb",
+            "owe sb for sth"
+          ]
+        },
+        {
+          "gw": "SHOULD GIVE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to feel that you should give someone something, such as thanks or an explanation, because of what they have done",
+          "vi": "nợ (lời xin lỗi, lời giải thích, ân tình…)",
+          "ex": [
+            {
+              "en": "I think you owe her an apology.",
+              "vi": "Tôi nghĩ bạn nợ cô ấy một lời xin lỗi."
+            },
+            {
+              "en": "Thanks for helping me move – I owe you one!",
+              "vi": "Cảm ơn đã giúp tôi chuyển nhà – tôi nợ bạn một lần nhé!"
+            },
+            {
+              "en": "You owe me an explanation.",
+              "vi": "Anh nợ tôi một lời giải thích."
+            }
+          ],
+          "pat": [
+            "owe sb an apology/explanation",
+            "owe sb a favour"
+          ],
+          "col": [
+            {
+              "t": "owe sb + danh từ",
+              "w": [
+                "an apology",
+                "an explanation",
+                "a favour",
+                "thanks"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BECAUSE OF",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to have something because of someone or something else",
+          "vi": "có được (điều gì) là nhờ (ai, cái gì)",
+          "ex": [
+            {
+              "en": "She owes her success to her teachers.",
+              "vi": "Cô ấy có được thành công là nhờ các thầy cô."
+            },
+            {
+              "en": "I owe my life to the doctor who treated me.",
+              "vi": "Tôi giữ được mạng sống là nhờ vị bác sĩ đã chữa cho tôi."
+            }
+          ],
+          "pat": [
+            "owe sth to sb/sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "owing to",
+          "def": "because of",
+          "vi": "do, vì, bởi",
+          "ex": "Owing to bad weather, the flight was delayed."
+        },
+        {
+          "p": "I owe you one",
+          "def": "used to thank someone and say you will help them in the future",
+          "vi": "tôi nợ bạn một lần (cảm ơn)",
+          "ex": "You covered my shift? I owe you one."
+        },
+        {
+          "p": "owe it to sb to do sth",
+          "def": "to feel you should do something because someone deserves it",
+          "vi": "thấy mình có trách nhiệm làm gì vì ai",
+          "ex": "You owe it to your parents to finish your degree."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "owing (adj)",
+    "IOU (n)"
+  ],
+  "syn": [
+    "be in debt",
+    "be indebted"
+  ],
+  "opp": [],
+  "note": "owing to (do, vì) rất hay gặp trong TOEIC Part 5, nghĩa giống due to / because of và theo sau là danh từ: owing to the rain (KHÔNG dùng owing to + mệnh đề)."
+}

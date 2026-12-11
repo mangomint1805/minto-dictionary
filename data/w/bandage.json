@@ -1,0 +1,83 @@
+{
+  "w": "bandage",
+  "uk": "/ˈbæn.dɪdʒ/",
+  "us": "/ˈbæn.dɪdʒ/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bandages",
+      "senses": [
+        {
+          "gw": "CLOTH",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a long strip of cloth that you wrap around an injured part of the body to protect it",
+          "vi": "băng (y tế), băng gạc",
+          "ex": [
+            {
+              "en": "The nurse put a bandage on my wrist.",
+              "vi": "Y tá băng cổ tay cho tôi."
+            },
+            {
+              "en": "He had a bandage around his head after the accident.",
+              "vi": "Sau tai nạn, đầu anh ấy quấn băng."
+            },
+            {
+              "en": "Change the bandage every day.",
+              "vi": "Hãy thay băng mỗi ngày."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bandage",
+              "w": [
+                "put on",
+                "wrap",
+                "remove",
+                "change"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bandaged, bandaged, bandaging",
+      "senses": [
+        {
+          "gw": "WRAP",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to wrap a bandage around an injured part of the body",
+          "vi": "băng bó",
+          "ex": [
+            {
+              "en": "The doctor cleaned and bandaged the wound.",
+              "vi": "Bác sĩ rửa và băng bó vết thương."
+            },
+            {
+              "en": "Her knee was tightly bandaged.",
+              "vi": "Đầu gối cô ấy được băng chặt."
+            }
+          ],
+          "pat": [
+            "bandage (up) sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "band (n)",
+    "Band-Aid (n)"
+  ],
+  "syn": [
+    "dressing",
+    "plaster (UK)",
+    "wrap"
+  ],
+  "opp": [],
+  "note": "Băng cá nhân dán nhỏ: Anh-Anh là plaster, Anh-Mỹ là Band-Aid (hoặc adhesive bandage); bandage thường là cuộn băng quấn."
+}

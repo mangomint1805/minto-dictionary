@@ -1,0 +1,154 @@
+{
+  "w": "withdraw",
+  "uk": "/wɪðˈdrɔː/",
+  "us": "/wɪðˈdrɑː/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "withdrew, withdrawn, withdrawing",
+      "senses": [
+        {
+          "gw": "TAKE MONEY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to take money out of a bank account",
+          "vi": "rút (tiền)",
+          "ex": [
+            {
+              "en": "I withdrew $200 from the cash machine.",
+              "vi": "Tôi đã rút 200 đô ở cây ATM."
+            },
+            {
+              "en": "You can withdraw money at any branch free of charge.",
+              "vi": "Bạn có thể rút tiền miễn phí ở bất kỳ chi nhánh nào."
+            },
+            {
+              "en": "There is a limit on how much you can withdraw each day.",
+              "vi": "Có giới hạn số tiền bạn được rút mỗi ngày."
+            }
+          ],
+          "pat": [
+            "withdraw sth from sth"
+          ],
+          "col": [
+            {
+              "t": "withdraw + danh từ",
+              "w": [
+                "money",
+                "cash",
+                "funds",
+                "savings"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TAKE BACK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to take something back or remove it, for example an offer, a product or support",
+          "vi": "rút lại, thu hồi",
+          "ex": [
+            {
+              "en": "The company withdrew the product from sale after customers complained.",
+              "vi": "Công ty đã thu hồi sản phẩm khỏi thị trường sau khi khách hàng phàn nàn."
+            },
+            {
+              "en": "He later withdrew his comments and apologized.",
+              "vi": "Sau đó anh ấy rút lại lời nói của mình và xin lỗi."
+            },
+            {
+              "en": "The bank withdrew its offer of a loan.",
+              "vi": "Ngân hàng đã rút lại đề nghị cho vay."
+            }
+          ],
+          "col": [
+            {
+              "t": "withdraw + danh từ",
+              "w": [
+                "offer",
+                "support",
+                "application",
+                "complaint",
+                "product"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STOP TAKING PART",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to stop taking part in an activity or to stop being a member of an organization, or to make someone do this",
+          "vi": "rút lui, rút khỏi (cuộc thi, tổ chức)",
+          "ex": [
+            {
+              "en": "She had to withdraw from the race because of an injury.",
+              "vi": "Cô ấy phải rút khỏi cuộc đua vì chấn thương."
+            },
+            {
+              "en": "Two candidates have withdrawn from the election.",
+              "vi": "Hai ứng viên đã rút khỏi cuộc bầu cử."
+            }
+          ],
+          "pat": [
+            "withdraw from sth"
+          ]
+        },
+        {
+          "gw": "MOVE AWAY",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to move back or away from a place, or to make soldiers do this",
+          "vi": "rút (quân), rút lui khỏi một nơi",
+          "ex": [
+            {
+              "en": "The army withdrew from the city.",
+              "vi": "Quân đội đã rút khỏi thành phố."
+            },
+            {
+              "en": "She withdrew to her room to read.",
+              "vi": "Cô ấy lui về phòng để đọc sách."
+            }
+          ]
+        },
+        {
+          "gw": "BECOME QUIET",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to become quiet and spend less time with other people",
+          "vi": "thu mình lại, sống khép kín",
+          "ex": [
+            {
+              "en": "After his father died, he withdrew into himself.",
+              "vi": "Sau khi bố mất, cậu ấy thu mình lại."
+            },
+            {
+              "en": "Some teenagers withdraw from their families for a while.",
+              "vi": "Một số thiếu niên xa cách gia đình một thời gian."
+            }
+          ],
+          "pat": [
+            "withdraw into yourself"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "withdrawal (n)",
+    "withdrawn (adj)"
+  ],
+  "syn": [
+    "take out",
+    "remove",
+    "pull out",
+    "retreat"
+  ],
+  "opp": [
+    "deposit",
+    "pay in"
+  ],
+  "note": "Rút tiền là withdraw money (from an account / from an ATM); gửi tiền là deposit. Quá khứ bất quy tắc giống draw: withdraw – withdrew – withdrawn."
+}

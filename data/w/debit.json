@@ -1,0 +1,99 @@
+{
+  "w": "debit",
+  "uk": "/ˈdeb.ɪt/",
+  "us": "/ˈdeb.ɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: debits",
+      "senses": [
+        {
+          "gw": "MONEY TAKEN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an amount of money taken out of a bank account, or a record of this",
+          "vi": "khoản ghi nợ, khoản tiền bị trừ (khỏi tài khoản)",
+          "ex": [
+            {
+              "en": "Check your statement for any debits you don't recognize.",
+              "vi": "Hãy kiểm tra sao kê xem có khoản trừ tiền nào lạ không."
+            },
+            {
+              "en": "The debit of $50 appeared on my account this morning.",
+              "vi": "Khoản trừ 50 đô đã hiện trong tài khoản của tôi sáng nay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + debit",
+              "w": [
+                "direct",
+                "card",
+                "monthly",
+                "automatic"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "debit card",
+          "def": "a plastic card that takes money straight from your bank account when you pay",
+          "vi": "thẻ ghi nợ",
+          "ex": "Can I pay with a debit card?"
+        },
+        {
+          "p": "direct debit",
+          "def": "(UK) an arrangement that lets a company take regular payments from your bank account",
+          "vi": "lệnh ghi nợ tự động, trích tiền tự động",
+          "ex": "I pay my phone bill by direct debit."
+        },
+        {
+          "p": "in debit",
+          "def": "(UK) having less than zero money in your account",
+          "vi": "bị âm tài khoản",
+          "ex": "My account is £30 in debit."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "debited, debited, debiting",
+      "senses": [
+        {
+          "gw": "TAKE MONEY",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to take money out of a bank account, especially as a payment",
+          "vi": "trừ tiền, ghi nợ (vào tài khoản)",
+          "ex": [
+            {
+              "en": "The fee will be debited from your account on the first of each month.",
+              "vi": "Phí sẽ được trừ vào tài khoản của bạn vào ngày mùng 1 hằng tháng."
+            },
+            {
+              "en": "We were debited twice for the same order.",
+              "vi": "Chúng tôi bị trừ tiền hai lần cho cùng một đơn hàng."
+            }
+          ],
+          "pat": [
+            "debit sth from sth",
+            "debit sth to sth",
+            "debit sb/sth with sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "charge",
+    "withdrawal"
+  ],
+  "opp": [
+    "credit"
+  ],
+  "note": "debit card (thẻ ghi nợ) trừ tiền trực tiếp từ tài khoản của bạn; credit card (thẻ tín dụng) là tiêu tiền của ngân hàng rồi trả sau. Đừng nhầm debit với debt /det/ (khoản nợ)."
+}

@@ -1,0 +1,103 @@
+{
+  "w": "drip",
+  "uk": "/drɪp/",
+  "us": "/drɪp/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "dripped, dripped, dripping",
+      "senses": [
+        {
+          "gw": "FALL IN DROPS",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "(of a liquid) to fall in small drops",
+          "vi": "nhỏ giọt, chảy từng giọt",
+          "ex": [
+            {
+              "en": "Water was dripping from the ceiling.",
+              "vi": "Nước đang nhỏ giọt từ trần nhà."
+            },
+            {
+              "en": "Sweat dripped down the runner's face.",
+              "vi": "Mồ hôi chảy từng giọt trên mặt người chạy bộ."
+            }
+          ],
+          "pat": [
+            "drip from/down/onto sth"
+          ]
+        },
+        {
+          "gw": "PRODUCE DROPS",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to let small drops of liquid fall",
+          "vi": "rỉ nước, làm nhỏ giọt",
+          "ex": [
+            {
+              "en": "The kitchen tap is dripping again.",
+              "vi": "Vòi nước trong bếp lại bị rỉ nước."
+            },
+            {
+              "en": "Be careful not to drip paint on the carpet.",
+              "vi": "Cẩn thận đừng để sơn nhỏ xuống thảm."
+            }
+          ],
+          "pat": [
+            "drip sth on/onto sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: drips",
+      "senses": [
+        {
+          "gw": "DROP",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small drop of liquid that falls, or the sound it makes",
+          "vi": "giọt nước (rơi), tiếng nhỏ giọt",
+          "ex": [
+            {
+              "en": "A drip of water landed on my head.",
+              "vi": "Một giọt nước rơi trúng đầu tôi."
+            },
+            {
+              "en": "Put a bucket under the leak to catch the drips.",
+              "vi": "Đặt cái xô dưới chỗ dột để hứng nước nhỏ giọt."
+            }
+          ]
+        },
+        {
+          "gw": "IN HOSPITAL",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a piece of hospital equipment that slowly puts liquid into a patient's blood through a thin tube",
+          "vi": "dịch truyền, bộ truyền dịch",
+          "ex": [
+            {
+              "en": "The patient was put on a drip after the operation.",
+              "vi": "Bệnh nhân được truyền dịch sau ca mổ."
+            }
+          ],
+          "pat": [
+            "be on a drip"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dripping (adj)",
+    "drip-dry (adj)"
+  ],
+  "syn": [
+    "trickle",
+    "leak"
+  ],
+  "opp": [],
+  "note": "\"Truyền dịch\": Anh-Anh nói be on a drip, Anh-Mỹ thường nói be on an IV. Vòi nước rỉ là a dripping tap (Anh-Anh) / a dripping faucet (Anh-Mỹ)."
+}

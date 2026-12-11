@@ -1,0 +1,132 @@
+{
+  "w": "gauge",
+  "uk": "/ɡeɪdʒ/",
+  "us": "/ɡeɪdʒ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "gauged, gauged, gauging",
+      "senses": [
+        {
+          "gw": "JUDGE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make a judgment about something, especially people's feelings or opinions",
+          "vi": "đánh giá, phán đoán",
+          "ex": [
+            {
+              "en": "It's hard to gauge how customers will react to the price increase.",
+              "vi": "Thật khó đoán khách hàng sẽ phản ứng thế nào với việc tăng giá."
+            },
+            {
+              "en": "The survey was designed to gauge employee satisfaction.",
+              "vi": "Cuộc khảo sát được thiết kế để đánh giá mức độ hài lòng của nhân viên."
+            },
+            {
+              "en": "She looked at his face, trying to gauge his mood.",
+              "vi": "Cô ấy nhìn mặt anh, cố đoán tâm trạng của anh."
+            }
+          ],
+          "pat": [
+            "gauge how/what/whether…"
+          ],
+          "col": [
+            {
+              "t": "gauge + danh từ",
+              "w": [
+                "reaction",
+                "response",
+                "opinion",
+                "interest",
+                "mood",
+                "success"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEASURE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to measure the amount, size or level of something exactly",
+          "vi": "đo (lường)",
+          "ex": [
+            {
+              "en": "The instrument gauges the speed of the wind.",
+              "vi": "Thiết bị này đo tốc độ gió."
+            },
+            {
+              "en": "Engineers gauged the depth of the river.",
+              "vi": "Các kỹ sư đã đo độ sâu của con sông."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: gauges",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a device for measuring the amount or level of something",
+          "vi": "đồng hồ đo, dụng cụ đo",
+          "ex": [
+            {
+              "en": "The fuel gauge shows that the tank is nearly empty.",
+              "vi": "Đồng hồ xăng cho thấy bình gần cạn."
+            },
+            {
+              "en": "Check the pressure gauge before you start the machine.",
+              "vi": "Hãy kiểm tra đồng hồ áp suất trước khi khởi động máy."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + gauge",
+              "w": [
+                "fuel",
+                "petrol",
+                "pressure",
+                "temperature",
+                "rain"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SIGN",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "a fact or event that helps you judge or measure something",
+          "vi": "thước đo, dấu hiệu để đánh giá",
+          "ex": [
+            {
+              "en": "Sales figures are a good gauge of how popular the product is.",
+              "vi": "Số liệu bán hàng là thước đo tốt cho mức độ ưa chuộng của sản phẩm."
+            },
+            {
+              "en": "Attendance is not always a reliable gauge of interest.",
+              "vi": "Số người tham dự không phải lúc nào cũng là thước đo đáng tin về sự quan tâm."
+            }
+          ],
+          "pat": [
+            "a gauge of sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "judge",
+    "assess",
+    "measure",
+    "estimate"
+  ],
+  "opp": [],
+  "note": "Phát âm /ɡeɪdʒ/ (giống \"gate\" + /dʒ/), chữ \"u\" câm, KHÔNG đọc là \"gao-giơ\". Mỹ đôi khi viết gage."
+}

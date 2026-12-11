@@ -1,0 +1,174 @@
+{
+  "w": "trim",
+  "uk": "/trɪm/",
+  "us": "/trɪm/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "trimmed, trimmed, trimming",
+      "senses": [
+        {
+          "gw": "CUT",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make something tidier by cutting a small amount off it",
+          "vi": "cắt tỉa",
+          "ex": [
+            {
+              "en": "I need to get my hair trimmed.",
+              "vi": "Tôi cần đi tỉa tóc."
+            },
+            {
+              "en": "He trims the hedge in front of the house every month.",
+              "vi": "Anh ấy tỉa hàng rào cây trước nhà mỗi tháng."
+            }
+          ],
+          "col": [
+            {
+              "t": "trim + danh từ",
+              "w": [
+                "hair",
+                "beard",
+                "hedge",
+                "nails",
+                "grass"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "REDUCE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make an amount, especially of money, smaller",
+          "vi": "cắt giảm",
+          "ex": [
+            {
+              "en": "The company plans to trim its budget by 10 percent.",
+              "vi": "Công ty dự định cắt giảm ngân sách 10%."
+            },
+            {
+              "en": "We had to trim the report to fit on two pages.",
+              "vi": "Chúng tôi phải cắt bớt báo cáo cho vừa hai trang."
+            }
+          ],
+          "pat": [
+            "trim sth by + số",
+            "trim sth from sth"
+          ],
+          "col": [
+            {
+              "t": "trim + danh từ",
+              "w": [
+                "costs",
+                "budget",
+                "spending",
+                "staff"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DECORATE",
+          "lv": "C2",
+          "gram": "[T usually passive]",
+          "def": "to decorate something, especially the edge of clothes, with a different material",
+          "vi": "viền, trang trí (mép)",
+          "ex": [
+            {
+              "en": "The coat was trimmed with fur.",
+              "vi": "Chiếc áo khoác được viền lông."
+            }
+          ],
+          "pat": [
+            "be trimmed with sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "trim sth off/away",
+          "def": "to remove small parts of something by cutting",
+          "vi": "cắt bỏ, tỉa bớt",
+          "ex": "Trim the fat off the meat before cooking it."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: trims",
+      "senses": [
+        {
+          "gw": "CUT",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "the act of cutting a small amount off something to make it tidy",
+          "vi": "lần cắt tỉa",
+          "ex": [
+            {
+              "en": "My hair just needs a trim.",
+              "vi": "Tóc tôi chỉ cần tỉa một chút thôi."
+            },
+            {
+              "en": "The garden looks better after a trim.",
+              "vi": "Khu vườn trông đẹp hơn sau khi được cắt tỉa."
+            }
+          ],
+          "pat": [
+            "give sth a trim",
+            "need a trim"
+          ]
+        },
+        {
+          "gw": "DECORATION",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "material used to decorate the edges of clothes, furniture or cars",
+          "vi": "đường viền trang trí",
+          "ex": [
+            {
+              "en": "The sofa has a gold trim.",
+              "vi": "Chiếc ghế sofa có đường viền vàng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "trimmer, trimmest",
+      "senses": [
+        {
+          "gw": "THIN",
+          "lv": "C2",
+          "def": "thin and looking healthy and fit",
+          "vi": "thon gọn, cân đối",
+          "ex": [
+            {
+              "en": "He keeps trim by cycling to work.",
+              "vi": "Anh ấy giữ dáng thon gọn bằng cách đạp xe đi làm."
+            }
+          ],
+          "pat": [
+            "keep/stay trim"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "trimming (n)",
+    "trimmer (n)"
+  ],
+  "syn": [
+    "cut",
+    "clip",
+    "reduce",
+    "cut back"
+  ],
+  "opp": [
+    "increase"
+  ],
+  "note": "Trong TOEIC, trim hay đi với costs/budget (cắt giảm chi phí), nghĩa giống cut nhưng mức độ nhỏ hơn."
+}

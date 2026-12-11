@@ -1,0 +1,93 @@
+{
+  "w": "broker",
+  "uk": "/ˈbrəʊ.kər/",
+  "us": "/ˈbroʊ.kɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: brokers",
+      "senses": [
+        {
+          "gw": "AGENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person or company whose job is to buy and sell things, such as shares or insurance, for other people",
+          "vi": "người môi giới, nhà môi giới",
+          "ex": [
+            {
+              "en": "She works as an insurance broker in Ho Chi Minh City.",
+              "vi": "Cô ấy làm môi giới bảo hiểm ở Thành phố Hồ Chí Minh."
+            },
+            {
+              "en": "Investors usually buy shares through a broker.",
+              "vi": "Nhà đầu tư thường mua cổ phiếu thông qua một công ty môi giới."
+            },
+            {
+              "en": "The broker found us a cheaper flat near the office.",
+              "vi": "Người môi giới đã tìm cho chúng tôi một căn hộ rẻ hơn gần văn phòng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + broker",
+              "w": [
+                "insurance",
+                "real estate",
+                "mortgage",
+                "stock",
+                "customs"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "brokered, brokered, brokering",
+      "senses": [
+        {
+          "gw": "ARRANGE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to arrange the details of a deal or agreement between two or more groups",
+          "vi": "làm trung gian, dàn xếp (thỏa thuận)",
+          "ex": [
+            {
+              "en": "The two countries signed a peace deal brokered by the UN.",
+              "vi": "Hai nước ký thỏa thuận hòa bình do Liên Hợp Quốc làm trung gian."
+            },
+            {
+              "en": "He helped to broker a deal between the two companies.",
+              "vi": "Anh ấy đã giúp dàn xếp một thỏa thuận giữa hai công ty."
+            }
+          ],
+          "col": [
+            {
+              "t": "broker + danh từ",
+              "w": [
+                "a deal",
+                "an agreement",
+                "a ceasefire",
+                "a compromise"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "brokerage (n)",
+    "stockbroker (n)"
+  ],
+  "syn": [
+    "agent",
+    "dealer",
+    "middleman",
+    "intermediary"
+  ],
+  "opp": [],
+  "note": "Đọc /ˈbrəʊ.kər/ (\"brâu-cơ\"), không đọc như broken. Phí môi giới là commission hoặc brokerage fee."
+}

@@ -1,0 +1,82 @@
+{
+  "w": "retrieve",
+  "uk": "/rɪˈtriːv/",
+  "us": "/rɪˈtriːv/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "retrieved, retrieved, retrieving",
+      "senses": [
+        {
+          "gw": "GET BACK",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to find something and bring it back, especially from a place where it was left or lost",
+          "vi": "lấy lại, tìm lại, thu hồi",
+          "ex": [
+            {
+              "en": "I went back to the restaurant to retrieve my umbrella.",
+              "vi": "Tôi quay lại nhà hàng để lấy lại cái ô."
+            },
+            {
+              "en": "Divers retrieved the boat's engine from the bottom of the lake.",
+              "vi": "Thợ lặn đã trục vớt động cơ của chiếc thuyền từ đáy hồ."
+            },
+            {
+              "en": "You can retrieve your luggage from carousel 4.",
+              "vi": "Quý khách có thể nhận lại hành lý ở băng chuyền số 4."
+            }
+          ],
+          "pat": [
+            "retrieve sth from sth/sb"
+          ]
+        },
+        {
+          "gw": "INFORMATION",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to find information that is stored on a computer or in a system",
+          "vi": "truy xuất, khôi phục (dữ liệu)",
+          "ex": [
+            {
+              "en": "The system lets staff retrieve customer records quickly.",
+              "vi": "Hệ thống cho phép nhân viên truy xuất hồ sơ khách hàng nhanh chóng."
+            },
+            {
+              "en": "Is it possible to retrieve files that I deleted?",
+              "vi": "Có thể khôi phục các tệp tôi đã xóa không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "retrieve + danh từ",
+              "w": [
+                "data",
+                "information",
+                "files",
+                "records",
+                "messages",
+                "password"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "retrieval (n)",
+    "retriever (n)"
+  ],
+  "syn": [
+    "recover",
+    "get back",
+    "fetch",
+    "regain"
+  ],
+  "opp": [
+    "lose"
+  ],
+  "note": "retrieve trang trọng hơn get back, hay gặp trong email công việc và đề TOEIC (retrieve a password, retrieve data)."
+}

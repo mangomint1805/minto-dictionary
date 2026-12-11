@@ -1,0 +1,86 @@
+{
+  "w": "perimeter",
+  "uk": "/pəˈrɪm.ɪ.tər/",
+  "us": "/pəˈrɪm.ə.t̬ɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: perimeters",
+      "senses": [
+        {
+          "gw": "OUTER EDGE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the outer edge or border around an area of land",
+          "vi": "vành đai, ranh giới bao quanh",
+          "ex": [
+            {
+              "en": "Guards patrol the perimeter of the airport day and night.",
+              "vi": "Lính gác tuần tra vành đai sân bay cả ngày lẫn đêm."
+            },
+            {
+              "en": "A tall fence runs around the perimeter of the factory.",
+              "vi": "Một hàng rào cao chạy quanh ranh giới nhà máy."
+            },
+            {
+              "en": "We walked along the perimeter of the park.",
+              "vi": "Chúng tôi đi bộ dọc theo rìa công viên."
+            }
+          ],
+          "pat": [
+            "the perimeter of sth"
+          ],
+          "col": [
+            {
+              "t": "perimeter + danh từ",
+              "w": [
+                "fence",
+                "wall",
+                "security",
+                "road"
+              ]
+            },
+            {
+              "t": "Động từ + perimeter",
+              "w": [
+                "patrol",
+                "secure",
+                "mark"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MATHS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the total length of all the sides of a flat shape",
+          "vi": "chu vi",
+          "ex": [
+            {
+              "en": "Calculate the perimeter of a square with sides of 5 cm.",
+              "vi": "Hãy tính chu vi hình vuông có cạnh 5 cm."
+            },
+            {
+              "en": "The perimeter of the field is 400 metres.",
+              "vi": "Chu vi của sân là 400 mét."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "boundary",
+    "border",
+    "edge",
+    "circumference"
+  ],
+  "opp": [
+    "centre",
+    "area"
+  ],
+  "note": "Perimeter là chu vi đa giác; với hình tròn thường dùng circumference. Area là diện tích, đừng nhầm."
+}

@@ -1,0 +1,92 @@
+{
+  "w": "deploy",
+  "uk": "/dɪˈplɔɪ/",
+  "us": "/dɪˈplɔɪ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "deployed, deployed, deploying",
+      "senses": [
+        {
+          "gw": "SOLDIERS",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to send soldiers or weapons to a place so that they are ready to be used",
+          "vi": "điều động, triển khai (quân đội, vũ khí)",
+          "ex": [
+            {
+              "en": "Thousands of troops were deployed to the border.",
+              "vi": "Hàng nghìn binh sĩ đã được điều động đến biên giới."
+            },
+            {
+              "en": "The UN deployed peacekeepers in the region.",
+              "vi": "Liên Hợp Quốc đã triển khai lực lượng gìn giữ hòa bình trong khu vực."
+            }
+          ],
+          "pat": [
+            "deploy sb/sth to/in a place"
+          ]
+        },
+        {
+          "gw": "USE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to use something, such as people, money or skills, for a particular purpose",
+          "vi": "bố trí, sử dụng (nguồn lực)",
+          "ex": [
+            {
+              "en": "The company deployed extra staff to deal with complaints.",
+              "vi": "Công ty đã bố trí thêm nhân viên để xử lý khiếu nại."
+            },
+            {
+              "en": "We need to deploy our resources more effectively.",
+              "vi": "Chúng ta cần sử dụng nguồn lực của mình hiệu quả hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "deploy + danh từ",
+              "w": [
+                "resources",
+                "staff",
+                "skills",
+                "technology"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SOFTWARE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make a new computer program or system ready for people to use",
+          "vi": "triển khai (phần mềm, hệ thống)",
+          "ex": [
+            {
+              "en": "The update will be deployed to all users next week.",
+              "vi": "Bản cập nhật sẽ được triển khai cho mọi người dùng vào tuần sau."
+            },
+            {
+              "en": "Our team deploys new code several times a day.",
+              "vi": "Nhóm chúng tôi đưa mã mới lên hệ thống nhiều lần mỗi ngày."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deployment (n)"
+  ],
+  "syn": [
+    "station",
+    "position",
+    "use",
+    "utilize"
+  ],
+  "opp": [
+    "withdraw"
+  ],
+  "note": "Trong công nghệ thông tin, deploy là đưa phần mềm lên chạy thật cho người dùng (triển khai), khác với develop (phát triển, viết phần mềm)."
+}

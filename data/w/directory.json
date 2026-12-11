@@ -1,0 +1,93 @@
+{
+  "w": "directory",
+  "uk": "/daɪˈrek.tər.i/",
+  "us": "/dəˈrek.tɚ.i/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: directories",
+      "senses": [
+        {
+          "gw": "LIST",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a book or list of names, addresses, phone numbers or other facts, usually in alphabetical order",
+          "vi": "danh bạ, danh mục, bảng chỉ dẫn",
+          "ex": [
+            {
+              "en": "You can find the number in the telephone directory.",
+              "vi": "Bạn có thể tìm số điện thoại trong danh bạ."
+            },
+            {
+              "en": "Check the staff directory for her extension number.",
+              "vi": "Hãy xem danh bạ nhân viên để tìm số máy lẻ của cô ấy."
+            },
+            {
+              "en": "The building directory is next to the elevator.",
+              "vi": "Bảng chỉ dẫn của tòa nhà ở cạnh thang máy."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + directory",
+              "w": [
+                "telephone",
+                "staff",
+                "business",
+                "online",
+                "building"
+              ]
+            },
+            {
+              "t": "Động từ + directory",
+              "w": [
+                "look sth up in",
+                "check",
+                "be listed in"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a place on a computer where files are kept together; a folder",
+          "vi": "thư mục (máy tính)",
+          "ex": [
+            {
+              "en": "Save the file in the main directory.",
+              "vi": "Lưu tệp vào thư mục chính."
+            },
+            {
+              "en": "The program creates a new directory for each user.",
+              "vi": "Chương trình tạo một thư mục mới cho mỗi người dùng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "directory assistance",
+          "def": "a phone service that tells you someone's phone number (US; UK: directory enquiries)",
+          "vi": "dịch vụ tra cứu số điện thoại",
+          "ex": "I called directory assistance to get the hotel's number."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "direct (v)",
+    "direction (n)",
+    "director (n)"
+  ],
+  "syn": [
+    "list",
+    "index",
+    "folder",
+    "register"
+  ],
+  "opp": [],
+  "note": "Trong đề TOEIC, building directory là bảng chỉ dẫn các phòng/công ty trong tòa nhà (thường ở sảnh), không phải 'giám đốc' (director)."
+}
