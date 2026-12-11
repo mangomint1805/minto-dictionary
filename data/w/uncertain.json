@@ -1,0 +1,91 @@
+{
+  "w": "uncertain",
+  "uk": "/ʌnˈsɜː.tən/",
+  "us": "/ʌnˈsɝː.tən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT SURE",
+          "lv": "B2",
+          "gram": "not before noun",
+          "def": "not sure about what to do or what is true",
+          "vi": "không chắc chắn, phân vân",
+          "ex": [
+            {
+              "en": "I'm uncertain about what to do next.",
+              "vi": "Tôi không chắc mình nên làm gì tiếp theo."
+            },
+            {
+              "en": "She was uncertain whether to accept the job offer.",
+              "vi": "Cô ấy phân vân không biết có nên nhận lời mời làm việc không."
+            }
+          ],
+          "pat": [
+            "be uncertain about/of sth",
+            "be uncertain whether/what/how…"
+          ]
+        },
+        {
+          "gw": "NOT KNOWN",
+          "lv": "B2",
+          "def": "not known or not decided yet",
+          "vi": "chưa rõ, bấp bênh",
+          "ex": [
+            {
+              "en": "The future of the company is uncertain.",
+              "vi": "Tương lai của công ty còn bấp bênh."
+            },
+            {
+              "en": "It is still uncertain when the new bridge will open.",
+              "vi": "Vẫn chưa rõ khi nào cây cầu mới sẽ thông xe."
+            },
+            {
+              "en": "Many people lost their jobs in those uncertain times.",
+              "vi": "Nhiều người đã mất việc trong thời kỳ bấp bênh đó."
+            }
+          ],
+          "pat": [
+            "it is uncertain whether/when…"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + uncertain",
+              "w": [
+                "highly",
+                "very",
+                "still",
+                "increasingly"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in no uncertain terms",
+          "def": "very clearly and strongly, often in an angry way",
+          "vi": "một cách thẳng thừng, rõ ràng",
+          "ex": "My manager told me in no uncertain terms that I must not be late again."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "certain (adj)",
+    "certainty (n)",
+    "uncertainty (n)",
+    "uncertainly (adv)"
+  ],
+  "syn": [
+    "unsure",
+    "doubtful",
+    "unclear"
+  ],
+  "opp": [
+    "certain",
+    "sure"
+  ]
+}

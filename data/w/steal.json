@@ -1,0 +1,119 @@
+{
+  "w": "steal",
+  "uk": "/stiːl/",
+  "us": "/stiːl/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "stole, stolen, stealing",
+      "senses": [
+        {
+          "gw": "TAKE",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to take something that belongs to someone else without permission and not give it back",
+          "vi": "ăn cắp, lấy trộm",
+          "ex": [
+            {
+              "en": "Someone stole my bike from outside the library.",
+              "vi": "Ai đó đã lấy trộm xe đạp của tôi ở ngoài thư viện."
+            },
+            {
+              "en": "My phone was stolen on the bus.",
+              "vi": "Điện thoại của tôi bị trộm trên xe buýt."
+            },
+            {
+              "en": "He was caught stealing from the shop where he worked.",
+              "vi": "Anh ta bị bắt quả tang ăn cắp ở cửa hàng nơi mình làm việc."
+            }
+          ],
+          "pat": [
+            "steal sth from sb/sth",
+            "have sth stolen"
+          ]
+        },
+        {
+          "gw": "IDEAS",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to use someone else's ideas or words and pretend that they are your own",
+          "vi": "ăn cắp, đạo (ý tưởng)",
+          "ex": [
+            {
+              "en": "The company was accused of stealing designs from a smaller rival.",
+              "vi": "Công ty bị cáo buộc đạo thiết kế của một đối thủ nhỏ hơn."
+            },
+            {
+              "en": "Someone stole my idea and presented it at the meeting.",
+              "vi": "Có người đã ăn cắp ý tưởng của tôi rồi trình bày trong cuộc họp."
+            }
+          ]
+        },
+        {
+          "gw": "MOVE QUIETLY",
+          "lv": "C2",
+          "gram": "[I + adv/prep]",
+          "def": "to move somewhere quietly and secretly",
+          "vi": "lẻn, đi rón rén",
+          "ex": [
+            {
+              "en": "He stole out of the room while everyone was asleep.",
+              "vi": "Anh ta lẻn ra khỏi phòng khi mọi người đang ngủ."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "steal the show",
+          "def": "to get the most attention or praise at an event",
+          "vi": "chiếm hết sự chú ý, nổi bật nhất",
+          "ex": "The youngest singer stole the show."
+        },
+        {
+          "p": "steal a glance/look (at sb/sth)",
+          "def": "to look at someone or something quickly so that nobody notices",
+          "vi": "liếc trộm",
+          "ex": "He stole a glance at the clock during the interview."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CHEAP",
+          "lv": "C1",
+          "gram": "[S]",
+          "def": "(informal) something that is very cheap, much cheaper than you expected",
+          "vi": "món hời",
+          "ex": [
+            {
+              "en": "At only $20, these shoes are a steal.",
+              "vi": "Chỉ 20 đô, đôi giày này đúng là món hời."
+            }
+          ],
+          "pat": [
+            "be a steal"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "theft (n)",
+    "thief (n)",
+    "stolen (adj)"
+  ],
+  "syn": [
+    "take",
+    "pinch (Anh-Anh, thân mật)",
+    "shoplift"
+  ],
+  "opp": [
+    "return",
+    "give back"
+  ],
+  "note": "steal vs rob: steal + VẬT (steal money from sb); rob + NGƯỜI/NƠI CHỐN (rob a bank, rob sb of sth). KHÔNG nói \"steal a bank\" hay \"He robbed my phone\" → He stole my phone."
+}

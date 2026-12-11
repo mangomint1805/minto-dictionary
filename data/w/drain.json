@@ -1,0 +1,153 @@
+{
+  "w": "drain",
+  "uk": "/dreɪn/",
+  "us": "/dreɪn/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "drained, drained, draining",
+      "senses": [
+        {
+          "gw": "REMOVE LIQUID",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to make liquid flow away from something, or to flow away",
+          "vi": "làm ráo nước, tháo nước, chảy đi",
+          "ex": [
+            {
+              "en": "Drain the pasta and add the sauce.",
+              "vi": "Chắt ráo nước mì Ý rồi cho nước sốt vào."
+            },
+            {
+              "en": "The water slowly drained away after the storm.",
+              "vi": "Nước từ từ rút đi sau cơn bão."
+            },
+            {
+              "en": "They had to drain the pool to repair it.",
+              "vi": "Họ phải tháo cạn hồ bơi để sửa chữa."
+            }
+          ],
+          "pat": [
+            "drain sth",
+            "drain (away/off) from sth"
+          ]
+        },
+        {
+          "gw": "MAKE TIRED",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to make someone very tired, physically or emotionally",
+          "vi": "làm kiệt sức, vắt kiệt",
+          "ex": [
+            {
+              "en": "The long meeting completely drained me.",
+              "vi": "Cuộc họp dài làm tôi kiệt sức hoàn toàn."
+            },
+            {
+              "en": "Looking after a newborn baby can be very draining.",
+              "vi": "Chăm em bé sơ sinh có thể rất mệt mỏi."
+            }
+          ]
+        },
+        {
+          "gw": "USE UP",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to use a lot of something, such as money or energy, so that little is left",
+          "vi": "làm cạn kiệt, tiêu hao",
+          "ex": [
+            {
+              "en": "The repairs drained our savings.",
+              "vi": "Việc sửa chữa làm cạn tiền tiết kiệm của chúng tôi."
+            },
+            {
+              "en": "This app drains my phone battery very quickly.",
+              "vi": "Ứng dụng này làm hao pin điện thoại tôi rất nhanh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: drains",
+      "senses": [
+        {
+          "gw": "PIPE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a pipe or opening that takes away dirty water or waste liquid",
+          "vi": "cống, ống thoát nước",
+          "ex": [
+            {
+              "en": "The kitchen drain is blocked again.",
+              "vi": "Ống thoát nước nhà bếp lại bị tắc."
+            },
+            {
+              "en": "Don't pour oil down the drain.",
+              "vi": "Đừng đổ dầu xuống cống."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + drain",
+              "w": [
+                "blocked",
+                "clogged (Anh-Mỹ)"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "USING TOO MUCH",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "something that uses a lot of money, time or energy",
+          "vi": "thứ làm hao tốn, gánh nặng",
+          "ex": [
+            {
+              "en": "The old factory is a drain on the company's resources.",
+              "vi": "Nhà máy cũ là gánh nặng tiêu tốn nguồn lực của công ty."
+            },
+            {
+              "en": "Caring for her sick father was a drain on her energy.",
+              "vi": "Chăm sóc người cha ốm làm cô ấy hao tổn sức lực."
+            }
+          ],
+          "pat": [
+            "a drain on sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "down the drain",
+          "def": "wasted or lost",
+          "vi": "đổ sông đổ biển, phí công",
+          "ex": "All that hard work went down the drain."
+        },
+        {
+          "p": "brain drain",
+          "def": "the movement of skilled and educated people to another country where they can earn more",
+          "vi": "chảy máu chất xám",
+          "ex": "The country is suffering from a brain drain."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "drainage (n)",
+    "drained (adj)",
+    "draining (adj)"
+  ],
+  "syn": [
+    "empty",
+    "exhaust",
+    "use up"
+  ],
+  "opp": [
+    "fill"
+  ],
+  "note": "drained (adj) = người kiệt sức; draining (adj) = việc gây kiệt sức. I feel drained (KHÔNG nói I feel draining)."
+}

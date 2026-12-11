@@ -1,0 +1,89 @@
+{
+  "w": "roundabout",
+  "uk": "/ˈraʊnd.ə.baʊt/",
+  "us": "/ˈraʊnd.ə.baʊt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: roundabouts",
+      "senses": [
+        {
+          "gw": "ROAD",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a circular area where several roads meet, which cars must drive around in one direction",
+          "vi": "vòng xoay, bùng binh",
+          "ex": [
+            {
+              "en": "Turn left at the next roundabout.",
+              "vi": "Rẽ trái ở vòng xoay kế tiếp."
+            },
+            {
+              "en": "Take the second exit at the roundabout.",
+              "vi": "Đi theo lối ra thứ hai ở bùng binh."
+            },
+            {
+              "en": "There was a traffic jam around the roundabout.",
+              "vi": "Có kẹt xe quanh vòng xoay."
+            }
+          ]
+        },
+        {
+          "gw": "PLAYGROUND",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a round platform in a playground that children sit on while it turns",
+          "vi": "đu quay (sân chơi trẻ em)",
+          "ex": [
+            {
+              "en": "The kids were spinning round on the roundabout.",
+              "vi": "Bọn trẻ đang quay vòng trên chiếc đu quay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT DIRECT",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "not simple, direct or quick",
+          "vi": "vòng vo, đi đường vòng",
+          "ex": [
+            {
+              "en": "She told me in a roundabout way that she didn't like my idea.",
+              "vi": "Cô ấy nói vòng vo rằng cô không thích ý tưởng của tôi."
+            },
+            {
+              "en": "We took a roundabout route to avoid the traffic.",
+              "vi": "Chúng tôi đi đường vòng để tránh kẹt xe."
+            }
+          ],
+          "col": [
+            {
+              "t": "roundabout + danh từ",
+              "w": [
+                "way",
+                "route",
+                "manner"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "traffic circle",
+    "indirect"
+  ],
+  "opp": [
+    "direct"
+  ],
+  "note": "Nghĩa \"vòng xoay\" là tiếng Anh-Anh; tiếng Anh-Mỹ dùng traffic circle hoặc rotary. Nghĩa \"đu quay\" trong công viên lớn (vòng quay ngựa gỗ) thường gọi là merry-go-round hoặc carousel."
+}

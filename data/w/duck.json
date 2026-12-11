@@ -1,0 +1,105 @@
+{
+  "w": "duck",
+  "uk": "/dʌk/",
+  "us": "/dʌk/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ducks",
+      "senses": [
+        {
+          "gw": "BIRD",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "a bird with short legs and a wide flat beak that lives near water and swims on it",
+          "vi": "con vịt",
+          "ex": [
+            {
+              "en": "There are ducks swimming on the lake.",
+              "vi": "Có những con vịt đang bơi trên hồ."
+            },
+            {
+              "en": "We fed the ducks with bread.",
+              "vi": "Chúng tôi cho vịt ăn bánh mì."
+            }
+          ]
+        },
+        {
+          "gw": "MEAT",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the meat of a duck",
+          "vi": "thịt vịt",
+          "ex": [
+            {
+              "en": "I ordered roast duck with rice.",
+              "vi": "Tôi gọi món vịt quay ăn với cơm."
+            },
+            {
+              "en": "Peking duck is a famous Chinese dish.",
+              "vi": "Vịt quay Bắc Kinh là một món ăn nổi tiếng của Trung Quốc."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "like water off a duck's back",
+          "def": "used to say that criticism or advice has no effect on someone",
+          "vi": "gần như \"nước đổ đầu vịt\" (nói mãi cũng chẳng ăn thua)",
+          "ex": "I told him to study harder, but it was like water off a duck's back."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "ducked, ducked, ducking",
+      "senses": [
+        {
+          "gw": "MOVE DOWN",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to move your head or body down quickly to avoid being hit or seen",
+          "vi": "cúi xuống, thụp xuống (để né)",
+          "ex": [
+            {
+              "en": "He ducked to avoid the ball.",
+              "vi": "Anh ấy cúi người né quả bóng."
+            },
+            {
+              "en": "She ducked behind the car so nobody would see her.",
+              "vi": "Cô ấy thụp xuống sau chiếc xe để không ai thấy."
+            }
+          ]
+        },
+        {
+          "gw": "AVOID",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to avoid a difficult question or duty",
+          "vi": "né tránh (câu hỏi, trách nhiệm)",
+          "ex": [
+            {
+              "en": "The minister ducked the question about taxes.",
+              "vi": "Ông bộ trưởng né câu hỏi về thuế."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "duck out of sth",
+          "def": "(informal) to avoid doing something you should do",
+          "vi": "trốn tránh việc gì",
+          "ex": "He always ducks out of washing the dishes."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "duckling (n)"
+  ],
+  "syn": [],
+  "opp": []
+}

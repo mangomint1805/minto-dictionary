@@ -1,0 +1,48 @@
+{
+  "w": "encode",
+  "uk": "/ɪnˈkəʊd/",
+  "us": "/ɪnˈkoʊd/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "encoded, encoded, encoding",
+      "senses": [
+        {
+          "gw": "PUT INTO CODE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to change information into a code, so that it can be stored or sent, or kept secret",
+          "vi": "mã hóa",
+          "ex": [
+            {
+              "en": "The data is encoded before it is sent over the internet.",
+              "vi": "Dữ liệu được mã hóa trước khi gửi qua mạng."
+            },
+            {
+              "en": "During the war, messages were encoded so the enemy couldn't read them.",
+              "vi": "Trong chiến tranh, thông điệp được mã hóa để kẻ địch không đọc được."
+            }
+          ],
+          "pat": [
+            "encode sth",
+            "encode sth into/as sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "code (n)",
+    "decode (v)",
+    "encoding (n)"
+  ],
+  "syn": [
+    "encrypt",
+    "code"
+  ],
+  "opp": [
+    "decode"
+  ],
+  "note": "encode là chuyển thông tin sang dạng mã nói chung; encrypt là mã hóa để bảo mật (phải có khóa mới đọc được)."
+}

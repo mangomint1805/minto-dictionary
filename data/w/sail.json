@@ -1,0 +1,168 @@
+{
+  "w": "sail",
+  "uk": "/seɪl/",
+  "us": "/seɪl/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "sailed, sailed, sailing",
+      "senses": [
+        {
+          "gw": "TRAVEL BY BOAT",
+          "lv": "A2",
+          "gram": "[I or T]",
+          "def": "to travel on water in a boat or ship",
+          "vi": "đi thuyền, đi tàu (trên biển, sông)",
+          "ex": [
+            {
+              "en": "We sailed along the coast for three days.",
+              "vi": "Chúng tôi đi thuyền dọc bờ biển suốt ba ngày."
+            },
+            {
+              "en": "They sailed across the Atlantic in a small boat.",
+              "vi": "Họ vượt Đại Tây Dương bằng một chiếc thuyền nhỏ."
+            }
+          ],
+          "pat": [
+            "sail across/along/to sth",
+            "sail sth"
+          ]
+        },
+        {
+          "gw": "CONTROL A BOAT",
+          "lv": "B1",
+          "gram": "[I or T]",
+          "def": "to control a boat that has sails, often as a sport",
+          "vi": "lái thuyền buồm, chơi thuyền buồm",
+          "ex": [
+            {
+              "en": "My uncle taught me to sail when I was ten.",
+              "vi": "Chú tôi dạy tôi lái thuyền buồm khi tôi mười tuổi."
+            },
+            {
+              "en": "She sails her own yacht every summer.",
+              "vi": "Mùa hè nào cô ấy cũng tự lái du thuyền của mình."
+            }
+          ]
+        },
+        {
+          "gw": "START A JOURNEY",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "(of a ship) to leave a port to start a journey",
+          "vi": "(tàu) nhổ neo, khởi hành",
+          "ex": [
+            {
+              "en": "The ferry sails at 9 a.m.",
+              "vi": "Phà khởi hành lúc 9 giờ sáng."
+            },
+            {
+              "en": "The ship sailed for Singapore yesterday.",
+              "vi": "Con tàu đã rời cảng đi Singapore hôm qua."
+            }
+          ],
+          "pat": [
+            "sail for + nơi đến",
+            "sail from + nơi đi"
+          ]
+        },
+        {
+          "gw": "MOVE EASILY",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to move quickly and smoothly through the air or past something",
+          "vi": "lướt nhanh, bay vút qua",
+          "ex": [
+            {
+              "en": "The ball sailed over the goalkeeper's head.",
+              "vi": "Quả bóng bay vút qua đầu thủ môn."
+            },
+            {
+              "en": "She sailed past us without saying hello.",
+              "vi": "Cô ấy lướt qua chúng tôi mà không chào."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "sail through (sth)",
+          "def": "to succeed easily in a test or difficult situation",
+          "vi": "vượt qua dễ dàng",
+          "ex": "She sailed through her TOEIC exam."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sails",
+      "senses": [
+        {
+          "gw": "ON A BOAT",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a large piece of cloth on a boat that catches the wind and makes the boat move",
+          "vi": "cánh buồm",
+          "ex": [
+            {
+              "en": "The wind filled the sails and the boat moved quickly.",
+              "vi": "Gió căng buồm và con thuyền lao đi nhanh."
+            },
+            {
+              "en": "The sailors lowered the sails before the storm.",
+              "vi": "Các thủy thủ hạ buồm trước cơn bão."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + sail",
+              "w": [
+                "raise",
+                "lower",
+                "hoist"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BOAT TRIP",
+          "lv": "B2",
+          "gram": "[S]",
+          "def": "a trip in a boat or ship",
+          "vi": "chuyến đi thuyền",
+          "ex": [
+            {
+              "en": "Let's go for a sail on the lake this afternoon.",
+              "vi": "Chiều nay mình đi thuyền trên hồ đi."
+            },
+            {
+              "en": "It's a two-hour sail to the island.",
+              "vi": "Đi thuyền ra đảo mất hai tiếng."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "set sail",
+          "def": "to start a journey by boat or ship",
+          "vi": "giương buồm, ra khơi",
+          "ex": "The fleet set sail at dawn."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sailing (n)",
+    "sailor (n)",
+    "sailboat (n)"
+  ],
+  "syn": [
+    "voyage",
+    "cruise",
+    "navigate"
+  ],
+  "opp": [],
+  "note": "Phân biệt sail (buồm/đi thuyền) và sale /seɪl/ (bán hàng): phát âm giống nhau. Người đi thuyền là sailor, không phải \"sailer\"."
+}

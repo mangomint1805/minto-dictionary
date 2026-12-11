@@ -1,0 +1,81 @@
+{
+  "w": "prescribe",
+  "uk": "/prɪˈskraɪb/",
+  "us": "/prɪˈskraɪb/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "prescribed, prescribed, prescribing",
+      "senses": [
+        {
+          "gw": "MEDICINE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "(of a doctor) to say what medicine or treatment a sick person should have",
+          "vi": "kê đơn, kê (thuốc)",
+          "ex": [
+            {
+              "en": "The doctor prescribed antibiotics for my throat infection.",
+              "vi": "Bác sĩ kê kháng sinh cho bệnh viêm họng của tôi."
+            },
+            {
+              "en": "Take the tablets exactly as prescribed.",
+              "vi": "Hãy uống thuốc đúng như chỉ định."
+            },
+            {
+              "en": "She was prescribed a week of rest.",
+              "vi": "Cô ấy được chỉ định nghỉ ngơi một tuần."
+            }
+          ],
+          "pat": [
+            "prescribe sth (for sb/sth)",
+            "prescribe sb sth",
+            "be prescribed sth"
+          ],
+          "col": [
+            {
+              "t": "prescribe + danh từ",
+              "w": [
+                "medicine",
+                "drugs",
+                "antibiotics",
+                "painkillers",
+                "treatment"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RULE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "(formal) to say officially what must be done in a particular situation",
+          "vi": "quy định, ấn định",
+          "ex": [
+            {
+              "en": "The law prescribes heavy fines for this kind of offence.",
+              "vi": "Luật quy định mức phạt nặng cho loại vi phạm này."
+            },
+            {
+              "en": "Staff must follow the procedures prescribed in the handbook.",
+              "vi": "Nhân viên phải tuân theo các quy trình được quy định trong sổ tay."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "prescription (n)",
+    "prescribed (adj)",
+    "prescriptive (adj)"
+  ],
+  "syn": [
+    "order",
+    "recommend",
+    "stipulate"
+  ],
+  "opp": [],
+  "note": "Đừng nhầm prescribe (kê đơn) với describe (mô tả) hay subscribe (đăng ký). Danh từ là prescription (đơn thuốc), KHÔNG phải \"prescribe\"."
+}

@@ -1,0 +1,92 @@
+{
+  "w": "ransom",
+  "uk": "/ˈræn.səm/",
+  "us": "/ˈræn.səm/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ransoms",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "money that is demanded for freeing someone who has been kidnapped",
+          "vi": "tiền chuộc",
+          "ex": [
+            {
+              "en": "The kidnappers demanded a ransom of one million dollars.",
+              "vi": "Bọn bắt cóc đòi khoản tiền chuộc một triệu đô la."
+            },
+            {
+              "en": "The family refused to pay the ransom.",
+              "vi": "Gia đình từ chối trả tiền chuộc."
+            },
+            {
+              "en": "Hackers locked the files and asked for a ransom in bitcoin.",
+              "vi": "Tin tặc khóa các tệp rồi đòi tiền chuộc bằng bitcoin."
+            }
+          ],
+          "pat": [
+            "ransom for sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + ransom",
+              "w": [
+                "demand",
+                "pay",
+                "ask for"
+              ]
+            },
+            {
+              "t": "ransom + danh từ",
+              "w": [
+                "demand",
+                "note",
+                "payment"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "hold sb to ransom (Anh-Anh) / hold sb for ransom (Anh-Mỹ)",
+          "def": "to keep someone as a prisoner until money is paid; also to force someone to do something by threatening them",
+          "vi": "bắt giữ ai để đòi tiền chuộc; uy hiếp, bắt chẹt ai",
+          "ex": "The union is holding the company to ransom with its strike threats."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "ransomed, ransomed, ransoming",
+      "senses": [
+        {
+          "gw": "PAY TO FREE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to pay money to free someone who is being held as a prisoner",
+          "vi": "chuộc (người)",
+          "ex": [
+            {
+              "en": "The hostages were ransomed for a large sum.",
+              "vi": "Các con tin được chuộc về với một khoản tiền lớn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ransomware (n)"
+  ],
+  "syn": [
+    "payment",
+    "price"
+  ],
+  "opp": [],
+  "note": "ransomware = mã độc tống tiền (khóa máy tính rồi đòi tiền chuộc) – hay gặp trong tin tức công nghệ."
+}

@@ -1,0 +1,83 @@
+{
+  "w": "prowl",
+  "uk": "/praʊl/",
+  "us": "/praʊl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "prowled, prowled, prowling",
+      "senses": [
+        {
+          "gw": "MOVE QUIETLY",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "(of an animal or a person) to move around an area quietly, often looking for something to hunt or steal",
+          "vi": "rình mò, lảng vảng (để săn mồi hoặc tìm cơ hội)",
+          "ex": [
+            {
+              "en": "A tiger was prowling through the long grass.",
+              "vi": "Một con hổ đang rình mò trong đám cỏ cao."
+            },
+            {
+              "en": "Police said a man had been seen prowling around the car park.",
+              "vi": "Cảnh sát cho biết có người thấy một gã đàn ông lảng vảng quanh bãi đỗ xe."
+            }
+          ],
+          "pat": [
+            "prowl around/about sth",
+            "prowl the streets"
+          ]
+        },
+        {
+          "gw": "WALK RESTLESSLY",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to walk around a room or place in a restless or angry way",
+          "vi": "đi đi lại lại (bồn chồn)",
+          "ex": [
+            {
+              "en": "He prowled around the office, waiting for the phone to ring.",
+              "vi": "Anh ấy đi tới đi lui trong văn phòng, chờ điện thoại reo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "HUNTING",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "the act of moving around quietly looking for something to hunt or steal",
+          "vi": "sự rình mò",
+          "ex": [
+            {
+              "en": "The cat is on the prowl again tonight.",
+              "vi": "Tối nay con mèo lại đi rình mồi."
+            },
+            {
+              "en": "Thieves are always on the prowl in busy markets.",
+              "vi": "Kẻ trộm luôn rình rập ở những khu chợ đông người."
+            }
+          ],
+          "pat": [
+            "on the prowl"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "prowler (n)"
+  ],
+  "syn": [
+    "lurk",
+    "roam",
+    "creep",
+    "stalk"
+  ],
+  "opp": []
+}

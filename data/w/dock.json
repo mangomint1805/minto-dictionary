@@ -1,0 +1,140 @@
+{
+  "w": "dock",
+  "uk": "/dɒk/",
+  "us": "/dɑːk/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: docks",
+      "senses": [
+        {
+          "gw": "FOR SHIPS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an area of water in a port where ships are loaded, unloaded or repaired",
+          "vi": "bến tàu, ụ tàu, cảng",
+          "ex": [
+            {
+              "en": "The ship stayed in dock for repairs.",
+              "vi": "Con tàu nằm ở ụ để sửa chữa."
+            },
+            {
+              "en": "He worked at the docks for thirty years.",
+              "vi": "Ông ấy làm việc ở cảng ba mươi năm."
+            },
+            {
+              "en": "Containers are unloaded at the dock.",
+              "vi": "Các công-ten-nơ được dỡ xuống ở bến tàu."
+            }
+          ],
+          "pat": [
+            "in dock",
+            "at the docks"
+          ]
+        },
+        {
+          "gw": "FOR TRUCKS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a place at a factory or warehouse where trucks are loaded and unloaded",
+          "vi": "bến bốc dỡ hàng",
+          "ex": [
+            {
+              "en": "Deliveries must be made at the loading dock behind the building.",
+              "vi": "Hàng phải được giao ở bến bốc dỡ phía sau toà nhà."
+            }
+          ],
+          "pat": [
+            "loading dock"
+          ]
+        },
+        {
+          "gw": "IN COURT",
+          "lv": "C2",
+          "gram": "[S]",
+          "def": "the place in a court where the person accused of a crime stands or sits",
+          "vi": "ghế bị cáo",
+          "ex": [
+            {
+              "en": "The man in the dock denied all the charges.",
+              "vi": "Người đàn ông ở ghế bị cáo phủ nhận mọi cáo buộc."
+            }
+          ],
+          "pat": [
+            "in the dock"
+          ]
+        },
+        {
+          "gw": "FOR DEVICES",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a piece of equipment that you connect a phone, laptop or other device to, for charging or connecting it to other equipment",
+          "vi": "đế sạc, đế kết nối",
+          "ex": [
+            {
+              "en": "Put the laptop on the dock to connect it to the monitor.",
+              "vi": "Đặt laptop lên đế để kết nối với màn hình."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "docked, docked, docking",
+      "senses": [
+        {
+          "gw": "SHIP ARRIVES",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "(of a ship) to arrive at a port, or to bring a ship into a port",
+          "vi": "cập bến",
+          "ex": [
+            {
+              "en": "The cruise ship docked in Nha Trang early in the morning.",
+              "vi": "Tàu du lịch cập bến Nha Trang vào sáng sớm."
+            },
+            {
+              "en": "The ferry docks at 9 a.m.",
+              "vi": "Phà cập bến lúc 9 giờ sáng."
+            }
+          ]
+        },
+        {
+          "gw": "TAKE MONEY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to take away part of someone's wages or points as a punishment",
+          "vi": "trừ (lương, điểm)",
+          "ex": [
+            {
+              "en": "They dock your pay if you're late.",
+              "vi": "Họ trừ lương nếu bạn đi muộn."
+            },
+            {
+              "en": "The team was docked three points.",
+              "vi": "Đội bóng bị trừ ba điểm."
+            }
+          ],
+          "pat": [
+            "dock sb's pay/wages",
+            "dock sth from sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "docker (n)",
+    "dockyard (n)"
+  ],
+  "syn": [
+    "port",
+    "harbour",
+    "pier",
+    "wharf"
+  ],
+  "opp": [],
+  "note": "Trong TOEIC (Part 1, Part 7) hay gặp: \"The boat is tied up at the dock\", \"loading dock\" (bến bốc dỡ hàng của kho)."
+}

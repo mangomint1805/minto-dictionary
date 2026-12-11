@@ -1,0 +1,79 @@
+{
+  "w": "likelihood",
+  "uk": "/ˈlaɪ.kli.hʊd/",
+  "us": "/ˈlaɪ.kli.hʊd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "thường không đếm được",
+      "senses": [
+        {
+          "gw": "CHANCE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the chance that something will happen",
+          "vi": "khả năng, xác suất (xảy ra)",
+          "ex": [
+            {
+              "en": "Smoking increases the likelihood of lung cancer.",
+              "vi": "Hút thuốc làm tăng khả năng mắc ung thư phổi."
+            },
+            {
+              "en": "There is little likelihood that prices will fall.",
+              "vi": "Có rất ít khả năng giá sẽ giảm."
+            },
+            {
+              "en": "What's the likelihood of rain tomorrow?",
+              "vi": "Khả năng ngày mai mưa là bao nhiêu?"
+            }
+          ],
+          "pat": [
+            "the likelihood of sth / of doing sth",
+            "the likelihood that…"
+          ],
+          "col": [
+            {
+              "t": "Động từ + likelihood",
+              "w": [
+                "increase",
+                "reduce",
+                "assess"
+              ]
+            },
+            {
+              "t": "Tính từ + likelihood",
+              "w": [
+                "high",
+                "low",
+                "strong",
+                "greater"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "in all likelihood",
+          "def": "very probably",
+          "vi": "rất có thể, nhiều khả năng",
+          "ex": "In all likelihood, the meeting will be cancelled."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "likely (adj)",
+    "unlikely (adj)",
+    "unlikelihood (n)"
+  ],
+  "syn": [
+    "probability",
+    "chance",
+    "possibility"
+  ],
+  "opp": [
+    "unlikelihood"
+  ]
+}

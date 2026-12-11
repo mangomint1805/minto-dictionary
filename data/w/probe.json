@@ -1,0 +1,121 @@
+{
+  "w": "probe",
+  "uk": "/prəʊb/",
+  "us": "/proʊb/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "probed, probed, probing",
+      "senses": [
+        {
+          "gw": "INVESTIGATE",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to ask questions or try to find out the truth about something, especially something that is hidden",
+          "vi": "điều tra, thăm dò, tìm hiểu kỹ",
+          "ex": [
+            {
+              "en": "Police are probing the cause of the fire.",
+              "vi": "Cảnh sát đang điều tra nguyên nhân vụ cháy."
+            },
+            {
+              "en": "The interviewer probed into her reasons for leaving.",
+              "vi": "Người phỏng vấn hỏi kỹ lý do cô ấy nghỉ việc."
+            },
+            {
+              "en": "Journalists began to probe the company's finances.",
+              "vi": "Các nhà báo bắt đầu điều tra tình hình tài chính của công ty."
+            }
+          ],
+          "pat": [
+            "probe sth",
+            "probe into sth"
+          ]
+        },
+        {
+          "gw": "EXAMINE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to examine something with a tool or with your fingers, especially to find something",
+          "vi": "thăm dò, dò tìm (bằng dụng cụ, ngón tay)",
+          "ex": [
+            {
+              "en": "The doctor gently probed the wound.",
+              "vi": "Bác sĩ nhẹ nhàng thăm khám vết thương."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: probes",
+      "senses": [
+        {
+          "gw": "INVESTIGATION",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(used especially in newspapers) a careful investigation into something",
+          "vi": "cuộc điều tra",
+          "ex": [
+            {
+              "en": "A probe into the accident has been launched.",
+              "vi": "Một cuộc điều tra về vụ tai nạn đã được tiến hành."
+            }
+          ],
+          "pat": [
+            "a probe into sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + probe",
+              "w": [
+                "launch",
+                "open",
+                "order"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPACECRAFT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a spacecraft with no people in it, sent to collect information about space",
+          "vi": "tàu thăm dò (vũ trụ)",
+          "ex": [
+            {
+              "en": "The space probe sent back photos of Mars.",
+              "vi": "Tàu thăm dò vũ trụ đã gửi về ảnh chụp sao Hỏa."
+            }
+          ]
+        },
+        {
+          "gw": "TOOL",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a long thin tool used by doctors or scientists to examine something",
+          "vi": "que dò, đầu dò",
+          "ex": [
+            {
+              "en": "The thermometer has a metal probe.",
+              "vi": "Nhiệt kế có một đầu dò bằng kim loại."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "probing (adj)"
+  ],
+  "syn": [
+    "investigate",
+    "examine",
+    "explore",
+    "inquiry"
+  ],
+  "opp": [],
+  "note": "Trong tin tức, probe (n) thường thay cho investigation vì ngắn gọn: \"police probe\" = cuộc điều tra của cảnh sát."
+}

@@ -1,0 +1,99 @@
+{
+  "w": "casualty",
+  "uk": "/ˈkæʒ.ju.əl.ti/",
+  "us": "/ˈkæʒ.uː.əl.ti/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: casualties",
+      "senses": [
+        {
+          "gw": "HURT PERSON",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person who is hurt or killed in an accident, a war or a disaster",
+          "vi": "người thương vong, nạn nhân (bị thương hoặc chết)",
+          "ex": [
+            {
+              "en": "There were no casualties in the fire.",
+              "vi": "Không có thương vong trong vụ cháy."
+            },
+            {
+              "en": "The war caused heavy casualties on both sides.",
+              "vi": "Cuộc chiến gây thương vong nặng nề cho cả hai bên."
+            },
+            {
+              "en": "Ambulances took the casualties to hospital.",
+              "vi": "Xe cứu thương chở những người bị thương đến bệnh viện."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + casualty",
+              "w": [
+                "heavy",
+                "civilian",
+                "serious",
+                "minor"
+              ]
+            },
+            {
+              "t": "Động từ + casualty",
+              "w": [
+                "cause",
+                "suffer",
+                "avoid",
+                "treat"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BAD EFFECT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "something or someone that suffers or is destroyed because of an event or situation",
+          "vi": "nạn nhân, thứ bị ảnh hưởng (nghĩa bóng)",
+          "ex": [
+            {
+              "en": "Small shops were the first casualties of the economic crisis.",
+              "vi": "Các cửa hàng nhỏ là nạn nhân đầu tiên của cuộc khủng hoảng kinh tế."
+            },
+            {
+              "en": "Quality often becomes a casualty when deadlines are too tight.",
+              "vi": "Chất lượng thường bị hy sinh khi hạn chót quá gấp."
+            }
+          ],
+          "pat": [
+            "a casualty of sth"
+          ]
+        },
+        {
+          "gw": "HOSPITAL",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "(UK) the part of a hospital where people who need urgent treatment are taken",
+          "vi": "khoa cấp cứu",
+          "ex": [
+            {
+              "en": "She was taken to casualty with a broken arm.",
+              "vi": "Cô ấy được đưa vào khoa cấp cứu vì gãy tay."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "casual (adj)"
+  ],
+  "syn": [
+    "victim",
+    "fatality"
+  ],
+  "opp": [
+    "survivor"
+  ],
+  "note": "casualty KHÔNG liên quan đến nghĩa \"bình thường\" của casual. Khoa cấp cứu Anh-Anh còn gọi là A&E, Anh-Mỹ là the emergency room (ER)."
+}
