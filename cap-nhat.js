@@ -3,6 +3,7 @@ window.MD_NEWS = [
   { id: '2026-12-11e', date: '11/12/2026', title: 'Thêm 183 từ vựng TOEIC', items: [
     'Thêm 183 từ hay gặp trong đề TOEIC về công sở, mua bán, giao hàng, tuyển dụng, du lịch: invoice, refund, itinerary, warranty, reimburse, supplier, shipment, vacancy…',
     'Từ điển giờ có 3.388 từ có mục đầy đủ, mỗi nghĩa đều có ví dụ đặt trong bối cảnh công việc kèm bản dịch.',
+    'Từ mới đều nghe được giọng Anh và giọng Mỹ; từ đọc khác theo loại từ (refund, delegate, resume…) có nút nghe riêng.',
     'Nhiều từ có ghi chú bẫy hay ra trong Part 5: stationery khác stationary, luggage không đếm được, premises luôn ở số nhiều, shipping khác shipment…'
   ] },
   { id: '2026-12-11d', date: '11/12/2026', title: 'Giao diện mới, tô màu chỗ đọc khác', items: [
