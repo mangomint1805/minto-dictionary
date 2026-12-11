@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11b', date: '11/12/2026', title: 'Từ điển lên 3.205 từ đầy đủ', items: [
+    'Thêm hơn 2.400 từ thông dụng, nâng tổng số lên 3.205 từ có mục đầy đủ: đủ các nghĩa, ví dụ có dịch, cấu trúc đi kèm và từ hay đi kèm.',
+    'Gần như mọi từ bạn gặp trong đề TOEIC, IELTS, Aptis đều đã có mục chi tiết, kèm phát âm giọng Anh và giọng Mỹ.',
+    'Nhiều từ có ghi chú lỗi người Việt hay nhầm (advise/advice, desert/dessert, aboard/abroad…) và cách đọc khác nhau khi là danh từ hay động từ (record, permit, protest…).'
+  ] },
   { id: '2026-12-11', date: '11/12/2026', title: 'Ra mắt Minto Dictionary', items: [
     '795 từ thông dụng nhất có mục đầy đủ: từng tầng nghĩa, bậc CEFR, định nghĩa tiếng Anh dễ hiểu kèm nghĩa tiếng Việt, ví dụ có dịch.',
     'Mỗi nghĩa có cấu trúc đi kèm (to V hay V-ing, + that…) và từ hay đi kèm (make a decision, heavy rain…), thêm cụm từ, họ từ, từ đồng nghĩa – trái nghĩa và lỗi người Việt hay mắc.',
