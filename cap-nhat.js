@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-11-kenh-dot10', date: '11/12/2026', title: 'Thêm 216 thành ngữ và cách nói', items: [
+    'Thêm 216 thành ngữ và cách nói, như at least, at last, at the last minute, bear in mind, believe it or not, behind schedule, back to square one, be fed up, be all ears, be on the same page.',
+    'Cụm bắt đầu bằng "be" gõ thiếu chữ "be" vẫn ra đúng trang, ví dụ fed up hay at a loss.',
+    'Mỗi mục có nghĩa, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-11-kenh-dot9', date: '11/12/2026', title: 'Thêm 286 thành ngữ và cách nói', items: [
     'Thêm 286 thành ngữ và cách nói hay gặp, như a piece of cake, after all, all of a sudden, according to, apart from, as soon as, as well as, around the clock, actions speak louder than words.',
     'Mỗi mục có nghĩa, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.',
