@@ -1,0 +1,66 @@
+{
+  "w": "undefined",
+  "uk": "/ˌʌn.dɪˈfaɪnd/",
+  "us": "/ˌʌn.dɪˈfaɪnd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT CLEAR",
+          "lv": "C1",
+          "def": "not clearly described, explained or decided",
+          "vi": "không rõ ràng, chưa được xác định",
+          "ex": [
+            {
+              "en": "Her role in the new team is still undefined.",
+              "vi": "Vai trò của cô ấy trong nhóm mới vẫn chưa được xác định rõ."
+            },
+            {
+              "en": "The project failed partly because of undefined goals.",
+              "vi": "Dự án thất bại một phần vì mục tiêu không rõ ràng."
+            },
+            {
+              "en": "He felt an undefined sense of worry.",
+              "vi": "Anh ấy cảm thấy một nỗi lo mơ hồ."
+            }
+          ]
+        },
+        {
+          "gw": "MATHS/COMPUTING",
+          "lv": "C2",
+          "def": "(in maths or computing) having no value or meaning that can be stated",
+          "vi": "không xác định (toán học, lập trình)",
+          "ex": [
+            {
+              "en": "Dividing a number by zero is undefined.",
+              "vi": "Phép chia một số cho 0 là không xác định."
+            },
+            {
+              "en": "The program shows 'undefined' because the variable has no value.",
+              "vi": "Chương trình hiện 'undefined' vì biến chưa có giá trị."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "define (v)",
+    "definition (n)",
+    "defined (adj)",
+    "ill-defined (adj)"
+  ],
+  "syn": [
+    "unclear",
+    "vague",
+    "unspecified",
+    "uncertain"
+  ],
+  "opp": [
+    "defined",
+    "clear",
+    "specific"
+  ]
+}

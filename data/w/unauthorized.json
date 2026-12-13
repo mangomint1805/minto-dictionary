@@ -1,0 +1,64 @@
+{
+  "w": "unauthorized",
+  "uk": "/ʌnˈɔː.θər.aɪzd/",
+  "us": "/ʌnˈɑː.θɚ.aɪzd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WITHOUT PERMISSION",
+          "lv": "C1",
+          "def": "done or used without official permission",
+          "vi": "trái phép, không được phép",
+          "ex": [
+            {
+              "en": "Unauthorized use of this software is illegal.",
+              "vi": "Việc sử dụng trái phép phần mềm này là bất hợp pháp."
+            },
+            {
+              "en": "The bank noticed several unauthorized payments from my account.",
+              "vi": "Ngân hàng phát hiện vài khoản thanh toán trái phép từ tài khoản của tôi."
+            },
+            {
+              "en": "No unauthorized persons beyond this point.",
+              "vi": "Người không có phận sự miễn vào."
+            }
+          ],
+          "col": [
+            {
+              "t": "unauthorized + danh từ",
+              "w": [
+                "access",
+                "use",
+                "entry",
+                "person",
+                "transaction",
+                "copy"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "authorization (n)",
+    "authorize (v)",
+    "authorized (adj)",
+    "authority (n)"
+  ],
+  "syn": [
+    "illegal",
+    "unofficial",
+    "unlicensed",
+    "unapproved"
+  ],
+  "opp": [
+    "authorized",
+    "official",
+    "approved"
+  ],
+  "note": "Anh-Anh viết unauthorised. Biển báo hay gặp: \"No unauthorized access/entry\" = Không phận sự miễn vào."
+}
