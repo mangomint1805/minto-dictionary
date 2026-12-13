@@ -1,0 +1,92 @@
+{
+  "w": "mining",
+  "uk": "/ˈmaɪ.nɪŋ/",
+  "us": "/ˈmaɪ.nɪŋ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "INDUSTRY",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the industry or activity of digging coal, gold, metals, etc. out of the ground",
+          "vi": "ngành khai mỏ, việc khai khoáng",
+          "ex": [
+            {
+              "en": "The town grew up around coal mining.",
+              "vi": "Thị trấn phát triển nhờ nghề khai thác than."
+            },
+            {
+              "en": "Mining can cause serious damage to rivers and forests.",
+              "vi": "Khai khoáng có thể gây hại nghiêm trọng cho sông ngòi và rừng."
+            },
+            {
+              "en": "He worked for a mining company in Australia.",
+              "vi": "Anh ấy từng làm cho một công ty khai mỏ ở Úc."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + mining",
+              "w": [
+                "coal",
+                "gold",
+                "copper",
+                "open-pit"
+              ]
+            },
+            {
+              "t": "mining + danh từ",
+              "w": [
+                "company",
+                "industry",
+                "town",
+                "area"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTERS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the process of searching large amounts of computer information to find something useful, or of using computers to create cryptocurrency",
+          "vi": "sự khai thác (dữ liệu); đào (tiền mã hoá)",
+          "ex": [
+            {
+              "en": "The company uses data mining to understand what customers want.",
+              "vi": "Công ty dùng khai thác dữ liệu để hiểu khách hàng muốn gì."
+            },
+            {
+              "en": "Bitcoin mining uses a huge amount of electricity.",
+              "vi": "Việc đào Bitcoin tiêu tốn rất nhiều điện."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + mining",
+              "w": [
+                "data",
+                "text",
+                "Bitcoin",
+                "crypto"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mine (n)",
+    "mine (v)",
+    "miner (n)",
+    "mineral (n)"
+  ],
+  "syn": [
+    "extraction"
+  ],
+  "opp": []
+}

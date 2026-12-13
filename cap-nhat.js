@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-13-kenh-h', date: '13/12/2026', title: 'Thêm 93 thành ngữ và 53 từ cùng họ', items: [
+    'Thêm 93 thành ngữ và cách nói, như good luck, good grief, go wrong, gravy train, hard of hearing, happy new year.',
+    'Thêm 53 từ cùng họ có trang riêng, như misfortune, misinterpret, mistakenly, mismatch, mitigation, mockery.',
+    'Mỗi mục có nghĩa, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-13-kenh-g', date: '13/12/2026', title: 'Thêm 99 thành ngữ và 50 từ cùng họ', items: [
     'Thêm 99 thành ngữ và cách nói, như get rid of, get to know, give way, ghost town, go mad, go fly a kite.',
     'Thêm 50 từ cùng họ có trang riêng, như media, mentality, metaphorical, meaningfully, memorably, meltdown.',
