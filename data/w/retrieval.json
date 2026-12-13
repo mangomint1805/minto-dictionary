@@ -1,0 +1,81 @@
+{
+  "w": "retrieval",
+  "uk": "/rɪˈtriː.vəl/",
+  "us": "/rɪˈtriː.vəl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "GETTING BACK",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the act of getting something back, especially from a place where it should not be",
+          "vi": "sự lấy lại, sự thu hồi",
+          "ex": [
+            {
+              "en": "The retrieval of the stolen paintings took nearly a year.",
+              "vi": "Việc thu hồi những bức tranh bị đánh cắp mất gần một năm."
+            },
+            {
+              "en": "Divers helped with the retrieval of the boat from the river.",
+              "vi": "Thợ lặn đã giúp kéo con thuyền lên khỏi sông."
+            }
+          ],
+          "pat": [
+            "retrieval of sth"
+          ]
+        },
+        {
+          "gw": "INFORMATION",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the process of finding and getting back information that is stored on a computer or in your memory",
+          "vi": "sự truy xuất (dữ liệu, thông tin)",
+          "ex": [
+            {
+              "en": "The new software makes data retrieval much faster.",
+              "vi": "Phần mềm mới giúp truy xuất dữ liệu nhanh hơn nhiều."
+            },
+            {
+              "en": "Good sleep helps memory retrieval.",
+              "vi": "Ngủ đủ giấc giúp não nhớ lại thông tin tốt hơn."
+            },
+            {
+              "en": "All files are stored in one place for easy retrieval.",
+              "vi": "Mọi tệp được lưu ở một chỗ để dễ tìm lại."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + retrieval",
+              "w": [
+                "data",
+                "information",
+                "memory",
+                "document"
+              ]
+            },
+            {
+              "t": "retrieval + danh từ",
+              "w": [
+                "system",
+                "process",
+                "time"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "retrieve (v)",
+    "retriever (n)"
+  ],
+  "syn": [
+    "recovery"
+  ],
+  "opp": []
+}
