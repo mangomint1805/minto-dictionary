@@ -1,0 +1,56 @@
+{
+  "w": "generative ai",
+  "uk": "/ˌdʒen.ər.ə.tɪv ˌeɪˈaɪ/",
+  "us": "/ˌdʒen.ɚ.ə.t̬ɪv ˌeɪˈaɪ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "TECHNOLOGY",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "computer systems that can produce new text, pictures, music or code after learning from very large amounts of existing data",
+          "vi": "trí tuệ nhân tạo tạo sinh (AI tạo sinh)",
+          "ex": [
+            {
+              "en": "Many companies now use generative AI to write the first draft of their emails.",
+              "vi": "Nhiều công ty nay dùng AI tạo sinh để viết bản nháp đầu tiên cho email."
+            },
+            {
+              "en": "Teachers are worried that students will use generative AI to do their homework.",
+              "vi": "Giáo viên lo học sinh sẽ dùng AI tạo sinh để làm bài tập về nhà."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + generative AI",
+              "w": [
+                "use",
+                "develop",
+                "rely on",
+                "regulate"
+              ]
+            },
+            {
+              "t": "generative AI + danh từ",
+              "w": [
+                "tool",
+                "model",
+                "chatbot"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "generate (v)",
+    "generative (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thường viết \"generative AI\" (AI viết hoa, đọc từng chữ /ˌeɪˈaɪ/). AI = artificial intelligence."
+}

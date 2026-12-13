@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-13-kenh-f', date: '13/12/2026', title: 'Thêm 97 thành ngữ và 47 từ cùng họ', items: [
+    'Thêm 97 thành ngữ và cách nói, như for real, from time to time, get cold feet, gap year, full of beans, forty winks.',
+    'Thêm 47 từ cùng họ có trang riêng, như maturity, masculinity, manipulation, maternal, marvellously.',
+    'Mỗi mục có nghĩa, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-13-kenh-e', date: '13/12/2026', title: 'Thêm 91 thành ngữ và 51 từ cùng họ', items: [
     'Thêm 91 thành ngữ và cách nói, như feel the pinch, fit the bill, first come first served, for good measure, flat out.',
     'Thêm 51 từ cùng họ có trang riêng, như logically, longingly, magnificently, majesty, maddening.',
