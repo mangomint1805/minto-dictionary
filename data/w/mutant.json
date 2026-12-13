@@ -1,0 +1,74 @@
+{
+  "w": "mutant",
+  "uk": "/ˈmjuː.tənt/",
+  "us": "/ˈmjuː.tənt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mutants",
+      "senses": [
+        {
+          "gw": "CHANGED LIVING THING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an animal, plant or other living thing that is different from others of its type because of a change in its genes",
+          "vi": "thể đột biến; (trong truyện, phim) người đột biến",
+          "ex": [
+            {
+              "en": "Scientists studied mutants of the fruit fly in the lab.",
+              "vi": "Các nhà khoa học nghiên cứu những thể đột biến của ruồi giấm trong phòng thí nghiệm."
+            },
+            {
+              "en": "In the comic, the heroes are mutants with special powers.",
+              "vi": "Trong truyện tranh, các anh hùng là những người đột biến có siêu năng lực."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CHANGED",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "having different qualities from others of the same type because of a change in the genes",
+          "vi": "đột biến",
+          "ex": [
+            {
+              "en": "Doctors are watching a new mutant strain of the virus.",
+              "vi": "Các bác sĩ đang theo dõi một chủng virus đột biến mới."
+            },
+            {
+              "en": "The study found a mutant gene that causes the disease.",
+              "vi": "Nghiên cứu phát hiện một gen đột biến gây ra căn bệnh này."
+            }
+          ],
+          "col": [
+            {
+              "t": "mutant + danh từ",
+              "w": [
+                "gene",
+                "strain",
+                "virus",
+                "cell",
+                "form"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mutate (v)",
+    "mutation (n)"
+  ],
+  "syn": [
+    "mutation",
+    "freak"
+  ],
+  "opp": []
+}
