@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-14-kenh-zz10', date: '14/12/2026', title: 'Thêm 44 cụm từ và 27 từ mới', items: ['Thêm các cụm như "speak your mind", "steal the limelight", "tell me about it", "survival of the fittest".','Thêm các từ như "motto", "nerve-racking", "nitpick", "myopic", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz9', date: '14/12/2026', title: 'Thêm 53 cụm từ và 28 từ mới', items: ['Thêm các cụm như "on the verge of", "pipe dream", "rush hour", "retrace your steps".','Thêm các từ như "maverick", "mastermind", "meek", "magnitude", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz8', date: '14/12/2026', title: 'Thêm 49 cụm từ và 30 từ mới', items: ['Thêm các cụm như "let bygones be bygones", "make a killing", "on the bright side", "no matter what".','Thêm các từ như "lineage", "long-standing", "letdown", "lurker", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz7', date: '14/12/2026', title: 'Thêm 55 cụm từ và 26 từ trước đây chưa bấm được', items: ['Thêm 55 cụm từ trước đây hiện màu đen, như "in no time", "keep your cool", "knuckle down", "in the short run".', 'Thêm 26 từ trước đây hiện màu đen trong phần từ đồng nghĩa, trái nghĩa, họ từ, như "jitters", "killjoy", "lanky".'] },

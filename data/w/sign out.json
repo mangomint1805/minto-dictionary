@@ -1,0 +1,68 @@
+{
+  "w": "sign out",
+  "uk": "/ˌsaɪn ˈaʊt/",
+  "us": "/ˌsaɪn ˈaʊt/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "phrasal verb",
+      "forms": "signed out, signed out, signing out",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B1",
+          "gram": "[I]",
+          "def": "to leave a website, app or computer system so that your account is closed on that device",
+          "vi": "đăng xuất",
+          "ex": [
+            {
+              "en": "Remember to sign out of your email on the library computer.",
+              "vi": "Nhớ đăng xuất email trên máy tính của thư viện nhé."
+            },
+            {
+              "en": "The app signed me out after an hour.",
+              "vi": "Ứng dụng tự đăng xuất tôi ra sau một tiếng."
+            }
+          ],
+          "pat": [
+            "sign out (of sth)",
+            "sign sb out"
+          ]
+        },
+        {
+          "gw": "WRITE NAME",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to write your name, or someone's name, in a book or list when leaving a place or taking something",
+          "vi": "ký tên khi ra về; ký mượn (đồ)",
+          "ex": [
+            {
+              "en": "All visitors must sign out at reception.",
+              "vi": "Tất cả khách phải ký tên ở quầy lễ tân khi ra về."
+            },
+            {
+              "en": "You can sign out a laptop from the IT office.",
+              "vi": "Bạn có thể ký mượn một máy tính xách tay ở phòng IT."
+            }
+          ],
+          "pat": [
+            "sign out (of a place)",
+            "sign sth out"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sign (v, n)",
+    "signature (n)"
+  ],
+  "syn": [
+    "log out",
+    "log off"
+  ],
+  "opp": [
+    "sign in",
+    "log in"
+  ]
+}
