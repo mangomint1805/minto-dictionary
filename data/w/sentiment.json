@@ -1,0 +1,98 @@
+{
+  "w": "sentiment",
+  "uk": "/ˈsen.tɪ.mənt/",
+  "us": "/ˈsen.t̬ə.mənt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sentiments",
+      "senses": [
+        {
+          "gw": "OPINION",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "an opinion or feeling that people have about something, especially a group of people",
+          "vi": "quan điểm, tâm lý, cảm nghĩ (của số đông)",
+          "ex": [
+            {
+              "en": "Public sentiment is strongly against the new tax.",
+              "vi": "Tâm lý công chúng phản đối mạnh mẽ loại thuế mới."
+            },
+            {
+              "en": "Investor sentiment improved after the good news.",
+              "vi": "Tâm lý nhà đầu tư được cải thiện sau tin tốt."
+            },
+            {
+              "en": "I completely share your sentiments on this matter.",
+              "vi": "Tôi hoàn toàn đồng quan điểm với anh về vấn đề này."
+            }
+          ],
+          "pat": [
+            "sentiment about/towards sth",
+            "anti-… sentiment"
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + sentiment",
+              "w": [
+                "public",
+                "popular",
+                "market",
+                "consumer",
+                "investor",
+                "anti-government"
+              ]
+            },
+            {
+              "t": "Động từ + sentiment",
+              "w": [
+                "share",
+                "express",
+                "echo",
+                "reflect"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EMOTION",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "gentle feelings such as love, sadness or memories of the past, especially when they are stronger than reason",
+          "vi": "tình cảm, sự đa cảm",
+          "ex": [
+            {
+              "en": "There's no room for sentiment in business.",
+              "vi": "Trong kinh doanh không có chỗ cho tình cảm."
+            },
+            {
+              "en": "She kept the old letters out of sentiment.",
+              "vi": "Cô ấy giữ những lá thư cũ vì tình cảm."
+            },
+            {
+              "en": "The speech was full of sentiment about the old days.",
+              "vi": "Bài phát biểu đầy cảm xúc về những ngày xưa."
+            }
+          ],
+          "pat": [
+            "out of sentiment"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sentimental (adj)",
+    "sentimentality (n)",
+    "sentimentally (adv)"
+  ],
+  "syn": [
+    "feeling",
+    "view",
+    "opinion",
+    "attitude"
+  ],
+  "opp": [],
+  "note": "Sentiment thường là \"tâm lý / quan điểm chung\" (market sentiment = tâm lý thị trường, hay gặp trong bài đọc kinh tế), không chỉ là \"tình cảm\". Đừng nhầm với sentimental (ủy mị, sướt mướt)."
+}
