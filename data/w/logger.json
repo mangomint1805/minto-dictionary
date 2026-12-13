@@ -1,0 +1,62 @@
+{
+  "w": "logger",
+  "uk": "/ˈlɒɡ.ər/",
+  "us": "/ˈlɑː.ɡɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: loggers",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person whose job is to cut down trees for wood",
+          "vi": "người đốn gỗ, thợ khai thác gỗ",
+          "ex": [
+            {
+              "en": "Illegal loggers are destroying large parts of the rainforest.",
+              "vi": "Lâm tặc đang tàn phá nhiều vùng rừng nhiệt đới."
+            },
+            {
+              "en": "He worked as a logger in Canada for ten years.",
+              "vi": "Ông ấy làm thợ đốn gỗ ở Canada mười năm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + logger",
+              "w": [
+                "illegal",
+                "commercial"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEVICE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a machine that automatically records information over a period of time",
+          "vi": "thiết bị ghi dữ liệu",
+          "ex": [
+            {
+              "en": "A data logger records the temperature every hour.",
+              "vi": "Thiết bị ghi dữ liệu lưu lại nhiệt độ mỗi giờ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "log (n, v)",
+    "logging (n)"
+  ],
+  "syn": [
+    "lumberjack",
+    "woodcutter"
+  ],
+  "opp": []
+}
