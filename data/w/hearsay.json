@@ -1,0 +1,65 @@
+{
+  "w": "hearsay",
+  "uk": "/ˈhɪə.seɪ/",
+  "us": "/ˈhɪr.seɪ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "INFORMATION",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "information that you have heard from other people but do not know to be true",
+          "vi": "lời đồn, tin nghe nói",
+          "ex": [
+            {
+              "en": "Most of what you've heard about her is just hearsay.",
+              "vi": "Hầu hết những gì bạn nghe về cô ấy chỉ là lời đồn."
+            },
+            {
+              "en": "We can't make a decision based on hearsay.",
+              "vi": "Chúng ta không thể ra quyết định dựa trên tin nghe nói."
+            }
+          ],
+          "pat": [
+            "based on hearsay"
+          ]
+        },
+        {
+          "gw": "IN LAW",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "something a witness says in court that they heard from someone else, not something they saw themselves",
+          "vi": "lời khai nghe lại (chứng cứ gián tiếp)",
+          "ex": [
+            {
+              "en": "The judge said the statement was hearsay and could not be used.",
+              "vi": "Thẩm phán nói lời khai đó là nghe lại nên không thể dùng làm chứng cứ."
+            }
+          ],
+          "col": [
+            {
+              "t": "hearsay + danh từ",
+              "w": [
+                "evidence"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "rumour",
+    "gossip",
+    "talk"
+  ],
+  "opp": [
+    "fact",
+    "evidence"
+  ]
+}

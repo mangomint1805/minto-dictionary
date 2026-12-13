@@ -1,0 +1,108 @@
+{
+  "w": "growl",
+  "uk": "/ɡraʊl/",
+  "us": "/ɡraʊl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "growled, growled, growling",
+      "senses": [
+        {
+          "gw": "ANIMAL",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "(of an animal, especially a dog) to make a low, rough, angry sound in the throat",
+          "vi": "gầm gừ",
+          "ex": [
+            {
+              "en": "The dog growled at the stranger at the gate.",
+              "vi": "Con chó gầm gừ với người lạ ở cổng."
+            },
+            {
+              "en": "We could hear something growling in the bushes.",
+              "vi": "Chúng tôi nghe thấy có con gì đó gầm gừ trong bụi cây."
+            }
+          ],
+          "pat": [
+            "growl at sb/sth"
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to say something in a low, angry or unfriendly voice",
+          "vi": "gắt gỏng, nói giọng gằn",
+          "ex": [
+            {
+              "en": "\"Get out of my office,\" he growled.",
+              "vi": "\"Ra khỏi văn phòng tôi,\" anh ta gằn giọng."
+            },
+            {
+              "en": "The manager growled something about being late again.",
+              "vi": "Quản lý gắt gỏng điều gì đó về chuyện lại đi trễ."
+            }
+          ]
+        },
+        {
+          "gw": "STOMACH",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of your stomach) to make a low noise because you are hungry",
+          "vi": "(bụng) sôi, kêu ọc ọc",
+          "ex": [
+            {
+              "en": "My stomach was growling all through the meeting.",
+              "vi": "Bụng tôi cứ kêu ọc ọc suốt buổi họp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: growls",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a low, rough sound made by an animal or a person who is angry",
+          "vi": "tiếng gầm gừ, tiếng gằn",
+          "ex": [
+            {
+              "en": "The bear gave a deep growl.",
+              "vi": "Con gấu gầm gừ một tiếng trầm."
+            },
+            {
+              "en": "He answered with an angry growl.",
+              "vi": "Anh ta đáp lại bằng một tiếng gằn giận dữ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + growl",
+              "w": [
+                "low",
+                "deep",
+                "angry",
+                "warning"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "growling (adj)"
+  ],
+  "syn": [
+    "snarl",
+    "rumble",
+    "grumble"
+  ],
+  "opp": [],
+  "note": "growl là tiếng gầm gừ trầm (chó, gấu); roar là tiếng gầm to (sư tử); bark là tiếng sủa."
+}
