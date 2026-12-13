@@ -1,0 +1,83 @@
+{
+  "w": "nullify",
+  "uk": "/ˈnʌl.ɪ.faɪ/",
+  "us": "/ˈnʌl.ə.faɪ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "nullified, nullified, nullifying",
+      "senses": [
+        {
+          "gw": "MAKE INVALID",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to say officially that an agreement, law or decision has no legal force",
+          "vi": "huỷ bỏ, làm mất hiệu lực, tuyên bố vô hiệu",
+          "ex": [
+            {
+              "en": "The court nullified the contract because one side had lied.",
+              "vi": "Toà án tuyên bố hợp đồng vô hiệu vì một bên đã nói dối."
+            },
+            {
+              "en": "The election results were nullified after the scandal.",
+              "vi": "Kết quả bầu cử bị huỷ bỏ sau vụ bê bối."
+            }
+          ],
+          "col": [
+            {
+              "t": "nullify + danh từ",
+              "w": [
+                "a contract",
+                "an agreement",
+                "a law",
+                "a decision",
+                "results"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CANCEL EFFECT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to stop something from having any effect, by doing something that has the opposite effect",
+          "vi": "triệt tiêu, làm mất tác dụng",
+          "ex": [
+            {
+              "en": "Eating fast food every day will nullify the benefits of your workout.",
+              "vi": "Ăn đồ ăn nhanh mỗi ngày sẽ triệt tiêu hết lợi ích của việc tập luyện."
+            },
+            {
+              "en": "Rising prices have nullified the pay increase.",
+              "vi": "Giá cả tăng đã làm mất tác dụng của đợt tăng lương."
+            }
+          ],
+          "col": [
+            {
+              "t": "nullify + danh từ",
+              "w": [
+                "the effect of",
+                "the benefits of",
+                "an advantage"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "null (adj)",
+    "nullification (n)"
+  ],
+  "syn": [
+    "cancel",
+    "invalidate",
+    "annul",
+    "neutralize"
+  ],
+  "opp": [
+    "validate"
+  ]
+}

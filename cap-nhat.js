@@ -1,5 +1,11 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-13-kenh-k', date: '13/12/2026', title: 'Thêm 97 thành ngữ và 50 từ cùng họ', items: [
+    'Thêm 97 thành ngữ và cách nói, như in case, in front of, in other words, in particular, in person, in principle.',
+    'Thêm 50 từ cùng họ có trang riêng, như non-refundable, nightmarish, normality, notoriously, nutritionist, numerical.',
+    'Gõ in honour of, nighttime, nonlinear hay nonviolent vẫn ra đúng trang.',
+    'Mỗi mục có nghĩa, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-13-kenh-j', date: '13/12/2026', title: 'Thêm 97 thành ngữ và 48 từ cùng họ', items: [
     'Thêm 97 thành ngữ và cách nói, như hold your tongue, I beg your pardon, if so, in a pickle, in between, ill at ease.',
     'Thêm 48 từ cùng họ có trang riêng, như mythology, naivety, narrate, necessitate, networking, neighbourly.',
