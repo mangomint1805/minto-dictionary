@@ -1,0 +1,99 @@
+{
+  "w": "summons",
+  "uk": "/ˈsʌm.ənz/",
+  "us": "/ˈsʌm.ənz/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: summonses",
+      "senses": [
+        {
+          "gw": "LAW",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an official document ordering someone to go to a court of law",
+          "vi": "giấy triệu tập (ra tòa), trát hầu tòa",
+          "ex": [
+            {
+              "en": "The driver received a summons to appear in court next month.",
+              "vi": "Tài xế nhận được giấy triệu tập ra tòa vào tháng sau."
+            },
+            {
+              "en": "The court issued a summons to the company's director.",
+              "vi": "Tòa án đã gửi giấy triệu tập tới giám đốc công ty."
+            }
+          ],
+          "pat": [
+            "summons to do sth",
+            "summons for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + summons",
+              "w": [
+                "receive",
+                "issue",
+                "serve",
+                "ignore"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ORDER TO COME",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an order to come and see someone, especially someone in authority",
+          "vi": "lệnh triệu tập, lời gọi đến gặp",
+          "ex": [
+            {
+              "en": "I got an urgent summons to the director's office.",
+              "vi": "Tôi nhận được lệnh gọi gấp lên phòng giám đốc."
+            },
+            {
+              "en": "When the summons came, the whole team went to the meeting room.",
+              "vi": "Khi có lệnh triệu tập, cả nhóm đi đến phòng họp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "summonsed, summonsed, summonsing",
+      "senses": [
+        {
+          "gw": "ORDER TO COURT",
+          "lv": "C2",
+          "gram": "[T usually passive]",
+          "def": "to officially order someone to go to a court of law",
+          "vi": "gửi giấy triệu tập (ra tòa)",
+          "ex": [
+            {
+              "en": "The shop owner was summonsed for selling fake goods.",
+              "vi": "Chủ cửa hàng bị triệu tập ra tòa vì bán hàng giả."
+            },
+            {
+              "en": "Several drivers were summonsed for speeding.",
+              "vi": "Một số tài xế bị gọi ra tòa vì chạy quá tốc độ."
+            }
+          ],
+          "pat": [
+            "be summonsed for sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "summon (v)"
+  ],
+  "syn": [
+    "subpoena",
+    "writ",
+    "order"
+  ],
+  "opp": [],
+  "note": "Summons là danh từ số ít dù tận cùng bằng -s: a summons; số nhiều là summonses. Đừng nhầm với động từ summon (triệu tập)."
+}
