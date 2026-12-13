@@ -1,0 +1,73 @@
+{
+  "w": "magnification",
+  "uk": "/ˌmæɡ.nɪ.fɪˈkeɪ.ʃən/",
+  "us": "/ˌmæɡ.nə.fəˈkeɪ.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ACTION",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of making something look bigger than it really is, for example with a lens",
+          "vi": "sự phóng to, sự phóng đại",
+          "ex": [
+            {
+              "en": "Under magnification, you can see tiny cracks in the glass.",
+              "vi": "Khi phóng to, bạn có thể thấy những vết nứt nhỏ trên kính."
+            },
+            {
+              "en": "The cells are too small to see without magnification.",
+              "vi": "Tế bào quá nhỏ, không phóng to thì không nhìn thấy."
+            }
+          ],
+          "pat": [
+            "under magnification"
+          ]
+        },
+        {
+          "gw": "AMOUNT",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "how many times bigger something looks through a lens than it really is",
+          "vi": "độ phóng đại",
+          "ex": [
+            {
+              "en": "This microscope has a magnification of 400 times.",
+              "vi": "Kính hiển vi này có độ phóng đại 400 lần."
+            },
+            {
+              "en": "Use a lower magnification to see the whole leaf.",
+              "vi": "Hãy dùng độ phóng đại thấp hơn để thấy cả chiếc lá."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + magnification",
+              "w": [
+                "high",
+                "low",
+                "maximum"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "magnify (v)",
+    "magnifier (n)",
+    "magnified (adj)",
+    "magnifying glass (n)"
+  ],
+  "syn": [
+    "enlargement",
+    "zoom"
+  ],
+  "opp": [
+    "reduction"
+  ]
+}
