@@ -1,0 +1,87 @@
+{
+  "w": "polling",
+  "uk": "/ˈpəʊ.lɪŋ/",
+  "us": "/ˈpoʊ.lɪŋ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "VOTING",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the act of voting in an election",
+          "vi": "việc bỏ phiếu (trong bầu cử)",
+          "ex": [
+            {
+              "en": "Polling will take place on Sunday.",
+              "vi": "Việc bỏ phiếu sẽ diễn ra vào Chủ nhật."
+            },
+            {
+              "en": "Polling stations close at 10 p.m.",
+              "vi": "Các điểm bỏ phiếu đóng cửa lúc 10 giờ tối."
+            }
+          ],
+          "col": [
+            {
+              "t": "polling + danh từ",
+              "w": [
+                "day",
+                "station",
+                "booth",
+                "place"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "OPINION",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the activity of asking people questions to find out what they think about something",
+          "vi": "việc thăm dò dư luận, thăm dò ý kiến",
+          "ex": [
+            {
+              "en": "Recent polling shows the president losing support.",
+              "vi": "Các cuộc thăm dò gần đây cho thấy tổng thống đang mất dần sự ủng hộ."
+            },
+            {
+              "en": "The company paid for polling before launching the product.",
+              "vi": "Công ty đã chi tiền thăm dò ý kiến trước khi tung ra sản phẩm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + polling",
+              "w": [
+                "recent",
+                "opinion",
+                "public",
+                "online"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "polling station",
+          "def": "a building where people go to vote (US: polling place)",
+          "vi": "điểm bỏ phiếu",
+          "ex": "There was a long queue outside the polling station."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "poll (n)",
+    "poll (v)",
+    "pollster (n)"
+  ],
+  "syn": [
+    "voting",
+    "surveying"
+  ],
+  "opp": []
+}

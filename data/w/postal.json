@@ -1,0 +1,74 @@
+{
+  "w": "postal",
+  "uk": "/ˈpəʊ.stəl/",
+  "us": "/ˈpoʊ.stəl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "POST SYSTEM",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "relating to the system of collecting and delivering letters and parcels",
+          "vi": "(thuộc) bưu chính, bưu điện",
+          "ex": [
+            {
+              "en": "Please write your full postal address on the form.",
+              "vi": "Vui lòng ghi đầy đủ địa chỉ gửi thư vào mẫu đơn."
+            },
+            {
+              "en": "Postal workers are on strike this week.",
+              "vi": "Nhân viên bưu điện đang đình công tuần này."
+            },
+            {
+              "en": "The postal service is slower during the holidays.",
+              "vi": "Dịch vụ bưu chính chậm hơn vào dịp lễ."
+            }
+          ],
+          "col": [
+            {
+              "t": "postal + danh từ",
+              "w": [
+                "service",
+                "address",
+                "code",
+                "worker",
+                "charges"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BY POST",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "sent or done by post",
+          "vi": "qua đường bưu điện",
+          "ex": [
+            {
+              "en": "Many older people use a postal vote.",
+              "vi": "Nhiều người lớn tuổi bỏ phiếu qua đường bưu điện."
+            },
+            {
+              "en": "You can apply online or by postal application.",
+              "vi": "Bạn có thể nộp đơn trực tuyến hoặc gửi qua bưu điện."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "post (n)",
+    "post (v)",
+    "postage (n)",
+    "postman (n)"
+  ],
+  "syn": [
+    "mail"
+  ],
+  "opp": [],
+  "note": "\"Mã bưu chính\" Anh-Anh là postcode, Anh-Mỹ là zip code; postal code cũng dùng được (nhất là ở Canada)."
+}

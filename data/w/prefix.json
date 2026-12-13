@@ -1,0 +1,108 @@
+{
+  "w": "prefix",
+  "uk": "/ˈpriː.fɪks/",
+  "us": "/ˈpriː.fɪks/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: prefixes",
+      "senses": [
+        {
+          "gw": "IN GRAMMAR",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a letter or group of letters added to the beginning of a word to change its meaning, for example un- in 'unhappy'",
+          "vi": "tiền tố",
+          "ex": [
+            {
+              "en": "Adding the prefix 'un-' to 'kind' gives you 'unkind'.",
+              "vi": "Thêm tiền tố \"un-\" vào \"kind\" sẽ được \"unkind\"."
+            },
+            {
+              "en": "The prefix 're-' often means 'again', as in 'rewrite'.",
+              "vi": "Tiền tố \"re-\" thường mang nghĩa \"lại\", như trong \"rewrite\"."
+            },
+            {
+              "en": "Learning common prefixes helps you guess new words.",
+              "vi": "Học các tiền tố thông dụng giúp bạn đoán được từ mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + prefix",
+              "w": [
+                "add",
+                "use",
+                "take",
+                "drop"
+              ]
+            },
+            {
+              "t": "Tính từ + prefix",
+              "w": [
+                "common",
+                "negative",
+                "Latin",
+                "Greek"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NUMBER OR CODE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a number or set of letters that comes at the start of a phone number, code, etc.",
+          "vi": "mã đầu, đầu số",
+          "ex": [
+            {
+              "en": "Mobile numbers in Vietnam start with a prefix such as 09 or 03.",
+              "vi": "Số di động ở Việt Nam bắt đầu bằng đầu số như 09 hay 03."
+            },
+            {
+              "en": "All the invoice codes have the prefix INV.",
+              "vi": "Tất cả mã hoá đơn đều có tiền tố INV."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "prefixed, prefixed, prefixing",
+      "senses": [
+        {
+          "gw": "ADD AT THE START",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to add a word, letter or number to the beginning of something",
+          "vi": "thêm vào đầu",
+          "ex": [
+            {
+              "en": "Prefix the number with 0 when you call from inside the country.",
+              "vi": "Thêm số 0 vào đầu số khi bạn gọi trong nước."
+            },
+            {
+              "en": "Each file name is prefixed with the date.",
+              "vi": "Mỗi tên tệp đều có ngày tháng ở đầu."
+            }
+          ],
+          "pat": [
+            "prefix sth with sth",
+            "prefix sth to sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "affix (n)",
+    "suffix (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "suffix"
+  ],
+  "note": "Rất hữu ích cho TOEIC Part 5: các tiền tố un-, in-, im-, dis-, ir- thường biến từ thành nghĩa ngược lại (happy → unhappy, possible → impossible). Tiền tố đứng ĐẦU từ; hậu tố (suffix) đứng CUỐI từ."
+}
