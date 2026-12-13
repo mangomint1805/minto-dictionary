@@ -1,0 +1,66 @@
+{
+  "w": "amp",
+  "uk": "/æmp/",
+  "us": "/æmp/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: amps",
+      "senses": [
+        {
+          "gw": "AMPLIFIER",
+          "lv": "C1",
+          "gram": "[C] (thân mật)",
+          "def": "a piece of equipment that makes the sound from a guitar, microphone, etc. louder",
+          "vi": "bộ khuếch đại âm thanh, ampli",
+          "ex": [
+            {
+              "en": "He plugged his guitar into the amp.",
+              "vi": "Anh ấy cắm đàn ghi-ta vào ampli."
+            },
+            {
+              "en": "The band brought their own amps to the gig.",
+              "vi": "Ban nhạc tự mang ampli đến buổi diễn."
+            }
+          ]
+        },
+        {
+          "gw": "ELECTRICITY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "short for ampere, a unit for measuring electric current",
+          "vi": "ampe (đơn vị đo cường độ dòng điện)",
+          "ex": [
+            {
+              "en": "This charger supplies two amps.",
+              "vi": "Bộ sạc này cho dòng điện hai ampe."
+            },
+            {
+              "en": "Check the fuse is rated at 13 amps.",
+              "vi": "Hãy kiểm tra cầu chì có định mức 13 ampe không."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "amp up",
+          "def": "to make something stronger, louder or more exciting (informal)",
+          "vi": "tăng lên, đẩy mạnh, làm sôi động hơn",
+          "ex": "The team amped up their marketing before the launch."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "amplifier (n)",
+    "amplify (v)",
+    "ampere (n)"
+  ],
+  "syn": [
+    "amplifier",
+    "ampere"
+  ],
+  "opp": []
+}
