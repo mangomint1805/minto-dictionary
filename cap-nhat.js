@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-13-kenh-zi', date: '13/12/2026', title: 'Thêm 151 từ cùng họ', items: [ 'Thêm 151 từ cùng họ với những từ đã có, như "unparalleled", "unorthodox", "unwavering", "urgency", "versatility" và "vitality".', 'Mỗi mục đều có nghĩa tiếng Việt, ví dụ và phát âm Anh – Mỹ.' ] },
   { id: '2026-12-13-kenh-zh', date: '13/12/2026', title: 'Thêm 156 từ cùng họ', items: [ 'Thêm 156 từ cùng họ với những từ đã có, như "troublesome", "truthfully", "unanimously", "unbelievable", "unforgettable" và "unfounded".', 'Mỗi mục đều có nghĩa tiếng Việt, ví dụ và phát âm Anh – Mỹ.' ] },
   { id: '2026-12-13-kenh-zg', date: '13/12/2026', title: 'Thêm 153 từ cùng họ', items: [ 'Thêm 153 từ cùng họ với những từ đã có, như "tireless", "topical", "touching", "transcribe", "trending" và "transferable".', 'Mỗi mục đều có nghĩa tiếng Việt, ví dụ và phát âm Anh – Mỹ.' ] },
   { id: '2026-12-13-kenh-zf', date: '13/12/2026', title: 'Thêm 150 từ cùng họ', items: [ 'Thêm 150 từ cùng họ với những từ đã có, như "strategically", "streamlined", "superiority", "sympathetically", "systematic" và "tasteful".', 'Mỗi mục đều có nghĩa tiếng Việt, ví dụ và phát âm Anh – Mỹ.' ] },

@@ -1,0 +1,73 @@
+{
+  "w": "ventilate",
+  "uk": "/ˈven.tɪ.leɪt/",
+  "us": "/ˈven.t̬əl.eɪt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "ventilated, ventilated, ventilating",
+      "senses": [
+        {
+          "gw": "LET AIR IN",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to let fresh air into a room or building and let old air out",
+          "vi": "làm thông gió, làm thoáng khí",
+          "ex": [
+            {
+              "en": "Open the windows to ventilate the room after painting.",
+              "vi": "Mở cửa sổ để phòng thoáng khí sau khi sơn."
+            },
+            {
+              "en": "The factory is well ventilated, so workers don't breathe in dust.",
+              "vi": "Nhà máy được thông gió tốt nên công nhân không hít phải bụi."
+            },
+            {
+              "en": "The basement was poorly ventilated and smelled damp.",
+              "vi": "Tầng hầm thông gió kém và có mùi ẩm mốc."
+            }
+          ],
+          "pat": [
+            "be well/poorly ventilated"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + ventilated",
+              "w": [
+                "well",
+                "poorly",
+                "properly",
+                "badly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HELP BREATHE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to help someone breathe using a machine, in a hospital",
+          "vi": "cho thở máy",
+          "ex": [
+            {
+              "en": "The patient had to be ventilated for several days.",
+              "vi": "Bệnh nhân phải thở máy trong nhiều ngày."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ventilation (n)",
+    "ventilator (n)",
+    "vent (n)"
+  ],
+  "syn": [
+    "air",
+    "aerate",
+    "freshen"
+  ],
+  "opp": []
+}
