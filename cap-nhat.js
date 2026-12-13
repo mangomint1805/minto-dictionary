@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-13-kenh', date: '13/12/2026', title: 'Thêm 97 thành ngữ và 53 từ cùng họ', items: [
+    'Thêm 97 thành ngữ và cách nói, như come true, come in handy, change your mind, come to think of it, comfort zone, cold turkey, compared to.',
+    'Thêm 53 từ cùng họ có trang riêng, như involved, intended, inviting, irregularly, intrinsically, invigorating.',
+    'Mỗi mục có nghĩa, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-11-kenh-dot11', date: '11/12/2026', title: 'Thêm 212 thành ngữ và cách nói', items: [
     'Thêm 212 thành ngữ và cách nói, như by heart, by chance, by far, bit by bit, bite the bullet, break a leg, call it a day, can\'t wait, bless you, big deal.',
     'Tên ngày lễ như Black Friday, Boxing Day giờ được viết hoa đúng.',

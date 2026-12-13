@@ -1,0 +1,62 @@
+{
+  "w": "invoicing",
+  "uk": "/ˈɪn.vɔɪ.sɪŋ/",
+  "us": "/ˈɪn.vɔɪ.sɪŋ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "SENDING BILLS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the work of preparing invoices and sending them to customers so that they pay",
+          "vi": "việc lập và gửi hoá đơn",
+          "ex": [
+            {
+              "en": "Our accounts team is responsible for invoicing.",
+              "vi": "Bộ phận kế toán của chúng tôi phụ trách việc lập hoá đơn."
+            },
+            {
+              "en": "The new software makes invoicing much faster.",
+              "vi": "Phần mềm mới giúp việc lập hoá đơn nhanh hơn nhiều."
+            },
+            {
+              "en": "Please contact the invoicing department if there is an error on your bill.",
+              "vi": "Vui lòng liên hệ bộ phận hoá đơn nếu hoá đơn của bạn có sai sót."
+            }
+          ],
+          "col": [
+            {
+              "t": "invoicing + danh từ",
+              "w": [
+                "system",
+                "software",
+                "process",
+                "department",
+                "error"
+              ]
+            },
+            {
+              "t": "Tính từ + invoicing",
+              "w": [
+                "electronic",
+                "monthly",
+                "accurate"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "invoice (n, v)"
+  ],
+  "syn": [
+    "billing"
+  ],
+  "opp": []
+}
