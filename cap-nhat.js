@@ -1,5 +1,11 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-13-kenh-d', date: '13/12/2026', title: 'Thêm 98 thành ngữ và 48 từ cùng họ', items: [
+    'Thêm 98 thành ngữ và cách nói, như even if, even though, ever since, excuse me, face to face, far from it, early bird, expiry date, fall flat.',
+    'Thêm 48 từ cùng họ có trang riêng, như limited, literal, liberate, lighten, loaded, linguistic, likeness.',
+    'Tên ngày lễ như Father\'s Day, Mother\'s Day giờ được viết hoa đúng.',
+    'Mỗi mục có nghĩa, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-13-kenh-c', date: '13/12/2026', title: 'Thêm 93 thành ngữ và 49 từ cùng họ', items: [
     'Thêm 93 thành ngữ và cách nói, như due to, each other, do without, do the trick, drag your feet, door to door, eager beaver.',
     'Thêm 49 từ cùng họ có trang riêng, như later, latest, least, leading, legendary, lacking, left-handed.',
