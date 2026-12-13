@@ -1,0 +1,64 @@
+{
+  "w": "orderly",
+  "uk": "/ˈɔː.dəl.i/",
+  "us": "/ˈɔːr.dɚ.li/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ORGANIZED",
+          "lv": "C1",
+          "def": "arranged or organized in a neat and logical way",
+          "vi": "ngăn nắp, gọn gàng, có trật tự",
+          "ex": [
+            { "en": "The files were kept in orderly rows on the shelves.", "vi": "Các tập hồ sơ được xếp thành từng hàng ngăn nắp trên kệ." },
+            { "en": "She has a very orderly mind and plans everything in advance.", "vi": "Cô ấy có đầu óc rất ngăn nắp và lên kế hoạch mọi thứ từ trước." }
+          ],
+          "col": [
+            { "t": "orderly + danh từ", "w": ["rows", "manner", "fashion", "life", "system"] }
+          ]
+        },
+        {
+          "gw": "CALM",
+          "lv": "C1",
+          "def": "behaving in a calm, quiet and controlled way, without pushing or making trouble",
+          "vi": "trật tự, có hàng lối, không lộn xộn",
+          "ex": [
+            { "en": "Please leave the building in an orderly way when the alarm sounds.", "vi": "Khi chuông báo động reo, xin hãy rời khỏi tòa nhà một cách trật tự." },
+            { "en": "The crowd formed an orderly queue outside the stadium.", "vi": "Đám đông xếp hàng trật tự bên ngoài sân vận động." },
+            { "en": "The meeting was orderly and ended on time.", "vi": "Cuộc họp diễn ra trật tự và kết thúc đúng giờ." }
+          ],
+          "col": [
+            { "t": "orderly + danh từ", "w": ["queue", "crowd", "transition", "exit"] }
+          ]
+        }
+      ],
+      "phr": [
+        { "p": "in an orderly fashion", "def": "in a calm and organized way", "vi": "một cách trật tự", "ex": "The students left the hall in an orderly fashion." }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: orderlies",
+      "senses": [
+        {
+          "gw": "HOSPITAL WORKER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who works in a hospital doing jobs that need no medical training, such as moving patients or cleaning",
+          "vi": "hộ lý, nhân viên phục vụ bệnh viện",
+          "ex": [
+            { "en": "An orderly pushed the patient's bed to the X-ray room.", "vi": "Một hộ lý đẩy giường bệnh nhân đến phòng chụp X-quang." },
+            { "en": "He worked as a hospital orderly before studying medicine.", "vi": "Anh ấy từng làm hộ lý ở bệnh viện trước khi học y." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["order (n, v)", "disorder (n)", "disorderly (adj)"],
+  "syn": ["tidy", "neat", "organized", "well-behaved"],
+  "opp": ["disorderly", "messy", "chaotic"],
+  "note": "orderly là TÍNH TỪ dù có đuôi -ly (giống friendly, lovely). Không nói \"leave orderly\" → phải nói leave in an orderly way/fashion."
+}

@@ -1,5 +1,10 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-13-kenh-m', date: '13/12/2026', title: 'Thêm 96 thành ngữ và 48 từ cùng họ', items: [
+    'Thêm 96 thành ngữ và cách nói, như it depends, it\'s up to you, it goes without saying, keep an eye on, kind of, join forces.',
+    'Thêm 48 từ cùng họ có trang riêng, như orchestrate, outing, outcast, oversight, overwhelmingly, outrageously.',
+    'Mỗi mục có nghĩa, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-13-kenh-l', date: '13/12/2026', title: 'Thêm 97 thành ngữ và 52 từ cùng họ', items: [
     'Thêm 97 thành ngữ và cách nói, như in spite of, in the long run, in the nick of time, inside out, instead of, in the dark.',
     'Thêm 52 từ cùng họ có trang riêng, như obsessed, odds, offended, openness, optimist, optimistically.',

@@ -1,0 +1,42 @@
+{
+  "w": "organically",
+  "uk": "/ɔːˈɡæn.ɪ.kəl.i/",
+  "us": "/ɔːrˈɡæn.ɪ.kəl.i/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "NO CHEMICALS",
+          "lv": "B2",
+          "def": "without using artificial chemicals when growing plants or raising animals",
+          "vi": "(trồng, nuôi) theo phương pháp hữu cơ",
+          "ex": [
+            { "en": "All the vegetables in this shop are organically grown.", "vi": "Tất cả rau trong cửa hàng này đều được trồng theo phương pháp hữu cơ." },
+            { "en": "The farm raises its chickens organically.", "vi": "Trang trại nuôi gà theo phương pháp hữu cơ." }
+          ],
+          "col": [
+            { "t": "organically + động từ (V3)", "w": ["grown", "produced", "farmed", "raised"] }
+          ]
+        },
+        {
+          "gw": "NATURALLY",
+          "lv": "C1",
+          "def": "in a natural way, slowly and without being forced or planned",
+          "vi": "một cách tự nhiên, dần dần",
+          "ex": [
+            { "en": "The company grew organically, without buying other businesses.", "vi": "Công ty phát triển một cách tự nhiên, không mua lại doanh nghiệp nào khác." },
+            { "en": "Our friendship developed organically over many years.", "vi": "Tình bạn của chúng tôi phát triển dần dần qua nhiều năm." }
+          ],
+          "col": [
+            { "t": "động từ + organically", "w": ["grow", "develop", "evolve", "happen"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["organic (adj)", "organism (n)"],
+  "syn": ["naturally"],
+  "opp": ["artificially"]
+}

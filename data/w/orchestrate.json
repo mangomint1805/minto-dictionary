@@ -1,0 +1,45 @@
+{
+  "w": "orchestrate",
+  "uk": "/ˈɔː.kɪ.streɪt/",
+  "us": "/ˈɔːr.kɪ.streɪt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "orchestrated, orchestrated, orchestrating",
+      "senses": [
+        {
+          "gw": "ORGANIZE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to plan and organize something carefully, often secretly, so that it happens in the way you want",
+          "vi": "dàn dựng, sắp đặt, tổ chức (một cách có tính toán)",
+          "ex": [
+            { "en": "The marketing team orchestrated a huge campaign for the product launch.", "vi": "Nhóm marketing đã tổ chức một chiến dịch lớn cho buổi ra mắt sản phẩm." },
+            { "en": "Police believe the robbery was orchestrated by a former employee.", "vi": "Cảnh sát cho rằng vụ cướp do một cựu nhân viên dàn dựng." },
+            { "en": "The protest looked natural, but it had been carefully orchestrated.", "vi": "Cuộc biểu tình trông có vẻ tự phát, nhưng thực ra đã được sắp đặt kỹ lưỡng." }
+          ],
+          "pat": ["orchestrate sth", "be orchestrated by sb"],
+          "col": [
+            { "t": "orchestrate + danh từ", "w": ["campaign", "attack", "event", "plan", "comeback"] },
+            { "t": "trạng từ + orchestrate", "w": ["carefully", "skilfully", "cleverly"] }
+          ]
+        },
+        {
+          "gw": "MUSIC",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to arrange a piece of music so that it can be played by an orchestra",
+          "vi": "phối khí, soạn (bản nhạc) cho dàn nhạc",
+          "ex": [
+            { "en": "The composer orchestrated several old folk songs.", "vi": "Nhà soạn nhạc đã phối khí một số bài dân ca cũ cho dàn nhạc." },
+            { "en": "The piano piece was later orchestrated by another musician.", "vi": "Bản nhạc piano này sau đó được một nhạc sĩ khác phối cho dàn nhạc." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["orchestra (n)", "orchestral (adj)", "orchestration (n)"],
+  "syn": ["organize", "arrange", "mastermind", "stage"],
+  "opp": []
+}

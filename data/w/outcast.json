@@ -1,0 +1,49 @@
+{
+  "w": "outcast",
+  "uk": "/ˈaʊt.kɑːst/",
+  "us": "/ˈaʊt.kæst/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: outcasts",
+      "senses": [
+        {
+          "gw": "REJECTED PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who is not accepted by other people or by society",
+          "vi": "người bị ruồng bỏ, kẻ bị xã hội xa lánh",
+          "ex": [
+            { "en": "At his new school, he felt like an outcast.", "vi": "Ở trường mới, cậu ấy cảm thấy như mình là người bị bỏ rơi." },
+            { "en": "The novel tells the story of a social outcast who becomes a hero.", "vi": "Cuốn tiểu thuyết kể câu chuyện về một người bị xã hội ruồng bỏ trở thành anh hùng." },
+            { "en": "After the scandal, she became an outcast in her own family.", "vi": "Sau vụ bê bối, cô ấy trở thành người bị chính gia đình mình xa lánh." }
+          ],
+          "col": [
+            { "t": "Tính từ + outcast", "w": ["social", "political"] },
+            { "t": "Động từ + outcast", "w": ["become", "feel like", "be treated as"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "REJECTED",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "not accepted by other people or by society",
+          "vi": "bị ruồng bỏ, bị xa lánh",
+          "ex": [
+            { "en": "The charity works with outcast groups in the city.", "vi": "Tổ chức từ thiện làm việc với các nhóm người bị xa lánh trong thành phố." },
+            { "en": "Outcast teenagers often find friends online.", "vi": "Những thiếu niên bị xa lánh thường tìm bạn trên mạng." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["cast (v)", "cast out (phrasal verb)"],
+  "syn": ["outsider", "pariah", "misfit", "reject"],
+  "opp": ["insider"]
+}
