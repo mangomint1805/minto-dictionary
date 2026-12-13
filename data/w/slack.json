@@ -1,0 +1,152 @@
+{
+  "w": "slack",
+  "uk": "/slæk/",
+  "us": "/slæk/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "slacker, slackest",
+      "senses": [
+        {
+          "gw": "LOOSE",
+          "lv": "C2",
+          "def": "(of a rope, wire, etc.) not pulled tight",
+          "vi": "chùng, lỏng",
+          "ex": [
+            {
+              "en": "The rope went slack when he let go.",
+              "vi": "Sợi dây chùng xuống khi anh ấy buông tay."
+            },
+            {
+              "en": "Keep the lead slack so the dog doesn't pull.",
+              "vi": "Để dây dắt chùng thôi để con chó không giằng."
+            }
+          ]
+        },
+        {
+          "gw": "NOT BUSY",
+          "lv": "C2",
+          "def": "with less work, business or activity than usual",
+          "vi": "ế ẩm, trầm lắng, vắng khách",
+          "ex": [
+            {
+              "en": "Business is always slack in January.",
+              "vi": "Tháng Một lúc nào làm ăn cũng ế ẩm."
+            },
+            {
+              "en": "During the slack season, many hotels close.",
+              "vi": "Vào mùa vắng khách, nhiều khách sạn đóng cửa."
+            }
+          ],
+          "col": [
+            {
+              "t": "slack + danh từ",
+              "w": [
+                "season",
+                "period",
+                "demand",
+                "market"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CARELESS",
+          "lv": "C2",
+          "def": "not careful enough, or not putting enough effort into something",
+          "vi": "lơ là, cẩu thả, lỏng lẻo",
+          "ex": [
+            {
+              "en": "Security at the airport was very slack.",
+              "vi": "An ninh ở sân bay rất lỏng lẻo."
+            },
+            {
+              "en": "He has become slack about checking his work.",
+              "vi": "Cậu ấy dạo này lơ là chuyện kiểm tra lại bài."
+            }
+          ],
+          "pat": [
+            "be slack about/in sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LOOSE PART",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the part of a rope, wire, etc. that hangs loosely",
+          "vi": "phần dây chùng",
+          "ex": [
+            {
+              "en": "Pull in the slack before you tie the knot.",
+              "vi": "Kéo phần dây chùng vào trước khi thắt nút."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "cut sb some slack",
+          "def": "(informal) to be less strict with someone because their situation is difficult",
+          "vi": "thông cảm, nới tay cho ai",
+          "ex": "Cut him some slack — it's only his first week."
+        },
+        {
+          "p": "take up the slack",
+          "def": "to do work or provide something that someone else is no longer doing or providing",
+          "vi": "bù vào chỗ thiếu hụt, gánh phần việc còn trống",
+          "ex": "When Lan left, the rest of the team had to take up the slack."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "slacked, slacked, slacking",
+      "senses": [
+        {
+          "gw": "WORK LESS",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to work less hard than you should (often slack off)",
+          "vi": "chểnh mảng, làm biếng",
+          "ex": [
+            {
+              "en": "Stop slacking and finish your homework!",
+              "vi": "Đừng có làm biếng nữa, làm bài tập đi!"
+            },
+            {
+              "en": "Many students slack off after the exams.",
+              "vi": "Nhiều học sinh chểnh mảng sau kỳ thi."
+            }
+          ],
+          "pat": [
+            "slack off"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "slacker (n)",
+    "slacken (v)",
+    "slackness (n)",
+    "slack off (phrasal verb)"
+  ],
+  "syn": [
+    "loose",
+    "lax",
+    "sluggish",
+    "idle"
+  ],
+  "opp": [
+    "tight",
+    "taut",
+    "busy"
+  ],
+  "note": "\"Cut me some slack!\" là câu khẩu ngữ rất hay gặp trong phim: \"Thông cảm cho tôi chút đi!\". Còn \"Slack\" viết hoa là tên một ứng dụng nhắn tin công việc."
+}
