@@ -1,5 +1,11 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-13-kenh-b', date: '13/12/2026', title: 'Thêm 98 thành ngữ và 43 từ cùng họ', items: [
+    'Thêm 98 thành ngữ và cách nói, như cost an arm and a leg, cross your mind, cut corners, crocodile tears, count me in, deep down, cutting edge.',
+    'Thêm 43 từ cùng họ có trang riêng, như isolate, irreversible, irreplaceable, jeopardy, justified, kick-off, jam-packed.',
+    'Gõ cách viết kiểu Mỹ như judgmental hay kickoff vẫn ra đúng trang.',
+    'Mỗi mục có nghĩa, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-13-kenh', date: '13/12/2026', title: 'Thêm 97 thành ngữ và 53 từ cùng họ', items: [
     'Thêm 97 thành ngữ và cách nói, như come true, come in handy, change your mind, come to think of it, comfort zone, cold turkey, compared to.',
     'Thêm 53 từ cùng họ có trang riêng, như involved, intended, inviting, irregularly, intrinsically, invigorating.',
