@@ -1,0 +1,73 @@
+{
+  "w": "tracker",
+  "uk": "/ˈtræk.ər/",
+  "us": "/ˈtræk.ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: trackers",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a device or computer program that records where something is or what someone is doing",
+          "vi": "thiết bị/ứng dụng theo dõi, định vị",
+          "ex": [
+            {
+              "en": "My fitness tracker counts my steps every day.",
+              "vi": "Thiết bị theo dõi sức khỏe đếm số bước chân của tôi mỗi ngày."
+            },
+            {
+              "en": "The company put a GPS tracker on every delivery van.",
+              "vi": "Công ty gắn thiết bị định vị GPS lên mỗi xe giao hàng."
+            },
+            {
+              "en": "I use an app as a habit tracker.",
+              "vi": "Tôi dùng một ứng dụng để theo dõi thói quen."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/tính từ + tracker",
+              "w": [
+                "fitness",
+                "GPS",
+                "activity",
+                "habit",
+                "expense"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who follows animals or people by looking at the marks they leave on the ground",
+          "vi": "người lần theo dấu vết",
+          "ex": [
+            {
+              "en": "The trackers followed the elephants for two days.",
+              "vi": "Những người lần dấu đã đi theo đàn voi suốt hai ngày."
+            },
+            {
+              "en": "An experienced tracker can read footprints easily.",
+              "vi": "Một người lần dấu giàu kinh nghiệm có thể đọc dấu chân dễ dàng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "track (v)",
+    "track (n)",
+    "tracking (n)"
+  ],
+  "syn": [
+    "monitor"
+  ],
+  "opp": []
+}

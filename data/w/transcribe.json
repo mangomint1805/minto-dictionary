@@ -1,0 +1,64 @@
+{
+  "w": "transcribe",
+  "uk": "/trænˈskraɪb/",
+  "us": "/trænˈskraɪb/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "transcribed, transcribed, transcribing",
+      "senses": [
+        {
+          "gw": "WRITE DOWN",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to write down or type exactly what someone says, for example from a recording",
+          "vi": "chép lại, ghi lại thành văn bản (lời nói)",
+          "ex": [
+            {
+              "en": "I spent two hours transcribing the interview.",
+              "vi": "Tôi mất hai tiếng để chép lại buổi phỏng vấn."
+            },
+            {
+              "en": "The app can transcribe meetings automatically.",
+              "vi": "Ứng dụng có thể tự động chuyển cuộc họp thành văn bản."
+            }
+          ],
+          "pat": [
+            "transcribe sth from sth"
+          ]
+        },
+        {
+          "gw": "SOUNDS",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to show the sounds of words using special symbols, or to write something in a different alphabet",
+          "vi": "phiên âm, chuyển tự",
+          "ex": [
+            {
+              "en": "Transcribe these words into IPA.",
+              "vi": "Hãy phiên âm những từ này sang IPA."
+            },
+            {
+              "en": "Vietnamese names are often transcribed without the accents.",
+              "vi": "Tên tiếng Việt thường được chuyển tự mà không có dấu."
+            }
+          ],
+          "pat": [
+            "transcribe sth into sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "transcript (n)",
+    "transcription (n)"
+  ],
+  "syn": [
+    "write down",
+    "type up",
+    "record"
+  ],
+  "opp": []
+}

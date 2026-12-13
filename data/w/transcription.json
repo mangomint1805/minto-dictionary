@@ -1,0 +1,87 @@
+{
+  "w": "transcription",
+  "uk": "/trænˈskrɪp.ʃən/",
+  "us": "/trænˈskrɪp.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: transcriptions",
+      "senses": [
+        {
+          "gw": "WRITING DOWN",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of writing down or typing what someone says",
+          "vi": "việc chép lại, chuyển lời nói thành văn bản",
+          "ex": [
+            {
+              "en": "Transcription of the recordings took a week.",
+              "vi": "Việc chép lại các đoạn ghi âm mất một tuần."
+            },
+            {
+              "en": "The software offers free automatic transcription.",
+              "vi": "Phần mềm có chức năng chuyển giọng nói thành văn bản miễn phí."
+            }
+          ]
+        },
+        {
+          "gw": "WRITTEN COPY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a written or typed copy of what someone said",
+          "vi": "bản chép lại, bản ghi",
+          "ex": [
+            {
+              "en": "The court has a full transcription of the call.",
+              "vi": "Tòa án có bản ghi đầy đủ cuộc gọi."
+            },
+            {
+              "en": "Please check the transcription for mistakes.",
+              "vi": "Vui lòng kiểm tra lỗi trong bản ghi."
+            }
+          ]
+        },
+        {
+          "gw": "SOUNDS",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "a way of showing the sounds of words with special symbols",
+          "vi": "phiên âm",
+          "ex": [
+            {
+              "en": "Each word in the dictionary has a phonetic transcription.",
+              "vi": "Mỗi từ trong từ điển đều có phiên âm."
+            },
+            {
+              "en": "Learning IPA transcription helps you pronounce new words.",
+              "vi": "Học phiên âm IPA giúp bạn phát âm từ mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + transcription",
+              "w": [
+                "phonetic",
+                "IPA",
+                "accurate",
+                "automatic"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "transcript (n)",
+    "transcribe (v)"
+  ],
+  "syn": [
+    "transcript",
+    "record",
+    "copy"
+  ],
+  "opp": [],
+  "note": "transcript thường chỉ bản ghi lời (hoặc bảng điểm); transcription còn chỉ cả việc chép lại và phiên âm (phonetic transcription)."
+}

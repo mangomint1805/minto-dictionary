@@ -1,0 +1,81 @@
+{
+  "w": "tester",
+  "uk": "/ˈtes.tər/",
+  "us": "/ˈtes.tɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: testers",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person whose job is to check whether something, such as software or a product, works well",
+          "vi": "người kiểm thử, nhân viên kiểm tra (sản phẩm, phần mềm)",
+          "ex": [
+            {
+              "en": "She works as a software tester for a games company.",
+              "vi": "Cô ấy làm nhân viên kiểm thử phần mềm cho một công ty game."
+            },
+            {
+              "en": "The testers found several bugs in the new app.",
+              "vi": "Những người kiểm thử đã tìm ra vài lỗi trong ứng dụng mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + tester",
+              "w": [
+                "software",
+                "game",
+                "product",
+                "beta"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SAMPLE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small amount of a product, such as perfume or make-up, that people can try in a shop before buying",
+          "vi": "hàng dùng thử, mẫu thử (nước hoa, mỹ phẩm)",
+          "ex": [
+            {
+              "en": "I tried the perfume tester before buying a bottle.",
+              "vi": "Tôi xịt thử chai nước hoa mẫu trước khi mua một chai."
+            },
+            {
+              "en": "The lipstick testers are on the shelf by the door.",
+              "vi": "Son dùng thử để trên kệ cạnh cửa."
+            }
+          ]
+        },
+        {
+          "gw": "TOOL",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a device used to check whether something is working correctly",
+          "vi": "dụng cụ đo, máy kiểm tra",
+          "ex": [
+            {
+              "en": "He used a battery tester to see which batteries were still good.",
+              "vi": "Anh ấy dùng máy kiểm tra pin để xem cục nào còn dùng được."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "test (n, v)",
+    "testing (n, adj)"
+  ],
+  "syn": [
+    "checker",
+    "inspector"
+  ],
+  "opp": []
+}
