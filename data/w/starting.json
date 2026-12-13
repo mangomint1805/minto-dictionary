@@ -1,0 +1,90 @@
+{
+  "w": "starting",
+  "uk": "/ˈstɑː.tɪŋ/",
+  "us": "/ˈstɑːr.t̬ɪŋ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FIRST",
+          "lv": "B2",
+          "gram": "only before noun",
+          "def": "at the beginning of something, or used as the first point or amount",
+          "vi": "ban đầu, khởi điểm, xuất phát",
+          "ex": [
+            {
+              "en": "The starting salary for this job is quite low.",
+              "vi": "Mức lương khởi điểm của công việc này khá thấp."
+            },
+            {
+              "en": "This book is a good starting point for beginners.",
+              "vi": "Cuốn sách này là điểm khởi đầu tốt cho người mới học."
+            },
+            {
+              "en": "The runners are waiting at the starting line.",
+              "vi": "Các vận động viên đang chờ ở vạch xuất phát."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "point",
+                "salary",
+                "price",
+                "line",
+                "date"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN SPORT",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "chosen to play at the beginning of a game, not as a substitute",
+          "vi": "đá chính, ra sân từ đầu (thể thao)",
+          "ex": [
+            {
+              "en": "He was not in the starting line-up for the final.",
+              "vi": "Anh ấy không có tên trong đội hình xuất phát trận chung kết."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "line-up",
+                "eleven",
+                "player"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "starting point",
+          "def": "a place, idea or situation from which you begin something",
+          "vi": "điểm khởi đầu, điểm xuất phát",
+          "ex": "Let's use last year's plan as a starting point."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "start (v, n)",
+    "starter (n)"
+  ],
+  "syn": [
+    "initial",
+    "opening",
+    "first"
+  ],
+  "opp": [
+    "final"
+  ],
+  "note": "\"Lương khởi điểm\" là starting salary (không nói \"start salary\")."
+}
