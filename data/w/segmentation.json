@@ -1,0 +1,69 @@
+{
+  "w": "segmentation",
+  "uk": "/ˌseɡ.menˈteɪ.ʃən/",
+  "us": "/ˌseɡ.menˈteɪ.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được (đôi khi [C])",
+      "senses": [
+        {
+          "gw": "DIVIDING",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "the act of dividing something into separate parts, or the way it is divided",
+          "vi": "sự phân chia, sự phân đoạn",
+          "ex": [
+            {
+              "en": "The segmentation of the course into short units makes it easier to follow.",
+              "vi": "Việc chia khoá học thành những bài ngắn giúp người học dễ theo dõi hơn."
+            },
+            {
+              "en": "The software uses image segmentation to find faces in a photo.",
+              "vi": "Phần mềm dùng kỹ thuật phân vùng ảnh để tìm khuôn mặt trong bức hình."
+            }
+          ]
+        },
+        {
+          "gw": "IN BUSINESS",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of dividing customers or a market into groups of people with similar needs or features",
+          "vi": "sự phân khúc (thị trường, khách hàng)",
+          "ex": [
+            {
+              "en": "Good market segmentation helps a company target the right customers.",
+              "vi": "Phân khúc thị trường tốt giúp công ty nhắm đúng khách hàng."
+            },
+            {
+              "en": "Our customer segmentation is based on age and income.",
+              "vi": "Việc phân khúc khách hàng của chúng tôi dựa trên độ tuổi và thu nhập."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + segmentation",
+              "w": [
+                "market",
+                "customer",
+                "audience"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "segment (n)",
+    "segment (v)",
+    "segmented (adj)"
+  ],
+  "syn": [
+    "division",
+    "separation"
+  ],
+  "opp": [],
+  "note": "Trong đề TOEIC về marketing: market segmentation = phân khúc thị trường; một nhóm khách hàng cụ thể gọi là a market segment."
+}
