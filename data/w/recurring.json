@@ -1,0 +1,75 @@
+{
+  "w": "recurring",
+  "uk": "/rɪˈkɜː.rɪŋ/",
+  "us": "/rɪˈkɝː.ɪŋ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "HAPPENING AGAIN",
+          "lv": "C1",
+          "def": "happening many times, or happening again at regular times",
+          "vi": "lặp đi lặp lại, định kỳ, thường xuyên tái diễn",
+          "ex": [
+            {
+              "en": "Lack of time is a recurring problem for small business owners.",
+              "vi": "Thiếu thời gian là vấn đề cứ lặp đi lặp lại với chủ doanh nghiệp nhỏ."
+            },
+            {
+              "en": "You can set up a recurring payment for your monthly rent.",
+              "vi": "Bạn có thể cài đặt thanh toán định kỳ cho tiền thuê nhà hằng tháng."
+            },
+            {
+              "en": "Friendship is a recurring theme in her novels.",
+              "vi": "Tình bạn là chủ đề xuyên suốt trong các tiểu thuyết của cô ấy."
+            }
+          ],
+          "col": [
+            {
+              "t": "recurring + danh từ",
+              "w": [
+                "problem",
+                "theme",
+                "dream",
+                "payment",
+                "cost",
+                "character"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NUMBER",
+          "lv": "C2",
+          "gram": "after noun",
+          "def": "(UK, of a number after a decimal point) repeated without end, for example 0.333…",
+          "vi": "(số thập phân) vô hạn tuần hoàn",
+          "ex": [
+            {
+              "en": "One divided by three is nought point three recurring.",
+              "vi": "Một chia ba bằng không phẩy ba, ba lặp vô hạn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "recur (v)",
+    "recurrence (n)",
+    "recurrent (adj)"
+  ],
+  "syn": [
+    "repeated",
+    "regular",
+    "recurrent",
+    "periodic"
+  ],
+  "opp": [
+    "one-off",
+    "single"
+  ],
+  "note": "\"Chi phí định kỳ\" là recurring costs; \"chi phí một lần\" là one-off (Anh-Anh) / one-time (Anh-Mỹ) costs."
+}

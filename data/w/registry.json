@@ -1,0 +1,96 @@
+{
+  "w": "registry",
+  "uk": "/ˈredʒ.ɪ.stri/",
+  "us": "/ˈredʒ.ə.stri/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: registries",
+      "senses": [
+        {
+          "gw": "OFFICE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a place where official records are kept, for example of births, marriages, land or ships",
+          "vi": "phòng đăng ký, cơ quan lưu trữ hồ sơ",
+          "ex": [
+            {
+              "en": "You can get a copy of your birth certificate from the local registry.",
+              "vi": "Bạn có thể xin bản sao giấy khai sinh ở cơ quan đăng ký hộ tịch địa phương."
+            },
+            {
+              "en": "The land registry keeps records of who owns each piece of land.",
+              "vi": "Cơ quan đăng ký đất đai lưu giữ hồ sơ ai sở hữu từng mảnh đất."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + registry",
+              "w": [
+                "land",
+                "business",
+                "university",
+                "patient"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIST",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "an official list or record of people or things",
+          "vi": "sổ đăng ký, danh bạ chính thức",
+          "ex": [
+            {
+              "en": "Her name was added to the national registry of organ donors.",
+              "vi": "Tên cô ấy đã được thêm vào danh sách quốc gia những người hiến tạng."
+            },
+            {
+              "en": "The website keeps a registry of approved teachers.",
+              "vi": "Trang web lưu một danh sách giáo viên đã được duyệt."
+            }
+          ]
+        },
+        {
+          "gw": "GIFT LIST",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(mainly US) a list of presents that a couple getting married or expecting a baby would like, kept by a shop or website",
+          "vi": "danh sách quà mong muốn (cho đám cưới, em bé)",
+          "ex": [
+            {
+              "en": "We bought them a coffee machine from their wedding registry.",
+              "vi": "Chúng tôi mua cho họ một máy pha cà phê trong danh sách quà cưới của họ."
+            },
+            {
+              "en": "They set up a baby registry at an online store.",
+              "vi": "Họ lập một danh sách quà cho em bé ở một cửa hàng trực tuyến."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "registry office",
+          "def": "(UK) an office where births, deaths and marriages are officially recorded, and where people can get married without a religious ceremony",
+          "vi": "phòng đăng ký hộ tịch (nơi làm đám cưới dân sự)",
+          "ex": "They got married at the registry office and had a party afterwards."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "register (v, n)",
+    "registration (n)",
+    "registered (adj)",
+    "registrar (n)"
+  ],
+  "syn": [
+    "register",
+    "record",
+    "list"
+  ],
+  "opp": []
+}
