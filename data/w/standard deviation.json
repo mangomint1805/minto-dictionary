@@ -1,0 +1,60 @@
+{
+  "w": "standard deviation",
+  "uk": "/ˌstæn.dəd ˌdiː.viˈeɪ.ʃən/",
+  "us": "/ˌstæn.dɚd ˌdiː.viˈeɪ.ʃən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: standard deviations",
+      "senses": [
+        {
+          "gw": "STATISTICS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a number that shows how far the values in a set of data are spread out from the average",
+          "vi": "độ lệch chuẩn",
+          "ex": [
+            {
+              "en": "A small standard deviation means that most scores are close to the average.",
+              "vi": "Độ lệch chuẩn nhỏ nghĩa là phần lớn điểm số nằm gần mức trung bình."
+            },
+            {
+              "en": "We calculated the mean and standard deviation of the monthly sales figures.",
+              "vi": "Chúng tôi đã tính giá trị trung bình và độ lệch chuẩn của doanh số hằng tháng."
+            }
+          ],
+          "pat": [
+            "the standard deviation of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + standard deviation",
+              "w": [
+                "calculate",
+                "find",
+                "measure"
+              ]
+            },
+            {
+              "t": "Tính từ + standard deviation",
+              "w": [
+                "small",
+                "large",
+                "high",
+                "low"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deviate (v)",
+    "standard (n, adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ thống kê, hay gặp trong bài đọc học thuật và báo cáo số liệu; thường đi cùng mean (giá trị trung bình)."
+}
