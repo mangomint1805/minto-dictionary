@@ -1,0 +1,78 @@
+{
+  "w": "unprocessed",
+  "uk": "/ʌnˈprəʊ.sest/",
+  "us": "/ʌnˈprɑː.sest/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FOOD/MATERIAL",
+          "lv": "C1",
+          "def": "(of food or materials) in a natural state, without chemicals or industrial treatment added",
+          "vi": "chưa qua chế biến, nguyên chất, thô",
+          "ex": [
+            {
+              "en": "Doctors recommend eating more fresh, unprocessed food.",
+              "vi": "Bác sĩ khuyên nên ăn nhiều thực phẩm tươi, chưa qua chế biến."
+            },
+            {
+              "en": "The country exports mostly unprocessed coffee beans.",
+              "vi": "Nước này chủ yếu xuất khẩu hạt cà phê thô."
+            },
+            {
+              "en": "Unprocessed honey can look cloudy.",
+              "vi": "Mật ong nguyên chất có thể trông hơi đục."
+            }
+          ],
+          "col": [
+            {
+              "t": "unprocessed + danh từ",
+              "w": [
+                "food",
+                "meat",
+                "grain",
+                "materials",
+                "wool"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT DEALT WITH",
+          "lv": "C2",
+          "def": "(of documents, requests, data, etc.) not yet officially checked or dealt with",
+          "vi": "chưa được xử lý",
+          "ex": [
+            {
+              "en": "There are still hundreds of unprocessed visa applications.",
+              "vi": "Vẫn còn hàng trăm hồ sơ xin thị thực chưa được xử lý."
+            },
+            {
+              "en": "The software deletes unprocessed orders after 30 days.",
+              "vi": "Phần mềm tự xoá các đơn hàng chưa xử lý sau 30 ngày."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "process (n, v)",
+    "processed (adj)",
+    "processing (n)",
+    "processor (n)"
+  ],
+  "syn": [
+    "raw",
+    "natural",
+    "unrefined",
+    "whole"
+  ],
+  "opp": [
+    "processed",
+    "refined",
+    "treated"
+  ]
+}
