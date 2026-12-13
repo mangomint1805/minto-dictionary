@@ -1,0 +1,101 @@
+{
+  "w": "pinned",
+  "uk": "/pɪnd/",
+  "us": "/pɪnd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ONLINE",
+          "lv": "B2",
+          "def": "(of a post, message or tab) fixed at the top of a page, chat or list so that people can see it easily",
+          "vi": "được ghim (bài đăng, tin nhắn)",
+          "ex": [
+            {
+              "en": "Please read the pinned message in the class group before asking questions.",
+              "vi": "Hãy đọc tin nhắn được ghim trong nhóm lớp trước khi đặt câu hỏi."
+            },
+            {
+              "en": "The rules are in the pinned post at the top of the page.",
+              "vi": "Nội quy nằm trong bài đăng được ghim ở đầu trang."
+            },
+            {
+              "en": "I keep my email open in a pinned tab.",
+              "vi": "Tôi luôn để email mở ở một tab được ghim."
+            }
+          ],
+          "col": [
+            {
+              "t": "pinned + danh từ",
+              "w": [
+                "post",
+                "message",
+                "comment",
+                "tweet",
+                "tab"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FASTENED",
+          "lv": "B2",
+          "def": "fastened in place with a pin or pins",
+          "vi": "được ghim, được găm",
+          "ex": [
+            {
+              "en": "Her hair was pinned up for the party.",
+              "vi": "Tóc cô ấy được búi ghim gọn cho bữa tiệc."
+            },
+            {
+              "en": "There was a list pinned to the noticeboard.",
+              "vi": "Có một danh sách được ghim trên bảng thông báo."
+            }
+          ],
+          "pat": [
+            "pinned to/on sth",
+            "pinned up/back"
+          ]
+        },
+        {
+          "gw": "TRAPPED",
+          "lv": "C1",
+          "gram": "not before noun",
+          "def": "unable to move because something heavy is pressing on you or someone is holding you",
+          "vi": "bị đè chặt, bị kẹt không cử động được",
+          "ex": [
+            {
+              "en": "The driver was pinned under the car for an hour.",
+              "vi": "Người tài xế bị đè dưới gầm xe suốt một tiếng."
+            },
+            {
+              "en": "He was pinned against the wall by the crowd.",
+              "vi": "Anh ấy bị đám đông ép sát vào tường."
+            }
+          ],
+          "pat": [
+            "pinned under/beneath sth",
+            "pinned against/to sth",
+            "pinned down"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pin (n, v)",
+    "unpin (v)"
+  ],
+  "syn": [
+    "stuck",
+    "fixed",
+    "trapped"
+  ],
+  "opp": [
+    "unpinned",
+    "free"
+  ],
+  "note": "\"Ghim bài/tin nhắn\" là pin a post/message; tin nhắn đã ghim là a pinned message (không phải \"pin message\")."
+}

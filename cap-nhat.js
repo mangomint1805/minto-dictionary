@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-13-kenh-p', date: '13/12/2026', title: 'Thêm 144 thành ngữ và 70 từ cùng họ', items: [ 'Thêm 144 thành ngữ và cách nói thường gặp, như "miss the boat", "money talks", "no pain no gain" và "nine times out of ten".', 'Thêm 70 từ cùng họ với những từ đã có, như "pitiful", "plausibly", "pointless" và "possessiveness".', 'Mỗi mục đều có nghĩa tiếng Việt, ví dụ và phát âm Anh – Mỹ.' ] },
   { id: '2026-12-13-kenh-o', date: '13/12/2026', title: 'Thêm 98 thành ngữ và 55 từ cùng họ', items: [
     'Thêm 98 thành ngữ và cách nói, như make ends meet, make sense, make fun of, little by little, lunar new year, lose sight of.',
     'Thêm 55 từ cùng họ có trang riêng, như paternal, peculiarity, perceived, periodically, permissible, perilous.',
