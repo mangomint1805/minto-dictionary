@@ -1,0 +1,76 @@
+{
+  "w": "shutdown",
+  "uk": "/ˈʃʌt.daʊn/",
+  "us": "/ˈʃʌt.daʊn/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shutdowns",
+      "senses": [
+        {
+          "gw": "CLOSING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a situation in which a factory, business or service stops working, for a short time or for ever",
+          "vi": "sự đóng cửa, ngừng hoạt động",
+          "ex": [
+            {
+              "en": "The factory shutdown will cost 500 jobs.",
+              "vi": "Việc nhà máy đóng cửa sẽ khiến 500 người mất việc."
+            },
+            {
+              "en": "The government shutdown lasted three weeks.",
+              "vi": "Đợt chính phủ ngừng hoạt động kéo dài ba tuần."
+            },
+            {
+              "en": "There will be a temporary shutdown of the system for repairs.",
+              "vi": "Hệ thống sẽ tạm ngừng hoạt động để sửa chữa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + shutdown",
+              "w": [
+                "temporary",
+                "complete",
+                "partial",
+                "planned"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the act of turning off a computer or machine correctly",
+          "vi": "việc tắt máy",
+          "ex": [
+            {
+              "en": "Save your work before shutdown.",
+              "vi": "Hãy lưu bài trước khi tắt máy."
+            },
+            {
+              "en": "The update needs a full shutdown and restart.",
+              "vi": "Bản cập nhật cần tắt hẳn máy rồi khởi động lại."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shut (v)",
+    "shut down (v)"
+  ],
+  "syn": [
+    "closure",
+    "stoppage"
+  ],
+  "opp": [
+    "opening",
+    "start-up"
+  ],
+  "note": "Danh từ viết liền: a shutdown. Động từ viết rời: to shut down (The factory shut down in 2020)."
+}
