@@ -1,0 +1,80 @@
+{
+  "w": "grouch",
+  "uk": "/ɡraʊtʃ/",
+  "us": "/ɡraʊtʃ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: grouches",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who is often in a bad mood and complains a lot",
+          "vi": "người hay cáu kỉnh, người hay càu nhàu",
+          "ex": [
+            {
+              "en": "Don't be such a grouch – it's a beautiful day!",
+              "vi": "Đừng cáu kỉnh thế – hôm nay trời đẹp mà!"
+            },
+            {
+              "en": "My neighbour is an old grouch who never says hello.",
+              "vi": "Ông hàng xóm của tôi là một người khó tính, chẳng bao giờ chào ai."
+            }
+          ]
+        },
+        {
+          "gw": "COMPLAINT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a complaint about something small",
+          "vi": "lời phàn nàn, điều bực bội",
+          "ex": [
+            {
+              "en": "My only grouch about the hotel was the slow Wi-Fi.",
+              "vi": "Điều duy nhất tôi phàn nàn về khách sạn là Wi-Fi chậm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "grouched, grouched, grouching",
+      "senses": [
+        {
+          "gw": "COMPLAIN",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to complain in an unhappy, bad-tempered way",
+          "vi": "càu nhàu, cằn nhằn",
+          "ex": [
+            {
+              "en": "He spent the whole trip grouching about the food.",
+              "vi": "Anh ấy càu nhàu về đồ ăn suốt cả chuyến đi."
+            }
+          ],
+          "pat": [
+            "grouch about sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "grouchy (adj)",
+    "grouchily (adv)",
+    "grouchiness (n)"
+  ],
+  "syn": [
+    "grump",
+    "misery guts",
+    "moaner",
+    "complainer"
+  ],
+  "opp": [
+    "optimist"
+  ]
+}
