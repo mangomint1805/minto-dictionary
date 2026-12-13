@@ -1,0 +1,94 @@
+{
+  "w": "quake",
+  "uk": "/kweɪk/",
+  "us": "/kweɪk/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: quakes",
+      "senses": [
+        {
+          "gw": "EARTHQUAKE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(informal) an earthquake",
+          "vi": "trận động đất",
+          "ex": [
+            {
+              "en": "The quake destroyed hundreds of homes.",
+              "vi": "Trận động đất đã phá hủy hàng trăm ngôi nhà."
+            },
+            {
+              "en": "A small quake was felt across the region last night.",
+              "vi": "Một trận động đất nhỏ đã được cảm nhận khắp khu vực đêm qua."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + quake",
+              "w": [
+                "major",
+                "massive",
+                "powerful",
+                "minor"
+              ]
+            },
+            {
+              "t": "quake + động từ",
+              "w": [
+                "hit",
+                "strike",
+                "shake"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "quaked, quaked, quaking",
+      "senses": [
+        {
+          "gw": "SHAKE",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "to shake, often because you are very frightened, or (of the ground or a building) to move up and down",
+          "vi": "run rẩy, run lên (vì sợ); rung chuyển",
+          "ex": [
+            {
+              "en": "She was quaking with fear before the interview.",
+              "vi": "Cô ấy run lên vì sợ trước buổi phỏng vấn."
+            },
+            {
+              "en": "The ground quaked as the heavy trucks drove past.",
+              "vi": "Mặt đất rung chuyển khi những chiếc xe tải nặng chạy qua."
+            }
+          ],
+          "pat": [
+            "quake with fear/anger"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "quake in your boots",
+          "def": "to be very frightened",
+          "vi": "run như cầy sấy, sợ chết khiếp",
+          "ex": "The new manager had everyone quaking in their boots."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "earthquake (n)"
+  ],
+  "syn": [
+    "tremor",
+    "tremble",
+    "shake"
+  ],
+  "opp": [],
+  "note": "Báo chí hay dùng quake thay cho earthquake trong tiêu đề cho ngắn: \"Quake hits Japan\"."
+}
