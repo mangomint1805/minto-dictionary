@@ -1,0 +1,160 @@
+{
+  "w": "clash",
+  "uk": "/klæʃ/",
+  "us": "/klæʃ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "clashed, clashed, clashing",
+      "senses": [
+        {
+          "gw": "FIGHT",
+          "lv": "C1",
+          "gram": "[I]",
+          "def": "to fight or argue, especially in public",
+          "vi": "đụng độ, xung đột",
+          "ex": [
+            {
+              "en": "Protesters clashed with police outside the building.",
+              "vi": "Người biểu tình đụng độ với cảnh sát bên ngoài toà nhà."
+            },
+            {
+              "en": "The two leaders clashed over the new tax.",
+              "vi": "Hai nhà lãnh đạo xung đột gay gắt về khoản thuế mới."
+            }
+          ],
+          "pat": [
+            "clash with sb",
+            "clash over/on sth"
+          ]
+        },
+        {
+          "gw": "NOT MATCH",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "If colours, styles or ideas clash, they look or seem bad together.",
+          "vi": "không hợp, chọi nhau (màu sắc, phong cách)",
+          "ex": [
+            {
+              "en": "That red tie clashes with your pink shirt.",
+              "vi": "Cái cà vạt đỏ đó chọi với áo sơ mi hồng của bạn."
+            },
+            {
+              "en": "Their personalities clashed from the first day.",
+              "vi": "Tính cách của họ không hợp nhau ngay từ ngày đầu."
+            }
+          ],
+          "pat": [
+            "clash with sth"
+          ]
+        },
+        {
+          "gw": "SAME TIME",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "If two events clash, they happen at the same time, so you cannot go to both.",
+          "vi": "trùng giờ, trùng lịch",
+          "ex": [
+            {
+              "en": "The meeting clashes with my English class.",
+              "vi": "Cuộc họp trùng giờ với lớp tiếng Anh của tôi."
+            },
+            {
+              "en": "Try to choose courses that don't clash.",
+              "vi": "Hãy cố chọn các môn học không bị trùng lịch."
+            }
+          ],
+          "pat": [
+            "clash with sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: clashes",
+      "senses": [
+        {
+          "gw": "FIGHT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a short fight between two groups of people",
+          "vi": "cuộc đụng độ",
+          "ex": [
+            {
+              "en": "There were violent clashes between fans after the game.",
+              "vi": "Đã có những cuộc đụng độ dữ dội giữa các cổ động viên sau trận đấu."
+            },
+            {
+              "en": "Several people were hurt in the clash.",
+              "vi": "Vài người bị thương trong cuộc đụng độ."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + clash",
+              "w": [
+                "violent",
+                "bitter",
+                "border",
+                "armed"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DISAGREEMENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a strong disagreement or a big difference between people, ideas, etc.",
+          "vi": "sự bất đồng, sự xung khắc",
+          "ex": [
+            {
+              "en": "There was a clash between the manager and the staff over pay.",
+              "vi": "Có sự bất đồng giữa quản lý và nhân viên về lương."
+            },
+            {
+              "en": "The film is about a clash of cultures.",
+              "vi": "Bộ phim nói về sự va chạm giữa các nền văn hoá."
+            }
+          ],
+          "pat": [
+            "clash between A and B",
+            "clash with sb",
+            "a clash of cultures/personalities"
+          ]
+        },
+        {
+          "gw": "SAME TIME",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a situation in which two events happen at the same time",
+          "vi": "sự trùng lịch",
+          "ex": [
+            {
+              "en": "There's a clash between the two exams on Monday.",
+              "vi": "Hai bài thi hôm thứ Hai bị trùng lịch."
+            },
+            {
+              "en": "We moved the party to avoid a clash with the final.",
+              "vi": "Chúng tôi dời bữa tiệc để tránh trùng với trận chung kết."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "conflict",
+    "collide",
+    "coincide",
+    "fight"
+  ],
+  "opp": [
+    "match",
+    "go with"
+  ],
+  "note": "\"Trùng lịch\" là clash (The meeting clashes with my class.), không nói \"my schedule is duplicated\"."
+}

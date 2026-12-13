@@ -13,6 +13,7 @@ for (const f of files) {
   ok(/^\/.+\/$/.test(d.uk || '') && /^\/.+\/$/.test(d.us || ''), 'thiếu IPA uk/us dạng /…/');
   ok(LV.test(d.lv), 'lv sai');
   ok(Array.isArray(d.entries) && d.entries.length, 'entries trống');
+  ['fam', 'syn', 'opp'].forEach(function (k) { if (d[k] !== undefined) ok(Array.isArray(d[k]), k + ' phải là mảng'); });
   (d.entries || []).forEach((e, i) => {
     ok(POS.includes(e.pos), 'pos lạ ' + e.pos);
     if (e.uk || e.us) ok(/^\/[^\/]+\/$/.test(e.uk || '') && /^\/[^\/]+\/$/.test(e.us || ''), e.pos + ': IPA riêng cần cả uk và us dạng /…/');

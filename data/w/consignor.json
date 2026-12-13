@@ -1,0 +1,67 @@
+{
+  "w": "consignor",
+  "uk": "/kənˈsaɪ.nər/",
+  "us": "/kənˈsaɪ.nɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: consignors",
+      "senses": [
+        {
+          "gw": "SENDER OF GOODS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(in business) a person or company that sends goods to someone else, especially by ship, plane, etc.",
+          "vi": "người gửi hàng, bên gửi hàng",
+          "ex": [
+            {
+              "en": "The consignor must pay the shipping costs.",
+              "vi": "Bên gửi hàng phải trả cước vận chuyển."
+            },
+            {
+              "en": "Write the names of the consignor and the consignee on the form.",
+              "vi": "Ghi tên người gửi hàng và người nhận hàng vào tờ khai."
+            },
+            {
+              "en": "The goods remain the property of the consignor until payment.",
+              "vi": "Hàng hóa vẫn thuộc sở hữu của bên gửi cho đến khi được thanh toán."
+            }
+          ]
+        },
+        {
+          "gw": "SELLER IN A SHOP",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who leaves goods with a shop so that the shop can sell them and share the money",
+          "vi": "người ký gửi hàng (để bán)",
+          "ex": [
+            {
+              "en": "The shop pays its consignors 60% of each sale.",
+              "vi": "Cửa hàng trả cho người ký gửi 60% giá mỗi món bán được."
+            },
+            {
+              "en": "As a consignor, she gets paid only when her dresses sell.",
+              "vi": "Là người ký gửi, cô ấy chỉ được trả tiền khi váy của cô bán được."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "consign (v)",
+    "consignment (n)",
+    "consignee (n)"
+  ],
+  "syn": [
+    "sender",
+    "shipper"
+  ],
+  "opp": [
+    "consignee",
+    "recipient",
+    "receiver"
+  ],
+  "note": "Nhớ đuôi: consignOR = người gửi, consignEE = người nhận (giống employer/employee)."
+}

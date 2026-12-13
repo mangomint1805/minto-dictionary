@@ -126,7 +126,8 @@
     if (more) h += '<details class="more" open><summary>Cấu trúc &amp; từ hay đi kèm</summary><div class="mb">' + more + '</div></details>';
     return h + '</div></div>';
   }
-  function words(list) { return (list || []).map(function (x) { var w = x.replace(/\s*\(.*\)\s*$/, '').trim(); return HAS[w.toLowerCase()] ? '<a href="' + link(w.toLowerCase()) + '">' + esc(x) + '</a>' : '<span style="margin-right:8px">' + esc(x) + '</span>'; }).join(' '); }
+  function hw(w) { var f = window.MD_FORMS || {}; return HAS[w] ? w : f[w] && HAS[f[w]] ? f[w] : ''; }
+  function words(list) { return (list || []).map(function (x) { var w = x.replace(/\s*\(.*\)\s*$/, '').trim().toLowerCase(), k = hw(w) || hw(w.split('/')[0].trim()); return k ? '<a href="' + link(k) + '">' + esc(x) + '</a>' : '<span style="margin-right:8px">' + esc(x) + '</span>'; }).join(' '); }
   // 💡 Lưu ý: tách thành từng ý, tô chữ tiếng Anh trong ngoặc kép, phiên âm, chữ IN HOA, ✓ / ✗
   function noteInline(t, w) {
     var re = /(?<![\p{L}\p{N}])(["“'‘])([^"”“'’‘]{1,80}?)(["”'’])(?![\p{L}])|(\/[^\/\s][^\/]{0,40}\/)|(✓|✗|→)|(?<![\p{L}\-])(\p{Lu}{2,}(?:\s+\p{Lu}+(?![\p{Ll}]))*)(?![\p{L}\-])/gu, out = '', last = 0, m;
@@ -170,7 +171,7 @@
       h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(disp(d.w)) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + (e.forms ? '<span class="forms">' + esc(e.forms) + '</span>' : '') + '</div>';
       if (multi) h += '<div class="prons epron">' + ['uk', 'us'].map(function (rg) { return '<span class="pron"><span class="rg">' + rg.toUpperCase() + '</span><button class="say' + (rg === 'uk' ? ' uk' : '') + '" type="button" data-say="' + esc(e.uk ? d.w + '~' + i : d.w) + '" data-rg="' + rg + '" aria-label="Nghe ' + esc(e.pos) + (rg === 'uk' ? ' giọng Anh' : ' giọng Mỹ') + '">' + SPK + '</button><span class="ipa">' + ipaHtml(e[rg] || d[rg], alts(rg)) + '</span></span>'; }).join('') + '</div>';
       h += e.senses.map(function (s, j) { return senseHtml(s, j, e.senses.length, disp(d.w), e.pos); }).join('');
-      if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { var k = pkeys(p.p).filter(function (x) { return HAS[x] && x !== d.w; })[0]; return '<div class="phr"><b>' + (k ? '<a href="' + link(k) + '">' + esc(p.p) + '</a>' : esc(p.p)) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
+      if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { var k = pkeys(p.p).map(hw).filter(function (x) { return x && x !== d.w; })[0]; return '<div class="phr"><b>' + (k ? '<a href="' + link(k) + '">' + esc(p.p) + '</a>' : esc(p.p)) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
       h += '</section>';
     });
     if (d.note) h += noteHtml(d.note, d.w);
