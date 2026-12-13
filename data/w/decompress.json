@@ -1,0 +1,86 @@
+{
+  "w": "decompress",
+  "uk": "/ˌdiː.kəmˈpres/",
+  "us": "/ˌdiː.kəmˈpres/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "decompressed, decompressed, decompressing",
+      "senses": [
+        {
+          "gw": "COMPUTER FILE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make a computer file that has been made smaller return to its normal size so you can use it",
+          "vi": "giải nén (tệp)",
+          "ex": [
+            {
+              "en": "You need to decompress the file before you can open it.",
+              "vi": "Bạn cần giải nén tệp trước khi mở được."
+            },
+            {
+              "en": "The program decompresses the photos automatically.",
+              "vi": "Chương trình tự động giải nén các bức ảnh."
+            }
+          ],
+          "col": [
+            {
+              "t": "decompress + danh từ",
+              "w": [
+                "a file",
+                "a folder",
+                "data"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "RELAX",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(informal) to relax and stop feeling stressed, especially after work",
+          "vi": "xả hơi, thư giãn",
+          "ex": [
+            {
+              "en": "I need an hour to decompress after a long day of teaching.",
+              "vi": "Tôi cần một tiếng để xả hơi sau một ngày dạy dài."
+            },
+            {
+              "en": "He goes for a run to decompress.",
+              "vi": "Anh ấy chạy bộ để thư giãn."
+            }
+          ]
+        },
+        {
+          "gw": "AIR PRESSURE",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to reduce the pressure of air or gas in something",
+          "vi": "giảm áp suất",
+          "ex": [
+            {
+              "en": "The cabin decompressed suddenly at high altitude.",
+              "vi": "Khoang máy bay bị giảm áp đột ngột ở độ cao lớn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decompression (n)",
+    "compress (v)",
+    "compression (n)"
+  ],
+  "syn": [
+    "unzip",
+    "extract",
+    "unwind",
+    "chill out"
+  ],
+  "opp": [
+    "compress",
+    "zip"
+  ]
+}
