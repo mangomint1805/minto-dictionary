@@ -1,0 +1,135 @@
+{
+  "w": "lash",
+  "uk": "/læʃ/",
+  "us": "/læʃ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "lashed, lashed, lashing",
+      "senses": [
+        {
+          "gw": "HIT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to hit a person or animal hard with a whip, rope or stick",
+          "vi": "quất, đánh (bằng roi, dây)",
+          "ex": [
+            {
+              "en": "In the past, prisoners were lashed as a punishment.",
+              "vi": "Ngày xưa, tù nhân bị đánh roi để trừng phạt."
+            },
+            {
+              "en": "The rider lashed his horse to make it go faster.",
+              "vi": "Người cưỡi quất ngựa để nó chạy nhanh hơn."
+            }
+          ]
+        },
+        {
+          "gw": "WIND/RAIN",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "if wind, rain or waves lash something, they hit it with great force",
+          "vi": "(mưa, gió, sóng) quật mạnh, đập dữ dội",
+          "ex": [
+            {
+              "en": "Heavy rain lashed the windows all night.",
+              "vi": "Mưa lớn quật vào cửa sổ suốt đêm."
+            },
+            {
+              "en": "The coast was lashed by strong winds during the storm.",
+              "vi": "Bờ biển bị gió mạnh quật dữ dội trong cơn bão."
+            },
+            {
+              "en": "Waves lashed against the harbour wall.",
+              "vi": "Sóng đập dữ dội vào tường cảng."
+            }
+          ],
+          "pat": [
+            "lash against/at sth",
+            "be lashed by sth"
+          ]
+        },
+        {
+          "gw": "TIE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to tie something tightly to something else with a rope",
+          "vi": "buộc chặt, cột chặt",
+          "ex": [
+            {
+              "en": "We lashed the boxes to the roof of the car.",
+              "vi": "Chúng tôi buộc chặt mấy cái thùng lên nóc xe."
+            },
+            {
+              "en": "The sailors lashed the boat to the dock.",
+              "vi": "Các thủy thủ cột chặt thuyền vào bến."
+            }
+          ],
+          "pat": [
+            "lash sth to sth",
+            "lash sth together"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "lash out",
+          "def": "to suddenly try to hit someone, or to criticize someone angrily",
+          "vi": "bất ngờ đánh; nổi nóng chỉ trích",
+          "ex": "When he's stressed, he lashes out at his family."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: lashes",
+      "senses": [
+        {
+          "gw": "EYELASH",
+          "lv": "C1",
+          "gram": "[C usually plural]",
+          "def": "one of the short hairs that grow along the edges of your eyelids",
+          "vi": "lông mi",
+          "ex": [
+            {
+              "en": "She has long, dark lashes.",
+              "vi": "Cô ấy có hàng mi dài và đen."
+            },
+            {
+              "en": "He blinked the snow from his lashes.",
+              "vi": "Anh ấy chớp mắt cho tuyết rơi khỏi lông mi."
+            }
+          ]
+        },
+        {
+          "gw": "WHIP",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a hit with a whip, given as a punishment",
+          "vi": "cú quất roi, roi (hình phạt)",
+          "ex": [
+            {
+              "en": "He was sentenced to twenty lashes.",
+              "vi": "Hắn bị kết án hai mươi roi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "eyelash (n)",
+    "lashing (n)",
+    "whiplash (n)"
+  ],
+  "syn": [
+    "whip",
+    "eyelash",
+    "batter",
+    "tie"
+  ],
+  "opp": [
+    "untie"
+  ]
+}
