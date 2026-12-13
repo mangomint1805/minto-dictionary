@@ -1,5 +1,11 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-13-kenh-c', date: '13/12/2026', title: 'Thêm 93 thành ngữ và 49 từ cùng họ', items: [
+    'Thêm 93 thành ngữ và cách nói, như due to, each other, do without, do the trick, drag your feet, door to door, eager beaver.',
+    'Thêm 49 từ cùng họ có trang riêng, như later, latest, least, leading, legendary, lacking, left-handed.',
+    'Gõ down to earth, doll\'s house hay draw the line at vẫn ra đúng trang.',
+    'Mỗi mục có nghĩa, ví dụ kèm dịch và nghe được giọng Anh, giọng Mỹ.'
+  ] },
   { id: '2026-12-13-kenh-b', date: '13/12/2026', title: 'Thêm 98 thành ngữ và 43 từ cùng họ', items: [
     'Thêm 98 thành ngữ và cách nói, như cost an arm and a leg, cross your mind, cut corners, crocodile tears, count me in, deep down, cutting edge.',
     'Thêm 43 từ cùng họ có trang riêng, như isolate, irreversible, irreplaceable, jeopardy, justified, kick-off, jam-packed.',

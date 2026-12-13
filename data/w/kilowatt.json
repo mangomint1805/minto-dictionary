@@ -1,0 +1,52 @@
+{
+  "w": "kilowatt",
+  "uk": "/ˈkɪl.ə.wɒt/",
+  "us": "/ˈkɪl.ə.wɑːt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: kilowatts",
+      "senses": [
+        {
+          "gw": "POWER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a unit for measuring electrical power, equal to 1,000 watts",
+          "vi": "kilôoát (kW), đơn vị công suất bằng 1.000 oát",
+          "ex": [
+            {
+              "en": "The new heater uses about two kilowatts of power.",
+              "vi": "Máy sưởi mới dùng khoảng hai kilôoát điện."
+            },
+            {
+              "en": "The solar panels on the roof produce five kilowatts on a sunny day.",
+              "vi": "Các tấm pin mặt trời trên mái tạo ra năm kilôoát vào ngày nắng."
+            }
+          ],
+          "pat": [
+            "a ...-kilowatt engine/system"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "kilowatt-hour",
+          "def": "a unit for measuring how much electricity is used, equal to 1,000 watts used for one hour",
+          "vi": "kilôoát giờ (kWh), số điện",
+          "ex": "Our electricity costs about 3,000 dong per kilowatt-hour."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "watt (n)",
+    "kilowatt-hour (n)",
+    "megawatt (n)"
+  ],
+  "syn": [
+    "kW"
+  ],
+  "opp": [],
+  "note": "Hoá đơn tiền điện tính theo kilowatt-hour (kWh) – chính là \"số điện\". Kilowatt (kW) chỉ công suất, không phải lượng điện đã dùng."
+}

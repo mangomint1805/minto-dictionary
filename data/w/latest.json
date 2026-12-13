@@ -1,0 +1,111 @@
+{
+  "w": "latest",
+  "uk": "/ˈleɪ.tɪst/",
+  "us": "/ˈleɪ.t̬ɪst/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NEWEST",
+          "lv": "A2",
+          "gram": "only before noun",
+          "def": "the newest or most recent",
+          "vi": "mới nhất",
+          "ex": [
+            {
+              "en": "Have you heard the latest news?",
+              "vi": "Bạn đã nghe tin mới nhất chưa?"
+            },
+            {
+              "en": "This is the latest model of the phone.",
+              "vi": "Đây là mẫu điện thoại mới nhất."
+            },
+            {
+              "en": "According to the latest figures, sales are up 10%.",
+              "vi": "Theo số liệu mới nhất, doanh số tăng 10%."
+            }
+          ],
+          "col": [
+            {
+              "t": "latest + danh từ",
+              "w": [
+                "news",
+                "version",
+                "model",
+                "figures",
+                "fashion",
+                "update"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LAST POSSIBLE",
+          "lv": "B1",
+          "def": "the last possible time that something can happen",
+          "vi": "muộn nhất, trễ nhất",
+          "ex": [
+            {
+              "en": "What's the latest time we can check out?",
+              "vi": "Chúng tôi có thể trả phòng muộn nhất là mấy giờ?"
+            },
+            {
+              "en": "The latest you can arrive is 9 p.m.",
+              "vi": "Bạn có thể đến muộn nhất là 9 giờ tối."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NEWEST THING",
+          "lv": "B1",
+          "gram": "the latest [S]",
+          "def": "the most recent news, fashion, product, etc.",
+          "vi": "cái mới nhất, tin mới nhất",
+          "ex": [
+            {
+              "en": "This phone is the latest in smart technology.",
+              "vi": "Chiếc điện thoại này là sản phẩm mới nhất của công nghệ thông minh."
+            },
+            {
+              "en": "Have you heard the latest? Tom's getting married!",
+              "vi": "Bạn nghe tin mới nhất chưa? Tom sắp cưới rồi!"
+            }
+          ],
+          "pat": [
+            "the latest in sth"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at the latest",
+          "def": "not later than the time mentioned",
+          "vi": "muộn nhất là, chậm nhất là",
+          "ex": "I'll be home by ten at the latest."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "late (adj, adv)",
+    "later (adv, adj)",
+    "lately (adv)"
+  ],
+  "syn": [
+    "newest",
+    "most recent",
+    "up-to-date"
+  ],
+  "opp": [
+    "oldest",
+    "earliest"
+  ],
+  "note": "\"The latest news\" là tin mới nhất (vẫn có thể còn tin khác sau); \"the last news\" là tin cuối cùng (không còn nữa). Nói \"by Friday at the latest\" = chậm nhất là thứ Sáu."
+}

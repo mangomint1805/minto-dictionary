@@ -1,0 +1,124 @@
+{
+  "w": "least",
+  "uk": "/liːst/",
+  "us": "/liːst/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "determiner",
+      "senses": [
+        {
+          "gw": "SMALLEST AMOUNT",
+          "lv": "A2",
+          "def": "the smallest amount or number of something",
+          "vi": "ít nhất",
+          "ex": [
+            {
+              "en": "The cheapest option uses the least energy.",
+              "vi": "Phương án rẻ nhất dùng ít năng lượng nhất."
+            },
+            {
+              "en": "Who did the least work?",
+              "vi": "Ai làm ít việc nhất?"
+            }
+          ],
+          "pat": [
+            "the least + danh từ không đếm được"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "pronoun",
+      "senses": [
+        {
+          "gw": "SMALLEST AMOUNT",
+          "lv": "B1",
+          "def": "the smallest amount",
+          "vi": "mức ít nhất, cái ít nhất",
+          "ex": [
+            {
+              "en": "It's the least I can do to thank you.",
+              "vi": "Đó là điều tối thiểu tôi có thể làm để cảm ơn bạn."
+            },
+            {
+              "en": "Of all my friends, Nam has the least to say.",
+              "vi": "Trong số bạn bè tôi, Nam ít nói nhất."
+            },
+            {
+              "en": "That's the least of my worries.",
+              "vi": "Đó là chuyện tôi ít lo nhất."
+            }
+          ],
+          "pat": [
+            "the least",
+            "the least of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "SMALLEST DEGREE",
+          "lv": "B1",
+          "def": "less than anything or anyone else; to the smallest degree",
+          "vi": "ít nhất, kém nhất",
+          "ex": [
+            {
+              "en": "This is the least expensive hotel in town.",
+              "vi": "Đây là khách sạn rẻ nhất trong thị trấn."
+            },
+            {
+              "en": "I always get sick when I least expect it.",
+              "vi": "Tôi luôn bị ốm vào lúc không ngờ nhất."
+            },
+            {
+              "en": "Which subject do you like least?",
+              "vi": "Bạn thích môn nào ít nhất?"
+            }
+          ],
+          "pat": [
+            "the least + tính từ/trạng từ",
+            "động từ + least"
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "not in the least",
+          "def": "not at all",
+          "vi": "không hề, chẳng chút nào",
+          "ex": "I'm not in the least worried about the test."
+        },
+        {
+          "p": "last but not least",
+          "def": "used before the last person or thing in a list to say they are as important as the others",
+          "vi": "cuối cùng nhưng không kém phần quan trọng",
+          "ex": "Last but not least, I'd like to thank my parents."
+        },
+        {
+          "p": "to say the least",
+          "def": "used to show that the situation is even worse or more extreme than you are saying",
+          "vi": "nói giảm nói tránh thì, ít nhất cũng phải nói là",
+          "ex": "The service was slow, to say the least."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "little (adj, det)",
+    "less (det, adv)",
+    "lesser (adj)"
+  ],
+  "syn": [
+    "fewest",
+    "minimum",
+    "smallest"
+  ],
+  "opp": [
+    "most"
+  ],
+  "note": "Least là dạng so sánh nhất của little, dùng với danh từ KHÔNG đếm được (the least money). Với danh từ đếm được số nhiều, chuẩn mực nên dùng fewest (the fewest mistakes). \"The least expensive\" = rẻ nhất, cách nói lịch sự hơn \"the cheapest\". Cụm at least (ít nhất, tối thiểu) có trang riêng."
+}
