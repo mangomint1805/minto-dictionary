@@ -1,0 +1,111 @@
+{
+  "w": "spoof",
+  "uk": "/spuːf/",
+  "us": "/spuːf/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: spoofs",
+      "senses": [
+        {
+          "gw": "FUNNY COPY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a funny piece of work that copies the style of a well-known film, programme, etc. to make fun of it",
+          "vi": "bản nhại, tác phẩm nhại",
+          "ex": [
+            {
+              "en": "The show is a spoof of old detective films.",
+              "vi": "Chương trình là bản nhại các phim trinh thám xưa."
+            },
+            {
+              "en": "They made a spoof video of the famous advert.",
+              "vi": "Họ làm một video nhại quảng cáo nổi tiếng đó."
+            },
+            {
+              "en": "Many people thought the spoof news story was real.",
+              "vi": "Nhiều người tưởng bản tin nhại là thật."
+            }
+          ],
+          "pat": [
+            "a spoof of/on sth"
+          ],
+          "col": [
+            {
+              "t": "spoof + danh từ",
+              "w": [
+                "video",
+                "documentary",
+                "news",
+                "advert"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "spoofed, spoofed, spoofing",
+      "senses": [
+        {
+          "gw": "MAKE FUN OF",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to copy something in a funny way to make fun of it",
+          "vi": "nhại lại (để chế giễu)",
+          "ex": [
+            {
+              "en": "The comedian spoofed several popular songs.",
+              "vi": "Danh hài nhại lại vài bài hát nổi tiếng."
+            },
+            {
+              "en": "The film spoofs action movies from the 1980s.",
+              "vi": "Bộ phim nhại các phim hành động thập niên 80."
+            }
+          ]
+        },
+        {
+          "gw": "FAKE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to send an email, make a phone call, etc. that seems to come from someone else, in order to trick people",
+          "vi": "giả mạo (email, số điện thoại, địa chỉ)",
+          "ex": [
+            {
+              "en": "The email had been spoofed to look like it came from the bank.",
+              "vi": "Email đã bị giả mạo để trông như được gửi từ ngân hàng."
+            },
+            {
+              "en": "Scammers often spoof real phone numbers.",
+              "vi": "Kẻ lừa đảo thường giả mạo số điện thoại thật."
+            }
+          ],
+          "col": [
+            {
+              "t": "spoof + danh từ",
+              "w": [
+                "email",
+                "number",
+                "address",
+                "website"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "spoofing (n)"
+  ],
+  "syn": [
+    "parody",
+    "send-up",
+    "satire",
+    "imitation"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"giả mạo\" hay gặp trong bài đọc TOEIC về an ninh mạng: a spoofed email = email giả mạo người gửi."
+}

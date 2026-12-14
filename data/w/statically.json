@@ -1,0 +1,56 @@
+{
+  "w": "statically",
+  "uk": "/ˈstæt.ɪ.kəl.i/",
+  "us": "/ˈstæt̬.ɪ.kəl.i/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "NOT MOVING",
+          "lv": "C2",
+          "def": "in a way that does not move or change",
+          "vi": "một cách tĩnh, đứng yên",
+          "ex": [
+            {
+              "en": "The camera was placed statically on the floor for the whole scene.",
+              "vi": "Máy quay được đặt cố định trên sàn suốt cả cảnh."
+            },
+            {
+              "en": "The figures in the old painting look stiff and statically arranged.",
+              "vi": "Các nhân vật trong bức tranh cổ trông cứng nhắc và được sắp xếp tĩnh."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "def": "in computing, in a way that is fixed before a program runs and does not change while it runs",
+          "vi": "(tin học) một cách tĩnh, cố định trước khi chạy",
+          "ex": [
+            {
+              "en": "The page is statically generated, so it loads very fast.",
+              "vi": "Trang web được tạo sẵn dạng tĩnh nên tải rất nhanh."
+            },
+            {
+              "en": "In this language, variables are statically typed.",
+              "vi": "Trong ngôn ngữ này, biến được khai báo kiểu tĩnh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "static (adj)",
+    "statics (n)"
+  ],
+  "syn": [
+    "motionlessly",
+    "fixedly"
+  ],
+  "opp": [
+    "dynamically"
+  ]
+}
