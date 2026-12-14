@@ -1,0 +1,74 @@
+{
+  "w": "procedurally",
+  "uk": "/prəˈsiː.dʒər.əl.i/",
+  "us": "/prəˈsiː.dʒɚ.əl.i/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "RULES",
+          "lv": "C2",
+          "def": "in a way that is connected with the official rules or steps for doing something",
+          "vi": "về mặt thủ tục, theo quy trình",
+          "ex": [
+            {
+              "en": "The judge said the trial was procedurally unfair.",
+              "vi": "Thẩm phán cho rằng phiên toà không công bằng về mặt thủ tục."
+            },
+            {
+              "en": "Procedurally, the meeting must start with the minutes from last time.",
+              "vi": "Theo thủ tục, cuộc họp phải bắt đầu bằng biên bản của lần trước."
+            },
+            {
+              "en": "The application was rejected because it was procedurally incorrect.",
+              "vi": "Hồ sơ bị từ chối vì sai thủ tục."
+            }
+          ],
+          "col": [
+            {
+              "t": "procedurally + tính từ",
+              "w": [
+                "correct",
+                "fair",
+                "unfair",
+                "complex",
+                "flawed"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BY A PROGRAM",
+          "lv": "C2",
+          "def": "made by a computer following rules, not designed by a person one piece at a time",
+          "vi": "(tạo) theo thuật toán, tự động sinh",
+          "ex": [
+            {
+              "en": "The game's maps are procedurally generated, so each one is different.",
+              "vi": "Bản đồ trong game được sinh tự động theo thuật toán nên mỗi lần một khác."
+            },
+            {
+              "en": "The music is procedurally created as you play.",
+              "vi": "Nhạc được tạo tự động trong lúc bạn chơi."
+            }
+          ],
+          "pat": [
+            "procedurally generated"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "procedure (n)",
+    "procedural (adj)",
+    "proceed (v)"
+  ],
+  "syn": [
+    "formally",
+    "technically"
+  ],
+  "opp": []
+}

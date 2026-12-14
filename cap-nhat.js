@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  {"id": "2026-12-14-kenh-zz87", "date": "14/12/2026", "title": "Thêm 78 từ mới", "items": ["Thêm từ như platitude, plaything, plush, pompous, pomelo, plant-based.", "Thêm từ như propensity, propriety, protrude, profusion, prepaid, preset.", "Gõ plow, pouf hay preventative cũng ra đúng trang."]},
   {"id": "2026-12-14-kenh-zz86", "date": "14/12/2026", "title": "Thêm 79 từ mới", "items": ["Thêm từ như pathetic, pastel, pariah, payoff, passable, pastor.", "Thêm từ như pinnacle, pivotal, placid, pious, pig-headed, pitch-dark.", "Gõ parlor, pita, pedlar hay PE cũng ra đúng trang."]},
   {"id": "2026-12-14-kenh-zz85", "date": "14/12/2026", "title": "Thêm 67 từ mới", "items": ["Thêm từ như ordeal, outcry, outlast, onerous, onset, outback.", "Thêm từ bắt đầu bằng over- như overreact, overconfident, overburden, over-the-top.", "Thêm từ như pandemonium, paranoia, parable, pacifist, pallor."]},
   {"id": "2026-12-14-kenh-zz84", "date": "14/12/2026", "title": "Thêm 71 từ mới", "items": ["Thêm nhiều từ bắt đầu bằng non- như non-toxic, non-slip, non-payment, non-violence.", "Thêm từ như obnoxious, offbeat, offhand, offshoot, Olympic, omnipresent, nosedive, nope.", "Gõ OAP, normalise hay off-limits cũng ra đúng trang."]},
