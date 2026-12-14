@@ -1,0 +1,43 @@
+{
+  "w": "decoder",
+  "uk": "/ˌdiːˈkəʊ.dər/",
+  "us": "/ˌdiːˈkoʊ.dɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: decoders",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a machine or computer program that changes signals or coded information into a form that can be used or understood",
+          "vi": "bộ giải mã, thiết bị giải mã",
+          "ex": [
+            {
+              "en": "You need a decoder to watch some satellite TV channels.",
+              "vi": "Bạn cần bộ giải mã để xem một số kênh truyền hình vệ tinh."
+            },
+            {
+              "en": "The app includes a video decoder that plays most file types.",
+              "vi": "Ứng dụng có sẵn bộ giải mã video, phát được hầu hết các loại tệp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decode (v)",
+    "code (n)",
+    "encoder (n)"
+  ],
+  "syn": [
+    "receiver",
+    "converter"
+  ],
+  "opp": [
+    "encoder"
+  ]
+}

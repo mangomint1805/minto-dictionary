@@ -1,0 +1,66 @@
+{
+  "w": "decompression",
+  "uk": "/ˌdiː.kəmˈpreʃ.ən/",
+  "us": "/ˌdiː.kəmˈpreʃ.ən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LESS PRESSURE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a fall in air or water pressure, for example when a diver comes up from deep water or air escapes from a plane",
+          "vi": "sự giảm áp",
+          "ex": [
+            {
+              "en": "Divers must come up slowly to avoid problems caused by decompression.",
+              "vi": "Thợ lặn phải ngoi lên từ từ để tránh các vấn đề do giảm áp gây ra."
+            },
+            {
+              "en": "A sudden decompression in the cabin made the oxygen masks drop down.",
+              "vi": "Khoang máy bay bị giảm áp đột ngột khiến mặt nạ dưỡng khí rơi xuống."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of making a compressed computer file return to its normal size so it can be used",
+          "vi": "sự giải nén (tệp tin)",
+          "ex": [
+            {
+              "en": "Decompression of very large files can take a few minutes.",
+              "vi": "Giải nén những tệp rất lớn có thể mất vài phút."
+            },
+            {
+              "en": "The program handles compression and decompression automatically.",
+              "vi": "Chương trình tự động xử lý cả việc nén và giải nén."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "decompression sickness",
+          "def": "a serious illness that divers can get if they come up from deep water too quickly",
+          "vi": "bệnh giảm áp (của thợ lặn)",
+          "ex": "He was treated for decompression sickness after the dive."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decompress (v)",
+    "compression (n)",
+    "compress (v)"
+  ],
+  "syn": [
+    "depressurization"
+  ],
+  "opp": [
+    "compression"
+  ]
+}
