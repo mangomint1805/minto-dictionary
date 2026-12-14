@@ -233,17 +233,12 @@
     var day = Math.floor((Date.now() + 7 * 3600e3) / 864e5), wod = RICH.length ? RICH[(day * 7919) % RICH.length] : null;
     var rec = J('md.recent', []), C = cards(), saved = Object.keys(C).filter(function (k) { return C[k].src === 'Minto Dictionary'; }).slice(-30).reverse();
     var h = '<section class="hero"><h1>Từ điển Anh–Việt cho người học</h1><p>Mỗi từ có đủ các tầng nghĩa, ví dụ kèm bản dịch, cấu trúc câu (đi với to V hay V-ing…), từ hay đi kèm, họ từ và lỗi người Việt hay mắc. ' + RICH.length.toLocaleString('vi-VN') + ' từ thông dụng có đủ nghĩa, ví dụ và cấu trúc; hơn 8.000 từ khác có nghĩa ngắn gọn.</p></section>';
-    if (wod) h += '<section class="sec"><h2>Từ của hôm nay</h2><div class="wod"><a class="w" href="' + link(wod[0]) + '">' + esc(disp(wod[0])) + '</a> <span class="lvl ' + wod[1] + '">' + wod[1] + '</span><p style="margin:4px 0 0"><em>' + esc(wod[2]) + '</em> — ' + esc(wod[3]) + '</p></div></section>';
+    if (wod) h += '<section class="sec"><h2>Từ của hôm nay</h2><div class="wod"><a class="w" href="' + link(wod[0]) + '">' + esc(disp(wod[0])) + '</a><p style="margin:4px 0 0"><em>' + esc(wod[2]) + '</em> — ' + esc(wod[3]) + '</p></div></section>';
     if (rec.length) h += '<section class="sec"><h2>Vừa tra</h2><div class="chips">' + rec.slice(0, 12).map(function (w) { return '<a href="' + link(w) + '">' + esc(disp(w)) + '</a>'; }).join('') + '</div></section>';
     if (saved.length) h += '<section class="sec"><h2>Đã lưu flashcard</h2><div class="chips">' + saved.map(function (w) { return '<a href="' + link(w) + '">★ ' + esc(disp(w)) + '</a>'; }).join('') + '</div></section>';
-    var LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
-    h += '<section class="sec"><h2>Xem theo bậc</h2><div class="letters" id="lvs">' + LV.map(function (l, i) { return '<button type="button" aria-pressed="' + (i === 0) + '" data-l="' + l + '">' + l + '</button>'; }).join('') + '</div><div class="chips" id="lvw" style="margin-top:10px"></div></section>';
     h += '<p style="margin:28px 0 0"><a class="btn" href="cap-nhat.html">✨ Có gì mới</a></p>';
     h += '<footer>Nội dung mục từ do Minto English biên soạn. Nghĩa ngắn gọn cho các từ còn lại: en_vn_dic (MIT). Phiên âm bổ sung: CMU Pronouncing Dictionary.</footer>';
     main.innerHTML = h;
-    function lv(l) { [].forEach.call(document.querySelectorAll('#lvs button'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-l') === l)); }); document.getElementById('lvw').innerHTML = RICH.filter(function (r) { return r[1] === l || (l === 'C1' && r[1] === 'C2'); }).map(function (r) { return '<a href="' + link(r[0]) + '">' + esc(disp(r[0])) + '</a>'; }).join('') || '<span class="muted">Chưa có từ.</span>'; }
-    document.getElementById('lvs').onclick = function (e) { var b = e.target.closest('button'); if (b) lv(b.getAttribute('data-l')); };
-    lv('A1');
   }
 
   function route() { LAST = location.search; var w = new URLSearchParams(location.search).get('w'); if (w) showWord(w); else showHome(); }
