@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-14-kenh-zz22', date: '14/12/2026', title: 'Thêm 40 cụm từ và 30 từ mới', items: ['Thêm các cụm như "burn your boats", "call the tune", "by the by", "business trip".','Thêm các từ như "vigilant", "uproar", "up-and-coming", "well-meaning", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz21', date: '14/12/2026', title: 'Thêm 44 cụm từ và 29 từ mới', items: ['Thêm các cụm như "break new ground", "born and bred", "bits and pieces", "blurt out".','Thêm các từ như "unrelenting", "unrepentant", "untamed", "unsubstantiated", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz20', date: '14/12/2026', title: 'Thêm 25 cụm từ và 30 từ mới', items: ['Thêm các cụm như "between a rock and a hard place", "bear a grudge", "behind the curve", "bet your life".','Thêm 30 từ bắt đầu bằng "un-" và "under-", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz19', date: '14/12/2026', title: 'Thêm 14 cụm từ và 29 từ mới', items: ['Thêm các cụm như "be supposed to", "be sick of", "be run off your feet", "be saddled with".','Thêm các từ như "unassuming", "treachery", "unchecked", "UFO", có phát âm Anh và Mỹ.'] },
