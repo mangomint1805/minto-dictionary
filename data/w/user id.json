@@ -1,0 +1,52 @@
+{
+  "w": "user id",
+  "uk": "/ˌjuː.zər ˌaɪˈdiː/",
+  "us": "/ˌjuː.zɚ ˌaɪˈdiː/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: user IDs",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a name or number that a computer system uses to recognize a particular person who uses it",
+          "vi": "mã người dùng, tên đăng nhập (ID)",
+          "ex": [
+            {
+              "en": "Please enter your user ID and password to log in.",
+              "vi": "Vui lòng nhập mã người dùng và mật khẩu để đăng nhập."
+            },
+            {
+              "en": "Each employee is given a user ID on their first day.",
+              "vi": "Mỗi nhân viên được cấp một mã người dùng vào ngày đầu đi làm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + user ID",
+              "w": [
+                "enter",
+                "create",
+                "forget",
+                "be given"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "user (n)",
+    "identification (n)"
+  ],
+  "syn": [
+    "username",
+    "login"
+  ],
+  "opp": [],
+  "note": "Thường viết \"user ID\" (ID viết hoa). ID đọc là /aɪ diː/, không đọc là \"id\"."
+}
