@@ -1,0 +1,39 @@
+{
+  "w": "anode",
+  "uk": "/ˈæn.əʊd/",
+  "us": "/ˈæn.oʊd/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: anodes",
+      "senses": [
+        {
+          "gw": "ELECTRICITY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(physics) one of the two electrodes in a battery or other electrical device; in electrolysis it is the electrode with a positive charge",
+          "vi": "anốt, điện cực anốt",
+          "ex": [
+            {
+              "en": "In electrolysis, negative ions move towards the anode.",
+              "vi": "Trong quá trình điện phân, các ion âm di chuyển về phía anốt."
+            },
+            {
+              "en": "The battery's anode is usually made of graphite or lithium.",
+              "vi": "Anốt của pin thường được làm từ than chì hoặc liti."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "electrode"
+  ],
+  "opp": [
+    "cathode"
+  ],
+  "note": "Cẩn thận: trong điện phân anốt là cực dương, nhưng khi pin đang phát điện thì anốt lại là cực âm. Từ ngược nghĩa là cathode (catốt)."
+}

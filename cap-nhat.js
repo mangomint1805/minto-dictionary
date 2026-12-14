@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-14-kenh-zz26', date: '14/12/2026', title: 'Thêm 53 cụm từ và 26 từ mới', items: ['Thêm các cụm như "couldn\'t care less", "count me out", "contingency plan", "cry your heart out".','Thêm các từ như "ambivalent", "amicable", "antagonism", "amble", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz25', date: '14/12/2026', title: 'Thêm 44 cụm từ và 28 từ mới', items: ['Thêm các cụm như "come to grips with", "come out on top", "confide in", "competitive edge".','Thêm các từ như "allure", "allegiance", "all-out", "AI", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz24', date: '14/12/2026', title: 'Thêm 42 cụm từ và 25 từ mới', items: ['Thêm các cụm như "chew the fat", "close ranks", "civil servant", "checking account".','Thêm các từ như "affiliation", "affirm", "acrid", "action-packed", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz23', date: '14/12/2026', title: 'Thêm 44 cụm từ và 21 từ mới', items: ['Thêm các cụm như "carpe diem", "cash flow", "catch a glimpse of", "chain of command".','Thêm các từ như "abbreviation", "abstain", "wretched", "would-be", có phát âm Anh và Mỹ.'] },
