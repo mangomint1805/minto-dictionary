@@ -1,0 +1,51 @@
+{
+  "w": "data point",
+  "uk": "/ˈdeɪ.tə ˌpɔɪnt/",
+  "us": "/ˈdeɪ.t̬ə ˌpɔɪnt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: data points",
+      "senses": [
+        {
+          "gw": "ONE PIECE OF DATA",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "one single fact or number in a larger set of information, for example one measurement or one answer in a survey",
+          "vi": "một điểm dữ liệu, một số liệu riêng lẻ",
+          "ex": [
+            {
+              "en": "Each dot on the graph is a data point.",
+              "vi": "Mỗi chấm trên biểu đồ là một điểm dữ liệu."
+            },
+            {
+              "en": "One strange data point shouldn't change our whole conclusion.",
+              "vi": "Chỉ một số liệu lạ thì không nên làm thay đổi cả kết luận của chúng ta."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + data point",
+              "w": [
+                "collect",
+                "plot",
+                "remove",
+                "analyse"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "data (n)",
+    "datum (n)"
+  ],
+  "syn": [
+    "datum"
+  ],
+  "opp": [],
+  "note": "data là danh từ số nhiều/không đếm được, nên muốn nói \"một dữ liệu\" thì dùng a data point hoặc a piece of data, không nói \"a data\"."
+}
