@@ -14,3 +14,4 @@ if (fs.existsSync(src)) {
   fs.writeFileSync(path.join(R, 'data/basic.js'), '/* Từ điển Anh–Việt rút gọn. Nguồn: en_vn_dic (MIT, github.com/mduccc/en_vn_dic) + bổ sung; phiên âm thiếu lấy từ CMU Pronouncing Dictionary. */\nwindow.MD_BASIC=' + JSON.stringify(window.CAMWORDS) + ';\n');
 }
 console.log('rich', rich.length);
+require('./build_learn.js');

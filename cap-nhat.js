@@ -1,5 +1,11 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-14-hoc-tu', date: '14/12/2026', title: 'Học từ chứ không chỉ tra từ', items: [
+    'Sổ từ và flashcard: bấm ☆ Lưu vào sổ từ ở trang mỗi từ, rồi vào 📒 Sổ từ để ôn. Từ nào em nhớ chắc thì lâu mới quay lại, từ nào quên thì quay lại sớm, nên ôn đúng lúc sắp quên.',
+    'Quiz hôm nay: 5 câu điền chỗ trống về từ của hôm nay và mấy ngày trước, chừng 1 phút. Làm mỗi ngày để giữ chuỗi 🔥.',
+    'Từ vựng TOEIC theo 16 chủ đề như văn phòng, tài chính, du lịch, giao hàng. Lọc theo bậc và lưu cả chủ đề vào sổ từ chỉ với một nút.',
+    'Tra ngược Việt → Anh: gõ tiếng Việt như "hủy bỏ" hay "huy bo" là ra cancel, call off, scrap…, kèm phần dùng khi nào, từ hay đi kèm và ví dụ để chọn từ cho đúng.'
+  ] },
   { id: '2026-12-14', date: '14/12/2026', title: 'Trang chủ gọn hơn', items: [
     'Trang chủ bỏ phần xem theo bậc A1–C1 và nhãn bậc ở Từ của hôm nay cho gọn mắt. Trong trang từng từ vẫn có nhãn bậc để em biết từ khó hay dễ.'
   ] },

@@ -69,8 +69,10 @@
     RICH.forEach(function (r) { if (r[0].indexOf(q) === 0) add(r[0], r[3], 1); });
     if (BASIC) { var L = lemma(q); if (L !== q && (HAS[L] || BASIC.e[L])) add(L, '← ' + q, !!HAS[L]); BASIC.keys.forEach(function (k) { if (out.length < 10 && k.indexOf(q) === 0) add(k, (BASIC.e[k][1][0] || ['', []])[1].slice(0, 2).join(', '), !!HAS[k]); }); }
     if (out.length < 10 && (vn || out.length < 3)) { var dq = deaccent(q); RICH.forEach(function (r) { if (deaccent(r[3].toLowerCase()).indexOf(dq) >= 0) add(r[0], r[3], 1); }); }
+    if (vn && LR && /[^\x00-\x7f]/.test(q)) out.unshift([q, '', 0, 'vi']); else if (LR && out.length < 4 && q.length > 2 && !HAS[q]) out.push([q, '', 0, 'vi']);
     LIST = out;
-    sug.innerHTML = out.map(function (o, i) { return '<li role="option" id="sg' + i + '" data-w="' + esc(o[0]) + '"><b>' + esc(disp(o[0])) + '</b>' + (o[2] ? '<span class="full" title="Có đủ nghĩa, ví dụ, cấu trúc và từ đi kèm">có ví dụ</span>' : '') + '<small>' + esc(o[1]) + '</small></li>'; }).join('');
+    sug.innerHTML = out.map(function (o, i) { if (o[3] === 'vi') return '<li role="option" id="sg' + i + '" data-vi="' + esc(o[0]) + '" class="tovi"><b>🔁 Tìm từ tiếng Anh có nghĩa “' + esc(o[0]) + '”</b></li>'; return item(o, i); }).join('');
+    function item(o, i) { return '<li role="option" id="sg' + i + '" data-w="' + esc(o[0]) + '"><b>' + esc(disp(o[0])) + '</b>' + (o[2] ? '<span class="full" title="Có đủ nghĩa, ví dụ, cấu trúc và từ đi kèm">có ví dụ</span>' : '') + '<small>' + esc(o[1]) + '</small></li>'; }
     sug.hidden = !out.length;
   }
   if (inp) {
@@ -82,8 +84,13 @@
       else if (e.key === 'ArrowUp' && n) { SEL = (SEL - 1 + n) % n; paintSel(); e.preventDefault(); }
       else if (e.key === 'Escape') sug.hidden = true;
     });
-    document.getElementById('sf').addEventListener('submit', function (e) { e.preventDefault(); var w = SEL >= 0 ? LIST[SEL][0] : (LIST[0] && LIST[0][0] === norm(inp.value) ? LIST[0][0] : norm(inp.value)); if (w) go(w); });
-    sug.addEventListener('mousedown', function (e) { var li = e.target.closest('li'); if (li) { e.preventDefault(); go(li.getAttribute('data-w')); } });
+    document.getElementById('sf').addEventListener('submit', function (e) {
+      e.preventDefault(); var q = norm(inp.value);
+      if (SEL >= 0) return LIST[SEL][3] === 'vi' ? goVi(LIST[SEL][0]) : go(LIST[SEL][0]);
+      if (LR && /[^\x00-\x7f]/.test(q) && !HAS[q]) return goVi(q);
+      var w = LIST[0] && LIST[0][0] === q && LIST[0][3] !== 'vi' ? LIST[0][0] : q; if (w) go(w);
+    });
+    sug.addEventListener('mousedown', function (e) { var li = e.target.closest('li'); if (!li) return; e.preventDefault(); if (li.hasAttribute('data-vi')) goVi(li.getAttribute('data-vi')); else go(li.getAttribute('data-w')); });
     document.addEventListener('click', function (e) { if (!e.target.closest('.sbox')) sug.hidden = true; });
   }
   function paintSel() { [].forEach.call(sug.children, function (li, i) { li.setAttribute('aria-selected', String(i === SEL)); }); if (SEL >= 0) inp.setAttribute('aria-activedescendant', 'sg' + SEL); }
@@ -97,20 +104,25 @@
     e.preventDefault(); el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
     el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
   });
-  document.addEventListener('click', function (e) { var a = e.target.closest('a[href^="?w="]'); if (a && !e.metaKey && !e.ctrlKey) { e.preventDefault(); go(decodeURIComponent(a.getAttribute('href').slice(3))); } });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="?"]'); if (!a || e.metaKey || e.ctrlKey || a.target) return;
+    e.preventDefault(); var h = a.getAttribute('href');
+    if (/^\?w=/.test(h) && h.indexOf('&') < 0) return go(decodeURIComponent(h.slice(3)));
+    sug.hidden = true; history.pushState(null, '', h); route(); window.scrollTo(0, 0);
+  });
 
   /* ---------- flashcard (dùng chung với web TOEIC/IELTS) ---------- */
   function cards() { return J('vocab.cards', {}) || {}; }
   function toggleCard(d, btn) {
     var C = cards();
-    if (C[d.w]) { delete C[d.w]; btn.classList.remove('on'); btn.textContent = '☆ Lưu flashcard'; }
+    if (C[d.w]) { delete C[d.w]; btn.classList.remove('on'); btn.textContent = '☆ Lưu vào sổ từ'; toast('Đã bỏ khỏi sổ từ'); }
     else {
-      var s0 = d.entries[0].senses[0];
-      C[d.w] = { w: d.w, ipa: d.us || d.uk || '', m: d.entries.map(function (e) { return (POSS[e.pos] ? POSS[e.pos] + '. ' : '') + e.senses.slice(0, 3).map(function (s) { return s.vi; }).join('; '); }).join(' | '), ex: (s0.ex[0] || {}).en || '', src: 'Minto Dictionary', at: Date.now(), lv: 0 };
-      btn.classList.add('on'); btn.textContent = '★ Đã lưu'; toast('Đã lưu vào bộ flashcard');
+      C[d.w] = cardFrom(d);
+      btn.classList.add('on'); btn.textContent = '★ Đã có trong sổ từ'; toast('Đã lưu vào sổ từ');
     }
     S('vocab.cards', C);
   }
+  function cardFrom(d) { var s0 = d.entries[0].senses[0]; return { w: d.w, ipa: d.us || d.uk || '', m: d.entries.map(function (e) { return (POSS[e.pos] ? POSS[e.pos] + '. ' : '') + e.senses.slice(0, 3).map(function (s) { return s.vi; }).join('; '); }).join(' | '), ex: (s0.ex[0] || {}).en || '', src: 'Minto Dictionary', at: Date.now(), lv: 0 }; }
   function remember(w) { var r = J('md.recent', []).filter(function (x) { return x !== w; }); r.unshift(w); S('md.recent', r.slice(0, 20)); }
 
   /* ---------- hiển thị mục từ ---------- */
@@ -185,7 +197,7 @@
       '<span class="pron"><span class="rg">UK</span><button class="say uk" type="button" data-say="' + esc(d.w) + '" data-rg="uk" aria-label="Nghe giọng Anh">' + SPK + '</button><span class="ipa">' + ipaHtml(d.uk, alts('uk')) + '</span></span>' +
       '<span class="pron"><span class="rg">US</span><button class="say" type="button" data-say="' + esc(d.w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">' + SPK + '</button><span class="ipa">' + ipaHtml(d.us, alts('us')) + '</span></span>' +
       '<span class="lvl ' + esc(d.lv) + '" title="Bậc CEFR">' + esc(d.lv) + '</span></div>' +
-      '<div class="tools"><button class="btn' + (saved ? ' on' : '') + '" type="button" id="sv">' + (saved ? '★ Đã lưu' : '☆ Lưu flashcard') + '</button><a class="btn" href="https://mangomint1805.github.io/cam/flashcards.html">🃏 Ôn flashcard</a></div>' +
+      '<div class="tools"><button class="btn' + (saved ? ' on' : '') + '" type="button" id="sv">' + (saved ? '★ Đã có trong sổ từ' : '☆ Lưu vào sổ từ') + '</button><a class="btn" href="?p=so-tu">📒 Sổ từ &amp; ôn tập</a></div>' + (LR ? LR.topicChips(d.w) : '') +
       (d.entries.length > 1 ? '<nav class="posnav" aria-label="Từ loại">' + d.entries.map(function (e, i) { return '<a href="#p' + i + '" data-jump="p' + i + '">' + esc(e.pos) + (d.entries.filter(function (x) { return x.pos === e.pos; }).length > 1 ? ' (' + esc(e.senses[0].gw.toLowerCase()) + ')' : '') + '</a>'; }).join('') + '</nav>' : '') + '</header>';
     var multi = d.entries.some(function (e) { return e.uk; });
     d.entries.forEach(function (e, i) {
@@ -211,7 +223,9 @@
       '<div class="basic">' + POS.map(function (p) { return '<p><em>' + esc(p[0]) + '</em> — ' + esc(p[1].join('; ')) + '</p>'; }).join('') + '</div><p class="muted">Từ này hiện mới có nghĩa ngắn gọn, chưa có ví dụ. Khi gõ tìm, từ nào có nhãn <b>có ví dụ</b> là có đủ từng nghĩa, ví dụ kèm dịch, cấu trúc và từ hay đi kèm.</p></article>';
   }
   function renderMissing(w) {
-    main.innerHTML = '<div class="basic"><p><b>' + esc(w) + '</b> chưa có trong từ điển.</p><p class="muted">Kiểm tra lại chính tả, hoặc thử dạng gốc của từ (ví dụ: went → go, children → child).</p></div>';
+    main.innerHTML = '<div class="basic"><p><b>' + esc(w) + '</b> chưa có trong từ điển.</p><p class="muted">Kiểm tra lại chính tả, hoặc thử dạng gốc của từ (ví dụ: went → go, children → child).</p><p id="mvi"></p></div>';
+    // gõ tiếng Việt không dấu (huy bo, cuoc hop) → thử tra ngược Việt → Anh
+    if (LR) LR.viHits(w, function (R) { var el = document.getElementById('mvi'); if (!el || !(R.words.length + R.idioms.length)) return; if (/ /.test(w) && R.words.length && R.words[0].sc >= 80) { history.replaceState(null, '', '?vi=' + encodeURIComponent(w)); return LR.vi(w); } el.innerHTML = 'Hay em muốn tra nghĩa tiếng Việt? <a href="?vi=' + encodeURIComponent(w) + '">Tìm từ tiếng Anh có nghĩa “' + esc(w) + '” →</a>'; });
   }
   function showWord(w) {
     w = norm(w); document.title = w + ' · Minto Dictionary'; if (inp) inp.value = w;
@@ -230,17 +244,38 @@
   function showHome() {
     document.title = 'Minto Dictionary · Từ điển Anh–Việt cho người học';
     if (inp) inp.value = '';
-    var day = Math.floor((Date.now() + 7 * 3600e3) / 864e5), wod = RICH.length ? RICH[(day * 7919) % RICH.length] : null;
+    var day = Math.floor((Date.now() + 7 * 3600e3) / 864e5), wod = wodFor(day);
     var rec = J('md.recent', []), C = cards(), saved = Object.keys(C).filter(function (k) { return C[k].src === 'Minto Dictionary'; }).slice(-30).reverse();
     var h = '<section class="hero"><h1>Từ điển Anh–Việt cho người học</h1><p>Mỗi từ có đủ các tầng nghĩa, ví dụ kèm bản dịch, cấu trúc câu (đi với to V hay V-ing…), từ hay đi kèm, họ từ và lỗi người Việt hay mắc. ' + RICH.length.toLocaleString('vi-VN') + ' từ thông dụng có đủ nghĩa, ví dụ và cấu trúc; hơn 8.000 từ khác có nghĩa ngắn gọn.</p></section>';
     if (wod) h += '<section class="sec"><h2>Từ của hôm nay</h2><div class="wod"><a class="w" href="' + link(wod[0]) + '">' + esc(disp(wod[0])) + '</a><p style="margin:4px 0 0"><em>' + esc(wod[2]) + '</em> — ' + esc(wod[3]) + '</p></div></section>';
+    if (LR) {
+      var st = LR.stats(), qs = LR.quizState(), nT = (window.MD_TOEIC || []).length;
+      h += '<section class="sec"><h2>Học từ mỗi ngày</h2><div class="learn">' +
+        '<a class="lt" href="?p=quiz"><span class="li">⚡</span><b>Quiz hôm nay</b><small>' + (qs.done ? '✓ Đã làm: đúng ' + qs.score + '/' + qs.n : '5 câu · khoảng 1 phút') + (qs.streak ? ' · 🔥 ' + qs.streak + ' ngày' : '') + '</small></a>' +
+        '<a class="lt" href="?p=so-tu"><span class="li">📒</span><b>Sổ từ &amp; flashcard</b><small>' + (st.total ? st.total + ' từ · ' + (st.due ? st.due + ' từ cần ôn' : 'hôm nay ôn xong') : 'Lưu từ để ôn đúng lúc sắp quên') + '</small></a>' +
+        '<a class="lt" href="?p=toeic"><span class="li">🎯</span><b>Từ vựng TOEIC</b><small>' + nT + ' chủ đề: văn phòng, du lịch, tài chính…</small></a>' +
+        '<a class="lt" href="?vi=' + encodeURIComponent('hủy bỏ') + '"><span class="li">🔁</span><b>Tra Việt → Anh</b><small>Gõ tiếng Việt, ví dụ “hủy bỏ”, ra các từ tiếng Anh và cách phân biệt</small></a>' +
+        '</div></section>';
+    }
     if (rec.length) h += '<section class="sec"><h2>Vừa tra</h2><div class="chips">' + rec.slice(0, 12).map(function (w) { return '<a href="' + link(w) + '">' + esc(disp(w)) + '</a>'; }).join('') + '</div></section>';
-    if (saved.length) h += '<section class="sec"><h2>Đã lưu flashcard</h2><div class="chips">' + saved.map(function (w) { return '<a href="' + link(w) + '">★ ' + esc(disp(w)) + '</a>'; }).join('') + '</div></section>';
+    if (saved.length) h += '<section class="sec"><h2>Trong sổ từ <a class="more" href="?p=so-tu">Xem &amp; ôn →</a></h2><div class="chips">' + saved.map(function (w) { return '<a href="' + link(w) + '">★ ' + esc(disp(w)) + '</a>'; }).join('') + '</div></section>';
     h += '<p style="margin:28px 0 0"><a class="btn" href="cap-nhat.html">✨ Có gì mới</a></p>';
     h += '<footer>Nội dung mục từ do Minto English biên soạn. Nghĩa ngắn gọn cho các từ còn lại: en_vn_dic (MIT). Phiên âm bổ sung: CMU Pronouncing Dictionary.</footer>';
     main.innerHTML = h;
   }
 
-  function route() { LAST = location.search; var w = new URLSearchParams(location.search).get('w'); if (w) showWord(w); else showHome(); }
+  function route() {
+    LAST = location.search; document.onkeydown = null;
+    var P = new URLSearchParams(location.search), w = P.get('w'), p = P.get('p'), v = P.get('vi');
+    if (LR && v) return LR.vi(v);
+    if (LR && p === 'so-tu') return LR.notebook();
+    if (LR && p === 'on-tap') return LR.review(!!P.get('them'));
+    if (LR && p === 'quiz') return LR.quiz();
+    if (LR && p === 'toeic') return LR.toeic(P.get('t'));
+    if (w) showWord(w); else showHome();
+  }
+  function wodFor(day) { return RICH.length ? RICH[(((day * 7919) % RICH.length) + RICH.length) % RICH.length] : null; }
+  function goVi(q) { sug.hidden = true; inp.blur(); history.pushState(null, '', '?vi=' + encodeURIComponent(q)); route(); window.scrollTo(0, 0); }
+  var LR = window.MD_LEARN ? window.MD_LEARN({ esc: esc, disp: disp, link: link, J: J, S: S, toast: toast, norm: norm, deaccent: deaccent, RICH: RICH, HAS: HAS, main: main, inp: inp, POSS: POSS, POSV: POSV, SPK: SPK, hw: hw, cards: cards, cardFrom: cardFrom, wod: wodFor }) : null;
   route();
 })();
