@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15s', date: '15/12/2026', title: 'Từ động vật và thiên nhiên', items: [
+    'Thêm 53 từ động vật, thiên nhiên và thời tiết hay gặp trong IELTS và phim tài liệu: pangolin (tê tê), narwhal (kỳ lân biển), water buffalo (trâu nước), sea turtle (rùa biển), lichen (địa y), flash flood (lũ quét), habitat loss (mất môi trường sống), camouflage, high tide, wildlife sanctuary… Có ghi chú các cặp dễ nhầm như caribou và reindeer, carp và koi.'
+  ] },
   { id: '2026-12-15r', date: '15/12/2026', title: 'Từ giao thông và lái xe', items: [
     'Thêm 32 từ giao thông, lái xe: traffic light (đèn giao thông), speed camera (camera bắn tốc độ), hard shoulder (làn dừng khẩn cấp), level crossing (chỗ chắn tàu), driving test, learner driver, hazard lights, electric vehicle, park and ride… Có ghi chú cách gọi khác nhau giữa Anh và Mỹ như spare tyre và spare tire.'
   ] },
