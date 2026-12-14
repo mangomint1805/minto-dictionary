@@ -1,0 +1,81 @@
+{
+  "w": "reproducible",
+  "uk": "/ˌriː.prəˈdʒuː.sə.bəl/",
+  "us": "/ˌriː.prəˈduː.sə.bəl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAN BE REPEATED",
+          "lv": "C2",
+          "def": "able to be done again with the same result, especially in a scientific test",
+          "vi": "có thể lặp lại (cho cùng kết quả)",
+          "ex": [
+            {
+              "en": "Good scientific results must be reproducible by other researchers.",
+              "vi": "Kết quả khoa học tốt phải lặp lại được bởi các nhà nghiên cứu khác."
+            },
+            {
+              "en": "The effect was small and not easily reproducible.",
+              "vi": "Hiệu ứng này nhỏ và không dễ lặp lại."
+            },
+            {
+              "en": "We need a reproducible method for testing the software.",
+              "vi": "Chúng ta cần một phương pháp kiểm thử phần mềm có thể lặp lại được."
+            }
+          ],
+          "col": [
+            {
+              "t": "reproducible + danh từ",
+              "w": [
+                "results",
+                "findings",
+                "method",
+                "experiment"
+              ]
+            },
+            {
+              "t": "trạng từ + reproducible",
+              "w": [
+                "easily",
+                "highly",
+                "fully"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CAN BE COPIED",
+          "lv": "C2",
+          "def": "able to be copied or printed again",
+          "vi": "có thể sao chép, có thể in lại",
+          "ex": [
+            {
+              "en": "The worksheets are reproducible for classroom use.",
+              "vi": "Các phiếu bài tập được phép sao chép để dùng trong lớp."
+            },
+            {
+              "en": "Very old photos are often not reproducible in good quality.",
+              "vi": "Ảnh rất cũ thường không thể in lại với chất lượng tốt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reproduce (v)",
+    "reproduction (n)",
+    "reproducibility (n)"
+  ],
+  "syn": [
+    "replicable",
+    "repeatable"
+  ],
+  "opp": [
+    "irreproducible",
+    "unrepeatable"
+  ]
+}

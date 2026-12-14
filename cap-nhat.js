@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  {"id": "2026-12-14-kenh-zz89", "date": "14/12/2026", "title": "Thêm 79 từ mới", "items": ["Thêm từ như refute, reinstate, reminiscent, reprieve, rejuvenate, repent.", "Thêm từ như repugnant, resurgence, resuscitate, revere, retroactive, requisite.", "Thêm từ như reverie, revulsion, rickety, rightfully, rostrum, rollover."]},
   {"id": "2026-12-14-kenh-zz88", "date": "14/12/2026", "title": "Thêm 86 từ mới", "items": ["Thêm từ như proverb, puberty, puny, pushover, psychic, purebred.", "Thêm từ như quandary, rebuke, rectify, recourse, recoup, red-handed.", "Gõ pyjama, re-elect hay recognized cũng ra đúng trang."]},
   {"id": "2026-12-14-kenh-zz87", "date": "14/12/2026", "title": "Thêm 78 từ mới", "items": ["Thêm từ như platitude, plaything, plush, pompous, pomelo, plant-based.", "Thêm từ như propensity, propriety, protrude, profusion, prepaid, preset.", "Gõ plow, pouf hay preventative cũng ra đúng trang."]},
   {"id": "2026-12-14-kenh-zz86", "date": "14/12/2026", "title": "Thêm 79 từ mới", "items": ["Thêm từ như pathetic, pastel, pariah, payoff, passable, pastor.", "Thêm từ như pinnacle, pivotal, placid, pious, pig-headed, pitch-dark.", "Gõ parlor, pita, pedlar hay PE cũng ra đúng trang."]},
