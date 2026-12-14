@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15n', date: '15/12/2026', title: 'Từ thể thao, phim, nhạc và nghệ thuật', items: [
+    'Thêm 45 từ thể thao và giải trí hay gặp khi xem bóng đá, đọc tin và nói chủ đề IELTS: penalty shoot-out (loạt sút luân lưu), clean sheet (giữ sạch lưới), hat-trick, World Cup, personal best, standing ovation (tràng vỗ tay đứng dậy), plot twist, special effects, watercolour… Nhiều từ có thêm nghĩa bóng như yellow card là lời cảnh cáo.'
+  ] },
   { id: '2026-12-15m', date: '15/12/2026', title: 'Từ du lịch, sân bay, khách sạn', items: [
     'Thêm 50 từ du lịch hay gặp ở sân bay, khách sạn và trong TOEIC: boarding gate (cửa ra máy bay), baggage allowance (hành lý miễn cước), package holiday (tour trọn gói), connecting flight, window seat, aisle seat, twin room, late checkout… Có ghi chú cách gọi khác nhau giữa Anh và Mỹ như return ticket và round-trip ticket.'
   ] },
