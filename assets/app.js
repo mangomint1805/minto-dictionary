@@ -69,6 +69,38 @@
   }
   document.addEventListener('click', function (e) { var b = e.target.closest('[data-say]'); if (b) say(b.getAttribute('data-say'), b.getAttribute('data-rg')); });
 
+  /* ---------- tìm gần giống: gõ thiếu từ, khác đại từ, sai chính tả nhẹ ---------- */
+  var STOPW = { a: 1, an: 1, the: 1, one: 1, "one's": 1, oneself: 1, yourself: 1, yourselves: 1, myself: 1, himself: 1, herself: 1, itself: 1, ourselves: 1, themselves: 1, someone: 1, "someone's": 1, somebody: 1, "somebody's": 1, something: 1, sb: 1, sth: 1, "sb's": 1, your: 1, my: 1, his: 1, her: 1, their: 1, our: 1, its: 1, you: 1, me: 1, him: 1, them: 1, us: 1 }, TOK = null, TOKK = null;
+  function toks(s) { return s.toLowerCase().replace(/[’]/g, "'").split(/[\s\-\/,.!?]+/).filter(function (t) { return t && !STOPW[t]; }); }
+  function lev(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    var p = [], q = [], c, i, j; for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) { c = [i]; var lo = i; for (j = 1; j <= b.length; j++) { c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], q[j - 2] + 1); if (c[j] < lo) lo = c[j]; } if (lo > max) return max + 1; q = p; p = c; }
+    return p[b.length];
+  }
+  function tokMatch(w, t, last) {
+    if (t === w) return 3;
+    if (last && w.length >= 2 && t.indexOf(w) === 0) return 2;
+    if (w.length >= 4 && t.length >= 4 && Math.abs(t.length - w.length) <= 3 && (t.indexOf(w) === 0 || w.indexOf(t) === 0)) return 2;
+    if (w.length >= 4) { var m = w.length >= 7 ? 2 : 1, d = lev(w, t, m); if (d <= m) return 3 - d; }
+    return 0;
+  }
+  function near(q, lim) {
+    var qw = toks(q); if (!qw.length || !RICH.length) return [];
+    if (!TOK) { TOK = {}; RICH.forEach(function (r, i) { toks(r[0]).forEach(function (t) { (TOK[t] || (TOK[t] = [])).push(i); }); }); TOKK = Object.keys(TOK); }
+    var F = window.MD_FORMS || {}, hit = {};
+    qw.forEach(function (w, k) {
+      var alt = F[w] && F[w] !== w ? F[w] : '', last = k === qw.length - 1, seenRow = {};
+      TOKK.forEach(function (t) { var m = Math.max(tokMatch(w, t, last), alt ? tokMatch(alt, t, false) : 0); if (!m) return; TOK[t].forEach(function (i) { if (seenRow[i]) return; seenRow[i] = 1; var h = hit[i] || (hit[i] = { n: 0, s: 0 }); h.n++; h.s += m; }); });
+    });
+    var need = qw.length >= 3 ? qw.length - 1 : qw.length, res = [];
+    Object.keys(hit).forEach(function (i) {
+      var h = hit[i], r = RICH[i], hn = toks(r[0]).length || 1, n = Math.min(h.n, hn);
+      if (n < need || qw.length === 1 && hn > 1) return;
+      res.push({ i: +i, sc: n * 3 + h.s - Math.max(0, hn - n) * 1.5 + (n === hn ? 2 : 0) - r[0].length / 100, lv: '  A1A2B1B2C1C2'.indexOf(r[1]) });
+    });
+    return res.sort(function (a, b) { return b.sc - a.sc || a.lv - b.lv; }).slice(0, lim || 8).map(function (x) { return RICH[x.i]; });
+  }
   /* ---------- gợi ý khi gõ ---------- */
   var inp = document.getElementById('q'), sug = document.getElementById('sug'), SEL = -1, LIST = [];
   function suggest() {
@@ -84,6 +116,7 @@
       RICH.forEach(function (r, i) { if (vre.test(VKC[i] || (VKC[i] = vkey(r[3])))) add(r[0], r[3], 1); });
       var dq = deaccent(q); if (out.length === n0 && dq === q) RICH.forEach(function (r) { if (deaccent(r[3].toLowerCase()).indexOf(dq) >= 0) add(r[0], r[3], 1); });
     }
+    if (out.length < 6 && q.length >= 4 && !/[^\x00-\x7f]/.test(q)) near(q, 8).forEach(function (r) { add(r[0], r[3], 1); });
     if (vn && LR && /[^\x00-\x7f]/.test(q)) out.unshift([q, '', 0, 'vi']); else if (LR && out.length < 4 && q.length > 2 && !HAS[q]) out.push([q, '', 0, 'vi']);
     LIST = out;
     sug.innerHTML = out.map(function (o, i) { if (o[3] === 'vi') return '<li role="option" id="sg' + i + '" data-vi="' + esc(o[0]) + '" class="tovi"><b>🔁 Tìm từ tiếng Anh có nghĩa “' + esc(o[0]) + '”</b></li>'; return item(o, i); }).join('');
@@ -250,7 +283,9 @@
       '<div class="basic">' + POS.map(function (p) { return '<p><em>' + esc(p[0]) + '</em> — ' + esc(p[1].join('; ')) + '</p>'; }).join('') + '</div>' + (bt && !showV() ? '</div>' : '') + '<p class="muted">Từ này hiện mới có nghĩa ngắn gọn, chưa có ví dụ. Khi gõ tìm, từ nào có nhãn <b>có ví dụ</b> là có đủ từng nghĩa, ví dụ kèm dịch, cấu trúc và từ hay đi kèm.</p></article>';
   }
   function renderMissing(w) {
-    main.innerHTML = '<div class="basic"><p><b>' + esc(w) + '</b> chưa có trong từ điển.</p><p class="muted">Kiểm tra lại chính tả, hoặc thử dạng gốc của từ (ví dụ: went → go, children → child).</p><p id="mvi"></p></div>';
+    main.innerHTML = '<div class="basic"><p><b>' + esc(w) + '</b> chưa có trong từ điển.</p><p class="muted">Kiểm tra lại chính tả, hoặc thử dạng gốc của từ (ví dụ: went → go, children → child).</p><p id="mnear"></p><p id="mvi"></p></div>';
+    var nr = /[^\x00-\x7f]/.test(w) ? [] : near(w, 6).filter(function (r) { return !bad(r[0]); });
+    if (nr.length) document.getElementById('mnear').innerHTML = 'Có phải em muốn tìm: ' + nr.map(function (r) { return '<a href="' + link(r[0]) + '">' + esc(disp(r[0])) + '</a>'; }).join(' · ');
     // gõ tiếng Việt không dấu (huy bo, cuoc hop) → thử tra ngược Việt → Anh
     if (LR) LR.viHits(w, function (R) { var el = document.getElementById('mvi'); if (!el || !(R.words.length + R.idioms.length)) return; if (/ /.test(w) && R.words.length && R.words[0].sc >= 80) { history.replaceState(null, '', '?vi=' + encodeURIComponent(w)); return LR.vi(w); } el.innerHTML = 'Hay em muốn tra nghĩa tiếng Việt? <a href="?vi=' + encodeURIComponent(w) + '">Tìm từ tiếng Anh có nghĩa “' + esc(w) + '” →</a>'; });
   }
