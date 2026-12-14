@@ -1,0 +1,85 @@
+{
+  "w": "alpha",
+  "uk": "/ˈæl.fə/",
+  "us": "/ˈæl.fə/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: alphas",
+      "senses": [
+        {
+          "gw": "SOFTWARE",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "an early version of a new product, especially software, that is tested inside the company before a beta version is given to users",
+          "vi": "bản alpha, phiên bản thử nghiệm nội bộ (phần mềm)",
+          "ex": [
+            {
+              "en": "The game is still in alpha, so expect lots of bugs.",
+              "vi": "Trò chơi vẫn đang ở giai đoạn alpha nên sẽ còn nhiều lỗi."
+            },
+            {
+              "en": "Only staff can test the alpha of the new app.",
+              "vi": "Chỉ nhân viên mới được thử bản alpha của ứng dụng mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "alpha + danh từ",
+              "w": [
+                "version",
+                "test",
+                "release",
+                "stage"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LETTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the first letter of the Greek alphabet (α)",
+          "vi": "chữ alpha (chữ cái đầu tiên của bảng chữ cái Hy Lạp)",
+          "ex": [
+            {
+              "en": "In maths, alpha is often used for an angle.",
+              "vi": "Trong toán học, alpha thường được dùng để ký hiệu một góc."
+            },
+            {
+              "en": "The Greek alphabet starts with alpha and beta.",
+              "vi": "Bảng chữ cái Hy Lạp bắt đầu bằng alpha và beta."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "alpha male",
+          "def": "the most powerful man or male animal in a group, or a man who behaves in a confident, controlling way",
+          "vi": "con đực đầu đàn; người đàn ông thích thống trị",
+          "ex": "The alpha male leads the group of gorillas."
+        },
+        {
+          "p": "the alpha and omega",
+          "def": "the beginning and the end; the most important part of something",
+          "vi": "cái bắt đầu và kết thúc; điều cốt lõi nhất",
+          "ex": "For him, money was the alpha and omega of business."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "alphabet (n)",
+    "beta (n)"
+  ],
+  "syn": [
+    "early version",
+    "prototype"
+  ],
+  "opp": [
+    "final version"
+  ],
+  "note": "Thứ tự thử nghiệm phần mềm: alpha (thử nội bộ) → beta (cho một số người dùng thử) → bản chính thức (release)."
+}
