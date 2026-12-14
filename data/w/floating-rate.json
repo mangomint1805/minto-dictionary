@@ -1,0 +1,57 @@
+{
+  "w": "floating-rate",
+  "uk": "/ˌfləʊ.tɪŋˈreɪt/",
+  "us": "/ˌfloʊ.t̬ɪŋˈreɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FINANCE",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "(of a loan, mortgage, bond, etc.) having an interest rate that can go up or down, following the rates in the market",
+          "vi": "(có) lãi suất thả nổi",
+          "ex": [
+            {
+              "en": "A floating-rate loan may become more expensive if interest rates rise.",
+              "vi": "Khoản vay lãi suất thả nổi có thể đắt hơn nếu lãi suất tăng."
+            },
+            {
+              "en": "Many homeowners switched from floating-rate to fixed-rate mortgages.",
+              "vi": "Nhiều chủ nhà đã chuyển từ khoản vay thế chấp lãi suất thả nổi sang lãi suất cố định."
+            },
+            {
+              "en": "The bank offers both fixed-rate and floating-rate deposits.",
+              "vi": "Ngân hàng có cả tiền gửi lãi suất cố định lẫn thả nổi."
+            }
+          ],
+          "col": [
+            {
+              "t": "floating-rate + danh từ",
+              "w": [
+                "loan",
+                "mortgage",
+                "bond",
+                "note",
+                "debt"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "float (v)",
+    "rate (n)"
+  ],
+  "syn": [
+    "variable-rate",
+    "adjustable-rate"
+  ],
+  "opp": [
+    "fixed-rate"
+  ]
+}
