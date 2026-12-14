@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15p', date: '15/12/2026', title: 'Từ nấu ăn và ẩm thực', items: [
+    'Thêm 39 từ nấu ăn, đồ bếp và món ăn: fish sauce (nước mắm), sticky rice (xôi, gạo nếp), spring roll (chả giò, nem rán), blanch (chần), rice cooker, pressure cooker, baking powder, balanced diet, meal prep… Có ghi chú cách gọi khác nhau giữa Anh và Mỹ như cornflour và cornstarch.'
+  ] },
   { id: '2026-12-15o', date: '15/12/2026', title: 'Từ công sở và nhân sự', items: [
     'Thêm 57 từ công sở hay gặp trong TOEIC Part 3, 4, 7 và email công việc: notice period (thời gian báo trước khi nghỉ việc), annual leave (nghỉ phép năm), job vacancy, probation period, line manager, fringe benefit, customer service, after-sales service, brand awareness… Có ghi chú cách nói khác nhau giữa Anh và Mỹ.'
   ] },
