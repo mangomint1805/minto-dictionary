@@ -1,0 +1,102 @@
+{
+  "w": "onshore",
+  "uk": "/ˌɒnˈʃɔːr/",
+  "us": "/ˌɑːnˈʃɔːr/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "ON LAND",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "on land, or happening on land rather than at sea",
+          "vi": "trên đất liền, trên bờ",
+          "ex": [
+            {
+              "en": "The company is building new onshore wind farms.",
+              "vi": "Công ty đang xây các trang trại điện gió trên đất liền."
+            },
+            {
+              "en": "Onshore oil fields are usually cheaper to develop.",
+              "vi": "Các mỏ dầu trên đất liền thường rẻ hơn để khai thác."
+            }
+          ],
+          "col": [
+            {
+              "t": "onshore + danh từ",
+              "w": [
+                "wind farm",
+                "wind",
+                "oil field",
+                "facility"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FROM THE SEA",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "(of wind) blowing from the sea towards the land",
+          "vi": "(gió) thổi từ biển vào bờ",
+          "ex": [
+            {
+              "en": "A strong onshore wind made the waves bigger.",
+              "vi": "Gió mạnh thổi từ biển vào làm sóng lớn hơn."
+            }
+          ]
+        },
+        {
+          "gw": "IN YOUR COUNTRY",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "based or done in your own country, not abroad",
+          "vi": "trong nước, không đặt ở nước ngoài",
+          "ex": [
+            {
+              "en": "The bank moved some services back to onshore call centres.",
+              "vi": "Ngân hàng chuyển một số dịch vụ về lại các tổng đài trong nước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "forms": "",
+      "senses": [
+        {
+          "gw": "ON LAND",
+          "lv": "C2",
+          "def": "on or towards the land",
+          "vi": "trên bờ, vào bờ",
+          "ex": [
+            {
+              "en": "The workers came onshore after two weeks on the oil rig.",
+              "vi": "Các công nhân lên bờ sau hai tuần làm việc trên giàn khoan."
+            },
+            {
+              "en": "The storm is expected to move onshore tonight.",
+              "vi": "Cơn bão dự kiến sẽ đổ bộ vào đất liền tối nay."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shore (n)",
+    "inshore (adj, adv)"
+  ],
+  "syn": [
+    "inland",
+    "on land",
+    "domestic"
+  ],
+  "opp": [
+    "offshore"
+  ]
+}
