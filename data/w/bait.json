@@ -1,0 +1,125 @@
+{
+  "w": "bait",
+  "uk": "/beɪt/",
+  "us": "/beɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FOR FISH/ANIMALS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "food put on a hook or in a trap to catch fish or animals",
+          "vi": "mồi (câu cá, bẫy thú)",
+          "ex": [
+            {
+              "en": "We used worms as bait.",
+              "vi": "Chúng tôi dùng giun làm mồi."
+            },
+            {
+              "en": "The fisherman put some fresh bait on his hook.",
+              "vi": "Người câu cá móc thêm mồi tươi vào lưỡi câu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bait",
+              "w": [
+                "use",
+                "put on",
+                "take"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TO ATTRACT PEOPLE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "something attractive that is offered to make people do something, often a trick",
+          "vi": "mồi nhử, chiêu dụ",
+          "ex": [
+            {
+              "en": "The free gift is just bait to get you to sign up.",
+              "vi": "Món quà miễn phí chỉ là mồi nhử để bạn đăng ký."
+            },
+            {
+              "en": "Low prices were used as bait to attract new customers.",
+              "vi": "Giá rẻ được dùng làm chiêu dụ khách hàng mới."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "take the bait",
+          "def": "to do what someone wants you to do after they have tricked or tempted you",
+          "vi": "mắc câu, cắn câu",
+          "ex": "He offered me a cheap deal, but I didn't take the bait."
+        },
+        {
+          "p": "rise to the bait",
+          "def": "to react angrily when someone is trying to annoy you on purpose",
+          "vi": "nổi nóng vì bị khích",
+          "ex": "She kept teasing him, but he didn't rise to the bait."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "baited, baited, baiting",
+      "senses": [
+        {
+          "gw": "PUT FOOD",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to put food on a hook or in a trap to catch fish or animals",
+          "vi": "móc mồi, đặt mồi",
+          "ex": [
+            {
+              "en": "He baited the hook with a small piece of bread.",
+              "vi": "Anh ấy móc một mẩu bánh mì nhỏ vào lưỡi câu."
+            },
+            {
+              "en": "The trap was baited with cheese.",
+              "vi": "Cái bẫy được đặt mồi bằng phô mai."
+            }
+          ],
+          "pat": [
+            "bait sth with sth"
+          ]
+        },
+        {
+          "gw": "ANNOY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to try to make someone angry by saying or doing things to annoy them on purpose",
+          "vi": "khích, chọc tức",
+          "ex": [
+            {
+              "en": "Stop baiting your brother!",
+              "vi": "Đừng chọc tức em con nữa!"
+            },
+            {
+              "en": "The journalists tried to bait the minister with difficult questions.",
+              "vi": "Các nhà báo cố khích bộ trưởng bằng những câu hỏi hóc búa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "clickbait (n)",
+    "baited (adj)"
+  ],
+  "syn": [
+    "lure",
+    "decoy",
+    "temptation"
+  ],
+  "opp": [],
+  "note": "Phân biệt: bait là mồi để dụ (cá, người); prey là con mồi bị săn. \"Chỗ cá cắn câu\" là take the bait."
+}

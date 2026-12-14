@@ -1,0 +1,43 @@
+{
+  "w": "ethical hacker",
+  "uk": "/ˌeθ.ɪ.kəl ˈhæk.ər/",
+  "us": "/ˌeθ.ɪ.kəl ˈhæk.ɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ethical hackers",
+      "senses": [
+        {
+          "gw": "COMPUTER SECURITY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a computer expert who is paid by a company to try to break into its systems, in order to find weak points before criminals do",
+          "vi": "hacker mũ trắng, chuyên gia kiểm thử bảo mật",
+          "ex": [
+            {
+              "en": "The bank hired an ethical hacker to test its new app.",
+              "vi": "Ngân hàng thuê một hacker mũ trắng để kiểm tra ứng dụng mới."
+            },
+            {
+              "en": "Ethical hackers found three serious problems in the website.",
+              "vi": "Các chuyên gia kiểm thử bảo mật đã tìm ra ba lỗi nghiêm trọng trên trang web."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ethical hacking (n)",
+    "hack (v)",
+    "hacker (n)"
+  ],
+  "syn": [
+    "white-hat hacker",
+    "penetration tester"
+  ],
+  "opp": [
+    "black-hat hacker"
+  ]
+}

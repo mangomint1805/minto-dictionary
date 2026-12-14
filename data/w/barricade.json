@@ -1,0 +1,79 @@
+{
+  "w": "barricade",
+  "uk": "/ˌbær.ɪˈkeɪd/",
+  "us": "/ˈber.ə.keɪd/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: barricades",
+      "senses": [
+        {
+          "gw": "BARRIER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a line of objects, vehicles, etc. put across a road or entrance to stop people getting past",
+          "vi": "chướng ngại vật, rào chắn",
+          "ex": [
+            {
+              "en": "Police put up barricades around the stadium.",
+              "vi": "Cảnh sát dựng rào chắn quanh sân vận động."
+            },
+            {
+              "en": "Protesters built barricades across the street.",
+              "vi": "Người biểu tình dựng chướng ngại vật chắn ngang đường."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + barricade",
+              "w": [
+                "put up",
+                "build",
+                "set up",
+                "remove"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "barricaded, barricaded, barricading",
+      "senses": [
+        {
+          "gw": "BLOCK",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to block a door, road, etc. with objects so that people cannot get in or out",
+          "vi": "chặn lại, dựng rào chắn",
+          "ex": [
+            {
+              "en": "She barricaded the door with a heavy table.",
+              "vi": "Cô ấy chặn cửa bằng một cái bàn nặng."
+            },
+            {
+              "en": "The workers barricaded themselves inside the factory.",
+              "vi": "Công nhân tự rào mình bên trong nhà máy."
+            }
+          ],
+          "pat": [
+            "barricade sth",
+            "barricade yourself in/inside (sth)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "barrier (n)"
+  ],
+  "syn": [
+    "barrier",
+    "roadblock",
+    "palisade",
+    "blockade"
+  ],
+  "opp": []
+}
