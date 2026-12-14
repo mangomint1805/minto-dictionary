@@ -273,7 +273,7 @@ window.MD_LEARN = function (A) {
   var TGP = null;
   function loadTags() {
     if (TGP) return TGP;
-    return (TGP = new Promise(function (res) { var s = document.createElement('script'); s.src = 'data/tags.js?v=1'; s.onload = function () { res(window.MD_TAGS || { slang: [], abbr: [] }); }; s.onerror = function () { TGP = null; res({ slang: [], abbr: [] }); }; document.head.appendChild(s); }));
+    return (TGP = new Promise(function (res) { var s = document.createElement('script'); s.src = 'data/tags.js?v=2'; s.onload = function () { res(window.MD_TAGS || { slang: [], abbr: [] }); }; s.onerror = function () { TGP = null; res({ slang: [], abbr: [] }); }; document.head.appendChild(s); }));
   }
   function tagList(kind) {
     var slang = kind === 'slang';
@@ -297,7 +297,7 @@ window.MD_LEARN = function (A) {
           if (g === 'w' && !x[2] || g === 's' && x[2] || g === 'msg' && !m || g === 'work' && m) return '';
           var txt = (w + ' ' + disp(w) + ' ' + x[1]).toLowerCase(); if (q && txt.indexOf(q) < 0 && A.deaccent(txt).indexOf(dq) < 0) return '';
           n++;
-          return '<li><a class="tw" href="' + link(w) + '">' + esc(disp(w)) + '</a><span class="lvl ' + esc(r[1]) + '">' + esc(r[1]) + '</span><em class="tpos">' + esc(r[2]) + '</em><span class="tm">' + esc(x[1]) + (x[2] ? '' : ' <i class="tas">· nghĩa lóng của từ thường</i>') + '</span><button type="button" class="star' + (C[w] ? ' on' : '') + '" data-sv="' + esc(w) + '" aria-label="' + (C[w] ? 'Đã lưu ' : 'Lưu ') + esc(w) + '" aria-pressed="' + !!C[w] + '">' + (C[w] ? '★' : '☆') + '</button></li>';
+          return '<li><a class="tw" href="' + link(w) + '">' + esc(disp(w)) + '</a><span class="lvl ' + esc(r[1]) + '">' + esc(r[1]) + '</span><em class="tpos">' + esc(r[2]) + '</em><span class="tm">' + esc(x[1]) + (x[2] ? '' : ' <i class="tas">· ' + (kind === 'abbr' ? 'cách viết tắt' : 'nghĩa lóng') + ' của từ thường</i>') + '</span><button type="button" class="star' + (C[w] ? ' on' : '') + '" data-sv="' + esc(w) + '" aria-label="' + (C[w] ? 'Đã lưu ' : 'Lưu ') + esc(w) + '" aria-pressed="' + !!C[w] + '">' + (C[w] ? '★' : '☆') + '</button></li>';
         }).join('') || '<li class="muted">Không có từ nào khớp.</li>';
         document.getElementById('tn').textContent = n + ' từ';
       }

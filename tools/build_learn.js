@@ -17,7 +17,7 @@ for (const r of RICH) {
   // trang Tiếng lóng / Viết tắt: [từ, nghĩa tiếng Việt của nghĩa lóng / viết tắt, cả mục có nhãn hay chỉ một nghĩa]
   for (const k of ['slang', 'abbr']) {
     if (d.tag === k) TG[k].push([d.w, r[3], 1]);
-    else if (!VULG.includes(d.tag)) { const s = [].concat(...d.entries.map(e => e.senses)).find(s => s.tag === k); if (s) TG[k].push([d.w, s.vi, 0]); }
+    else if (!VULG.includes(d.tag) && !d.entries.some(e => e.senses.some(s => s.tag === 'slur'))) { const s = [].concat(...d.entries.map(e => e.senses)).find(s => s.tag === k); if (s) TG[k].push([d.w, s.vi, 0]); }
   }
 }
 fs.writeFileSync(path.join(R, 'data/tags.js'), '/* Tạo bởi tools/build_learn.js — đừng sửa tay. Trang Tiếng lóng / Viết tắt: [từ, nghĩa, 1 = cả mục | 0 = một nghĩa] */\nwindow.MD_TAGS=' + JSON.stringify(TG) + ';\n');
