@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-14-kenh-zz32', date: '14/12/2026', title: 'Thêm 35 cụm từ và 26 từ còn đen', items: ['Thêm từ mới như bonfire, brazen, brusque, booze, brolly.', 'Thêm cụm từ như first aid box, five o\'clock shadow, fly off the shelves, focal point, flip a coin.', 'Mỗi mục có nghĩa tiếng Việt, ví dụ và phát âm Anh, Mỹ.'] },
   { id: '2026-12-14-kenh-zz31', date: '14/12/2026', title: 'Thêm 35 cụm từ và 28 từ còn đen', items: ['Thêm từ mới như bloke, bombshell, boisterous, bloodthirsty.', 'Thêm cụm từ như figure of speech, first come, first served, fight like cat and dog, far and away.', 'Mỗi mục có nghĩa tiếng Việt, ví dụ và phát âm Anh, Mỹ.'] },
   { id: '2026-12-14-kenh-zz30', date: '14/12/2026', title: 'Thêm 32 cụm từ và 25 từ mới', items: ['Thêm các cụm như "fait accompli", "fall on your feet", "expand your horizons", "every time".','Thêm các từ như "belligerent", "bequeath", "besotted", "beware", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz29', date: '14/12/2026', title: 'Thêm 39 cụm từ và 27 từ mới', items: ['Thêm các cụm như "earn a living", "empty nester", "eat crow", "English breakfast".','Thêm các từ như "bashful", "barricade", "bait", "battleground", có phát âm Anh và Mỹ.'] },
