@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15l', date: '15/12/2026', title: 'Từ giáo dục và học thuật', items: [
+    'Thêm 40 từ về trường lớp, đại học và viết bài học thuật: vocational school (trường dạy nghề), literature review (tổng quan tài liệu), tuition fees (học phí), GPA, alma mater, mock exam, critical thinking… Có ghi chú cách gọi khác nhau giữa Anh và Mỹ, như public school ở Anh là trường tư đắt tiền.'
+  ] },
   { id: '2026-12-15k', date: '15/12/2026', title: 'Từ chính trị và xã hội', items: [
     'Thêm 62 từ chính trị, xã hội hay gặp khi đọc báo và làm bài IELTS: opinion poll (cuộc thăm dò dư luận), welfare state (nhà nước phúc lợi), separation of powers (tam quyền phân lập), running mate, swing voter, pay gap, United Nations… Mỗi từ có nghĩa tiếng Việt, cấp độ, cách dùng, ví dụ và phát âm Anh, Mỹ.'
   ] },
