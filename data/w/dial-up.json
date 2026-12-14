@@ -1,0 +1,73 @@
+{
+  "w": "dial-up",
+  "uk": "/ˈdaɪ.əl.ʌp/",
+  "us": "/ˈdaɪ.əl.ʌp/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "INTERNET",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "using a telephone line to connect a computer to the internet, usually slowly",
+          "vi": "(kết nối) quay số qua đường dây điện thoại",
+          "ex": [
+            {
+              "en": "In the 1990s, most homes had a slow dial-up connection.",
+              "vi": "Vào những năm 1990, hầu hết các nhà đều dùng kết nối quay số chậm chạp."
+            },
+            {
+              "en": "I still remember the noise of the old dial-up modem.",
+              "vi": "Tôi vẫn nhớ tiếng kêu của chiếc modem quay số ngày xưa."
+            }
+          ],
+          "col": [
+            {
+              "t": "dial-up + danh từ",
+              "w": [
+                "connection",
+                "modem",
+                "access",
+                "internet"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "INTERNET",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "a way of connecting to the internet using a telephone line",
+          "vi": "internet quay số",
+          "ex": [
+            {
+              "en": "Back then we only had dial-up, so downloading a song took ages.",
+              "vi": "Hồi đó chúng tôi chỉ có internet quay số nên tải một bài hát mất cả buổi."
+            },
+            {
+              "en": "Some villages are still on dial-up.",
+              "vi": "Một số làng vẫn còn dùng internet quay số."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dial up (phrasal verb)",
+    "dial (n)",
+    "dial (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "broadband"
+  ],
+  "note": "Dial-up (có gạch nối) là tính từ/danh từ: a dial-up connection. Dial up (không gạch nối) là cụm động từ: dial up a number."
+}
