@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15t', date: '15/12/2026', title: 'Từ tâm lý, tính cách và thời trang', items: [
+    'Thêm 43 từ tâm lý, tính cách, quần áo và làm đẹp hay gặp khi nói IELTS và đọc TOEIC: people pleaser (người hay chiều lòng người khác), growth mindset (tư duy phát triển), body language, self-care, smart casual, black tie, fast fashion, crop top, puffer jacket, concealer (kem che khuyết điểm)… Có ghi chú cặp dễ nhầm Anh-Mỹ như dungarees và overalls, polo neck và turtleneck.'
+  ] },
   { id: '2026-12-15s', date: '15/12/2026', title: 'Từ động vật và thiên nhiên', items: [
     'Thêm 53 từ động vật, thiên nhiên và thời tiết hay gặp trong IELTS và phim tài liệu: pangolin (tê tê), narwhal (kỳ lân biển), water buffalo (trâu nước), sea turtle (rùa biển), lichen (địa y), flash flood (lũ quét), habitat loss (mất môi trường sống), camouflage, high tide, wildlife sanctuary… Có ghi chú các cặp dễ nhầm như caribou và reindeer, carp và koi.'
   ] },
