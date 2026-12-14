@@ -1,0 +1,85 @@
+{
+  "w": "market value",
+  "uk": "/ˌmɑː.kɪt ˈvæl.juː/",
+  "us": "/ˌmɑːr.kɪt ˈvæl.juː/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: market values",
+      "senses": [
+        {
+          "gw": "PRICE",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the price that something would sell for at a particular time if it were sold today",
+          "vi": "giá thị trường, giá trị thị trường",
+          "ex": [
+            {
+              "en": "The market value of our office building has doubled in ten years.",
+              "vi": "Giá trị thị trường của tòa văn phòng chúng tôi đã tăng gấp đôi trong mười năm."
+            },
+            {
+              "en": "The insurance will pay the market value of the car, not what you paid for it.",
+              "vi": "Bảo hiểm sẽ trả theo giá thị trường của chiếc xe, không phải số tiền bạn đã mua."
+            },
+            {
+              "en": "We sold the old machines below market value.",
+              "vi": "Chúng tôi đã bán các máy cũ thấp hơn giá thị trường."
+            }
+          ],
+          "pat": [
+            "at/above/below market value",
+            "the market value of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + market value",
+              "w": [
+                "have",
+                "increase",
+                "lose",
+                "estimate",
+                "assess"
+              ]
+            },
+            {
+              "t": "Tính từ + market value",
+              "w": [
+                "current",
+                "fair",
+                "total",
+                "full"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPANY",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "the total value of all of a company's shares",
+          "vi": "giá trị thị trường (của công ty), vốn hóa",
+          "ex": [
+            {
+              "en": "The bank's market value is now higher than its rival's.",
+              "vi": "Giá trị thị trường của ngân hàng giờ đã cao hơn đối thủ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "market (n, v)",
+    "value (n, v)"
+  ],
+  "syn": [
+    "market price",
+    "market capitalisation"
+  ],
+  "opp": [
+    "book value"
+  ],
+  "note": "market value là giá có thể bán được hiện nay, có thể khác giá đã mua (purchase price) hay giá ghi sổ (book value)."
+}

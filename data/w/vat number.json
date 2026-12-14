@@ -1,0 +1,57 @@
+{
+  "w": "vat number",
+  "show": "VAT number",
+  "uk": "/ˌviː.eɪˈtiː ˌnʌm.bər/",
+  "us": "/ˌviː.eɪˈtiː ˌnʌm.bɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: VAT numbers; cũng gọi: VAT registration number",
+      "senses": [
+        {
+          "gw": "COMPANY TAX NUMBER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a number given by the government to a business that is registered to charge VAT (a tax added to the price of goods and services); it is printed on invoices",
+          "vi": "mã số thuế VAT, mã số thuế giá trị gia tăng (của doanh nghiệp)",
+          "ex": [
+            {
+              "en": "Please include your company name and VAT number on every invoice.",
+              "vi": "Vui lòng ghi tên công ty và mã số thuế VAT trên mọi hóa đơn."
+            },
+            {
+              "en": "Business customers can enter their VAT number at checkout to get a tax invoice.",
+              "vi": "Khách hàng doanh nghiệp có thể nhập mã số thuế lúc thanh toán để nhận hóa đơn VAT."
+            },
+            {
+              "en": "Our accountant checked that the supplier's VAT number was valid.",
+              "vi": "Kế toán của chúng tôi đã kiểm tra mã số thuế của nhà cung cấp có hợp lệ không."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + VAT number",
+              "w": [
+                "provide",
+                "enter",
+                "include",
+                "check",
+                "register for"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "VAT (n)"
+  ],
+  "syn": [
+    "VAT registration number",
+    "tax ID"
+  ],
+  "opp": [],
+  "note": "VAT = value added tax (thuế giá trị gia tăng), đọc từng chữ V-A-T hoặc thành từ /væt/. Ở châu Âu và Anh, VAT number là mã số thuế của doanh nghiệp đăng ký thuế VAT; ở Việt Nam, \"mã số thuế\" của công ty thường được dịch là tax code hoặc tax identification number (TIN)."
+}

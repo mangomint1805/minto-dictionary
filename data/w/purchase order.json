@@ -1,0 +1,68 @@
+{
+  "w": "purchase order",
+  "uk": "/ˈpɜː.tʃəs ˌɔː.dər/",
+  "us": "/ˈpɝː.tʃəs ˌɔːr.dɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: purchase orders",
+      "senses": [
+        {
+          "gw": "DOCUMENT TO BUY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "an official document that a company sends to a supplier to order goods or services, showing what it wants, how many and at what price",
+          "vi": "đơn đặt hàng (chính thức của công ty), đơn mua hàng",
+          "ex": [
+            {
+              "en": "Please send us a purchase order before we ship the goods.",
+              "vi": "Vui lòng gửi cho chúng tôi đơn đặt hàng trước khi chúng tôi giao hàng."
+            },
+            {
+              "en": "The manager must approve every purchase order over $5,000.",
+              "vi": "Quản lý phải duyệt mọi đơn mua hàng trên 5.000 đô."
+            },
+            {
+              "en": "Could you include the purchase order number on your invoice?",
+              "vi": "Anh/chị có thể ghi số đơn đặt hàng lên hóa đơn được không?"
+            }
+          ],
+          "pat": [
+            "a purchase order for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + purchase order",
+              "w": [
+                "issue",
+                "send",
+                "approve",
+                "receive",
+                "process"
+              ]
+            },
+            {
+              "t": "purchase order + danh từ",
+              "w": [
+                "number",
+                "form"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "purchase (v)",
+    "purchaser (n)",
+    "order (n)"
+  ],
+  "syn": [
+    "order",
+    "PO"
+  ],
+  "opp": [],
+  "note": "Thường viết tắt là PO (đọc từng chữ P-O) trong email công việc: \"Please quote the PO number.\" Trình tự hay gặp trong TOEIC: purchase order (bên mua gửi) → invoice (bên bán gửi đòi tiền) → receipt (biên lai sau khi trả)."
+}

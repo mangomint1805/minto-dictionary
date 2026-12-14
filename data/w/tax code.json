@@ -1,0 +1,92 @@
+{
+  "w": "tax code",
+  "uk": "/ˈtæks ˌkəʊd/",
+  "us": "/ˈtæks ˌkoʊd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tax codes",
+      "senses": [
+        {
+          "gw": "TAX NUMBER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a number that the tax office gives to a person or company so that their taxes can be recorded (the usual English name for this in Vietnam)",
+          "vi": "mã số thuế",
+          "ex": [
+            {
+              "en": "Please write your company's tax code on the invoice request form.",
+              "vi": "Vui lòng ghi mã số thuế của công ty vào phiếu yêu cầu xuất hóa đơn."
+            },
+            {
+              "en": "New employees must give HR their personal tax code.",
+              "vi": "Nhân viên mới phải cung cấp mã số thuế cá nhân cho phòng nhân sự."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + tax code",
+              "w": [
+                "personal",
+                "company",
+                "corporate"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TAX LAWS",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "all the laws and rules about tax in a country",
+          "vi": "bộ luật thuế, hệ thống luật thuế",
+          "ex": [
+            {
+              "en": "The president promised to make the tax code simpler and fairer.",
+              "vi": "Tổng thống hứa sẽ làm cho hệ thống luật thuế đơn giản và công bằng hơn."
+            },
+            {
+              "en": "Big companies use gaps in the tax code to pay less tax.",
+              "vi": "Các công ty lớn lợi dụng kẽ hở trong luật thuế để đóng ít thuế hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + tax code",
+              "w": [
+                "simplify",
+                "reform",
+                "change"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UK: ON PAYSLIP",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(in the UK) a group of letters and numbers that tells an employer how much income tax to take from a worker's pay",
+          "vi": "mã thuế (trên phiếu lương ở Anh, cho biết mức trừ thuế)",
+          "ex": [
+            {
+              "en": "If your tax code is wrong, you might pay too much tax.",
+              "vi": "Nếu mã thuế của bạn bị sai, bạn có thể bị trừ thuế quá nhiều."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tax (n)",
+    "taxpayer (n)",
+    "taxation (n)"
+  ],
+  "syn": [
+    "tax identification number",
+    "TIN"
+  ],
+  "opp": [],
+  "note": "Ở Việt Nam, \"mã số thuế\" thường dịch là tax code (cũng gặp tax identification number, viết tắt TIN). Nhưng với người Mỹ, \"the tax code\" thường là bộ luật thuế, còn ở Anh tax code là mã trên phiếu lương; số định danh thuế cá nhân ở Anh/Mỹ là tax reference number / Taxpayer Identification Number."
+}
