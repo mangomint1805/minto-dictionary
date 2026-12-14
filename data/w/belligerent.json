@@ -1,0 +1,86 @@
+{
+  "w": "belligerent",
+  "uk": "/bəˈlɪdʒ.ər.ənt/",
+  "us": "/bəˈlɪdʒ.ɚ.ənt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "AGGRESSIVE",
+          "lv": "C2",
+          "def": "unfriendly and wanting to argue or fight",
+          "vi": "hung hăng, hiếu chiến, thích gây gổ",
+          "ex": [
+            {
+              "en": "He became belligerent after a few drinks.",
+              "vi": "Anh ta trở nên hung hăng sau vài ly rượu."
+            },
+            {
+              "en": "The manager's belligerent tone upset the whole team.",
+              "vi": "Giọng điệu gây gổ của người quản lý làm cả nhóm khó chịu."
+            }
+          ],
+          "col": [
+            {
+              "t": "belligerent + danh từ",
+              "w": [
+                "attitude",
+                "tone",
+                "mood",
+                "behaviour"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AT WAR",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "taking part in a war",
+          "vi": "tham chiến, đang có chiến tranh",
+          "ex": [
+            {
+              "en": "The belligerent countries finally agreed to talk.",
+              "vi": "Các nước tham chiến cuối cùng đã đồng ý đàm phán."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: belligerents",
+      "senses": [
+        {
+          "gw": "COUNTRY AT WAR",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a country or group that is fighting in a war",
+          "vi": "bên tham chiến",
+          "ex": [
+            {
+              "en": "Both belligerents claimed victory.",
+              "vi": "Cả hai bên tham chiến đều tuyên bố chiến thắng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "belligerence (n)",
+    "belligerently (adv)"
+  ],
+  "syn": [
+    "aggressive",
+    "hostile",
+    "warlike",
+    "confrontational"
+  ],
+  "opp": [
+    "peaceful",
+    "friendly"
+  ]
+}
