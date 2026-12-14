@@ -1,0 +1,64 @@
+{
+  "w": "ethernet",
+  "show": "Ethernet",
+  "uk": "/ˈiː.θə.net/",
+  "us": "/ˈiː.θɚ.net/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "CABLE NETWORK",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a common system for connecting computers and other devices to a network or the internet using cables",
+          "vi": "Ethernet, mạng có dây (cắm cáp mạng)",
+          "ex": [
+            {
+              "en": "For online games, Ethernet is more stable than wifi.",
+              "vi": "Khi chơi game online, mạng dây Ethernet ổn định hơn wifi."
+            },
+            {
+              "en": "Plug the Ethernet cable into the back of the router.",
+              "vi": "Cắm dây cáp mạng Ethernet vào phía sau bộ định tuyến."
+            },
+            {
+              "en": "This thin laptop doesn't have an Ethernet port, so you need an adapter.",
+              "vi": "Chiếc laptop mỏng này không có cổng Ethernet nên bạn cần bộ chuyển đổi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Ethernet + danh từ",
+              "w": [
+                "cable",
+                "port",
+                "connection",
+                "adapter"
+              ]
+            },
+            {
+              "t": "Động từ + Ethernet",
+              "w": [
+                "use",
+                "connect via",
+                "plug in"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "wired connection"
+  ],
+  "opp": [
+    "wifi",
+    "wireless"
+  ],
+  "note": "Viết hoa chữ E: Ethernet. Ở Việt Nam thường gọi là \"dây mạng\", \"cáp mạng\" hoặc \"dây LAN\". Đọc \"i-thơ-nét\" /ˈiː.θə.net/, chữ th là âm /θ/ (đặt lưỡi giữa hai răng)."
+}

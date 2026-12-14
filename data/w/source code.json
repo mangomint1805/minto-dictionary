@@ -1,0 +1,64 @@
+{
+  "w": "source code",
+  "uk": "/ˈsɔːs ˌkəʊd/",
+  "us": "/ˈsɔːrs ˌkoʊd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "COMPUTER PROGRAM",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the instructions of a computer program, written by a person in a programming language, before the computer changes them into a form it can run",
+          "vi": "mã nguồn",
+          "ex": [
+            {
+              "en": "The company has made the source code of its app public.",
+              "vi": "Công ty đã công khai mã nguồn ứng dụng của mình."
+            },
+            {
+              "en": "Hackers stole part of the game's source code.",
+              "vi": "Tin tặc đã đánh cắp một phần mã nguồn của trò chơi."
+            },
+            {
+              "en": "You can download the source code from GitHub.",
+              "vi": "Bạn có thể tải mã nguồn về từ GitHub."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + source code",
+              "w": [
+                "write",
+                "share",
+                "release",
+                "publish",
+                "leak"
+              ]
+            },
+            {
+              "t": "Tính từ + source code",
+              "w": [
+                "open",
+                "original",
+                "full"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "code (n, v)",
+    "open-source (adj)"
+  ],
+  "syn": [
+    "code"
+  ],
+  "opp": [],
+  "note": "Không đếm được: nói the source code / some source code, KHÔNG nói \"a source code\" hay \"source codes\". Open source (mã nguồn mở) = mã nguồn ai cũng xem và dùng được."
+}

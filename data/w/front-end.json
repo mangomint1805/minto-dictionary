@@ -1,0 +1,92 @@
+{
+  "w": "front-end",
+  "uk": "/ˌfrʌntˈend/",
+  "us": "/ˌfrʌntˈend/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "connected with the part of a website or app that users see and use, such as the pages, buttons and menus",
+          "vi": "(thuộc) front-end, phần giao diện phía người dùng",
+          "ex": [
+            {
+              "en": "He is a front-end developer at a game company.",
+              "vi": "Anh ấy là lập trình viên front-end ở một công ty game."
+            },
+            {
+              "en": "The front-end design was finished before the database was ready.",
+              "vi": "Phần thiết kế front-end xong trước khi cơ sở dữ liệu sẵn sàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "front-end + danh từ",
+              "w": [
+                "developer",
+                "design",
+                "code",
+                "development"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: front ends",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "the part of a website, app or computer system that users see and work with directly",
+          "vi": "front-end, phần giao diện (người dùng thấy)",
+          "ex": [
+            {
+              "en": "The front end is written in JavaScript.",
+              "vi": "Phần front-end được viết bằng JavaScript."
+            },
+            {
+              "en": "Our team builds the front end, and another team works on the server.",
+              "vi": "Nhóm chúng tôi làm phần front-end, còn một nhóm khác làm phần máy chủ."
+            }
+          ]
+        },
+        {
+          "gw": "OF A VEHICLE",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "the front part of a car or other vehicle",
+          "vi": "phần đầu xe",
+          "ex": [
+            {
+              "en": "The front end of the car was badly damaged in the crash.",
+              "vi": "Phần đầu xe bị hư nặng trong vụ va chạm."
+            },
+            {
+              "en": "There's a strange noise coming from the front end.",
+              "vi": "Có tiếng động lạ phát ra từ phía đầu xe."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "back-end (adj, n)",
+    "full-stack (adj)"
+  ],
+  "syn": [
+    "client side"
+  ],
+  "opp": [
+    "back-end"
+  ],
+  "note": "Cách viết: danh từ thường viết hai chữ rời (the front end), tính từ đứng trước danh từ thì có gạch nối (a front-end developer); cũng hay gặp viết liền \"frontend\". Ở Việt Nam dân IT nói thẳng \"front-end\" hoặc \"FE\". Front-end = phần người dùng nhìn thấy; back-end = phần chạy ngầm phía máy chủ."
+}

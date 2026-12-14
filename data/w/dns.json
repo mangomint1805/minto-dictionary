@@ -1,0 +1,65 @@
+{
+  "w": "dns",
+  "show": "DNS",
+  "uk": "/ˌdiː.enˈes/",
+  "us": "/ˌdiː.enˈes/",
+  "lv": "C1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: Domain Name System; cách đọc: từng chữ D-N-S",
+      "senses": [
+        {
+          "gw": "INTERNET SYSTEM",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "abbreviation for Domain Name System: the system that changes the website names people type, such as example.com, into the numbers (IP addresses) that computers use to find each other",
+          "vi": "DNS, hệ thống phân giải tên miền",
+          "ex": [
+            {
+              "en": "If websites won't load, try changing your DNS settings.",
+              "vi": "Nếu trang web không tải được, hãy thử đổi cài đặt DNS."
+            },
+            {
+              "en": "A DNS problem took several popular websites offline for hours.",
+              "vi": "Một sự cố DNS khiến nhiều trang web phổ biến bị sập hàng giờ."
+            },
+            {
+              "en": "The IT team updated the DNS so that the new website address works.",
+              "vi": "Đội IT đã cập nhật DNS để địa chỉ trang web mới hoạt động."
+            }
+          ],
+          "col": [
+            {
+              "t": "DNS + danh từ",
+              "w": [
+                "server",
+                "settings",
+                "error",
+                "record",
+                "lookup"
+              ]
+            },
+            {
+              "t": "Động từ + DNS",
+              "w": [
+                "change",
+                "set",
+                "update",
+                "configure"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "domain name (n)",
+    "IP address (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Đọc từng chữ D-N-S (\"đi-en-ét\"). Có thể hiểu DNS như \"danh bạ của internet\": bạn gõ tên trang web, DNS tìm ra địa chỉ IP tương ứng. Trong điện thoại Android có mục \"Private DNS\" (DNS riêng tư). Ở Việt Nam dùng nguyên chữ DNS, ví dụ \"đổi DNS\"."
+}

@@ -1,0 +1,65 @@
+{
+  "w": "captcha",
+  "show": "CAPTCHA",
+  "uk": "/ˈkæp.tʃə/",
+  "us": "/ˈkæp.tʃə/",
+  "lv": "B2",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: Completely Automated Public Turing test to tell Computers and Humans Apart; cách đọc: thành từ /ˈkæp.tʃə/ (\"cáp-chờ\"); số nhiều: CAPTCHAs",
+      "senses": [
+        {
+          "gw": "TEST",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a short test on a website, for example typing letters from a picture or choosing all the pictures with buses, that checks that you are a real person and not a computer program",
+          "vi": "mã CAPTCHA, bài kiểm tra xác minh bạn là người",
+          "ex": [
+            {
+              "en": "I had to complete a CAPTCHA before I could buy the tickets.",
+              "vi": "Tôi phải làm một bài CAPTCHA rồi mới mua được vé."
+            },
+            {
+              "en": "The letters in the CAPTCHA were so unclear that I failed it three times.",
+              "vi": "Chữ trong mã CAPTCHA mờ quá nên tôi sai ba lần liền."
+            },
+            {
+              "en": "The website added a CAPTCHA to stop robots from creating fake accounts.",
+              "vi": "Trang web đã thêm CAPTCHA để ngăn robot tạo tài khoản giả."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + CAPTCHA",
+              "w": [
+                "complete",
+                "solve",
+                "fill in",
+                "pass",
+                "fail"
+              ]
+            },
+            {
+              "t": "CAPTCHA + danh từ",
+              "w": [
+                "test",
+                "code",
+                "box",
+                "image"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "human verification",
+    "verification test"
+  ],
+  "opp": [],
+  "note": "CAPTCHA là chữ viết tắt nhưng hầu như không ai dùng dạng đầy đủ; đọc liền thành một từ \"cáp-chờ\" /ˈkæp.tʃə/, không đọc từng chữ. Có thể viết hoa CAPTCHA hoặc thường captcha. Ô \"I'm not a robot\" (Tôi không phải là người máy) cũng là một dạng CAPTCHA. Ở Việt Nam thường gọi nguyên là \"mã captcha\"."
+}

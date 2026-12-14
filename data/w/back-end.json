@@ -1,0 +1,92 @@
+{
+  "w": "back-end",
+  "uk": "/ˌbækˈend/",
+  "us": "/ˌbækˈend/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "connected with the part of a website or app that users do not see, such as the server (a powerful computer that stores and sends data) and the database",
+          "vi": "(thuộc) back-end, phần chạy ngầm phía máy chủ",
+          "ex": [
+            {
+              "en": "She is looking for a job as a back-end developer.",
+              "vi": "Cô ấy đang tìm việc làm lập trình viên back-end."
+            },
+            {
+              "en": "The bug was caused by a problem in the back-end code, not the app itself.",
+              "vi": "Lỗi do một vấn đề trong mã back-end gây ra, không phải do bản thân ứng dụng."
+            }
+          ],
+          "col": [
+            {
+              "t": "back-end + danh từ",
+              "w": [
+                "developer",
+                "system",
+                "code",
+                "server"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: back ends",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "lv": "C1",
+          "gram": "[C usually singular]",
+          "def": "the part of a website, app or computer system that stores and processes data and that users do not see",
+          "vi": "back-end, phần hệ thống phía sau (máy chủ, cơ sở dữ liệu)",
+          "ex": [
+            {
+              "en": "All customer orders are saved in the back end.",
+              "vi": "Tất cả đơn hàng của khách được lưu ở phần back-end."
+            },
+            {
+              "en": "The website looks fine, but the back end is very slow.",
+              "vi": "Trang web trông ổn, nhưng phần back-end chạy rất chậm."
+            }
+          ]
+        },
+        {
+          "gw": "OF A VEHICLE",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "the back part of a car or other vehicle",
+          "vi": "phần đuôi xe",
+          "ex": [
+            {
+              "en": "Someone hit the back end of my car in the car park.",
+              "vi": "Có người đâm vào đuôi xe tôi ở bãi đỗ."
+            },
+            {
+              "en": "The back end of the truck was full of boxes.",
+              "vi": "Phần sau của xe tải chất đầy thùng hàng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "front-end (adj, n)",
+    "full-stack (adj)"
+  ],
+  "syn": [
+    "server side"
+  ],
+  "opp": [
+    "front-end"
+  ],
+  "note": "Cách viết: danh từ thường viết hai chữ rời (the back end), tính từ trước danh từ có gạch nối (a back-end developer); cũng hay viết liền \"backend\". Dân IT Việt Nam nói thẳng \"back-end\" hoặc \"BE\". Back-end là phần chạy ngầm (máy chủ, dữ liệu), còn front-end là phần người dùng nhìn thấy."
+}

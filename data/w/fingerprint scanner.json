@@ -1,0 +1,65 @@
+{
+  "w": "fingerprint scanner",
+  "uk": "/ˈfɪŋ.ɡə.prɪnt ˌskæn.ər/",
+  "us": "/ˈfɪŋ.ɡɚ.prɪnt ˌskæn.ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: fingerprint scanners",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small part of a phone, computer or machine that reads the marks on your finger so that you can unlock it or show who you are",
+          "vi": "cảm biến vân tay, máy quét vân tay",
+          "ex": [
+            {
+              "en": "Place your thumb on the fingerprint scanner to unlock the phone.",
+              "vi": "Đặt ngón cái lên cảm biến vân tay để mở khóa điện thoại."
+            },
+            {
+              "en": "Staff check in every morning using the fingerprint scanner at the entrance.",
+              "vi": "Nhân viên chấm công mỗi sáng bằng máy quét vân tay ở lối vào."
+            },
+            {
+              "en": "The fingerprint scanner doesn't work well when my hands are wet.",
+              "vi": "Cảm biến vân tay không nhạy lắm khi tay tôi bị ướt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + fingerprint scanner",
+              "w": [
+                "use",
+                "touch",
+                "press",
+                "set up"
+              ]
+            },
+            {
+              "t": "Tính từ + fingerprint scanner",
+              "w": [
+                "in-display",
+                "built-in",
+                "side-mounted"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fingerprint (n)",
+    "scan (v)",
+    "scanner (n)"
+  ],
+  "syn": [
+    "fingerprint sensor",
+    "fingerprint reader"
+  ],
+  "opp": [],
+  "note": "Trên điện thoại hay gọi là fingerprint sensor; ở công ty, \"máy chấm công vân tay\" có thể nói fingerprint scanner hoặc fingerprint time clock. \"Mở khóa bằng vân tay\" = unlock (the phone) with your fingerprint. \"Cảm biến vân tay dưới màn hình\" = in-display fingerprint scanner."
+}

@@ -1,0 +1,53 @@
+{
+  "w": "full-stack",
+  "uk": "/ˌfʊlˈstæk/",
+  "us": "/ˌfʊlˈstæk/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "able to work on, or connected with, every part of a website or app, both the part users see (the front end) and the part that runs on the server (the back end)",
+          "vi": "full-stack (làm được cả front-end lẫn back-end)",
+          "ex": [
+            {
+              "en": "The start-up is hiring two full-stack developers.",
+              "vi": "Công ty khởi nghiệp đang tuyển hai lập trình viên full-stack."
+            },
+            {
+              "en": "He took an online course to become a full-stack engineer.",
+              "vi": "Anh ấy học một khóa trực tuyến để trở thành kỹ sư full-stack."
+            },
+            {
+              "en": "Full-stack skills are useful in small teams where everyone does a bit of everything.",
+              "vi": "Kỹ năng full-stack rất hữu ích trong các nhóm nhỏ, nơi mỗi người làm một chút mọi việc."
+            }
+          ],
+          "col": [
+            {
+              "t": "full-stack + danh từ",
+              "w": [
+                "developer",
+                "engineer",
+                "development",
+                "skills"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "front-end (adj, n)",
+    "back-end (adj, n)",
+    "stack (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong tin tuyển dụng IT: \"full-stack developer\" (lập trình viên full-stack). Ở Việt Nam thường giữ nguyên tiếng Anh. Có gạch nối khi đứng trước danh từ; cũng gặp cách viết \"full stack\"."
+}

@@ -1,0 +1,118 @@
+{
+  "w": "trojan",
+  "uk": "/ˈtrəʊ.dʒən/",
+  "us": "/ˈtroʊ.dʒən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: trojans",
+      "senses": [
+        {
+          "gw": "HARMFUL PROGRAM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a harmful computer program that looks useful or safe, so people install it, but which then lets someone else steal information from their computer or control it",
+          "vi": "trojan, mã độc Trojan (phần mềm độc hại ngụy trang thành phần mềm vô hại)",
+          "ex": [
+            {
+              "en": "The free game you downloaded was actually a trojan.",
+              "vi": "Trò chơi miễn phí bạn tải về thực ra là một mã độc Trojan."
+            },
+            {
+              "en": "IT support warned staff that a trojan was hidden in a fake invoice attachment.",
+              "vi": "Bộ phận IT cảnh báo nhân viên rằng có mã độc Trojan giấu trong tệp đính kèm hóa đơn giả."
+            },
+            {
+              "en": "The antivirus program found two trojans on my laptop.",
+              "vi": "Chương trình diệt virus tìm thấy hai mã độc Trojan trong laptop của tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + trojan",
+              "w": [
+                "download",
+                "install",
+                "detect",
+                "remove",
+                "spread"
+              ]
+            },
+            {
+              "t": "trojan + danh từ",
+              "w": [
+                "attack",
+                "infection",
+                "malware"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON FROM TROY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a person who lived in Troy, an ancient city in what is now Turkey",
+          "vi": "người thành Troy",
+          "ex": [
+            {
+              "en": "In the old story, the Trojans pulled a huge wooden horse into their city.",
+              "vi": "Trong câu chuyện cổ, người thành Troy kéo một con ngựa gỗ khổng lồ vào thành."
+            },
+            {
+              "en": "The Greeks fought the Trojans for ten years.",
+              "vi": "Người Hy Lạp đánh nhau với người thành Troy suốt mười năm."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "Trojan horse",
+          "def": "a harmful program that looks safe; or a person or thing that seems harmless but is used to attack a group from the inside",
+          "vi": "con ngựa thành Troy; mã độc Trojan; kẻ nội gián",
+          "ex": "Some experts called the cheap app a Trojan horse for collecting user data."
+        },
+        {
+          "p": "work like a Trojan",
+          "def": "(old-fashioned, Anh-Anh) to work very hard",
+          "vi": "làm việc cật lực",
+          "ex": "She worked like a Trojan to finish the report on time."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "OF TROY",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "connected with ancient Troy or the people who lived there",
+          "vi": "(thuộc) thành Troy",
+          "ex": [
+            {
+              "en": "We read about the Trojan War in our history class.",
+              "vi": "Chúng tôi đọc về cuộc chiến thành Troy trong giờ lịch sử."
+            },
+            {
+              "en": "The museum has an exhibition of Trojan gold.",
+              "vi": "Bảo tàng có một triển lãm vàng của thành Troy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "Troy (n)"
+  ],
+  "syn": [
+    "Trojan horse",
+    "malware",
+    "virus"
+  ],
+  "opp": [],
+  "note": "Thường viết hoa: Trojan (vì gốc là tên thành Troy), nhưng khi nói về mã độc cũng hay viết thường: trojan. Tên đầy đủ của mã độc là Trojan horse, lấy từ chuyện con ngựa gỗ thành Troy: bên ngoài là quà, bên trong giấu lính. Khác virus: trojan không tự lây sang máy khác mà lừa người dùng tự cài vào. Ở Việt Nam thường gọi nguyên là \"trojan\" hoặc \"mã độc\"."
+}

@@ -1,0 +1,60 @@
+{
+  "w": "data science",
+  "uk": "/ˈdeɪ.tə ˌsaɪ.əns/",
+  "us": "/ˈdeɪ.t̬ə ˌsaɪ.əns/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "SUBJECT",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the study of how to collect, organise and examine large amounts of data, using computers, maths and statistics, in order to find useful information and help people make decisions",
+          "vi": "khoa học dữ liệu",
+          "ex": [
+            {
+              "en": "She switched from accounting to data science and now works for a bank.",
+              "vi": "Cô ấy chuyển từ kế toán sang khoa học dữ liệu và giờ làm cho một ngân hàng."
+            },
+            {
+              "en": "Many universities now offer degrees in data science.",
+              "vi": "Nhiều trường đại học hiện có ngành khoa học dữ liệu."
+            },
+            {
+              "en": "Data science helps the company understand why customers cancel their orders.",
+              "vi": "Khoa học dữ liệu giúp công ty hiểu vì sao khách hàng huỷ đơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + data science",
+              "w": [
+                "study",
+                "work in",
+                "use"
+              ]
+            },
+            {
+              "t": "data science + danh từ",
+              "w": [
+                "degree",
+                "course",
+                "team",
+                "skills"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "data scientist (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Người làm nghề này là data scientist (nhà khoa học dữ liệu); gần nghĩa nhưng khác: data analyst (chuyên viên phân tích dữ liệu, thường làm báo cáo, số liệu). Ở Việt Nam hay nói \"data science\", \"ngành khoa học dữ liệu\"."
+}

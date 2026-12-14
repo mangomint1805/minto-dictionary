@@ -1,0 +1,64 @@
+{
+  "w": "vpn",
+  "show": "VPN",
+  "uk": "/ˌviː.piːˈen/",
+  "us": "/ˌviː.piːˈen/",
+  "lv": "B2",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: virtual private network; cách đọc: từng chữ V-P-N; số nhiều: VPNs",
+      "senses": [
+        {
+          "gw": "PRIVATE CONNECTION",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "abbreviation for 'virtual private network': a service that hides and protects your internet connection, so that you can use the internet more safely or connect to your company's network from outside the office",
+          "vi": "VPN, mạng riêng ảo",
+          "ex": [
+            {
+              "en": "You need to connect to the company VPN before you can open files from home.",
+              "vi": "Bạn cần kết nối VPN của công ty trước khi mở được tệp từ nhà."
+            },
+            {
+              "en": "Using a VPN on public Wi-Fi makes it harder for others to see what you do online.",
+              "vi": "Dùng VPN khi kết nối Wi-Fi công cộng khiến người khác khó thấy bạn làm gì trên mạng."
+            },
+            {
+              "en": "The IT team will email you the VPN settings tomorrow.",
+              "vi": "Bộ phận IT sẽ gửi email cài đặt VPN cho bạn vào ngày mai."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + VPN",
+              "w": [
+                "use",
+                "connect to",
+                "turn on",
+                "set up",
+                "install"
+              ]
+            },
+            {
+              "t": "VPN + danh từ",
+              "w": [
+                "connection",
+                "service",
+                "app",
+                "settings"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "virtual private network"
+  ],
+  "opp": [],
+  "note": "VPN = virtual private network (mạng riêng ảo). Đọc từng chữ \"vi-pi-en\". Ở Việt Nam người ta gần như luôn nói \"VPN\" chứ ít nói \"mạng riêng ảo\". Dùng được trong email công việc và tin tức công nghệ. Nói connect to a VPN / use a VPN (có \"a\"), hoặc the company VPN."
+}

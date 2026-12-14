@@ -1,0 +1,47 @@
+{
+  "w": "data mining",
+  "uk": "/ˈdeɪ.tə ˌmaɪ.nɪŋ/",
+  "us": "/ˈdeɪ.t̬ə ˌmaɪ.nɪŋ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "FINDING PATTERNS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the process of using computers to search through very large amounts of data to find patterns or useful information, for example about what customers buy",
+          "vi": "khai phá dữ liệu",
+          "ex": [
+            {
+              "en": "The shop uses data mining to find out which products are often bought together.",
+              "vi": "Cửa hàng dùng khai phá dữ liệu để biết sản phẩm nào hay được mua cùng nhau."
+            },
+            {
+              "en": "Banks use data mining to spot unusual payments that might be fraud.",
+              "vi": "Ngân hàng dùng khai phá dữ liệu để phát hiện các giao dịch bất thường có thể là gian lận."
+            }
+          ],
+          "col": [
+            {
+              "t": "data mining + danh từ",
+              "w": [
+                "technique",
+                "tool",
+                "software"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mine (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "\"mining\" ở đây là \"đào, khai thác\" (như khai thác mỏ), nghĩa bóng là đào tìm thông tin trong dữ liệu. Đừng nhầm với crypto mining (đào tiền ảo)."
+}

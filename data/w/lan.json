@@ -1,0 +1,65 @@
+{
+  "w": "lan",
+  "show": "LAN",
+  "uk": "/læn/",
+  "us": "/læn/",
+  "lv": "C1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: local area network; cách đọc: thành từ /læn/ hoặc từng chữ L-A-N; số nhiều: LANs",
+      "senses": [
+        {
+          "gw": "NETWORK",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "abbreviation for local area network: a group of computers and devices in one building or area, such as an office or a school, that are connected so they can share files, printers and an internet connection",
+          "vi": "mạng LAN, mạng cục bộ",
+          "ex": [
+            {
+              "en": "All the computers in the office are connected to the same LAN.",
+              "vi": "Tất cả máy tính trong văn phòng được nối vào cùng một mạng LAN."
+            },
+            {
+              "en": "We played the game over a LAN at my friend's house.",
+              "vi": "Chúng tôi chơi game qua mạng LAN ở nhà bạn tôi."
+            },
+            {
+              "en": "The shared printer only works if you are on the company LAN.",
+              "vi": "Máy in dùng chung chỉ hoạt động khi bạn ở trong mạng LAN của công ty."
+            }
+          ],
+          "col": [
+            {
+              "t": "LAN + danh từ",
+              "w": [
+                "cable",
+                "port",
+                "connection",
+                "party"
+              ]
+            },
+            {
+              "t": "Động từ + LAN",
+              "w": [
+                "connect to",
+                "set up",
+                "be on"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "local network",
+    "intranet"
+  ],
+  "opp": [
+    "WAN"
+  ],
+  "note": "LAN = local area network (mạng cục bộ). Thường đọc liền như một từ /læn/ (\"len\"). \"Dây LAN\" tiếng Anh nói là an Ethernet cable hoặc a network cable (LAN cable cũng hiểu được). Mạng trên diện rộng (nối nhiều thành phố) là WAN = wide area network. LAN party là buổi tụ tập mang máy tính đến chơi game cùng nhau."
+}

@@ -1,0 +1,57 @@
+{
+  "w": "two-factor authentication",
+  "uk": "/ˌtuː.fæk.tər ɔːˌθen.tɪˈkeɪ.ʃən/",
+  "us": "/ˌtuː.fæk.tɚ ɑːˌθen.t̬əˈkeɪ.ʃən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được; viết tắt: 2FA",
+      "senses": [
+        {
+          "gw": "LOGGING IN",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a way of protecting an account in which you must give two different things to log in, usually your password and a code sent to your phone",
+          "vi": "xác thực hai yếu tố, xác thực hai lớp",
+          "ex": [
+            {
+              "en": "Turn on two-factor authentication to keep your email account safe.",
+              "vi": "Hãy bật xác thực hai yếu tố để giữ an toàn cho tài khoản email."
+            },
+            {
+              "en": "With two-factor authentication, a hacker needs your phone as well as your password.",
+              "vi": "Khi có xác thực hai yếu tố, tin tặc cần cả điện thoại của bạn chứ không chỉ mật khẩu."
+            },
+            {
+              "en": "All staff must set up two-factor authentication by the end of the month.",
+              "vi": "Tất cả nhân viên phải cài đặt xác thực hai yếu tố trước cuối tháng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + two-factor authentication",
+              "w": [
+                "turn on",
+                "enable",
+                "set up",
+                "use",
+                "turn off"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "authenticate (v)",
+    "authentication (n)"
+  ],
+  "syn": [
+    "2FA",
+    "two-step verification"
+  ],
+  "opp": [],
+  "note": "Viết tắt 2FA (đọc \"two-F-A\"). Ở Việt Nam hay gọi là \"xác thực 2 lớp\" hoặc \"bảo mật 2 lớp\". Mã gửi về điện thoại thường gọi là OTP (one-time password, mật khẩu dùng một lần). Chú ý chính tả: authentication (có \"th\"), đọc /ɔːˌθen.tɪˈkeɪ.ʃən/."
+}

@@ -1,0 +1,68 @@
+{
+  "w": "ui",
+  "show": "UI",
+  "uk": "/ˌjuːˈaɪ/",
+  "us": "/ˌjuːˈaɪ/",
+  "lv": "C1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: user interface; cách đọc: từng chữ U-I /ˌjuːˈaɪ/",
+      "senses": [
+        {
+          "gw": "SCREEN DESIGN",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "abbreviation for 'user interface'; the way an app, website or computer program looks on the screen, including the buttons, menus and icons that you use to control it",
+          "vi": "giao diện người dùng, UI",
+          "ex": [
+            {
+              "en": "The new version of the app has a much cleaner UI.",
+              "vi": "Phiên bản mới của ứng dụng có giao diện gọn gàng hơn nhiều."
+            },
+            {
+              "en": "We are looking for a designer to improve the UI of our online shop.",
+              "vi": "Chúng tôi đang tìm một nhà thiết kế để cải thiện giao diện cửa hàng trực tuyến của mình."
+            },
+            {
+              "en": "Users complained that the UI was confusing on small screens.",
+              "vi": "Người dùng phàn nàn rằng giao diện khó hiểu trên màn hình nhỏ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + UI",
+              "w": [
+                "simple",
+                "clean",
+                "user-friendly",
+                "confusing",
+                "new"
+              ]
+            },
+            {
+              "t": "UI + danh từ",
+              "w": [
+                "design",
+                "designer",
+                "element",
+                "update"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "interface (n)",
+    "user (n)"
+  ],
+  "syn": [
+    "user interface",
+    "interface"
+  ],
+  "opp": [],
+  "note": "UI = user interface (giao diện người dùng). Đọc từng chữ \"diu-ai\" /ˌjuːˈaɪ/. Ở Việt Nam dân IT và người làm thiết kế thường nói thẳng \"UI\" (UI designer, thiết kế UI). Đừng nhầm UI với UX: UI là phần NHÌN THẤY (nút, màu, bố cục), UX (user experience) là CẢM GIÁC khi dùng (dễ hay khó, nhanh hay chậm). Hay đi đôi thành \"UI/UX\"."
+}

@@ -1,0 +1,65 @@
+{
+  "w": "api",
+  "show": "API",
+  "uk": "/ˌeɪ.piːˈaɪ/",
+  "us": "/ˌeɪ.piːˈaɪ/",
+  "lv": "C1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: application programming interface; cách đọc: từng chữ A-P-I /ˌeɪ.piːˈaɪ/; số nhiều: APIs",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "abbreviation for 'application programming interface'; a set of rules that lets one computer program get information or services from another",
+          "vi": "API, giao diện lập trình ứng dụng",
+          "ex": [
+            {
+              "en": "The weather app gets its data through a free API.",
+              "vi": "Ứng dụng thời tiết lấy dữ liệu qua một API miễn phí."
+            },
+            {
+              "en": "Developers can use our API to add payments to their websites.",
+              "vi": "Lập trình viên có thể dùng API của chúng tôi để thêm chức năng thanh toán vào trang web."
+            },
+            {
+              "en": "The company announced that it will start charging for access to its API.",
+              "vi": "Công ty thông báo sẽ bắt đầu thu phí truy cập API của mình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + API",
+              "w": [
+                "use",
+                "call",
+                "build",
+                "access",
+                "connect to"
+              ]
+            },
+            {
+              "t": "API + danh từ",
+              "w": [
+                "key",
+                "access",
+                "call",
+                "documentation"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "interface (n)",
+    "application (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "API = application programming interface (giao diện lập trình ứng dụng). Đọc từng chữ \"ây-pi-ai\". Ở Việt Nam hầu như ai cũng nói thẳng \"API\", ít khi dịch. Gặp nhiều trong tin công nghệ (ví dụ các công ty AI bán quyền dùng API). \"API key\" là mã khóa riêng để dùng API, phải giữ bí mật như mật khẩu."
+}

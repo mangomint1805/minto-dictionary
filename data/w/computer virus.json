@@ -1,0 +1,67 @@
+{
+  "w": "computer virus",
+  "uk": "/kəmˈpjuː.tə ˌvaɪə.rəs/",
+  "us": "/kəmˈpjuː.t̬ɚ ˌvaɪ.rəs/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: computer viruses",
+      "senses": [
+        {
+          "gw": "HARMFUL PROGRAM",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a program that secretly gets into a computer, copies itself to other computers, and damages files or stops the computer working properly",
+          "vi": "vi rút máy tính",
+          "ex": [
+            {
+              "en": "My computer was very slow because it had a computer virus.",
+              "vi": "Máy tính của tôi chạy rất chậm vì bị nhiễm vi rút máy tính."
+            },
+            {
+              "en": "Never open attachments from people you don't know – they may contain a computer virus.",
+              "vi": "Đừng bao giờ mở tệp đính kèm từ người lạ – chúng có thể chứa vi rút máy tính."
+            },
+            {
+              "en": "The computer virus spread to every laptop in the office within an hour.",
+              "vi": "Con vi rút máy tính lây sang mọi laptop trong văn phòng chỉ trong một giờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + computer virus",
+              "w": [
+                "get",
+                "catch",
+                "spread",
+                "detect",
+                "remove"
+              ]
+            },
+            {
+              "t": "computer virus + động từ",
+              "w": [
+                "spread",
+                "infect",
+                "attack",
+                "delete"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "virus (n)",
+    "antivirus (adj)",
+    "infect (v)"
+  ],
+  "syn": [
+    "virus",
+    "malware"
+  ],
+  "opp": [],
+  "note": "Hay nói ngắn là virus. \"Máy bị nhiễm virus\" = my computer has got a virus / my computer is infected with a virus (nhớ có a hoặc dùng infected with). Số nhiều là viruses, KHÔNG phải \"viri\". Phần mềm diệt virus = antivirus software. Phân biệt: virus tự lây sang máy khác; trojan giả làm phần mềm tốt để người dùng tự cài; malware là tên gọi chung cho mọi phần mềm độc hại."
+}

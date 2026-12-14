@@ -1,0 +1,62 @@
+{
+  "w": "data centre",
+  "uk": "/ˈdeɪ.tə ˌsen.tər/",
+  "us": "/ˈdeɪ.t̬ə ˌsen.t̬ɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: data centres; Anh-Mỹ: data center",
+      "senses": [
+        {
+          "gw": "BUILDING",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a building or large room full of servers (powerful computers) that store data and run websites, apps and online services for companies",
+          "vi": "trung tâm dữ liệu",
+          "ex": [
+            {
+              "en": "The company is building a new data centre near the city to support its online services.",
+              "vi": "Công ty đang xây một trung tâm dữ liệu mới gần thành phố để phục vụ các dịch vụ trực tuyến."
+            },
+            {
+              "en": "A power cut at the data centre took the website offline for three hours.",
+              "vi": "Mất điện ở trung tâm dữ liệu khiến trang web ngừng hoạt động ba tiếng."
+            },
+            {
+              "en": "Data centres use a huge amount of electricity to keep their computers cool.",
+              "vi": "Các trung tâm dữ liệu dùng rất nhiều điện để làm mát máy tính."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + data centre",
+              "w": [
+                "build",
+                "run",
+                "operate",
+                "open"
+              ]
+            },
+            {
+              "t": "Tính từ + data centre",
+              "w": [
+                "large",
+                "new",
+                "secure"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "data (n)"
+  ],
+  "syn": [
+    "server farm"
+  ],
+  "opp": [],
+  "note": "Anh-Anh viết data centre, Anh-Mỹ viết data center (đuôi -re/-er như centre/center). \"data\" đọc /ˈdeɪ.tə/ (phổ biến) hoặc /ˈdɑː.tə/, /ˈdæt.ə/."
+}

@@ -1,0 +1,58 @@
+{
+  "w": "deep learning",
+  "uk": "/ˌdiːp ˈlɜː.nɪŋ/",
+  "us": "/ˌdiːp ˈlɝː.nɪŋ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "AI METHOD",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "a type of machine learning in which computers learn from very large amounts of data using many layers of artificial neural networks (systems that work a little like the human brain)",
+          "vi": "học sâu",
+          "ex": [
+            {
+              "en": "Deep learning helps phones recognise faces in photos.",
+              "vi": "Học sâu giúp điện thoại nhận diện khuôn mặt trong ảnh."
+            },
+            {
+              "en": "The hospital is testing a deep learning system that can spot early signs of disease in X-rays.",
+              "vi": "Bệnh viện đang thử một hệ thống học sâu có thể phát hiện dấu hiệu bệnh sớm trên phim X-quang."
+            },
+            {
+              "en": "He took an online course in deep learning.",
+              "vi": "Anh ấy học một khoá trực tuyến về học sâu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + deep learning",
+              "w": [
+                "use",
+                "apply",
+                "study"
+              ]
+            },
+            {
+              "t": "deep learning + danh từ",
+              "w": [
+                "model",
+                "system",
+                "algorithm",
+                "technique"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "Quan hệ các khái niệm: artificial intelligence (AI) > machine learning (học máy) > deep learning (học sâu). Không đếm được, không dùng \"a\". Ở Việt Nam dân IT hay nói luôn \"deep learning\"."
+}

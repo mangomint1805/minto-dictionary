@@ -1,0 +1,53 @@
+{
+  "w": "adware",
+  "uk": "/ˈæd.weər/",
+  "us": "/ˈæd.wer/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "UNWANTED ADS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "software that shows unwanted advertisements on your computer or phone, often installed without you knowing together with a free program or app",
+          "vi": "phần mềm quảng cáo",
+          "ex": [
+            {
+              "en": "My laptop kept showing pop-up ads, and the technician found adware on it.",
+              "vi": "Laptop tôi cứ hiện quảng cáo bật lên, và thợ kỹ thuật tìm thấy phần mềm quảng cáo trong máy."
+            },
+            {
+              "en": "Be careful with free apps, because some of them contain adware.",
+              "vi": "Hãy cẩn thận với ứng dụng miễn phí vì một số có chứa phần mềm quảng cáo."
+            },
+            {
+              "en": "Run a security scan to remove any adware.",
+              "vi": "Hãy chạy quét bảo mật để gỡ mọi phần mềm quảng cáo."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + adware",
+              "w": [
+                "remove",
+                "install",
+                "detect",
+                "block"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "advertisement (n)",
+    "software (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Giống software, malware, spyware: adware KHÔNG đếm được, không nói \"an adware\" hay \"adwares\". Ở Việt Nam hay gọi luôn là \"adware\". Họ từ đuôi -ware: malware (phần mềm độc hại), spyware (phần mềm gián điệp), adware (phần mềm quảng cáo)."
+}

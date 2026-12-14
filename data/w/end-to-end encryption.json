@@ -1,0 +1,65 @@
+{
+  "w": "end-to-end encryption",
+  "uk": "/ˌend.tʊˌend ɪnˈkrɪp.ʃən/",
+  "us": "/ˌend.təˌend ɪnˈkrɪp.ʃən/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "PRIVATE MESSAGES",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a way of protecting messages, calls or files so that only the person sending them and the person receiving them can read them, and not even the company that runs the service",
+          "vi": "mã hóa đầu cuối",
+          "ex": [
+            {
+              "en": "Messages in this chat app are protected by end-to-end encryption.",
+              "vi": "Tin nhắn trong ứng dụng chat này được bảo vệ bằng mã hóa đầu cuối."
+            },
+            {
+              "en": "Our video calls use end-to-end encryption, so nobody else can listen in.",
+              "vi": "Cuộc gọi video của chúng tôi dùng mã hóa đầu cuối nên không ai khác nghe lén được."
+            },
+            {
+              "en": "The company says it will add end-to-end encryption to all private messages next year.",
+              "vi": "Công ty cho biết sẽ thêm mã hóa đầu cuối cho mọi tin nhắn riêng vào năm sau."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + end-to-end encryption",
+              "w": [
+                "use",
+                "offer",
+                "support",
+                "add",
+                "turn on"
+              ]
+            },
+            {
+              "t": "be + V3 + by end-to-end encryption",
+              "w": [
+                "protected",
+                "secured"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "end-to-end encrypted (adj)",
+    "encrypt (v)",
+    "encryption (n)",
+    "decrypt (v)"
+  ],
+  "syn": [
+    "E2EE"
+  ],
+  "opp": [],
+  "note": "Viết có hai dấu gạch nối: end-to-end. Tính từ là end-to-end encrypted: \"This chat is end-to-end encrypted.\" (Cuộc trò chuyện này được mã hóa đầu cuối). Viết tắt trong tin công nghệ: E2EE. Ở Việt Nam hay gọi \"mã hóa đầu cuối\" hoặc giữ nguyên tiếng Anh trên cài đặt ứng dụng."
+}

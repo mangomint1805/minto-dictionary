@@ -1,0 +1,50 @@
+{
+  "w": "llm",
+  "show": "LLM",
+  "uk": "/ˌel.elˈem/",
+  "us": "/ˌel.elˈem/",
+  "lv": "C1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: large language model; cách đọc: từng chữ L-L-M; số nhiều: LLMs",
+      "senses": [
+        {
+          "gw": "AI SYSTEM",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "abbreviation for 'large language model': an artificial intelligence system that has learned from a huge amount of text and can understand and write language",
+          "vi": "mô hình ngôn ngữ lớn, LLM",
+          "ex": [
+            {
+              "en": "Most AI chatbots today are powered by an LLM.",
+              "vi": "Phần lớn chatbot AI hiện nay chạy bằng một LLM."
+            },
+            {
+              "en": "Our team is testing several LLMs to see which one writes the best reports.",
+              "vi": "Nhóm chúng tôi đang thử vài LLM để xem cái nào viết báo cáo tốt nhất."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + LLM",
+              "w": [
+                "train",
+                "use",
+                "test",
+                "run"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "large language model"
+  ],
+  "opp": [],
+  "note": "LLM = large language model (mô hình ngôn ngữ lớn). Đọc từng chữ \"el-el-em\"; trước LLM dùng \"an\" vì chữ L đọc bắt đầu bằng nguyên âm: an LLM. Hay gặp trong tin tức công nghệ và môi trường IT; trong bài thi hoặc văn bản cho người ngoài ngành nên viết đầy đủ ở lần đầu."
+}

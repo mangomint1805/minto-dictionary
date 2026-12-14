@@ -1,0 +1,65 @@
+{
+  "w": "ip address",
+  "show": "IP address",
+  "uk": "/ˌaɪˈpiː əˌdres/",
+  "us": "/ˌaɪˈpiː ˌæd.res/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: IP addresses",
+      "senses": [
+        {
+          "gw": "NUMBER",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a set of numbers that names a particular computer or device on the internet or on a network, for example 192.168.1.1",
+          "vi": "địa chỉ IP",
+          "ex": [
+            {
+              "en": "To fix the problem, IT support asked me for my computer's IP address.",
+              "vi": "Để sửa lỗi, bộ phận IT hỏi tôi địa chỉ IP của máy tính."
+            },
+            {
+              "en": "A VPN hides your real IP address from the websites you visit.",
+              "vi": "VPN che địa chỉ IP thật của bạn với các trang web bạn truy cập."
+            },
+            {
+              "en": "The bank blocked logins from that IP address after several failed attempts.",
+              "vi": "Ngân hàng chặn đăng nhập từ địa chỉ IP đó sau nhiều lần thử sai."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + IP address",
+              "w": [
+                "find",
+                "check",
+                "hide",
+                "block",
+                "change"
+              ]
+            },
+            {
+              "t": "Tính từ + IP address",
+              "w": [
+                "public",
+                "private",
+                "static",
+                "dynamic"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "address (n)"
+  ],
+  "syn": [
+    "IP"
+  ],
+  "opp": [],
+  "note": "IP = Internet Protocol, đọc từng chữ \"ai-pi\". Nói \"an IP address\" (vì I đọc /aɪ/, bắt đầu bằng nguyên âm). Luôn viết hoa IP. Danh từ address: Anh-Anh nhấn âm sau /əˈdres/, Anh-Mỹ thường nhấn âm đầu /ˈæd.res/."
+}
