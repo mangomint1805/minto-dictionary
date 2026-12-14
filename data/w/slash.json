@@ -1,0 +1,128 @@
+{
+  "w": "slash",
+  "uk": "/slæʃ/",
+  "us": "/slæʃ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "slashed, slashed, slashing",
+      "senses": [
+        {
+          "gw": "REDUCE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to reduce prices, costs, jobs, etc. by a large amount",
+          "vi": "giảm mạnh, cắt giảm mạnh",
+          "ex": [
+            {
+              "en": "The store has slashed prices by up to 70% in its winter sale.",
+              "vi": "Cửa hàng đã giảm giá tới 70% trong đợt bán mùa đông."
+            },
+            {
+              "en": "The company plans to slash its marketing budget next year.",
+              "vi": "Công ty định cắt giảm mạnh ngân sách tiếp thị năm sau."
+            },
+            {
+              "en": "Hundreds of jobs were slashed after the merger.",
+              "vi": "Hàng trăm việc làm bị cắt sau vụ sáp nhập."
+            }
+          ],
+          "pat": [
+            "slash sth by…",
+            "slash sth from… to…"
+          ],
+          "col": [
+            {
+              "t": "slash + danh từ",
+              "w": [
+                "prices",
+                "costs",
+                "jobs",
+                "budget",
+                "spending",
+                "taxes"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CUT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to cut something quickly and violently with a sharp tool, making a long cut",
+          "vi": "rạch, chém, cứa",
+          "ex": [
+            {
+              "en": "Someone slashed the tyres of my car last night.",
+              "vi": "Tối qua ai đó đã rạch lốp xe của tôi."
+            },
+            {
+              "en": "They had to slash their way through the thick jungle.",
+              "vi": "Họ phải phát đường xuyên qua khu rừng rậm."
+            }
+          ],
+          "pat": [
+            "slash sth with sth",
+            "slash your way through sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: slashes",
+      "senses": [
+        {
+          "gw": "SYMBOL",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the symbol / used in writing, for example between two choices or in website addresses",
+          "vi": "dấu gạch chéo (/)",
+          "ex": [
+            {
+              "en": "Write your answer as \"yes/no\", with a slash in the middle.",
+              "vi": "Viết câu trả lời dạng \"yes/no\", có dấu gạch chéo ở giữa."
+            },
+            {
+              "en": "The address is \"minto dot com, slash, words\".",
+              "vi": "Địa chỉ là \"minto chấm com, gạch chéo, words\"."
+            }
+          ]
+        },
+        {
+          "gw": "CUT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a long, deep cut, especially one made with a knife",
+          "vi": "vết rạch, vết chém",
+          "ex": [
+            {
+              "en": "He had a nasty slash across his arm.",
+              "vi": "Anh ấy bị một vết rạch rất xấu trên cánh tay."
+            },
+            {
+              "en": "There was a slash in the back of the seat.",
+              "vi": "Lưng ghế có một vết rạch."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "slasher (n)",
+    "backslash (n)"
+  ],
+  "syn": [
+    "cut",
+    "reduce",
+    "slit",
+    "gash"
+  ],
+  "opp": [
+    "raise",
+    "increase"
+  ],
+  "note": "Trong TOEIC hay gặp \"slash prices/costs\" = giảm mạnh (mạnh hơn reduce/cut). Dấu \"/\" đọc là \"slash\", còn \"\\\" là backslash."
+}

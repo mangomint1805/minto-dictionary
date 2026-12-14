@@ -1,0 +1,54 @@
+{
+  "w": "spellchecker",
+  "uk": "/ˈspel.tʃek.ər/",
+  "us": "/ˈspel.tʃek.ɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: spellcheckers",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a computer program that checks the spelling of words in a document and suggests corrections",
+          "vi": "công cụ kiểm tra chính tả",
+          "ex": [
+            {
+              "en": "Always run the spellchecker before you send an email.",
+              "vi": "Luôn chạy công cụ kiểm tra chính tả trước khi gửi email."
+            },
+            {
+              "en": "The spellchecker didn't notice that I wrote 'form' instead of 'from'.",
+              "vi": "Công cụ kiểm tra chính tả không phát hiện tôi viết 'form' thay vì 'from'."
+            },
+            {
+              "en": "Turn on the spellchecker in your settings.",
+              "vi": "Hãy bật tính năng kiểm tra chính tả trong phần cài đặt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + spellchecker",
+              "w": [
+                "use",
+                "run",
+                "turn on",
+                "rely on"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "spell (v)",
+    "spelling (n)",
+    "spellcheck (v, n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Cũng viết spell checker. Công cụ này không bắt được lỗi dùng sai từ đúng chính tả (their/there, form/from), nên vẫn phải tự đọc lại."
+}
