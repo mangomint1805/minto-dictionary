@@ -1,7 +1,7 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
   { id: '2026-12-15i', date: '15/12/2026', title: 'Từ công nghệ', items: [
-    'Thêm 50 từ công nghệ hay gặp khi dùng điện thoại, máy tính và đọc tin công nghệ: cloud computing (điện toán đám mây), two-factor authentication (xác thực hai lớp), data breach (rò rỉ dữ liệu), large language model, VPN, URL, API, 5G… Mỗi từ có nghĩa tiếng Việt, cấp độ, cách dùng, ví dụ và phát âm Anh, Mỹ.'
+    'Thêm 99 từ công nghệ hay gặp khi dùng điện thoại, máy tính và đọc tin công nghệ: cloud computing (điện toán đám mây), two-factor authentication (xác thực hai lớp), data breach (rò rỉ dữ liệu), large language model, VPN, URL, API, 5G… Mỗi từ có nghĩa tiếng Việt, cấp độ, cách dùng, ví dụ và phát âm Anh, Mỹ.'
   ] },
   { id: '2026-12-15h', date: '15/12/2026', title: 'Từ luật và pháp lý', items: [
     'Thêm 61 từ luật hay gặp khi đọc tin tức, hợp đồng hay điều khoản dịch vụ: terms and conditions (điều khoản và điều kiện), power of attorney (giấy uỷ quyền), criminal record, death penalty, human rights, burden of proof… có nghĩa tiếng Việt, ví dụ và phát âm Anh-Anh, Anh-Mỹ.'

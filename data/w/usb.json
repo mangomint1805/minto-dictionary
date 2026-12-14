@@ -1,0 +1,70 @@
+{
+  "w": "usb",
+  "show": "USB",
+  "uk": "/ˌjuː.esˈbiː/",
+  "us": "/ˌjuː.esˈbiː/",
+  "lv": "B1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: Universal Serial Bus; cách đọc: từng chữ U-S-B /ˌjuː.esˈbiː/; số nhiều: USBs",
+      "senses": [
+        {
+          "gw": "CONNECTION",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "abbreviation for 'Universal Serial Bus'; a standard way of connecting devices such as phones, keyboards and printers to a computer, and of charging them, using a cable that fits into a small socket",
+          "vi": "chuẩn kết nối USB, cổng USB",
+          "ex": [
+            {
+              "en": "Plug the printer into a free USB port on your laptop.",
+              "vi": "Cắm máy in vào một cổng USB còn trống trên laptop."
+            },
+            {
+              "en": "You can charge the headphones with any USB cable.",
+              "vi": "Bạn có thể sạc tai nghe bằng bất kỳ dây USB nào."
+            },
+            {
+              "en": "The new laptop only has USB-C ports.",
+              "vi": "Chiếc laptop mới chỉ có cổng USB-C."
+            }
+          ],
+          "col": [
+            {
+              "t": "USB + danh từ",
+              "w": [
+                "port",
+                "cable",
+                "charger",
+                "stick",
+                "drive"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STORAGE DEVICE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(informal) a USB stick (a small device that you plug into a computer to store and move files)",
+          "vi": "USB (ổ nhớ di động)",
+          "ex": [
+            {
+              "en": "Can you put the slides on a USB and bring it to the meeting?",
+              "vi": "Bạn chép slide vào USB rồi mang tới buổi họp được không?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "flash drive",
+    "USB stick",
+    "memory stick"
+  ],
+  "opp": [],
+  "note": "USB = Universal Serial Bus, đọc từng chữ U-S-B. Bẫy: người Việt gọi cái ổ nhớ nhỏ là \"cái USB\", nhưng trong tiếng Anh nói đầy đủ USB stick, USB flash drive, flash drive (Anh-Anh còn nói memory stick) thì tự nhiên và rõ nghĩa hơn; \"a USB\" chỉ là cách nói thân mật. USB port = cổng USB, USB cable = dây USB."
+}

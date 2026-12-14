@@ -1,0 +1,57 @@
+{
+  "w": "ssd",
+  "show": "SSD",
+  "uk": "/ˌes.esˈdiː/",
+  "us": "/ˌes.esˈdiː/",
+  "lv": "B2",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: solid-state drive; cách đọc: từng chữ S-S-D /ˌes.esˈdiː/; số nhiều: SSDs",
+      "senses": [
+        {
+          "gw": "COMPUTER STORAGE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "abbreviation for 'solid-state drive'; a type of storage in a computer that keeps files using memory chips instead of a spinning disk, so it is much faster and quieter than a normal hard drive",
+          "vi": "ổ cứng SSD, ổ cứng thể rắn",
+          "ex": [
+            {
+              "en": "Replacing the old hard drive with an SSD made my laptop start in ten seconds.",
+              "vi": "Thay ổ cứng cũ bằng SSD giúp laptop của tôi khởi động chỉ trong mười giây."
+            },
+            {
+              "en": "This model comes with a 512 GB SSD.",
+              "vi": "Mẫu máy này đi kèm ổ SSD 512 GB."
+            },
+            {
+              "en": "SSDs are more expensive per gigabyte but much faster.",
+              "vi": "Tính theo mỗi gigabyte thì SSD đắt hơn nhưng nhanh hơn nhiều."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + SSD",
+              "w": [
+                "install",
+                "upgrade to",
+                "replace",
+                "add"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "solid-state drive"
+  ],
+  "opp": [
+    "HDD",
+    "hard drive"
+  ],
+  "note": "SSD = solid-state drive, đọc từng chữ S-S-D. Ở Việt Nam hay nói \"ổ SSD\" và giữ nguyên tiếng Anh. Đối lập với HDD (hard disk drive, ổ cứng truyền thống có đĩa quay). Khi xem thông số laptop: \"512 GB SSD\" là dung lượng ổ cứng, khác với RAM (bộ nhớ tạm)."
+}

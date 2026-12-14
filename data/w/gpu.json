@@ -1,0 +1,64 @@
+{
+  "w": "gpu",
+  "show": "GPU",
+  "uk": "/ˌdʒiː.piːˈjuː/",
+  "us": "/ˌdʒiː.piːˈjuː/",
+  "lv": "B2",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: graphics processing unit; cách đọc: từng chữ G-P-U; số nhiều: GPUs",
+      "senses": [
+        {
+          "gw": "COMPUTER PART",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "abbreviation for 'graphics processing unit'; the part of a computer or phone that produces pictures, video and games on the screen, and is also used to train AI (= artificial intelligence) systems",
+          "vi": "bộ xử lý đồ hoạ, card đồ hoạ, GPU",
+          "ex": [
+            {
+              "en": "This laptop has a powerful GPU, so it can run new games smoothly.",
+              "vi": "Chiếc laptop này có GPU mạnh nên chạy mượt các game mới."
+            },
+            {
+              "en": "AI companies are buying thousands of GPUs to train their models.",
+              "vi": "Các công ty AI đang mua hàng nghìn GPU để huấn luyện mô hình của họ."
+            },
+            {
+              "en": "If video editing is slow, check whether the software is using your GPU.",
+              "vi": "Nếu dựng video bị chậm, hãy kiểm tra xem phần mềm có dùng GPU của bạn không."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + GPU",
+              "w": [
+                "powerful",
+                "dedicated",
+                "integrated",
+                "high-end"
+              ]
+            },
+            {
+              "t": "GPU + danh từ",
+              "w": [
+                "chip",
+                "shortage",
+                "usage",
+                "driver"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "graphics card",
+    "graphics processor"
+  ],
+  "opp": [],
+  "note": "GPU = graphics processing unit, đọc từng chữ G-P-U (\"gi-pi-iu\"). Người Việt thường nói luôn \"GPU\" hoặc \"card đồ hoạ\", \"card màn hình\". Đừng nhầm với CPU (bộ xử lý trung tâm, \"bộ não\" của máy): GPU chuyên xử lý hình ảnh và các phép tính song song, nên rất quan trọng cho game, dựng video và AI."
+}

@@ -1,0 +1,59 @@
+{
+  "w": "wireless charging",
+  "uk": "/ˌwaɪə.ləs ˈtʃɑː.dʒɪŋ/",
+  "us": "/ˌwaɪr.ləs ˈtʃɑːr.dʒɪŋ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "CHARGING",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a way of charging a phone or other device by putting it on a special pad, without connecting a cable to it",
+          "vi": "sạc không dây",
+          "ex": [
+            {
+              "en": "The new model supports wireless charging, so you just put it on the pad.",
+              "vi": "Mẫu mới hỗ trợ sạc không dây, bạn chỉ cần đặt máy lên đế sạc."
+            },
+            {
+              "en": "Wireless charging is convenient but usually slower than using a cable.",
+              "vi": "Sạc không dây tiện lợi nhưng thường chậm hơn sạc bằng dây."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + wireless charging",
+              "w": [
+                "support",
+                "offer",
+                "use"
+              ]
+            },
+            {
+              "t": "wireless charging + danh từ",
+              "w": [
+                "pad",
+                "stand",
+                "station"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wireless (adj)",
+    "charge (v)",
+    "charger (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "wired charging"
+  ],
+  "note": "Thường đi với support: \"Does your phone support wireless charging?\" Đế sạc không dây: wireless charger / charging pad."
+}

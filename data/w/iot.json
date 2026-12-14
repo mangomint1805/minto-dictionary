@@ -1,0 +1,51 @@
+{
+  "w": "iot",
+  "show": "IoT",
+  "uk": "/ˌaɪ.əʊˈtiː/",
+  "us": "/ˌaɪ.oʊˈtiː/",
+  "lv": "C1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: Internet of Things; cách đọc: từng chữ I-O-T /ˌaɪ.əʊˈtiː/",
+      "senses": [
+        {
+          "gw": "CONNECTED DEVICES",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "abbreviation for 'the Internet of Things'; ordinary objects such as lights, fridges and cars that are connected to the internet and can share information",
+          "vi": "IoT, Internet vạn vật",
+          "ex": [
+            {
+              "en": "Our company makes IoT sensors for farms.",
+              "vi": "Công ty chúng tôi sản xuất cảm biến IoT cho nông trại."
+            },
+            {
+              "en": "Many cheap IoT devices are easy for hackers to attack.",
+              "vi": "Nhiều thiết bị IoT giá rẻ rất dễ bị tin tặc tấn công."
+            }
+          ],
+          "col": [
+            {
+              "t": "IoT + danh từ",
+              "w": [
+                "device",
+                "sensor",
+                "platform",
+                "security",
+                "solution"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "Internet of Things"
+  ],
+  "opp": [],
+  "note": "IoT = Internet of Things (Internet vạn vật). Đọc từng chữ I-O-T. Viết đúng là IoT (chữ o thường), không viết IOT. Thường đứng trước danh từ khác: IoT device, IoT security. Ở Việt Nam dân kỹ thuật cũng nói thẳng là IoT."
+}

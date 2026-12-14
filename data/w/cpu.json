@@ -1,0 +1,66 @@
+{
+  "w": "cpu",
+  "show": "CPU",
+  "uk": "/ˌsiː.piːˈjuː/",
+  "us": "/ˌsiː.piːˈjuː/",
+  "lv": "B2",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: central processing unit; cách đọc: từng chữ C-P-U; số nhiều: CPUs",
+      "senses": [
+        {
+          "gw": "COMPUTER PART",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "abbreviation for central processing unit: the main part of a computer that controls what it does and carries out instructions",
+          "vi": "CPU, bộ xử lý trung tâm",
+          "ex": [
+            {
+              "en": "The laptop has a fast CPU, so it can run several programs at once.",
+              "vi": "Laptop có CPU nhanh nên có thể chạy nhiều chương trình cùng lúc."
+            },
+            {
+              "en": "If your computer is slow, check how much of the CPU each app is using.",
+              "vi": "Nếu máy tính chậm, hãy xem mỗi ứng dụng đang dùng bao nhiêu CPU."
+            },
+            {
+              "en": "The game needs a powerful CPU and a good graphics card.",
+              "vi": "Trò chơi cần CPU mạnh và card đồ hoạ tốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + CPU",
+              "w": [
+                "fast",
+                "powerful",
+                "slow"
+              ]
+            },
+            {
+              "t": "CPU + danh từ",
+              "w": [
+                "usage",
+                "speed",
+                "temperature",
+                "cooler"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "processor (n)",
+    "process (v)"
+  ],
+  "syn": [
+    "processor",
+    "chip"
+  ],
+  "opp": [],
+  "note": "CPU = central processing unit, đọc từng chữ \"xi-pi-diu\". Người Việt dùng luôn chữ CPU. Lưu ý: ở Việt Nam nhiều người gọi cả cái thùng máy tính là \"CPU\", nhưng tiếng Anh gọi cái thùng đó là the computer, the tower hoặc the case. Khác GPU (bộ xử lý đồ hoạ, card đồ hoạ)."
+}

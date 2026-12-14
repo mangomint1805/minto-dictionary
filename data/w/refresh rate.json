@@ -1,0 +1,56 @@
+{
+  "w": "refresh rate",
+  "uk": "/rɪˈfreʃ ˌreɪt/",
+  "us": "/rɪˈfreʃ ˌreɪt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: refresh rates",
+      "senses": [
+        {
+          "gw": "SCREEN",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the number of times a screen changes its picture every second, measured in hertz (Hz); a higher number makes movement on the screen look smoother",
+          "vi": "tần số quét (màn hình)",
+          "ex": [
+            {
+              "en": "The phone has a 120 Hz refresh rate, so scrolling feels very smooth.",
+              "vi": "Điện thoại có tần số quét 120 Hz nên cuộn màn hình rất mượt."
+            },
+            {
+              "en": "Gamers usually want a monitor with a high refresh rate.",
+              "vi": "Game thủ thường muốn màn hình có tần số quét cao."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + refresh rate",
+              "w": [
+                "high",
+                "low",
+                "adaptive",
+                "variable"
+              ]
+            },
+            {
+              "t": "Động từ + refresh rate",
+              "w": [
+                "support",
+                "lower",
+                "set"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "refresh (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Người Việt hay gọi là \"tần số quét\" hoặc nói luôn 120Hz, 144Hz (đọc \"one-twenty hertz\"). Khác resolution (độ phân giải): độ phân giải là độ nét, tần số quét là độ mượt."
+}
