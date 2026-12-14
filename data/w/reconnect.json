@@ -1,0 +1,81 @@
+{
+  "w": "reconnect",
+  "uk": "/ˌriː.kəˈnekt/",
+  "us": "/ˌriː.kəˈnekt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "reconnected, reconnected, reconnecting",
+      "senses": [
+        {
+          "gw": "CONNECT AGAIN",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to join a machine or device to a power supply, another machine or the internet again after it was disconnected",
+          "vi": "kết nối lại, nối lại",
+          "ex": [
+            {
+              "en": "The Wi-Fi dropped, but my laptop reconnected after a few seconds.",
+              "vi": "Wi-Fi bị mất, nhưng vài giây sau laptop của tôi kết nối lại."
+            },
+            {
+              "en": "Please reconnect the cable and try again.",
+              "vi": "Vui lòng cắm lại dây cáp và thử lại."
+            }
+          ],
+          "pat": [
+            "reconnect sth to sth"
+          ]
+        },
+        {
+          "gw": "SUPPLY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to start supplying gas, water, electricity or a phone service to a building again",
+          "vi": "nối lại, cấp lại (điện, nước, ga)",
+          "ex": [
+            {
+              "en": "The electricity will be reconnected once the bill is paid.",
+              "vi": "Điện sẽ được cấp lại khi hóa đơn được thanh toán."
+            }
+          ]
+        },
+        {
+          "gw": "PEOPLE",
+          "lv": "B2",
+          "gram": "[I]",
+          "def": "to start a friendly relationship with someone again, or to feel close to something again",
+          "vi": "nối lại liên lạc, gắn kết lại",
+          "ex": [
+            {
+              "en": "Social media helped me reconnect with old school friends.",
+              "vi": "Mạng xã hội giúp tôi nối lại liên lạc với bạn học cũ."
+            },
+            {
+              "en": "A weekend in the countryside helps me reconnect with nature.",
+              "vi": "Một cuối tuần ở quê giúp tôi gắn kết lại với thiên nhiên."
+            }
+          ],
+          "pat": [
+            "reconnect with sb/sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "connect (v)",
+    "connection (n)",
+    "reconnection (n)",
+    "disconnect (v)"
+  ],
+  "syn": [
+    "re-establish",
+    "reunite",
+    "get back in touch"
+  ],
+  "opp": [
+    "disconnect"
+  ]
+}
