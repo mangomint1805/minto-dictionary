@@ -1,0 +1,59 @@
+{
+  "w": "hangman",
+  "uk": "/ˈhæŋ.mən/",
+  "us": "/ˈhæŋ.mən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hangmen",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person whose job was to kill criminals by hanging them",
+          "vi": "đao phủ (người treo cổ tử tù)",
+          "ex": [
+            {
+              "en": "In the past, the hangman was a feared figure.",
+              "vi": "Ngày xưa, đao phủ là người ai cũng sợ."
+            },
+            {
+              "en": "The prisoner was handed over to the hangman.",
+              "vi": "Tử tù bị giao cho đao phủ."
+            }
+          ]
+        },
+        {
+          "gw": "GAME",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "a word game in which one player guesses letters of a hidden word, and a picture of a hanging person is drawn for each wrong guess",
+          "vi": "trò chơi đoán chữ \"người treo cổ\"",
+          "ex": [
+            {
+              "en": "The teacher played hangman with the class to practise spelling.",
+              "vi": "Cô giáo chơi trò đoán chữ với cả lớp để luyện chính tả."
+            },
+            {
+              "en": "Let's play a game of hangman.",
+              "vi": "Mình chơi một ván đoán chữ đi."
+            }
+          ],
+          "pat": [
+            "play hangman"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hang (v)",
+    "hanging (n)"
+  ],
+  "syn": [
+    "executioner"
+  ],
+  "opp": []
+}
