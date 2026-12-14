@@ -1,0 +1,72 @@
+{
+  "w": "footer",
+  "uk": "/ˈfʊt.ər/",
+  "us": "/ˈfʊt̬.ɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: footers",
+      "senses": [
+        {
+          "gw": "IN DOCUMENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "words or numbers, such as the page number or date, that appear at the bottom of every page of a document",
+          "vi": "chân trang (trong văn bản)",
+          "ex": [
+            {
+              "en": "Put the page numbers in the footer.",
+              "vi": "Hãy đặt số trang ở chân trang."
+            },
+            {
+              "en": "The footer shows the date the report was printed.",
+              "vi": "Chân trang ghi ngày bản báo cáo được in."
+            },
+            {
+              "en": "Click 'Insert', then choose 'Header & Footer'.",
+              "vi": "Nhấn 'Insert', rồi chọn 'Header & Footer' (đầu trang và chân trang)."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + footer",
+              "w": [
+                "add",
+                "insert",
+                "edit",
+                "remove"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON WEBSITE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the part at the bottom of a web page or email, often with contact details and links",
+          "vi": "phần chân trang web/email",
+          "ex": [
+            {
+              "en": "You can find our phone number in the footer of the website.",
+              "vi": "Bạn có thể tìm số điện thoại của chúng tôi ở phần chân trang web."
+            },
+            {
+              "en": "The privacy policy link is in the footer.",
+              "vi": "Đường dẫn chính sách bảo mật nằm ở phần chân trang."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "foot (n)",
+    "header (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "header"
+  ],
+  "note": "Trong Word, header = đầu trang, footer = chân trang. Đừng nhầm với footnote (chú thích cuối trang, gắn với một chỗ cụ thể trong bài)."
+}

@@ -1,0 +1,60 @@
+{
+  "w": "security alarm",
+  "uk": "/sɪˈkjʊə.rə.ti əˌlɑːm/",
+  "us": "/sɪˈkjʊr.ə.t̬i əˌlɑːrm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: security alarms",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a device in a building or car that makes a loud noise or warns someone when a person tries to get in without permission",
+          "vi": "chuông báo động chống trộm, hệ thống báo động an ninh",
+          "ex": [
+            {
+              "en": "The security alarm went off at 2 a.m. and woke up the whole street.",
+              "vi": "Chuông báo động kêu lúc 2 giờ sáng làm cả phố thức giấc."
+            },
+            {
+              "en": "Remember to set the security alarm before you leave the office.",
+              "vi": "Nhớ bật hệ thống báo động trước khi rời văn phòng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + security alarm",
+              "w": [
+                "set",
+                "turn off",
+                "install",
+                "trigger"
+              ]
+            },
+            {
+              "t": "security alarm + động từ",
+              "w": [
+                "go off",
+                "sound",
+                "ring"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "security (n)",
+    "alarm (n)"
+  ],
+  "syn": [
+    "burglar alarm",
+    "alarm"
+  ],
+  "opp": [],
+  "note": "Báo động \"kêu\" là go off: The alarm went off (KHÔNG nói \"the alarm rang off\")."
+}
