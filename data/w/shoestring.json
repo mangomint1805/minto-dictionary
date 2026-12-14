@@ -1,0 +1,81 @@
+{
+  "w": "shoestring",
+  "uk": "/ˈʃuː.strɪŋ/",
+  "us": "/ˈʃuː.strɪŋ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shoestrings",
+      "senses": [
+        {
+          "gw": "SHOELACE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(Anh-Mỹ) a string used to tie a shoe",
+          "vi": "dây giày",
+          "ex": [
+            {
+              "en": "Your shoestring is undone.",
+              "vi": "Dây giày của bạn tuột rồi kìa."
+            },
+            {
+              "en": "He bent down to tie his shoestrings.",
+              "vi": "Anh ấy cúi xuống buộc dây giày."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "on a shoestring",
+          "def": "using very little money",
+          "vi": "với rất ít tiền, ngân sách eo hẹp",
+          "ex": "They started the business on a shoestring."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "LITTLE MONEY",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "done or made with very little money",
+          "vi": "ít tiền, eo hẹp (ngân sách)",
+          "ex": [
+            {
+              "en": "The film was made on a shoestring budget.",
+              "vi": "Bộ phim được làm với kinh phí eo hẹp."
+            },
+            {
+              "en": "They run a shoestring operation from a tiny office.",
+              "vi": "Họ vận hành một cơ sở ít vốn từ một văn phòng nhỏ xíu."
+            }
+          ],
+          "col": [
+            {
+              "t": "shoestring + danh từ",
+              "w": [
+                "budget",
+                "operation",
+                "company"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shoe (n)",
+    "string (n)"
+  ],
+  "syn": [
+    "shoelace",
+    "lace"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"dây giày\" chủ yếu dùng ở Mỹ; Anh-Anh nói shoelace. Cụm \"on a shoestring\" (ít tiền) dùng ở cả hai nơi."
+}

@@ -1,0 +1,85 @@
+{
+  "w": "sign-in",
+  "uk": "/ˈsaɪn.ɪn/",
+  "us": "/ˈsaɪn.ɪn/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sign-ins",
+      "senses": [
+        {
+          "gw": "WEBSITE/APP",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the act of entering your name, email or password to start using a website, app or computer system",
+          "vi": "sự đăng nhập",
+          "ex": [
+            {
+              "en": "The sign-in page asks for your email and password.",
+              "vi": "Trang đăng nhập yêu cầu email và mật khẩu của bạn."
+            },
+            {
+              "en": "If sign-in fails three times, your account will be locked.",
+              "vi": "Nếu đăng nhập thất bại ba lần, tài khoản của bạn sẽ bị khóa."
+            },
+            {
+              "en": "You can use your Google account for sign-in.",
+              "vi": "Bạn có thể dùng tài khoản Google để đăng nhập."
+            }
+          ],
+          "col": [
+            {
+              "t": "sign-in + danh từ",
+              "w": [
+                "page",
+                "screen",
+                "details",
+                "button",
+                "problem"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ARRIVING",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the act of writing your name on a list when you arrive at a place, event or job",
+          "vi": "việc ký tên khi đến, điểm danh",
+          "ex": [
+            {
+              "en": "Sign-in starts at 8:30 at the front desk.",
+              "vi": "Việc ký tên đăng ký bắt đầu lúc 8 giờ 30 tại quầy lễ tân."
+            },
+            {
+              "en": "All visitors must write their names on the sign-in sheet.",
+              "vi": "Mọi khách đến đều phải ghi tên vào sổ ký tên."
+            }
+          ],
+          "col": [
+            {
+              "t": "sign-in + danh từ",
+              "w": [
+                "sheet",
+                "desk",
+                "book"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sign (v, n)"
+  ],
+  "syn": [
+    "login",
+    "log-in"
+  ],
+  "opp": [
+    "sign-out"
+  ],
+  "note": "Danh từ và tính từ viết có gạch nối (the sign-in page); động từ viết rời: sign in to your account."
+}

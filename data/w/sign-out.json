@@ -1,0 +1,65 @@
+{
+  "w": "sign-out",
+  "uk": "/ˈsaɪn.aʊt/",
+  "us": "/ˈsaɪn.aʊt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sign-outs",
+      "senses": [
+        {
+          "gw": "WEBSITE/APP",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the act of leaving a website, app or computer system when you have finished using it",
+          "vi": "sự đăng xuất",
+          "ex": [
+            {
+              "en": "Tap the sign-out button at the bottom of the menu.",
+              "vi": "Bấm nút đăng xuất ở cuối menu."
+            },
+            {
+              "en": "For safety, the bank's app does an automatic sign-out after five minutes.",
+              "vi": "Để an toàn, ứng dụng ngân hàng tự động đăng xuất sau năm phút."
+            }
+          ],
+          "col": [
+            {
+              "t": "sign-out + danh từ",
+              "w": [
+                "button",
+                "link",
+                "page"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LEAVING",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the act of writing your name on a list when you leave a place",
+          "vi": "việc ký tên khi ra về",
+          "ex": [
+            {
+              "en": "Visitors must complete the sign-out sheet before leaving.",
+              "vi": "Khách phải ký tên vào sổ trước khi ra về."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sign (v, n)"
+  ],
+  "syn": [
+    "logout",
+    "log-out"
+  ],
+  "opp": [
+    "sign-in"
+  ],
+  "note": "Danh từ viết có gạch nối (the sign-out button); động từ viết rời: sign out of the app."
+}

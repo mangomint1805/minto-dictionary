@@ -1,0 +1,82 @@
+{
+  "w": "silt",
+  "uk": "/sɪlt/",
+  "us": "/sɪlt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "MUD",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "fine sand and mud that a river carries and leaves at the bottom or on the land around it",
+          "vi": "phù sa, bùn lắng",
+          "ex": [
+            {
+              "en": "Silt from the Red River makes the land very fertile.",
+              "vi": "Phù sa sông Hồng làm cho đất đai rất màu mỡ."
+            },
+            {
+              "en": "The floods left a thick layer of silt on the rice fields.",
+              "vi": "Lũ để lại một lớp phù sa dày trên ruộng lúa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + silt",
+              "w": [
+                "carry",
+                "deposit",
+                "leave"
+              ]
+            },
+            {
+              "t": "silt + danh từ",
+              "w": [
+                "deposit",
+                "layer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "silted, silted, silting",
+      "senses": [
+        {
+          "gw": "BECOME BLOCKED",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to become blocked with silt, or to block something with silt",
+          "vi": "bị bồi lấp (bởi phù sa), làm bồi lấp",
+          "ex": [
+            {
+              "en": "The old harbour has silted up over the years.",
+              "vi": "Bến cảng cũ đã bị bồi lấp qua nhiều năm."
+            },
+            {
+              "en": "Mud from the hills is silting up the canal.",
+              "vi": "Bùn từ đồi núi đang làm con kênh bị bồi lấp."
+            }
+          ],
+          "pat": [
+            "silt up",
+            "be silted up"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "sediment",
+    "mud",
+    "alluvium"
+  ],
+  "opp": []
+}
