@@ -1,7 +1,7 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
   { id: '2026-12-15m', date: '15/12/2026', title: 'Từ du lịch, sân bay, khách sạn', items: [
-    'Thêm 38 từ du lịch hay gặp ở sân bay, khách sạn và trong TOEIC: boarding gate (cửa ra máy bay), baggage allowance (hành lý miễn cước), package holiday (tour trọn gói), connecting flight, window seat, aisle seat, twin room, late checkout… Có ghi chú cách gọi khác nhau giữa Anh và Mỹ như return ticket và round-trip ticket.'
+    'Thêm 50 từ du lịch hay gặp ở sân bay, khách sạn và trong TOEIC: boarding gate (cửa ra máy bay), baggage allowance (hành lý miễn cước), package holiday (tour trọn gói), connecting flight, window seat, aisle seat, twin room, late checkout… Có ghi chú cách gọi khác nhau giữa Anh và Mỹ như return ticket và round-trip ticket.'
   ] },
   { id: '2026-12-15l', date: '15/12/2026', title: 'Từ giáo dục và học thuật', items: [
     'Thêm 50 từ về trường lớp, đại học và viết bài học thuật: vocational school (trường dạy nghề), literature review (tổng quan tài liệu), tuition fees (học phí), GPA, alma mater, mock exam, critical thinking… Có ghi chú cách gọi khác nhau giữa Anh và Mỹ, như public school ở Anh là trường tư đắt tiền.'
