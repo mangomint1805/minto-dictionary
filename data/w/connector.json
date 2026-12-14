@@ -1,0 +1,77 @@
+{
+  "w": "connector",
+  "uk": "/kəˈnek.tər/",
+  "us": "/kəˈnek.tɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: connectors",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small part used to join two wires, pipes or pieces of equipment together",
+          "vi": "đầu nối, giắc cắm, đầu cắm",
+          "ex": [
+            {
+              "en": "This cable has a USB-C connector at one end.",
+              "vi": "Sợi cáp này có một đầu cắm USB-C ở một đầu."
+            },
+            {
+              "en": "The connector is loose, so the screen keeps going black.",
+              "vi": "Đầu nối bị lỏng nên màn hình cứ tắt đen."
+            },
+            {
+              "en": "You'll need a special connector to join these two pipes.",
+              "vi": "Bạn sẽ cần một đầu nối đặc biệt để nối hai ống này."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + connector",
+              "w": [
+                "USB",
+                "cable",
+                "power",
+                "loose",
+                "faulty"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN LANGUAGE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a word or phrase such as 'however' or 'as a result' that links ideas in a sentence or text",
+          "vi": "từ nối, liên từ nối ý",
+          "ex": [
+            {
+              "en": "Use connectors like 'however' and 'therefore' to make your essay flow.",
+              "vi": "Hãy dùng các từ nối như \"however\" và \"therefore\" để bài luận mạch lạc."
+            },
+            {
+              "en": "Too many connectors can make your writing sound unnatural.",
+              "vi": "Dùng quá nhiều từ nối có thể khiến bài viết nghe không tự nhiên."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "connect (v)",
+    "connection (n)",
+    "connected (adj)"
+  ],
+  "syn": [
+    "adapter",
+    "plug",
+    "coupling",
+    "linking word"
+  ],
+  "opp": [],
+  "note": "Trong IELTS Writing, \"connectors\" (hay linking words, cohesive devices) là một phần của tiêu chí Coherence and Cohesion. Dùng đúng và vừa phải, đừng nhồi nhét."
+}

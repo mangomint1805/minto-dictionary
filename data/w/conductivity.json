@@ -1,0 +1,56 @@
+{
+  "w": "conductivity",
+  "uk": "/ˌkɒn.dʌkˈtɪv.ə.ti/",
+  "us": "/ˌkɑːn.dʌkˈtɪv.ə.t̬i/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ELECTRICITY OR HEAT",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "how well a material allows heat or electricity to pass through it",
+          "vi": "độ dẫn điện, độ dẫn nhiệt, tính dẫn",
+          "ex": [
+            {
+              "en": "Copper has very high electrical conductivity.",
+              "vi": "Đồng có độ dẫn điện rất cao."
+            },
+            {
+              "en": "Engineers tested the thermal conductivity of the new material.",
+              "vi": "Các kỹ sư đã kiểm tra độ dẫn nhiệt của vật liệu mới."
+            },
+            {
+              "en": "Salt increases the conductivity of water.",
+              "vi": "Muối làm tăng tính dẫn điện của nước."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + conductivity",
+              "w": [
+                "electrical",
+                "thermal",
+                "high",
+                "low",
+                "good"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "conduct (v)",
+    "conductor (n)",
+    "conductive (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "resistance",
+    "insulation"
+  ]
+}
