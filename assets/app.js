@@ -58,7 +58,7 @@
       document.head.appendChild(s);
     }));
   }
-  function lemma(q) { q = norm(q); if (HAS[q]) return q; var mf = (window.MD_FORMS || {})[q]; if (mf && HAS[mf]) return mf; if (!BASIC) return q; var f = BASIC.f[q]; if (f && HAS[f]) return f; if (BASIC.e[q]) return q; return f || q; }
+  function lemma(q) { q = norm(q); if (HAS[q]) return q; var mf = (window.MD_FORMS || {})[q]; if (mf && HAS[mf]) return mf; var qd = q.replace(/\./g, ''); if (qd !== q && HAS[qd]) return qd; if (!BASIC) return q; var f = BASIC.f[q]; if (f && HAS[f]) return f; if (BASIC.e[q]) return q; return f || q; }
 
   /* ---------- phát âm ---------- */
   function say(w, rg) {
@@ -108,7 +108,10 @@
     if (!q) { sug.hidden = true; return; }
     var vn = /[^\x00-\x7f]/.test(q) || q.indexOf(' ') > 0 && !HAS[q], out = [], seen = {};
     function add(w, info, full) { if (seen[w] || out.length >= 10 || bad(w)) return; seen[w] = 1; out.push([w, info, full]); }
-    RICH.forEach(function (r) { if (r[0].indexOf(q) === 0) add(r[0], r[3], 1); });
+    // chữ viết tắt lưu không dấu chấm (eg, ie, etc): gõ "e.g", "i.e." hay "etc." vẫn ra
+    var qd = q.indexOf('.') >= 0 ? q.replace(/\./g, '') : q;
+    if (qd !== q && qd && HAS[qd]) add(qd, HAS[qd][3], 1);
+    RICH.forEach(function (r) { if (r[0].indexOf(q) === 0 || qd !== q && qd.length > 1 && r[0].indexOf(qd) === 0) add(r[0], r[3], 1); });
     if (BASIC) { var L = lemma(q); if (L !== q && (HAS[L] || BASIC.e[L])) add(L, '← ' + q, !!HAS[L]); BASIC.keys.forEach(function (k) { if (out.length < 10 && k.indexOf(q) === 0) add(k, (BASIC.e[k][1][0] || ['', []])[1].slice(0, 2).join(', '), !!HAS[k]); }); }
     if (out.length < 10 && (vn || out.length < 3)) {
       // khớp nghĩa tiếng Việt đúng dấu trước ("ngon" không ra "ngốn"); chỉ khi gõ không dấu mà không có nghĩa nào khớp đúng thì mới so kiểu bỏ dấu

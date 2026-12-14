@@ -2,7 +2,7 @@
 window.MD_NEWS = [
   { id: '2026-12-15e', date: '15/12/2026', title: 'Gõ gần đúng vẫn ra gợi ý', items: [
     'Không nhớ chính xác cụm từ vẫn tìm được: gõ "shoot in the foot" là gợi ý ra "shoot yourself in the foot", gõ "break leg" ra "break a leg".',
-    'Gõ sai chính tả nhẹ cũng gợi ý từ đúng, ví dụ "recieve" ra receive, "acommodation" ra accommodation. Bấm Enter mà chưa có từ đó thì trang sẽ hỏi "Có phải em muốn tìm…".'
+    'Gõ sai chính tả nhẹ cũng gợi ý từ đúng, ví dụ "recieve" ra receive, "acommodation" ra accommodation. Gõ chữ viết tắt thiếu dấu chấm như "e.g", "i.e" cũng ra đúng mục. Bấm Enter mà chưa có từ đó thì trang sẽ hỏi "Có phải em muốn tìm…".'
   ] },
   { id: '2026-12-15d', date: '15/12/2026', title: 'Tra Việt → Anh đúng dấu hơn', items: [
     'Gõ tiếng Việt để tìm từ tiếng Anh giờ khớp đúng dấu: gõ "ngon" ra delicious, tasty… chứ không lẫn sang "ngốn"; gõ "ma" không lẫn "mã", "má".',
