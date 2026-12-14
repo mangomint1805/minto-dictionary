@@ -1,0 +1,50 @@
+{
+  "w": "rna",
+  "show": "RNA",
+  "uk": "/ˌɑːr.enˈeɪ/",
+  "us": "/ˌɑːr.enˈeɪ/",
+  "lv": "C2",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: ribonucleic acid; cách đọc: từng chữ R-N-A; không đếm được",
+      "senses": [
+        {
+          "gw": "IN CELLS",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "abbreviation for 'ribonucleic acid'; a chemical in living cells that copies information from DNA and helps the cell make proteins",
+          "vi": "ARN, RNA",
+          "ex": [
+            {
+              "en": "Some viruses carry their genetic information as RNA, not DNA.",
+              "vi": "Một số loại vi-rút mang thông tin di truyền dưới dạng ARN chứ không phải ADN."
+            },
+            {
+              "en": "The new vaccines use a type of RNA called mRNA.",
+              "vi": "Các loại vắc-xin mới dùng một dạng ARN gọi là mRNA."
+            }
+          ],
+          "col": [
+            {
+              "t": "RNA + danh từ",
+              "w": [
+                "virus",
+                "vaccine",
+                "molecule"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "DNA (n)",
+    "mRNA (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "RNA = ribonucleic acid, đọc từng chữ \"a-en-ây\". Tiếng Việt viết ARN. Hay gặp trên báo qua cụm mRNA vaccine (vắc-xin mRNA, đọc \"em-a-en-ây\"), ví dụ vắc-xin COVID-19 của Pfizer và Moderna."
+}

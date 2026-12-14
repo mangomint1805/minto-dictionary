@@ -1,7 +1,7 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
   { id: '2026-12-15f', date: '15/12/2026', title: 'Từ y khoa và sức khoẻ', items: [
-    'Thêm 351 từ y khoa thường gặp khi đi khám hay đọc tin sức khoẻ: scoliosis (cong vẹo cột sống), eczema, cataract, tonsillitis, osteoporosis, glandular fever, ADHD, PTSD… mỗi từ có nghĩa tiếng Việt, ví dụ và phát âm Anh-Anh, Anh-Mỹ.',
+    'Thêm 400 từ y khoa thường gặp khi đi khám hay đọc tin sức khoẻ: scoliosis (cong vẹo cột sống), eczema, cataract, tonsillitis, osteoporosis, glandular fever, ADHD, PTSD… mỗi từ có nghĩa tiếng Việt, ví dụ và phát âm Anh-Anh, Anh-Mỹ.',
     'Gõ cách viết kiểu Mỹ như anemia, leukemia, hemorrhoids vẫn ra đúng từ.'
   ] },
   { id: '2026-12-15e', date: '15/12/2026', title: 'Gõ gần đúng vẫn ra gợi ý', items: [
