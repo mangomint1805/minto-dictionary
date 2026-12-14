@@ -1,0 +1,79 @@
+{
+  "w": "gps",
+  "uk": "/ˌdʒiː.piːˈes/",
+  "us": "/ˌdʒiː.piːˈes/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều (thiết bị): GPSs",
+      "senses": [
+        {
+          "gw": "SYSTEM",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "abbreviation for Global Positioning System: a system that uses signals from satellites to show exactly where you are",
+          "vi": "hệ thống định vị toàn cầu (GPS)",
+          "ex": [
+            {
+              "en": "The app uses GPS to find the nearest restaurant.",
+              "vi": "Ứng dụng dùng GPS để tìm nhà hàng gần nhất."
+            },
+            {
+              "en": "Turn on GPS so the driver can see where you are.",
+              "vi": "Hãy bật GPS để tài xế thấy bạn đang ở đâu."
+            },
+            {
+              "en": "Every delivery van is tracked by GPS.",
+              "vi": "Mọi xe giao hàng đều được theo dõi bằng GPS."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + GPS",
+              "w": [
+                "use",
+                "turn on",
+                "switch off",
+                "track by"
+              ]
+            },
+            {
+              "t": "GPS + danh từ",
+              "w": [
+                "signal",
+                "tracking",
+                "location",
+                "data"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEVICE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "a small piece of equipment, often in a car, that uses this system to show you the way",
+          "vi": "máy định vị GPS",
+          "ex": [
+            {
+              "en": "We got lost because the GPS stopped working.",
+              "vi": "Chúng tôi bị lạc vì máy định vị ngừng hoạt động."
+            },
+            {
+              "en": "The rental car comes with a GPS.",
+              "vi": "Xe thuê có kèm máy định vị."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "satellite navigation",
+    "sat nav"
+  ],
+  "opp": [],
+  "note": "Luôn viết hoa GPS khi dùng trong câu; đọc từng chữ cái /dʒiː piː es/."
+}
