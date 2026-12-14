@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-14-kenh-zz16', date: '14/12/2026', title: 'Thêm 33 cụm từ và 28 từ mới', items: ['Thêm các cụm như "at the end of the day", "battle it out", "backup plan", "attend to".','Thêm các từ như "snob", "shaggy", "small-minded", "sorcery", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz15', date: '14/12/2026', title: 'Thêm 36 cụm từ và 26 từ mới', items: ['Thêm các cụm như "as it turns out", "as a last resort", "as happy as Larry", "answer to".','Thêm các từ như "sarcasm", "scathing", "self-righteous", "seductive", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz14', date: '14/12/2026', title: 'Thêm 31 cụm từ và 29 từ mới', items: ['Thêm các cụm như "ahead of the game", "an open book", "along the way", "air pollution".','Thêm các từ như "repercussion", "reverberate", "retro", "sanctity", có phát âm Anh và Mỹ.'] },
   { id: '2026-12-14-kenh-zz13', date: '14/12/2026', title: 'Thêm 24 thành ngữ, cụm từ và 29 từ mới', items: ['Thêm các thành ngữ như "a pyrrhic victory", "a tall tale", "a pillar of strength", "Achilles\' heel".','Thêm các từ như "ravenous", "recluse", "queasy", "relegate", có phát âm Anh và Mỹ.'] },
