@@ -1,0 +1,58 @@
+{
+  "w": "beta version",
+  "uk": "/ˈbiː.tə ˌvɜː.ʃən/",
+  "us": "/ˈbeɪ.t̬ə ˌvɝː.ʒən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: beta versions",
+      "senses": [
+        {
+          "gw": "NOT YET FINAL",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an early form of a product, especially software, that people can use while it is still being tested and may still have problems",
+          "vi": "phiên bản beta, bản dùng thử (chưa hoàn chỉnh)",
+          "ex": [
+            {
+              "en": "The beta version is free, but it may have a few bugs.",
+              "vi": "Bản beta được dùng miễn phí nhưng có thể còn vài lỗi."
+            },
+            {
+              "en": "I've been using the beta version of the app for a month.",
+              "vi": "Tôi đã dùng bản beta của ứng dụng được một tháng rồi."
+            }
+          ],
+          "pat": [
+            "the beta version of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + beta version",
+              "w": [
+                "release",
+                "launch",
+                "download",
+                "install",
+                "try"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "beta (n)",
+    "beta test (n)"
+  ],
+  "syn": [
+    "trial version",
+    "test version"
+  ],
+  "opp": [
+    "final version"
+  ],
+  "note": "Thứ tự thường gặp: alpha (thử nội bộ) → beta (cho người dùng thật thử) → bản chính thức (final/stable version)."
+}
