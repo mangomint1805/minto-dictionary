@@ -1,0 +1,62 @@
+{
+  "w": "fission",
+  "uk": "/ˈfɪʃ.ən/",
+  "us": "/ˈfɪʃ.ən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "ATOM",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of splitting the centre of an atom, which produces a very large amount of energy",
+          "vi": "sự phân hạch (hạt nhân)",
+          "ex": [
+            {
+              "en": "Nuclear power stations produce energy by fission.",
+              "vi": "Nhà máy điện hạt nhân tạo ra năng lượng bằng phản ứng phân hạch."
+            },
+            {
+              "en": "Fission releases huge amounts of heat.",
+              "vi": "Phân hạch giải phóng một lượng nhiệt khổng lồ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fission",
+              "w": [
+                "nuclear",
+                "atomic"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CELL",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the splitting of one cell into two or more new cells",
+          "vi": "sự phân bào, sự phân đôi (tế bào)",
+          "ex": [
+            {
+              "en": "Bacteria reproduce by fission.",
+              "vi": "Vi khuẩn sinh sản bằng cách phân đôi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "splitting",
+    "division"
+  ],
+  "opp": [
+    "fusion"
+  ],
+  "note": "Fission (phân hạch: tách hạt nhân) ngược với fusion (nhiệt hạch: hợp hạt nhân)."
+}
