@@ -1,0 +1,89 @@
+{
+  "w": "half-life",
+  "uk": "/ˈhɑːf.laɪf/",
+  "us": "/ˈhæf.laɪf/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: half-lives",
+      "senses": [
+        {
+          "gw": "RADIOACTIVITY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the time it takes for half of the atoms in a radioactive substance to change into another substance (= to decay)",
+          "vi": "chu kì bán rã",
+          "ex": [
+            {
+              "en": "Carbon-14 has a half-life of about 5,700 years.",
+              "vi": "Cacbon-14 có chu kì bán rã khoảng 5.700 năm."
+            },
+            {
+              "en": "Scientists use the half-life of certain elements to find out how old a fossil is.",
+              "vi": "Các nhà khoa học dùng chu kì bán rã của một số nguyên tố để xác định tuổi của hóa thạch."
+            },
+            {
+              "en": "Some nuclear waste has a half-life of thousands of years, so it must be stored very carefully.",
+              "vi": "Một số chất thải hạt nhân có chu kì bán rã hàng nghìn năm, nên phải được cất giữ hết sức cẩn thận."
+            }
+          ],
+          "pat": [
+            "a half-life of + thời gian",
+            "the half-life of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + half-life",
+              "w": [
+                "long",
+                "short"
+              ]
+            },
+            {
+              "t": "Động từ + half-life",
+              "w": [
+                "have",
+                "measure",
+                "calculate"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN THE BODY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the time it takes for the amount of a drug or other substance in the body to fall to half",
+          "vi": "thời gian bán thải (của thuốc trong cơ thể)",
+          "ex": [
+            {
+              "en": "Caffeine has a half-life of around five hours, so an afternoon coffee can keep you awake at night.",
+              "vi": "Caffeine có thời gian bán thải khoảng năm tiếng, nên ly cà phê buổi chiều có thể khiến bạn mất ngủ ban đêm."
+            }
+          ]
+        },
+        {
+          "gw": "TIME SOMETHING LASTS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the time that something stays useful, popular or important before it starts to fade",
+          "vi": "khoảng thời gian (thứ gì đó) còn được quan tâm, còn giá trị",
+          "ex": [
+            {
+              "en": "On social media, the half-life of a news story is often less than a day.",
+              "vi": "Trên mạng xã hội, một tin tức thường chỉ được quan tâm chưa tới một ngày."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "radioactive (adj)",
+    "decay (n, v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Số nhiều là half-lives (f → v), KHÔNG phải \"half-lifes\". Thuật ngữ trong sách Vật lý là \"chu kì bán rã\", không dịch là \"nửa đời\". Thường viết có gạch nối: half-life."
+}

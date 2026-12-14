@@ -1,0 +1,56 @@
+{
+  "w": "control variable",
+  "uk": "/kənˈtrəʊl ˌveə.ri.ə.bəl/",
+  "us": "/kənˈtroʊl ˌver.i.ə.bəl/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: control variables",
+      "senses": [
+        {
+          "gw": "IN AN EXPERIMENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "in an experiment, something that is kept the same the whole time so that it cannot affect the results and the test is fair",
+          "vi": "biến kiểm soát, đại lượng giữ không đổi",
+          "ex": [
+            {
+              "en": "The type of soil and the amount of water were our control variables.",
+              "vi": "Loại đất và lượng nước là các biến kiểm soát của chúng tôi."
+            },
+            {
+              "en": "If you don't keep the control variables the same, it is not a fair test.",
+              "vi": "Nếu không giữ nguyên các biến kiểm soát thì thí nghiệm sẽ không công bằng (không khách quan)."
+            },
+            {
+              "en": "The teacher asked us to list all the control variables in our lab report.",
+              "vi": "Thầy yêu cầu chúng tôi liệt kê tất cả các biến kiểm soát trong báo cáo thí nghiệm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + control variables",
+              "w": [
+                "keep (the same)",
+                "identify",
+                "list",
+                "keep constant"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "control (n, v)",
+    "variable (n, adj)"
+  ],
+  "syn": [
+    "controlled variable",
+    "constant"
+  ],
+  "opp": [],
+  "note": "Còn gọi là controlled variable. Đừng nhầm với control group (nhóm đối chứng) = nhóm KHÔNG nhận tác động để so sánh. Control variable là yếu tố được giữ nguyên, còn control group là một nhóm đối tượng."
+}

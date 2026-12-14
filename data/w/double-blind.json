@@ -1,0 +1,52 @@
+{
+  "w": "double-blind",
+  "uk": "/ˌdʌb.əl ˈblaɪnd/",
+  "us": "/ˌdʌb.əl ˈblaɪnd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TEST OR STUDY",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "describes a test or experiment, especially of a new medicine, in which neither the people being tested nor the researchers know who is getting the real treatment and who is getting a placebo (= something with no medical effect), so that nobody's opinions can affect the results",
+          "vi": "mù đôi (thử nghiệm mà cả người tham gia lẫn nhà nghiên cứu đều không biết ai nhận thuốc thật)",
+          "ex": [
+            {
+              "en": "The new vaccine was tested in a double-blind trial with 10,000 volunteers.",
+              "vi": "Vắc-xin mới được thử nghiệm trong một thử nghiệm mù đôi với 10.000 tình nguyện viên."
+            },
+            {
+              "en": "A double-blind study is the best way to check if a medicine really works.",
+              "vi": "Nghiên cứu mù đôi là cách tốt nhất để kiểm tra một loại thuốc có thực sự hiệu quả hay không."
+            },
+            {
+              "en": "The article said the results came from a double-blind, placebo-controlled experiment.",
+              "vi": "Bài báo cho biết kết quả đến từ một thí nghiệm mù đôi có đối chứng giả dược."
+            }
+          ],
+          "col": [
+            {
+              "t": "double-blind + danh từ",
+              "w": [
+                "trial",
+                "study",
+                "test",
+                "experiment"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "single-blind",
+    "open-label"
+  ],
+  "note": "Phân biệt: single-blind = chỉ người tham gia không biết mình nhận thuốc thật hay giả dược; double-blind = cả người tham gia lẫn nhà nghiên cứu đều không biết. Luôn có gạch nối khi đứng trước danh từ: a double-blind trial."
+}
