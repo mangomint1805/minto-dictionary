@@ -1,0 +1,53 @@
+{
+  "w": "location tracking",
+  "uk": "/ləʊˈkeɪ.ʃən ˌtræk.ɪŋ/",
+  "us": "/loʊˈkeɪ.ʃən ˌtræk.ɪŋ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the use of a phone, app or other device to find out and record where someone or something is",
+          "vi": "theo dõi vị trí, định vị",
+          "ex": [
+            {
+              "en": "You can turn off location tracking in your phone's settings.",
+              "vi": "Bạn có thể tắt tính năng theo dõi vị trí trong phần cài đặt của điện thoại."
+            },
+            {
+              "en": "The delivery app uses location tracking so customers can see where their driver is.",
+              "vi": "Ứng dụng giao hàng dùng tính năng định vị để khách thấy tài xế đang ở đâu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + location tracking",
+              "w": [
+                "turn on",
+                "turn off",
+                "allow",
+                "disable"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "locate (v)",
+    "location (n)",
+    "track (v)",
+    "tracker (n)"
+  ],
+  "syn": [
+    "geolocation",
+    "GPS tracking"
+  ],
+  "opp": [],
+  "note": ""
+}
