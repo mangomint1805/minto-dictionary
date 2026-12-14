@@ -1,0 +1,74 @@
+{
+  "w": "failsafe",
+  "uk": "/ˈfeɪl.seɪf/",
+  "us": "/ˈfeɪl.seɪf/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SAFE IF IT FAILS",
+          "lv": "C2",
+          "def": "designed so that if one part goes wrong, nothing dangerous or serious will happen",
+          "vi": "(thiết kế) an toàn kể cả khi hỏng, có cơ chế dự phòng",
+          "ex": [
+            {
+              "en": "The lift has a failsafe braking system.",
+              "vi": "Thang máy có hệ thống phanh an toàn ngay cả khi gặp sự cố."
+            },
+            {
+              "en": "We need a failsafe way to back up our files.",
+              "vi": "Chúng ta cần một cách sao lưu tệp chắc chắn không thể hỏng."
+            }
+          ]
+        },
+        {
+          "gw": "SURE TO WORK",
+          "lv": "C2",
+          "def": "certain to succeed",
+          "vi": "chắc chắn thành công, không thể thất bại",
+          "ex": [
+            {
+              "en": "There's no failsafe method for learning a language fast.",
+              "vi": "Không có phương pháp nào chắc chắn giúp học ngoại ngữ nhanh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: failsafes",
+      "senses": [
+        {
+          "gw": "BACKUP SYSTEM",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "something that protects you if something else goes wrong",
+          "vi": "cơ chế dự phòng, biện pháp an toàn",
+          "ex": [
+            {
+              "en": "A second password acts as a failsafe.",
+              "vi": "Mật khẩu thứ hai đóng vai trò như một lớp dự phòng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fail (v)",
+    "safe (adj)"
+  ],
+  "syn": [
+    "foolproof",
+    "reliable",
+    "secure"
+  ],
+  "opp": [
+    "unreliable",
+    "risky"
+  ],
+  "note": "Viết failsafe hoặc fail-safe đều được."
+}
