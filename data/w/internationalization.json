@@ -1,0 +1,60 @@
+{
+  "w": "internationalization",
+  "uk": "/ˌɪn.təˌnæʃ.ən.əl.aɪˈzeɪ.ʃən/",
+  "us": "/ˌɪn.t̬ɚˌnæʃ.ən.əl.əˈzeɪ.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WORLDWIDE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of making something international, so that it involves or is used by many countries",
+          "vi": "sự quốc tế hóa",
+          "ex": [
+            {
+              "en": "The university is working on the internationalization of its courses.",
+              "vi": "Trường đại học đang tiến hành quốc tế hóa các khóa học."
+            },
+            {
+              "en": "The internationalization of the business brought in customers from Asia and Europe.",
+              "vi": "Việc quốc tế hóa doanh nghiệp đã mang về khách hàng từ châu Á và châu Âu."
+            }
+          ],
+          "pat": [
+            "the internationalization of sth"
+          ]
+        },
+        {
+          "gw": "SOFTWARE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of designing software or a website so that it can easily be changed for different languages and countries",
+          "vi": "sự quốc tế hóa (phần mềm, trang web để dễ chuyển sang nhiều ngôn ngữ)",
+          "ex": [
+            {
+              "en": "Good internationalization makes it easy to add a Vietnamese version of the app.",
+              "vi": "Quốc tế hóa tốt giúp dễ dàng thêm bản tiếng Việt cho ứng dụng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "international (adj)",
+    "internationally (adv)",
+    "internationalize (v)",
+    "nation (n)"
+  ],
+  "syn": [
+    "globalization"
+  ],
+  "opp": [
+    "localization",
+    "nationalization"
+  ],
+  "note": "Anh-Anh cũng viết \"internationalisation\". Dân lập trình hay viết tắt là i18n (18 chữ cái giữa i và n)."
+}

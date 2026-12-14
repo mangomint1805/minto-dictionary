@@ -1,0 +1,50 @@
+{
+  "w": "whole number",
+  "uk": "/ˌhəʊl ˈnʌm.bə/",
+  "us": "/ˌhoʊl ˈnʌm.bɚ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: whole numbers",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a number such as 0, 1, 2 or 3 that is not a fraction and has no decimal part",
+          "vi": "số nguyên",
+          "ex": [
+            {
+              "en": "Round the answer to the nearest whole number.",
+              "vi": "Làm tròn đáp án đến số nguyên gần nhất."
+            },
+            {
+              "en": "Seven is a whole number, but 7.5 is not.",
+              "vi": "7 là số nguyên, còn 7,5 thì không."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + whole number",
+              "w": [
+                "round to",
+                "give as",
+                "be"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "integer"
+  ],
+  "opp": [
+    "fraction",
+    "decimal"
+  ],
+  "note": "Trong toán, integer gồm cả số âm; whole number trong đời thường thường chỉ số không âm."
+}
