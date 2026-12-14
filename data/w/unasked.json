@@ -1,0 +1,68 @@
+{
+  "w": "unasked",
+  "uk": "/ʌnˈɑːskt/",
+  "us": "/ʌnˈæskt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "QUESTION",
+          "lv": "C2",
+          "gram": "not before noun",
+          "def": "(of a question) not asked, although people may want to know the answer",
+          "vi": "(câu hỏi) chưa được hỏi ra",
+          "ex": [
+            {
+              "en": "The most important question remained unasked.",
+              "vi": "Câu hỏi quan trọng nhất vẫn chưa ai hỏi ra."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "unasked-for",
+          "def": "given or done although nobody wanted or requested it",
+          "vi": "không ai nhờ, không ai yêu cầu",
+          "ex": "I'm tired of his unasked-for advice."
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "NOT INVITED",
+          "lv": "C2",
+          "def": "without being asked or invited",
+          "vi": "không ai mời, tự ý",
+          "ex": [
+            {
+              "en": "He came to the party unasked.",
+              "vi": "Anh ta tự đến bữa tiệc dù không ai mời."
+            },
+            {
+              "en": "She gave me her opinion, unasked.",
+              "vi": "Cô ấy tự đưa ra ý kiến dù tôi không hỏi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ask (v)"
+  ],
+  "syn": [
+    "uninvited",
+    "unsolicited",
+    "unprompted",
+    "unbidden"
+  ],
+  "opp": [
+    "invited",
+    "requested"
+  ]
+}

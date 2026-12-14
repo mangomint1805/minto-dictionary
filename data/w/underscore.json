@@ -1,0 +1,87 @@
+{
+  "w": "underscore",
+  "uk": "/ˌʌn.dəˈskɔːr/",
+  "us": "/ˌʌn.dɚˈskɔːr/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "underscored, underscored, underscoring",
+      "senses": [
+        {
+          "gw": "EMPHASIZE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to show clearly that something is important or true (mainly US)",
+          "vi": "nhấn mạnh, làm nổi bật",
+          "ex": [
+            {
+              "en": "The accident underscores the need for better safety rules.",
+              "vi": "Vụ tai nạn cho thấy rõ sự cần thiết của quy định an toàn tốt hơn."
+            },
+            {
+              "en": "The report underscored how much prices have risen.",
+              "vi": "Bản báo cáo nhấn mạnh giá cả đã tăng bao nhiêu."
+            }
+          ],
+          "pat": [
+            "underscore that…",
+            "underscore the need for sth"
+          ]
+        },
+        {
+          "gw": "DRAW A LINE",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to draw a line under a word or sentence",
+          "vi": "gạch chân",
+          "ex": [
+            {
+              "en": "Underscore the key words in each question.",
+              "vi": "Gạch chân từ khoá trong mỗi câu hỏi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "uk": "/ˈʌn.də.skɔːr/",
+      "us": "/ˈʌn.dɚ.skɔːr/",
+      "forms": "số nhiều: underscores",
+      "senses": [
+        {
+          "gw": "SYMBOL",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the symbol _, often used in email addresses, usernames and file names",
+          "vi": "dấu gạch dưới (_)",
+          "ex": [
+            {
+              "en": "My username is minto, underscore, eighteen.",
+              "vi": "Tên đăng nhập của tôi là minto, gạch dưới, mười tám."
+            },
+            {
+              "en": "File names should use underscores instead of spaces.",
+              "vi": "Tên file nên dùng dấu gạch dưới thay cho dấu cách."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "score (n, v)",
+    "underline (v)"
+  ],
+  "syn": [
+    "underline",
+    "emphasize",
+    "highlight",
+    "stress"
+  ],
+  "opp": [
+    "play down"
+  ],
+  "note": "Khi đọc email/tên đăng nhập: _ là underscore, - là dash/hyphen, . là dot."
+}
