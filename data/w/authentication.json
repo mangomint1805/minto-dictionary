@@ -1,0 +1,75 @@
+{
+  "w": "authentication",
+  "uk": "/ɔːˌθen.tɪˈkeɪ.ʃən/",
+  "us": "/ɑːˌθen.t̬əˈkeɪ.ʃən/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the process of checking that a user is who they say they are before they can use a computer system or account",
+          "vi": "sự xác thực (danh tính người dùng)",
+          "ex": [
+            {
+              "en": "Turn on two-factor authentication to protect your account.",
+              "vi": "Hãy bật xác thực hai lớp để bảo vệ tài khoản của bạn."
+            },
+            {
+              "en": "The app uses fingerprint authentication.",
+              "vi": "Ứng dụng dùng xác thực bằng vân tay."
+            },
+            {
+              "en": "Authentication failed. Please check your password.",
+              "vi": "Xác thực thất bại. Vui lòng kiểm tra mật khẩu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + authentication",
+              "w": [
+                "two-factor",
+                "multi-factor",
+                "user",
+                "fingerprint",
+                "password"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PROVE REAL",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of proving that something, such as a painting or document, is real and not a copy",
+          "vi": "sự xác minh là thật, sự giám định",
+          "ex": [
+            {
+              "en": "The painting was sent to experts for authentication.",
+              "vi": "Bức tranh được gửi cho các chuyên gia giám định."
+            },
+            {
+              "en": "Authentication of the documents took two weeks.",
+              "vi": "Việc xác minh giấy tờ mất hai tuần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "authenticate (v)",
+    "authentic (adj)",
+    "authenticity (n)"
+  ],
+  "syn": [
+    "verification",
+    "validation",
+    "confirmation"
+  ],
+  "opp": []
+}

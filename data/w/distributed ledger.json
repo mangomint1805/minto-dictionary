@@ -1,0 +1,50 @@
+{
+  "w": "distributed ledger",
+  "uk": "/dɪˌstrɪb.juː.tɪd ˈled.ʒər/",
+  "us": "/dɪˌstrɪb.jə.t̬ɪd ˈledʒ.ɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: distributed ledgers",
+      "senses": [
+        {
+          "gw": "DIGITAL RECORD",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a digital record of information, such as payments, that is copied and shared across many computers so that no single person or company controls it",
+          "vi": "sổ cái phân tán (công nghệ lưu dữ liệu trên nhiều máy, như blockchain)",
+          "ex": [
+            {
+              "en": "Blockchain is the best-known type of distributed ledger.",
+              "vi": "Blockchain là loại sổ cái phân tán được biết đến nhiều nhất."
+            },
+            {
+              "en": "The banks are testing a distributed ledger to speed up international payments.",
+              "vi": "Các ngân hàng đang thử nghiệm sổ cái phân tán để chuyển tiền quốc tế nhanh hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "distributed ledger + danh từ",
+              "w": [
+                "technology",
+                "system",
+                "platform"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "distribute (v)",
+    "ledger (n)"
+  ],
+  "syn": [
+    "blockchain"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ công nghệ – tài chính, hay gặp trong cụm distributed ledger technology (DLT)."
+}
