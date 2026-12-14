@@ -1,0 +1,56 @@
+{
+  "w": "sandbox",
+  "uk": "/ˈsænd.bɒks/",
+  "us": "/ˈsænd.bɑːks/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sandboxes",
+      "senses": [
+        {
+          "gw": "FOR CHILDREN",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a low box or hole filled with sand for children to play in (an American word)",
+          "vi": "hố cát, thùng cát cho trẻ chơi (Anh-Mỹ)",
+          "ex": [
+            {
+              "en": "The kids spent all afternoon building castles in the sandbox.",
+              "vi": "Bọn trẻ dành cả buổi chiều xây lâu đài trong hố cát."
+            },
+            {
+              "en": "There is a small sandbox in the corner of the playground.",
+              "vi": "Có một hố cát nhỏ ở góc sân chơi."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a safe, separate area of a computer system where new programs can be tested without affecting the rest of the system",
+          "vi": "môi trường thử nghiệm (tách biệt) trong máy tính, sandbox",
+          "ex": [
+            {
+              "en": "Developers test new features in a sandbox first.",
+              "vi": "Lập trình viên thử các tính năng mới trong môi trường sandbox trước."
+            },
+            {
+              "en": "The suspicious file was opened in a sandbox to check it safely.",
+              "vi": "Tệp đáng ngờ được mở trong sandbox để kiểm tra an toàn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sand (n)"
+  ],
+  "syn": [
+    "sandpit (Anh-Anh)"
+  ],
+  "opp": [],
+  "note": "Anh-Anh nói sandpit, Anh-Mỹ nói sandbox. Trong công nghệ, sandbox còn chỉ 'môi trường thử nghiệm', và 'sandbox game' là trò chơi thế giới mở cho người chơi tự do xây dựng (như Minecraft)."
+}
