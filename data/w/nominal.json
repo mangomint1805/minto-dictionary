@@ -1,0 +1,122 @@
+{
+  "w": "nominal",
+  "uk": "/ˈnɒm.ɪ.nəl/",
+  "us": "/ˈnɑː.mə.nəl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN NAME ONLY",
+          "lv": "C2",
+          "def": "having a title or position but no real power or control",
+          "vi": "trên danh nghĩa, hữu danh vô thực",
+          "ex": [
+            {
+              "en": "The king is only the nominal head of state.",
+              "vi": "Nhà vua chỉ là nguyên thủ quốc gia trên danh nghĩa."
+            },
+            {
+              "en": "She is the nominal owner, but her brother runs the business.",
+              "vi": "Cô ấy là chủ sở hữu trên danh nghĩa, còn anh trai cô mới là người điều hành."
+            },
+            {
+              "en": "His role in the project was purely nominal.",
+              "vi": "Vai trò của anh ấy trong dự án chỉ là trên danh nghĩa."
+            }
+          ],
+          "col": [
+            {
+              "t": "nominal + danh từ",
+              "w": [
+                "head",
+                "leader",
+                "owner",
+                "control",
+                "member"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SMALL AMOUNT",
+          "lv": "C2",
+          "gram": "usually before noun",
+          "def": "(of an amount of money) very small, especially compared with the real cost or value",
+          "vi": "tượng trưng, không đáng kể",
+          "ex": [
+            {
+              "en": "Members can borrow books for a nominal fee.",
+              "vi": "Hội viên có thể mượn sách với một khoản phí tượng trưng."
+            },
+            {
+              "en": "The museum charges only a nominal amount for students.",
+              "vi": "Bảo tàng chỉ thu sinh viên một khoản rất nhỏ."
+            },
+            {
+              "en": "They sold the old building for a nominal sum.",
+              "vi": "Họ bán toà nhà cũ với giá tượng trưng."
+            }
+          ],
+          "col": [
+            {
+              "t": "nominal + danh từ",
+              "w": [
+                "fee",
+                "charge",
+                "sum",
+                "amount",
+                "rent"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ECONOMICS",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "measured in the money of the time, without taking into account changes in prices (inflation)",
+          "vi": "danh nghĩa (chưa tính lạm phát)",
+          "ex": [
+            {
+              "en": "Nominal wages rose by 5%, but prices rose by 7%.",
+              "vi": "Lương danh nghĩa tăng 5% nhưng giá cả tăng 7%."
+            },
+            {
+              "en": "Nominal GDP is often higher than real GDP.",
+              "vi": "GDP danh nghĩa thường cao hơn GDP thực tế."
+            }
+          ],
+          "col": [
+            {
+              "t": "nominal + danh từ",
+              "w": [
+                "GDP",
+                "wages",
+                "value",
+                "interest rate",
+                "price"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "nominally (adv)",
+    "name (n)"
+  ],
+  "syn": [
+    "notional",
+    "token",
+    "symbolic",
+    "titular"
+  ],
+  "opp": [
+    "real",
+    "actual"
+  ],
+  "note": "Trong kinh tế: nominal (danh nghĩa) đối lập với real (thực tế): nominal GDP ≠ real GDP. A nominal fee là phí tượng trưng, rất rẻ."
+}
