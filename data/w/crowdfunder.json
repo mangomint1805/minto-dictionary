@@ -1,0 +1,69 @@
+{
+  "w": "crowdfunder",
+  "uk": "/ˈkraʊdˌfʌn.dər/",
+  "us": "/ˈkraʊdˌfʌn.dɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: crowdfunders",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who gives money to a project through a crowdfunding website, or who raises money in this way",
+          "vi": "người góp vốn (hoặc người gọi vốn) cộng đồng",
+          "ex": [
+            {
+              "en": "The game was paid for by more than 5,000 crowdfunders.",
+              "vi": "Trò chơi được hơn 5.000 người góp vốn cộng đồng tài trợ."
+            },
+            {
+              "en": "Every crowdfunder will receive a signed copy of the book.",
+              "vi": "Mỗi người góp vốn sẽ nhận một cuốn sách có chữ ký."
+            }
+          ]
+        },
+        {
+          "gw": "CAMPAIGN",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "(mainly UK) a campaign to raise money from many people, usually online",
+          "vi": "chiến dịch gọi vốn cộng đồng",
+          "ex": [
+            {
+              "en": "They launched a crowdfunder to save the local library.",
+              "vi": "Họ mở một chiến dịch gọi vốn cộng đồng để cứu thư viện địa phương."
+            },
+            {
+              "en": "The crowdfunder reached its target in just three days.",
+              "vi": "Chiến dịch gọi vốn đạt mục tiêu chỉ sau ba ngày."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + crowdfunder",
+              "w": [
+                "launch",
+                "set up",
+                "start",
+                "back"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "crowdfund (v)",
+    "crowdfunding (n)"
+  ],
+  "syn": [
+    "backer",
+    "donor",
+    "supporter"
+  ],
+  "opp": []
+}
