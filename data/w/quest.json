@@ -1,0 +1,91 @@
+{
+  "w": "quest",
+  "uk": "/kwest/",
+  "us": "/kwest/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: quests",
+      "senses": [
+        {
+          "gw": "SEARCH",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a long and difficult search for something, or a strong effort to get something",
+          "vi": "cuộc tìm kiếm, sự theo đuổi (lâu dài, gian nan)",
+          "ex": [
+            {
+              "en": "The company is on a quest for new talent.",
+              "vi": "Công ty đang ra sức tìm kiếm nhân tài mới."
+            },
+            {
+              "en": "His quest for perfection made him difficult to work with.",
+              "vi": "Việc anh ấy theo đuổi sự hoàn hảo khiến người khác khó làm việc cùng."
+            },
+            {
+              "en": "Scientists continue their quest to find a cure.",
+              "vi": "Các nhà khoa học tiếp tục hành trình tìm ra cách chữa trị."
+            }
+          ],
+          "pat": [
+            "quest for sth",
+            "quest to do sth",
+            "in quest of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + quest",
+              "w": [
+                "begin",
+                "continue",
+                "give up",
+                "succeed in"
+              ]
+            },
+            {
+              "t": "Tính từ + quest",
+              "w": [
+                "endless",
+                "lifelong",
+                "personal",
+                "spiritual"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "JOURNEY IN STORY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a journey to find or do something special, in old stories or computer games",
+          "vi": "cuộc phiêu lưu tìm kiếm (trong truyện); nhiệm vụ (trong game)",
+          "ex": [
+            {
+              "en": "The knights set out on a quest to find the magic sword.",
+              "vi": "Các hiệp sĩ lên đường phiêu lưu đi tìm thanh kiếm thần."
+            },
+            {
+              "en": "You need to finish three quests to reach the next level.",
+              "vi": "Bạn cần hoàn thành ba nhiệm vụ để lên cấp tiếp theo."
+            }
+          ],
+          "pat": [
+            "go on / set out on a quest"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "questing (adj)"
+  ],
+  "syn": [
+    "search",
+    "pursuit",
+    "odyssey",
+    "mission"
+  ],
+  "opp": [],
+  "note": "Quest không phải \"question\". Cụm \"in quest of\" trang trọng = \"in search of\" (để tìm kiếm)."
+}
