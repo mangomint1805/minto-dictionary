@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  {"id": "2026-12-14-kenh-zz59", "date": "14/12/2026", "title": "Thêm 72 từ và cụm từ mới", "items": ["Thêm từ như gaffe, frenzy, frontier, furtive, free-range, có nghĩa, ví dụ và phát âm Anh – Mỹ.", "Thêm cụm như shoot to fame, shop till you drop, set an example, shake hands, side dish, sick of."]},
   {"id": "2026-12-14-kenh-zz58", "date": "14/12/2026", "title": "Thêm 67 từ và cụm từ mới", "items": ["Thêm từ như foreshadow, forgo, forte, forerunner, forethought, có nghĩa, ví dụ và phát âm Anh – Mỹ.", "Thêm cụm như save your breath, scrape the bottom of the barrel, seize the moment, sell-by date, sat nav."]},
   {"id": "2026-12-14-kenh-zz57", "date": "14/12/2026", "title": "Thêm 69 từ và cụm từ mới", "items": ["Thêm từ như foe, fledgling, flunk, flamboyance, foldable, có nghĩa, ví dụ và phát âm Anh – Mỹ.", "Thêm cụm như rumour mill, run yourself ragged, rooted to the spot, room service, rustle up, safe travels."]},
   {"id": "2026-12-14-kenh-zz56", "date": "14/12/2026", "title": "Thêm 64 từ và cụm từ mới", "items": ["Thêm từ như fiasco, fickle, flabbergasted, firecracker, fifty-fifty, có nghĩa, ví dụ và phát âm Anh – Mỹ.", "Thêm cụm như red flag, renewable energy, ring hollow, revel in, ready meal, return trip."]},
