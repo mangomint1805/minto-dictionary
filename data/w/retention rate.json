@@ -1,0 +1,75 @@
+{
+  "w": "retention rate",
+  "uk": "/rɪˈten.ʃən ˌreɪt/",
+  "us": "/rɪˈten.ʃən ˌreɪt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: retention rates",
+      "senses": [
+        {
+          "gw": "PEOPLE WHO STAY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "the percentage of employees, customers or students who continue to stay with a company or organization over a period of time",
+          "vi": "tỉ lệ giữ chân (nhân viên, khách hàng, học viên)",
+          "ex": [
+            {
+              "en": "The company's staff retention rate rose after it introduced a new bonus scheme.",
+              "vi": "Tỉ lệ giữ chân nhân viên của công ty tăng lên sau khi áp dụng chế độ thưởng mới."
+            },
+            {
+              "en": "Our customer retention rate is about 80 per cent, which is above the industry average.",
+              "vi": "Tỉ lệ giữ chân khách hàng của chúng ta khoảng 80%, cao hơn mức trung bình của ngành."
+            },
+            {
+              "en": "The language centre is trying to improve its student retention rate.",
+              "vi": "Trung tâm ngoại ngữ đang cố gắng cải thiện tỉ lệ học viên ở lại học tiếp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + retention rate",
+              "w": [
+                "improve",
+                "increase",
+                "boost",
+                "measure"
+              ]
+            },
+            {
+              "t": "danh từ + retention rate",
+              "w": [
+                "customer",
+                "employee",
+                "staff",
+                "student"
+              ]
+            },
+            {
+              "t": "Tính từ + retention rate",
+              "w": [
+                "high",
+                "low",
+                "average"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "retain (v)",
+    "retention (n)"
+  ],
+  "syn": [
+    "retention"
+  ],
+  "opp": [
+    "turnover rate",
+    "churn rate"
+  ],
+  "note": "Retention rate cao là tốt (nhiều người ở lại); ngược lại là turnover rate (tỉ lệ nhân viên nghỉ việc) hoặc churn rate (tỉ lệ khách hàng rời bỏ). Động từ gốc retain = giữ lại. Dân HR và marketing ở Việt Nam hay nói \"tỉ lệ retention\" hoặc \"giữ chân\"."
+}

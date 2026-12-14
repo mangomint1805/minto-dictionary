@@ -1,7 +1,7 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
   { id: '2026-12-15o', date: '15/12/2026', title: 'Từ công sở và nhân sự', items: [
-    'Thêm 43 từ công sở hay gặp trong TOEIC Part 3, 4, 7 và email công việc: notice period (thời gian báo trước khi nghỉ việc), annual leave (nghỉ phép năm), job vacancy, probation period, line manager, fringe benefit, customer service, after-sales service, brand awareness… Có ghi chú cách nói khác nhau giữa Anh và Mỹ.'
+    'Thêm 57 từ công sở hay gặp trong TOEIC Part 3, 4, 7 và email công việc: notice period (thời gian báo trước khi nghỉ việc), annual leave (nghỉ phép năm), job vacancy, probation period, line manager, fringe benefit, customer service, after-sales service, brand awareness… Có ghi chú cách nói khác nhau giữa Anh và Mỹ.'
   ] },
   { id: '2026-12-15n', date: '15/12/2026', title: 'Từ thể thao, phim, nhạc và nghệ thuật', items: [
     'Thêm 59 từ thể thao và giải trí hay gặp khi xem bóng đá, đọc tin và nói chủ đề IELTS: penalty shoot-out (loạt sút luân lưu), clean sheet (giữ sạch lưới), hat-trick, World Cup, personal best, standing ovation (tràng vỗ tay đứng dậy), plot twist, special effects, watercolour… Nhiều từ có thêm nghĩa bóng như yellow card là lời cảnh cáo.'
