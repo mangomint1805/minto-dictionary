@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15r', date: '15/12/2026', title: 'Từ giao thông và lái xe', items: [
+    'Thêm 32 từ giao thông, lái xe: traffic light (đèn giao thông), speed camera (camera bắn tốc độ), hard shoulder (làn dừng khẩn cấp), level crossing (chỗ chắn tàu), driving test, learner driver, hazard lights, electric vehicle, park and ride… Có ghi chú cách gọi khác nhau giữa Anh và Mỹ như spare tyre và spare tire.'
+  ] },
   { id: '2026-12-15q', date: '15/12/2026', title: 'Từ nhà cửa và thuê nhà', items: [
     'Thêm 38 từ nhà cửa, thuê mua nhà và sửa chữa hay gặp trong TOEIC Part 1 và tin cho thuê: floor plan (sơ đồ mặt bằng), fire exit (lối thoát hiểm), gated community, studio flat, letting agent, lease agreement, smoke alarm, power socket, extension lead… Có ghi chú cách gọi khác nhau giữa Anh và Mỹ như flat và apartment.'
   ] },
