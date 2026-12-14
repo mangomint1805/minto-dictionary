@@ -1,0 +1,66 @@
+{
+  "w": "antigen",
+  "uk": "/ˈæn.tɪ.dʒən/",
+  "us": "/ˈæn.t̬ə.dʒən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: antigens",
+      "senses": [
+        {
+          "gw": "IN THE BODY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a substance, such as part of a virus or bacterium, that makes the body produce antibodies (substances that fight disease)",
+          "vi": "kháng nguyên",
+          "ex": [
+            {
+              "en": "Vaccines contain antigens that teach the body to fight a virus.",
+              "vi": "Vắc-xin chứa kháng nguyên giúp cơ thể học cách chống lại virus."
+            },
+            {
+              "en": "I did an antigen test at home before visiting my grandparents.",
+              "vi": "Tôi đã làm test nhanh kháng nguyên ở nhà trước khi đến thăm ông bà."
+            },
+            {
+              "en": "The antigen test was negative, but the doctor ordered a PCR test as well.",
+              "vi": "Test nhanh kháng nguyên cho kết quả âm tính, nhưng bác sĩ vẫn chỉ định làm thêm xét nghiệm PCR."
+            }
+          ],
+          "col": [
+            {
+              "t": "antigen + danh từ",
+              "w": [
+                "test",
+                "testing"
+              ]
+            },
+            {
+              "t": "Tính từ + antigen",
+              "w": [
+                "foreign",
+                "viral"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "rapid antigen test",
+          "def": "a quick test, often done at home, that shows if you have a virus",
+          "vi": "test nhanh kháng nguyên",
+          "ex": "Rapid antigen tests were sold in every pharmacy during the pandemic."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "antigenic (adj)",
+    "antibody (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Đừng nhầm antigen (kháng nguyên: chất lạ gây ra phản ứng miễn dịch) với antibody (kháng thể: chất cơ thể tạo ra để chống lại kháng nguyên). \"Test nhanh\" COVID mà người Việt hay dùng = rapid antigen test."
+}
