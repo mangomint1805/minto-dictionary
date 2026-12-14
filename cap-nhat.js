@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-14-kenh-zz99', date: '14/12/2026', items: ['Thêm 72 từ mới như vermin, vertigo, vibe, vista, vortex, whim, whiff, watershed, weather-beaten, whistleblowing.'] },
   {"id": "2026-12-14-kenh-zz98", "date": "14/12/2026", "title": "Thêm 81 từ mới", "items": ['Thêm nhiều từ bắt đầu bằng un- như unshakeable, unsuspecting, untold, unwieldy, unwritten.', 'Thêm từ như upshot, upstream, upswing, uptake, upper-crust.', 'Thêm từ như vanguard, veer, vengeance, venom, verbatim, verbose, valiant.']},
   {"id": "2026-12-14-kenh-zz97", "date": "14/12/2026", "title": "Thêm 75 từ mới", "items": ['Thêm từ như undisciplined, unerring, unfathomable, undulating, unexplainable.', 'Thêm từ như unheard-of, unhinge, unimaginably, unmarked, unfreeze.', 'Thêm từ như unmoved, unnerve, unobtrusive, unpardonable, unmute, unquestioned. Gõ uk cũng ra the UK.']},
   {"id": "2026-12-14-kenh-zz96", "date": "14/12/2026", "title": "Thêm 83 từ mới", "items": ['Thêm từ như typecast, unaided, unannounced, unapologetic, uh-huh, um.', 'Thêm từ như uncanny, uncalled-for, uncompromising, unceremoniously, uncritical.', 'Thêm từ như undaunted, underage, underscore, undernourished, undersell. Gõ undergrad cũng ra đúng trang.']},

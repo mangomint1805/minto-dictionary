@@ -1,0 +1,89 @@
+{
+  "w": "westerly",
+  "uk": "/ˈwes.təl.i/",
+  "us": "/ˈwes.tɚ.li/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "lv": "C2",
+          "def": "towards the west, or in the west",
+          "vi": "về phía tây, ở phía tây",
+          "ex": [
+            {
+              "en": "The ship sailed in a westerly direction.",
+              "vi": "Con tàu đi về hướng tây."
+            },
+            {
+              "en": "This is the most westerly town in the country.",
+              "vi": "Đây là thị trấn cực tây của đất nước."
+            }
+          ],
+          "col": [
+            {
+              "t": "westerly + danh từ",
+              "w": [
+                "direction",
+                "point",
+                "course",
+                "route"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WIND",
+          "lv": "C2",
+          "def": "(of a wind) blowing from the west",
+          "vi": "(gió) thổi từ hướng tây",
+          "ex": [
+            {
+              "en": "A warm westerly wind was blowing in from the sea.",
+              "vi": "Một cơn gió tây ấm áp thổi từ biển vào."
+            },
+            {
+              "en": "Strong westerly winds made the flight a little bumpy.",
+              "vi": "Gió tây mạnh làm chuyến bay hơi xóc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: westerlies",
+      "senses": [
+        {
+          "gw": "WIND",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a wind that blows from the west",
+          "vi": "gió tây",
+          "ex": [
+            {
+              "en": "The westerlies bring rain to this side of the mountains.",
+              "vi": "Gió tây mang mưa đến sườn núi bên này."
+            },
+            {
+              "en": "The boats waited in the harbour until the westerly died down.",
+              "vi": "Thuyền đợi trong cảng cho đến khi gió tây lặng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "west (n, adj, adv)",
+    "western (adj)",
+    "westward(s) (adv)"
+  ],
+  "syn": [],
+  "opp": [
+    "easterly"
+  ],
+  "note": "Chú ý: \"a westerly wind\" là gió thổi TỪ hướng tây tới, còn \"a westerly direction\" là đi VỀ phía tây."
+}
