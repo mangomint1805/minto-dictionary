@@ -1,0 +1,66 @@
+{
+  "w": "stablecoin",
+  "uk": "/ˈsteɪ.bəl.kɔɪn/",
+  "us": "/ˈsteɪ.bəl.kɔɪn/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: stablecoins",
+      "senses": [
+        {
+          "gw": "DIGITAL MONEY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a type of cryptocurrency (digital money) whose value is kept stable because it is linked to a normal currency such as the US dollar, or to something like gold",
+          "vi": "đồng tiền ổn định, stablecoin (tiền mã hóa neo giá)",
+          "ex": [
+            {
+              "en": "Each unit of the stablecoin is supposed to be worth exactly one US dollar.",
+              "vi": "Mỗi đơn vị stablecoin này được cho là có giá trị đúng bằng một đô la Mỹ."
+            },
+            {
+              "en": "Many traders move their money into stablecoins when crypto prices fall.",
+              "vi": "Nhiều nhà giao dịch chuyển tiền sang stablecoin khi giá tiền mã hóa giảm."
+            },
+            {
+              "en": "The central bank is worried about the risks of stablecoins.",
+              "vi": "Ngân hàng trung ương lo ngại về rủi ro của các đồng stablecoin."
+            }
+          ],
+          "pat": [
+            "a stablecoin pegged to sth",
+            "a stablecoin backed by sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + stablecoin",
+              "w": [
+                "issue",
+                "launch",
+                "hold",
+                "regulate"
+              ]
+            },
+            {
+              "t": "Tính từ + stablecoin",
+              "w": [
+                "dollar-backed",
+                "dollar-pegged",
+                "algorithmic"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "stable (adj)",
+    "coin (n)",
+    "cryptocurrency (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Viết liền một chữ: stablecoin. Khác Bitcoin (giá lên xuống mạnh), stablecoin được \"neo giá\" (pegged) vào đô la Mỹ hoặc tài sản khác nên giá gần như không đổi. Tiếng Việt thường giữ nguyên chữ stablecoin."
+}

@@ -1,0 +1,75 @@
+{
+  "w": "government bond",
+  "uk": "/ˈɡʌv.ən.mənt ˌbɒnd/",
+  "us": "/ˈɡʌv.ɚn.mənt ˌbɑːnd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: government bonds",
+      "senses": [
+        {
+          "gw": "INVESTMENT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a document that a government sells when it needs to borrow money; the government pays interest to the buyer and returns the money after a fixed time",
+          "vi": "trái phiếu chính phủ",
+          "ex": [
+            {
+              "en": "Many pension funds invest in government bonds because they are low-risk.",
+              "vi": "Nhiều quỹ hưu trí đầu tư vào trái phiếu chính phủ vì chúng ít rủi ro."
+            },
+            {
+              "en": "The yield on ten-year government bonds rose to 4% this week.",
+              "vi": "Lợi suất trái phiếu chính phủ kỳ hạn mười năm tăng lên 4% trong tuần này."
+            },
+            {
+              "en": "The country issued new government bonds to pay for roads and bridges.",
+              "vi": "Nước này đã phát hành trái phiếu chính phủ mới để chi trả cho đường sá và cầu cống."
+            }
+          ],
+          "pat": [
+            "invest in government bonds",
+            "the yield on government bonds"
+          ],
+          "col": [
+            {
+              "t": "Động từ + government bond",
+              "w": [
+                "issue",
+                "buy",
+                "sell",
+                "hold",
+                "invest in"
+              ]
+            },
+            {
+              "t": "Tính từ + government bond",
+              "w": [
+                "ten-year",
+                "long-term",
+                "short-term",
+                "safe"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "govern (v)",
+    "government (n)",
+    "bond (n)",
+    "bondholder (n)"
+  ],
+  "syn": [
+    "treasury bond",
+    "gilt (Anh-Anh)",
+    "sovereign bond"
+  ],
+  "opp": [
+    "corporate bond"
+  ],
+  "note": "Trái phiếu chính phủ Anh gọi là gilts, của Mỹ gọi là Treasuries / Treasury bonds. Phân biệt bond (trái phiếu: bạn CHO VAY tiền, nhận lãi) với share/stock (cổ phiếu: bạn SỞ HỮU một phần công ty, nhận cổ tức)."
+}
