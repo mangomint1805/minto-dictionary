@@ -1,5 +1,9 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15f', date: '15/12/2026', title: 'Từ y khoa và sức khoẻ', items: [
+    'Thêm 73 từ y khoa thường gặp khi đi khám hay đọc tin sức khoẻ: scoliosis (cong vẹo cột sống), eczema, cataract, tonsillitis, osteoporosis, glandular fever, ADHD, PTSD… mỗi từ có nghĩa tiếng Việt, ví dụ và phát âm Anh-Anh, Anh-Mỹ.',
+    'Gõ cách viết kiểu Mỹ như anemia, leukemia, hemorrhoids vẫn ra đúng từ.'
+  ] },
   { id: '2026-12-15e', date: '15/12/2026', title: 'Gõ gần đúng vẫn ra gợi ý', items: [
     'Không nhớ chính xác cụm từ vẫn tìm được: gõ "shoot in the foot" là gợi ý ra "shoot yourself in the foot", gõ "break leg" ra "break a leg".',
     'Gõ sai chính tả nhẹ cũng gợi ý từ đúng, ví dụ "recieve" ra receive, "acommodation" ra accommodation. Gõ chữ viết tắt thiếu dấu chấm như "e.g", "i.e" cũng ra đúng mục. Bấm Enter mà chưa có từ đó thì trang sẽ hỏi "Có phải em muốn tìm…".'
