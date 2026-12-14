@@ -1,0 +1,69 @@
+{
+  "w": "car-sharing",
+  "uk": "/ˈkɑː.ʃeə.rɪŋ/",
+  "us": "/ˈkɑːr.ʃer.ɪŋ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "SHARING JOURNEYS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "an arrangement in which people who make the same journey travel together in one car",
+          "vi": "việc đi chung xe",
+          "ex": [
+            {
+              "en": "The company encourages car-sharing to cut traffic around the office.",
+              "vi": "Công ty khuyến khích đi chung xe để giảm kẹt xe quanh văn phòng."
+            },
+            {
+              "en": "Car-sharing saves me about half the cost of petrol.",
+              "vi": "Đi chung xe giúp tôi tiết kiệm khoảng một nửa tiền xăng."
+            }
+          ]
+        },
+        {
+          "gw": "RENTING CARS",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "a system in which members can rent a car for a short time, often by the hour, using an app",
+          "vi": "dịch vụ thuê xe theo giờ (dùng chung xe)",
+          "ex": [
+            {
+              "en": "A car-sharing scheme has started in our neighbourhood.",
+              "vi": "Một chương trình thuê xe chung theo giờ đã bắt đầu ở khu phố chúng tôi."
+            },
+            {
+              "en": "With car-sharing, you only pay for the hours you drive.",
+              "vi": "Với dịch vụ thuê xe chung, bạn chỉ trả tiền cho số giờ lái xe."
+            }
+          ],
+          "col": [
+            {
+              "t": "car-sharing + danh từ",
+              "w": [
+                "scheme",
+                "service",
+                "club",
+                "app"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "car (n)",
+    "share (v)"
+  ],
+  "syn": [
+    "carpool",
+    "ride-sharing",
+    "lift-sharing"
+  ],
+  "opp": []
+}

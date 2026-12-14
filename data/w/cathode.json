@@ -1,0 +1,42 @@
+{
+  "w": "cathode",
+  "uk": "/ˈkæθ.əʊd/",
+  "us": "/ˈkæθ.oʊd/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cathodes",
+      "senses": [
+        {
+          "gw": "ELECTRICITY",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "one of the two electrodes in a battery, tube or similar device; in electron tubes and electrolysis it is the negative one, which electrons leave from",
+          "vi": "ca-tốt, điện cực âm (trong ống điện tử, bình điện phân)",
+          "ex": [
+            {
+              "en": "In this battery, the cathode is made of a lithium compound.",
+              "vi": "Trong loại pin này, cực ca-tốt được làm từ hợp chất lithium."
+            },
+            {
+              "en": "Electrons move from the cathode towards the anode in the tube.",
+              "vi": "Các electron di chuyển từ ca-tốt về phía a-nốt trong ống."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cathodic (adj)"
+  ],
+  "syn": [
+    "electrode",
+    "negative terminal"
+  ],
+  "opp": [
+    "anode"
+  ],
+  "note": "Cẩn thận: trong ống điện tử và điện phân, cathode là cực âm; nhưng trong pin đang phát điện, cathode lại là cực dương (+). Đọc tài liệu kỹ thuật nên xem định nghĩa trong chính tài liệu đó."
+}
