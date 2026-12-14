@@ -1,0 +1,70 @@
+{
+  "w": "localization",
+  "uk": "/ˌləʊ.kəl.aɪˈzeɪ.ʃən/",
+  "us": "/ˌloʊ.kəl.əˈzeɪ.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "ADAPTING PRODUCTS",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of changing a product, website, game, etc. so that it suits the language and culture of a particular country",
+          "vi": "bản địa hóa (sản phẩm, phần mềm, nội dung)",
+          "ex": [
+            {
+              "en": "The game's localization into Vietnamese took six months.",
+              "vi": "Việc bản địa hóa trò chơi sang tiếng Việt mất sáu tháng."
+            },
+            {
+              "en": "Good localization means more than just translating the words.",
+              "vi": "Bản địa hóa tốt không chỉ là dịch chữ."
+            },
+            {
+              "en": "She works in software localization for a Japanese company.",
+              "vi": "Cô ấy làm mảng bản địa hóa phần mềm cho một công ty Nhật."
+            }
+          ],
+          "pat": [
+            "localization of sth",
+            "localization into + ngôn ngữ"
+          ]
+        },
+        {
+          "gw": "LOCAL CONTROL",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of moving production, decisions or control to a local area instead of a national or global one",
+          "vi": "sự địa phương hóa, chuyển về cấp địa phương",
+          "ex": [
+            {
+              "en": "Some economists support the localization of food production.",
+              "vi": "Một số nhà kinh tế ủng hộ việc địa phương hóa sản xuất lương thực."
+            },
+            {
+              "en": "Localization of supply chains can reduce transport costs.",
+              "vi": "Địa phương hóa chuỗi cung ứng có thể giảm chi phí vận chuyển."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "localize (v)",
+    "localized (adj)",
+    "local (adj)",
+    "locally (adv)"
+  ],
+  "syn": [
+    "adaptation",
+    "translation"
+  ],
+  "opp": [
+    "globalization"
+  ],
+  "note": "Anh-Anh cũng viết localisation. Trong ngành phần mềm, game, viết tắt thường gặp là L10n."
+}

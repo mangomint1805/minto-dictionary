@@ -1,0 +1,68 @@
+{
+  "w": "lockout",
+  "uk": "/ˈlɒk.aʊt/",
+  "us": "/ˈlɑːk.aʊt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: lockouts",
+      "senses": [
+        {
+          "gw": "WORKERS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a situation in which an employer stops workers from entering their place of work until they agree to certain conditions",
+          "vi": "sự đóng cửa nhà máy (không cho công nhân vào làm để gây sức ép)",
+          "ex": [
+            {
+              "en": "The factory announced a lockout after the pay talks failed.",
+              "vi": "Nhà máy tuyên bố đóng cửa không cho công nhân vào làm sau khi đàm phán lương thất bại."
+            },
+            {
+              "en": "The lockout lasted three weeks and hurt both sides.",
+              "vi": "Việc đóng cửa kéo dài ba tuần và gây thiệt hại cho cả hai bên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + lockout",
+              "w": [
+                "announce",
+                "impose",
+                "end"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a situation in which a user cannot get into a computer system or account, for example after entering the wrong password too many times",
+          "vi": "tình trạng bị khóa (tài khoản, hệ thống)",
+          "ex": [
+            {
+              "en": "Three wrong passwords will cause an account lockout.",
+              "vi": "Nhập sai mật khẩu ba lần sẽ khiến tài khoản bị khóa."
+            },
+            {
+              "en": "Call IT support if you have a lockout.",
+              "vi": "Hãy gọi bộ phận IT nếu bạn bị khóa tài khoản."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lock out (phrasal verb)",
+    "lock (v, n)"
+  ],
+  "syn": [
+    "shutdown",
+    "closure"
+  ],
+  "opp": [],
+  "note": "lockout là chủ DỪNG cho công nhân vào làm; strike là công nhân TỰ nghỉ việc để đình công."
+}

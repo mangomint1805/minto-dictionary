@@ -1,0 +1,83 @@
+{
+  "w": "lock-up",
+  "uk": "/ˈlɒk.ʌp/",
+  "us": "/ˈlɑːk.ʌp/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: lock-ups",
+      "senses": [
+        {
+          "gw": "PRISON ROOM",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a small room or building where people are kept for a short time by the police",
+          "vi": "phòng tạm giam, buồng giam",
+          "ex": [
+            {
+              "en": "He spent the night in the police lock-up.",
+              "vi": "Anh ta đã qua đêm trong phòng tạm giam của cảnh sát."
+            },
+            {
+              "en": "The suspects were taken to the local lock-up.",
+              "vi": "Các nghi phạm bị đưa về phòng tạm giam địa phương."
+            }
+          ]
+        },
+        {
+          "gw": "STORAGE",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a garage or small building that you rent and can lock, used for storing things",
+          "vi": "nhà kho, gara thuê có khóa",
+          "ex": [
+            {
+              "en": "He keeps his motorbike in a lock-up near the station.",
+              "vi": "Anh ấy để xe máy trong một gara thuê gần nhà ga."
+            },
+            {
+              "en": "They rented a lock-up to store their furniture.",
+              "vi": "Họ thuê một kho có khóa để cất đồ đạc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAN BE LOCKED",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "describing a place or container that can be locked",
+          "vi": "có khóa, khóa được",
+          "ex": [
+            {
+              "en": "The shop has a lock-up garage at the back.",
+              "vi": "Cửa hàng có một gara khóa được ở phía sau."
+            },
+            {
+              "en": "Keep your valuables in a lock-up cupboard.",
+              "vi": "Hãy cất đồ có giá trị trong tủ có khóa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lock up (phrasal verb)",
+    "lock (v, n)",
+    "locker (n)"
+  ],
+  "syn": [
+    "cell",
+    "jail",
+    "garage",
+    "storage unit"
+  ],
+  "opp": [],
+  "note": "lock-up (có gạch nối, danh từ) khác lock up (cụm động từ: khóa cửa, nhốt)."
+}
