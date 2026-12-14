@@ -1,0 +1,54 @@
+{
+  "w": "ct scan",
+  "show": "CT scan",
+  "uk": "/ˌsiːˈtiː ˌskæn/",
+  "us": "/ˌsiːˈtiː ˌskæn/",
+  "lv": "C1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: computed tomography scan (còn gọi: CAT scan); cách đọc: C-T đọc từng chữ /ˌsiːˈtiː/ + scan; số nhiều: CT scans",
+      "senses": [
+        {
+          "gw": "SCAN",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a medical test in which a computer uses X-rays to make detailed pictures of the inside of the body, showing it in thin layers; also a picture made in this way",
+          "vi": "chụp cắt lớp vi tính, chụp CT",
+          "ex": [
+            {
+              "en": "After the accident, he had a CT scan to check for bleeding in the brain.",
+              "vi": "Sau tai nạn, anh ấy được chụp CT để kiểm tra xem có chảy máu não không."
+            },
+            {
+              "en": "The CT scan found a small stone in her kidney.",
+              "vi": "Phim chụp CT phát hiện một viên sỏi nhỏ trong thận cô ấy."
+            }
+          ],
+          "pat": [
+            "have a CT scan",
+            "a CT scan of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + CT scan",
+              "w": [
+                "have",
+                "do",
+                "need",
+                "send sb for"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "CAT scan"
+  ],
+  "opp": [],
+  "note": "CT = computed tomography (chụp cắt lớp vi tính), dùng tia X. Đọc từng chữ C-T /ˌsiːˈtiː/. Còn gọi là CAT scan (đọc như từ cat). Khác MRI (chụp cộng hưởng từ, dùng nam châm, không dùng tia X). Người Việt hay nói \"chụp CT\" hoặc \"chụp cắt lớp\"."
+}

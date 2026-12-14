@@ -1,0 +1,67 @@
+{
+  "w": "mri",
+  "show": "MRI",
+  "uk": "/ˌem.ɑːrˈaɪ/",
+  "us": "/ˌem.ɑːrˈaɪ/",
+  "lv": "C1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: magnetic resonance imaging; cách đọc: từng chữ M-R-I /ˌem.ɑːrˈaɪ/; số nhiều: MRIs",
+      "senses": [
+        {
+          "gw": "SCAN",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "abbreviation for 'magnetic resonance imaging'; a medical test that uses a strong magnet and radio waves to make detailed pictures of the inside of the body, or a picture made in this way",
+          "vi": "chụp cộng hưởng từ, chụp MRI",
+          "ex": [
+            {
+              "en": "The doctor sent me for an MRI of my knee.",
+              "vi": "Bác sĩ cho tôi đi chụp cộng hưởng từ đầu gối."
+            },
+            {
+              "en": "You must take off all metal objects before an MRI scan.",
+              "vi": "Bạn phải tháo hết đồ kim loại trước khi chụp MRI."
+            },
+            {
+              "en": "The MRI showed a small tear in the ligament.",
+              "vi": "Phim chụp MRI cho thấy dây chằng bị rách một chút."
+            }
+          ],
+          "pat": [
+            "have an MRI (scan)",
+            "an MRI of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + MRI",
+              "w": [
+                "have",
+                "do",
+                "get",
+                "need",
+                "send sb for"
+              ]
+            },
+            {
+              "t": "MRI + danh từ",
+              "w": [
+                "scan",
+                "machine",
+                "results"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "MRI scan"
+  ],
+  "opp": [],
+  "note": "MRI = magnetic resonance imaging (chụp cộng hưởng từ). Đọc từng chữ: em-a-rai. Vì chữ M đọc là /em/ (bắt đầu bằng nguyên âm) nên nói an MRI, KHÔNG nói \"a MRI\". Hay nói MRI scan. Khác CT scan (chụp cắt lớp vi tính, dùng tia X); MRI không dùng tia X."
+}

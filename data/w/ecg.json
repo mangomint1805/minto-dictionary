@@ -1,0 +1,66 @@
+{
+  "w": "ecg",
+  "show": "ECG",
+  "uk": "/ˌiː.siːˈdʒiː/",
+  "us": "/ˌiː.siːˈdʒiː/",
+  "lv": "C1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: electrocardiogram; cách đọc: từng chữ E-C-G; số nhiều: ECGs; Anh-Mỹ cũng viết: EKG",
+      "senses": [
+        {
+          "gw": "HEART TEST",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "abbreviation for electrocardiogram: a test that records the electrical activity of your heart, done by putting small sticky pads on your chest",
+          "vi": "điện tâm đồ, đo điện tim",
+          "ex": [
+            {
+              "en": "The nurse did an ECG because he complained of chest pain.",
+              "vi": "Y tá đo điện tâm đồ vì anh ấy kêu đau ngực."
+            },
+            {
+              "en": "Your ECG looks normal, so there is nothing to worry about.",
+              "vi": "Điện tâm đồ của anh bình thường, không có gì phải lo."
+            },
+            {
+              "en": "Some smartwatches can now take a simple ECG.",
+              "vi": "Một số đồng hồ thông minh giờ có thể đo điện tim đơn giản."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + ECG",
+              "w": [
+                "have",
+                "do",
+                "carry out",
+                "record"
+              ]
+            },
+            {
+              "t": "ECG + danh từ",
+              "w": [
+                "result",
+                "reading",
+                "machine"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "electrocardiogram (n)",
+    "electrocardiograph (n)"
+  ],
+  "syn": [
+    "electrocardiogram",
+    "EKG"
+  ],
+  "opp": [],
+  "note": "ECG = electrocardiogram (điện tâm đồ). Đọc từng chữ E-C-G (\"i-xi-gi\"). Ở Mỹ hay viết EKG (theo chữ Đức Elektrokardiogramm), nghĩa như nhau. Dùng được cả trong văn nói và văn viết, bệnh viện thường nói ECG hơn là dạng đầy đủ."
+}

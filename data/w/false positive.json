@@ -1,0 +1,76 @@
+{
+  "w": "false positive",
+  "uk": "/ˌfɔːls ˈpɒz.ə.tɪv/",
+  "us": "/ˌfɑːls ˈpɑː.zə.t̬ɪv/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: false positives",
+      "senses": [
+        {
+          "gw": "WRONG TEST RESULT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a test result that wrongly shows that someone has a disease or condition when in fact they do not",
+          "vi": "dương tính giả",
+          "ex": [
+            {
+              "en": "The first test was a false positive, and the second one showed she was healthy.",
+              "vi": "Lần xét nghiệm đầu là dương tính giả, lần thứ hai cho thấy cô ấy khỏe mạnh."
+            },
+            {
+              "en": "Home tests sometimes give false positives, so doctors may ask you to test again.",
+              "vi": "Que thử tại nhà đôi khi cho kết quả dương tính giả, nên bác sĩ có thể bảo bạn thử lại."
+            },
+            {
+              "en": "Some cold medicines can cause a false positive on a drug test.",
+              "vi": "Một số thuốc cảm có thể làm xét nghiệm ma túy ra dương tính giả."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + false positive",
+              "w": [
+                "give",
+                "produce",
+                "get",
+                "lead to"
+              ]
+            },
+            {
+              "t": "Tính từ + false positive",
+              "w": [
+                "rare",
+                "common"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WRONG WARNING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a result from a computer program or system that wrongly reports a problem, for example a virus or spam, when there is none",
+          "vi": "cảnh báo nhầm (báo lỗi, báo virus khi thực ra không có)",
+          "ex": [
+            {
+              "en": "The antivirus program flagged my game as a virus, but it was a false positive.",
+              "vi": "Phần mềm diệt virus báo game của tôi là virus, nhưng đó là cảnh báo nhầm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "false negative (n)",
+    "positive (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "false negative",
+    "true positive"
+  ],
+  "note": "False positive = dương tính giả (báo có bệnh nhưng thực ra không); false negative = âm tính giả (báo không có nhưng thực ra có). Hay gặp trong tin tức về xét nghiệm COVID, thử thai. Có thể dùng như tính từ trước danh từ: a false-positive result."
+}
