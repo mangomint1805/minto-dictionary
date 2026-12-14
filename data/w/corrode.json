@@ -1,0 +1,77 @@
+{
+  "w": "corrode",
+  "uk": "/kəˈrəʊd/",
+  "us": "/kəˈroʊd/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "corroded, corroded, corroding",
+      "senses": [
+        {
+          "gw": "METAL",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to slowly damage or destroy metal or another material by a chemical action, or to be damaged in this way",
+          "vi": "ăn mòn, gỉ sét, bị ăn mòn",
+          "ex": [
+            {
+              "en": "Salt water corrodes metal very quickly.",
+              "vi": "Nước muối ăn mòn kim loại rất nhanh."
+            },
+            {
+              "en": "The pipes had corroded and started to leak.",
+              "vi": "Đường ống đã bị ăn mòn và bắt đầu rò rỉ."
+            },
+            {
+              "en": "Acid can corrode the battery contacts.",
+              "vi": "Axit có thể ăn mòn các điểm tiếp xúc của pin."
+            }
+          ]
+        },
+        {
+          "gw": "DAMAGE SLOWLY",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to slowly make something such as trust, a relationship or a system weaker or worse",
+          "vi": "làm suy yếu dần, làm xói mòn",
+          "ex": [
+            {
+              "en": "Years of lies had corroded their friendship.",
+              "vi": "Bao năm dối trá đã làm xói mòn tình bạn của họ."
+            },
+            {
+              "en": "Corruption corrodes public trust in the government.",
+              "vi": "Tham nhũng làm xói mòn lòng tin của người dân vào chính phủ."
+            }
+          ],
+          "col": [
+            {
+              "t": "corrode + danh từ",
+              "w": [
+                "trust",
+                "confidence",
+                "relationship",
+                "values"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "corrosion (n)",
+    "corrosive (adj)",
+    "corroded (adj)"
+  ],
+  "syn": [
+    "rust",
+    "wear away",
+    "erode",
+    "undermine"
+  ],
+  "opp": [
+    "strengthen"
+  ]
+}
