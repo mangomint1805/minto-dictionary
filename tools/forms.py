@@ -9,5 +9,9 @@ for w in words:
         for f in forms:
             f = f.lower()
             if f != w and f not in W and f not in F: F[f] = w
+# Cách viết Anh-Mỹ / biến thể → từ gốc đã có (thêm tay)
+ALIAS = {'checkup': 'check-up', 'counselor': 'counsellor', 'fulfill': 'fulfil', 'labor': 'labour', 'passerby': 'passer-by', 'fund-raising': 'fundraising', 'kindhearted': 'kind-hearted', 'nontransferable': 'non-transferable', 'abridgment': 'abridgement', 'multi-storey': 'multistory', 'legroom': 'leg room'}
+for a, b in ALIAS.items():
+    if a not in W and b in W: F[a] = b
 open(os.path.join(ROOT, 'data/forms.js'), 'w').write('/* Tạo bởi tools/forms.py — dạng chia → từ gốc */\nwindow.MD_FORMS=' + json.dumps(F, separators=(',', ':')) + ';\n')
 print(len(F), F.get('went'), F.get('children'), F.get('made'))

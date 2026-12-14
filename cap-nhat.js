@@ -1,5 +1,11 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15', date: '15/12/2026', title: 'Từ vựng TOEIC nhiều hơn gấp đôi', items: [
+    'Mục 🎯 Từ vựng TOEIC giờ có gần 3.000 từ (trước khoảng 1.350), thêm chủ đề mới 🌿 Môi trường & thời tiết. Danh sách dựa theo các chủ đề hay ra trong đề TOEIC.',
+    'Thêm 42 từ hay gặp trong TOEIC như counteroffer, perishable, front-runner, must-see, vicinity, workbench, smock, synergy.',
+    'Thêm hơn 160 cụm từ TOEIC vào trang của từ gốc, kèm nghĩa và ví dụ: be booked up, be in the black, at no extra charge, wire transfer, take inventory, in observance of…',
+    'Gõ kiểu Mỹ cũng ra từ: checkup, labor, fulfill, counselor, passerby, fund-raising.'
+  ] },
   { id: '2026-12-14-hoc-tu', date: '14/12/2026', title: 'Học từ chứ không chỉ tra từ', items: [
     'Sổ từ và flashcard: bấm ☆ Lưu vào sổ từ ở trang mỗi từ, rồi vào 📒 Sổ từ để ôn. Từ nào em nhớ chắc thì lâu mới quay lại, từ nào quên thì quay lại sớm, nên ôn đúng lúc sắp quên.',
     'Quiz hôm nay: 5 câu điền chỗ trống về từ của hôm nay và mấy ngày trước, chừng 1 phút. Làm mỗi ngày để giữ chuỗi 🔥.',

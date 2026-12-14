@@ -21,7 +21,7 @@ const TOPICS = [
   ['san-xuat', 'Sản xuất & nhà máy', '🏭'], ['du-lich', 'Du lịch & khách sạn', '✈️'], ['an-uong', 'Nhà hàng & ăn uống', '🍽️'],
   ['hoi-hop', 'Hội họp & sự kiện', '📅'], ['hop-dong', 'Hợp đồng & pháp lý', '📝'], ['bat-dong-san', 'Nhà cửa & xây dựng', '🏠'],
   ['suc-khoe', 'Sức khoẻ & y tế', '🩺'], ['cong-nghe', 'Công nghệ & thiết bị', '💻'], ['giao-thong', 'Giao thông & đi lại', '🚌'],
-  ['kinh-doanh', 'Kinh doanh & công ty', '🏢']
+  ['kinh-doanh', 'Kinh doanh & công ty', '🏢'], ['moi-truong', 'Môi trường & thời tiết', '🌿']
 ];
 const T = path.join(__dirname, 'toeic'), out = [], miss = [];
 for (const [id, name, icon] of TOPICS) {
