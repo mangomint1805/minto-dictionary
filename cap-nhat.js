@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15h', date: '15/12/2026', title: 'Từ luật và pháp lý', items: [
+    'Thêm 49 từ luật hay gặp khi đọc tin tức, hợp đồng hay điều khoản dịch vụ: terms and conditions (điều khoản và điều kiện), power of attorney (giấy uỷ quyền), criminal record, death penalty, human rights, burden of proof… có nghĩa tiếng Việt, ví dụ và phát âm Anh-Anh, Anh-Mỹ.'
+  ] },
   { id: '2026-12-15g', date: '15/12/2026', title: 'Từ kinh tế, tài chính', items: [
     'Thêm 135 từ kinh tế, tài chính hay gặp trong TOEIC và tin kinh tế: balance sheet (bảng cân đối kế toán), exchange rate, tax return, market share, interest rate, joint venture, economies of scale… có nghĩa tiếng Việt, ví dụ kiểu công sở và phát âm Anh-Anh, Anh-Mỹ.'
   ] },

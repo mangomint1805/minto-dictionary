@@ -1,0 +1,80 @@
+{
+  "w": "remand",
+  "uk": "/rɪˈmɑːnd/",
+  "us": "/rɪˈmænd/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "remanded, remanded, remanding",
+      "senses": [
+        {
+          "gw": "KEEP UNTIL TRIAL",
+          "lv": "C2",
+          "gram": "[T], thường ở bị động",
+          "def": "to order that someone who is accused of a crime must stay in prison, or must follow certain rules if they are free, until their trial",
+          "vi": "tạm giam (chờ xét xử)",
+          "ex": [
+            {
+              "en": "The man was remanded in custody until his trial in June.",
+              "vi": "Người đàn ông bị tạm giam cho đến phiên xét xử vào tháng Sáu."
+            },
+            {
+              "en": "She was remanded on bail and must report to the police every week.",
+              "vi": "Cô ấy được tại ngoại chờ xét xử và phải trình diện cảnh sát mỗi tuần."
+            }
+          ],
+          "pat": [
+            "be remanded in custody",
+            "be remanded on bail"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "WAITING FOR TRIAL",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the period when someone accused of a crime is kept in prison before their trial",
+          "vi": "sự tạm giam, thời gian tạm giam",
+          "ex": [
+            {
+              "en": "He has been in prison on remand for six months.",
+              "vi": "Anh ta đã bị tạm giam sáu tháng."
+            },
+            {
+              "en": "Time spent on remand will be taken off her final sentence.",
+              "vi": "Thời gian tạm giam sẽ được trừ vào mức án cuối cùng của cô ấy."
+            }
+          ],
+          "pat": [
+            "on remand"
+          ],
+          "col": [
+            {
+              "t": "remand + danh từ",
+              "w": [
+                "prisoner",
+                "centre (Anh-Anh)",
+                "prison"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "custody (n)",
+    "bail (n)"
+  ],
+  "syn": [
+    "detain"
+  ],
+  "opp": [],
+  "note": "Chủ yếu dùng ở Anh. Chú ý giới từ: remanded IN custody = bị tạm giam; remanded ON bail = được tại ngoại (có bảo lãnh) chờ xét xử — nghĩa gần như ngược nhau. Danh từ thường đi với on: on remand = đang bị tạm giam."
+}
