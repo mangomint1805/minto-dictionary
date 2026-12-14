@@ -290,7 +290,7 @@
     var nr = /[^\x00-\x7f]/.test(w) ? [] : near(w, 6).filter(function (r) { return !bad(r[0]); });
     if (nr.length) document.getElementById('mnear').innerHTML = 'Có phải em muốn tìm: ' + nr.map(function (r) { return '<a href="' + link(r[0]) + '">' + esc(disp(r[0])) + '</a>'; }).join(' · ');
     // gõ tiếng Việt không dấu (huy bo, cuoc hop) → thử tra ngược Việt → Anh
-    if (LR) LR.viHits(w, function (R) { var el = document.getElementById('mvi'); if (!el || !(R.words.length + R.idioms.length)) return; if (/ /.test(w) && R.words.length && R.words[0].sc >= 80) { history.replaceState(null, '', '?vi=' + encodeURIComponent(w)); return LR.vi(w); } el.innerHTML = 'Hay em muốn tra nghĩa tiếng Việt? <a href="?vi=' + encodeURIComponent(w) + '">Tìm từ tiếng Anh có nghĩa “' + esc(w) + '” →</a>'; });
+    if (LR) LR.viHits(w, function (R) { var el = document.getElementById('mvi'); if (!el || !(R.words.length + R.idioms.length)) return; if (R.words.length && (/ /.test(w) && R.words[0].sc >= 80 || R.words[0].sc >= 100)) { history.replaceState(null, '', '?vi=' + encodeURIComponent(w)); return LR.vi(w); } el.innerHTML = 'Hay em muốn tra nghĩa tiếng Việt? <a href="?vi=' + encodeURIComponent(w) + '">Tìm từ tiếng Anh có nghĩa “' + esc(w) + '” →</a>'; });
   }
   function showWord(w) {
     w = norm(w); document.title = w + ' · Minto Dictionary'; if (inp) inp.value = w;
