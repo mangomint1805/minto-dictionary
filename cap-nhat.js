@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15q', date: '15/12/2026', title: 'Từ nhà cửa và thuê nhà', items: [
+    'Thêm 38 từ nhà cửa, thuê mua nhà và sửa chữa hay gặp trong TOEIC Part 1 và tin cho thuê: floor plan (sơ đồ mặt bằng), fire exit (lối thoát hiểm), gated community, studio flat, letting agent, lease agreement, smoke alarm, power socket, extension lead… Có ghi chú cách gọi khác nhau giữa Anh và Mỹ như flat và apartment.'
+  ] },
   { id: '2026-12-15p', date: '15/12/2026', title: 'Từ nấu ăn và ẩm thực', items: [
     'Thêm 39 từ nấu ăn, đồ bếp và món ăn: fish sauce (nước mắm), sticky rice (xôi, gạo nếp), spring roll (chả giò, nem rán), blanch (chần), rice cooker, pressure cooker, baking powder, balanced diet, meal prep… Có ghi chú cách gọi khác nhau giữa Anh và Mỹ như cornflour và cornstarch.'
   ] },
