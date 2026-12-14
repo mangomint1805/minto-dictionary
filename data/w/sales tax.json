@@ -1,0 +1,61 @@
+{
+  "w": "sales tax",
+  "uk": "/ˈseɪlz ˌtæks/",
+  "us": "/ˈseɪlz ˌtæks/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sales taxes",
+      "senses": [
+        {
+          "gw": "TAX",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "a tax that is added to the price of goods and services when you buy them",
+          "vi": "thuế bán hàng, thuế tiêu thụ (cộng vào giá khi mua)",
+          "ex": [
+            {
+              "en": "The price on the label does not include sales tax.",
+              "vi": "Giá trên nhãn chưa bao gồm thuế bán hàng."
+            },
+            {
+              "en": "Sales tax is different in each US state.",
+              "vi": "Thuế bán hàng ở mỗi bang của Mỹ khác nhau."
+            },
+            {
+              "en": "The total, including 8% sales tax, comes to $54.",
+              "vi": "Tổng cộng, đã gồm 8% thuế bán hàng, là 54 đô la."
+            }
+          ],
+          "pat": [
+            "including/excluding sales tax",
+            "sales tax on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + sales tax",
+              "w": [
+                "pay",
+                "charge",
+                "add",
+                "include",
+                "collect"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sale (n)",
+    "tax (n, v)"
+  ],
+  "syn": [
+    "VAT",
+    "consumption tax"
+  ],
+  "opp": [],
+  "note": "sales tax chủ yếu dùng ở Mỹ (cộng thêm lúc thanh toán, giá niêm yết thường chưa có thuế). Anh và Việt Nam dùng VAT (value added tax, thuế giá trị gia tăng), thường đã tính sẵn trong giá."
+}
