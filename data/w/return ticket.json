@@ -1,0 +1,83 @@
+{
+  "w": "return ticket",
+  "uk": "/rɪˌtɜːn ˈtɪk.ɪt/",
+  "us": "/rɪˌtɝːn ˈtɪk.ɪt/",
+  "lv": "A2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: return tickets",
+      "senses": [
+        {
+          "gw": "THERE AND BACK",
+          "lv": "A2",
+          "gram": "[C]",
+          "def": "(UK) a ticket for a journey to a place and back again",
+          "vi": "vé khứ hồi",
+          "ex": [
+            {
+              "en": "A return ticket to Da Lat is cheaper than two single tickets.",
+              "vi": "Một vé khứ hồi đi Đà Lạt rẻ hơn hai vé một chiều."
+            },
+            {
+              "en": "Could I have a return ticket to London, please? I'm coming back on Friday.",
+              "vi": "Cho tôi một vé khứ hồi đi London. Tôi sẽ về vào thứ Sáu."
+            },
+            {
+              "en": "Visitors may need to show a return ticket at passport control.",
+              "vi": "Du khách có thể cần xuất trình vé khứ hồi ở khu kiểm tra hộ chiếu."
+            }
+          ],
+          "pat": [
+            "a return ticket to + nơi đến"
+          ],
+          "col": [
+            {
+              "t": "Động từ + return ticket",
+              "w": [
+                "buy",
+                "book",
+                "get",
+                "show"
+              ]
+            },
+            {
+              "t": "Tính từ + return ticket",
+              "w": [
+                "open",
+                "cheap",
+                "day (day return)"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "JOURNEY BACK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "(US) a ticket for the journey back to the place you started from",
+          "vi": "vé chiều về",
+          "ex": [
+            {
+              "en": "I bought a one-way ticket to Chicago and booked my return ticket later.",
+              "vi": "Tôi mua vé một chiều đi Chicago, sau đó mới đặt vé chiều về."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "return (v)",
+    "return (n)"
+  ],
+  "syn": [
+    "round-trip ticket (Anh-Mỹ)",
+    "return"
+  ],
+  "opp": [
+    "single ticket",
+    "one-way ticket"
+  ],
+  "note": "Bẫy Anh-Mỹ: người Anh nói return ticket = vé khứ hồi; người Mỹ nói round-trip ticket. Với người Mỹ, return ticket có thể chỉ là vé chiều về. Vé một chiều: single (Anh) / one-way (Mỹ). Ở Anh hỏi mua vé thường nói gọn: \"A return to Oxford, please.\""
+}
