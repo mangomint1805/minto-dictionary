@@ -1,0 +1,82 @@
+{
+  "w": "syntax",
+  "uk": "/ˈsɪn.tæks/",
+  "us": "/ˈsɪn.tæks/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LANGUAGE",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the rules for how words are put together in the right order to make phrases and sentences",
+          "vi": "cú pháp (cách sắp xếp từ thành câu)",
+          "ex": [
+            {
+              "en": "English syntax is quite different from Vietnamese syntax.",
+              "vi": "Cú pháp tiếng Anh khá khác cú pháp tiếng Việt."
+            },
+            {
+              "en": "The teacher corrected the syntax of my long sentences.",
+              "vi": "Giáo viên sửa cú pháp trong những câu dài của tôi."
+            },
+            {
+              "en": "Poets sometimes break the normal rules of syntax.",
+              "vi": "Các nhà thơ đôi khi phá vỡ các quy tắc cú pháp thông thường."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + syntax",
+              "w": [
+                "English",
+                "complex",
+                "correct",
+                "basic"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the rules for writing instructions in a computer programming language",
+          "vi": "cú pháp (lập trình)",
+          "ex": [
+            {
+              "en": "The program didn't run because of a syntax error.",
+              "vi": "Chương trình không chạy vì một lỗi cú pháp."
+            },
+            {
+              "en": "Python has a simple, clean syntax.",
+              "vi": "Python có cú pháp đơn giản, gọn gàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "syntax + danh từ",
+              "w": [
+                "error",
+                "rules",
+                "highlighting"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "syntactic (adj)",
+    "syntactically (adv)"
+  ],
+  "syn": [
+    "grammar",
+    "sentence structure"
+  ],
+  "opp": [],
+  "note": "Grammar là ngữ pháp nói chung (cả chia động từ, thì…); syntax chỉ là phần sắp xếp trật tự từ trong câu."
+}
