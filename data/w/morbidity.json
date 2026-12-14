@@ -1,0 +1,54 @@
+{
+  "w": "morbidity",
+  "uk": "/mɔːˈbɪd.ə.ti/",
+  "us": "/mɔːrˈbɪd.ə.t̬i/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "ILLNESS RATE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "(medical) how common a disease or illness is in a group of people, or the state of being ill",
+          "vi": "tỷ lệ mắc bệnh, tình trạng bệnh tật",
+          "ex": [
+            {
+              "en": "Smoking is a major cause of morbidity and early death.",
+              "vi": "Hút thuốc là nguyên nhân chính gây bệnh tật và tử vong sớm."
+            },
+            {
+              "en": "The report looks at morbidity among older adults in rural areas.",
+              "vi": "Báo cáo xem xét tỷ lệ mắc bệnh ở người cao tuổi vùng nông thôn."
+            }
+          ],
+          "pat": [
+            "morbidity and mortality"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + morbidity",
+              "w": [
+                "high",
+                "low",
+                "maternal",
+                "psychiatric"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "morbid (adj)",
+    "comorbidity (n)"
+  ],
+  "syn": [
+    "illness rate"
+  ],
+  "opp": [],
+  "note": "Đừng nhầm morbidity (tỷ lệ MẮC bệnh) với mortality (tỷ lệ TỬ VONG); hai từ hay đi cùng nhau: morbidity and mortality. Comorbidity = bệnh nền / bệnh đi kèm (gặp nhiều trong tin tức thời COVID-19). Tính từ morbid thường nghĩa là \"thích nghĩ về cái chết, rùng rợn\", không phải \"bị bệnh\"."
+}
