@@ -1,0 +1,60 @@
+{
+  "w": "unmute",
+  "uk": "/ʌnˈmjuːt/",
+  "us": "/ʌnˈmjuːt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "unmuted, unmuted, unmuting",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to turn the sound of a phone, computer, video, etc. back on, or to let someone's voice be heard again in an online call",
+          "vi": "bật lại tiếng, bật mic",
+          "ex": [
+            {
+              "en": "Please unmute yourself when you want to speak.",
+              "vi": "Khi muốn phát biểu, bạn vui lòng bật mic lên."
+            },
+            {
+              "en": "I forgot to unmute my microphone, so nobody heard me.",
+              "vi": "Tôi quên bật mic nên không ai nghe thấy tôi."
+            },
+            {
+              "en": "Unmute the video to hear the music.",
+              "vi": "Bật tiếng video lên để nghe nhạc."
+            }
+          ],
+          "pat": [
+            "unmute yourself",
+            "unmute sth"
+          ],
+          "col": [
+            {
+              "t": "unmute + danh từ",
+              "w": [
+                "yourself",
+                "your mic",
+                "the microphone",
+                "the video",
+                "a chat"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mute (v, n, adj)",
+    "muted (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "mute"
+  ],
+  "note": "Trong họp online: \"Bạn bật mic lên\" = Please unmute (yourself). \"Bạn đang tắt mic\" = You're on mute."
+}

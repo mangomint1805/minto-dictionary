@@ -1,0 +1,60 @@
+{
+  "w": "unencrypted",
+  "uk": "/ˌʌn.ɪnˈkrɪp.tɪd/",
+  "us": "/ˌʌn.ɪnˈkrɪp.tɪd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT IN CODE",
+          "lv": "C1",
+          "def": "unencrypted information has not been changed into a secret code, so other people may be able to read it",
+          "vi": "không được mã hóa",
+          "ex": [
+            {
+              "en": "Never send passwords in an unencrypted email.",
+              "vi": "Đừng bao giờ gửi mật khẩu qua email không được mã hóa."
+            },
+            {
+              "en": "The hackers stole unencrypted customer data.",
+              "vi": "Tin tặc đã đánh cắp dữ liệu khách hàng không được mã hóa."
+            },
+            {
+              "en": "Public Wi-Fi connections are often unencrypted.",
+              "vi": "Kết nối Wi-Fi công cộng thường không được mã hóa."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "data",
+                "file",
+                "message",
+                "connection",
+                "email"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "encrypt (v)",
+    "encrypted (adj)",
+    "encryption (n)",
+    "decrypt (v)"
+  ],
+  "syn": [
+    "unprotected",
+    "unsecured",
+    "insecure"
+  ],
+  "opp": [
+    "encrypted",
+    "secure"
+  ]
+}

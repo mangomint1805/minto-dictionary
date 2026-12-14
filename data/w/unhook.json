@@ -1,0 +1,72 @@
+{
+  "w": "unhook",
+  "uk": "/ʌnˈhʊk/",
+  "us": "/ʌnˈhʊk/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "unhooked, unhooked, unhooking",
+      "senses": [
+        {
+          "gw": "UNFASTEN",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to remove something from a hook, or to open something that is fastened with hooks",
+          "vi": "tháo (khỏi móc), cởi móc",
+          "ex": [
+            {
+              "en": "She unhooked her coat from the back of the door.",
+              "vi": "Cô ấy lấy áo khoác khỏi móc sau cánh cửa."
+            },
+            {
+              "en": "Can you help me unhook this necklace?",
+              "vi": "Bạn giúp tôi mở móc sợi dây chuyền này được không?"
+            },
+            {
+              "en": "He unhooked the fish and threw it back into the lake.",
+              "vi": "Anh ấy gỡ con cá khỏi lưỡi câu rồi thả lại xuống hồ."
+            }
+          ],
+          "pat": [
+            "unhook sth from sth"
+          ]
+        },
+        {
+          "gw": "DISCONNECT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to disconnect something from something else it was attached to",
+          "vi": "tháo ra, ngắt (khỏi thứ đang nối)",
+          "ex": [
+            {
+              "en": "Unhook the trailer before you park the car.",
+              "vi": "Tháo rơ-moóc ra trước khi đỗ xe."
+            },
+            {
+              "en": "The nurse unhooked him from the machine.",
+              "vi": "Y tá tháo máy cho anh ấy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hook (n)",
+    "hook (v)",
+    "hooked (adj)",
+    "unhooked (adj)"
+  ],
+  "syn": [
+    "unfasten",
+    "detach",
+    "release",
+    "disconnect"
+  ],
+  "opp": [
+    "hook",
+    "fasten",
+    "attach"
+  ]
+}
