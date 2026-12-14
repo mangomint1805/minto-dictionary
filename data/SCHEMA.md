@@ -60,6 +60,17 @@ Quy tắc
 - `note`: tuỳ chọn — lỗi người Việt hay mắc, phân biệt với từ dễ nhầm (ví dụ say/tell, make/do).
 - Viết JSON hợp lệ (nháy kép, không dấu phẩy thừa). Không thêm trường lạ.
 
+## Từ thô tục, từ miệt thị, tiếng lóng, chữ viết tắt (trường `tag`, `show`)
+- `tag` ở cấp gốc (tuỳ chọn) khi CẢ MỤC là loại từ đặc biệt: `"vulgar"` (thô tục: damn, crap), `"very-vulgar"` (rất thô tục: fuck, cunt), `"slur"` (từ miệt thị chủng tộc, giới tính, xu hướng tính dục, khuyết tật), `"slang"` (tiếng lóng: rizz, sus), `"abbr"` (chữ viết tắt: ASAP, CEO, LOL).
+- `tag` trong một nghĩa (`senses[i].tag`, cùng các giá trị trên) khi chỉ NGHĨA ĐÓ là thô tục / lóng / viết tắt mà từ vẫn là từ thường (ass, screw, ghost, salty…). Nghĩa đó đặt SAU các nghĩa thường. Nghĩa lóng ghi `gram` là `"(tiếng lóng)"`.
+- Mục có `tag` ở cấp gốc bắt buộc có `note` tiếng Việt:
+  - thô tục: mạnh cỡ nào, ai dùng với ai, người nghe cảm thấy thế nào, nói thay bằng từ gì cho lịch sự (damn → darn, shit → shoot…);
+  - tiếng lóng: dùng khi nào (bạn bè, mạng xã hội), KHÔNG dùng trong email công việc hay bài thi;
+  - viết tắt: dạng đầy đủ, cách đọc (đọc từng chữ hay đọc thành từ), dùng ở đâu (trang trọng hay thân mật). Dạng đầy đủ và cách đọc ghi luôn ở `forms` của mục đầu: `"đầy đủ: as soon as possible; cách đọc: từng chữ A-S-A-P hoặc thành từ /ˈeɪ.sæp/"`.
+- `slur` (từ miệt thị): chỉ có định nghĩa, giải thích vì sao xúc phạm và từ trung tính nên dùng thay. KHÔNG có `pat`, `col`, `phr`; ví dụ CHỈ là câu nói VỀ từ đó ("The word is considered deeply offensive." / "Từ này bị coi là cực kỳ xúc phạm."), không bao giờ dùng từ như câu bình thường. Không làm file phát âm.
+- `show` (tuỳ chọn): cách viết khi hiển thị nếu khác `w` viết thường: `"ASAP"`, `"e.g."`, `"R&D"`, `"Inc."`, `"Re:"`, `"N/A"`.
+- Tên file chữ viết tắt: chữ thường, BỎ dấu chấm, dấu hai chấm và dấu gạch chéo (theo các mục đã có `eg`, `ie`, `etc`): `data/w/asap.json`, `data/w/ps.json` (P.S.), `data/w/inc.json` (Inc.), `data/w/na.json` (N/A); dấu `&` giữ nguyên: `data/w/r&d.json`. Cách viết có dấu chấm (e.g., p.s., n/a, re:…) được thêm làm tên gọi khác trong `data/forms.js` để tra vẫn ra.
+
 ## Mục nhiều chữ (phrasal verb, thành ngữ, cụm từ, danh từ ghép)
 - Tên file = `w` = cụm viết thường, có dấu cách: `data/w/give up.json`, `data/w/keep an eye on.json`.
 - Phrasal verb: bỏ hết `sb`, `sth` (give sth up → `give up`).

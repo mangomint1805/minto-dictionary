@@ -85,25 +85,32 @@
         {
           "gw": "STOP CONTACT",
           "lv": "B2",
-          "gram": "[T]",
+          "gram": "(tiếng lóng)",
           "def": "(informal) to suddenly stop all communication with someone, without explaining why",
           "vi": "bơ, cắt liên lạc đột ngột (không giải thích)",
           "ex": [
             {
               "en": "We went on three dates and then he ghosted me.",
               "vi": "Bọn mình hẹn hò ba lần rồi anh ta lặn mất tăm."
+            },
+            {
+              "en": "I had a job interview, and then the company just ghosted me.",
+              "vi": "Mình đi phỏng vấn xong thì công ty im luôn, không liên lạc gì."
             }
-          ]
+          ],
+          "tag": "slang"
         }
       ]
     }
   ],
   "fam": [
-    "ghostly (adj)"
+    "ghostly (adj)",
+    "ghosting (n)"
   ],
   "syn": [
     "spirit",
     "phantom"
   ],
-  "opp": []
+  "opp": [],
+  "note": "Động từ ghost (bơ, cắt liên lạc đột ngột) là tiếng lóng hẹn hò, mạng xã hội; danh từ ghosting = việc 'bơ' như vậy (Ghosting is so rude.). Chỉ dùng khi nói chuyện thân mật, không dùng trong email công việc hay bài thi. Nói chuẩn: stop replying, cut off contact."
 }

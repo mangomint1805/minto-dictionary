@@ -1,0 +1,61 @@
+{
+  "w": "bcc",
+  "show": "BCC",
+  "uk": "/ˌbiː.siːˈsiː/",
+  "us": "/ˌbiː.siːˈsiː/",
+  "lv": "B2",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "đầy đủ: blind carbon copy; cách đọc: từng chữ B-C-C; dạng động từ: bcc's, bcc'd hoặc bcc'ed, bcc'ing",
+      "senses": [
+        {
+          "gw": "HIDDEN COPY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to send a copy of an email to someone without the other people who receive it knowing",
+          "vi": "gửi bản sao ẩn (BCC)",
+          "ex": [
+            {
+              "en": "Please bcc all the customers so their email addresses stay private.",
+              "vi": "Hãy BCC tất cả khách hàng để địa chỉ email của họ được giữ kín."
+            },
+            {
+              "en": "I bcc'd my supervisor on the message to the supplier.",
+              "vi": "Tôi đã BCC sếp trực tiếp trong email gửi nhà cung cấp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "HIDDEN COPY LINE",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "the part of an email where you put addresses that the other receivers cannot see",
+          "vi": "ô BCC, người nhận ẩn",
+          "ex": [
+            {
+              "en": "Add the sales team in BCC.",
+              "vi": "Thêm nhóm bán hàng vào ô BCC."
+            },
+            {
+              "en": "People in BCC can see the email, but nobody can see them.",
+              "vi": "Người ở ô BCC đọc được email nhưng không ai thấy họ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "CC (n, v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "BCC = blind carbon copy, đọc từng chữ B-C-C. Người ở ô BCC nhận được email nhưng những người nhận khác KHÔNG thấy tên họ (khác CC: ai cũng thấy). Hay dùng khi gửi một email cho nhiều khách hàng để giữ kín địa chỉ email. Dùng trong email công sở bình thường. Lưu ý: nếu người ở BCC bấm \"Reply all\", mọi người sẽ biết họ được gửi kèm."
+}

@@ -9,9 +9,22 @@
       "forms": "số nhiều: bucks",
       "senses": [
         {
+          "gw": "ANIMAL",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the male of some animals such as deer and rabbits",
+          "vi": "con đực (hươu, nai, thỏ…)",
+          "ex": [
+            {
+              "en": "A young buck was standing at the edge of the forest.",
+              "vi": "Một con hươu đực non đứng ở bìa rừng."
+            }
+          ]
+        },
+        {
           "gw": "MONEY",
           "lv": "B2",
-          "gram": "[C]",
+          "gram": "(tiếng lóng)",
           "def": "(informal, especially US and Australia) a dollar",
           "vi": "đô la (cách nói thân mật)",
           "ex": [
@@ -38,20 +51,8 @@
                 "extra"
               ]
             }
-          ]
-        },
-        {
-          "gw": "ANIMAL",
-          "lv": "C2",
-          "gram": "[C]",
-          "def": "the male of some animals such as deer and rabbits",
-          "vi": "con đực (hươu, nai, thỏ…)",
-          "ex": [
-            {
-              "en": "A young buck was standing at the edge of the forest.",
-              "vi": "Một con hươu đực non đứng ở bìa rừng."
-            }
-          ]
+          ],
+          "tag": "slang"
         }
       ],
       "phr": [

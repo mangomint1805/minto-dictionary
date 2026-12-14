@@ -3,15 +3,24 @@
 // Sửa nhãn TOEIC: thêm/bớt từ trong tools/toeic/<chủ đề>.txt (mỗi dòng một từ, dòng # là ghi chú), rồi chạy lại.
 const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..');
 global.window = {}; eval(fs.readFileSync(path.join(R, 'data/index.js'), 'utf8'));
-const RICH = window.MD_RICH, IDX = {};
+const RICH = window.MD_RICH, IDX = {}, VULG = ['vulgar', 'very-vulgar', 'slur'];
 RICH.forEach((r, i) => { IDX[r[0]] = i; });
+// từ thô tục / miệt thị (nhãn ở cả mục) không vào tra ngược, TOEIC, bài học
+const BAD = w => IDX[w] !== undefined && VULG.includes(RICH[IDX[w]][4]);
 
 // ---- Việt → Anh: mỗi nghĩa một dòng [số thứ tự từ trong MD_RICH, mục, nghĩa, "nghĩa tiếng Việt"]
-const D = path.join(R, 'data/w'), VI = [];
+const D = path.join(R, 'data/w'), VI = [], TG = { slang: [], abbr: [] };
 for (const r of RICH) {
   let d; try { d = JSON.parse(fs.readFileSync(path.join(D, r[0] + '.json'), 'utf8')); } catch (e) { continue; }
-  d.entries.forEach((e, ei) => e.senses.forEach((s, si) => { if (s.vi) VI.push([IDX[r[0]], ei, si, s.vi]); }));
+  if (VULG.includes(d.tag)) continue;
+  d.entries.forEach((e, ei) => e.senses.forEach((s, si) => { if (s.vi && !VULG.includes(s.tag)) VI.push([IDX[r[0]], ei, si, s.vi]); }));
+  // trang Tiếng lóng / Viết tắt: [từ, nghĩa tiếng Việt của nghĩa lóng / viết tắt, cả mục có nhãn hay chỉ một nghĩa]
+  for (const k of ['slang', 'abbr']) {
+    if (d.tag === k) TG[k].push([d.w, r[3], 1]);
+    else if (!VULG.includes(d.tag)) { const s = [].concat(...d.entries.map(e => e.senses)).find(s => s.tag === k); if (s) TG[k].push([d.w, s.vi, 0]); }
+  }
 }
+fs.writeFileSync(path.join(R, 'data/tags.js'), '/* Tạo bởi tools/build_learn.js — đừng sửa tay. Trang Tiếng lóng / Viết tắt: [từ, nghĩa, 1 = cả mục | 0 = một nghĩa] */\nwindow.MD_TAGS=' + JSON.stringify(TG) + ';\n');
 fs.writeFileSync(path.join(R, 'data/vi.js'), '/* Tạo bởi tools/build_learn.js — đừng sửa tay. [số thứ tự từ trong MD_RICH, mục, nghĩa, nghĩa tiếng Việt] */\nwindow.MD_VI=' + JSON.stringify(VI) + ';\n');
 
 // ---- Nhãn TOEIC theo chủ đề (thứ tự hiện trên web)
@@ -28,13 +37,13 @@ for (const [id, name, icon] of TOPICS) {
   const f = path.join(T, id + '.txt'); if (!fs.existsSync(f)) continue;
   const words = [];
   fs.readFileSync(f, 'utf8').split('\n').map(x => x.trim().toLowerCase()).filter(x => x && x[0] !== '#').forEach(w => {
-    if (IDX[w] === undefined) miss.push(id + ': ' + w); else if (!words.includes(w)) words.push(w);
+    if (IDX[w] === undefined || BAD(w)) miss.push(id + ': ' + w); else if (!words.includes(w)) words.push(w);
   });
   out.push({ id, name, icon, words });
 }
 fs.writeFileSync(path.join(R, 'data/toeic.js'), '/* Tạo bởi tools/build_learn.js từ tools/toeic/*.txt — đừng sửa tay */\nwindow.MD_TOEIC=' + JSON.stringify(out) + ';\n');
 if (miss.length) console.log('Nhãn TOEIC: chưa có trong từ điển (bỏ qua): ' + miss.join(', '));
-console.log('vi', VI.length, '· toeic', out.length, 'chủ đề,', out.reduce((a, t) => a + t.words.length, 0), 'từ');
+console.log('lóng', TG.slang.length, '· viết tắt', TG.abbr.length, '· vi', VI.length, '· toeic', out.length, 'chủ đề,', out.reduce((a, t) => a + t.words.length, 0), 'từ');
 
 // ---- Từ vựng theo bài học các lớp (tools/lop/units.json, tạo bởi tools/lop/extract.py) → data/lop.js
 const UF = path.join(__dirname, 'lop/units.json');
@@ -42,7 +51,7 @@ if (fs.existsSync(UF)) {
   eval(fs.readFileSync(path.join(R, 'data/forms.js'), 'utf8'));
   const FORMS = window.MD_FORMS || {}, LVL = {}; RICH.forEach(r => { LVL[r[0]] = r[1] || ''; });
   const STOP = new Set('a an the to of for in on at by with from into onto up down out off over about be is are was were been being do does did sb sth sb\'s one\'s someone something somebody your my his her their our its this that these those and or not no as than so very more most some any each every all'.split(' '));
-  const head = x => IDX[x] !== undefined ? x : (FORMS[x] && IDX[FORMS[x]] !== undefined ? FORMS[x] : null);
+  const head = x => { const h = IDX[x] !== undefined ? x : (FORMS[x] && IDX[FORMS[x]] !== undefined ? FORMS[x] : null); return h && !BAD(h) ? h : null; };
   function map(raw) {
     let s = raw.toLowerCase().replace(/[’‘]/g, "'").replace(/\(.*?\)/g, ' ').split('=')[0].replace(/\b(somebody|someone)\b/g, 'sb').replace(/\bsomething\b/g, 'sth').replace(/[.;:!?]+$/g, '').replace(/\s+/g, ' ').trim();
     const out = [];

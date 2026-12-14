@@ -1,5 +1,11 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15c', date: '15/12/2026', title: 'Tiếng lóng, chữ viết tắt và từ thô tục có nhãn', items: [
+    'Mục mới 🔤 Chữ viết tắt ở trang chủ: hơn 110 chữ viết tắt hay gặp trong email công việc và TOEIC Part 7 (ASAP, FYI, e.g., RSVP, Attn., Encl., Inc., CEO, R&D…) và khi nhắn tin (LOL, BTW, IDK, TBH…). Mỗi chữ có dạng đầy đủ, cách đọc và dùng ở đâu cho đúng.',
+    'Mục mới 💬 Tiếng lóng: gần 90 từ lóng trên mạng và trong phim (lowkey, sus, slay, rizz, no cap, salty, ghost, flex…), kèm lời nhắc chỉ nói với bạn bè, không dùng trong email hay bài thi. Gõ e.g., n/a, p.s. cũng tra ra.',
+    'Ở trang từ, nghĩa lóng có chip "Tiếng lóng", chữ viết tắt có chip "Viết tắt" bên cạnh loại từ.',
+    'Từ điển có thêm các từ chửi thề và từ miệt thị để em hiểu khi gặp trong phim, nhạc, mạng xã hội. Những từ này có khung cảnh báo, ghi rõ mạnh cỡ nào và nên nói thay bằng từ gì cho lịch sự. Từ thô tục được ẩn mặc định, muốn xem thì bật "Hiện từ thô tục" trong ⚙ Cài đặt. Chúng không xuất hiện trong gợi ý khi gõ, Từ của hôm nay, quiz hay danh sách từ vựng.'
+  ] },
   { id: '2026-12-15b', date: '15/12/2026', title: 'Từ vựng theo bài học của lớp', items: [
     'Mục mới 📘 Từ vựng theo bài học ở trang chủ: từ vựng trong Bảng từ vựng của từng bài lớp TOEIC Pre và TOEIC A. Mở bài là thấy nghĩa, bậc và cụm từ đúng như trong bài.',
     'Ở trang mỗi từ có thêm nhãn 📘 Lớp học cho biết từ này nằm trong bài nào, bấm vào là tới danh sách từ của bài đó.',

@@ -30,7 +30,7 @@ window.MD_LEARN = function (A) {
     return { total: ks.length, due: d, known: k };
   }
   function cardFromRow(r) { return { w: r[0], ipa: '', m: (A.POSS[r[2].split(', ')[0]] ? A.POSS[r[2].split(', ')[0]] + '. ' : '') + r[3], ex: '', src: 'Minto Dictionary', at: Date.now(), lv: 0 }; }
-  function addRow(w) { var C = A.cards(); if (C[w] || !HAS[w]) return false; C[w] = cardFromRow(HAS[w]); S('vocab.cards', C); return true; }
+  function addRow(w) { var C = A.cards(); if (C[w] || !HAS[w] || A.rtag(w) === 'slur') return false; C[w] = cardFromRow(HAS[w]); S('vocab.cards', C); return true; }
   function delCard(w) { var C = A.cards(); delete C[w]; S('vocab.cards', C); var R = srs(); delete R[w]; S('md.srs', R); }
   function whenTxt(rec) {
     if (!rec) return 'Mới lưu · cần ôn';
@@ -129,6 +129,7 @@ window.MD_LEARN = function (A) {
       var x = RICH[Math.floor(r0() * RICH.length)];
       if (x[0] === r[0] || pool.indexOf(x) >= 0 || (x[0].indexOf(' ') > 0) !== multi || x[2].split(', ')[0] !== pos || Math.abs((LVN[x[1]] || 3) - lv) > 1) continue;
       if (x[3] === r[3]) continue;
+      if (A.badAny(x[0])) continue;
       pool.push(x);
     }
     return pool;
@@ -268,11 +269,54 @@ window.MD_LEARN = function (A) {
     document.getElementById('sva').onclick = function () { var k = 0; t.words.forEach(function (w) { if (addRow(w)) k++; }); paint(); A.toast('Đã lưu ' + k + ' từ vào sổ từ'); };
   }
 
+  /* ================= TIẾNG LÓNG / CHỮ VIẾT TẮT ================= */
+  var TGP = null;
+  function loadTags() {
+    if (TGP) return TGP;
+    return (TGP = new Promise(function (res) { var s = document.createElement('script'); s.src = 'data/tags.js?v=1'; s.onload = function () { res(window.MD_TAGS || { slang: [], abbr: [] }); }; s.onerror = function () { TGP = null; res({ slang: [], abbr: [] }); }; document.head.appendChild(s); }));
+  }
+  function tagList(kind) {
+    var slang = kind === 'slang';
+    title(slang ? 'Tiếng lóng' : 'Chữ viết tắt');
+    var head = back('./', 'Trang chủ') + '<section class="hero sm"><h1>' + (slang ? '💬 Tiếng lóng' : '🔤 Chữ viết tắt') + '</h1><p>' + (slang
+      ? 'Từ lóng hay gặp trên mạng xã hội, trong phim và khi nói chuyện với bạn bè. Nên <b>hiểu</b> khi gặp, nhưng chỉ dùng với bạn bè, <b>không dùng</b> trong email công việc hay bài thi.'
+      : 'Chữ viết tắt trong email công sở, thông báo, quảng cáo (hay gặp ở TOEIC Part 7) và khi nhắn tin. Mỗi từ có dạng đầy đủ, cách đọc và dùng ở đâu.') + '</p></section>';
+    main.innerHTML = head + '<p class="muted">Đang tải…</p>';
+    loadTags().then(function (T) {
+      var L = (T[kind] || []).filter(function (x) { return HAS[x[0]] && !A.bad(x[0]); });
+      var MSG = /^(lol|omg|brb|idk|imo|imho|tbh|nvm|ttyl|dm|afk|icymi|irl|jk|smh|tmi|thx|pls|ngl|omw|rn|idc|ikr|lmk|hmu|np|ty|bff|gg)$/;
+      var groups = slang ? [['all', 'Tất cả'], ['w', 'Cả từ là lóng'], ['s', 'Từ thường có nghĩa lóng']] : [['all', 'Tất cả'], ['work', 'Email, công việc'], ['msg', 'Nhắn tin']];
+      L.sort(function (a, b) { return disp(a[0]).toLowerCase().localeCompare(disp(b[0]).toLowerCase()); });
+      var g = 'all', h = head + '<div class="lvf" role="group" aria-label="Lọc">' + groups.map(function (x) { return '<button type="button" data-g="' + x[0] + '" aria-pressed="' + (x[0] === 'all') + '">' + x[1] + '</button>'; }).join('') + '</div>' +
+        '<div class="tools"><input class="filt" id="tf" type="search" placeholder="Tìm trong danh sách…" aria-label="Tìm trong danh sách"></div><p class="muted" id="tn"></p><ul class="tl" id="tl"></ul>';
+      main.innerHTML = h;
+      function paint() {
+        var C = A.cards(), q = A.norm(document.getElementById('tf').value), dq = A.deaccent(q), n = 0;
+        document.getElementById('tl').innerHTML = L.map(function (x) {
+          var w = x[0], r = HAS[w], m = MSG.test(w);
+          if (g === 'w' && !x[2] || g === 's' && x[2] || g === 'msg' && !m || g === 'work' && m) return '';
+          var txt = (w + ' ' + disp(w) + ' ' + x[1]).toLowerCase(); if (q && txt.indexOf(q) < 0 && A.deaccent(txt).indexOf(dq) < 0) return '';
+          n++;
+          return '<li><a class="tw" href="' + link(w) + '">' + esc(disp(w)) + '</a><span class="lvl ' + esc(r[1]) + '">' + esc(r[1]) + '</span><em class="tpos">' + esc(r[2]) + '</em><span class="tm">' + esc(x[1]) + (x[2] ? '' : ' <i class="tas">· nghĩa lóng của từ thường</i>') + '</span><button type="button" class="star' + (C[w] ? ' on' : '') + '" data-sv="' + esc(w) + '" aria-label="' + (C[w] ? 'Đã lưu ' : 'Lưu ') + esc(w) + '" aria-pressed="' + !!C[w] + '">' + (C[w] ? '★' : '☆') + '</button></li>';
+        }).join('') || '<li class="muted">Không có từ nào khớp.</li>';
+        document.getElementById('tn').textContent = n + ' từ';
+      }
+      paint();
+      document.querySelector('.lvf').onclick = function (e) { var b = e.target.closest('[data-g]'); if (!b) return; g = b.getAttribute('data-g'); [].forEach.call(this.children, function (x) { x.setAttribute('aria-pressed', String(x === b)); }); paint(); };
+      document.getElementById('tf').oninput = paint;
+      document.getElementById('tl').onclick = function (e) {
+        var b = e.target.closest('[data-sv]'); if (!b) return; var w = b.getAttribute('data-sv'), C = A.cards();
+        if (C[w]) { delCard(w); A.toast('Đã bỏ ' + disp(w) + ' khỏi sổ từ'); } else { addRow(w); A.toast('Đã lưu ' + disp(w) + ' vào sổ từ'); }
+        paint();
+      };
+    });
+  }
+
   /* ================= TRA NGƯỢC VIỆT → ANH ================= */
   var VIP = null;
   function loadVi() {
     if (VIP) return VIP;
-    return (VIP = new Promise(function (res) { var s = document.createElement('script'); s.src = 'data/vi.js?v=2'; s.onload = function () { res(window.MD_VI || []); }; s.onerror = function () { VIP = null; res([]); }; document.head.appendChild(s); }));
+    return (VIP = new Promise(function (res) { var s = document.createElement('script'); s.src = 'data/vi.js?v=3'; s.onload = function () { res(window.MD_VI || []); }; s.onerror = function () { VIP = null; res([]); }; document.head.appendChild(s); }));
   }
   var IDIOM = /^(idiom|phrase)$/, TONE = /[\u0300\u0301\u0303\u0309\u0323]/g;
   // "huỷ" và "hủy", "hoà" và "hòa" viết khác chỗ đặt dấu: đưa dấu thanh về cuối âm tiết để so cho khớp
@@ -334,5 +378,5 @@ window.MD_LEARN = function (A) {
   }
   function viHits(q, cb) { loadVi().then(function (rows) { cb(viSearch(q, rows)); }); }
 
-  return { notebook: notebook, review: review, quiz: quiz, quizState: quizState, toeic: toeic, lop: lop, topicChips: topicChips, vi: vi, viHits: viHits, stats: stats, today: today };
+  return { notebook: notebook, review: review, quiz: quiz, quizState: quizState, toeic: toeic, lop: lop, topicChips: topicChips, vi: vi, viHits: viHits, tagList: tagList, stats: stats, today: today };
 };

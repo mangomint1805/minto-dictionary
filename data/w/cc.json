@@ -1,0 +1,63 @@
+{
+  "w": "cc",
+  "show": "CC",
+  "uk": "/ˌsiːˈsiː/",
+  "us": "/ˌsiːˈsiː/",
+  "lv": "B1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "đầy đủ: carbon copy (bản sao bằng giấy than); cách đọc: từng chữ C-C; dạng động từ: cc's, cc'd hoặc cc'ed, cc'ing",
+      "senses": [
+        {
+          "gw": "EMAIL COPY",
+          "lv": "B1",
+          "gram": "[T]",
+          "def": "to send a copy of an email or letter to another person as well as the main person you are writing to",
+          "vi": "gửi bản sao (email) cho, CC cho",
+          "ex": [
+            {
+              "en": "Could you cc me on your reply to the client?",
+              "vi": "Anh trả lời khách thì CC cho tôi với nhé."
+            },
+            {
+              "en": "I've cc'd the finance team so they know about the new budget.",
+              "vi": "Tôi đã CC nhóm tài chính để họ nắm về ngân sách mới."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COPY LINE",
+          "lv": "B1",
+          "gram": "[U]",
+          "def": "the part of an email or letter that shows who else will receive a copy",
+          "vi": "ô CC, người nhận bản sao",
+          "ex": [
+            {
+              "en": "Put your manager in CC, not in the \"To\" field.",
+              "vi": "Cho quản lý của bạn vào ô CC, không phải ô \"Đến\"."
+            },
+            {
+              "en": "cc: Ms Lan Pham, Human Resources",
+              "vi": "Đồng gửi: chị Phạm Lan, phòng Nhân sự"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "BCC (n, v)"
+  ],
+  "syn": [
+    "copy in"
+  ],
+  "opp": [],
+  "note": "CC = carbon copy (bản sao bằng giấy than thời đánh máy), đọc từng chữ C-C. Trong email: người ở ô \"To\" là người cần xử lý việc; người ở ô \"CC\" chỉ cần nắm thông tin, mọi người đều thấy ai được CC. Dùng trong email công sở bình thường. Viết được cả CC, Cc hoặc cc; động từ thường viết thường: cc me, cc'd. Khác BCC (người nhận ẩn)."
+}

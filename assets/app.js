@@ -6,11 +6,19 @@
   var POSV = { noun: 'danh từ', verb: 'động từ', adjective: 'tính từ', adverb: 'trạng từ', preposition: 'giới từ', conjunction: 'liên từ', pronoun: 'đại từ', determiner: 'từ hạn định', exclamation: 'thán từ', 'phrasal verb': 'cụm động từ', 'modal verb': 'động từ khuyết thiếu', 'auxiliary verb': 'trợ động từ', number: 'số từ', predeterminer: 'từ hạn định', idiom: 'thành ngữ', phrase: 'cụm từ' };
   var POSS = { noun: 'n', verb: 'v', adjective: 'adj', adverb: 'adv', preposition: 'prep', conjunction: 'conj', pronoun: 'pron' };
 
+  /* ---------- nhãn: từ thô tục / miệt thị (ẩn mặc định), tiếng lóng, viết tắt ---------- */
+  var VULG = { vulgar: 1, 'very-vulgar': 1, slur: 1 }, TAGV = { vulgar: '⚠ Từ thô tục', 'very-vulgar': '⚠⚠ Rất thô tục', slur: '🚫 Từ miệt thị, xúc phạm' }, CHIP = { slang: 'Tiếng lóng', abbr: 'Viết tắt' };
+  function rtag(w) { var r = HAS[w]; return r && r[4] || ''; }
+  // cả mục là từ thô tục / miệt thị (tra cả dạng chia: fucked → fuck)
+  function bad(w) { if (VULG[rtag(w)]) return true; var f = (window.MD_FORMS || {})[w]; return !!(f && VULG[rtag(f)]); }
+  // có nghĩa thô tục / miệt thị ở bất kỳ đâu (ass, screw…): tránh ở Từ của hôm nay, quiz
+  function badAny(w) { return bad(w) || /^\+.*(vulgar|slur)/.test(rtag(w)); }
+  function showV() { return !!J('md.vulgar', false); }
   function J(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
   function S(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var CAP = /^(january|february|march|april|may|june|july|august|september|october|november|december|monday|tuesday|wednesday|thursday|friday|saturday|sunday|english|british|american|german|french|chinese|japanese|vietnamese|england|china|japan|america|europe|european|asia|asian|africa|african|christmas|internet|alsatian|alzheimer's|americanization|antarctic|arctic|brit|britain|cantonese|celsius|christian|christianity|englishman|englishwoman|fahrenheit|highlander|impressionism|jewish|judaism|pilates|protestant)$/;
-  function disp(w, d) { if (w === 'china' && d) return 'China / china'; var DUAL = { pm: ['p.m. / PM', 'p.m.'], god: ['God / god', 'god'], bible: ['Bible / bible', 'Bible'], mandarin: ['Mandarin / mandarin', 'mandarin'], scotch: ['Scotch / scotch', 'scotch'] }; if (DUAL[w]) return DUAL[w][d ? 0 : 1]; if (w === 'may' || w === 'march') return w; var UP = { ai: 'AI', abc: 'ABC', uv: 'UV', ufo: 'UFO', mc: 'MC', nda: 'NDA', noel: 'Noel', olympic: 'Olympic', olympian: 'Olympian', rv: 'RV', phd: 'PhD', gps: 'GPS', hq: 'HQ', icu: 'ICU', pc: 'PC', mp: 'MP', tv: 'TV', vip: 'VIP', atm: 'ATM', gp: 'GP', jew: 'Jew', cd: 'CD', i: 'I', suv: 'SUV', id: 'ID', iou: 'IOU', mr: 'Mr', mrs: 'Mrs', ms: 'Ms', dr: 'Dr', scrooge: 'Scrooge', 't-shirt': 'T-shirt', 'x-ray': 'X-ray', ie: 'i.e.', eg: 'e.g.', 'u-turn': 'U-turn' }; if (UP[w]) return UP[w]; if (/ /.test(w)) w = w.replace(/\b(greek|joneses|mccoy|rubicon|rome|romans|abc|alice|larry|english|german|french|dutch|christmas|ponzi|swiss)\b/g, function (m) { return m === 'mccoy' ? 'McCoy' : m === 'abc' ? 'ABC' : m.charAt(0).toUpperCase() + m.slice(1); }).replace('makes jack a', 'makes Jack a').replace('a u-turn', 'a U-turn').replace('member of parliament', 'Member of Parliament').replace(/^pa system/, 'PA system').replace('global south', 'Global South').replace('the milky way', 'the Milky Way').replace('the grim reaper', 'the Grim Reaper').replace('the united kingdom', 'the United Kingdom').replace('the united nations', 'the United Nations').replace(/^user id$/, 'user ID').replace(/^vip /, 'VIP ').replace(/^3d /, '3D '); if (/^(black friday|boxing day|april fool's day|april fool|father's day|mother's day|easter bunny|prince charming|plan b|renaissance man|generation y|mr right)$/.test(w)) return w.replace(/(^| )([a-z])/g, function (m, a, b) { return a + b.toUpperCase(); }); if (/ /.test(w)) w = w.replace(/(^| )i(?=[ ']|$)/g, '$1I'); return CAP.test(w) ? w.charAt(0).toUpperCase() + w.slice(1) : w; }
+  function disp(w, d) { if (HAS[w] && HAS[w][5]) return HAS[w][5]; if (w === 'china' && d) return 'China / china'; var DUAL = { pm: ['p.m. / PM', 'p.m.'], god: ['God / god', 'god'], bible: ['Bible / bible', 'Bible'], mandarin: ['Mandarin / mandarin', 'mandarin'], scotch: ['Scotch / scotch', 'scotch'] }; if (DUAL[w]) return DUAL[w][d ? 0 : 1]; if (w === 'may' || w === 'march') return w; var UP = { ai: 'AI', abc: 'ABC', uv: 'UV', ufo: 'UFO', mc: 'MC', nda: 'NDA', noel: 'Noel', olympic: 'Olympic', olympian: 'Olympian', rv: 'RV', phd: 'PhD', gps: 'GPS', hq: 'HQ', icu: 'ICU', pc: 'PC', mp: 'MP', tv: 'TV', vip: 'VIP', atm: 'ATM', gp: 'GP', jew: 'Jew', cd: 'CD', i: 'I', suv: 'SUV', id: 'ID', iou: 'IOU', mr: 'Mr', mrs: 'Mrs', ms: 'Ms', dr: 'Dr', scrooge: 'Scrooge', 't-shirt': 'T-shirt', 'x-ray': 'X-ray', ie: 'i.e.', eg: 'e.g.', 'u-turn': 'U-turn' }; if (UP[w]) return UP[w]; if (/ /.test(w)) w = w.replace(/\b(greek|joneses|mccoy|rubicon|rome|romans|abc|alice|larry|english|german|french|dutch|christmas|ponzi|swiss)\b/g, function (m) { return m === 'mccoy' ? 'McCoy' : m === 'abc' ? 'ABC' : m.charAt(0).toUpperCase() + m.slice(1); }).replace('makes jack a', 'makes Jack a').replace('a u-turn', 'a U-turn').replace('member of parliament', 'Member of Parliament').replace(/^pa system/, 'PA system').replace('global south', 'Global South').replace('the milky way', 'the Milky Way').replace('the grim reaper', 'the Grim Reaper').replace('the united kingdom', 'the United Kingdom').replace('the united nations', 'the United Nations').replace(/^user id$/, 'user ID').replace(/^vip /, 'VIP ').replace(/^3d /, '3D '); if (/^(black friday|boxing day|april fool's day|april fool|father's day|mother's day|easter bunny|prince charming|plan b|renaissance man|generation y|mr right)$/.test(w)) return w.replace(/(^| )([a-z])/g, function (m, a, b) { return a + b.toUpperCase(); }); if (/ /.test(w)) w = w.replace(/(^| )i(?=[ ']|$)/g, '$1I'); return CAP.test(w) ? w.charAt(0).toUpperCase() + w.slice(1) : w; }
   function dispE(w, pos) { if (w === 'pm' && pos === 'noun') return 'PM'; return disp(w); }
   /* tô chỗ đọc khác giữa các loại từ (graduate: /ˈɡrædʒ.u.ət/ ↔ /ˈɡrædʒ.u.eɪt/) */
   function ipaHtml(ipa, others) {
@@ -65,7 +73,7 @@
     var q = norm(inp.value); SEL = -1;
     if (!q) { sug.hidden = true; return; }
     var vn = /[^\x00-\x7f]/.test(q) || q.indexOf(' ') > 0 && !HAS[q], out = [], seen = {};
-    function add(w, info, full) { if (seen[w] || out.length >= 10) return; seen[w] = 1; out.push([w, info, full]); }
+    function add(w, info, full) { if (seen[w] || out.length >= 10 || bad(w)) return; seen[w] = 1; out.push([w, info, full]); }
     RICH.forEach(function (r) { if (r[0].indexOf(q) === 0) add(r[0], r[3], 1); });
     if (BASIC) { var L = lemma(q); if (L !== q && (HAS[L] || BASIC.e[L])) add(L, '← ' + q, !!HAS[L]); BASIC.keys.forEach(function (k) { if (out.length < 10 && k.indexOf(q) === 0) add(k, (BASIC.e[k][1][0] || ['', []])[1].slice(0, 2).join(', '), !!HAS[k]); }); }
     if (out.length < 10 && (vn || out.length < 3)) { var dq = deaccent(q); RICH.forEach(function (r) { if (deaccent(r[3].toLowerCase()).indexOf(dq) >= 0) add(r[0], r[3], 1); }); }
@@ -122,14 +130,17 @@
     }
     S('vocab.cards', C);
   }
-  function cardFrom(d) { var s0 = d.entries[0].senses[0]; return { w: d.w, ipa: d.us || d.uk || '', m: d.entries.map(function (e) { return (POSS[e.pos] ? POSS[e.pos] + '. ' : '') + e.senses.slice(0, 3).map(function (s) { return s.vi; }).join('; '); }).join(' | '), ex: (s0.ex[0] || {}).en || '', src: 'Minto Dictionary', at: Date.now(), lv: 0 }; }
+  function cardFrom(d) { var s0 = d.entries[0].senses[0]; return { w: d.w, ipa: d.us || d.uk || '', m: d.entries.map(function (e) { return (POSS[e.pos] ? POSS[e.pos] + '. ' : '') + e.senses.filter(function (s) { return !VULG[s.tag]; }).slice(0, 3).map(function (s) { return s.vi; }).join('; '); }).join(' | '), ex: (s0.ex[0] || {}).en || '', src: 'Minto Dictionary', at: Date.now(), lv: 0 }; }
   function remember(w) { var r = J('md.recent', []).filter(function (x) { return x !== w; }); r.unshift(w); S('md.recent', r.slice(0, 20)); }
 
   /* ---------- hiển thị mục từ ---------- */
   // kiểu Cambridge: dòng "từ · loại từ · (NGHĨA CHÍNH)", bậc + ngữ pháp, định nghĩa đậm, ví dụ gạch đầu dòng, khung kem cấu trúc / từ đi kèm
   var SPK = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
-  function senseHtml(s, i, n, word, pos) {
-    var h = '<div class="sense"><div class="gw"><b class="hw">' + esc(word) + '</b> <i class="ps">' + esc(pos) + '</i>' + (s.gw ? ' <span class="g">(' + esc(s.gw) + ')</span>' : '') + '</div><div class="sb">';
+  function senseHtml(s, i, n, word, pos, rt) {
+    var rootV = VULG[rt], tg = s.tag && !rootV && s.tag !== rt ? (VULG[s.tag] ? ' <span class="tagchip v' + (s.tag === 'slur' ? ' slur' : '') + '">' + esc(TAGV[s.tag]) + '</span>' : CHIP[s.tag] ? ' <span class="tagchip">' + CHIP[s.tag] + '</span>' : '') : '';
+    var h = '<div class="sense' + (VULG[s.tag] ? ' vs' : '') + '"><div class="gw"><b class="hw">' + esc(word) + '</b> <i class="ps">' + esc(pos) + '</i>' + (s.gw ? ' <span class="g">(' + esc(s.gw) + ')</span>' : '') + tg + '</div><div class="sb">';
+    var hide = VULG[s.tag] && !rootV && !showV();
+    if (hide) h += vbtn(s.tag) + '<div class="vbody" hidden>';
     h += '<div class="dl">' + (s.lv ? '<span class="lvl ' + esc(s.lv) + '" title="Bậc CEFR">' + esc(s.lv) + '</span>' : '') + (s.gram ? '<span class="gram">' + esc(s.gram) + '</span>' : '') + '</div>';
     h += '<p class="def">' + esc(s.def) + ':</p><p class="vi">' + esc(s.vi) + '</p>';
     if (s.ex && s.ex.length) h += '<ul class="ex">' + s.ex.map(function (x) { return '<li><span class="en">' + esc(x.en) + '</span><span class="tr">' + esc(x.vi) + '</span></li>'; }).join('') + '</ul>';
@@ -137,7 +148,13 @@
     if (s.pat && s.pat.length) more += '<h3>Cấu trúc</h3><div class="pat">' + s.pat.map(function (p) { return '<span>' + esc(p) + '</span>'; }).join('') + '</div>';
     if (s.col && s.col.length) more += '<h3>Từ hay đi kèm</h3>' + s.col.map(function (c) { return '<p class="col"><b>' + esc(c.t) + ':</b> <span>' + c.w.map(esc).join(' · ') + '</span></p>'; }).join('');
     if (more) h += '<details class="more" open><summary>Cấu trúc &amp; từ hay đi kèm</summary><div class="mb">' + more + '</div></details>';
-    return h + '</div></div>';
+    return h + (hide ? '</div>' : '') + '</div></div>';
+  }
+  function vbtn(t) { return '<button type="button" class="vreveal">Bấm để xem (' + (t === 'slur' ? 'từ miệt thị' : 'từ thô tục') + ')</button>'; }
+  document.addEventListener('click', function (e) { var b = e.target.closest('.vreveal'); if (!b) return; var n = b.nextElementSibling; if (n) n.hidden = false; b.remove(); });
+  function warnHtml(t) {
+    var txt = { vulgar: 'Đây là từ thô tục, chửi thề. Nên hiểu khi nghe trong phim, nhạc, mạng xã hội, nhưng tránh nói với thầy cô, người lớn, khách hàng và không dùng trong bài thi.', 'very-vulgar': 'Đây là một trong những từ rất thô tục, có thể làm người nghe khó chịu hoặc bị xúc phạm. Chỉ cần hiểu khi gặp, không nên dùng.', slur: 'Đây là từ miệt thị, dùng để xúc phạm một nhóm người. Học viên chỉ cần nhận biết khi gặp, không bao giờ dùng. Phần ghi chú có từ trung tính nên dùng thay.' }[t];
+    return '<div class="vwarn ' + (t === 'slur' ? 'slur' : t === 'very-vulgar' ? 'vv' : '') + '" role="note"><b>' + esc(TAGV[t]) + '</b><p>' + txt + (showV() ? '' : ' Nghĩa đang được ẩn: bấm nút bên dưới để xem, hoặc bật “Hiện từ thô tục” trong ⚙ Cài đặt.') + '</p></div>';
   }
   function hw(w) { var f = window.MD_FORMS || {}; return HAS[w] ? w : f[w] && HAS[f[w]] ? f[w] : ''; }
   function words(list) { return (list || []).map(function (x) { var w = x.replace(/\s*\(.*\)\s*$/, '').trim().toLowerCase(), k = hw(w) || hw(w.split('/')[0].trim()); return k ? '<a href="' + link(k) + '">' + esc(x) + '</a>' : '<span style="margin-right:8px">' + esc(x) + '</span>'; }).join(' '); }
@@ -191,20 +208,23 @@
     return '<div class="forms" aria-label="Dạng biến đổi">' + h + '</div>';
   }
   function renderRich(d) {
-    var saved = !!cards()[d.w];
+    var saved = !!cards()[d.w], rv = VULG[d.tag] ? d.tag : '', slur = d.tag === 'slur', hideAll = rv && !showV();
+    var stg = {}; d.entries.forEach(function (e) { e.senses.forEach(function (s) { if (VULG[s.tag]) stg[s.tag] = 1; }); });
     function alts(rg) { return [d[rg]].concat(d.entries.map(function (e) { return e[rg] || d[rg]; })); }
     var h = '<article><header class="head"><h1>' + esc(disp(d.w, 1)) + '</h1><p class="hpos">' + d.entries.map(function (e) { return esc(e.pos); }).filter(function (x, k, A) { return A.indexOf(x) === k; }).join(', ') + '</p><div class="prons">' +
-      '<span class="pron"><span class="rg">UK</span><button class="say uk" type="button" data-say="' + esc(d.w) + '" data-rg="uk" aria-label="Nghe giọng Anh">' + SPK + '</button><span class="ipa">' + ipaHtml(d.uk, alts('uk')) + '</span></span>' +
-      '<span class="pron"><span class="rg">US</span><button class="say" type="button" data-say="' + esc(d.w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">' + SPK + '</button><span class="ipa">' + ipaHtml(d.us, alts('us')) + '</span></span>' +
+      '<span class="pron"><span class="rg">UK</span>' + (slur ? '' : '<button class="say uk" type="button" data-say="' + esc(d.w) + '" data-rg="uk" aria-label="Nghe giọng Anh">' + SPK + '</button>') + '<span class="ipa">' + ipaHtml(d.uk, alts('uk')) + '</span></span>' +
+      '<span class="pron"><span class="rg">US</span>' + (slur ? '' : '<button class="say" type="button" data-say="' + esc(d.w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">' + SPK + '</button>') + '<span class="ipa">' + ipaHtml(d.us, alts('us')) + '</span></span>' +
       '<span class="lvl ' + esc(d.lv) + '" title="Bậc CEFR">' + esc(d.lv) + '</span></div>' +
-      '<div class="tools"><button class="btn' + (saved ? ' on' : '') + '" type="button" id="sv">' + (saved ? '★ Đã có trong sổ từ' : '☆ Lưu vào sổ từ') + '</button><a class="btn" href="?p=so-tu">📒 Sổ từ &amp; ôn tập</a></div>' + (LR ? LR.topicChips(d.w) : '') +
+      (slur ? '' : '<div class="tools"><button class="btn' + (saved ? ' on' : '') + '" type="button" id="sv">' + (saved ? '★ Đã có trong sổ từ' : '☆ Lưu vào sổ từ') + '</button><a class="btn" href="?p=so-tu">📒 Sổ từ &amp; ôn tập</a></div>') + (LR && !rv ? LR.topicChips(d.w) : '') +
       (d.entries.length > 1 ? '<nav class="posnav" aria-label="Từ loại">' + d.entries.map(function (e, i) { return '<a href="#p' + i + '" data-jump="p' + i + '">' + esc(e.pos) + (d.entries.filter(function (x) { return x.pos === e.pos; }).length > 1 ? ' (' + esc(e.senses[0].gw.toLowerCase()) + ')' : '') + '</a>'; }).join('') + '</nav>' : '') + '</header>';
+    if (rv) h += warnHtml(rv) + (hideAll ? vbtn(rv) + '<div class="vbody" hidden>' : '');
+    else if (Object.keys(stg).length) h += '<p class="vmini">' + (stg.slur ? '🚫 Từ này có một nghĩa miệt thị, xúc phạm' : '⚠ Từ này có nghĩa thô tục') + ' (đánh dấu ở nghĩa đó' + (showV() ? '' : ', đang ẩn') + '). Không dùng nghĩa này với thầy cô, người lớn hay trong bài thi.</p>';
     var multi = d.entries.some(function (e) { return e.uk; });
     d.entries.forEach(function (e, i) {
-      h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(dispE(d.w, e.pos)) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + '</div>';
+      h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(dispE(d.w, e.pos)) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + (CHIP[d.tag] ? '<span class="tagchip">' + CHIP[d.tag] + '</span>' : '') + '</div>';
       if (multi) h += '<div class="prons epron">' + ['uk', 'us'].map(function (rg) { return '<span class="pron"><span class="rg">' + rg.toUpperCase() + '</span><button class="say' + (rg === 'uk' ? ' uk' : '') + '" type="button" data-say="' + esc(e.uk ? d.w + '~' + i : d.w) + '" data-rg="' + rg + '" aria-label="Nghe ' + esc(e.pos) + (rg === 'uk' ? ' giọng Anh' : ' giọng Mỹ') + '">' + SPK + '</button><span class="ipa">' + ipaHtml(e[rg] || d[rg], alts(rg)) + '</span></span>'; }).join('') + '</div>';
       if (e.forms) h += formsHtml(e.forms, e.pos);
-      h += e.senses.map(function (s, j) { return senseHtml(s, j, e.senses.length, dispE(d.w, e.pos), e.pos); }).join('');
+      h += e.senses.map(function (s, j) { return senseHtml(s, j, e.senses.length, dispE(d.w, e.pos), e.pos, d.tag); }).join('');
       if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { var k = pkeys(p.p).map(hw).filter(function (x) { return x && x !== d.w; })[0]; return '<div class="phr"><b>' + (k ? '<a href="' + link(k) + '">' + esc(p.p) + '</a>' : esc(p.p)) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
       h += '</section>';
     });
@@ -214,13 +234,13 @@
     if (d.syn && d.syn.length) side += '<div class="box"><h3>Từ đồng nghĩa</h3><div class="links">' + words(d.syn) + '</div></div>';
     if (d.opp && d.opp.length) side += '<div class="box"><h3>Từ trái nghĩa</h3><div class="links">' + words(d.opp) + '</div></div>';
     if (side) h += '<div class="side">' + side + '</div>';
-    main.innerHTML = h + '</article>';
-    document.getElementById('sv').onclick = function () { toggleCard(d, this); };
+    main.innerHTML = h + (hideAll ? '</div>' : '') + '</article>';
+    var sv = document.getElementById('sv'); if (sv) sv.onclick = function () { toggleCard(d, this); };
   }
   function renderBasic(w, b) {
-    var POS = b[1];
-    main.innerHTML = '<article><header class="head"><h1>' + esc(w) + '</h1><div class="prons"><span class="pron"><button class="say uk" type="button" data-say="' + esc(w) + '" data-rg="uk" aria-label="Nghe giọng Anh">' + SPK + '</button><span class="rg">UK</span></span><span class="pron"><button class="say" type="button" data-say="' + esc(w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">' + SPK + '</button><span class="rg">US</span></span><span class="ipa">' + esc(b[0]) + '</span></div></header>' +
-      '<div class="basic">' + POS.map(function (p) { return '<p><em>' + esc(p[0]) + '</em> — ' + esc(p[1].join('; ')) + '</p>'; }).join('') + '</div><p class="muted">Từ này hiện mới có nghĩa ngắn gọn, chưa có ví dụ. Khi gõ tìm, từ nào có nhãn <b>có ví dụ</b> là có đủ từng nghĩa, ví dụ kèm dịch, cấu trúc và từ hay đi kèm.</p></article>';
+    var POS = b[1], bt = bad(w) ? (VULG[rtag(w)] ? rtag(w) : rtag((window.MD_FORMS || {})[w])) : '';
+    main.innerHTML = '<article><header class="head"><h1>' + esc(w) + '</h1><div class="prons"><span class="pron"><button class="say uk" type="button" data-say="' + esc(w) + '" data-rg="uk" aria-label="Nghe giọng Anh">' + SPK + '</button><span class="rg">UK</span></span><span class="pron"><button class="say" type="button" data-say="' + esc(w) + '" data-rg="us" aria-label="Nghe giọng Mỹ">' + SPK + '</button><span class="rg">US</span></span><span class="ipa">' + esc(b[0]) + '</span></div></header>' + (bt ? warnHtml(bt) + (showV() ? '' : vbtn(bt) + '<div class="vbody" hidden>') : '') +
+      '<div class="basic">' + POS.map(function (p) { return '<p><em>' + esc(p[0]) + '</em> — ' + esc(p[1].join('; ')) + '</p>'; }).join('') + '</div>' + (bt && !showV() ? '</div>' : '') + '<p class="muted">Từ này hiện mới có nghĩa ngắn gọn, chưa có ví dụ. Khi gõ tìm, từ nào có nhãn <b>có ví dụ</b> là có đủ từng nghĩa, ví dụ kèm dịch, cấu trúc và từ hay đi kèm.</p></article>';
   }
   function renderMissing(w) {
     main.innerHTML = '<div class="basic"><p><b>' + esc(w) + '</b> chưa có trong từ điển.</p><p class="muted">Kiểm tra lại chính tả, hoặc thử dạng gốc của từ (ví dụ: went → go, children → child).</p><p id="mvi"></p></div>';
@@ -255,10 +275,12 @@
         '<a class="lt" href="?p=so-tu"><span class="li">📒</span><b>Sổ từ &amp; flashcard</b><small>' + (st.total ? st.total + ' từ · ' + (st.due ? st.due + ' từ cần ôn' : 'hôm nay ôn xong') : 'Lưu từ để ôn đúng lúc sắp quên') + '</small></a>' +
         '<a class="lt" href="?p=toeic"><span class="li">🎯</span><b>Từ vựng TOEIC</b><small>' + nT + ' chủ đề: văn phòng, du lịch, tài chính…</small></a>' +
         ((window.MD_LOP || []).length ? '<a class="lt" href="?p=lop"><span class="li">📘</span><b>Từ vựng theo bài học</b><small>Lớp TOEIC Pre và TOEIC A, từng bài một</small></a>' : '') +
+        '<a class="lt" href="?p=long"><span class="li">💬</span><b>Tiếng lóng</b><small>lowkey, sus, vibe, no cap… hiểu khi lướt mạng, xem phim</small></a>' +
+        '<a class="lt" href="?p=viet-tat"><span class="li">🔤</span><b>Chữ viết tắt</b><small>ASAP, FYI, e.g., CEO trong email · LOL, BTW khi nhắn tin</small></a>' +
         '<a class="lt" href="?vi=' + encodeURIComponent('hủy bỏ') + '"><span class="li">🔁</span><b>Tra Việt → Anh</b><small>Gõ tiếng Việt, ví dụ “hủy bỏ”, ra các từ tiếng Anh và cách phân biệt</small></a>' +
         '</div></section>';
     }
-    if (rec.length) h += '<section class="sec"><h2>Vừa tra</h2><div class="chips">' + rec.slice(0, 12).map(function (w) { return '<a href="' + link(w) + '">' + esc(disp(w)) + '</a>'; }).join('') + '</div></section>';
+    if (rec.length) h += '<section class="sec"><h2>Vừa tra</h2><div class="chips">' + rec.filter(function (w) { return !bad(w) || showV(); }).slice(0, 12).map(function (w) { return '<a href="' + link(w) + '">' + esc(disp(w)) + '</a>'; }).join('') + '</div></section>';
     if (saved.length) h += '<section class="sec"><h2>Trong sổ từ <a class="more" href="?p=so-tu">Xem &amp; ôn →</a></h2><div class="chips">' + saved.map(function (w) { return '<a href="' + link(w) + '">★ ' + esc(disp(w)) + '</a>'; }).join('') + '</div></section>';
     h += '<p style="margin:28px 0 0"><a class="btn" href="cap-nhat.html">✨ Có gì mới</a></p>';
     h += '<footer>Nội dung mục từ do Minto English biên soạn. Nghĩa ngắn gọn cho các từ còn lại: en_vn_dic (MIT). Phiên âm bổ sung: CMU Pronouncing Dictionary.</footer>';
@@ -274,10 +296,26 @@
     if (LR && p === 'quiz') return LR.quiz();
     if (LR && p === 'toeic') return LR.toeic(P.get('t'));
     if (LR && p === 'lop') return LR.lop(P.get('u'));
+    if (LR && (p === 'long' || p === 'viet-tat')) return LR.tagList(p === 'long' ? 'slang' : 'abbr');
     if (w) showWord(w); else showHome();
   }
-  function wodFor(day) { return RICH.length ? RICH[(((day * 7919) % RICH.length) + RICH.length) % RICH.length] : null; }
+  function wodFor(day) { if (!RICH.length) return null; var i = (((day * 7919) % RICH.length) + RICH.length) % RICH.length, k = 0; while (badAny(RICH[i][0]) && k++ < RICH.length) i = (i + 1) % RICH.length; return RICH[i]; }
   function goVi(q) { sug.hidden = true; inp.blur(); history.pushState(null, '', '?vi=' + encodeURIComponent(q)); route(); window.scrollTo(0, 0); }
-  var LR = window.MD_LEARN ? window.MD_LEARN({ esc: esc, disp: disp, link: link, J: J, S: S, toast: toast, norm: norm, deaccent: deaccent, RICH: RICH, HAS: HAS, main: main, inp: inp, POSS: POSS, POSV: POSV, SPK: SPK, hw: hw, cards: cards, cardFrom: cardFrom, wod: wodFor }) : null;
+  var LR = window.MD_LEARN ? window.MD_LEARN({ esc: esc, disp: disp, link: link, J: J, S: S, toast: toast, norm: norm, deaccent: deaccent, RICH: RICH, HAS: HAS, main: main, inp: inp, POSS: POSS, POSV: POSV, SPK: SPK, hw: hw, cards: cards, cardFrom: cardFrom, wod: wodFor, bad: bad, badAny: badAny, rtag: rtag, showV: showV }) : null;
+  /* ---------- ⚙ Cài đặt: công tắc "Hiện từ thô tục" (mặc định tắt) ---------- */
+  function settingsUi() {
+    var nav = document.querySelector('.mnav .in'); if (!nav || document.querySelector('.stw')) return;
+    var w = document.createElement('div'); w.className = 'stw';
+    w.innerHTML = '<button type="button" class="stb" aria-haspopup="true" aria-expanded="false" aria-label="Cài đặt">⚙<span> Cài đặt</span></button><div class="stp" hidden><label class="sw"><input type="checkbox" id="vsw"><span><b>Hiện từ thô tục</b><small>Từ chửi thề, từ miệt thị luôn có khung cảnh báo. Khi tắt, nghĩa của chúng bị che, bấm mới xem được.</small></span></label></div>';
+    var sk = nav.querySelector('.skw'); nav.insertBefore(w, sk ? sk.nextSibling : null);
+    var b = w.querySelector('.stb'), p = w.querySelector('.stp'), c = w.querySelector('#vsw');
+    c.checked = showV();
+    function close() { p.hidden = true; b.setAttribute('aria-expanded', 'false'); }
+    b.onclick = function (e) { e.stopPropagation(); p.hidden = !p.hidden; b.setAttribute('aria-expanded', String(!p.hidden)); };
+    c.onchange = function () { S('md.vulgar', c.checked); toast(c.checked ? 'Đã bật: hiện từ thô tục' : 'Đã tắt: từ thô tục bị che'); route(); };
+    document.addEventListener('click', function (e) { if (!w.contains(e.target)) close(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', settingsUi); else settingsUi();
   route();
 })();

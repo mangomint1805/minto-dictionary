@@ -100,6 +100,24 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "GOSSIP",
+          "lv": "C1",
+          "gram": "(tiếng lóng)",
+          "def": "gossip, or interesting private information about other people",
+          "vi": "chuyện tám, tin đồn, 'biến'",
+          "ex": [
+            {
+              "en": "What's the tea? Why did they break up?",
+              "vi": "Có biến gì thế? Sao hai người đó chia tay?"
+            },
+            {
+              "en": "I've got some tea about the new singer in the group.",
+              "vi": "Mình có chuyện hay về ca sĩ mới của nhóm nè."
+            }
+          ],
+          "tag": "slang"
         }
       ],
       "phr": [
@@ -114,6 +132,12 @@
           "def": "not for any reason",
           "vi": "có cho vàng cũng không",
           "ex": "I wouldn't do that job for all the tea in China."
+        },
+        {
+          "p": "spill the tea",
+          "def": "(slang) to tell someone gossip",
+          "vi": "kể chuyện, tám chuyện",
+          "ex": "Come on, spill the tea!"
         }
       ]
     }
@@ -127,5 +151,5 @@
     "chai"
   ],
   "opp": [],
-  "note": "\"Trà đá\" = iced tea; \"pha trà\" = make tea (không nói \"cook tea\")."
+  "note": "\"Trà đá\" = iced tea; \"pha trà\" = make tea (không nói \"cook tea\"). Nghĩa 'chuyện tám, tin đồn' (spill the tea = kể chuyện) là tiếng lóng mạng, không dùng trong email công việc hay bài thi."
 }

@@ -1,11 +1,14 @@
 {
   "w": "dr",
+  "show": "Dr",
   "uk": "/ˈdɒk.tər/",
   "us": "/ˈdɑːk.tɚ/",
   "lv": "A2",
+  "tag": "abbr",
   "entries": [
     {
       "pos": "noun",
+      "forms": "đầy đủ: Doctor; cách đọc: luôn đọc \"doctor\" /ˈdɒk.tər/",
       "senses": [
         {
           "gw": "MEDICAL",
@@ -53,6 +56,9 @@
     },
     {
       "pos": "noun",
+      "uk": "/draɪv/",
+      "us": "/draɪv/",
+      "forms": "đầy đủ: Drive; cách đọc: đọc là \"drive\" /draɪv/",
       "senses": [
         {
           "gw": "ROAD",
@@ -71,9 +77,7 @@
             }
           ]
         }
-      ],
-      "uk": "/draɪv/",
-      "us": "/draɪv/"
+      ]
     }
   ],
   "fam": [],

@@ -92,6 +92,51 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "TESTICLES",
+          "lv": "C1",
+          "gram": "[plural]",
+          "def": "balls: a rude word for a man's testicles",
+          "vi": "hòn dái, tinh hoàn (thô tục)",
+          "ex": [
+            {
+              "en": "The player was kicked in the balls and fell to the ground.",
+              "vi": "Cầu thủ bị đá trúng chỗ hiểm và ngã xuống sân."
+            }
+          ],
+          "tag": "vulgar"
+        },
+        {
+          "gw": "COURAGE",
+          "lv": "C1",
+          "gram": "[plural]",
+          "def": "balls: courage or confidence to do something difficult or risky",
+          "vi": "sự gan dạ, máu liều (thô tục)",
+          "ex": [
+            {
+              "en": "Nobody had the balls to tell the boss he was wrong.",
+              "vi": "Không ai đủ gan nói với sếp là ông ấy sai."
+            }
+          ],
+          "pat": [
+            "have the balls to do sth"
+          ],
+          "tag": "vulgar"
+        },
+        {
+          "gw": "NONSENSE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "balls: (UK) something that you think is stupid or not true",
+          "vi": "chuyện nhảm (Anh-Anh, thô tục)",
+          "ex": [
+            {
+              "en": "That's a load of balls!",
+              "vi": "Toàn chuyện nhảm!"
+            }
+          ],
+          "tag": "vulgar"
         }
       ],
       "phr": [
@@ -130,5 +175,5 @@
     "sphere"
   ],
   "opp": [],
-  "note": "\"Chơi bóng đá\" là play football (KHÔNG \"play ball\" nếu muốn nói cụ thể môn bóng đá). Không dùng \"the\" trước tên môn thể thao: play tennis."
+  "note": "\"Chơi bóng đá\" là play football (KHÔNG \"play ball\" nếu muốn nói cụ thể môn bóng đá). Không dùng \"the\" trước tên môn thể thao: play tennis. Nghĩa số nhiều \"balls\" (tinh hoàn, sự gan dạ, chuyện nhảm) là từ thô tục mức nhẹ–trung bình; nói thay: courage, guts (gan dạ), nonsense (chuyện nhảm)."
 }

@@ -54,6 +54,7 @@
         {
           "gw": "EMBARRASSING",
           "lv": "C1",
+          "gram": "(tiếng lóng)",
           "def": "(informal) so embarrassing or awkward that it makes you feel uncomfortable",
           "vi": "(thân mật) sượng, \"cringe\", làm người xem thấy ngại",
           "ex": [
@@ -61,7 +62,31 @@
               "en": "That advert is so cringe.",
               "vi": "Cái quảng cáo đó sượng thật sự."
             }
-          ]
+          ],
+          "tag": "slang"
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "EMBARRASSING THING",
+          "lv": "C1",
+          "gram": "(tiếng lóng)",
+          "def": "something that makes people feel embarrassed or uncomfortable to watch or hear; also the feeling itself",
+          "vi": "sự 'sượng', thứ làm người xem thấy ngại",
+          "ex": [
+            {
+              "en": "That old video of me dancing is pure cringe.",
+              "vi": "Video cũ mình nhảy nhót đúng là sượng trân."
+            },
+            {
+              "en": "The ending of the movie was full of cringe.",
+              "vi": "Đoạn kết phim toàn cảnh sượng."
+            }
+          ],
+          "tag": "slang"
         }
       ]
     }

@@ -40,7 +40,9 @@ words = sorted(f[:-5] for f in os.listdir(os.path.join(ROOT, 'data/w')) if f.end
 n = 0
 for w in words:
     d = json.load(open(os.path.join(ROOT, 'data/w', w + '.json')))
-    het = any(e.get('uk') for e in d['entries'])
+    if d.get('tag') == 'slur': continue          # từ miệt thị: không làm phát âm
+    # chữ viết tắt (ASAP, e.g., CEO…) đọc theo phiên âm, không đọc chữ "asap", "eg"
+    het = any(e.get('uk') for e in d['entries']) or d.get('tag') == 'abbr'
     for rg in V:
         jobs = [(w, d[rg])] + [(w + '~' + str(i), e[rg]) for i, e in enumerate(d['entries']) if e.get(rg)]
         for name, ipa in jobs:
