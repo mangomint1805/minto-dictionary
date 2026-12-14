@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15v', date: '15/12/2026', title: 'Từ gia đình, lễ hội và nghề nghiệp', items: [
+    'Thêm 42 từ gia đình, lễ hội, tiệc tùng và nghề nghiệp hay gặp khi nói IELTS Part 1–2: Tet (Tết Nguyên Đán), lucky money (tiền lì xì), Mid-Autumn Festival (Tết Trung thu), mooncake, ancestor worship (thờ cúng tổ tiên), Halloween, Thanksgiving, best man (phù rể), only child, sibling rivalry, baby shower, graphic designer, social worker… Tên lễ hội được viết hoa đúng chuẩn.'
+  ] },
   { id: '2026-12-15u', date: '15/12/2026', title: 'Từ mạng xã hội và mua sắm', items: [
     'Thêm 24 từ mạng xã hội và mua sắm online hay gặp trong TOEIC và đời sống: cash on delivery (thanh toán khi nhận hàng), flash sale, free shipping, unboxing (đập hộp), parcel locker (tủ nhận hàng), return policy, loyalty card, retail therapy, digital detox, fear of missing out, brand ambassador… Có ghi chú cặp dễ nhầm như shopping cart và shopping trolley.'
   ] },
