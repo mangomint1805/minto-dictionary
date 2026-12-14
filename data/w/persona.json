@@ -1,0 +1,82 @@
+{
+  "w": "persona",
+  "uk": "/pəˈsəʊ.nə/",
+  "us": "/pɚˈsoʊ.nə/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: personas hoặc personae",
+      "senses": [
+        {
+          "gw": "PUBLIC CHARACTER",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "the character or image a person shows to other people, which may be different from their real character",
+          "vi": "hình ảnh, tính cách thể hiện ra bên ngoài (trước công chúng)",
+          "ex": [
+            {
+              "en": "On stage he has a wild persona, but at home he is very quiet.",
+              "vi": "Trên sân khấu anh ấy có hình ảnh nổi loạn, nhưng ở nhà thì rất trầm lặng."
+            },
+            {
+              "en": "Her public persona is friendly and relaxed.",
+              "vi": "Hình ảnh trước công chúng của cô ấy thân thiện và thoải mái."
+            },
+            {
+              "en": "The comedian created a new persona for his show.",
+              "vi": "Danh hài đã tạo ra một nhân vật mới cho chương trình của mình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + persona",
+              "w": [
+                "public",
+                "online",
+                "stage",
+                "on-screen"
+              ]
+            },
+            {
+              "t": "Động từ + persona",
+              "w": [
+                "create",
+                "adopt",
+                "develop",
+                "maintain"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN MARKETING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a description of an imaginary typical customer, used to plan products or advertising",
+          "vi": "chân dung khách hàng (trong marketing)",
+          "ex": [
+            {
+              "en": "The team created three customer personas before designing the app.",
+              "vi": "Nhóm đã xây dựng ba chân dung khách hàng trước khi thiết kế ứng dụng."
+            }
+          ],
+          "pat": [
+            "customer/buyer persona"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "person (n)",
+    "personality (n)"
+  ],
+  "syn": [
+    "image",
+    "alter ego",
+    "character",
+    "role"
+  ],
+  "opp": []
+}
