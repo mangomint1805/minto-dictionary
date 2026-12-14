@@ -1,7 +1,12 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
-  { id: '2026-12-15', date: '15/12/2026', title: 'Từ vựng TOEIC nhiều hơn gấp đôi', items: [
-    'Mục 🎯 Từ vựng TOEIC giờ có gần 3.000 từ (trước khoảng 1.350), thêm chủ đề mới 🌿 Môi trường & thời tiết. Danh sách dựa theo các chủ đề hay ra trong đề TOEIC.',
+  { id: '2026-12-15b', date: '15/12/2026', title: 'Từ vựng theo bài học của lớp', items: [
+    'Mục mới 📘 Từ vựng theo bài học ở trang chủ: từ vựng trong Bảng từ vựng của từng bài lớp TOEIC Pre và TOEIC A. Mở bài là thấy nghĩa, bậc và cụm từ đúng như trong bài.',
+    'Ở trang mỗi từ có thêm nhãn 📘 Lớp học cho biết từ này nằm trong bài nào, bấm vào là tới danh sách từ của bài đó.',
+    'Bấm "Lưu cả bài vào sổ từ" để ôn lại toàn bộ từ của bài bằng flashcard.'
+  ] },
+  { id: '2026-12-15', date: '15/12/2026', title: 'Từ vựng TOEIC nhiều hơn', items: [
+    'Mục 🎯 Từ vựng TOEIC giờ có gần 1.900 từ (trước khoảng 1.350), thêm chủ đề mới 🌿 Môi trường & thời tiết. Từ mới được chọn lọc kỹ theo các chủ đề hay ra trong đề TOEIC.',
     'Thêm 42 từ hay gặp trong TOEIC như counteroffer, perishable, front-runner, must-see, vicinity, workbench, smock, synergy.',
     'Thêm hơn 160 cụm từ TOEIC vào trang của từ gốc, kèm nghĩa và ví dụ: be booked up, be in the black, at no extra charge, wire transfer, take inventory, in observance of…',
     'Gõ kiểu Mỹ cũng ra từ: checkup, labor, fulfill, counselor, passerby, fund-raising.'

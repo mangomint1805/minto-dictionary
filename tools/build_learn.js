@@ -35,3 +35,38 @@ for (const [id, name, icon] of TOPICS) {
 fs.writeFileSync(path.join(R, 'data/toeic.js'), '/* Tạo bởi tools/build_learn.js từ tools/toeic/*.txt — đừng sửa tay */\nwindow.MD_TOEIC=' + JSON.stringify(out) + ';\n');
 if (miss.length) console.log('Nhãn TOEIC: chưa có trong từ điển (bỏ qua): ' + miss.join(', '));
 console.log('vi', VI.length, '· toeic', out.length, 'chủ đề,', out.reduce((a, t) => a + t.words.length, 0), 'từ');
+
+// ---- Từ vựng theo bài học các lớp (tools/lop/units.json, tạo bởi tools/lop/extract.py) → data/lop.js
+const UF = path.join(__dirname, 'lop/units.json');
+if (fs.existsSync(UF)) {
+  eval(fs.readFileSync(path.join(R, 'data/forms.js'), 'utf8'));
+  const FORMS = window.MD_FORMS || {}, LVL = {}; RICH.forEach(r => { LVL[r[0]] = r[1] || ''; });
+  const STOP = new Set('a an the to of for in on at by with from into onto up down out off over about be is are was were been being do does did sb sth sb\'s one\'s someone something somebody your my his her their our its this that these those and or not no as than so very more most some any each every all'.split(' '));
+  const head = x => IDX[x] !== undefined ? x : (FORMS[x] && IDX[FORMS[x]] !== undefined ? FORMS[x] : null);
+  function map(raw) {
+    let s = raw.toLowerCase().replace(/[’‘]/g, "'").replace(/\(.*?\)/g, ' ').split('=')[0].replace(/\b(somebody|someone)\b/g, 'sb').replace(/\bsomething\b/g, 'sth').replace(/[.;:!?]+$/g, '').replace(/\s+/g, ' ').trim();
+    const out = [];
+    for (let part of s.split(/\s*[\/,]\s*/)) {
+      part = part.trim(); if (!part) continue;
+      let h = head(part) || head(part.replace(/^(a|an|the|to|be) /, ''));
+      if (!h) { const lem = part.split(' ').map(t => FORMS[t] || t).join(' '); h = head(lem); }
+      if (h) { out.push(h); continue; }
+      // cụm chưa có mục riêng: gắn vào các từ chính (bỏ từ bậc A1 cho khỏi nhiễu)
+      part.split(' ').forEach(t => { if (STOP.has(t)) return; const k = head(t); if (k && !/^A1/.test(LVL[k])) out.push(k); });
+    }
+    return [...new Set(out)];
+  }
+  const NAMES = { pre: 'TOEIC Pre', a: 'TOEIC A', 'pre-cu': 'TOEIC Pre (giáo trình cũ)' };
+  const units = JSON.parse(fs.readFileSync(UF, 'utf8')), LOP = []; let nm = 0, nmiss = [];
+  for (const u of units) {
+    const words = [], as = {};
+    for (const raw of u.words) {
+      const hs = map(raw); if (!hs.length) { nmiss.push(raw); continue; }
+      hs.forEach(h => { if (!words.includes(h)) words.push(h); if (h !== raw.toLowerCase().trim()) as[h] = as[h] || raw; });
+      nm++;
+    }
+    LOP.push({ id: u.id, course: u.course, cname: NAMES[u.course] || u.course, title: u.title, url: u.url, words, as });
+  }
+  fs.writeFileSync(path.join(R, 'data/lop.js'), '/* Tạo bởi tools/build_learn.js từ tools/lop/units.json — đừng sửa tay. as = cụm từ trong bài ứng với từ gốc */\nwindow.MD_LOP=' + JSON.stringify(LOP) + ';\n');
+  console.log('lớp:', LOP.length, 'bài,', nm, 'mục khớp từ điển, chưa khớp', nmiss.length + (nmiss.length ? ' (' + nmiss.slice(0, 15).join(', ') + '…)' : ''));
+}

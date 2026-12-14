@@ -254,6 +254,7 @@
         '<a class="lt" href="?p=quiz"><span class="li">⚡</span><b>Quiz hôm nay</b><small>' + (qs.done ? '✓ Đã làm: đúng ' + qs.score + '/' + qs.n : '5 câu · khoảng 1 phút') + (qs.streak ? ' · 🔥 ' + qs.streak + ' ngày' : '') + '</small></a>' +
         '<a class="lt" href="?p=so-tu"><span class="li">📒</span><b>Sổ từ &amp; flashcard</b><small>' + (st.total ? st.total + ' từ · ' + (st.due ? st.due + ' từ cần ôn' : 'hôm nay ôn xong') : 'Lưu từ để ôn đúng lúc sắp quên') + '</small></a>' +
         '<a class="lt" href="?p=toeic"><span class="li">🎯</span><b>Từ vựng TOEIC</b><small>' + nT + ' chủ đề: văn phòng, du lịch, tài chính…</small></a>' +
+        ((window.MD_LOP || []).length ? '<a class="lt" href="?p=lop"><span class="li">📘</span><b>Từ vựng theo bài học</b><small>Lớp TOEIC Pre và TOEIC A, từng bài một</small></a>' : '') +
         '<a class="lt" href="?vi=' + encodeURIComponent('hủy bỏ') + '"><span class="li">🔁</span><b>Tra Việt → Anh</b><small>Gõ tiếng Việt, ví dụ “hủy bỏ”, ra các từ tiếng Anh và cách phân biệt</small></a>' +
         '</div></section>';
     }
@@ -272,6 +273,7 @@
     if (LR && p === 'on-tap') return LR.review(!!P.get('them'));
     if (LR && p === 'quiz') return LR.quiz();
     if (LR && p === 'toeic') return LR.toeic(P.get('t'));
+    if (LR && p === 'lop') return LR.lop(P.get('u'));
     if (w) showWord(w); else showHome();
   }
   function wodFor(day) { return RICH.length ? RICH[(((day * 7919) % RICH.length) + RICH.length) % RICH.length] : null; }

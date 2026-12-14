@@ -191,7 +191,47 @@ window.MD_LEARN = function (A) {
   /* ================= TOEIC THEO CHỦ ĐỀ ================= */
   var TOP = window.MD_TOEIC || [], TW = {};
   TOP.forEach(function (t) { t.words.forEach(function (w) { (TW[w] = TW[w] || []).push(t); }); });
-  function topicChips(w) { var ts = TW[w]; if (!ts) return ''; return '<p class="tchips"><span class="tk">TOEIC</span>' + ts.map(function (t) { return '<a href="?p=toeic&t=' + t.id + '">' + t.icon + ' ' + esc(t.name) + '</a>'; }).join('') + '</p>'; }
+  var LOP = window.MD_LOP || [], LW = {};
+  LOP.forEach(function (u) { u.words.forEach(function (w) { (LW[w] = LW[w] || []).push(u); }); });
+  function ushort(u) { return u.cname.replace(' (giáo trình cũ)', ' cũ') + ' · ' + u.title.split(':')[0].replace('Listening ', 'Nghe ').replace('Reading ', 'Đọc '); }
+  function topicChips(w) {
+    var ts = TW[w], us = LW[w], h = '';
+    if (ts) h += '<p class="tchips"><span class="tk">TOEIC</span>' + ts.map(function (t) { return '<a href="?p=toeic&t=' + t.id + '">' + t.icon + ' ' + esc(t.name) + '</a>'; }).join('') + '</p>';
+    if (us) h += '<p class="tchips"><span class="tk lk">Lớp học</span>' + us.map(function (u) { return '<a href="?p=lop&u=' + u.id + '">📘 ' + esc(ushort(u)) + '</a>'; }).join('') + '</p>';
+    return h;
+  }
+  /* ================= TỪ VỰNG THEO BÀI HỌC CÁC LỚP ================= */
+  function lop(id) {
+    var u = LOP.filter(function (x) { return x.id === id; })[0], C = A.cards();
+    if (!u) {
+      title('Từ vựng theo bài học');
+      var h = back('./', 'Trang chủ') + '<section class="hero sm"><h1>📘 Từ vựng theo bài học</h1><p>Từ vựng trong Bảng từ vựng của từng bài ở lớp TOEIC Pre và TOEIC A. Chọn bài để xem nghĩa và lưu cả bài vào sổ từ để ôn.</p></section>';
+      ['pre', 'a', 'pre-cu'].forEach(function (c) {
+        var L = LOP.filter(function (x) { return x.course === c; }); if (!L.length) return;
+        h += '<h2 class="lh">' + esc(L[0].cname) + '</h2><div class="tgrid">' + L.map(function (x) { var s = x.words.filter(function (w) { return C[w]; }).length; return '<a class="tcard" href="?p=lop&u=' + x.id + '"><b>' + esc(x.title.split(':')[0]) + '</b><small>' + esc((x.title.split(':')[1] || '').trim()) + '</small><small>' + x.words.length + ' từ' + (s ? ' · đã lưu ' + s : '') + '</small>' + (s ? '<span class="tp"><i style="width:' + Math.round(s / x.words.length * 100) + '%"></i></span>' : '') + '</a>'; }).join('') + '</div>';
+      });
+      main.innerHTML = h; return;
+    }
+    title(u.title + ' · ' + u.cname);
+    main.innerHTML = back('?p=lop', 'Tất cả bài học') + '<section class="hero sm"><p class="kick">' + esc(u.cname) + '</p><h1>' + esc(u.title) + '</h1><p>' + u.words.length + ' từ trong Bảng từ vựng của bài. <a href="' + esc(u.url) + '" target="_blank" rel="noopener">Mở bài tóm tắt ↗</a></p></section>' +
+      '<div class="tools"><button class="btn" type="button" id="sva">☆ Lưu cả bài vào sổ từ</button></div><ul class="tl" id="tl"></ul>';
+    function paint() {
+      var C = A.cards();
+      document.getElementById('tl').innerHTML = u.words.map(function (w) {
+        var r = HAS[w]; if (!r) return ''; var L = r[1] || '', as = u.as[w];
+        return '<li><a class="tw" href="' + link(w) + '">' + esc(disp(w)) + '</a><span class="lvl ' + esc(L) + '">' + esc(L) + '</span><em class="tpos">' + esc(r[2]) + '</em><span class="tm">' + esc(r[3]) + (as ? ' <i class="tas">· trong bài: ' + esc(as) + '</i>' : '') + '</span><button type="button" class="star' + (C[w] ? ' on' : '') + '" data-sv="' + esc(w) + '" aria-label="' + (C[w] ? 'Đã lưu ' : 'Lưu ') + esc(w) + '" aria-pressed="' + !!C[w] + '">' + (C[w] ? '★' : '☆') + '</button></li>';
+      }).join('');
+      var left = u.words.filter(function (w) { return !C[w] && HAS[w]; }).length, b = document.getElementById('sva');
+      b.disabled = !left; b.textContent = left ? '☆ Lưu ' + left + ' từ còn lại vào sổ từ' : '★ Đã lưu cả bài';
+    }
+    paint();
+    document.getElementById('tl').onclick = function (e) {
+      var b = e.target.closest('[data-sv]'); if (!b) return; var w = b.getAttribute('data-sv'), C = A.cards();
+      if (C[w]) { delCard(w); A.toast('Đã bỏ ' + w + ' khỏi sổ từ'); } else { addRow(w); A.toast('Đã lưu ' + w + ' vào sổ từ'); }
+      paint();
+    };
+    document.getElementById('sva').onclick = function () { var k = 0; u.words.forEach(function (w) { if (addRow(w)) k++; }); paint(); A.toast('Đã lưu ' + k + ' từ vào sổ từ'); };
+  }
   function toeic(id) {
     var t = TOP.filter(function (x) { return x.id === id; })[0], C = A.cards();
     if (!t) {
@@ -294,5 +334,5 @@ window.MD_LEARN = function (A) {
   }
   function viHits(q, cb) { loadVi().then(function (rows) { cb(viSearch(q, rows)); }); }
 
-  return { notebook: notebook, review: review, quiz: quiz, quizState: quizState, toeic: toeic, topicChips: topicChips, vi: vi, viHits: viHits, stats: stats, today: today };
+  return { notebook: notebook, review: review, quiz: quiz, quizState: quizState, toeic: toeic, lop: lop, topicChips: topicChips, vi: vi, viHits: viHits, stats: stats, today: today };
 };

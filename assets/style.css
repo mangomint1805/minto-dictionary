@@ -275,3 +275,8 @@ details.more h3{font-family:'IBM Plex Sans',sans-serif;font-size:14px;font-weigh
 html[data-skin=scifi] :is(.lt,.stats div,.nb li,.fcard,.grades button,.opts button,.tcard,.lvf button,.vc,.filt,.quiz .qs,.fbk){background-color:var(--card);color:var(--ink);border-color:var(--line)}
 html[data-skin=scifi] .opts .right{background:#123a24;color:#9be3a8;border-color:#2e7d32}
 html[data-skin=scifi] .opts .wrongc{background:#3d1826;color:#ff9b8a;border-color:#b5452f}
+.tchips .tk.lk{background:#2f5d8a}
+.lh{font-size:18px;margin:22px 0 8px}
+.hero .kick{margin:0 0 2px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--acc-ink)}
+.tm .tas{font-style:normal;color:var(--muted,#7a6a55);font-size:13px}
+.tcard small+small{margin-top:2px}

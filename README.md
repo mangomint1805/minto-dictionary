@@ -16,3 +16,7 @@ Từ điển Anh–Việt cho người học của Minto English: https://mangom
 4. Thêm mục vào `cap-nhat.js`.
 
 GitHub Pages: Settings → Pages → Branch `main`, folder `/ (root)`.
+
+
+## Từ vựng theo bài học các lớp
+`python3 tools/lop/extract.py <summary-new> <summary-old>` đọc Bảng từ vựng trong các trang tóm tắt bài (lớp TOEIC Pre, TOEIC A, Pre giáo trình cũ) → `tools/lop/units.json`; `node tools/build.js` tạo `data/lop.js` (trang `?p=lop`, nhãn 📘 Lớp học ở trang từ). Bài tóm tắt thêm từ mới thì chạy lại 2 lệnh này.
