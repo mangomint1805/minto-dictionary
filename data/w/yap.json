@@ -1,0 +1,88 @@
+{
+  "w": "yap",
+  "uk": "/jæp/",
+  "us": "/jæp/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "yapped, yapped, yapping",
+      "senses": [
+        {
+          "gw": "DOG",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(of a small dog) to bark with short, high, loud sounds",
+          "vi": "sủa ăng ẳng",
+          "ex": [
+            {
+              "en": "The neighbour's little dog yaps all night.",
+              "vi": "Con chó nhỏ nhà hàng xóm sủa ăng ẳng cả đêm."
+            },
+            {
+              "en": "A small dog was yapping at the postman.",
+              "vi": "Một con chó nhỏ đang sủa ăng ẳng vào người đưa thư."
+            }
+          ],
+          "pat": [
+            "yap at sb/sth"
+          ]
+        },
+        {
+          "gw": "TALK",
+          "lv": "C2",
+          "gram": "[I]",
+          "def": "(informal) to talk loudly in a silly or annoying way for a long time",
+          "vi": "nói luyên thuyên, lải nhải",
+          "ex": [
+            {
+              "en": "Stop yapping and listen to me!",
+              "vi": "Thôi lải nhải đi và nghe tôi nói này!"
+            },
+            {
+              "en": "They were yapping on the phone for hours.",
+              "vi": "Họ buôn điện thoại luyên thuyên hàng giờ."
+            }
+          ],
+          "pat": [
+            "yap on about sth",
+            "yap away"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: yaps",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a short, high bark",
+          "vi": "tiếng sủa ăng ẳng",
+          "ex": [
+            {
+              "en": "We heard a sharp yap from the garden.",
+              "vi": "Chúng tôi nghe tiếng sủa ăng ẳng từ ngoài vườn."
+            },
+            {
+              "en": "The puppy gave a happy yap.",
+              "vi": "Chú cún con sủa lên một tiếng vui vẻ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "yappy (adj)"
+  ],
+  "syn": [
+    "bark",
+    "yelp",
+    "chatter",
+    "jabber"
+  ],
+  "opp": []
+}
