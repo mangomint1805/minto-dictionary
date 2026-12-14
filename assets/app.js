@@ -44,6 +44,8 @@
   }
   function toast(m) { var t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = m; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 2200); }
   function norm(s) { return String(s || '').toLowerCase().trim().replace(/\s+/g, ' '); }
+  var VKC = [], TONES = /[\u0300\u0301\u0303\u0309\u0323]/g;
+  function vkey(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\p{L}\p{M}]+/gu, function (t) { var m = t.match(TONES) || []; return t.replace(TONES, '') + m.join(''); }); }
   function deaccent(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd'); }
 
   function loadBasic() {
@@ -76,7 +78,12 @@
     function add(w, info, full) { if (seen[w] || out.length >= 10 || bad(w)) return; seen[w] = 1; out.push([w, info, full]); }
     RICH.forEach(function (r) { if (r[0].indexOf(q) === 0) add(r[0], r[3], 1); });
     if (BASIC) { var L = lemma(q); if (L !== q && (HAS[L] || BASIC.e[L])) add(L, '← ' + q, !!HAS[L]); BASIC.keys.forEach(function (k) { if (out.length < 10 && k.indexOf(q) === 0) add(k, (BASIC.e[k][1][0] || ['', []])[1].slice(0, 2).join(', '), !!HAS[k]); }); }
-    if (out.length < 10 && (vn || out.length < 3)) { var dq = deaccent(q); RICH.forEach(function (r) { if (deaccent(r[3].toLowerCase()).indexOf(dq) >= 0) add(r[0], r[3], 1); }); }
+    if (out.length < 10 && (vn || out.length < 3)) {
+      // khớp nghĩa tiếng Việt đúng dấu trước ("ngon" không ra "ngốn"); chỉ khi gõ không dấu mà không có nghĩa nào khớp đúng thì mới so kiểu bỏ dấu
+      var vq = vkey(q), vre = new RegExp('(^|[^\\p{L}\\p{M}])' + vq.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}\\p{M}])', 'u'), n0 = out.length;
+      RICH.forEach(function (r, i) { if (vre.test(VKC[i] || (VKC[i] = vkey(r[3])))) add(r[0], r[3], 1); });
+      var dq = deaccent(q); if (out.length === n0 && dq === q) RICH.forEach(function (r) { if (deaccent(r[3].toLowerCase()).indexOf(dq) >= 0) add(r[0], r[3], 1); });
+    }
     if (vn && LR && /[^\x00-\x7f]/.test(q)) out.unshift([q, '', 0, 'vi']); else if (LR && out.length < 4 && q.length > 2 && !HAS[q]) out.push([q, '', 0, 'vi']);
     LIST = out;
     sug.innerHTML = out.map(function (o, i) { if (o[3] === 'vi') return '<li role="option" id="sg' + i + '" data-vi="' + esc(o[0]) + '" class="tovi"><b>🔁 Tìm từ tiếng Anh có nghĩa “' + esc(o[0]) + '”</b></li>'; return item(o, i); }).join('');

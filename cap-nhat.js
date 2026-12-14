@@ -1,5 +1,9 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15d', date: '15/12/2026', title: 'Tra Việt → Anh đúng dấu hơn', items: [
+    'Gõ tiếng Việt để tìm từ tiếng Anh giờ khớp đúng dấu: gõ "ngon" ra delicious, tasty… chứ không lẫn sang "ngốn"; gõ "ma" không lẫn "mã", "má".',
+    'Gõ không dấu vẫn tìm được như cũ khi không có chữ nào trùng đúng y, ví dụ "huy bo" vẫn ra cancel, call off.'
+  ] },
   { id: '2026-12-15c', date: '15/12/2026', title: 'Tiếng lóng, chữ viết tắt và từ thô tục có nhãn', items: [
     'Mục mới 🔤 Chữ viết tắt ở trang chủ: hơn 110 chữ viết tắt hay gặp trong email công việc và TOEIC Part 7 (ASAP, FYI, e.g., RSVP, Attn., Encl., Inc., CEO, R&D…) và khi nhắn tin (LOL, BTW, IDK, TBH…). Mỗi chữ có dạng đầy đủ, cách đọc và dùng ở đâu cho đúng.',
     'Mục mới 💬 Tiếng lóng: gần 90 từ lóng trên mạng và trong phim (lowkey, sus, slay, rizz, no cap, salty, ghost, flex…), kèm lời nhắc chỉ nói với bạn bè, không dùng trong email hay bài thi. Gõ e.g., n/a, p.s. cũng tra ra.',

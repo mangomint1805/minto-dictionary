@@ -326,20 +326,27 @@ window.MD_LEARN = function (A) {
     q = vkey(A.norm(q).replace(/[“”"]/g, '')); var dq = A.deaccent(q), plain = dq === q, best = {};
     var esc2 = function (s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); };
     var wre = new RegExp('(^|[^\\p{L}\\p{M}])' + esc2(q) + '(?![\\p{L}\\p{M}])', 'u'), dre = new RegExp('(^|[^a-z])' + esc2(dq) + '(?![a-z])');
+    // Gõ không dấu mà vẫn là chữ đúng ("ngon", "ma", "ban"): nếu có nghĩa khớp đúng y chữ đó thì bỏ các nghĩa chỉ khớp khi bỏ dấu ("ngốn", "mã", "bán")
+    var hits = [], exact = false;
     for (var i = 0; i < rows.length; i++) {
-      var v = rows[i][4] || (rows[i][4] = vkey(rows[i][3])), sc = 0;
+      var v = rows[i][4] || (rows[i][4] = vkey(rows[i][3])), sc = 0, ex = false;
       if (v.indexOf(q) >= 0) {
         var segs = v.split(/[,;\/()]|\s[-–]\s/).map(function (x) { return x.trim(); });
         if (segs.indexOf(q) >= 0) sc = 100;
         else if (segs.some(function (s) { return s.replace(PRE, '') === q; })) sc = 85;
         else if (wre.test(v)) sc = segs.some(function (s) { return s.indexOf(q + ' ') === 0; }) ? 60 : 45;
         else sc = 15;
+        ex = true; if (sc >= 45) exact = true;
       } else if (plain) {
         var dv = A.deaccent(v); if (dv.indexOf(dq) < 0) continue;
         var dsegs = dv.split(/[,;\/()]|\s[-–]\s/).map(function (x) { return x.trim(); });
         sc = dsegs.indexOf(dq) >= 0 ? 90 : dre.test(dv) ? 40 : 10;
       }
-      if (!sc) continue;
+      if (sc) hits.push([i, sc, ex]);
+    }
+    for (var h = 0; h < hits.length; h++) {
+      if (exact && !hits[h][2]) continue;
+      var i = hits[h][0], sc = hits[h][1], v = rows[i][4];
       var r = RICH[rows[i][0]]; if (!r) continue;
       sc += [0, 14, 12, 9, 6, 3, 0][LVN[r[1]] || 4] + (rows[i][1] === 0 && rows[i][2] === 0 ? 8 : rows[i][2] === 0 ? 3 : 0) - (r[0].indexOf(' ') > 0 && !IDIOM.test(r[2]) ? 2 : 0) - Math.min(6, Math.floor(v.length / 25));
       var k = r[0]; if (!best[k] || best[k].sc < sc) best[k] = { sc: sc, r: r, ei: rows[i][1], si: rows[i][2], vi: rows[i][3] };

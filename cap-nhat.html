@@ -26,7 +26,7 @@
   </form>
 </div></div>
 <main class="wrap" id="news" style="padding:8px 16px 40px"></main>
-<script src="cap-nhat.js?v=9"></script>
+<script src="cap-nhat.js?v=10"></script>
 <script>document.getElementById("news").innerHTML="<h1 style=\"margin:24px 0 8px\">Có gì mới</h1>"+(window.MD_NEWS||[]).map(function(n){function e(s){return String(s).replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}return "<article class=\"basic\" id=\""+n.id+"\"><h2 style=\"margin:0;font-size:21px\">"+e(n.title)+"</h2><p class=\"muted\">"+n.date+"</p><ul>"+n.items.map(function(i){return "<li>"+e(i)+"</li>"}).join("")+"</ul></article>"}).join("");document.getElementById("sf").onsubmit=function(ev){ev.preventDefault();location.href="./?w="+encodeURIComponent(document.getElementById("q").value.trim().toLowerCase())}</script>
 </body>
 </html>
