@@ -1,0 +1,63 @@
+{
+  "w": "operating system",
+  "uk": "/ˈɒp.ər.eɪ.tɪŋ ˌsɪs.təm/",
+  "us": "/ˈɑː.pə.reɪ.t̬ɪŋ ˌsɪs.təm/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: operating systems",
+      "senses": [
+        {
+          "gw": "COMPUTER SOFTWARE",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "the main software in a computer or phone that controls how it works and lets other programs run",
+          "vi": "hệ điều hành",
+          "ex": [
+            {
+              "en": "You need to update your phone's operating system.",
+              "vi": "Bạn cần cập nhật hệ điều hành của điện thoại."
+            },
+            {
+              "en": "This app only works on the newest operating system.",
+              "vi": "Ứng dụng này chỉ chạy trên hệ điều hành mới nhất."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + operating system",
+              "w": [
+                "install",
+                "update",
+                "upgrade",
+                "run",
+                "support"
+              ]
+            },
+            {
+              "t": "Tính từ + operating system",
+              "w": [
+                "new",
+                "latest",
+                "mobile",
+                "open-source"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "operate (v)",
+    "operation (n)",
+    "operator (n)"
+  ],
+  "syn": [
+    "OS",
+    "platform"
+  ],
+  "opp": [],
+  "note": "Viết tắt: OS. Ví dụ: Windows, macOS, Android, Linux."
+}
