@@ -1,0 +1,57 @@
+{
+  "w": "non-infectious",
+  "uk": "/ˌnɒn.ɪnˈfek.ʃəs/",
+  "us": "/ˌnɑːn.ɪnˈfek.ʃəs/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DISEASE",
+          "lv": "C1",
+          "def": "(of a disease or illness) that cannot be passed from one person or animal to another",
+          "vi": "không lây, không truyền nhiễm",
+          "ex": [
+            {
+              "en": "Diabetes and heart disease are non-infectious diseases.",
+              "vi": "Tiểu đường và bệnh tim là các bệnh không lây nhiễm."
+            },
+            {
+              "en": "The rash looks bad, but it's non-infectious.",
+              "vi": "Vết phát ban trông đáng sợ nhưng không lây."
+            },
+            {
+              "en": "Non-infectious illnesses now cause most deaths in rich countries.",
+              "vi": "Ở các nước giàu, bệnh không lây nhiễm hiện gây ra phần lớn ca tử vong."
+            }
+          ],
+          "col": [
+            {
+              "t": "non-infectious + danh từ",
+              "w": [
+                "disease",
+                "illness",
+                "condition"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "infect (v)",
+    "infection (n)",
+    "infectious (adj)"
+  ],
+  "syn": [
+    "non-contagious",
+    "non-communicable"
+  ],
+  "opp": [
+    "infectious",
+    "contagious"
+  ],
+  "note": "Trong tin y tế, nhóm \"bệnh không lây nhiễm\" (tiểu đường, tim mạch, ung thư) thường gọi là non-communicable diseases (NCDs)."
+}
