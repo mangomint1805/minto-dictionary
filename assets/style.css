@@ -72,7 +72,14 @@ button,input{font:inherit;color:inherit}
 .pos h2{margin:0;font-size:24px}
 .pos em{font-style:italic;color:var(--dim);font-size:17px}
 .epron{margin:2px 0 10px}
-.pos .forms{font-size:14px;color:var(--dim)}
+.forms{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 12px}
+.fchip{display:inline-flex;align-items:stretch;border:2px solid var(--acc-ink);border-radius:10px;overflow:hidden;background:var(--card);line-height:1.25;max-width:100%}
+.fchip .fl{display:flex;align-items:center;background:var(--acc-ink);color:var(--card);font-weight:700;font-size:13px;letter-spacing:.03em;padding:6px 9px;white-space:nowrap}
+.fchip .fv{display:flex;align-items:center;flex-wrap:wrap;gap:0 5px;padding:6px 12px;font-size:19px;font-weight:700;color:var(--ink)}
+.fchip .fipa{font-weight:400;font-size:15px;color:var(--ex)}
+.forms .fn{font-weight:400;font-size:14px;color:var(--dim)}
+.ftag{display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border-radius:999px;background:var(--acc-soft);border:1.5px solid var(--acc);color:var(--acc-ink);font-weight:700;font-size:15px}
+.fnote{color:var(--dim);font-size:14px}
 .sense{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:12px 0;overflow:hidden}
 .gw{background:var(--gw-soft);color:var(--gw);font-weight:700;font-size:14px;letter-spacing:.04em;padding:6px 14px;display:flex;justify-content:space-between;gap:8px;align-items:center}
 .sb{padding:10px 14px 12px}
@@ -129,7 +136,7 @@ ul.ex .tr{display:block;color:var(--dim);font-size:14.5px}
 .letters button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
 footer{margin:40px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:13px;color:var(--dim);text-align:center}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-size:14.5px;z-index:50}
-@media (max-width:520px){.pos h2{font-size:22px}}
+@media (max-width:520px){.pos h2{font-size:22px}.forms{gap:6px}.fchip .fv{font-size:17px;padding:5px 10px}.fchip .fl{font-size:12px;padding:5px 7px}}
 @media (max-width:360px){.mbrand small{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 

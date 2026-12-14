@@ -157,6 +157,26 @@
     });
     return '<aside class="note"><div class="nh">💡 Lưu ý</div>' + (li.length > 1 ? '<ul>' + li.join('') + '</ul>' : '<p>' + li[0].slice(4, -5) + '</p>') + '</aside>';
   }
+  // dạng biến đổi (V2–V3, số nhiều, so sánh…) → các "chip" có nhãn, dễ thấy
+  function formsHtml(s, pos) {
+    function split(t, ch) { var out = [], dep = 0, cur = ''; for (var k = 0; k < t.length; k++) { var c = t.charAt(k); if (c === '(' || c === '[') dep++; else if ((c === ')' || c === ']') && dep) dep--; if (c === ch && !dep) { out.push(cur); cur = ''; } else cur += c; } out.push(cur); return out.map(function (x) { return x.trim(); }).filter(Boolean); }
+    function val(t) { return '<b class="fv">' + esc(t).replace(/(^|\s)(\/[^\/\s][^\/]*\/)/g, '$1<span class="fipa">$2</span>').replace(/\(([^()]*)\)/g, '<span class="fn">($1)</span>').replace(/ (hoặc) /g, ' <span class="fn">$1</span> ') + '</b>'; }
+    function chip(lab, t) { return '<span class="fchip">' + (lab ? '<span class="fl">' + esc(lab) + '</span>' : '') + val(t) + '</span>'; }
+    var verb = /^(verb|phrasal verb|idiom|phrase)$/.test(pos), cmp = /^(adjective|adverb|determiner)$/.test(pos);
+    var h = split(s, ';').map(function (seg) {
+      var note = '', m = seg.match(/^(.*\S)\s*(\([^()]*\))$/);
+      if (m && !/^\(/.test(seg)) { seg = m[1]; note = ' <span class="fnote">' + esc(m[2]) + '</span>'; }
+      m = seg.match(/^([^:()\/]{1,30}):\s*(.+)$/);
+      if (m) return chip(m[1].charAt(0).toUpperCase() + m[1].slice(1), m[2]) + note;
+      var p = split(seg, ',');
+      if (verb && p.length === 3) return chip('V2', p[0]) + chip('V3', p[1]) + chip('V-ing', p[2]) + note;
+      if (verb && p.length === 2 && /ing\b/.test(p[1])) return chip('V2 / V3', p[0]) + chip('V-ing', p[1]) + note;
+      if (cmp && p.length === 2) return chip('So sánh hơn', p[0]) + chip('So sánh nhất', p[1]) + note;
+      if (/[đếư]|số|dạng|dùng/.test(seg)) return '<span class="ftag">' + esc(seg) + '</span>' + note;
+      return chip('', seg) + note;
+    }).join('');
+    return '<div class="forms" aria-label="Dạng biến đổi">' + h + '</div>';
+  }
   function renderRich(d) {
     var saved = !!cards()[d.w];
     function alts(rg) { return [d[rg]].concat(d.entries.map(function (e) { return e[rg] || d[rg]; })); }
@@ -168,8 +188,9 @@
       (d.entries.length > 1 ? '<nav class="posnav" aria-label="Từ loại">' + d.entries.map(function (e, i) { return '<a href="#p' + i + '" data-jump="p' + i + '">' + esc(e.pos) + (d.entries.filter(function (x) { return x.pos === e.pos; }).length > 1 ? ' (' + esc(e.senses[0].gw.toLowerCase()) + ')' : '') + '</a>'; }).join('') + '</nav>' : '') + '</header>';
     var multi = d.entries.some(function (e) { return e.uk; });
     d.entries.forEach(function (e, i) {
-      h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(disp(d.w)) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + (e.forms ? '<span class="forms">' + esc(e.forms) + '</span>' : '') + '</div>';
+      h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(disp(d.w)) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + '</div>';
       if (multi) h += '<div class="prons epron">' + ['uk', 'us'].map(function (rg) { return '<span class="pron"><span class="rg">' + rg.toUpperCase() + '</span><button class="say' + (rg === 'uk' ? ' uk' : '') + '" type="button" data-say="' + esc(e.uk ? d.w + '~' + i : d.w) + '" data-rg="' + rg + '" aria-label="Nghe ' + esc(e.pos) + (rg === 'uk' ? ' giọng Anh' : ' giọng Mỹ') + '">' + SPK + '</button><span class="ipa">' + ipaHtml(e[rg] || d[rg], alts(rg)) + '</span></span>'; }).join('') + '</div>';
+      if (e.forms) h += formsHtml(e.forms, e.pos);
       h += e.senses.map(function (s, j) { return senseHtml(s, j, e.senses.length, disp(d.w), e.pos); }).join('');
       if (e.phr && e.phr.length) h += '<h3 style="margin:18px 0 4px;font-size:18px">Cụm từ &amp; thành ngữ</h3>' + e.phr.map(function (p) { var k = pkeys(p.p).map(hw).filter(function (x) { return x && x !== d.w; })[0]; return '<div class="phr"><b>' + (k ? '<a href="' + link(k) + '">' + esc(p.p) + '</a>' : esc(p.p)) + '</b>' + (p.def ? '<span>' + esc(p.def) + '</span>' : '') + '<p class="vi">' + esc(p.vi) + '</p>' + (p.ex ? '<ul class="ex"><li><span class="en">' + esc(p.ex) + '</span></li></ul>' : '') + '</div>'; }).join('');
       h += '</section>';
