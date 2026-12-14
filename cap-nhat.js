@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-14-kenh-zz101', date: '14/12/2026', items: ['Sửa chữ viết hoa cho tên riêng và chữ viết tắt: PM, SUV, ID, Mr, Mrs, Dr, Scrooge, Protestant, Christian, T-shirt, X-ray, Celsius…'] },
   { id: '2026-12-14-kenh-zz100', date: '14/12/2026', items: ['Thêm 54 từ và cụm từ mới như ominous, stoic, zest, yardstick, what if, would you mind, what about, tied up. Giờ các từ trong phần Họ từ, Đồng nghĩa và Trái nghĩa gần như đều bấm được.'] },
   { id: '2026-12-14-kenh-zz99', date: '14/12/2026', items: ['Thêm 72 từ mới như vermin, vertigo, vibe, vista, vortex, whim, whiff, watershed, weather-beaten, whistleblowing.'] },
   {"id": "2026-12-14-kenh-zz98", "date": "14/12/2026", "title": "Thêm 81 từ mới", "items": ['Thêm nhiều từ bắt đầu bằng un- như unshakeable, unsuspecting, untold, unwieldy, unwritten.', 'Thêm từ như upshot, upstream, upswing, uptake, upper-crust.', 'Thêm từ như vanguard, veer, vengeance, venom, verbatim, verbose, valiant.']},
