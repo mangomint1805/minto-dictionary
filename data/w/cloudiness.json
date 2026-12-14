@@ -1,0 +1,61 @@
+{
+  "w": "cloudiness",
+  "uk": "/ˈklaʊ.di.nəs/",
+  "us": "/ˈklaʊ.di.nəs/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "WEATHER",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the state of the sky when it is covered with clouds",
+          "vi": "trời nhiều mây, độ mây che phủ",
+          "ex": [
+            {
+              "en": "Cloudiness will increase during the afternoon.",
+              "vi": "Mây sẽ tăng dần vào buổi chiều."
+            },
+            {
+              "en": "The cloudiness made it hard to see the stars.",
+              "vi": "Trời nhiều mây khiến khó nhìn thấy sao."
+            }
+          ]
+        },
+        {
+          "gw": "NOT CLEAR",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the quality of a liquid, glass, etc. that is not clear, so that you cannot see through it well",
+          "vi": "độ đục, sự vẩn đục",
+          "ex": [
+            {
+              "en": "Cloudiness in the water can be a sign of pollution.",
+              "vi": "Nước bị đục có thể là dấu hiệu ô nhiễm."
+            },
+            {
+              "en": "The doctor checked for any cloudiness in the patient's eye.",
+              "vi": "Bác sĩ kiểm tra xem mắt bệnh nhân có bị mờ đục không."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cloud (n)",
+    "cloudy (adj)",
+    "cloudless (adj)"
+  ],
+  "syn": [
+    "opacity",
+    "murkiness"
+  ],
+  "opp": [
+    "clearness",
+    "clarity"
+  ]
+}
