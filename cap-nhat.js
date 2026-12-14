@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15j', date: '15/12/2026', title: 'Từ khoa học', items: [
+    'Thêm 51 từ khoa học hay gặp trong bài sinh, hoá, lý, môi trường và bài đọc IELTS: periodic table (bảng tuần hoàn), climate change (biến đổi khí hậu), greenhouse effect (hiệu ứng nhà kính), mitosis, isotope, food chain, GMO, pH… Mỗi từ có nghĩa tiếng Việt, cấp độ, cách dùng, ví dụ và phát âm Anh, Mỹ.'
+  ] },
   { id: '2026-12-15i', date: '15/12/2026', title: 'Từ công nghệ', items: [
     'Thêm 99 từ công nghệ hay gặp khi dùng điện thoại, máy tính và đọc tin công nghệ: cloud computing (điện toán đám mây), two-factor authentication (xác thực hai lớp), data breach (rò rỉ dữ liệu), large language model, VPN, URL, API, 5G… Mỗi từ có nghĩa tiếng Việt, cấp độ, cách dùng, ví dụ và phát âm Anh, Mỹ.'
   ] },

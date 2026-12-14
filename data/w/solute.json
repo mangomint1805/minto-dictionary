@@ -1,0 +1,62 @@
+{
+  "w": "solute",
+  "uk": "/ˈsɒl.juːt/",
+  "us": "/ˈsɑːl.juːt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: solutes",
+      "senses": [
+        {
+          "gw": "IN A LIQUID",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a substance, often a solid, that is dissolved in a liquid to make a solution (a liquid with something mixed completely into it)",
+          "vi": "chất tan",
+          "ex": [
+            {
+              "en": "In salt water, salt is the solute and water is the solvent.",
+              "vi": "Trong nước muối, muối là chất tan còn nước là dung môi."
+            },
+            {
+              "en": "Stir the mixture until the solute has completely dissolved.",
+              "vi": "Khuấy hỗn hợp cho đến khi chất tan hoà tan hoàn toàn."
+            },
+            {
+              "en": "Heating the water allows more solute to dissolve.",
+              "vi": "Đun nóng nước giúp hoà tan được nhiều chất tan hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + solute",
+              "w": [
+                "dissolve",
+                "add"
+              ]
+            },
+            {
+              "t": "solute + danh từ",
+              "w": [
+                "concentration",
+                "molecules"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "solution (n)",
+    "solvent (n)",
+    "soluble (adj)",
+    "dissolve (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "solvent"
+  ],
+  "note": "Dễ nhầm bộ ba: solute = chất tan (muối, đường), solvent = dung môi (nước), solution = dung dịch (nước muối). Mẹo: solute + solvent → solution."
+}
