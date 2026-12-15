@@ -1,0 +1,106 @@
+{
+  "w": "bloat",
+  "uk": "/bləʊt/",
+  "us": "/bloʊt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bloated, bloated, bloating",
+      "senses": [
+        {
+          "gw": "SWELL",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to become, or to make something become, bigger than normal, especially because it is full of air, gas or liquid",
+          "vi": "phình ra, làm chướng (bụng)",
+          "ex": [
+            {
+              "en": "Fizzy drinks can bloat your stomach.",
+              "vi": "Đồ uống có ga có thể làm bạn chướng bụng."
+            },
+            {
+              "en": "The dead fish had bloated in the sun.",
+              "vi": "Con cá chết đã phình lên dưới nắng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "TOO BIG",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the fact of an organization, budget or computer program becoming much bigger than it needs to be, so that it costs too much or works badly",
+          "vi": "sự phình to, sự cồng kềnh (bộ máy, ngân sách, phần mềm)",
+          "ex": [
+            {
+              "en": "The new manager promised to cut bureaucratic bloat.",
+              "vi": "Giám đốc mới hứa cắt giảm sự cồng kềnh của bộ máy hành chính."
+            },
+            {
+              "en": "Software bloat makes old laptops very slow.",
+              "vi": "Phần mềm cồng kềnh khiến máy tính xách tay cũ chạy rất chậm."
+            },
+            {
+              "en": "Critics complained about the bloat in the city's budget.",
+              "vi": "Những người chỉ trích phàn nàn về sự phình to của ngân sách thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + bloat",
+              "w": [
+                "bureaucratic",
+                "software",
+                "budget",
+                "code"
+              ]
+            },
+            {
+              "t": "Động từ + bloat",
+              "w": [
+                "cut",
+                "reduce",
+                "avoid"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN THE STOMACH",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "an uncomfortable feeling that your stomach is full of gas and bigger than normal",
+          "vi": "chướng bụng, đầy hơi",
+          "ex": [
+            {
+              "en": "Eating too fast can cause bloat.",
+              "vi": "Ăn quá nhanh có thể gây chướng bụng."
+            },
+            {
+              "en": "Ginger tea may help with bloat after a big meal.",
+              "vi": "Trà gừng có thể giúp giảm đầy hơi sau bữa ăn no."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bloated (adj)",
+    "bloating (n)"
+  ],
+  "syn": [
+    "swell",
+    "expand"
+  ],
+  "opp": [
+    "shrink"
+  ],
+  "note": "Nói về cảm giác đầy hơi, chướng bụng thì hay dùng bloated (I feel bloated) hoặc bloating hơn là bloat. Danh từ bloat hay gặp trong tin kinh tế, công nghệ: bureaucratic bloat, software bloat."
+}

@@ -1,0 +1,90 @@
+{
+  "w": "retry",
+  "uk": "/ˌriːˈtraɪ/",
+  "us": "/ˌriːˈtraɪ/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "retried, retried, retrying; ngôi thứ ba: retries",
+      "senses": [
+        {
+          "gw": "TRY AGAIN",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to try to do something again, especially on a computer or phone, after it did not work the first time",
+          "vi": "thử lại",
+          "ex": [
+            {
+              "en": "The download failed, so I had to retry three times.",
+              "vi": "Tải xuống bị lỗi nên tôi phải thử lại ba lần."
+            },
+            {
+              "en": "The app shows a message asking you to retry later.",
+              "vi": "Ứng dụng hiện thông báo yêu cầu bạn thử lại sau."
+            },
+            {
+              "en": "If the payment doesn't go through, wait a minute and retry it.",
+              "vi": "Nếu thanh toán không thành công, hãy đợi một phút rồi thử lại."
+            }
+          ],
+          "pat": [
+            "retry sth",
+            "retry later"
+          ]
+        },
+        {
+          "gw": "IN COURT",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to examine a case or judge a person in a court of law again",
+          "vi": "xét xử lại",
+          "ex": [
+            {
+              "en": "The judge ordered that the case should be retried.",
+              "vi": "Thẩm phán ra lệnh xét xử lại vụ án."
+            },
+            {
+              "en": "He was retried and found not guilty.",
+              "vi": "Anh ta được xét xử lại và được tuyên vô tội."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "uk": "/ˈriː.traɪ/",
+      "us": "/ˈriː.traɪ/",
+      "forms": "số nhiều: retries",
+      "senses": [
+        {
+          "gw": "ANOTHER TRY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "another attempt to do something, especially on a computer; also the button you press to try again",
+          "vi": "lần thử lại; nút Thử lại",
+          "ex": [
+            {
+              "en": "The connection worked on the second retry.",
+              "vi": "Kết nối được ở lần thử lại thứ hai."
+            },
+            {
+              "en": "Click Retry if the page does not load.",
+              "vi": "Nhấn Retry (Thử lại) nếu trang không tải được."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "try (v)",
+    "retrial (n)"
+  ],
+  "syn": [
+    "try again"
+  ],
+  "opp": [],
+  "note": "Động từ nhấn âm cuối re-TRY /ˌriːˈtraɪ/, danh từ nhấn âm đầu RE-try /ˈriː.traɪ/. Trong văn nói thường nói try again; retry hay gặp trên máy tính, điện thoại (nút Retry). Danh từ của nghĩa xét xử lại là retrial."
+}

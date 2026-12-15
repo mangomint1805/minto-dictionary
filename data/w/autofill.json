@@ -1,0 +1,78 @@
+{
+  "w": "autofill",
+  "uk": "/ˈɔː.təʊ.fɪl/",
+  "us": "/ˈɑː.t̬oʊ.fɪl/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a feature of a website, app or browser that automatically fills in information such as your name, address or password in a form",
+          "vi": "tính năng tự động điền",
+          "ex": [
+            {
+              "en": "Autofill saves time when you shop online.",
+              "vi": "Tính năng tự động điền giúp tiết kiệm thời gian khi mua sắm trực tuyến."
+            },
+            {
+              "en": "For security, turn off autofill on shared computers.",
+              "vi": "Để bảo mật, hãy tắt tính năng tự động điền trên máy tính dùng chung."
+            },
+            {
+              "en": "The browser's autofill put my old address on the order.",
+              "vi": "Tính năng tự động điền của trình duyệt đã điền địa chỉ cũ của tôi vào đơn hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + autofill",
+              "w": [
+                "use",
+                "turn on",
+                "turn off",
+                "disable"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "autofilled, autofilled, autofilling",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "(of a program) to fill in information in a form automatically",
+          "vi": "tự động điền",
+          "ex": [
+            {
+              "en": "The app can autofill your card details.",
+              "vi": "Ứng dụng có thể tự động điền thông tin thẻ của bạn."
+            },
+            {
+              "en": "My phone autofilled the code from the text message.",
+              "vi": "Điện thoại tự động điền mã từ tin nhắn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fill (v)",
+    "fill in (phrasal verb)"
+  ],
+  "syn": [
+    "autocomplete"
+  ],
+  "opp": [],
+  "note": "Phân biệt: autofill = tự điền cả thông tin (tên, địa chỉ, mật khẩu) vào ô; autocomplete = gợi ý cho hết từ/cụm bạn đang gõ. Cũng viết auto-fill."
+}

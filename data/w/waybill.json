@@ -1,0 +1,69 @@
+{
+  "w": "waybill",
+  "uk": "/ˈweɪ.bɪl/",
+  "us": "/ˈweɪ.bɪl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: waybills",
+      "senses": [
+        {
+          "gw": "SHIPPING",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a document that travels with goods being sent, giving details such as what the goods are, where they come from and where they are going",
+          "vi": "vận đơn, phiếu gửi hàng",
+          "ex": [
+            {
+              "en": "Please attach the waybill to the outside of the box.",
+              "vi": "Vui lòng dán vận đơn ở mặt ngoài thùng hàng."
+            },
+            {
+              "en": "You can track your parcel online using the waybill number.",
+              "vi": "Bạn có thể theo dõi bưu kiện trực tuyến bằng số vận đơn."
+            },
+            {
+              "en": "The customs officer asked to see the air waybill.",
+              "vi": "Nhân viên hải quan yêu cầu xem vận đơn hàng không."
+            }
+          ],
+          "col": [
+            {
+              "t": "waybill + danh từ",
+              "w": [
+                "number"
+              ]
+            },
+            {
+              "t": "Danh từ + waybill",
+              "w": [
+                "air",
+                "sea",
+                "electronic"
+              ]
+            },
+            {
+              "t": "Động từ + waybill",
+              "w": [
+                "issue",
+                "attach",
+                "check",
+                "print"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bill (n)"
+  ],
+  "syn": [
+    "consignment note",
+    "bill of lading"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ logistics, hay gặp trong email giao nhận hàng (TOEIC). Air waybill (AWB) = vận đơn hàng không. Bill of lading (B/L) là vận đơn đường biển, có giá trị như giấy tờ sở hữu hàng; waybill thì không."
+}

@@ -1,0 +1,69 @@
+{
+  "w": "divisor",
+  "uk": "/dɪˈvaɪ.zər/",
+  "us": "/dɪˈvaɪ.zɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: divisors",
+      "senses": [
+        {
+          "gw": "NUMBER YOU DIVIDE BY",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "in maths, the number that another number is divided by. In 12 ÷ 3 = 4, 3 is the divisor.",
+          "vi": "số chia",
+          "ex": [
+            {
+              "en": "In this problem, the divisor is 7.",
+              "vi": "Trong bài toán này, số chia là 7."
+            },
+            {
+              "en": "You cannot use zero as a divisor.",
+              "vi": "Không thể dùng số 0 làm số chia."
+            }
+          ]
+        },
+        {
+          "gw": "EXACT FACTOR",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a number that divides into another number exactly, without anything left over",
+          "vi": "ước, ước số",
+          "ex": [
+            {
+              "en": "The divisors of 12 are 1, 2, 3, 4, 6 and 12.",
+              "vi": "Các ước của 12 là 1, 2, 3, 4, 6 và 12."
+            },
+            {
+              "en": "Find the greatest common divisor of 18 and 24.",
+              "vi": "Tìm ước chung lớn nhất của 18 và 24."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + divisor",
+              "w": [
+                "common",
+                "greatest common"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "divide (v)",
+    "division (n)",
+    "dividend (n)"
+  ],
+  "syn": [
+    "factor"
+  ],
+  "opp": [
+    "dividend"
+  ],
+  "note": "Phép chia: dividend (số bị chia) ÷ divisor (số chia) = quotient (thương). Ước chung lớn nhất = greatest common divisor (GCD), còn gọi là highest common factor (HCF) ở Anh."
+}

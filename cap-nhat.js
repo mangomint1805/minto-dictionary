@@ -1,6 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
-  { id: '2026-12-15zd', date: '15/12/2026', title: 'Thêm từ liên quan còn thiếu trang', items: [ 'Thêm 154 từ liên quan: đồng nghĩa, trái nghĩa và họ từ mà các mục mới nhắc tới nhưng chưa có trang (y khoa, tài chính, quốc tịch, tôn giáo, mạng xã hội, từ cảm thán).', 'Mỗi từ có phát âm Anh–Mỹ và cách viết Anh–Mỹ.' ] },
+  { id: '2026-12-15zd', date: '15/12/2026', title: 'Thêm từ liên quan còn thiếu trang', items: [ 'Thêm 257 từ liên quan: đồng nghĩa, trái nghĩa và họ từ mà các mục mới nhắc tới nhưng chưa có trang (y khoa, tài chính, quốc tịch, tôn giáo, mạng xã hội, từ cảm thán).', 'Mỗi từ có phát âm Anh–Mỹ và cách viết Anh–Mỹ.' ] },
   { id: '2026-12-15zc', date: '15/12/2026', title: 'Thêm từ y khoa, lượt 2', items: [
     'Thêm 20 từ y khoa ít gặp hơn, cùng kiểu với scoliosis: kyphosis (gù lưng), osteoarthritis (thoái hóa khớp), rheumatoid arthritis (viêm khớp dạng thấp), carpal tunnel syndrome (hội chứng ống cổ tay), plantar fasciitis, shin splints, coccyx (xương cụt), vitiligo (bạch biến), alopecia (rụng tóc), sleep apnoea, stent, Crohn\'s disease…'
   ] },
