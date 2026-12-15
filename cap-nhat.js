@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15w', date: '15/12/2026', title: 'Tên nước và quốc tịch', items: [
+    'Thêm 98 từ tên nước, quốc tịch và ngôn ngữ, viết hoa đúng chuẩn: Vietnam, Vietnamese (người Việt, tiếng Việt), Japan, Japanese, Korea, Thailand, France, French, Spain, Spanish, the Netherlands, Dutch (Hà Lan), Switzerland, Swiss… Có ghi chú các lỗi hay gặp như the Philippines, the United States, Swiss không thêm -n, Austria khác Australia.'
+  ] },
   { id: '2026-12-15v', date: '15/12/2026', title: 'Từ gia đình, lễ hội và nghề nghiệp', items: [
     'Thêm 42 từ gia đình, lễ hội, tiệc tùng và nghề nghiệp hay gặp khi nói IELTS Part 1–2: Tet (Tết Nguyên Đán), lucky money (tiền lì xì), Mid-Autumn Festival (Tết Trung thu), mooncake, ancestor worship (thờ cúng tổ tiên), Halloween, Thanksgiving, best man (phù rể), only child, sibling rivalry, baby shower, graphic designer, social worker… Tên lễ hội được viết hoa đúng chuẩn.'
   ] },
