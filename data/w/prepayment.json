@@ -1,0 +1,89 @@
+{
+  "w": "prepayment",
+  "uk": "/ˌpriːˈpeɪ.mənt/",
+  "us": "/ˌpriːˈpeɪ.mənt/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: prepayments",
+      "senses": [
+        {
+          "gw": "PAYING EARLY",
+          "lv": "C1",
+          "gram": "[C or U]",
+          "def": "money that you pay before you receive goods or a service, or before the date when it must be paid",
+          "vi": "khoản trả trước, việc thanh toán trước",
+          "ex": [
+            {
+              "en": "The hotel requires a prepayment of 30% to confirm your booking.",
+              "vi": "Khách sạn yêu cầu trả trước 30% để xác nhận đặt phòng."
+            },
+            {
+              "en": "Prepayment is required for all orders from new customers.",
+              "vi": "Mọi đơn hàng của khách mới đều phải thanh toán trước."
+            },
+            {
+              "en": "We offer a 5% discount for full prepayment.",
+              "vi": "Chúng tôi giảm giá 5% nếu thanh toán trước toàn bộ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + prepayment",
+              "w": [
+                "require",
+                "make",
+                "receive",
+                "refund"
+              ]
+            },
+            {
+              "t": "Tính từ + prepayment",
+              "w": [
+                "full",
+                "partial",
+                "non-refundable"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LOAN",
+          "lv": "C2",
+          "gram": "[C or U]",
+          "def": "paying back all or part of a loan earlier than agreed",
+          "vi": "việc trả nợ trước hạn",
+          "ex": [
+            {
+              "en": "Some banks charge a fee for prepayment of a mortgage.",
+              "vi": "Một số ngân hàng tính phí khi trả nợ vay mua nhà trước hạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "prepayment + danh từ",
+              "w": [
+                "penalty",
+                "fee",
+                "charge"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "prepay (v)",
+    "prepaid (adj)",
+    "payment (n)"
+  ],
+  "syn": [
+    "advance payment",
+    "deposit",
+    "upfront payment"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong TOEIC (đặt phòng, đơn hàng, hợp đồng). Phân biệt: deposit thường là khoản đặt cọc (có thể được trả lại), prepayment là trả trước một phần hay toàn bộ giá. \"Phí trả nợ trước hạn\" = prepayment penalty / early repayment charge (Anh-Anh)."
+}

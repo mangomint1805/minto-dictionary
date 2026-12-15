@@ -1,0 +1,79 @@
+{
+  "w": "autocomplete",
+  "uk": "/ˈɔː.təʊ.kəmˌpliːt/",
+  "us": "/ˈɑː.t̬oʊ.kəmˌpliːt/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FEATURE",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a feature on a phone, computer or website that guesses the rest of a word or phrase while you are typing and offers to finish it for you",
+          "vi": "tính năng tự động hoàn thành, gợi ý tự động",
+          "ex": [
+            {
+              "en": "Autocomplete suggested a strange search when I typed my name.",
+              "vi": "Tính năng gợi ý tự động đưa ra một tìm kiếm kỳ lạ khi tôi gõ tên mình."
+            },
+            {
+              "en": "You can turn off autocomplete in your browser settings.",
+              "vi": "Bạn có thể tắt tính năng tự hoàn thành trong cài đặt trình duyệt."
+            },
+            {
+              "en": "Thanks to autocomplete, filling in online forms is much quicker.",
+              "vi": "Nhờ tính năng tự hoàn thành, điền biểu mẫu trực tuyến nhanh hơn nhiều."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + autocomplete",
+              "w": [
+                "use",
+                "turn on",
+                "turn off",
+                "disable"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "autocompleted, autocompleted, autocompleting",
+      "senses": [
+        {
+          "gw": "FINISH TYPING",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "(of a phone, computer, etc.) to finish a word or phrase automatically while you are typing",
+          "vi": "tự động hoàn thành (từ, cụm từ khi gõ)",
+          "ex": [
+            {
+              "en": "My phone keeps autocompleting the wrong email address.",
+              "vi": "Điện thoại cứ tự điền sai địa chỉ email."
+            },
+            {
+              "en": "The search box autocompletes as you type.",
+              "vi": "Ô tìm kiếm tự gợi ý hoàn thành khi bạn gõ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "complete (v)",
+    "autocorrect (n, v)",
+    "autofill (n)"
+  ],
+  "syn": [
+    "autofill",
+    "predictive text"
+  ],
+  "opp": [],
+  "note": "Phân biệt: autocomplete = gợi ý/hoàn thành nốt từ đang gõ; autocorrect = tự sửa chính tả (đôi khi sửa sai thành từ khác). Có thể viết auto-complete, nhưng dạng liền phổ biến hơn."
+}
