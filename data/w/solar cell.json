@@ -1,0 +1,63 @@
+{
+  "w": "solar cell",
+  "uk": "/ˌsəʊ.lə ˈsel/",
+  "us": "/ˌsoʊ.lɚ ˈsel/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: solar cells",
+      "senses": [
+        {
+          "gw": "ENERGY",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a small electrical device that changes energy from sunlight into electricity",
+          "vi": "pin mặt trời, tế bào quang điện",
+          "ex": [
+            {
+              "en": "Each solar panel is made up of dozens of solar cells.",
+              "vi": "Mỗi tấm pin mặt trời được tạo thành từ hàng chục tế bào quang điện."
+            },
+            {
+              "en": "My old calculator ran on a tiny solar cell instead of a battery.",
+              "vi": "Chiếc máy tính bỏ túi cũ của tôi chạy bằng một pin mặt trời nhỏ thay vì pin thường."
+            },
+            {
+              "en": "Scientists are trying to make solar cells cheaper and more efficient.",
+              "vi": "Các nhà khoa học đang cố làm cho pin mặt trời rẻ hơn và hiệu quả hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + solar cell",
+              "w": [
+                "efficient",
+                "flexible",
+                "silicon"
+              ]
+            },
+            {
+              "t": "solar cell + danh từ",
+              "w": [
+                "technology",
+                "efficiency",
+                "panel"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "solar (adj)",
+    "sun (n)"
+  ],
+  "syn": [
+    "photovoltaic cell",
+    "PV cell"
+  ],
+  "opp": [],
+  "note": "Phân biệt: solar cell = một tế bào/pin nhỏ biến ánh sáng thành điện; solar panel = tấm pin lớn gồm nhiều solar cell ghép lại, lắp trên mái nhà. Người Việt hay gọi chung cả hai là \"pin mặt trời\"."
+}

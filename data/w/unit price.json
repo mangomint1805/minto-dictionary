@@ -1,0 +1,60 @@
+{
+  "w": "unit price",
+  "uk": "/ˈjuː.nɪt ˌpraɪs/",
+  "us": "/ˈjuː.nɪt ˌpraɪs/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: unit prices",
+      "senses": [
+        {
+          "gw": "COST",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the price of one item, or of a fixed amount such as one kilogram, used to compare prices or to calculate a total cost",
+          "vi": "đơn giá, giá mỗi đơn vị",
+          "ex": [
+            {
+              "en": "The unit price drops if you order more than 500 pieces.",
+              "vi": "Đơn giá giảm nếu bạn đặt hơn 500 chiếc."
+            },
+            {
+              "en": "Check the unit price on the shelf label to see which pack is cheaper.",
+              "vi": "Hãy xem giá mỗi đơn vị trên nhãn kệ để biết gói nào rẻ hơn."
+            },
+            {
+              "en": "Please list the quantity and unit price of each item on the invoice.",
+              "vi": "Vui lòng ghi số lượng và đơn giá của từng mặt hàng trên hóa đơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + unit price",
+              "w": [
+                "lower",
+                "reduce",
+                "quote",
+                "compare"
+              ]
+            },
+            {
+              "t": "Tính từ + unit price",
+              "w": [
+                "low",
+                "average",
+                "higher"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "price per unit"
+  ],
+  "opp": [],
+  "note": "Trên hóa đơn: quantity (số lượng) × unit price (đơn giá) = amount / total (thành tiền)."
+}

@@ -1,0 +1,48 @@
+{
+  "w": "simple interest",
+  "uk": "/ˌsɪm.pəl ˈɪn.trəst/",
+  "us": "/ˌsɪm.pəl ˈɪn.trɪst/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "MONEY",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "interest (= extra money paid on money that is borrowed or saved) that is calculated only on the original amount, not on interest that has already been added",
+          "vi": "lãi đơn",
+          "ex": [
+            {
+              "en": "With simple interest of 5% a year, a loan of $1,000 costs $50 in interest each year.",
+              "vi": "Với lãi đơn 5% một năm, khoản vay 1.000 đô-la tốn 50 đô-la tiền lãi mỗi năm."
+            },
+            {
+              "en": "Students learn how to calculate simple interest in maths lessons.",
+              "vi": "Học sinh học cách tính lãi đơn trong giờ toán."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + simple interest",
+              "w": [
+                "calculate",
+                "earn",
+                "pay",
+                "charge"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "compound interest"
+  ],
+  "note": "Lãi đơn chỉ tính lãi trên tiền gốc (principal). Lãi kép (compound interest) là lãi được cộng vào gốc rồi tiếp tục sinh lãi. \"Lãi suất\" là interest rate."
+}
