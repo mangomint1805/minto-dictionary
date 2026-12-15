@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15za', date: '15/12/2026', title: 'Từ nghệ thuật, âm nhạc và sách', items: [
+    'Thêm 19 từ nghệ thuật, kiến trúc, âm nhạc và sách hay gặp khi nói IELTS về sở thích: tripod (chân máy ảnh), dome (mái vòm), Gothic, Baroque, drum kit (bộ trống), bass guitar, electric guitar, concert hall, music festival, folk music (dân ca), puppet show (múa rối), comic book, short story, library card…'
+  ] },
   { id: '2026-12-15z', date: '15/12/2026', title: 'Từ tôn giáo, quân sự và cảnh sát', items: [
     'Thêm 32 từ tôn giáo, quân sự và cảnh sát hay gặp trong bài đọc lịch sử và tin tức: Buddhism (Phật giáo), Buddhist, Catholic, Islam, Muslim, Hinduism, Confucianism (Nho giáo), nirvana (niết bàn), air force (không quân), civil war, prisoner of war, refugee camp, police station, crime scene, emergency services… Tên tôn giáo được viết hoa đúng chuẩn.'
   ] },
