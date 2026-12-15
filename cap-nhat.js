@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15z', date: '15/12/2026', title: 'Từ tôn giáo, quân sự và cảnh sát', items: [
+    'Thêm 32 từ tôn giáo, quân sự và cảnh sát hay gặp trong bài đọc lịch sử và tin tức: Buddhism (Phật giáo), Buddhist, Catholic, Islam, Muslim, Hinduism, Confucianism (Nho giáo), nirvana (niết bàn), air force (không quân), civil war, prisoner of war, refugee camp, police station, crime scene, emergency services… Tên tôn giáo được viết hoa đúng chuẩn.'
+  ] },
   { id: '2026-12-15y', date: '15/12/2026', title: 'Từ toán học, nông nghiệp và năng lượng', items: [
     'Thêm 28 từ toán học, biểu đồ, nông nghiệp và điện năng hay gặp trong IELTS Writing Task 1 và bài đọc: square root (căn bậc hai), prime number (số nguyên tố), obtuse angle (góc tù), bar chart, line graph, x-axis, set square (ê ke), combine harvester (máy gặt đập liên hợp), power grid (lưới điện), power outage, oil rig, solar power… Có ghi chú cặp dễ nhầm như power plant và power station.'
   ] },
