@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15y', date: '15/12/2026', title: 'Từ toán học, nông nghiệp và năng lượng', items: [
+    'Thêm 28 từ toán học, biểu đồ, nông nghiệp và điện năng hay gặp trong IELTS Writing Task 1 và bài đọc: square root (căn bậc hai), prime number (số nguyên tố), obtuse angle (góc tù), bar chart, line graph, x-axis, set square (ê ke), combine harvester (máy gặt đập liên hợp), power grid (lưới điện), power outage, oil rig, solar power… Có ghi chú cặp dễ nhầm như power plant và power station.'
+  ] },
   { id: '2026-12-15x', date: '15/12/2026', title: 'Châu lục, đại dương và quốc tịch', items: [
     'Thêm 57 từ châu lục, vùng, đại dương và quốc tịch: Europe, Asia, Africa, Southeast Asia, the Middle East, ASEAN, the Pacific Ocean, the Mediterranean, the Mekong (sông Mê Kông), the Himalayas, Khmer, Malay, Arabic, Hebrew, Scot, Spaniard… Bổ sung nghĩa Turkey (Thổ Nhĩ Kỳ), Polish (người Ba Lan, đọc khác polish) và Pole.'
   ] },

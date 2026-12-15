@@ -1,0 +1,56 @@
+{
+  "w": "x-axis",
+  "uk": "/ˈeks ˌæk.sɪs/",
+  "us": "/ˈeks ˌæk.sɪs/",
+  "lv": "B1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: x-axes /ˈeks ˌæk.siːz/",
+      "senses": [
+        {
+          "gw": "GRAPH",
+          "lv": "B1",
+          "gram": "[C usually singular]",
+          "def": "the line that goes across the bottom of a graph from left to right, along which values are measured",
+          "vi": "trục hoành, trục x",
+          "ex": [
+            {
+              "en": "The years are shown along the x-axis.",
+              "vi": "Các năm được thể hiện dọc theo trục hoành."
+            },
+            {
+              "en": "Plot the point where x = 3 on the x-axis.",
+              "vi": "Hãy đánh dấu điểm x = 3 trên trục x."
+            },
+            {
+              "en": "Label the x-axis \"Time (hours)\".",
+              "vi": "Hãy ghi tên trục hoành là \"Thời gian (giờ)\"."
+            }
+          ],
+          "pat": [
+            "on/along the x-axis"
+          ],
+          "col": [
+            {
+              "t": "Động từ + x-axis",
+              "w": [
+                "label",
+                "plot on",
+                "show along"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "horizontal axis"
+  ],
+  "opp": [
+    "y-axis"
+  ],
+  "note": "X-axis là trục nằm ngang (trục hoành), y-axis là trục thẳng đứng (trục tung). Số nhiều của axis là axes /ˈæk.siːz/, không phải \"axises\". Cũng có thể viết x axis (không gạch nối)."
+}

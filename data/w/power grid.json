@@ -1,0 +1,77 @@
+{
+  "w": "power grid",
+  "uk": "/ˈpaʊə ˌɡrɪd/",
+  "us": "/ˈpaʊ.ɚ ˌɡrɪd/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: power grids",
+      "senses": [
+        {
+          "gw": "NETWORK",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the system of cables and stations that carries electricity from power stations to homes and businesses across an area or country",
+          "vi": "lưới điện",
+          "ex": [
+            {
+              "en": "The heatwave put huge pressure on the national power grid.",
+              "vi": "Đợt nắng nóng gây áp lực rất lớn lên lưới điện quốc gia."
+            },
+            {
+              "en": "Many new solar farms could not connect to the power grid.",
+              "vi": "Nhiều trang trại điện mặt trời mới không thể đấu nối vào lưới điện."
+            },
+            {
+              "en": "Some villages in the mountains are still not on the power grid.",
+              "vi": "Một số bản làng trên núi vẫn chưa có lưới điện."
+            }
+          ],
+          "pat": [
+            "connect sth to the power grid",
+            "be on/off the power grid"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + power grid",
+              "w": [
+                "national",
+                "local",
+                "overloaded",
+                "smart"
+              ]
+            },
+            {
+              "t": "Động từ + power grid",
+              "w": [
+                "connect to",
+                "overload",
+                "upgrade",
+                "feed into"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "off the grid",
+          "def": "not connected to the public electricity supply; also living in a way that is cut off from modern society",
+          "vi": "không dùng điện lưới; sống tách biệt",
+          "ex": "They live off the grid and make their own electricity from solar panels."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "grid (n)",
+    "power (n)"
+  ],
+  "syn": [
+    "electricity grid",
+    "the grid"
+  ],
+  "opp": [],
+  "note": "Thường dùng với the: the power grid, the national grid. Trong tin tức hay nói gọn the grid. Lưới điện quốc gia = the national grid (ở Anh, National Grid còn là tên công ty điện)."
+}
