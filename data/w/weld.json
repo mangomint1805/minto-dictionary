@@ -1,0 +1,98 @@
+{
+  "w": "weld",
+  "uk": "/weld/",
+  "us": "/weld/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "welded, welded, welding",
+      "senses": [
+        {
+          "gw": "JOIN METAL",
+          "lv": "C1",
+          "gram": "[I or T]",
+          "def": "to join two pieces of metal by heating their edges until they melt and stick together",
+          "vi": "hàn (kim loại)",
+          "ex": [
+            {
+              "en": "He welded the broken gate back together.",
+              "vi": "Anh ấy hàn lại cái cổng bị gãy."
+            },
+            {
+              "en": "The frame is made of steel pipes welded together.",
+              "vi": "Khung được làm từ các ống thép hàn với nhau."
+            },
+            {
+              "en": "She learned to weld at a vocational school.",
+              "vi": "Cô ấy học hàn ở trường nghề."
+            }
+          ],
+          "pat": [
+            "weld sth to sth",
+            "weld sth together",
+            "weld sth on/onto sth"
+          ],
+          "col": [
+            {
+              "t": "weld + danh từ",
+              "w": [
+                "metal",
+                "steel",
+                "pipes",
+                "joints"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UNITE",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to make people or groups join together closely",
+          "vi": "gắn kết, hợp nhất",
+          "ex": [
+            {
+              "en": "The coach managed to weld a group of strangers into a strong team.",
+              "vi": "Huấn luyện viên đã gắn kết một nhóm người xa lạ thành một đội mạnh."
+            }
+          ],
+          "pat": [
+            "weld sb/sth into sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: welds",
+      "senses": [
+        {
+          "gw": "JOINT",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a place where two pieces of metal have been welded",
+          "vi": "mối hàn",
+          "ex": [
+            {
+              "en": "The weld on the bike frame had cracked.",
+              "vi": "Mối hàn trên khung xe đạp đã bị nứt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "welder (n)",
+    "welding (n)",
+    "welded (adj)"
+  ],
+  "syn": [
+    "join",
+    "fuse",
+    "solder"
+  ],
+  "opp": [],
+  "note": "Phân biệt weld (hàn nóng chảy kim loại, như hàn sắt thép) và solder (hàn thiếc, như hàn mạch điện tử)."
+}
