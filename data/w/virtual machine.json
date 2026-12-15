@@ -1,0 +1,59 @@
+{
+  "w": "virtual machine",
+  "uk": "/ˌvɜː.tʃu.əl məˈʃiːn/",
+  "us": "/ˌvɝː.tʃu.əl məˈʃiːn/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: virtual machines",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a computer program that acts like a separate computer, with its own operating system, running inside a real computer or on a server",
+          "vi": "máy ảo",
+          "ex": [
+            {
+              "en": "I run Windows in a virtual machine on my Mac.",
+              "vi": "Tôi chạy Windows trong một máy ảo trên máy Mac của mình."
+            },
+            {
+              "en": "The company rents virtual machines in the cloud instead of buying servers.",
+              "vi": "Công ty thuê máy ảo trên đám mây thay vì mua máy chủ."
+            },
+            {
+              "en": "Testing the program in a virtual machine keeps your real computer safe.",
+              "vi": "Thử chương trình trong máy ảo giúp máy tính thật của bạn an toàn."
+            }
+          ],
+          "pat": [
+            "in/on a virtual machine"
+          ],
+          "col": [
+            {
+              "t": "Động từ + virtual machine",
+              "w": [
+                "run",
+                "create",
+                "set up",
+                "start",
+                "shut down"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "virtual (adj)",
+    "virtualization (n)"
+  ],
+  "syn": [
+    "VM"
+  ],
+  "opp": [],
+  "note": "Thường viết tắt là VM (đọc từng chữ V-M). Dùng giới từ IN: run an app in a virtual machine."
+}

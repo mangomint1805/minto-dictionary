@@ -1,0 +1,59 @@
+{
+  "w": "capacitor",
+  "uk": "/kəˈpæs.ɪ.tər/",
+  "us": "/kəˈpæs.ə.t̬ɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: capacitors",
+      "senses": [
+        {
+          "gw": "ELECTRONICS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a small part in an electronic device that stores electricity for a short time and then releases it",
+          "vi": "tụ điện",
+          "ex": [
+            {
+              "en": "The repairman said a burnt capacitor was why the TV would not turn on.",
+              "vi": "Thợ sửa nói tivi không bật được là do một tụ điện bị cháy."
+            },
+            {
+              "en": "A camera flash uses a capacitor to release a lot of energy very quickly.",
+              "vi": "Đèn flash máy ảnh dùng tụ điện để giải phóng nhiều năng lượng rất nhanh."
+            },
+            {
+              "en": "In the physics test, we had to work out the charge stored in a capacitor.",
+              "vi": "Trong bài kiểm tra vật lý, chúng tôi phải tính điện tích tích trong tụ điện."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + capacitor",
+              "w": [
+                "replace",
+                "charge",
+                "discharge"
+              ]
+            },
+            {
+              "t": "Tính từ + capacitor",
+              "w": [
+                "faulty",
+                "burnt",
+                "swollen"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "capacitance (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Phân biệt: capacitor (tụ điện), resistor (điện trở), transistor (bóng bán dẫn). Đừng nhầm với capacity (sức chứa, công suất)."
+}

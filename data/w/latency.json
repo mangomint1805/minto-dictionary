@@ -1,0 +1,77 @@
+{
+  "w": "latency",
+  "uk": "/ˈleɪ.tən.si/",
+  "us": "/ˈleɪ.tən.si/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "DELAY",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "the delay between the moment data is sent or an action is made and the moment it arrives or has an effect, especially on the internet or in a computer system",
+          "vi": "độ trễ (mạng, hệ thống)",
+          "ex": [
+            {
+              "en": "High latency makes online games feel slow and laggy.",
+              "vi": "Độ trễ cao khiến game online chơi rất giật và chậm."
+            },
+            {
+              "en": "5G networks offer much lower latency than 4G.",
+              "vi": "Mạng 5G có độ trễ thấp hơn nhiều so với 4G."
+            },
+            {
+              "en": "During the video call, the latency was so bad that we kept talking over each other.",
+              "vi": "Trong cuộc gọi video, độ trễ tệ đến mức chúng tôi cứ nói đè lên nhau."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + latency",
+              "w": [
+                "low",
+                "high",
+                "network",
+                "average"
+              ]
+            },
+            {
+              "t": "Động từ + latency",
+              "w": [
+                "reduce",
+                "increase",
+                "measure",
+                "cause"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "HIDDEN STATE",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the state of being present but not yet active or easy to see, for example a disease that has not yet caused any symptoms",
+          "vi": "trạng thái tiềm ẩn, thời kỳ tiềm ẩn",
+          "ex": [
+            {
+              "en": "Some viruses can stay in the body for years in a state of latency.",
+              "vi": "Một số loại virus có thể nằm trong cơ thể nhiều năm ở trạng thái tiềm ẩn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "latent (adj)"
+  ],
+  "syn": [
+    "delay",
+    "lag"
+  ],
+  "opp": [],
+  "note": "Game thủ hay gọi độ trễ là \"ping\" hoặc \"lag\"; latency là từ chuẩn trong văn bản kỹ thuật và tin tức công nghệ."
+}

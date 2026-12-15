@@ -1,0 +1,80 @@
+{
+  "w": "circuit breaker",
+  "uk": "/ˈsɜː.kɪt ˌbreɪ.kər/",
+  "us": "/ˈsɝː.kɪt ˌbreɪ.kɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: circuit breakers",
+      "senses": [
+        {
+          "gw": "ELECTRICAL",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a safety switch that automatically stops the flow of electricity when there is too much current or a fault in the system",
+          "vi": "cầu dao tự động, aptomat (CB)",
+          "ex": [
+            {
+              "en": "When I turned on the heater and the kettle together, the circuit breaker tripped.",
+              "vi": "Khi tôi bật máy sưởi và ấm đun nước cùng lúc thì cầu dao tự động nhảy."
+            },
+            {
+              "en": "Before you change a light fitting, switch off the circuit breaker.",
+              "vi": "Trước khi thay đèn, hãy ngắt cầu dao."
+            },
+            {
+              "en": "The electrician replaced the old fuses with modern circuit breakers.",
+              "vi": "Thợ điện thay cầu chì cũ bằng aptomat hiện đại."
+            }
+          ],
+          "col": [
+            {
+              "t": "circuit breaker + động từ",
+              "w": [
+                "trip",
+                "cut out",
+                "go off"
+              ]
+            },
+            {
+              "t": "Động từ + circuit breaker",
+              "w": [
+                "reset",
+                "switch off",
+                "turn on",
+                "install"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STOCK MARKET",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a rule that stops trading on a stock market for a short time when prices fall very fast, to stop people from panicking",
+          "vi": "cơ chế ngắt mạch (tạm dừng giao dịch chứng khoán)",
+          "ex": [
+            {
+              "en": "A circuit breaker halted trading after shares fell 7% in the first hour.",
+              "vi": "Cơ chế ngắt mạch đã tạm dừng giao dịch sau khi cổ phiếu giảm 7% trong giờ đầu tiên."
+            },
+            {
+              "en": "Some experts argue that circuit breakers only delay the fall in prices.",
+              "vi": "Một số chuyên gia cho rằng cơ chế ngắt mạch chỉ làm chậm đà giảm giá."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "circuit (n)",
+    "breaker (n)"
+  ],
+  "syn": [
+    "trip switch (Anh-Anh)"
+  ],
+  "opp": [],
+  "note": "Cầu dao \"nhảy\" là the circuit breaker trips (hoặc trips out). Người Việt hay gọi tắt là CB hoặc aptomat; cầu chì kiểu cũ là fuse."
+}

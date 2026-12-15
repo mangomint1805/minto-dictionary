@@ -1,0 +1,65 @@
+{
+  "w": "resistor",
+  "uk": "/rɪˈzɪs.tər/",
+  "us": "/rɪˈzɪs.tɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: resistors",
+      "senses": [
+        {
+          "gw": "ELECTRONIC PART",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a small part in an electrical circuit that reduces or controls the flow of electric current",
+          "vi": "điện trở (linh kiện)",
+          "ex": [
+            {
+              "en": "Connect a resistor to the LED so it doesn't burn out.",
+              "vi": "Mắc một điện trở với đèn LED để đèn không bị cháy."
+            },
+            {
+              "en": "In the physics test, we had to calculate the current through two resistors in series.",
+              "vi": "Trong bài kiểm tra vật lý, chúng tôi phải tính cường độ dòng điện qua hai điện trở mắc nối tiếp."
+            },
+            {
+              "en": "The repair shop replaced a burnt resistor on the TV's circuit board.",
+              "vi": "Tiệm sửa chữa đã thay một điện trở bị cháy trên bo mạch tivi."
+            }
+          ],
+          "pat": [
+            "resistors in series",
+            "resistors in parallel"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + resistor",
+              "w": [
+                "fixed",
+                "variable",
+                "burnt"
+              ]
+            },
+            {
+              "t": "Động từ + resistor",
+              "w": [
+                "connect",
+                "add",
+                "replace"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "resist (v)",
+    "resistance (n)",
+    "resistant (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Phân biệt: resistor là linh kiện \"điện trở\"; resistance là đại lượng \"điện trở\" đo bằng ôm (Ω). \"Mắc nối tiếp\" = in series, \"mắc song song\" = in parallel."
+}

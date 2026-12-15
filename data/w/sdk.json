@@ -1,0 +1,51 @@
+{
+  "w": "sdk",
+  "show": "SDK",
+  "uk": "/ˌes.diːˈkeɪ/",
+  "us": "/ˌes.diːˈkeɪ/",
+  "lv": "C2",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: software development kit; cách đọc: từng chữ S-D-K; số nhiều: SDKs",
+      "senses": [
+        {
+          "gw": "SOFTWARE TOOLS",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "abbreviation for 'software development kit'; a set of tools, code and instructions that a company gives to programmers so they can build apps for its system or service",
+          "vi": "bộ công cụ phát triển phần mềm, SDK",
+          "ex": [
+            {
+              "en": "The company released a free SDK so developers can build apps for its new headset.",
+              "vi": "Công ty phát hành một bộ SDK miễn phí để lập trình viên có thể làm ứng dụng cho chiếc kính mới."
+            },
+            {
+              "en": "Our app uses the payment provider's SDK to accept card payments.",
+              "vi": "Ứng dụng của chúng tôi dùng SDK của nhà cung cấp thanh toán để nhận thanh toán bằng thẻ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + SDK",
+              "w": [
+                "release",
+                "download",
+                "install",
+                "use",
+                "integrate"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "software development kit"
+  ],
+  "opp": [],
+  "note": "SDK = software development kit (bộ công cụ phát triển phần mềm). Đọc từng chữ S-D-K. Dùng trong công nghệ, tin tức về ứng dụng và lập trình; thường viết hoa. Hay đi cùng API (giao diện lập trình ứng dụng)."
+}
