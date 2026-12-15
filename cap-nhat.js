@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15zb', date: '15/12/2026', title: 'Từ đồ dùng hằng ngày', items: [
+    'Thêm 25 từ đồ dùng hằng ngày và cơ thể hay gặp trong TOEIC Part 1: clothes peg (kẹp phơi đồ), coat hanger (móc áo), hole punch (bấm lỗ), sellotape (băng dính trong), sticky note, remote control, alarm clock, pencil case, laundry basket, earlobe (dái tai), six-pack… Có ghi chú cặp Anh-Mỹ như kitchen roll và paper towel, clothes peg và clothespin.'
+  ] },
   { id: '2026-12-15za', date: '15/12/2026', title: 'Từ nghệ thuật, âm nhạc và sách', items: [
     'Thêm 19 từ nghệ thuật, kiến trúc, âm nhạc và sách hay gặp khi nói IELTS về sở thích: tripod (chân máy ảnh), dome (mái vòm), Gothic, Baroque, drum kit (bộ trống), bass guitar, electric guitar, concert hall, music festival, folk music (dân ca), puppet show (múa rối), comic book, short story, library card…'
   ] },
