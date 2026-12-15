@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15zc', date: '15/12/2026', title: 'Thêm từ y khoa, lượt 2', items: [
+    'Thêm 20 từ y khoa ít gặp hơn, cùng kiểu với scoliosis: kyphosis (gù lưng), osteoarthritis (thoái hóa khớp), rheumatoid arthritis (viêm khớp dạng thấp), carpal tunnel syndrome (hội chứng ống cổ tay), plantar fasciitis, shin splints, coccyx (xương cụt), vitiligo (bạch biến), alopecia (rụng tóc), sleep apnoea, stent, Crohn\'s disease…'
+  ] },
   { id: '2026-12-15zb', date: '15/12/2026', title: 'Từ đồ dùng hằng ngày', items: [
     'Thêm 25 từ đồ dùng hằng ngày và cơ thể hay gặp trong TOEIC Part 1: clothes peg (kẹp phơi đồ), coat hanger (móc áo), hole punch (bấm lỗ), sellotape (băng dính trong), sticky note, remote control, alarm clock, pencil case, laundry basket, earlobe (dái tai), six-pack… Có ghi chú cặp Anh-Mỹ như kitchen roll và paper towel, clothes peg và clothespin.'
   ] },
