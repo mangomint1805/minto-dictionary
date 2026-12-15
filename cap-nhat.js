@@ -1,5 +1,8 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-15x', date: '15/12/2026', title: 'Châu lục, đại dương và quốc tịch', items: [
+    'Thêm 46 từ châu lục, vùng, đại dương và quốc tịch: Europe, Asia, Africa, Southeast Asia, the Middle East, ASEAN, the Pacific Ocean, the Mediterranean, the Mekong (sông Mê Kông), the Himalayas, Khmer, Malay, Arabic, Hebrew, Scot, Spaniard… Bổ sung nghĩa Turkey (Thổ Nhĩ Kỳ), Polish (người Ba Lan, đọc khác polish) và Pole.'
+  ] },
   { id: '2026-12-15w', date: '15/12/2026', title: 'Tên nước và quốc tịch', items: [
     'Thêm 98 từ tên nước, quốc tịch và ngôn ngữ, viết hoa đúng chuẩn: Vietnam, Vietnamese (người Việt, tiếng Việt), Japan, Japanese, Korea, Thailand, France, French, Spain, Spanish, the Netherlands, Dutch (Hà Lan), Switzerland, Swiss… Có ghi chú các lỗi hay gặp như the Philippines, the United States, Swiss không thêm -n, Austria khác Australia.'
   ] },

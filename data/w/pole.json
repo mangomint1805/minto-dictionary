@@ -86,10 +86,35 @@
           "ex": "My sister and I are poles apart."
         }
       ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: Poles",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "Pole: a person from Poland",
+          "vi": "người Ba Lan",
+          "ex": [
+            {
+              "en": "Marie Curie was a Pole who did her famous work in France.",
+              "vi": "Marie Curie là người Ba Lan, bà làm những công trình nổi tiếng ở Pháp."
+            },
+            {
+              "en": "Many Poles work in the UK and Ireland.",
+              "vi": "Nhiều người Ba Lan làm việc ở Anh và Ireland."
+            }
+          ]
+        }
+      ]
     }
   ],
   "fam": [
-    "polar (adj)"
+    "polar (adj)",
+    "Poland (n)",
+    "Polish (adj, n)"
   ],
   "syn": [
     "post",
@@ -97,5 +122,5 @@
     "stick"
   ],
   "opp": [],
-  "note": "Pole (viết hoa) = người Ba Lan; pole (thường) = cột, cực."
+  "note": "Viết hoa Pole = người Ba Lan (a Pole, số nhiều the Poles); viết thường pole = cột, sào; cực (Trái Đất). Tính từ và tiếng Ba Lan là Polish (KHÔNG nói \"a Polish\" để chỉ một người; nói a Pole hoặc a Polish person)."
 }
