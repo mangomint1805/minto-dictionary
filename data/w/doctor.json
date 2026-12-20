@@ -65,6 +65,10 @@
               "en": "Doctor Nam teaches history.",
               "vi": "Tiến sĩ Nam dạy môn lịch sử."
             }
+          ],
+          "pat": [
+            "Doctor (Dr) + surname",
+            "a Doctor of + subject"
           ]
         }
       ],
@@ -91,6 +95,18 @@
             {
               "en": "The photo had been doctored.",
               "vi": "Bức ảnh đã bị chỉnh sửa."
+            }
+          ],
+          "col": [
+            {
+              "t": "doctor + danh từ",
+              "w": [
+                "a photo",
+                "figures",
+                "documents",
+                "results",
+                "evidence"
+              ]
             }
           ]
         }

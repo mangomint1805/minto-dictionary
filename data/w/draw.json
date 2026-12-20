@@ -96,6 +96,21 @@
               "en": "He drew his chair closer.",
               "vi": "Anh ấy kéo ghế lại gần."
             }
+          ],
+          "pat": [
+            "draw the curtains",
+            "draw sth back/towards sth",
+            "draw sb aside"
+          ],
+          "col": [
+            {
+              "t": "draw + danh từ",
+              "w": [
+                "the curtains",
+                "the blinds",
+                "a chair"
+              ]
+            }
           ]
         },
         {
@@ -112,6 +127,22 @@
             {
               "en": "I need to draw some money from the bank.",
               "vi": "Tôi cần rút ít tiền ở ngân hàng."
+            }
+          ],
+          "pat": [
+            "draw sth from sth",
+            "draw sth out (of sth)"
+          ],
+          "col": [
+            {
+              "t": "draw + danh từ",
+              "w": [
+                "a gun",
+                "a knife",
+                "a sword",
+                "money",
+                "a card"
+              ]
             }
           ]
         },
@@ -198,6 +229,30 @@
               "en": "The match ended in a draw.",
               "vi": "Trận đấu kết thúc với tỉ số hòa."
             }
+          ],
+          "pat": [
+            "end in a draw",
+            "a draw with/against sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + draw",
+              "w": [
+                "end in",
+                "get",
+                "hold sb to",
+                "settle for"
+              ]
+            },
+            {
+              "t": "Tính từ + draw",
+              "w": [
+                "goalless",
+                "fair",
+                "deserved",
+                "1-1"
+              ]
+            }
           ]
         },
         {
@@ -211,6 +266,27 @@
               "en": "The prize draw is on Friday.",
               "vi": "Buổi rút thăm trúng thưởng vào thứ Sáu."
             }
+          ],
+          "pat": [
+            "the draw for sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ / Tính từ + draw",
+              "w": [
+                "prize",
+                "lucky",
+                "free"
+              ]
+            },
+            {
+              "t": "Động từ + draw",
+              "w": [
+                "enter",
+                "win",
+                "hold"
+              ]
+            }
           ]
         },
         {
@@ -223,6 +299,20 @@
             {
               "en": "The beach is the main draw for tourists.",
               "vi": "Bãi biển là điểm thu hút chính với du khách."
+            }
+          ],
+          "pat": [
+            "a draw for sb"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + draw",
+              "w": [
+                "big",
+                "major",
+                "main",
+                "real"
+              ]
             }
           ]
         }

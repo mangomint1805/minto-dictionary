@@ -54,6 +54,18 @@
               "en": "She finally found true love.",
               "vi": "Cuối cùng cô ấy cũng tìm được tình yêu đích thực."
             }
+          ],
+          "col": [
+            {
+              "t": "true + danh từ",
+              "w": [
+                "love",
+                "friend",
+                "story",
+                "meaning",
+                "value"
+              ]
+            }
           ]
         },
         {
@@ -85,6 +97,10 @@
               "en": "True, the hotel was expensive, but the service was excellent.",
               "vi": "Đúng là khách sạn đắt, nhưng dịch vụ thì tuyệt vời."
             }
+          ],
+          "pat": [
+            "true, … but …",
+            "it's true (that) …, but …"
           ]
         }
       ],

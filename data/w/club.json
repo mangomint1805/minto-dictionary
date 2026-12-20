@@ -57,6 +57,27 @@
               "en": "He plays for a club in Spain.",
               "vi": "Anh ấy chơi cho một câu lạc bộ ở Tây Ban Nha."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + club",
+              "w": [
+                "join",
+                "play for",
+                "sign for",
+                "support",
+                "manage"
+              ]
+            },
+            {
+              "t": "Danh từ / Tính từ + club",
+              "w": [
+                "football",
+                "rugby",
+                "professional",
+                "top"
+              ]
+            }
           ]
         },
         {
@@ -69,6 +90,25 @@
             {
               "en": "We went to a club after dinner.",
               "vi": "Ăn tối xong chúng tôi đi vũ trường."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + club",
+              "w": [
+                "go to",
+                "get into",
+                "be thrown out of"
+              ]
+            },
+            {
+              "t": "Tính từ + club",
+              "w": [
+                "popular",
+                "crowded",
+                "late-night",
+                "trendy"
+              ]
             }
           ]
         },
@@ -83,6 +123,22 @@
               "en": "He bought a new set of golf clubs.",
               "vi": "Anh ấy mua một bộ gậy golf mới."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + club",
+              "w": [
+                "golf"
+              ]
+            },
+            {
+              "t": "Động từ + club",
+              "w": [
+                "swing",
+                "hold",
+                "grip"
+              ]
+            }
           ]
         },
         {
@@ -96,6 +152,9 @@
               "en": "the ace of clubs",
               "vi": "con át nhép"
             }
+          ],
+          "pat": [
+            "the ace/king/queen of clubs"
           ]
         },
         {
@@ -108,6 +167,16 @@
             {
               "en": "He was attacked with a wooden club.",
               "vi": "Anh ấy bị tấn công bằng gậy gỗ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + club",
+              "w": [
+                "heavy",
+                "wooden",
+                "thick"
+              ]
             }
           ]
         }

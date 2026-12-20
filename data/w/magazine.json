@@ -61,6 +61,20 @@
               "en": "The show is a magazine for young people.",
               "vi": "Chương trình là tạp chí dành cho giới trẻ."
             }
+          ],
+          "pat": [
+            "magazine programme/show"
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + magazine",
+              "w": [
+                "news",
+                "current affairs",
+                "weekly",
+                "radio"
+              ]
+            }
           ]
         },
         {
@@ -77,6 +91,16 @@
             {
               "en": "The magazine holds 30 bullets.",
               "vi": "Băng đạn chứa 30 viên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + magazine",
+              "w": [
+                "load",
+                "empty",
+                "change"
+              ]
             }
           ]
         }

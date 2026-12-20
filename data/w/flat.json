@@ -60,6 +60,17 @@
               "en": "He stopped to fix a flat.",
               "vi": "Anh ấy dừng lại để vá lốp."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + flat",
+              "w": [
+                "get",
+                "have",
+                "fix",
+                "change"
+              ]
+            }
           ]
         }
       ]
@@ -110,6 +121,18 @@
               "en": "The ball is flat.",
               "vi": "Quả bóng bị xẹp."
             }
+          ],
+          "pat": [
+            "go flat"
+          ],
+          "col": [
+            {
+              "t": "flat + danh từ",
+              "w": [
+                "tyre",
+                "ball"
+              ]
+            }
           ]
         },
         {
@@ -126,6 +149,17 @@
               "en": "The car won't start – the battery's flat.",
               "vi": "Xe không nổ máy – ắc quy hết điện."
             }
+          ],
+          "pat": [
+            "go flat"
+          ],
+          "col": [
+            {
+              "t": "flat + danh từ",
+              "w": [
+                "battery"
+              ]
+            }
           ]
         },
         {
@@ -141,6 +175,20 @@
             {
               "en": "Flat beer tastes awful.",
               "vi": "Bia hết ga uống dở tệ."
+            }
+          ],
+          "pat": [
+            "go flat"
+          ],
+          "col": [
+            {
+              "t": "flat + danh từ",
+              "w": [
+                "beer",
+                "cola",
+                "champagne",
+                "soda"
+              ]
             }
           ]
         },
@@ -185,6 +233,25 @@
               "en": "The market has been flat this year.",
               "vi": "Thị trường năm nay ảm đạm."
             }
+          ],
+          "col": [
+            {
+              "t": "flat + danh từ",
+              "w": [
+                "voice",
+                "tone",
+                "performance",
+                "atmosphere"
+              ]
+            },
+            {
+              "t": "Động từ + flat",
+              "w": [
+                "sound",
+                "feel",
+                "seem"
+              ]
+            }
           ]
         }
       ]
@@ -206,6 +273,22 @@
               "en": "Fold the map flat.",
               "vi": "Gấp phẳng tấm bản đồ."
             }
+          ],
+          "pat": [
+            "lie flat",
+            "lay sth flat",
+            "flat on your back/face"
+          ],
+          "col": [
+            {
+              "t": "Động từ + flat",
+              "w": [
+                "lie",
+                "lay",
+                "press",
+                "fold"
+              ]
+            }
           ]
         },
         {
@@ -222,6 +305,9 @@
               "en": "I was ready in five minutes flat.",
               "vi": "Tôi chuẩn bị xong trong vỏn vẹn năm phút."
             }
+          ],
+          "pat": [
+            "in + time + flat"
           ]
         }
       ],

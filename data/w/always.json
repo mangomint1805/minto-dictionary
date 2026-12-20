@@ -25,6 +25,23 @@
               "en": "The market is always busy on Saturday mornings.",
               "vi": "Chợ sáng thứ Bảy lúc nào cũng đông."
             }
+          ],
+          "pat": [
+            "always + V (đứng trước động từ thường, sau be/động từ khuyết thiếu)",
+            "as always",
+            "almost always",
+            "not always"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + always",
+              "w": [
+                "almost",
+                "nearly",
+                "not",
+                "as"
+              ]
+            }
           ]
         },
         {
@@ -40,6 +57,21 @@
             {
               "en": "They have always lived in this town.",
               "vi": "Họ đã sống ở thị trấn này từ trước đến nay."
+            }
+          ],
+          "pat": [
+            "have always + V3 (wanted/loved/known…)",
+            "will always + V"
+          ],
+          "col": [
+            {
+              "t": "always + động từ",
+              "w": [
+                "have always wanted",
+                "have always loved",
+                "will always remember",
+                "have always known"
+              ]
             }
           ]
         },

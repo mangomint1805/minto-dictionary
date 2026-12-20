@@ -63,6 +63,17 @@
               "en": "I don't feel easy about leaving the kids alone at home.",
               "vi": "Tôi không yên tâm khi để bọn trẻ ở nhà một mình."
             }
+          ],
+          "col": [
+            {
+              "t": "easy + danh từ",
+              "w": [
+                "life",
+                "pace",
+                "manner",
+                "smile"
+              ]
+            }
           ]
         },
         {
@@ -75,6 +86,16 @@
             {
               "en": "Tourists are often an easy target for pickpockets.",
               "vi": "Khách du lịch thường là mục tiêu dễ dàng của bọn móc túi."
+            }
+          ],
+          "col": [
+            {
+              "t": "easy + danh từ",
+              "w": [
+                "target",
+                "prey",
+                "victim"
+              ]
             }
           ]
         }
@@ -112,6 +133,10 @@
               "en": "Go easy on the salt, please.",
               "vi": "Cho ít muối thôi nhé."
             }
+          ],
+          "pat": [
+            "take it easy",
+            "go easy on sb/sth"
           ]
         }
       ],

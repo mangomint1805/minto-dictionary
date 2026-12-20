@@ -23,6 +23,25 @@
               "en": "Can I pay with a ten-pound note?",
               "vi": "Tôi trả bằng tờ mười bảng được không?"
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + pounds",
+              "w": [
+                "cost",
+                "pay",
+                "spend",
+                "earn",
+                "save"
+              ]
+            },
+            {
+              "t": "pound + danh từ",
+              "w": [
+                "coin",
+                "note (Anh-Anh)"
+              ]
+            }
           ]
         },
         {
@@ -40,6 +59,17 @@
               "en": "A pound of apples, please.",
               "vi": "Cho tôi một pao táo."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + pounds",
+              "w": [
+                "weigh",
+                "lose",
+                "put on",
+                "gain"
+              ]
+            }
           ]
         },
         {
@@ -52,6 +82,15 @@
             {
               "en": "We found our dog at the pound.",
               "vi": "Chúng tôi tìm thấy con chó ở trại giữ chó lạc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + pound",
+              "w": [
+                "dog",
+                "car"
+              ]
             }
           ]
         }
@@ -91,6 +130,19 @@
             {
               "en": "My heart was pounding with fear.",
               "vi": "Tim tôi đập thình thịch vì sợ."
+            }
+          ],
+          "pat": [
+            "sb's heart pounds"
+          ],
+          "col": [
+            {
+              "t": "pound + trạng từ",
+              "w": [
+                "hard",
+                "wildly",
+                "fast"
+              ]
             }
           ]
         }

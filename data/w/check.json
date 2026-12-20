@@ -89,6 +89,17 @@
               "en": "The government is trying to check the spread of the disease.",
               "vi": "Chính phủ đang cố ngăn chặn dịch bệnh lây lan."
             }
+          ],
+          "col": [
+            {
+              "t": "check + danh từ",
+              "w": [
+                "the spread",
+                "the growth",
+                "inflation",
+                "the rise"
+              ]
+            }
           ]
         }
       ],
@@ -172,6 +183,20 @@
               "en": "Can we have the check, please?",
               "vi": "Cho chúng tôi hóa đơn nhé."
             }
+          ],
+          "pat": [
+            "the check, please"
+          ],
+          "col": [
+            {
+              "t": "Động từ + check",
+              "w": [
+                "ask for",
+                "pay",
+                "get",
+                "split"
+              ]
+            }
           ]
         },
         {
@@ -185,6 +210,16 @@
               "en": "He was wearing a shirt with a blue check.",
               "vi": "Anh ấy mặc áo sơ mi caro xanh."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + check",
+              "w": [
+                "red",
+                "black and white",
+                "blue"
+              ]
+            }
           ]
         },
         {
@@ -197,6 +232,51 @@
             {
               "en": "Can I pay by check?",
               "vi": "Tôi trả bằng séc được không?"
+            }
+          ],
+          "pat": [
+            "a check for $…",
+            "pay by check"
+          ],
+          "col": [
+            {
+              "t": "Động từ + check",
+              "w": [
+                "write",
+                "cash",
+                "sign",
+                "deposit"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MARK",
+          "lv": "B1",
+          "gram": "[C]",
+          "def": "(Anh-Mỹ) a mark (✓) that shows that something is correct or has been chosen",
+          "vi": "dấu tích (✓)",
+          "ex": [
+            {
+              "en": "Put a check next to the items you want.",
+              "vi": "Đánh dấu tích cạnh những món bạn muốn."
+            },
+            {
+              "en": "There's a check by every correct answer.",
+              "vi": "Có dấu tích bên cạnh mỗi câu trả lời đúng."
+            }
+          ],
+          "pat": [
+            "put a check next to/beside sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + check",
+              "w": [
+                "put",
+                "make",
+                "place"
+              ]
             }
           ]
         }

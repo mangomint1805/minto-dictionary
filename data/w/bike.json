@@ -64,6 +64,25 @@
               "en": "Vietnam has millions of bikes on the roads.",
               "vi": "Việt Nam có hàng triệu xe máy trên đường."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bike",
+              "w": [
+                "ride",
+                "get on",
+                "get off",
+                "park"
+              ]
+            },
+            {
+              "t": "Danh từ + bike",
+              "w": [
+                "dirt",
+                "sports",
+                "police"
+              ]
+            }
           ]
         }
       ]
@@ -86,6 +105,19 @@
             {
               "en": "He bikes to work.",
               "vi": "Anh ấy đạp xe đi làm."
+            }
+          ],
+          "pat": [
+            "bike to/from somewhere"
+          ],
+          "col": [
+            {
+              "t": "bike + trạng từ/giới từ",
+              "w": [
+                "to work",
+                "to school",
+                "home"
+              ]
             }
           ]
         }

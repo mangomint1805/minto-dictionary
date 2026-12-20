@@ -21,6 +21,18 @@
               "en": "Take the next left turn.",
               "vi": "Rẽ trái ở chỗ rẽ tiếp theo."
             }
+          ],
+          "col": [
+            {
+              "t": "left + danh từ",
+              "w": [
+                "hand",
+                "side",
+                "leg",
+                "eye",
+                "foot"
+              ]
+            }
           ]
         },
         {
@@ -64,6 +76,20 @@
               "en": "Look left before you cross.",
               "vi": "Nhìn bên trái trước khi qua đường."
             }
+          ],
+          "pat": [
+            "turn left (at sth)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + left",
+              "w": [
+                "turn",
+                "go",
+                "look",
+                "move"
+              ]
+            }
           ]
         }
       ]
@@ -106,6 +132,20 @@
             {
               "en": "Some on the left criticised the plan.",
               "vi": "Một số người cánh tả chỉ trích kế hoạch."
+            }
+          ],
+          "pat": [
+            "the left",
+            "on the left"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + left",
+              "w": [
+                "political",
+                "far",
+                "hard (Anh-Anh)"
+              ]
             }
           ]
         }

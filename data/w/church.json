@@ -23,6 +23,29 @@
               "en": "Notre-Dame Cathedral is a famous church in Ho Chi Minh City.",
               "vi": "Nhà thờ Đức Bà là một nhà thờ nổi tiếng ở TP. Hồ Chí Minh."
             }
+          ],
+          "pat": [
+            "go to church",
+            "at/in church"
+          ],
+          "col": [
+            {
+              "t": "Động từ + church",
+              "w": [
+                "go to",
+                "build",
+                "visit",
+                "attend"
+              ]
+            },
+            {
+              "t": "Tính từ + church",
+              "w": [
+                "local",
+                "old",
+                "village"
+              ]
+            }
           ]
         },
         {
@@ -57,6 +80,24 @@
             {
               "en": "She belongs to the Catholic Church.",
               "vi": "Bà ấy theo Giáo hội Công giáo."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + church",
+              "w": [
+                "Catholic",
+                "Protestant",
+                "Anglican",
+                "Orthodox"
+              ]
+            },
+            {
+              "t": "Động từ + church",
+              "w": [
+                "join",
+                "leave"
+              ]
             }
           ]
         }

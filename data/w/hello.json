@@ -40,6 +40,11 @@
               "en": "Hello? Can you hear me?",
               "vi": "A-lô? Bạn có nghe tôi nói không?"
             }
+          ],
+          "pat": [
+            "Hello, this is sb.",
+            "Hello, sb speaking.",
+            "Hello? Who's calling?"
           ]
         },
         {
@@ -74,6 +79,21 @@
             {
               "en": "I just came to say a quick hello.",
               "vi": "Tôi chỉ ghé qua chào một tiếng."
+            }
+          ],
+          "pat": [
+            "say hello (to sb)",
+            "say hello to sb for me"
+          ],
+          "col": [
+            {
+              "t": "Động từ + hello",
+              "w": [
+                "say",
+                "wave",
+                "call out",
+                "shout"
+              ]
             }
           ]
         }

@@ -65,6 +65,18 @@
           "def": "a list of people waiting for something",
           "vi": "danh sách chờ",
           "ex": "There's a long waiting list for this course."
+        },
+        {
+          "p": "shopping list",
+          "def": "a list of things you need to buy",
+          "vi": "danh sách đồ cần mua",
+          "ex": "Milk and eggs are on my shopping list."
+        },
+        {
+          "p": "to-do list",
+          "def": "a list of jobs you need to do",
+          "vi": "danh sách việc cần làm",
+          "ex": "I've got a long to-do list today."
         }
       ]
     },
@@ -91,6 +103,51 @@
           "pat": [
             "list sth",
             "be listed as sth"
+          ]
+        },
+        {
+          "gw": "OFFICIAL LIST",
+          "lv": "B2",
+          "gram": "[T usually passive]",
+          "def": "to include something or someone in an official list, for example a company on a stock market",
+          "vi": "được ghi tên, được niêm yết (trong danh sách chính thức)",
+          "ex": [
+            {
+              "en": "The company was listed on the stock exchange in 2019.",
+              "vi": "Công ty được niêm yết trên sàn chứng khoán năm 2019."
+            },
+            {
+              "en": "Two passengers are still listed as missing.",
+              "vi": "Hai hành khách vẫn đang được ghi nhận là mất tích."
+            },
+            {
+              "en": "The hotel is listed in most travel guides.",
+              "vi": "Khách sạn có tên trong hầu hết sách hướng dẫn du lịch."
+            }
+          ],
+          "pat": [
+            "be listed on sth",
+            "be listed as sth",
+            "be listed in sth"
+          ],
+          "col": [
+            {
+              "t": "be listed on + danh từ",
+              "w": [
+                "the stock exchange",
+                "the stock market",
+                "the website"
+              ]
+            },
+            {
+              "t": "be listed as + tính từ/danh từ",
+              "w": [
+                "missing",
+                "dead",
+                "endangered",
+                "a priority"
+              ]
+            }
           ]
         }
       ]

@@ -61,6 +61,24 @@
               "en": "Look at that baby elephant!",
               "vi": "Nhìn con voi con kìa!"
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + baby",
+              "w": [
+                "elephant (baby elephant)",
+                "bird",
+                "animals"
+              ]
+            },
+            {
+              "t": "Động từ + babies",
+              "w": [
+                "have",
+                "give birth to",
+                "feed"
+              ]
+            }
           ]
         },
         {
@@ -74,6 +92,9 @@
               "en": "She's the baby of the family.",
               "vi": "Cô ấy là út trong nhà."
             }
+          ],
+          "pat": [
+            "the baby of the family/group"
           ]
         },
         {
@@ -87,6 +108,9 @@
               "en": "Don't worry, baby, everything will be fine.",
               "vi": "Đừng lo em yêu, mọi chuyện sẽ ổn thôi."
             }
+          ],
+          "pat": [
+            "Hi, baby. / Don't worry, baby."
           ]
         },
         {
@@ -99,6 +123,18 @@
             {
               "en": "This website is my baby.",
               "vi": "Trang web này là đứa con tinh thần của tôi."
+            }
+          ],
+          "pat": [
+            "sth is sb's baby"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + baby",
+              "w": [
+                "own",
+                "pet"
+              ]
             }
           ]
         }

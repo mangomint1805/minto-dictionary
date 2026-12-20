@@ -100,6 +100,11 @@
               "en": "She pays for room and board.",
               "vi": "Cô ấy trả tiền phòng và tiền ăn."
             }
+          ],
+          "pat": [
+            "full board",
+            "half board",
+            "board and lodging"
           ]
         }
       ],
@@ -148,6 +153,29 @@
             {
               "en": "Flight VN245 is now boarding at gate 12.",
               "vi": "Chuyến bay VN245 đang mời khách lên máy bay tại cửa 12."
+            }
+          ],
+          "pat": [
+            "board a plane/train/ship"
+          ],
+          "col": [
+            {
+              "t": "board + danh từ",
+              "w": [
+                "a plane",
+                "a flight",
+                "a train",
+                "a bus",
+                "a ship"
+              ]
+            },
+            {
+              "t": "Động từ + to board",
+              "w": [
+                "wait",
+                "be allowed",
+                "be ready"
+              ]
             }
           ]
         },

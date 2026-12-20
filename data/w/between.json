@@ -40,6 +40,20 @@
               "en": "It costs between $20 and $30.",
               "vi": "Giá khoảng từ 20 đến 30 đô."
             }
+          ],
+          "pat": [
+            "between A and B"
+          ],
+          "col": [
+            {
+              "t": "between + danh từ",
+              "w": [
+                "the ages of",
+                "meals",
+                "classes",
+                "jobs"
+              ]
+            }
           ]
         },
         {
@@ -84,6 +98,20 @@
               "en": "Between us, we finished the job in a day.",
               "vi": "Cùng nhau, chúng tôi làm xong việc trong một ngày."
             }
+          ],
+          "pat": [
+            "between A and B",
+            "between us/them"
+          ],
+          "col": [
+            {
+              "t": "Động từ + between",
+              "w": [
+                "share",
+                "split",
+                "divide"
+              ]
+            }
           ]
         }
       ],
@@ -118,6 +146,17 @@
             {
               "en": "We had lunch at one and dinner at seven, with snacks between.",
               "vi": "Chúng tôi ăn trưa lúc một giờ, ăn tối lúc bảy giờ, ở giữa ăn vặt."
+            }
+          ],
+          "pat": [
+            "in between"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + between",
+              "w": [
+                "in"
+              ]
             }
           ]
         }

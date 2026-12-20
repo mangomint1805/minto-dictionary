@@ -128,6 +128,23 @@
               "en": "We got a taxi to the airport.",
               "vi": "Chúng tôi bắt taxi ra sân bay."
             }
+          ],
+          "pat": [
+            "get a bus/train/taxi",
+            "get the bus to sth"
+          ],
+          "col": [
+            {
+              "t": "get + danh từ",
+              "w": [
+                "the bus",
+                "the train",
+                "a taxi",
+                "a plane",
+                "a flight",
+                "the ferry"
+              ]
+            }
           ]
         },
         {
@@ -144,6 +161,21 @@
             {
               "en": "He got the flu last week.",
               "vi": "Tuần trước anh ấy bị cúm."
+            }
+          ],
+          "pat": [
+            "get sth from sb"
+          ],
+          "col": [
+            {
+              "t": "get + danh từ",
+              "w": [
+                "a cold",
+                "flu",
+                "a headache",
+                "a fever",
+                "a stomach ache"
+              ]
             }
           ]
         },
@@ -203,6 +235,22 @@
             {
               "en": "Did you get what he said?",
               "vi": "Bạn có hiểu anh ấy nói gì không?"
+            }
+          ],
+          "pat": [
+            "get it",
+            "get what sb means",
+            "get the joke"
+          ],
+          "col": [
+            {
+              "t": "get + danh từ",
+              "w": [
+                "the joke",
+                "the point",
+                "the idea",
+                "the message"
+              ]
             }
           ]
         }

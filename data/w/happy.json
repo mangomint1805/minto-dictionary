@@ -92,6 +92,22 @@
               "en": "Happy New Year!",
               "vi": "Chúc mừng năm mới!"
             }
+          ],
+          "pat": [
+            "Happy birthday!",
+            "Happy New Year!"
+          ],
+          "col": [
+            {
+              "t": "Happy + danh từ",
+              "w": [
+                "birthday",
+                "New Year",
+                "anniversary",
+                "holidays",
+                "Valentine's Day"
+              ]
+            }
           ]
         }
       ],

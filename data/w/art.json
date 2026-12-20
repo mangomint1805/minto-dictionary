@@ -62,6 +62,27 @@
               "en": "She's studying art at university.",
               "vi": "Cô ấy học mỹ thuật ở đại học."
             }
+          ],
+          "col": [
+            {
+              "t": "art + danh từ",
+              "w": [
+                "class",
+                "lesson",
+                "teacher",
+                "school",
+                "student",
+                "college"
+              ]
+            },
+            {
+              "t": "Động từ + art",
+              "w": [
+                "study",
+                "teach",
+                "do"
+              ]
+            }
           ]
         },
         {
@@ -74,6 +95,28 @@
             {
               "en": "The government should spend more on the arts.",
               "vi": "Chính phủ nên chi nhiều hơn cho nghệ thuật."
+            }
+          ],
+          "pat": [
+            "the arts"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + arts",
+              "w": [
+                "performing",
+                "visual",
+                "creative",
+                "fine"
+              ]
+            },
+            {
+              "t": "Động từ + the arts",
+              "w": [
+                "support",
+                "fund",
+                "promote"
+              ]
             }
           ]
         },
@@ -91,6 +134,28 @@
             {
               "en": "He has a Bachelor of Arts in history.",
               "vi": "Anh ấy có bằng cử nhân ngành lịch sử."
+            }
+          ],
+          "pat": [
+            "arts subjects / an arts degree",
+            "a Bachelor of Arts (BA)"
+          ],
+          "col": [
+            {
+              "t": "arts + danh từ",
+              "w": [
+                "degree",
+                "subjects",
+                "student",
+                "faculty"
+              ]
+            },
+            {
+              "t": "Danh từ + and + arts",
+              "w": [
+                "humanities and arts",
+                "arts and sciences"
+              ]
             }
           ]
         },

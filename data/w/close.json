@@ -27,6 +27,28 @@
               "en": "The door closed behind her.",
               "vi": "Cánh cửa đóng lại sau lưng cô."
             }
+          ],
+          "col": [
+            {
+              "t": "close + danh từ",
+              "w": [
+                "the door",
+                "the window",
+                "your eyes",
+                "the curtains",
+                "a book",
+                "your mouth"
+              ]
+            },
+            {
+              "t": "close + trạng từ",
+              "w": [
+                "quietly",
+                "slowly",
+                "tightly",
+                "firmly"
+              ]
+            }
           ]
         },
         {
@@ -43,6 +65,21 @@
             {
               "en": "The road was closed because of the flood.",
               "vi": "Con đường bị đóng do lũ."
+            }
+          ],
+          "pat": [
+            "close at + time",
+            "close for + time/reason"
+          ],
+          "col": [
+            {
+              "t": "close + trạng từ",
+              "w": [
+                "early",
+                "late",
+                "temporarily",
+                "for the day"
+              ]
             }
           ]
         },
@@ -72,6 +109,21 @@
             {
               "en": "She closed the meeting with a short speech.",
               "vi": "Bà ấy khép lại cuộc họp bằng một bài phát biểu ngắn."
+            }
+          ],
+          "pat": [
+            "close sth with sth"
+          ],
+          "col": [
+            {
+              "t": "close + danh từ",
+              "w": [
+                "a meeting",
+                "a discussion",
+                "an account",
+                "a deal",
+                "a case"
+              ]
             }
           ]
         }
@@ -192,6 +244,30 @@
             {
               "en": "It was a very close game.",
               "vi": "Đó là một trận đấu rất sít sao."
+            }
+          ],
+          "pat": [
+            "too close to call"
+          ],
+          "col": [
+            {
+              "t": "close + danh từ",
+              "w": [
+                "game",
+                "match",
+                "race",
+                "contest",
+                "result",
+                "second"
+              ]
+            },
+            {
+              "t": "trạng từ + close",
+              "w": [
+                "very",
+                "extremely",
+                "really"
+              ]
             }
           ]
         }

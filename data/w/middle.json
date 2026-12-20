@@ -78,6 +78,9 @@
               "en": "I've put on weight around my middle.",
               "vi": "Tôi tăng cân ở vùng bụng."
             }
+          ],
+          "pat": [
+            "around/round sb's middle"
           ]
         }
       ],
@@ -108,6 +111,18 @@
               "en": "Take the middle seat.",
               "vi": "Ngồi ghế giữa đi."
             }
+          ],
+          "col": [
+            {
+              "t": "middle + danh từ",
+              "w": [
+                "name",
+                "finger",
+                "row",
+                "child",
+                "seat"
+              ]
+            }
           ]
         },
         {
@@ -120,6 +135,18 @@
             {
               "en": "He's a man of middle height.",
               "vi": "Anh ấy có chiều cao trung bình."
+            }
+          ],
+          "col": [
+            {
+              "t": "middle + danh từ",
+              "w": [
+                "class",
+                "income",
+                "size",
+                "ground",
+                "range"
+              ]
             }
           ]
         }

@@ -25,6 +25,23 @@
               "en": "Every room in the hotel has a sea view.",
               "vi": "Mỗi phòng trong khách sạn đều nhìn ra biển."
             }
+          ],
+          "pat": [
+            "every + singular noun",
+            "every one of sth",
+            "every single + noun"
+          ],
+          "col": [
+            {
+              "t": "every + danh từ",
+              "w": [
+                "student",
+                "person",
+                "room",
+                "detail",
+                "house"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +85,22 @@
             {
               "en": "We have every reason to believe him.",
               "vi": "Chúng ta có đủ mọi lý do để tin anh ấy."
+            }
+          ],
+          "pat": [
+            "every chance/reason/right to do sth",
+            "make every effort to do sth"
+          ],
+          "col": [
+            {
+              "t": "every + danh từ",
+              "w": [
+                "chance",
+                "reason",
+                "right",
+                "effort",
+                "confidence"
+              ]
             }
           ]
         }

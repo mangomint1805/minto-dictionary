@@ -49,6 +49,22 @@
               "en": "Turn the soil over with a garden fork.",
               "vi": "Xới đất lên bằng chĩa làm vườn."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + fork",
+              "w": [
+                "garden",
+                "digging"
+              ]
+            },
+            {
+              "t": "Động từ + fork",
+              "w": [
+                "use",
+                "dig with"
+              ]
+            }
           ]
         },
         {
@@ -91,6 +107,21 @@
             {
               "en": "Fork right at the petrol station.",
               "vi": "Đi theo nhánh phải ở chỗ cây xăng."
+            }
+          ],
+          "pat": [
+            "fork left/right",
+            "fork into sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + fork",
+              "w": [
+                "road",
+                "path",
+                "river",
+                "track"
+              ]
             }
           ]
         }

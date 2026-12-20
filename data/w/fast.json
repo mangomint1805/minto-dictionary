@@ -48,6 +48,9 @@
               "en": "My watch is five minutes fast.",
               "vi": "Đồng hồ của tôi nhanh năm phút."
             }
+          ],
+          "pat": [
+            "be + time + fast"
           ]
         },
         {
@@ -60,6 +63,9 @@
               "en": "Make the rope fast before you climb.",
               "vi": "Buộc chặt dây trước khi leo."
             }
+          ],
+          "pat": [
+            "make sth fast"
           ]
         }
       ],
@@ -123,6 +129,21 @@
               "en": "Hold fast to the rope!",
               "vi": "Bám chặt lấy dây!"
             }
+          ],
+          "pat": [
+            "hold fast (to sth)",
+            "be stuck fast"
+          ],
+          "col": [
+            {
+              "t": "Động từ + fast",
+              "w": [
+                "hold",
+                "stick",
+                "stand",
+                "be stuck"
+              ]
+            }
           ]
         },
         {
@@ -135,6 +156,9 @@
               "en": "He was fast asleep by nine.",
               "vi": "Chín giờ cậu ấy đã ngủ say."
             }
+          ],
+          "pat": [
+            "be fast asleep"
           ]
         }
       ]
@@ -154,6 +178,19 @@
               "en": "Many Muslims fast during Ramadan.",
               "vi": "Nhiều người Hồi giáo nhịn ăn trong tháng Ramadan."
             }
+          ],
+          "pat": [
+            "fast for + time"
+          ],
+          "col": [
+            {
+              "t": "fast + giới từ / cụm",
+              "w": [
+                "for a day",
+                "during Ramadan",
+                "before a blood test"
+              ]
+            }
           ]
         }
       ]
@@ -172,6 +209,25 @@
             {
               "en": "He went on a three-day fast.",
               "vi": "Anh ấy nhịn ăn ba ngày."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + fast",
+              "w": [
+                "go on",
+                "break",
+                "keep",
+                "end"
+              ]
+            },
+            {
+              "t": "Tính từ + fast",
+              "w": [
+                "religious",
+                "three-day",
+                "24-hour"
+              ]
             }
           ]
         }

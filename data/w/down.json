@@ -62,6 +62,18 @@
               "en": "I'll put you down for two tickets.",
               "vi": "Tôi sẽ ghi tên bạn hai vé."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + down",
+              "w": [
+                "write",
+                "put",
+                "note",
+                "take",
+                "jot"
+              ]
+            }
           ]
         },
         {
@@ -78,6 +90,11 @@
               "en": "My aunt lives down south.",
               "vi": "Dì tôi sống ở miền nam."
             }
+          ],
+          "pat": [
+            "down south",
+            "go down to + place",
+            "come down from + place"
           ]
         },
         {
@@ -93,6 +110,18 @@
             {
               "en": "My computer has broken down again.",
               "vi": "Máy tính của tôi lại hỏng rồi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + down",
+              "w": [
+                "burn",
+                "close",
+                "shut",
+                "break",
+                "cut"
+              ]
             }
           ]
         }
@@ -135,6 +164,22 @@
               "en": "Tears rolled down his face.",
               "vi": "Nước mắt lăn dài trên má anh ấy."
             }
+          ],
+          "pat": [
+            "down the stairs/hill",
+            "down sb's face/cheek"
+          ],
+          "col": [
+            {
+              "t": "Động từ + down",
+              "w": [
+                "walk",
+                "run",
+                "fall",
+                "climb",
+                "roll"
+              ]
+            }
           ]
         },
         {
@@ -151,6 +196,11 @@
               "en": "There's a café down the road.",
               "vi": "Có quán cà phê ở cuối đường."
             }
+          ],
+          "pat": [
+            "down the road/street",
+            "further down sth",
+            "just down the road"
           ]
         }
       ]
@@ -193,6 +243,18 @@
               "en": "The network was down for two hours.",
               "vi": "Mạng bị ngắt hai tiếng."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + be down",
+              "w": [
+                "system",
+                "server",
+                "network",
+                "website",
+                "internet"
+              ]
+            }
           ]
         }
       ]
@@ -214,6 +276,17 @@
             {
               "en": "Baby birds are covered in down.",
               "vi": "Chim non được phủ lông tơ."
+            }
+          ],
+          "col": [
+            {
+              "t": "down + danh từ",
+              "w": [
+                "jacket",
+                "pillow",
+                "duvet",
+                "quilt"
+              ]
             }
           ]
         }

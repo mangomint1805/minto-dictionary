@@ -58,6 +58,27 @@
               "en": "The actor forgot his lines.",
               "vi": "Diễn viên quên lời thoại."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + line",
+              "w": [
+                "first",
+                "last",
+                "next",
+                "opening",
+                "famous"
+              ]
+            },
+            {
+              "t": "Động từ + line(s)",
+              "w": [
+                "read",
+                "write",
+                "learn",
+                "forget"
+              ]
+            }
           ]
         },
         {
@@ -95,6 +116,22 @@
             {
               "en": "Please hold the line.",
               "vi": "Vui lòng giữ máy."
+            }
+          ],
+          "pat": [
+            "on the line",
+            "hold the line",
+            "the line is busy"
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + line",
+              "w": [
+                "phone",
+                "telephone",
+                "bad",
+                "busy"
+              ]
             }
           ]
         },
@@ -179,6 +216,29 @@
               "en": "They've launched a new line of phones.",
               "vi": "Họ vừa ra mắt dòng điện thoại mới."
             }
+          ],
+          "pat": [
+            "a line of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + line",
+              "w": [
+                "new",
+                "product",
+                "clothing",
+                "latest"
+              ]
+            },
+            {
+              "t": "Động từ + line",
+              "w": [
+                "launch",
+                "introduce",
+                "develop",
+                "expand"
+              ]
+            }
           ]
         },
         {
@@ -255,6 +315,20 @@
             {
               "en": "Crowds lined the streets to watch the parade.",
               "vi": "Đám đông đứng kín hai bên đường xem diễu hành."
+            }
+          ],
+          "pat": [
+            "be lined with sth"
+          ],
+          "col": [
+            {
+              "t": "line + danh từ",
+              "w": [
+                "the streets",
+                "the road",
+                "the walls",
+                "the route"
+              ]
             }
           ]
         },

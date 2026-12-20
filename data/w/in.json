@@ -263,6 +263,11 @@
               "en": "Nobody was in when I called.",
               "vi": "Khi tôi gọi thì không có ai ở nhà."
             }
+          ],
+          "pat": [
+            "be in",
+            "stay in",
+            "Is sb in?"
           ]
         },
         {
@@ -279,6 +284,11 @@
               "en": "All applications must be in by Friday.",
               "vi": "Tất cả hồ sơ phải được nộp trước thứ Sáu."
             }
+          ],
+          "pat": [
+            "be in",
+            "get in",
+            "hand sth in"
           ]
         }
       ],
@@ -313,6 +323,20 @@
             {
               "en": "That café is the in place to go right now.",
               "vi": "Quán cà phê đó đang là chỗ \"hot\" nhất hiện nay."
+            }
+          ],
+          "pat": [
+            "be the in thing",
+            "the in place to go"
+          ],
+          "col": [
+            {
+              "t": "in + danh từ",
+              "w": [
+                "thing",
+                "place",
+                "crowd"
+              ]
             }
           ]
         }

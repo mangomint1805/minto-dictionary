@@ -22,6 +22,27 @@
               "en": "He was wearing a black jacket.",
               "vi": "Anh ấy mặc áo khoác đen."
             }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + black",
+              "w": [
+                "jet",
+                "pitch",
+                "completely",
+                "all"
+              ]
+            },
+            {
+              "t": "black + danh từ",
+              "w": [
+                "hair",
+                "eyes",
+                "shoes",
+                "jacket",
+                "cat"
+              ]
+            }
           ]
         },
         {
@@ -33,6 +54,18 @@
             {
               "en": "Martin Luther King was a famous black leader.",
               "vi": "Martin Luther King là một nhà lãnh đạo da đen nổi tiếng."
+            }
+          ],
+          "col": [
+            {
+              "t": "black + danh từ",
+              "w": [
+                "people",
+                "community",
+                "man",
+                "woman",
+                "student"
+              ]
             }
           ]
         },
@@ -46,6 +79,26 @@
               "en": "I take my coffee black.",
               "vi": "Tôi uống cà phê đen."
             }
+          ],
+          "pat": [
+            "have/take your coffee black"
+          ],
+          "col": [
+            {
+              "t": "black + danh từ",
+              "w": [
+                "coffee",
+                "tea"
+              ]
+            },
+            {
+              "t": "Động từ + black",
+              "w": [
+                "drink",
+                "take",
+                "have"
+              ]
+            }
           ]
         },
         {
@@ -57,6 +110,24 @@
             {
               "en": "The sky was black.",
               "vi": "Bầu trời tối đen."
+            }
+          ],
+          "col": [
+            {
+              "t": "black + danh từ",
+              "w": [
+                "night",
+                "sky",
+                "clouds",
+                "smoke"
+              ]
+            },
+            {
+              "t": "Động từ + black",
+              "w": [
+                "go",
+                "turn"
+              ]
             }
           ]
         },
@@ -73,6 +144,17 @@
             {
               "en": "The film is full of black humour.",
               "vi": "Bộ phim đầy chất hài đen."
+            }
+          ],
+          "col": [
+            {
+              "t": "black + danh từ",
+              "w": [
+                "humour",
+                "comedy",
+                "mood",
+                "day"
+              ]
             }
           ]
         }
@@ -111,6 +193,27 @@
             {
               "en": "She was dressed in black.",
               "vi": "Cô ấy mặc đồ đen."
+            }
+          ],
+          "pat": [
+            "in black"
+          ],
+          "col": [
+            {
+              "t": "Động từ + in black",
+              "w": [
+                "dress",
+                "be dressed",
+                "wear"
+              ]
+            },
+            {
+              "t": "Tính từ + black",
+              "w": [
+                "jet",
+                "shiny",
+                "pure"
+              ]
             }
           ]
         }

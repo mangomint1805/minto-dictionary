@@ -116,6 +116,28 @@
               "en": "How much are they asking for the house?",
               "vi": "Họ đòi bao nhiêu cho căn nhà?"
             }
+          ],
+          "pat": [
+            "ask + amount + for sth",
+            "ask a price"
+          ],
+          "col": [
+            {
+              "t": "ask + danh từ",
+              "w": [
+                "a price",
+                "a fee",
+                "too much",
+                "$500"
+              ]
+            },
+            {
+              "t": "Danh từ + asked",
+              "w": [
+                "the price asked",
+                "the asking price"
+              ]
+            }
           ]
         }
       ],

@@ -168,6 +168,17 @@
               "en": "The shop sells live fish.",
               "vi": "Cửa hàng bán cá sống."
             }
+          ],
+          "col": [
+            {
+              "t": "live + danh từ",
+              "w": [
+                "animals",
+                "fish",
+                "birds",
+                "bait"
+              ]
+            }
           ]
         },
         {
@@ -179,6 +190,16 @@
             {
               "en": "Don't touch that wire — it's live.",
               "vi": "Đừng chạm vào dây đó, có điện đấy."
+            }
+          ],
+          "col": [
+            {
+              "t": "live + danh từ",
+              "w": [
+                "wire",
+                "cable",
+                "rail"
+              ]
             }
           ]
         }
@@ -198,6 +219,22 @@
             {
               "en": "The concert will be shown live.",
               "vi": "Buổi hòa nhạc sẽ được phát trực tiếp."
+            }
+          ],
+          "pat": [
+            "go live",
+            "be shown live on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + live",
+              "w": [
+                "broadcast",
+                "show",
+                "play",
+                "perform",
+                "stream"
+              ]
             }
           ]
         }

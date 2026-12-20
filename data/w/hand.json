@@ -81,6 +81,16 @@
               "en": "the hour hand",
               "vi": "kim giờ"
             }
+          ],
+          "col": [
+            {
+              "t": "danh từ + hand",
+              "w": [
+                "hour",
+                "minute",
+                "second"
+              ]
+            }
           ]
         },
         {
@@ -98,6 +108,20 @@
               "en": "All hands on deck!",
               "vi": "Tất cả mọi người vào việc!"
             }
+          ],
+          "pat": [
+            "all hands on deck"
+          ],
+          "col": [
+            {
+              "t": "danh từ + hand",
+              "w": [
+                "farm",
+                "factory",
+                "ranch",
+                "deck"
+              ]
+            }
           ]
         },
         {
@@ -110,6 +134,27 @@
             {
               "en": "I had a good hand.",
               "vi": "Tôi có bài tốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + hand",
+              "w": [
+                "good",
+                "bad",
+                "strong",
+                "winning",
+                "weak"
+              ]
+            },
+            {
+              "t": "Động từ + hand",
+              "w": [
+                "play",
+                "deal",
+                "show",
+                "fold"
+              ]
             }
           ]
         },

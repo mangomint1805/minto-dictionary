@@ -85,6 +85,20 @@
               "en": "a book of stamps",
               "vi": "một tập tem"
             }
+          ],
+          "pat": [
+            "a book of stamps/tickets"
+          ],
+          "col": [
+            {
+              "t": "book of + danh từ",
+              "w": [
+                "stamps",
+                "tickets",
+                "matches",
+                "coupons"
+              ]
+            }
           ]
         },
         {
@@ -97,6 +111,20 @@
             {
               "en": "She does the books for a small company.",
               "vi": "Cô ấy làm sổ sách cho một công ty nhỏ."
+            }
+          ],
+          "pat": [
+            "keep the books"
+          ],
+          "col": [
+            {
+              "t": "Động từ + the books",
+              "w": [
+                "keep",
+                "check",
+                "balance",
+                "cook"
+              ]
             }
           ]
         }
@@ -171,6 +199,18 @@
               "en": "He was booked for a bad foul.",
               "vi": "Anh ta bị phạt thẻ vì phạm lỗi thô bạo."
             }
+          ],
+          "pat": [
+            "be booked for sth"
+          ],
+          "col": [
+            {
+              "t": "book + danh từ",
+              "w": [
+                "a player",
+                "a defender"
+              ]
+            }
           ]
         },
         {
@@ -183,6 +223,19 @@
             {
               "en": "He was booked for speeding.",
               "vi": "Anh ta bị lập biên bản vì chạy quá tốc độ."
+            }
+          ],
+          "pat": [
+            "book sb for sth"
+          ],
+          "col": [
+            {
+              "t": "be booked for + danh từ",
+              "w": [
+                "speeding",
+                "theft",
+                "drunk driving"
+              ]
             }
           ]
         }

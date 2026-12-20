@@ -52,6 +52,17 @@
               "en": "the mouth of the cave",
               "vi": "miệng hang"
             }
+          ],
+          "col": [
+            {
+              "t": "mouth + of + danh từ",
+              "w": [
+                "the cave",
+                "the bottle",
+                "the tunnel",
+                "the bag"
+              ]
+            }
           ]
         },
         {
@@ -65,6 +76,10 @@
               "en": "The town is at the mouth of the river.",
               "vi": "Thị trấn nằm ở cửa sông."
             }
+          ],
+          "pat": [
+            "at the mouth of sth",
+            "the mouth of the river"
           ]
         }
       ],
@@ -103,6 +118,21 @@
             {
               "en": "She mouthed \"thank you\" across the room.",
               "vi": "Cô ấy mấp máy môi nói \"cảm ơn\" từ bên kia phòng."
+            }
+          ],
+          "pat": [
+            "mouth sth to sb",
+            "mouth the words"
+          ],
+          "col": [
+            {
+              "t": "mouth + danh từ",
+              "w": [
+                "the words",
+                "'thank you'",
+                "'sorry'",
+                "the answer"
+              ]
             }
           ]
         }

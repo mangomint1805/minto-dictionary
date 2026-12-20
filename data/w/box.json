@@ -81,6 +81,27 @@
               "en": "Write your answers in the boxes.",
               "vi": "Viết câu trả lời vào các ô."
             }
+          ],
+          "pat": [
+            "tick/check the box"
+          ],
+          "col": [
+            {
+              "t": "Động từ + box",
+              "w": [
+                "tick",
+                "check (Anh-Mỹ)",
+                "fill in"
+              ]
+            },
+            {
+              "t": "Tính từ + box",
+              "w": [
+                "empty",
+                "small",
+                "following"
+              ]
+            }
           ]
         },
         {
@@ -97,6 +118,18 @@
             {
               "en": "There's nothing good on the box tonight.",
               "vi": "Tối nay ti vi chẳng có gì hay."
+            }
+          ],
+          "pat": [
+            "on the box",
+            "watch the box"
+          ],
+          "col": [
+            {
+              "t": "Giới từ + the box",
+              "w": [
+                "on"
+              ]
             }
           ]
         }
@@ -135,6 +168,22 @@
               "en": "He started boxing when he was twelve.",
               "vi": "Anh ấy bắt đầu tập quyền anh từ năm mười hai tuổi."
             }
+          ],
+          "col": [
+            {
+              "t": "box + giới từ",
+              "w": [
+                "against",
+                "for"
+              ]
+            },
+            {
+              "t": "box + trạng từ",
+              "w": [
+                "professionally",
+                "well"
+              ]
+            }
           ]
         },
         {
@@ -151,6 +200,20 @@
             {
               "en": "All the books were boxed up for the move.",
               "vi": "Tất cả sách đã được đóng thùng để chuyển nhà."
+            }
+          ],
+          "pat": [
+            "box sth up"
+          ],
+          "col": [
+            {
+              "t": "box + danh từ",
+              "w": [
+                "books",
+                "toys",
+                "clothes",
+                "things"
+              ]
             }
           ]
         }

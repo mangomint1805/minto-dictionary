@@ -55,6 +55,24 @@
               "en": "The police found a body in the river.",
               "vi": "Cảnh sát tìm thấy một thi thể dưới sông."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + body",
+              "w": [
+                "find",
+                "discover",
+                "identify",
+                "bury"
+              ]
+            },
+            {
+              "t": "Tính từ + body",
+              "w": [
+                "dead",
+                "lifeless"
+              ]
+            }
           ]
         },
         {
@@ -99,6 +117,20 @@
             {
               "en": "The body of the car was badly damaged.",
               "vi": "Thân xe bị hư hỏng nặng."
+            }
+          ],
+          "pat": [
+            "the body of sth"
+          ],
+          "col": [
+            {
+              "t": "body + of + danh từ",
+              "w": [
+                "the text",
+                "the essay",
+                "the letter",
+                "the report"
+              ]
             }
           ]
         },

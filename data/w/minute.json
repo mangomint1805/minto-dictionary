@@ -23,6 +23,23 @@
               "en": "It's a five-minute walk from here.",
               "vi": "Đi bộ năm phút từ đây."
             }
+          ],
+          "pat": [
+            "a five-minute + noun (a five-minute walk)",
+            "it takes + number + minutes to do sth",
+            "be + number + minutes late"
+          ],
+          "col": [
+            {
+              "t": "Số/Tính từ + minute(s)",
+              "w": [
+                "five",
+                "ten",
+                "a few",
+                "the last",
+                "every"
+              ]
+            }
           ]
         },
         {
@@ -108,6 +125,17 @@
             {
               "en": "She explained it in minute detail.",
               "vi": "Cô ấy giải thích rất chi tiết."
+            }
+          ],
+          "col": [
+            {
+              "t": "minute + danh từ",
+              "w": [
+                "detail",
+                "amount",
+                "quantities",
+                "changes"
+              ]
             }
           ]
         }

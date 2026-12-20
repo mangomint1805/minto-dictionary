@@ -63,6 +63,9 @@
               "en": "The car has 50,000 miles on the clock.",
               "vi": "Chiếc xe đã chạy 50.000 dặm."
             }
+          ],
+          "pat": [
+            "have + number + miles/kilometres on the clock"
           ]
         }
       ],
@@ -102,6 +105,11 @@
               "en": "She clocked 10.9 seconds in the 100 metres.",
               "vi": "Cô ấy đạt 10,9 giây ở cự ly 100 mét."
             }
+          ],
+          "pat": [
+            "clock + time/speed",
+            "be clocked at + speed",
+            "clock sth up"
           ]
         }
       ],

@@ -31,7 +31,34 @@
           "pat": [
             "a bit + tính từ/trạng từ",
             "a bit of + danh từ không đếm được",
-            "a bit more/less"
+            "a bit more/less",
+            "a bit of a + danh từ (= hơi, khá: a bit of a problem)"
+          ]
+        },
+        {
+          "gw": "SHORT TIME",
+          "lv": "A2",
+          "gram": "[S]",
+          "def": "a short time or a short distance (used in \"a bit\")",
+          "vi": "một lát, một chút (thời gian, quãng đường)",
+          "ex": [
+            {
+              "en": "Can you wait a bit? I'm nearly ready.",
+              "vi": "Bạn đợi một lát được không? Tôi sắp xong rồi."
+            },
+            {
+              "en": "See you in a bit!",
+              "vi": "Lát nữa gặp nhé!"
+            },
+            {
+              "en": "Move up a bit so I can sit down.",
+              "vi": "Nhích vào một chút cho tôi ngồi với."
+            }
+          ],
+          "pat": [
+            "for a bit",
+            "in a bit",
+            "after a bit"
           ]
         },
         {
@@ -64,6 +91,15 @@
             {
               "en": "A byte is made up of eight bits.",
               "vi": "Một byte gồm tám bit."
+            }
+          ],
+          "col": [
+            {
+              "t": "Số + -bit",
+              "w": [
+                "32-bit",
+                "64-bit"
+              ]
             }
           ]
         }

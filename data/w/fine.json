@@ -22,6 +22,21 @@
               "en": "I had a cold, but I'm fine now.",
               "vi": "Tôi bị cảm nhưng giờ khoẻ rồi."
             }
+          ],
+          "pat": [
+            "I'm fine, thanks.",
+            "feel fine"
+          ],
+          "col": [
+            {
+              "t": "Động từ + fine",
+              "w": [
+                "feel",
+                "look",
+                "seem",
+                "be"
+              ]
+            }
           ]
         },
         {
@@ -54,6 +69,25 @@
               "en": "If it's fine tomorrow, we'll go to the beach.",
               "vi": "Nếu mai trời đẹp chúng ta sẽ ra biển."
             }
+          ],
+          "col": [
+            {
+              "t": "fine + danh từ",
+              "w": [
+                "day",
+                "weather",
+                "morning",
+                "evening"
+              ]
+            },
+            {
+              "t": "Động từ + fine",
+              "w": [
+                "stay",
+                "keep",
+                "be"
+              ]
+            }
           ]
         },
         {
@@ -69,6 +103,18 @@
             {
               "en": "He's a fine young man.",
               "vi": "Cậu ấy là một chàng trai tốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "fine + danh từ",
+              "w": [
+                "wine",
+                "food",
+                "art",
+                "example",
+                "quality"
+              ]
             }
           ]
         },
@@ -86,6 +132,18 @@
               "en": "The beach has fine white sand.",
               "vi": "Bãi biển có cát trắng mịn."
             }
+          ],
+          "col": [
+            {
+              "t": "fine + danh từ",
+              "w": [
+                "hair",
+                "sand",
+                "line",
+                "powder",
+                "rain"
+              ]
+            }
           ]
         },
         {
@@ -97,6 +155,18 @@
             {
               "en": "Read the fine print before you sign.",
               "vi": "Đọc kỹ phần chữ nhỏ trước khi ký."
+            }
+          ],
+          "col": [
+            {
+              "t": "fine + danh từ",
+              "w": [
+                "print",
+                "detail",
+                "difference",
+                "distinction",
+                "balance"
+              ]
             }
           ]
         }
@@ -118,6 +188,22 @@
             {
               "en": "We get on fine.",
               "vi": "Chúng tôi hợp nhau."
+            }
+          ],
+          "pat": [
+            "sth is going fine",
+            "do fine"
+          ],
+          "col": [
+            {
+              "t": "Động từ + fine",
+              "w": [
+                "work",
+                "go",
+                "do",
+                "get on",
+                "manage"
+              ]
             }
           ]
         }

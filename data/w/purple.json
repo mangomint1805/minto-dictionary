@@ -22,6 +22,21 @@
               "en": "His face went purple with anger.",
               "vi": "Mặt ông ấy tím tái vì giận."
             }
+          ],
+          "pat": [
+            "go/turn purple (with anger/cold)"
+          ],
+          "col": [
+            {
+              "t": "trạng từ/tính từ + purple",
+              "w": [
+                "dark",
+                "deep",
+                "light",
+                "pale",
+                "bright"
+              ]
+            }
           ]
         }
       ]
@@ -43,6 +58,25 @@
             {
               "en": "The room was painted in purple.",
               "vi": "Căn phòng được sơn màu tím."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + purple",
+              "w": [
+                "dark",
+                "deep",
+                "light",
+                "pale",
+                "bright"
+              ]
+            },
+            {
+              "t": "in + purple",
+              "w": [
+                "dressed in purple",
+                "painted in purple"
+              ]
             }
           ]
         }

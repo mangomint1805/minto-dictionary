@@ -45,6 +45,11 @@
               "en": "Where did you meet your husband?",
               "vi": "Chị quen chồng ở đâu?"
             }
+          ],
+          "pat": [
+            "Nice to meet you.",
+            "meet sb for the first time",
+            "Have you met sb?"
           ]
         },
         {
@@ -58,6 +63,21 @@
               "en": "I'll meet you at the airport.",
               "vi": "Tôi sẽ ra sân bay đón bạn."
             }
+          ],
+          "pat": [
+            "meet sb at sth (meet sb at the station)",
+            "meet sb off the train (Anh-Anh)"
+          ],
+          "col": [
+            {
+              "t": "meet sb + at + danh từ",
+              "w": [
+                "the station",
+                "the airport",
+                "the door",
+                "the gate"
+              ]
+            }
           ]
         },
         {
@@ -70,6 +90,21 @@
             {
               "en": "The club meets every Thursday evening.",
               "vi": "Câu lạc bộ họp vào mỗi tối thứ Năm."
+            }
+          ],
+          "pat": [
+            "meet to discuss sth",
+            "meet with sb (Anh-Mỹ)"
+          ],
+          "col": [
+            {
+              "t": "meet + trạng từ",
+              "w": [
+                "regularly",
+                "once a week",
+                "in private",
+                "twice a year"
+              ]
             }
           ]
         },
@@ -117,6 +152,20 @@
             {
               "en": "Our eyes met across the room.",
               "vi": "Ánh mắt chúng tôi chạm nhau."
+            }
+          ],
+          "pat": [
+            "where A meets B"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + meet",
+              "w": [
+                "roads",
+                "rivers",
+                "lines",
+                "eyes"
+              ]
             }
           ]
         },
@@ -171,6 +220,16 @@
             {
               "en": "She won three medals at the swim meet.",
               "vi": "Cô ấy giành ba huy chương tại giải bơi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + meet",
+              "w": [
+                "track",
+                "swim",
+                "athletics"
+              ]
             }
           ]
         }

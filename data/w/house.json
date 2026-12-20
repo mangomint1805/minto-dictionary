@@ -64,6 +64,10 @@
               "en": "The whole house was asleep.",
               "vi": "Cả nhà đã ngủ."
             }
+          ],
+          "pat": [
+            "the whole house",
+            "wake (up) the (whole) house"
           ]
         },
         {
@@ -110,6 +114,16 @@
               "en": "He was elected to the House of Commons.",
               "vi": "Ông được bầu vào Hạ viện Anh."
             }
+          ],
+          "col": [
+            {
+              "t": "the House of + danh từ",
+              "w": [
+                "Commons",
+                "Lords",
+                "Representatives"
+              ]
+            }
           ]
         },
         {
@@ -126,6 +140,17 @@
             {
               "en": "Chanel is a famous fashion house.",
               "vi": "Chanel là một hãng thời trang nổi tiếng."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + house",
+              "w": [
+                "publishing",
+                "fashion",
+                "auction",
+                "software"
+              ]
             }
           ]
         }

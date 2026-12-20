@@ -92,6 +92,22 @@
               "en": "I'll be there at about six.",
               "vi": "Tôi sẽ đến đó vào khoảng sáu giờ."
             }
+          ],
+          "pat": [
+            "about + number/time: about 50, about 6 o'clock",
+            "just about",
+            "at about + time"
+          ],
+          "col": [
+            {
+              "t": "about + số/lượng",
+              "w": [
+                "about half",
+                "about the same",
+                "about ten minutes",
+                "about a week"
+              ]
+            }
           ]
         },
         {
@@ -107,6 +123,22 @@
             {
               "en": "The children were running about in the garden.",
               "vi": "Bọn trẻ chạy loanh quanh trong vườn."
+            }
+          ],
+          "pat": [
+            "run/walk about",
+            "lie about (Anh-Anh)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + about",
+              "w": [
+                "run",
+                "walk",
+                "move",
+                "wander",
+                "rush"
+              ]
             }
           ]
         }

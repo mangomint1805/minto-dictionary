@@ -86,6 +86,9 @@
               "en": "Look, we need to talk.",
               "vi": "Này, chúng ta cần nói chuyện."
             }
+          ],
+          "pat": [
+            "Look, …"
           ]
         },
         {
@@ -103,6 +106,10 @@
               "en": "The house looks south.",
               "vi": "Ngôi nhà hướng nam."
             }
+          ],
+          "pat": [
+            "look onto/out onto sth",
+            "look north/south/east/west"
           ]
         }
       ],
@@ -188,6 +195,10 @@
               "en": "Have a look for my glasses, please.",
               "vi": "Tìm giúp tôi cặp kính nhé."
             }
+          ],
+          "pat": [
+            "have a look for sth",
+            "have/take a look around"
           ]
         },
         {
@@ -205,6 +216,30 @@
               "en": "There was a look of surprise on his face.",
               "vi": "Trên mặt anh ấy lộ vẻ ngạc nhiên."
             }
+          ],
+          "pat": [
+            "a look of sth (a look of surprise)",
+            "give sb a look"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + look",
+              "w": [
+                "strange",
+                "worried",
+                "angry",
+                "puzzled",
+                "dirty"
+              ]
+            },
+            {
+              "t": "Động từ + look",
+              "w": [
+                "give sb",
+                "get",
+                "exchange"
+              ]
+            }
           ]
         },
         {
@@ -221,6 +256,22 @@
             {
               "en": "He's worried about losing his looks.",
               "vi": "Anh ấy lo mất đi vẻ điển trai."
+            }
+          ],
+          "pat": [
+            "like the look of sth",
+            "by the look(s) of it"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + look",
+              "w": [
+                "good",
+                "new",
+                "casual",
+                "natural",
+                "modern"
+              ]
             }
           ]
         }
@@ -251,6 +302,10 @@
               "en": "Look, there's Mai!",
               "vi": "Nhìn kìa, Mai kìa!"
             }
+          ],
+          "pat": [
+            "Look!",
+            "Look at that!"
           ]
         }
       ]

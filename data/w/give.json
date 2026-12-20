@@ -104,6 +104,10 @@
               "en": "How much did you give for that bike?",
               "vi": "Bạn mua chiếc xe đạp đó bao nhiêu tiền?"
             }
+          ],
+          "pat": [
+            "give (amount) for sth",
+            "give sb sth for sth"
           ]
         },
         {
@@ -120,6 +124,23 @@
             {
               "en": "The news gave us a shock.",
               "vi": "Tin đó khiến chúng tôi sốc."
+            }
+          ],
+          "pat": [
+            "give sb sth",
+            "give sb a headache/shock"
+          ],
+          "col": [
+            {
+              "t": "give sb + danh từ",
+              "w": [
+                "a headache",
+                "a shock",
+                "a fright",
+                "a surprise",
+                "trouble",
+                "pleasure"
+              ]
             }
           ]
         },
@@ -138,6 +159,21 @@
               "en": "They gave us a week to finish.",
               "vi": "Họ cho chúng tôi một tuần để làm xong."
             }
+          ],
+          "pat": [
+            "give sb (time) to do sth",
+            "give sb a minute/second"
+          ],
+          "col": [
+            {
+              "t": "give sb + danh từ",
+              "w": [
+                "a minute",
+                "a second",
+                "a week",
+                "time"
+              ]
+            }
           ]
         },
         {
@@ -154,6 +190,21 @@
             {
               "en": "The ice began to give.",
               "vi": "Lớp băng bắt đầu nứt."
+            }
+          ],
+          "pat": [
+            "give under the weight of sth"
+          ],
+          "col": [
+            {
+              "t": "danh từ + give",
+              "w": [
+                "rope",
+                "floor",
+                "chair",
+                "knees",
+                "branch"
+              ]
             }
           ]
         }
@@ -209,6 +260,10 @@
               "en": "There's no give in this rope.",
               "vi": "Sợi dây này không giãn chút nào."
             }
+          ],
+          "pat": [
+            "have (no/some) give",
+            "a bit of give"
           ]
         }
       ],

@@ -48,6 +48,17 @@
               "en": "They have two girls and a boy.",
               "vi": "Họ có hai con gái và một con trai."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + girl",
+              "w": [
+                "little",
+                "baby",
+                "eldest",
+                "youngest"
+              ]
+            }
           ]
         },
         {
@@ -60,6 +71,20 @@
             {
               "en": "I'm going out with the girls tonight.",
               "vi": "Tối nay tôi đi chơi với hội chị em."
+            }
+          ],
+          "pat": [
+            "the girls",
+            "a girls' night out"
+          ],
+          "col": [
+            {
+              "t": "girls' + danh từ",
+              "w": [
+                "night out",
+                "trip",
+                "weekend"
+              ]
             }
           ]
         }

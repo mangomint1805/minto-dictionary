@@ -67,6 +67,11 @@
               "en": "What time does the last bus go?",
               "vi": "Chuyến xe buýt cuối mấy giờ chạy?"
             }
+          ],
+          "pat": [
+            "have to go",
+            "be time to go",
+            "let sb go"
           ]
         },
         {
@@ -133,6 +138,10 @@
               "en": "Is the clock still going?",
               "vi": "Đồng hồ vẫn còn chạy à?"
             }
+          ],
+          "pat": [
+            "get sth going",
+            "sth won't go"
           ]
         },
         {
@@ -149,6 +158,20 @@
             {
               "en": "The path goes along the river.",
               "vi": "Lối mòn chạy dọc theo con sông."
+            }
+          ],
+          "pat": [
+            "go to/from somewhere",
+            "go as far as sth"
+          ],
+          "col": [
+            {
+              "t": "danh từ + go",
+              "w": [
+                "road",
+                "path",
+                "track"
+              ]
             }
           ]
         },
@@ -187,6 +210,21 @@
               "en": "All the cake's gone!",
               "vi": "Bánh hết sạch rồi!"
             }
+          ],
+          "pat": [
+            "be gone",
+            "go missing"
+          ],
+          "col": [
+            {
+              "t": "danh từ + go",
+              "w": [
+                "pain",
+                "headache",
+                "money",
+                "fever"
+              ]
+            }
           ]
         },
         {
@@ -203,6 +241,23 @@
             {
               "en": "How does that song go?",
               "vi": "Bài hát đó lời thế nào nhỉ?"
+            }
+          ],
+          "pat": [
+            "go bang/beep/click",
+            "as the saying goes",
+            "the story goes that…"
+          ],
+          "col": [
+            {
+              "t": "go + từ chỉ âm thanh",
+              "w": [
+                "bang",
+                "beep",
+                "ding",
+                "click",
+                "boom"
+              ]
             }
           ]
         }
@@ -258,6 +313,20 @@
             {
               "en": "Can I have a go on your bike?",
               "vi": "Cho mình đi thử xe đạp của bạn được không?"
+            }
+          ],
+          "pat": [
+            "sb's go",
+            "whose go is it?"
+          ],
+          "col": [
+            {
+              "t": "Động từ + go",
+              "w": [
+                "have",
+                "wait",
+                "miss"
+              ]
             }
           ]
         },

@@ -51,6 +51,17 @@
               "en": "Who broke the printer?",
               "vi": "Ai làm hỏng máy in vậy?"
             }
+          ],
+          "col": [
+            {
+              "t": "break + danh từ",
+              "w": [
+                "the computer",
+                "the TV",
+                "the washing machine",
+                "the car"
+              ]
+            }
           ]
         },
         {
@@ -108,6 +119,16 @@
             {
               "en": "She broke the world record.",
               "vi": "Cô ấy phá kỷ lục thế giới."
+            }
+          ],
+          "col": [
+            {
+              "t": "break + danh từ",
+              "w": [
+                "a record",
+                "the world record",
+                "a personal best"
+              ]
             }
           ]
         },
@@ -169,6 +190,20 @@
             {
               "en": "Can you break a 500,000 dong note?",
               "vi": "Bạn đổi giúp tờ 500 nghìn được không?"
+            }
+          ],
+          "pat": [
+            "break a note",
+            "can you break a $50?"
+          ],
+          "col": [
+            {
+              "t": "break + danh từ",
+              "w": [
+                "a note",
+                "a bill (Anh-Mỹ)",
+                "a $20"
+              ]
             }
           ]
         }
@@ -262,6 +297,30 @@
               "en": "What are you doing over the summer break?",
               "vi": "Kỳ nghỉ hè bạn làm gì?"
             }
+          ],
+          "pat": [
+            "a break in somewhere"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + break",
+              "w": [
+                "weekend",
+                "short",
+                "city",
+                "spring",
+                "summer"
+              ]
+            },
+            {
+              "t": "Động từ + break",
+              "w": [
+                "take",
+                "have",
+                "go on",
+                "need"
+              ]
+            }
           ]
         },
         {
@@ -300,6 +359,20 @@
             {
               "en": "There's a break in the pipe.",
               "vi": "Ống nước bị vỡ một chỗ."
+            }
+          ],
+          "pat": [
+            "a break in sth"
+          ],
+          "col": [
+            {
+              "t": "break + in + danh từ",
+              "w": [
+                "the bone",
+                "the pipe",
+                "the wall",
+                "the clouds"
+              ]
             }
           ]
         }

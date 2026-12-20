@@ -50,6 +50,18 @@
               "en": "I missed two classes because I was ill.",
               "vi": "Tôi nghỉ hai buổi học vì bị ốm."
             }
+          ],
+          "col": [
+            {
+              "t": "miss + danh từ",
+              "w": [
+                "school",
+                "a class",
+                "a meeting",
+                "work",
+                "a chance"
+              ]
+            }
           ]
         },
         {
@@ -63,6 +75,17 @@
               "en": "Hurry up or we'll miss the bus!",
               "vi": "Nhanh lên kẻo lỡ xe buýt!"
             }
+          ],
+          "col": [
+            {
+              "t": "miss + danh từ",
+              "w": [
+                "the bus",
+                "the train",
+                "the flight",
+                "the plane"
+              ]
+            }
           ]
         },
         {
@@ -75,6 +98,26 @@
             {
               "en": "He kicked the ball but missed the goal.",
               "vi": "Anh ấy sút nhưng trượt khung thành."
+            }
+          ],
+          "col": [
+            {
+              "t": "miss + danh từ",
+              "w": [
+                "the target",
+                "the ball",
+                "the goal",
+                "a penalty",
+                "the shot"
+              ]
+            },
+            {
+              "t": "Trạng từ + miss",
+              "w": [
+                "narrowly",
+                "just",
+                "completely"
+              ]
             }
           ]
         },
@@ -93,6 +136,21 @@
               "en": "Sorry, I missed what you said.",
               "vi": "Xin lỗi, tôi không nghe rõ bạn nói gì."
             }
+          ],
+          "pat": [
+            "can't miss sth/it",
+            "miss the point"
+          ],
+          "col": [
+            {
+              "t": "miss + danh từ",
+              "w": [
+                "the point",
+                "the sign",
+                "a word",
+                "a detail"
+              ]
+            }
           ]
         },
         {
@@ -105,6 +163,21 @@
             {
               "en": "We left early to miss the traffic.",
               "vi": "Chúng tôi đi sớm để tránh kẹt xe."
+            }
+          ],
+          "pat": [
+            "just miss sth",
+            "narrowly miss doing sth"
+          ],
+          "col": [
+            {
+              "t": "miss + danh từ",
+              "w": [
+                "the traffic",
+                "the rush hour",
+                "the storm",
+                "the crowds"
+              ]
             }
           ]
         }
@@ -154,6 +227,10 @@
               "en": "Miss, can I go to the toilet?",
               "vi": "Thưa cô, em ra ngoài được không ạ?"
             }
+          ],
+          "pat": [
+            "Miss + surname",
+            "Excuse me, Miss"
           ]
         },
         {
@@ -166,6 +243,16 @@
             {
               "en": "He scored three goals and had two misses.",
               "vi": "Anh ấy ghi ba bàn và hai lần sút hỏng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + miss",
+              "w": [
+                "near",
+                "narrow",
+                "easy"
+              ]
             }
           ]
         }

@@ -57,6 +57,26 @@
               "en": "English is my favourite subject.",
               "vi": "Tiếng Anh là môn yêu thích của tôi."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + English",
+              "w": [
+                "study",
+                "teach",
+                "learn",
+                "pass"
+              ]
+            },
+            {
+              "t": "English + danh từ",
+              "w": [
+                "teacher",
+                "class",
+                "lesson",
+                "test"
+              ]
+            }
           ]
         },
         {
@@ -70,6 +90,9 @@
               "en": "The English love talking about the weather.",
               "vi": "Người Anh rất thích nói chuyện về thời tiết."
             }
+          ],
+          "pat": [
+            "the English (+ plural verb)"
           ]
         }
       ],
@@ -99,6 +122,17 @@
               "en": "We had a traditional English breakfast.",
               "vi": "Chúng tôi ăn bữa sáng kiểu Anh truyền thống."
             }
+          ],
+          "col": [
+            {
+              "t": "English + danh từ",
+              "w": [
+                "countryside",
+                "village",
+                "breakfast",
+                "football team"
+              ]
+            }
           ]
         },
         {
@@ -114,6 +148,18 @@
             {
               "en": "Can you recommend an English dictionary?",
               "vi": "Bạn gợi ý cho tôi một cuốn từ điển tiếng Anh được không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "English + danh từ",
+              "w": [
+                "grammar",
+                "word",
+                "speaker",
+                "course",
+                "test"
+              ]
             }
           ]
         }

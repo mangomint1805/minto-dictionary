@@ -66,22 +66,21 @@
               "en": "Hold the other end of the rope.",
               "vi": "Cầm đầu bên kia sợi dây."
             }
-          ]
-        },
-        {
-          "gw": "PURPOSE",
-          "lv": "C1",
-          "gram": "[C]",
-          "def": "an aim or purpose",
-          "vi": "mục đích",
-          "ex": [
+          ],
+          "pat": [
+            "at the end of sth",
+            "at one end / at the other end"
+          ],
+          "col": [
             {
-              "en": "He used his friends to achieve his own ends.",
-              "vi": "Hắn lợi dụng bạn bè để đạt mục đích riêng."
-            },
-            {
-              "en": "To this end, we've hired more staff.",
-              "vi": "Vì mục đích này, chúng tôi đã tuyển thêm nhân viên."
+              "t": "the end of the + danh từ",
+              "w": [
+                "street",
+                "road",
+                "table",
+                "corridor",
+                "garden"
+              ]
             }
           ]
         },
@@ -100,6 +99,43 @@
               "en": "She works on the sales end of the business.",
               "vi": "Cô ấy phụ trách khâu bán hàng của công ty."
             }
+          ],
+          "pat": [
+            "at sb's end",
+            "at/on the other end (of the phone)"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + end",
+              "w": [
+                "business",
+                "technical",
+                "financial",
+                "the other"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PURPOSE",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "an aim or purpose",
+          "vi": "mục đích",
+          "ex": [
+            {
+              "en": "He used his friends to achieve his own ends.",
+              "vi": "Hắn lợi dụng bạn bè để đạt mục đích riêng."
+            },
+            {
+              "en": "To this end, we've hired more staff.",
+              "vi": "Vì mục đích này, chúng tôi đã tuyển thêm nhân viên."
+            }
+          ],
+          "pat": [
+            "an end in itself",
+            "to this end",
+            "a means to an end"
           ]
         }
       ],

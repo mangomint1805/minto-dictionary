@@ -47,6 +47,9 @@
               "en": "Father John will lead the service.",
               "vi": "Cha John sẽ chủ trì buổi lễ."
             }
+          ],
+          "pat": [
+            "Father + name"
           ]
         },
         {
@@ -101,6 +104,21 @@
             {
               "en": "He fathered three children.",
               "vi": "Ông ấy có ba người con."
+            }
+          ],
+          "pat": [
+            "father a child",
+            "father sb's child"
+          ],
+          "col": [
+            {
+              "t": "father + danh từ",
+              "w": [
+                "child",
+                "son",
+                "daughter",
+                "children"
+              ]
             }
           ]
         }

@@ -61,6 +61,17 @@
               "en": "That shop is a bit dear.",
               "vi": "Cửa hàng đó hơi đắt."
             }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + dear",
+              "w": [
+                "too",
+                "very",
+                "a bit",
+                "rather"
+              ]
+            }
           ]
         }
       ]
@@ -84,6 +95,11 @@
               "en": "Thank you, my dear.",
               "vi": "Cảm ơn em yêu."
             }
+          ],
+          "pat": [
+            "my dear",
+            "Thank you, dear.",
+            "be a dear and do sth"
           ]
         }
       ]

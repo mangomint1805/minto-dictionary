@@ -41,6 +41,18 @@
               "en": "Safety is our first priority.",
               "vi": "An toàn là ưu tiên hàng đầu của chúng tôi."
             }
+          ],
+          "col": [
+            {
+              "t": "first + danh từ",
+              "w": [
+                "priority",
+                "prize",
+                "choice",
+                "concern",
+                "duty"
+              ]
+            }
           ]
         }
       ],
@@ -76,6 +88,22 @@
               "en": "You go first — I'll follow.",
               "vi": "Bạn đi trước đi — tôi theo sau."
             }
+          ],
+          "pat": [
+            "come first",
+            "go first"
+          ],
+          "col": [
+            {
+              "t": "Động từ + first",
+              "w": [
+                "come",
+                "go",
+                "arrive",
+                "finish",
+                "get there"
+              ]
+            }
           ]
         },
         {
@@ -91,6 +119,22 @@
             {
               "en": "I first went abroad when I was twenty.",
               "vi": "Tôi ra nước ngoài lần đầu năm hai mươi tuổi."
+            }
+          ],
+          "pat": [
+            "when sb first + past verb",
+            "be first + past participle"
+          ],
+          "col": [
+            {
+              "t": "first + động từ",
+              "w": [
+                "met",
+                "started",
+                "came",
+                "appeared",
+                "published"
+              ]
             }
           ]
         },
@@ -108,6 +152,10 @@
               "en": "First of all, thank you for coming.",
               "vi": "Trước hết, cảm ơn mọi người đã đến."
             }
+          ],
+          "pat": [
+            "first…, then…, finally…",
+            "first of all"
           ]
         }
       ],
@@ -169,6 +217,20 @@
             {
               "en": "The win was a first for the club.",
               "vi": "Chiến thắng là lần đầu tiên trong lịch sử câu lạc bộ."
+            }
+          ],
+          "pat": [
+            "a first for sb/sth",
+            "the first of its kind"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + first",
+              "w": [
+                "historic",
+                "real",
+                "world"
+              ]
             }
           ]
         }

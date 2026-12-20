@@ -21,6 +21,31 @@
               "en": "Close the door behind you.",
               "vi": "Đóng cửa lại sau khi vào nhé."
             }
+          ],
+          "pat": [
+            "behind sb/sth",
+            "right/just behind sth"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + behind",
+              "w": [
+                "just",
+                "right",
+                "directly",
+                "close",
+                "far"
+              ]
+            },
+            {
+              "t": "Động từ + behind",
+              "w": [
+                "hide",
+                "stand",
+                "sit",
+                "close the door"
+              ]
+            }
           ]
         },
         {
@@ -57,6 +82,23 @@
               "en": "What's the reason behind his decision?",
               "vi": "Lý do đằng sau quyết định của anh ấy là gì?"
             }
+          ],
+          "pat": [
+            "be behind sth",
+            "the person/reason behind sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + behind",
+              "w": [
+                "the reason",
+                "the idea",
+                "the person",
+                "the man",
+                "the force",
+                "the story"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +110,22 @@
             {
               "en": "Don't worry – we're all behind you.",
               "vi": "Đừng lo – tất cả chúng tôi đều ủng hộ bạn."
+            }
+          ],
+          "pat": [
+            "be behind sb",
+            "stand/get behind sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + behind",
+              "w": [
+                "be",
+                "stand",
+                "get",
+                "be right",
+                "be 100%"
+              ]
             }
           ]
         }
@@ -99,6 +157,23 @@
             {
               "en": "The others are walking behind.",
               "vi": "Những người khác đang đi phía sau."
+            }
+          ],
+          "pat": [
+            "from behind",
+            "close behind",
+            "stay behind"
+          ],
+          "col": [
+            {
+              "t": "Từ + behind",
+              "w": [
+                "from",
+                "close",
+                "just",
+                "not far",
+                "way"
+              ]
             }
           ]
         },
@@ -148,6 +223,42 @@
           "def": "to fail to do something as fast as planned",
           "vi": "bị chậm, tụt lại",
           "ex": "We've fallen behind schedule."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: behinds",
+      "senses": [
+        {
+          "gw": "BOTTOM",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "the part of your body that you sit on (informal)",
+          "vi": "cái mông (thân mật)",
+          "ex": [
+            {
+              "en": "He fell on his behind on the ice.",
+              "vi": "Anh ấy ngã ngồi phịch xuống băng."
+            },
+            {
+              "en": "Get off your behind and help me!",
+              "vi": "Nhấc mông dậy giúp tôi một tay đi!"
+            }
+          ],
+          "pat": [
+            "get off your behind (= thôi lười, bắt tay vào làm)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + on + your behind",
+              "w": [
+                "fall",
+                "sit",
+                "land"
+              ]
+            }
+          ]
         }
       ]
     }

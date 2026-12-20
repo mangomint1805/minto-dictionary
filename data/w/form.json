@@ -93,6 +93,22 @@
               "en": "Write the correct form of the verb.",
               "vi": "Viết dạng đúng của động từ."
             }
+          ],
+          "pat": [
+            "the plural/past form of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + form",
+              "w": [
+                "plural",
+                "singular",
+                "past",
+                "base",
+                "short",
+                "full"
+              ]
+            }
           ]
         },
         {
@@ -121,6 +137,19 @@
             {
               "en": "She's in the sixth form.",
               "vi": "Cô ấy đang học lớp 12 (dự bị đại học)."
+            }
+          ],
+          "pat": [
+            "be in the first/fifth/sixth form"
+          ],
+          "col": [
+            {
+              "t": "form + danh từ",
+              "w": [
+                "teacher",
+                "tutor",
+                "room"
+              ]
             }
           ]
         },
@@ -185,6 +214,42 @@
           ]
         },
         {
+          "gw": "DEVELOP",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to begin to have an opinion, idea, habit or feeling",
+          "vi": "hình thành (ý kiến, thói quen, ấn tượng)",
+          "ex": [
+            {
+              "en": "It's easy to form bad habits when you work from home.",
+              "vi": "Làm việc ở nhà thì rất dễ hình thành thói quen xấu."
+            },
+            {
+              "en": "Don't form an opinion of him before you meet him.",
+              "vi": "Đừng vội có ý kiến về anh ấy trước khi gặp mặt."
+            },
+            {
+              "en": "My first impression of the city was formed on a rainy day.",
+              "vi": "Ấn tượng đầu tiên của tôi về thành phố hình thành vào một ngày mưa."
+            }
+          ],
+          "pat": [
+            "form an opinion of/about sth"
+          ],
+          "col": [
+            {
+              "t": "form + danh từ",
+              "w": [
+                "a habit",
+                "an opinion",
+                "an impression",
+                "a view",
+                "a bond"
+              ]
+            }
+          ]
+        },
+        {
           "gw": "MAKE SHAPE",
           "lv": "B2",
           "gram": "[I or T]",
@@ -199,6 +264,21 @@
               "en": "Ice forms when water freezes.",
               "vi": "Băng hình thành khi nước đóng băng."
             }
+          ],
+          "pat": [
+            "form sth into sth",
+            "form a line/circle/queue"
+          ],
+          "col": [
+            {
+              "t": "form + danh từ",
+              "w": [
+                "a line",
+                "a circle",
+                "a queue",
+                "a shape"
+              ]
+            }
           ]
         },
         {
@@ -212,6 +292,22 @@
               "en": "Rice forms the main part of our diet.",
               "vi": "Gạo là phần chính trong bữa ăn của chúng tôi."
             }
+          ],
+          "pat": [
+            "form part of sth",
+            "form the basis of sth"
+          ],
+          "col": [
+            {
+              "t": "form + danh từ",
+              "w": [
+                "part",
+                "the basis",
+                "the core",
+                "the majority",
+                "the centre"
+              ]
+            }
           ]
         },
         {
@@ -224,6 +320,21 @@
             {
               "en": "How do you form the past tense of regular verbs?",
               "vi": "Làm sao để tạo thì quá khứ của động từ có quy tắc?"
+            }
+          ],
+          "pat": [
+            "form sth by adding sth"
+          ],
+          "col": [
+            {
+              "t": "form + danh từ",
+              "w": [
+                "the plural",
+                "the past tense",
+                "a question",
+                "a sentence",
+                "the negative"
+              ]
             }
           ]
         }

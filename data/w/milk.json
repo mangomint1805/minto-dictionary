@@ -64,6 +64,24 @@
               "en": "The puppies drink their mother's milk.",
               "vi": "Những chú chó con bú sữa mẹ."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + milk",
+              "w": [
+                "breast",
+                "mother's",
+                "formula"
+              ]
+            },
+            {
+              "t": "Động từ + milk",
+              "w": [
+                "produce",
+                "make",
+                "feed"
+              ]
+            }
           ]
         },
         {
@@ -80,6 +98,18 @@
             {
               "en": "I prefer almond milk.",
               "vi": "Tôi thích sữa hạnh nhân hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + milk",
+              "w": [
+                "coconut",
+                "soy (soya)",
+                "almond",
+                "oat",
+                "rice"
+              ]
             }
           ]
         }
@@ -112,6 +142,16 @@
               "en": "Have you ever milked a goat?",
               "vi": "Bạn đã bao giờ vắt sữa dê chưa?"
             }
+          ],
+          "col": [
+            {
+              "t": "milk + danh từ",
+              "w": [
+                "a cow",
+                "a goat",
+                "the cows"
+              ]
+            }
           ]
         },
         {
@@ -128,6 +168,20 @@
             {
               "en": "The media milked the story for weeks.",
               "vi": "Truyền thông khai thác câu chuyện suốt nhiều tuần."
+            }
+          ],
+          "pat": [
+            "milk sth for sth",
+            "milk sb for money"
+          ],
+          "col": [
+            {
+              "t": "milk + danh từ",
+              "w": [
+                "the situation",
+                "the system",
+                "the story"
+              ]
             }
           ]
         }

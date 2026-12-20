@@ -73,6 +73,18 @@
               "en": "Hanoi has many green parks.",
               "vi": "Hà Nội có nhiều công viên xanh."
             }
+          ],
+          "col": [
+            {
+              "t": "green + danh từ",
+              "w": [
+                "space",
+                "area",
+                "belt",
+                "fields",
+                "hills"
+              ]
+            }
           ]
         },
         {
@@ -96,6 +108,17 @@
             {
               "en": "The bananas are still green.",
               "vi": "Chuối vẫn còn xanh."
+            }
+          ],
+          "col": [
+            {
+              "t": "green + danh từ",
+              "w": [
+                "banana",
+                "tomato",
+                "mango",
+                "fruit"
+              ]
             }
           ]
         }
@@ -135,6 +158,22 @@
               "en": "Green is my favourite colour.",
               "vi": "Màu xanh lá là màu tôi thích nhất."
             }
+          ],
+          "pat": [
+            "in green",
+            "a shade of green"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + green",
+              "w": [
+                "dark",
+                "light",
+                "bright",
+                "pale",
+                "olive"
+              ]
+            }
           ]
         },
         {
@@ -148,6 +187,20 @@
               "en": "Eat your greens!",
               "vi": "Ăn rau đi!"
             }
+          ],
+          "pat": [
+            "eat your greens"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + greens",
+              "w": [
+                "leafy",
+                "fresh",
+                "mixed",
+                "dark"
+              ]
+            }
           ]
         },
         {
@@ -160,6 +213,16 @@
             {
               "en": "Children were playing on the village green.",
               "vi": "Trẻ con đang chơi trên bãi cỏ giữa làng."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + green",
+              "w": [
+                "village",
+                "putting",
+                "bowling"
+              ]
             }
           ]
         }

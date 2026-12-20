@@ -51,6 +51,24 @@
               "en": "The chickens are laying lots of eggs.",
               "vi": "Đàn gà đang đẻ nhiều trứng."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + chicken",
+              "w": [
+                "keep",
+                "raise",
+                "feed",
+                "kill"
+              ]
+            },
+            {
+              "t": "Tính từ + chicken",
+              "w": [
+                "free-range",
+                "live"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +86,10 @@
               "en": "He's too much of a chicken to ask her out.",
               "vi": "Anh ta quá nhát để rủ cô ấy đi chơi."
             }
+          ],
+          "pat": [
+            "be (a) chicken",
+            "don't be such a chicken"
           ]
         }
       ],

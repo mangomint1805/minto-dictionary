@@ -79,6 +79,26 @@
           ]
         },
         {
+          "gw": "LAYER OF FOOD",
+          "lv": "B2",
+          "gram": "[C usually singular]",
+          "def": "a layer of food that other food is served on top of",
+          "vi": "lớp lót (món ăn bày bên trên)",
+          "ex": [
+            {
+              "en": "The fish is served on a bed of rice.",
+              "vi": "Cá được dọn trên một lớp cơm."
+            },
+            {
+              "en": "She put the chicken on a bed of salad leaves.",
+              "vi": "Cô ấy đặt gà lên trên một lớp rau xà lách."
+            }
+          ],
+          "pat": [
+            "on a bed of sth"
+          ]
+        },
+        {
           "gw": "GARDEN",
           "lv": "B2",
           "gram": "[C]",
@@ -88,6 +108,17 @@
             {
               "en": "She planted roses in the flower bed.",
               "vi": "Cô ấy trồng hoa hồng trong luống hoa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + bed",
+              "w": [
+                "flower",
+                "vegetable",
+                "rose",
+                "garden"
+              ]
             }
           ]
         }

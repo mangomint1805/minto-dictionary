@@ -65,6 +65,17 @@
               "en": "The chair has three legs.",
               "vi": "Cái ghế có ba chân."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + leg",
+              "w": [
+                "table",
+                "chair",
+                "bed",
+                "piano"
+              ]
+            }
           ]
         },
         {
@@ -82,6 +93,25 @@
               "en": "I bought two chicken legs.",
               "vi": "Tôi mua hai cái đùi gà."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + leg",
+              "w": [
+                "chicken",
+                "lamb",
+                "pork",
+                "frog"
+              ]
+            },
+            {
+              "t": "Động từ + leg",
+              "w": [
+                "roast",
+                "grill",
+                "cook"
+              ]
+            }
           ]
         },
         {
@@ -98,6 +128,21 @@
             {
               "en": "They won the second leg 2–0.",
               "vi": "Họ thắng trận lượt về 2–0."
+            }
+          ],
+          "pat": [
+            "leg of sth (a trip, tour, race)"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + leg",
+              "w": [
+                "first",
+                "second",
+                "final",
+                "last",
+                "return"
+              ]
             }
           ]
         }

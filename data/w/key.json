@@ -118,6 +118,9 @@
               "en": "Look at the key to see what the blue lines mean.",
               "vi": "Xem phần chú giải để biết các đường màu xanh nghĩa là gì."
             }
+          ],
+          "pat": [
+            "the key to a map/chart"
           ]
         },
         {
@@ -130,6 +133,20 @@
             {
               "en": "The song is in the key of C.",
               "vi": "Bài hát ở giọng Đô."
+            }
+          ],
+          "pat": [
+            "in the key of C",
+            "in a major/minor key"
+          ],
+          "col": [
+            {
+              "t": "Động từ + key",
+              "w": [
+                "change",
+                "sing in",
+                "play in"
+              ]
             }
           ]
         }

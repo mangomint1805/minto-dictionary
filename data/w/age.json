@@ -66,6 +66,27 @@
               "en": "The paper had turned yellow with age.",
               "vi": "Tờ giấy đã ngả vàng theo thời gian."
             }
+          ],
+          "pat": [
+            "with age",
+            "show your age"
+          ],
+          "col": [
+            {
+              "t": "Động từ + age",
+              "w": [
+                "show",
+                "improve with",
+                "get better with"
+              ]
+            },
+            {
+              "t": "Tính từ + age",
+              "w": [
+                "old",
+                "great"
+              ]
+            }
           ]
         },
         {
@@ -151,6 +172,21 @@
             {
               "en": "Stress can age you.",
               "vi": "Căng thẳng có thể làm bạn già đi."
+            }
+          ],
+          "pat": [
+            "age well/badly",
+            "age sb (= make sb look older)"
+          ],
+          "col": [
+            {
+              "t": "age + trạng từ",
+              "w": [
+                "well",
+                "badly",
+                "quickly",
+                "fast"
+              ]
             }
           ]
         }

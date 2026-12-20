@@ -93,6 +93,10 @@
               "en": "Have you got a light?",
               "vi": "Anh có bật lửa không?"
             }
+          ],
+          "pat": [
+            "Have you got a light?",
+            "give sb a light"
           ]
         }
       ],
@@ -141,6 +145,29 @@
               "en": "Take a light jacket – it might be cool tonight.",
               "vi": "Mang theo áo khoác mỏng – tối nay có thể se lạnh."
             }
+          ],
+          "pat": [
+            "light enough to do sth"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + light",
+              "w": [
+                "very",
+                "quite",
+                "fairly",
+                "extremely"
+              ]
+            },
+            {
+              "t": "light + danh từ",
+              "w": [
+                "bag",
+                "suitcase",
+                "jacket",
+                "weight"
+              ]
+            }
           ]
         },
         {
@@ -175,6 +202,20 @@
             {
               "en": "It gets light at about 5 a.m. in summer.",
               "vi": "Mùa hè khoảng 5 giờ sáng trời đã sáng."
+            }
+          ],
+          "pat": [
+            "it is light (outside)",
+            "it gets light"
+          ],
+          "col": [
+            {
+              "t": "Động từ + light",
+              "w": [
+                "be",
+                "get",
+                "stay"
+              ]
             }
           ]
         },
@@ -231,6 +272,18 @@
               "en": "He lit a fire to keep warm.",
               "vi": "Anh ấy nhóm lửa sưởi ấm."
             }
+          ],
+          "col": [
+            {
+              "t": "light + danh từ",
+              "w": [
+                "a fire",
+                "a candle",
+                "a cigarette",
+                "a match",
+                "the gas"
+              ]
+            }
           ]
         },
         {
@@ -243,6 +296,20 @@
             {
               "en": "The streets were lit by old lamps.",
               "vi": "Đường phố được chiếu sáng bằng những ngọn đèn cũ."
+            }
+          ],
+          "pat": [
+            "be lit by sth"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + lit",
+              "w": [
+                "well",
+                "brightly",
+                "poorly",
+                "dimly"
+              ]
             }
           ]
         }
