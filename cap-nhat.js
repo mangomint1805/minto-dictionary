@@ -1,6 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
-  { id: '2026-12-21nghia', date: '21/12/2026', title: 'Làm dày nghĩa cho từ A1–B2', items: [ 'Xong hết từ A1 và gần nửa A2: 796 từ được thêm nghĩa còn thiếu (19 nghĩa mới, như job "việc khó", bit "một lát", over "qua điện thoại", weight "gánh nặng") và kết hợp từ, cấu trúc cho khoảng 1.700 nghĩa trước đây chưa có.' ] },
+  { id: '2026-12-21nghia', date: '21/12/2026', title: 'Làm dày nghĩa cho từ A1–B2', items: [ 'Xong hết từ A1 và phần lớn A2: hơn 1.000 từ được thêm nghĩa còn thiếu (21 nghĩa mới, như job "việc khó", over "qua điện thoại", weight "gánh nặng", report to "làm việc dưới quyền ai") và kết hợp từ, cấu trúc cho khoảng 2.100 nghĩa trước đây chưa có.' ] },
   { id: '2026-12-20a', date: '20/12/2026', title: 'Thêm từ thông dụng còn thiếu (đợt 2)', items: [ 'Thêm 2465 từ thông dụng còn thiếu đợt 2: những từ trang khác đã nhắc tới nhưng chưa có trang riêng, như quagmire, mayhem, plight, glib.', 'Mỗi từ có phát âm Anh–Mỹ và cách viết khác.' ] },
   { id: '2026-12-16a', date: '16/12/2026', title: 'Thêm từ critter', items: [ 'Thêm từ critter (con vật nhỏ, cách nói thân mật) kèm phát âm Anh–Mỹ.' ] },
   { id: '2026-12-15zg', date: '15/12/2026', title: 'Thêm từ thông dụng còn thiếu trang', items: [ 'Thêm 154 từ thông dụng còn thiếu: những từ trang khác đã nhắc tới (đồng nghĩa, trái nghĩa, họ từ) nhưng chưa có trang riêng, như impudent, trudge, collusion, austere.', 'Mỗi từ có phát âm Anh–Mỹ và cách viết khác.' ] },
