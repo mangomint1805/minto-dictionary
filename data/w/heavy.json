@@ -105,18 +105,6 @@
           ]
         },
         {
-          "gw": "FOOD",
-          "lv": "C1",
-          "def": "(of food) making you feel very full",
-          "vi": "(đồ ăn) khó tiêu, nặng bụng",
-          "ex": [
-            {
-              "en": "I don't want a heavy meal before running.",
-              "vi": "Tôi không muốn ăn bữa no nê trước khi chạy."
-            }
-          ]
-        },
-        {
           "gw": "STRONG / THICK",
           "lv": "B2",
           "def": "thick, strong or solid",
@@ -135,6 +123,29 @@
                 "door",
                 "boots",
                 "material"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FOOD",
+          "lv": "C1",
+          "def": "(of food) making you feel very full",
+          "vi": "(đồ ăn) khó tiêu, nặng bụng",
+          "ex": [
+            {
+              "en": "I don't want a heavy meal before running.",
+              "vi": "Tôi không muốn ăn bữa no nê trước khi chạy."
+            }
+          ],
+          "col": [
+            {
+              "t": "heavy + danh từ",
+              "w": [
+                "meal",
+                "food",
+                "lunch",
+                "dinner"
               ]
             }
           ]

@@ -61,6 +61,22 @@
               "en": "A letter arrived for you this morning.",
               "vi": "Sáng nay có thư cho bạn."
             }
+          ],
+          "pat": [
+            "arrive in the post/mail",
+            "arrive by post/email"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + arrive",
+              "w": [
+                "letter",
+                "package",
+                "parcel",
+                "order",
+                "email"
+              ]
+            }
           ]
         },
         {
@@ -77,6 +93,22 @@
             {
               "en": "Summer has arrived early this year.",
               "vi": "Năm nay mùa hè đến sớm."
+            }
+          ],
+          "pat": [
+            "the day/time/moment arrived",
+            "sth has arrived"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + arrive",
+              "w": [
+                "day",
+                "time",
+                "moment",
+                "summer",
+                "winter"
+              ]
             }
           ]
         },
@@ -95,6 +127,10 @@
               "en": "The twins arrived in March.",
               "vi": "Cặp song sinh ra đời vào tháng Ba."
             }
+          ],
+          "pat": [
+            "the baby arrived",
+            "arrive early/late (of a baby)"
           ]
         },
         {
@@ -112,6 +148,10 @@
               "en": "Electric cars have finally arrived.",
               "vi": "Xe điện cuối cùng cũng đã đến thời."
             }
+          ],
+          "pat": [
+            "arrive on the market",
+            "arrive on the scene"
           ]
         }
       ],

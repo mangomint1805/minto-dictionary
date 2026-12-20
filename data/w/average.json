@@ -21,6 +21,27 @@
               "en": "It was just an average day.",
               "vi": "Đó chỉ là một ngày bình thường."
             }
+          ],
+          "col": [
+            {
+              "t": "average + danh từ",
+              "w": [
+                "person",
+                "family",
+                "student",
+                "day",
+                "size"
+              ]
+            },
+            {
+              "t": "Trạng từ + average",
+              "w": [
+                "about",
+                "fairly",
+                "pretty",
+                "roughly"
+              ]
+            }
           ]
         },
         {
@@ -65,6 +86,18 @@
             {
               "en": "He's an average student.",
               "vi": "Cậu ấy là học sinh trung bình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + average",
+              "w": [
+                "only",
+                "just",
+                "pretty",
+                "fairly",
+                "very"
+              ]
             }
           ]
         }
@@ -147,6 +180,21 @@
             {
               "en": "We average about 100 customers a day.",
               "vi": "Trung bình mỗi ngày chúng tôi có khoảng 100 khách."
+            }
+          ],
+          "pat": [
+            "average + number/amount",
+            "average out at sth"
+          ],
+          "col": [
+            {
+              "t": "average + danh từ",
+              "w": [
+                "hours",
+                "points",
+                "goals",
+                "miles"
+              ]
             }
           ]
         }

@@ -60,6 +60,30 @@
             {
               "en": "There's too much noise in the recording.",
               "vi": "Bản ghi âm có quá nhiều tạp âm."
+            },
+            {
+              "en": "The software removes background noise from phone calls.",
+              "vi": "Phần mềm này lọc tạp âm nền trong các cuộc gọi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + noise",
+              "w": [
+                "background",
+                "electrical",
+                "random",
+                "digital"
+              ]
+            },
+            {
+              "t": "Động từ + noise",
+              "w": [
+                "reduce",
+                "remove",
+                "filter out",
+                "cut out"
+              ]
             }
           ]
         }

@@ -100,6 +100,20 @@
               "en": "Article 5 of the contract explains the payment terms.",
               "vi": "Điều 5 của hợp đồng giải thích điều khoản thanh toán."
             }
+          ],
+          "pat": [
+            "Article + number + of sth",
+            "under Article + number"
+          ],
+          "col": [
+            {
+              "t": "article + giới từ",
+              "w": [
+                "of the constitution",
+                "of the agreement",
+                "of the treaty"
+              ]
+            }
           ]
         }
       ]

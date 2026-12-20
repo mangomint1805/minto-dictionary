@@ -81,6 +81,21 @@
               "en": "He wants to act in Hollywood.",
               "vi": "Anh ấy muốn diễn ở Hollywood."
             }
+          ],
+          "pat": [
+            "act in a film/play",
+            "act a part/role"
+          ],
+          "col": [
+            {
+              "t": "act + danh từ",
+              "w": [
+                "in a film",
+                "in a play",
+                "on stage",
+                "a part"
+              ]
+            }
           ]
         },
         {
@@ -171,6 +186,20 @@
               "en": "Parliament passed a new act on education.",
               "vi": "Quốc hội thông qua một đạo luật mới về giáo dục."
             }
+          ],
+          "pat": [
+            "an Act of Parliament/Congress"
+          ],
+          "col": [
+            {
+              "t": "Động từ + act",
+              "w": [
+                "pass",
+                "introduce",
+                "amend",
+                "repeal"
+              ]
+            }
           ]
         },
         {
@@ -183,6 +212,64 @@
             {
               "en": "The hero dies in Act 3.",
               "vi": "Nhân vật chính chết ở hồi 3."
+            }
+          ],
+          "pat": [
+            "Act One/Two/Three",
+            "in the first/second act"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + act",
+              "w": [
+                "first",
+                "second",
+                "final",
+                "opening"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERFORMANCE",
+          "lv": "B2",
+          "gram": "[C]",
+          "def": "a short performance in a show, or the person or group that does it",
+          "vi": "tiết mục; nghệ sĩ/nhóm biểu diễn",
+          "ex": [
+            {
+              "en": "The magic act was the best part of the show.",
+              "vi": "Tiết mục ảo thuật là phần hay nhất của chương trình."
+            },
+            {
+              "en": "The band is a brilliant live act.",
+              "vi": "Ban nhạc đó diễn trực tiếp cực kỳ hay."
+            },
+            {
+              "en": "Who is the opening act tonight?",
+              "vi": "Tối nay ai diễn mở màn vậy?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + act",
+              "w": [
+                "comedy",
+                "circus",
+                "live",
+                "solo",
+                "opening",
+                "support"
+              ]
+            },
+            {
+              "t": "Động từ + act",
+              "w": [
+                "do",
+                "perform",
+                "watch",
+                "book"
+              ]
             }
           ]
         },

@@ -105,6 +105,25 @@
               "en": "Remove the stone from the mango.",
               "vi": "Bỏ hạt xoài ra."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + stone",
+              "w": [
+                "cherry",
+                "peach",
+                "plum",
+                "avocado"
+              ]
+            },
+            {
+              "t": "Động từ + stone",
+              "w": [
+                "remove",
+                "take out",
+                "spit out"
+              ]
+            }
           ]
         },
         {
@@ -122,6 +141,11 @@
               "en": "She's lost two stone since January.",
               "vi": "Cô ấy đã giảm hai xtôn từ tháng Một."
             }
+          ],
+          "pat": [
+            "weigh + number + stone",
+            "lose/put on + number + stone",
+            "number + stone + number (pounds)"
           ]
         }
       ],

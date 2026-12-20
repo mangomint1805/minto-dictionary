@@ -52,6 +52,27 @@
               "en": "a recording artist",
               "vi": "ca sĩ thu âm"
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + artist",
+              "w": [
+                "recording",
+                "solo",
+                "famous",
+                "popular",
+                "talented"
+              ]
+            },
+            {
+              "t": "Danh từ + artist",
+              "w": [
+                "hip-hop",
+                "pop",
+                "music",
+                "makeup"
+              ]
+            }
           ]
         },
         {
@@ -65,6 +86,10 @@
               "en": "He's an artist in the kitchen.",
               "vi": "Anh ấy là nghệ sĩ trong bếp."
             }
+          ],
+          "pat": [
+            "an artist at doing sth",
+            "a real artist"
           ]
         }
       ]
