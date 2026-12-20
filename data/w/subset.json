@@ -1,0 +1,69 @@
+{
+  "w": "subset",
+  "uk": "/ˈsʌb.set/",
+  "us": "/ˈsʌb.set/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subsets",
+      "senses": [
+        {
+          "gw": "SMALLER GROUP",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a smaller group of people or things that is part of a larger group",
+          "vi": "nhóm nhỏ, tập con, một bộ phận",
+          "ex": [
+            {
+              "en": "Only a small subset of users ever click on online ads.",
+              "vi": "Chỉ một bộ phận nhỏ người dùng từng nhấp vào quảng cáo trực tuyến."
+            },
+            {
+              "en": "The study looked at a subset of patients over the age of 60.",
+              "vi": "Nghiên cứu xem xét một nhóm nhỏ bệnh nhân trên 60 tuổi."
+            },
+            {
+              "en": "Machine learning is a subset of artificial intelligence.",
+              "vi": "Học máy là một nhánh của trí tuệ nhân tạo."
+            }
+          ],
+          "pat": [
+            "a subset of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + subset",
+              "w": [
+                "small",
+                "large",
+                "particular",
+                "random"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN MATHS",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "(in mathematics) a set whose members are all also members of another set",
+          "vi": "tập con",
+          "ex": [
+            {
+              "en": "The set of even numbers is a subset of the set of whole numbers.",
+              "vi": "Tập hợp số chẵn là tập con của tập hợp số nguyên."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "subgroup",
+    "part",
+    "portion"
+  ],
+  "opp": []
+}
