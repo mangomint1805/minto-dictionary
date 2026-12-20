@@ -1,0 +1,48 @@
+{
+  "w": "alphanumeric",
+  "uk": "/ˌæl.fə.njuːˈmer.ɪk/",
+  "us": "/ˌæl.fə.nuːˈmer.ɪk/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "LETTERS AND NUMBERS",
+          "lv": "C1",
+          "def": "containing both letters and numbers",
+          "vi": "gồm cả chữ và số",
+          "ex": [
+            {
+              "en": "Your password must be at least eight alphanumeric characters long.",
+              "vi": "Mật khẩu của bạn phải dài ít nhất tám ký tự gồm chữ và số."
+            },
+            {
+              "en": "Each parcel has an alphanumeric tracking code, such as VN4829TX.",
+              "vi": "Mỗi kiện hàng có một mã theo dõi gồm chữ và số, ví dụ VN4829TX."
+            },
+            {
+              "en": "The booking reference is a six-digit alphanumeric code.",
+              "vi": "Mã đặt chỗ là một dãy sáu ký tự gồm chữ và số."
+            }
+          ],
+          "col": [
+            {
+              "t": "alphanumeric + danh từ",
+              "w": [
+                "code",
+                "character",
+                "password",
+                "string"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong các mẫu đơn, hướng dẫn đặt mật khẩu: \"alphanumeric characters\" = ký tự chữ và số (không gồm ký hiệu như @, #)."
+}
