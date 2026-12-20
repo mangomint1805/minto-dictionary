@@ -1,0 +1,102 @@
+{
+  "w": "torpedo",
+  "uk": "/tɔːˈpiː.dəʊ/",
+  "us": "/tɔːrˈpiː.doʊ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: torpedoes",
+      "senses": [
+        {
+          "gw": "WEAPON",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a long, narrow bomb that moves under water and explodes when it hits a ship",
+          "vi": "ngư lôi",
+          "ex": [
+            {
+              "en": "The submarine fired two torpedoes at the warship.",
+              "vi": "Tàu ngầm bắn hai quả ngư lôi vào chiến hạm."
+            },
+            {
+              "en": "The ship was sunk by a torpedo in 1942.",
+              "vi": "Con tàu bị một quả ngư lôi đánh chìm năm 1942."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + torpedo",
+              "w": [
+                "fire",
+                "launch",
+                "be hit by"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "torpedoed, torpedoed, torpedoing (ngôi 3: torpedoes)",
+      "senses": [
+        {
+          "gw": "DESTROY A PLAN",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to stop a plan or idea from succeeding by damaging it badly",
+          "vi": "phá hỏng, làm đổ bể (kế hoạch, thương vụ)",
+          "ex": [
+            {
+              "en": "A last-minute disagreement torpedoed the deal.",
+              "vi": "Một bất đồng vào phút chót đã làm đổ bể thương vụ."
+            },
+            {
+              "en": "Critics say the new tax could torpedo the economic recovery.",
+              "vi": "Giới phê bình cho rằng thuế mới có thể phá hỏng đà phục hồi kinh tế."
+            },
+            {
+              "en": "His comments torpedoed any chance of a compromise.",
+              "vi": "Phát ngôn của ông ta đã dập tắt mọi cơ hội thoả hiệp."
+            }
+          ],
+          "col": [
+            {
+              "t": "torpedo + danh từ",
+              "w": [
+                "deal",
+                "plan",
+                "talks",
+                "chances",
+                "recovery"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ATTACK A SHIP",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to attack or sink a ship with a torpedo",
+          "vi": "bắn ngư lôi, đánh chìm bằng ngư lôi",
+          "ex": [
+            {
+              "en": "The cargo ship was torpedoed off the coast.",
+              "vi": "Tàu chở hàng bị bắn ngư lôi ngoài khơi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "sabotage",
+    "wreck",
+    "scupper",
+    "ruin"
+  ],
+  "opp": [],
+  "note": "Nghĩa bóng \"phá hỏng\" (torpedo a deal/plan) hay gặp trên báo kinh tế, chính trị; gần nghĩa scupper (Anh-Anh) và derail."
+}

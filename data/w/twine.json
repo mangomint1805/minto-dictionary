@@ -1,0 +1,87 @@
+{
+  "w": "twine",
+  "uk": "/twaɪn/",
+  "us": "/twaɪn/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "STRING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "strong string made of two or more threads twisted together",
+          "vi": "dây bện, sợi xe, dây gai",
+          "ex": [
+            {
+              "en": "He tied the boxes together with garden twine.",
+              "vi": "Anh ấy buộc mấy cái hộp lại bằng dây bện."
+            },
+            {
+              "en": "We used a ball of twine to support the tomato plants.",
+              "vi": "Chúng tôi dùng một cuộn dây gai để đỡ cây cà chua."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + twine",
+              "w": [
+                "garden",
+                "jute",
+                "a ball of",
+                "a piece of"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "twined, twined, twining",
+      "senses": [
+        {
+          "gw": "WRAP AROUND",
+          "lv": "C2",
+          "gram": "[I or T]",
+          "def": "to twist or wind around something, or to make something do this",
+          "vi": "quấn, quấn quanh, bện",
+          "ex": [
+            {
+              "en": "Ivy had twined itself around the old gate.",
+              "vi": "Dây thường xuân đã quấn quanh cánh cổng cũ."
+            },
+            {
+              "en": "She twined her fingers through his.",
+              "vi": "Cô ấy đan những ngón tay vào tay anh."
+            },
+            {
+              "en": "The vine twines around the fence as it grows.",
+              "vi": "Cây leo quấn quanh hàng rào khi lớn lên."
+            }
+          ],
+          "pat": [
+            "twine (sth) around/round sth",
+            "twine sth through sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "intertwine (v)",
+    "entwine (v)"
+  ],
+  "syn": [
+    "string",
+    "cord",
+    "wind",
+    "twist"
+  ],
+  "opp": [
+    "untwine",
+    "unwind"
+  ]
+}
