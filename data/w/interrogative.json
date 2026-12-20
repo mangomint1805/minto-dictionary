@@ -1,0 +1,89 @@
+{
+  "w": "interrogative",
+  "uk": "/ˌɪn.təˈrɒɡ.ə.tɪv/",
+  "us": "/ˌɪn.t̬əˈrɑː.ɡə.t̬ɪv/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN GRAMMAR",
+          "lv": "C1",
+          "def": "used for asking a question; in the form of a question",
+          "vi": "nghi vấn (ngữ pháp)",
+          "ex": [
+            {
+              "en": "\"Where do you live?\" is an interrogative sentence.",
+              "vi": "\"Where do you live?\" là một câu nghi vấn."
+            },
+            {
+              "en": "Who, what and which can be interrogative pronouns.",
+              "vi": "Who, what và which có thể là đại từ nghi vấn."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "sentence",
+                "pronoun",
+                "form",
+                "word",
+                "clause"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ASKING",
+          "lv": "C2",
+          "gram": "formal",
+          "def": "showing that you want to know or ask something",
+          "vi": "dò hỏi, có vẻ muốn hỏi",
+          "ex": [
+            {
+              "en": "She gave me an interrogative look but said nothing.",
+              "vi": "Cô ấy nhìn tôi với ánh mắt dò hỏi nhưng không nói gì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: interrogatives",
+      "senses": [
+        {
+          "gw": "QUESTION FORM",
+          "lv": "C1",
+          "gram": "[C] or the interrogative [S]",
+          "def": "a word used to ask a question, such as \"who\" or \"how\", or the question form of a sentence",
+          "vi": "từ để hỏi; dạng nghi vấn",
+          "ex": [
+            {
+              "en": "Put this sentence into the interrogative.",
+              "vi": "Hãy chuyển câu này sang dạng nghi vấn."
+            },
+            {
+              "en": "Many questions in English begin with an interrogative such as \"why\".",
+              "vi": "Nhiều câu hỏi tiếng Anh bắt đầu bằng một từ để hỏi như \"why\"."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "interrogate (v)",
+    "interrogation (n)",
+    "interrogator (n)"
+  ],
+  "syn": [
+    "questioning"
+  ],
+  "opp": [
+    "declarative"
+  ],
+  "note": "Thuật ngữ ngữ pháp: interrogative (nghi vấn), declarative (trần thuật), imperative (mệnh lệnh), exclamative (cảm thán). Wh-questions dùng các interrogatives: who, what, where, when, why, which, how."
+}

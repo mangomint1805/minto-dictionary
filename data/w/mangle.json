@@ -1,0 +1,79 @@
+{
+  "w": "mangle",
+  "uk": "/ˈmæŋ.ɡəl/",
+  "us": "/ˈmæŋ.ɡəl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "mangled, mangled, mangling",
+      "senses": [
+        {
+          "gw": "CRUSH",
+          "lv": "C2",
+          "gram": "[T] often passive",
+          "def": "to damage something badly by crushing, twisting or tearing it, so that it loses its normal shape",
+          "vi": "nghiền nát, làm méo mó, làm biến dạng",
+          "ex": [
+            {
+              "en": "The car was badly mangled in the crash.",
+              "vi": "Chiếc xe bị móp méo nặng trong vụ tai nạn."
+            },
+            {
+              "en": "The machine can mangle your fingers if you are not careful.",
+              "vi": "Máy có thể nghiền nát ngón tay bạn nếu không cẩn thận."
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + X",
+              "w": [
+                "badly",
+                "completely"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPOIL",
+          "lv": "C2",
+          "gram": "[T]",
+          "def": "to spoil words, a piece of music or a text by saying, playing or translating it badly",
+          "vi": "nói sai be bét, làm hỏng (lời nói, bản dịch, bản nhạc)",
+          "ex": [
+            {
+              "en": "The tourist mangled the name of the street, so the taxi driver couldn't understand.",
+              "vi": "Du khách đọc sai be bét tên con phố nên tài xế taxi không hiểu."
+            },
+            {
+              "en": "The online translator mangled the meaning of the whole paragraph.",
+              "vi": "Công cụ dịch trên mạng làm sai lệch nghĩa của cả đoạn văn."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "a name",
+                "a word",
+                "the language",
+                "a quote",
+                "a song"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mangled (adj)"
+  ],
+  "syn": [
+    "crush",
+    "wreck",
+    "butcher",
+    "distort"
+  ],
+  "opp": []
+}
