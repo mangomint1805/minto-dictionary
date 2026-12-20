@@ -1,0 +1,70 @@
+{
+  "w": "postpaid",
+  "uk": "/ˌpəʊstˈpeɪd/",
+  "us": "/ˌpoʊstˈpeɪd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PAY LATER",
+          "lv": "C1",
+          "def": "(of a phone plan or other service) used first and paid for with a bill at the end of each month",
+          "vi": "trả sau",
+          "ex": [
+            {
+              "en": "I switched from a prepaid SIM to a postpaid plan.",
+              "vi": "Tôi chuyển từ SIM trả trước sang gói trả sau."
+            },
+            {
+              "en": "Postpaid customers receive a bill every month.",
+              "vi": "Khách hàng trả sau nhận hoá đơn hằng tháng."
+            },
+            {
+              "en": "The postpaid package includes unlimited calls and 60GB of data.",
+              "vi": "Gói trả sau gồm gọi không giới hạn và 60GB dữ liệu."
+            }
+          ],
+          "col": [
+            {
+              "t": "postpaid + danh từ",
+              "w": [
+                "plan",
+                "account",
+                "SIM",
+                "customer",
+                "subscription"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "POST",
+          "lv": "C2",
+          "def": "(mainly US) (of a letter or envelope) with the cost of sending it already paid",
+          "vi": "đã trả trước cước bưu phí",
+          "ex": [
+            {
+              "en": "Please return the form in the postpaid envelope.",
+              "vi": "Vui lòng gửi lại mẫu đơn bằng phong bì đã trả cước."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pay (v)",
+    "prepaid (adj)"
+  ],
+  "syn": [
+    "contract",
+    "billed"
+  ],
+  "opp": [
+    "prepaid",
+    "pay-as-you-go"
+  ],
+  "note": "Thuê bao trả sau = postpaid; trả trước = prepaid hoặc (Anh-Anh) pay-as-you-go."
+}
