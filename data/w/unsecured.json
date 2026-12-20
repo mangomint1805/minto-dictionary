@@ -1,0 +1,84 @@
+{
+  "w": "unsecured",
+  "uk": "/ˌʌn.sɪˈkjʊəd/",
+  "us": "/ˌʌn.sɪˈkjʊrd/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "LOAN",
+          "lv": "C1",
+          "def": "(of a loan or debt) not protected by property that the lender can take if the money is not paid back",
+          "vi": "không có tài sản bảo đảm, tín chấp",
+          "ex": [
+            {
+              "en": "Credit cards are a type of unsecured debt.",
+              "vi": "Thẻ tín dụng là một loại nợ không có tài sản bảo đảm."
+            },
+            {
+              "en": "Unsecured loans usually have higher interest rates.",
+              "vi": "Vay tín chấp thường có lãi suất cao hơn."
+            },
+            {
+              "en": "He took out an unsecured loan to pay for the course.",
+              "vi": "Anh ấy vay tín chấp để trả tiền khóa học."
+            }
+          ],
+          "col": [
+            {
+              "t": "unsecured + danh từ",
+              "w": [
+                "loan",
+                "debt",
+                "creditor",
+                "lending"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT PROTECTED",
+          "lv": "C1",
+          "def": "not protected or locked, so that people can get in or use it without permission",
+          "vi": "không được bảo mật, không khóa",
+          "ex": [
+            {
+              "en": "Never enter your bank details on an unsecured Wi-Fi network.",
+              "vi": "Đừng bao giờ nhập thông tin ngân hàng khi dùng mạng Wi-Fi không bảo mật."
+            },
+            {
+              "en": "Thieves got in through an unsecured back door.",
+              "vi": "Kẻ trộm vào qua cửa sau không khóa."
+            }
+          ],
+          "col": [
+            {
+              "t": "unsecured + danh từ",
+              "w": [
+                "network",
+                "connection",
+                "website",
+                "door"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "secure (adj, v)",
+    "secured (adj)",
+    "security (n)"
+  ],
+  "syn": [
+    "unprotected"
+  ],
+  "opp": [
+    "secured",
+    "secure"
+  ],
+  "note": "Trong tài chính: unsecured loan = vay tín chấp (không cần thế chấp); secured loan = vay có tài sản bảo đảm, vay thế chấp."
+}

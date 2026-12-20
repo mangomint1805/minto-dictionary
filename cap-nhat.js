@@ -1,6 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
-  { id: '2026-12-20a', date: '20/12/2026', title: 'Thêm từ thông dụng còn thiếu (đợt 2)', items: [ 'Thêm 668 từ thông dụng còn thiếu đợt 2: những từ trang khác đã nhắc tới nhưng chưa có trang riêng, như quagmire, mayhem, plight, glib.', 'Mỗi từ có phát âm Anh–Mỹ và cách viết khác.' ] },
+  { id: '2026-12-20a', date: '20/12/2026', title: 'Thêm từ thông dụng còn thiếu (đợt 2)', items: [ 'Thêm 746 từ thông dụng còn thiếu đợt 2: những từ trang khác đã nhắc tới nhưng chưa có trang riêng, như quagmire, mayhem, plight, glib.', 'Mỗi từ có phát âm Anh–Mỹ và cách viết khác.' ] },
   { id: '2026-12-16a', date: '16/12/2026', title: 'Thêm từ critter', items: [ 'Thêm từ critter (con vật nhỏ, cách nói thân mật) kèm phát âm Anh–Mỹ.' ] },
   { id: '2026-12-15zg', date: '15/12/2026', title: 'Thêm từ thông dụng còn thiếu trang', items: [ 'Thêm 154 từ thông dụng còn thiếu: những từ trang khác đã nhắc tới (đồng nghĩa, trái nghĩa, họ từ) nhưng chưa có trang riêng, như impudent, trudge, collusion, austere.', 'Mỗi từ có phát âm Anh–Mỹ và cách viết khác.' ] },
   { id: '2026-12-15zf', date: '15/12/2026', title: 'Thêm cụm từ cố định thường gặp', items: [ 'Thêm 85 từ cụm cố định: công sở và TOEIC (keynote speaker, expense report), sức khỏe (booster dose, family doctor), tiền bạc, môi trường, nghệ thuật và một số từ địa lý, động vật.', 'Mỗi cụm có phát âm Anh–Mỹ và cách viết khác.' ] },

@@ -1,0 +1,91 @@
+{
+  "w": "ip",
+  "show": "IP",
+  "uk": "/ˌaɪˈpiː/",
+  "us": "/ˌaɪˈpiː/",
+  "lv": "C1",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: intellectual property; Internet Protocol; cách đọc: từng chữ I-P",
+      "senses": [
+        {
+          "gw": "CREATIVE PROPERTY",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "abbreviation for 'intellectual property'; ideas, designs, inventions, stories and other creative work that the law protects so that only the owner can use or sell them",
+          "vi": "sở hữu trí tuệ",
+          "ex": [
+            {
+              "en": "The company spent millions protecting its IP from copycats.",
+              "vi": "Công ty chi hàng triệu đô để bảo vệ quyền sở hữu trí tuệ khỏi hàng nhái."
+            },
+            {
+              "en": "Our lawyer advises start-ups on IP issues such as patents and trademarks.",
+              "vi": "Luật sư của chúng tôi tư vấn cho các công ty khởi nghiệp về các vấn đề sở hữu trí tuệ như bằng sáng chế và nhãn hiệu."
+            },
+            {
+              "en": "The studio bought the IP for the comic and plans to make a film.",
+              "vi": "Hãng phim đã mua bản quyền bộ truyện tranh và định làm phim."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + IP",
+              "w": [
+                "protect",
+                "own",
+                "license",
+                "steal"
+              ]
+            },
+            {
+              "t": "IP + danh từ",
+              "w": [
+                "rights",
+                "law",
+                "theft",
+                "lawyer"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ON THE INTERNET",
+          "lv": "C1",
+          "gram": "[U]",
+          "def": "abbreviation for 'Internet Protocol'; the set of rules that computers use to send data to each other over the internet",
+          "vi": "giao thức Internet (IP)",
+          "ex": [
+            {
+              "en": "Every device on the network has its own IP address.",
+              "vi": "Mỗi thiết bị trong mạng đều có địa chỉ IP riêng."
+            },
+            {
+              "en": "The office phones use IP instead of ordinary phone lines.",
+              "vi": "Điện thoại ở văn phòng dùng giao thức IP thay vì đường dây điện thoại thường."
+            }
+          ],
+          "col": [
+            {
+              "t": "IP + danh từ",
+              "w": [
+                "address",
+                "camera",
+                "phone",
+                "network"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "intellectual property"
+  ],
+  "opp": [],
+  "note": "IP đọc từng chữ \"ai-pi\". Hai nghĩa: (1) intellectual property = sở hữu trí tuệ, hay gặp trong tin kinh tế, giải trí (\"IP\" của một bộ phim, trò chơi = thương hiệu/bản quyền); (2) Internet Protocol = giao thức Internet, hay gặp trong cụm IP address (địa chỉ IP). Văn bản trang trọng nên viết đầy đủ lần đầu."
+}
