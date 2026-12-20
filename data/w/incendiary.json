@@ -1,0 +1,93 @@
+{
+  "w": "incendiary",
+  "uk": "/ɪnˈsen.di.ər.i/",
+  "us": "/ɪnˈsen.di.er.i/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAUSING FIRE",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "designed to cause a fire",
+          "vi": "gây cháy",
+          "ex": [
+            {
+              "en": "Police believe an incendiary device started the fire.",
+              "vi": "Cảnh sát tin rằng một thiết bị gây cháy đã gây ra vụ hoả hoạn."
+            },
+            {
+              "en": "The city was badly damaged by incendiary bombs during the war.",
+              "vi": "Thành phố bị tàn phá nặng nề bởi bom cháy trong chiến tranh."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "device",
+                "bomb",
+                "attack"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CAUSING ANGER",
+          "lv": "C2",
+          "gram": "formal",
+          "def": "likely to make people angry or cause violence",
+          "vi": "mang tính kích động",
+          "ex": [
+            {
+              "en": "The politician was criticized for his incendiary comments about immigrants.",
+              "vi": "Chính trị gia này bị chỉ trích vì những bình luận mang tính kích động về người nhập cư."
+            },
+            {
+              "en": "The article was written in deliberately incendiary language.",
+              "vi": "Bài báo được viết bằng lời lẽ cố tình kích động."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "remarks",
+                "comments",
+                "language",
+                "speech"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: incendiaries",
+      "senses": [
+        {
+          "gw": "BOMB",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a bomb that is designed to cause a fire",
+          "vi": "bom cháy",
+          "ex": [
+            {
+              "en": "Enemy planes dropped incendiaries on the port.",
+              "vi": "Máy bay địch thả bom cháy xuống cảng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "inflammatory",
+    "provocative"
+  ],
+  "opp": []
+}
