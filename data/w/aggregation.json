@@ -1,0 +1,79 @@
+{
+  "w": "aggregation",
+  "uk": "/ˌæɡ.rɪˈɡeɪ.ʃən/",
+  "us": "/ˌæɡ.rəˈɡeɪ.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: aggregations",
+      "senses": [
+        {
+          "gw": "COMBINING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the process of putting many separate things, such as numbers or pieces of information, together into one group or total",
+          "vi": "sự tập hợp, sự gộp lại, sự tổng hợp",
+          "ex": [
+            {
+              "en": "The aggregation of data from many hospitals gives a clearer picture of the disease.",
+              "vi": "Việc tổng hợp dữ liệu từ nhiều bệnh viện cho bức tranh rõ ràng hơn về căn bệnh."
+            },
+            {
+              "en": "News apps rely on the aggregation of stories from different websites.",
+              "vi": "Các ứng dụng tin tức dựa vào việc tập hợp bài viết từ nhiều trang web khác nhau."
+            },
+            {
+              "en": "Simple aggregation of the results can hide big differences between regions.",
+              "vi": "Chỉ gộp đơn giản các kết quả có thể che lấp những khác biệt lớn giữa các vùng."
+            }
+          ],
+          "pat": [
+            "aggregation of sth"
+          ],
+          "col": [
+            {
+              "t": "aggregation + of",
+              "w": [
+                "data",
+                "information",
+                "results",
+                "demand"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GROUP",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a group or mass of things that have come together",
+          "vi": "khối tập hợp, đám tụ lại",
+          "ex": [
+            {
+              "en": "An aggregation of small shops grew up around the station.",
+              "vi": "Một cụm cửa hàng nhỏ mọc lên quanh nhà ga."
+            },
+            {
+              "en": "Scientists studied large aggregations of fish near the reef.",
+              "vi": "Các nhà khoa học nghiên cứu những đàn cá lớn tụ tập gần rạn san hô."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "aggregate (n, adj, v)",
+    "aggregator (n)"
+  ],
+  "syn": [
+    "collection",
+    "combination",
+    "accumulation"
+  ],
+  "opp": [
+    "separation",
+    "breakdown"
+  ]
+}
