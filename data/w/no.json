@@ -45,6 +45,10 @@
               "en": "\"Don't you like coffee?\" \"No, I don't. I prefer tea.\"",
               "vi": "\"Bạn không thích cà phê à?\" \"Ừ, mình không thích. Mình thích trà hơn.\""
             }
+          ],
+          "pat": [
+            "No, + subject + auxiliary + not",
+            "No, not really."
           ]
         },
         {
@@ -61,6 +65,11 @@
               "en": "\"The flight has been cancelled.\" \"No! Are you serious?\"",
               "vi": "\"Chuyến bay bị hủy rồi.\" \"Không thể nào! Thật hả?\""
             }
+          ],
+          "pat": [
+            "Oh no!",
+            "No way!",
+            "Oh no, not again!"
           ]
         }
       ],
@@ -221,6 +230,21 @@
               "en": "She won't take no for an answer.",
               "vi": "Cô ấy không chịu để bị từ chối đâu."
             }
+          ],
+          "pat": [
+            "say no (to sth)",
+            "not take no for an answer"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + no",
+              "w": [
+                "firm",
+                "clear",
+                "flat",
+                "definite"
+              ]
+            }
           ]
         }
       ]
@@ -246,6 +270,10 @@
               "en": "The training will take place in Room No. 12.",
               "vi": "Buổi đào tạo sẽ diễn ra ở phòng số 12."
             }
+          ],
+          "pat": [
+            "No. + figure (No. 10)",
+            "Nos. + figures (plural)"
           ],
           "tag": "abbr"
         }

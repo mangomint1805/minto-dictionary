@@ -25,6 +25,18 @@
               "en": "Can you pick up that pen for me?",
               "vi": "Bạn nhặt giúp tôi cây bút đó được không?"
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + up",
+              "w": [
+                "stand",
+                "look",
+                "jump",
+                "climb",
+                "pick"
+              ]
+            }
           ]
         },
         {
@@ -107,6 +119,10 @@
               "en": "We're driving up to the city this weekend.",
               "vi": "Cuối tuần này chúng tôi lái xe lên thành phố."
             }
+          ],
+          "pat": [
+            "up north",
+            "up to + place"
           ]
         }
       ],
@@ -142,6 +158,26 @@
               "en": "She ran up the stairs to her office.",
               "vi": "Cô ấy chạy lên cầu thang đến văn phòng."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + up",
+              "w": [
+                "walk",
+                "climb",
+                "run",
+                "go"
+              ]
+            },
+            {
+              "t": "up + danh từ",
+              "w": [
+                "the hill",
+                "the stairs",
+                "the ladder",
+                "the mountain"
+              ]
+            }
           ]
         },
         {
@@ -157,6 +193,16 @@
             {
               "en": "Go up this street and turn right at the lights.",
               "vi": "Đi thẳng con đường này rồi rẽ phải ở đèn giao thông."
+            }
+          ],
+          "col": [
+            {
+              "t": "up + danh từ",
+              "w": [
+                "the road",
+                "the street",
+                "the river"
+              ]
             }
           ]
         }
@@ -222,6 +268,9 @@
               "en": "When the contract is up, we can look for a new supplier.",
               "vi": "Khi hợp đồng hết hạn, chúng ta có thể tìm nhà cung cấp mới."
             }
+          ],
+          "pat": [
+            "sth is up (Time's up)"
           ]
         },
         {

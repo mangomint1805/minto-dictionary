@@ -41,6 +41,19 @@
               "en": "Take the second road on the right.",
               "vi": "Rẽ vào đường thứ hai bên tay phải."
             }
+          ],
+          "col": [
+            {
+              "t": "right + danh từ",
+              "w": [
+                "hand",
+                "side",
+                "arm",
+                "leg",
+                "eye",
+                "foot"
+              ]
+            }
           ]
         },
         {
@@ -56,6 +69,24 @@
             {
               "en": "I think she's the right person for the job.",
               "vi": "Tôi nghĩ cô ấy là người phù hợp cho công việc."
+            }
+          ],
+          "pat": [
+            "the right sb/sth for sth",
+            "be right for sb",
+            "the right time to do sth"
+          ],
+          "col": [
+            {
+              "t": "the right + danh từ",
+              "w": [
+                "time",
+                "person",
+                "decision",
+                "place",
+                "choice",
+                "way"
+              ]
             }
           ]
         },
@@ -73,6 +104,11 @@
               "en": "You did the right thing.",
               "vi": "Bạn đã làm điều đúng đắn."
             }
+          ],
+          "pat": [
+            "it's (not) right to do sth",
+            "it is right that...",
+            "be right to do sth"
           ]
         }
       ]
@@ -114,6 +150,21 @@
               "en": "Nothing is going right today.",
               "vi": "Hôm nay chẳng có gì suôn sẻ."
             }
+          ],
+          "pat": [
+            "get sth right",
+            "do sth right"
+          ],
+          "col": [
+            {
+              "t": "Động từ + right",
+              "w": [
+                "guess",
+                "spell sth",
+                "do sth",
+                "get sth"
+              ]
+            }
           ]
         },
         {
@@ -129,6 +180,17 @@
             {
               "en": "Look left and right before crossing.",
               "vi": "Nhìn trái phải trước khi sang đường."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + right",
+              "w": [
+                "turn",
+                "go",
+                "look",
+                "move"
+              ]
             }
           ]
         },
@@ -146,6 +208,11 @@
               "en": "The ball went right through the window.",
               "vi": "Quả bóng bay xuyên qua cửa sổ."
             }
+          ],
+          "pat": [
+            "right to the end/top/bottom",
+            "right through sth",
+            "right back"
           ]
         }
       ],
@@ -244,6 +311,11 @@
               "en": "You were in the right.",
               "vi": "Bạn mới là người đúng."
             }
+          ],
+          "pat": [
+            "right and wrong",
+            "know right from wrong",
+            "be in the right"
           ]
         }
       ]
@@ -265,6 +337,10 @@
               "en": "You're coming tomorrow, right?",
               "vi": "Mai bạn đến đúng không?"
             }
+          ],
+          "pat": [
+            "Right, let's start.",
+            "..., right?"
           ]
         }
       ]
@@ -288,6 +364,10 @@
               "en": "The boat righted itself after the wave.",
               "vi": "Con thuyền tự lấy lại thăng bằng sau con sóng."
             }
+          ],
+          "pat": [
+            "right a wrong",
+            "right itself"
           ]
         }
       ]

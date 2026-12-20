@@ -38,6 +38,11 @@
               "en": "Winters are cold in the north.",
               "vi": "Mùa đông ở miền Bắc lạnh."
             }
+          ],
+          "pat": [
+            "the north of + place",
+            "in the north",
+            "the far north"
           ]
         }
       ]
@@ -60,6 +65,18 @@
               "en": "A cold north wind was blowing.",
               "vi": "Một cơn gió bấc lạnh đang thổi."
             }
+          ],
+          "col": [
+            {
+              "t": "north + danh từ",
+              "w": [
+                "side",
+                "coast",
+                "wind",
+                "wall",
+                "bank"
+              ]
+            }
           ]
         }
       ]
@@ -80,6 +97,21 @@
             {
               "en": "The window faces north.",
               "vi": "Cửa sổ hướng về phía bắc."
+            }
+          ],
+          "pat": [
+            "north of + place"
+          ],
+          "col": [
+            {
+              "t": "Động từ + north",
+              "w": [
+                "go",
+                "drive",
+                "head",
+                "travel",
+                "face"
+              ]
             }
           ]
         }

@@ -48,6 +48,27 @@
               "en": "He never talks about his past.",
               "vi": "Anh ấy không bao giờ nói về quá khứ của mình."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + past",
+              "w": [
+                "dark",
+                "criminal",
+                "colourful",
+                "troubled",
+                "violent"
+              ]
+            },
+            {
+              "t": "Động từ + past",
+              "w": [
+                "forget",
+                "hide",
+                "escape",
+                "talk about"
+              ]
+            }
           ]
         },
         {
@@ -60,6 +81,21 @@
             {
               "en": "\"Went\" is the past of \"go\".",
               "vi": "\"Went\" là dạng quá khứ của \"go\"."
+            }
+          ],
+          "pat": [
+            "in the past (tense)"
+          ],
+          "col": [
+            {
+              "t": "past + danh từ",
+              "w": [
+                "tense",
+                "simple",
+                "continuous",
+                "perfect",
+                "participle"
+              ]
             }
           ]
         }
@@ -77,6 +113,18 @@
             {
               "en": "I've learned a lot from my past mistakes.",
               "vi": "Tôi đã học được nhiều từ những sai lầm trước đây."
+            }
+          ],
+          "col": [
+            {
+              "t": "past + danh từ",
+              "w": [
+                "experience",
+                "events",
+                "mistakes",
+                "achievements",
+                "generations"
+              ]
             }
           ]
         },
@@ -128,6 +176,22 @@
               "en": "It's already past midnight.",
               "vi": "Đã quá nửa đêm rồi."
             }
+          ],
+          "pat": [
+            "half past + hour",
+            "(a) quarter past + hour",
+            "past sb's bedtime"
+          ],
+          "col": [
+            {
+              "t": "past + danh từ",
+              "w": [
+                "midnight",
+                "noon",
+                "eight o'clock",
+                "bedtime"
+              ]
+            }
           ]
         },
         {
@@ -144,6 +208,10 @@
               "en": "She walked past me without saying hello.",
               "vi": "Cô ấy đi ngang qua tôi mà không chào."
             }
+          ],
+          "pat": [
+            "go/walk/drive past sth",
+            "just past sth"
           ]
         }
       ],
@@ -168,6 +236,19 @@
             {
               "en": "A bus went past without stopping.",
               "vi": "Một chiếc xe buýt chạy ngang qua không dừng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + past",
+              "w": [
+                "go",
+                "walk",
+                "run",
+                "drive",
+                "fly",
+                "rush"
+              ]
             }
           ]
         }

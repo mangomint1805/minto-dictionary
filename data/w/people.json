@@ -61,6 +61,21 @@
               "en": "The people voted for change.",
               "vi": "Người dân đã bỏ phiếu cho sự thay đổi."
             }
+          ],
+          "pat": [
+            "the people",
+            "the people of + place"
+          ],
+          "col": [
+            {
+              "t": "Động từ + the people",
+              "w": [
+                "represent",
+                "serve",
+                "lead",
+                "unite"
+              ]
+            }
           ]
         },
         {
@@ -77,6 +92,17 @@
             {
               "en": "The Hmong are a people of the mountains.",
               "vi": "Người H'Mông là một dân tộc vùng núi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + people(s)",
+              "w": [
+                "native",
+                "indigenous",
+                "ancient",
+                "nomadic"
+              ]
             }
           ]
         }
@@ -101,6 +127,9 @@
               "en": "Her stories are peopled with strange characters.",
               "vi": "Truyện của cô ấy đầy những nhân vật kỳ lạ."
             }
+          ],
+          "pat": [
+            "be peopled by/with sb"
           ]
         }
       ]

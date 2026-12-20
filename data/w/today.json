@@ -21,6 +21,25 @@
               "en": "It's very hot today.",
               "vi": "Hôm nay trời rất nóng."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + today",
+              "w": [
+                "arrive",
+                "start",
+                "finish",
+                "leave"
+              ]
+            },
+            {
+              "t": "today + cụm",
+              "w": [
+                "later today",
+                "earlier today",
+                "today only"
+              ]
+            }
           ]
         },
         {
@@ -32,6 +51,17 @@
             {
               "en": "Young people today spend a lot of time online.",
               "vi": "Giới trẻ ngày nay dành nhiều thời gian trên mạng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + today",
+              "w": [
+                "young people",
+                "children",
+                "society",
+                "the world"
+              ]
             }
           ]
         }
@@ -55,6 +85,10 @@
               "en": "Have you read today's newspaper?",
               "vi": "Anh đọc báo hôm nay chưa?"
             }
+          ],
+          "pat": [
+            "today's + noun",
+            "a week from today"
           ]
         },
         {
@@ -67,6 +101,22 @@
             {
               "en": "Today's computers are much faster.",
               "vi": "Máy tính ngày nay nhanh hơn nhiều."
+            }
+          ],
+          "pat": [
+            "today's + noun",
+            "from today"
+          ],
+          "col": [
+            {
+              "t": "today's + danh từ",
+              "w": [
+                "world",
+                "society",
+                "technology",
+                "children",
+                "market"
+              ]
             }
           ]
         }

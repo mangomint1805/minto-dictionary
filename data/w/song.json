@@ -58,6 +58,24 @@
               "en": "We woke up to the song of the birds.",
               "vi": "Chúng tôi thức dậy trong tiếng chim hót."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + song",
+              "w": [
+                "sweet",
+                "beautiful",
+                "loud"
+              ]
+            },
+            {
+              "t": "Danh từ + song",
+              "w": [
+                "bird",
+                "blackbird",
+                "morning"
+              ]
+            }
           ]
         },
         {
@@ -71,6 +89,10 @@
               "en": "Suddenly everyone burst into song.",
               "vi": "Bỗng nhiên mọi người cùng cất tiếng hát."
             }
+          ],
+          "pat": [
+            "burst into song",
+            "break into song"
           ]
         }
       ],

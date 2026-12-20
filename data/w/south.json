@@ -38,6 +38,20 @@
               "en": "She grew up in the south of Vietnam.",
               "vi": "Cô ấy lớn lên ở miền Nam Việt Nam."
             }
+          ],
+          "pat": [
+            "the south of + place",
+            "in the south"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + south",
+              "w": [
+                "deep",
+                "far",
+                "rural"
+              ]
+            }
           ]
         }
       ]
@@ -60,6 +74,18 @@
               "en": "A cold south wind was blowing.",
               "vi": "Một cơn gió nam lạnh đang thổi."
             }
+          ],
+          "col": [
+            {
+              "t": "south + danh từ",
+              "w": [
+                "coast",
+                "side",
+                "wall",
+                "wind",
+                "entrance"
+              ]
+            }
           ]
         }
       ]
@@ -80,6 +106,22 @@
             {
               "en": "The house faces south.",
               "vi": "Ngôi nhà quay mặt về hướng nam."
+            }
+          ],
+          "pat": [
+            "south of + place",
+            "head/go/move south"
+          ],
+          "col": [
+            {
+              "t": "Động từ + south",
+              "w": [
+                "go",
+                "head",
+                "drive",
+                "fly",
+                "face"
+              ]
             }
           ]
         }

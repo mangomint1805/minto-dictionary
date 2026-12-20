@@ -55,6 +55,9 @@
               "en": "We travelled 500 kilometres in one day.",
               "vi": "Chúng tôi đi 500 cây số trong một ngày."
             }
+          ],
+          "pat": [
+            "travel + distance (travel 500 km)"
           ]
         },
         {
@@ -71,6 +74,29 @@
             {
               "en": "News travels fast in a small town.",
               "vi": "Tin tức lan nhanh ở một thị trấn nhỏ."
+            }
+          ],
+          "pat": [
+            "travel at + speed",
+            "travel through/along sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + travel",
+              "w": [
+                "light",
+                "sound",
+                "news",
+                "information"
+              ]
+            },
+            {
+              "t": "travel + trạng từ",
+              "w": [
+                "fast",
+                "quickly",
+                "slowly"
+              ]
             }
           ]
         }

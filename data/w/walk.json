@@ -68,6 +68,16 @@
               "en": "She walks her dog twice a day.",
               "vi": "Cô ấy dắt chó đi dạo hai lần một ngày."
             }
+          ],
+          "col": [
+            {
+              "t": "walk + danh từ",
+              "w": [
+                "the dog",
+                "a horse",
+                "the pet"
+              ]
+            }
           ]
         },
         {
@@ -81,6 +91,10 @@
               "en": "If they don't pay me more, I'll walk.",
               "vi": "Nếu họ không trả thêm, tôi sẽ nghỉ."
             }
+          ],
+          "pat": [
+            "walk out (of sth)",
+            "walk off the job"
           ]
         }
       ],
@@ -158,6 +172,17 @@
               "en": "There are many beautiful walks around the lake.",
               "vi": "Có nhiều cung đường đi bộ đẹp quanh hồ."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + walk",
+              "w": [
+                "beautiful",
+                "coastal",
+                "riverside",
+                "long"
+              ]
+            }
           ]
         },
         {
@@ -170,6 +195,17 @@
             {
               "en": "I recognized him by his walk.",
               "vi": "Tôi nhận ra anh ấy nhờ dáng đi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + walk",
+              "w": [
+                "slow",
+                "fast",
+                "funny",
+                "strange"
+              ]
             }
           ]
         }

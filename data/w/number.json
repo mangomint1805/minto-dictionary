@@ -81,6 +81,22 @@
               "en": "Look at question number 4.",
               "vi": "Xem câu số 4."
             }
+          ],
+          "pat": [
+            "number + figure (number 5)",
+            "room/bus/page + number"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + number",
+              "w": [
+                "room",
+                "house",
+                "page",
+                "bus",
+                "seat"
+              ]
+            }
           ]
         },
         {
@@ -141,6 +157,17 @@
               "en": "Her last number was beautiful.",
               "vi": "Tiết mục cuối của cô ấy rất hay."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + number",
+              "w": [
+                "opening",
+                "closing",
+                "musical",
+                "dance"
+              ]
+            }
           ]
         }
       ],
@@ -178,6 +205,10 @@
               "en": "The seats are numbered 1 to 50.",
               "vi": "Ghế được đánh số từ 1 đến 50."
             }
+          ],
+          "pat": [
+            "number sth (from 1 to 10)",
+            "be numbered"
           ]
         },
         {
@@ -195,6 +226,10 @@
               "en": "Her fans number in the millions.",
               "vi": "Người hâm mộ của cô ấy lên tới hàng triệu."
             }
+          ],
+          "pat": [
+            "number + figure (The crowd numbered 5,000.)",
+            "number in the thousands/hundreds"
           ]
         }
       ]

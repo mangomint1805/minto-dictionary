@@ -52,6 +52,29 @@
               "en": "Let's meet in town.",
               "vi": "Gặp nhau ở trung tâm nhé."
             }
+          ],
+          "pat": [
+            "go into town",
+            "in town"
+          ],
+          "col": [
+            {
+              "t": "Động từ + town",
+              "w": [
+                "go into",
+                "drive into",
+                "walk into",
+                "head into"
+              ]
+            },
+            {
+              "t": "town + danh từ",
+              "w": [
+                "centre",
+                "hall",
+                "square"
+              ]
+            }
           ]
         },
         {
@@ -64,6 +87,16 @@
             {
               "en": "The whole town came to watch the festival.",
               "vi": "Cả thị trấn kéo đến xem lễ hội."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + town",
+              "w": [
+                "the whole",
+                "the entire",
+                "the local"
+              ]
             }
           ]
         }

@@ -56,6 +56,20 @@
               "en": "The holiday house sleeps up to eight.",
               "vi": "Căn nhà nghỉ dưỡng đủ chỗ ngủ cho tối đa tám người."
             }
+          ],
+          "pat": [
+            "sleep + number"
+          ],
+          "col": [
+            {
+              "t": "sleep + số",
+              "w": [
+                "two",
+                "four",
+                "six",
+                "eight"
+              ]
+            }
           ]
         }
       ],

@@ -22,6 +22,27 @@
               "en": "The walls are painted white.",
               "vi": "Tường được sơn màu trắng."
             }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ/tính từ + white",
+              "w": [
+                "pure",
+                "bright",
+                "brilliant",
+                "snowy"
+              ]
+            },
+            {
+              "t": "white + danh từ",
+              "w": [
+                "shirt",
+                "wall",
+                "paper",
+                "hair",
+                "sand"
+              ]
+            }
           ]
         },
         {
@@ -33,6 +54,17 @@
             {
               "en": "The study included both white and black students.",
               "vi": "Nghiên cứu gồm cả học sinh da trắng và da đen."
+            }
+          ],
+          "col": [
+            {
+              "t": "white + danh từ",
+              "w": [
+                "people",
+                "man",
+                "woman",
+                "community"
+              ]
             }
           ]
         },
@@ -99,6 +131,10 @@
               "en": "The bride was dressed in white.",
               "vi": "Cô dâu mặc đồ trắng."
             }
+          ],
+          "pat": [
+            "in white",
+            "dressed in white"
           ]
         },
         {
@@ -112,6 +148,10 @@
               "en": "Mix the egg whites with sugar.",
               "vi": "Trộn lòng trắng trứng với đường."
             }
+          ],
+          "pat": [
+            "the white(s) of an egg",
+            "egg white"
           ]
         }
       ],

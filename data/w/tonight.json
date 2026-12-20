@@ -21,6 +21,17 @@
               "en": "It will be cold tonight.",
               "vi": "Đêm nay trời sẽ lạnh."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + tonight",
+              "w": [
+                "go out",
+                "stay in",
+                "leave",
+                "come"
+              ]
+            }
           ]
         }
       ]
@@ -42,6 +53,21 @@
             {
               "en": "Have you seen tonight's news?",
               "vi": "Bạn đã xem bản tin tối nay chưa?"
+            }
+          ],
+          "pat": [
+            "tonight's + noun"
+          ],
+          "col": [
+            {
+              "t": "tonight's + danh từ",
+              "w": [
+                "dinner",
+                "party",
+                "game",
+                "show",
+                "news"
+              ]
             }
           ]
         }

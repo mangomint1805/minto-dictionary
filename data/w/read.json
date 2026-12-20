@@ -83,6 +83,10 @@
               "en": "The sign reads 'No entry'.",
               "vi": "Biển ghi 'Cấm vào'."
             }
+          ],
+          "pat": [
+            "sth reads + quoted words",
+            "sth reads + number"
           ]
         },
         {
@@ -100,6 +104,22 @@
               "en": "How do you read the situation?",
               "vi": "Anh hiểu tình hình thế nào?"
             }
+          ],
+          "pat": [
+            "read sth as sth",
+            "read sb's mind"
+          ],
+          "col": [
+            {
+              "t": "read + danh từ",
+              "w": [
+                "the situation",
+                "the signs",
+                "sb's mind",
+                "body language",
+                "sb's face"
+              ]
+            }
           ]
         },
         {
@@ -112,6 +132,20 @@
             {
               "en": "She read history at Oxford.",
               "vi": "Cô ấy học ngành lịch sử ở Oxford."
+            }
+          ],
+          "pat": [
+            "read sth at university"
+          ],
+          "col": [
+            {
+              "t": "read + danh từ",
+              "w": [
+                "law",
+                "history",
+                "medicine",
+                "English"
+              ]
             }
           ]
         }

@@ -56,6 +56,24 @@
               "en": "The author gave a reading from her new book.",
               "vi": "Tác giả đọc một đoạn trong cuốn sách mới."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + reading",
+              "w": [
+                "poetry",
+                "book",
+                "public"
+              ]
+            },
+            {
+              "t": "Động từ + reading",
+              "w": [
+                "give",
+                "attend",
+                "hold"
+              ]
+            }
           ]
         },
         {
@@ -69,6 +87,20 @@
               "en": "My reading of the situation is different from yours.",
               "vi": "Cách tôi hiểu tình hình khác bạn."
             }
+          ],
+          "pat": [
+            "sb's reading of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + reading",
+              "w": [
+                "close",
+                "careful",
+                "different",
+                "literal"
+              ]
+            }
           ]
         },
         {
@@ -81,6 +113,25 @@
             {
               "en": "Take a meter reading every month.",
               "vi": "Ghi chỉ số công tơ hằng tháng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + reading",
+              "w": [
+                "take",
+                "record",
+                "give",
+                "check"
+              ]
+            },
+            {
+              "t": "Danh từ + reading",
+              "w": [
+                "meter",
+                "temperature",
+                "pressure"
+              ]
             }
           ]
         }

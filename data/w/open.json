@@ -48,6 +48,12 @@
               "en": "The shop is open until 10 p.m.",
               "vi": "Cửa hàng mở tới 10 giờ tối."
             }
+          ],
+          "pat": [
+            "be open",
+            "open from … to …",
+            "open late",
+            "open 24 hours"
           ]
         },
         {
@@ -190,6 +196,22 @@
               "en": "A new café opened last week.",
               "vi": "Một quán cà phê mới khai trương tuần trước."
             }
+          ],
+          "pat": [
+            "open at + time",
+            "open on + day"
+          ],
+          "col": [
+            {
+              "t": "open + danh từ",
+              "w": [
+                "shop",
+                "restaurant",
+                "office",
+                "store",
+                "branch"
+              ]
+            }
           ]
         },
         {
@@ -202,6 +224,19 @@
             {
               "en": "Open the file and click 'Print'.",
               "vi": "Mở tệp và bấm 'In'."
+            }
+          ],
+          "col": [
+            {
+              "t": "open + danh từ",
+              "w": [
+                "file",
+                "document",
+                "app",
+                "program",
+                "link",
+                "attachment"
+              ]
             }
           ]
         },
@@ -236,6 +271,9 @@
               "en": "I'd like to open a bank account.",
               "vi": "Tôi muốn mở tài khoản ngân hàng."
             }
+          ],
+          "pat": [
+            "open an account (with/at a bank)"
           ]
         }
       ],
@@ -261,6 +299,19 @@
             {
               "en": "the Australian Open",
               "vi": "Giải quần vợt Úc mở rộng"
+            }
+          ],
+          "pat": [
+            "the + place + Open (the US Open)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + Open",
+              "w": [
+                "win",
+                "play in",
+                "enter"
+              ]
             }
           ]
         }

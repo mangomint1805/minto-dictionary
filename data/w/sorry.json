@@ -82,6 +82,21 @@
               "en": "The house was in a sorry state.",
               "vi": "Ngôi nhà trong tình trạng thảm hại."
             }
+          ],
+          "pat": [
+            "a sorry + noun",
+            "in a sorry state"
+          ],
+          "col": [
+            {
+              "t": "sorry + danh từ",
+              "w": [
+                "state",
+                "sight",
+                "tale",
+                "mess"
+              ]
+            }
           ]
         }
       ]
@@ -103,6 +118,22 @@
               "en": "Sorry for the delay.",
               "vi": "Xin lỗi vì sự chậm trễ."
             }
+          ],
+          "pat": [
+            "Sorry (that) …",
+            "Sorry for/about sth",
+            "Sorry I'm late."
+          ],
+          "col": [
+            {
+              "t": "Từ nhấn + sorry",
+              "w": [
+                "so",
+                "really",
+                "very",
+                "terribly"
+              ]
+            }
           ]
         },
         {
@@ -115,6 +146,10 @@
               "en": "Sorry? Could you say that again?",
               "vi": "Xin lỗi, bạn nhắc lại được không?"
             }
+          ],
+          "pat": [
+            "Sorry?",
+            "Sorry, what did you say?"
           ]
         },
         {
@@ -127,6 +162,9 @@
               "en": "Turn left – sorry, I mean right.",
               "vi": "Rẽ trái – à nhầm, ý tôi là rẽ phải."
             }
+          ],
+          "pat": [
+            "…, sorry, I mean …"
           ]
         }
       ],

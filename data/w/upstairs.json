@@ -50,6 +50,18 @@
               "en": "Our upstairs neighbours have a new baby.",
               "vi": "Hàng xóm tầng trên nhà tôi vừa có em bé."
             }
+          ],
+          "col": [
+            {
+              "t": "upstairs + danh từ",
+              "w": [
+                "bathroom",
+                "bedroom",
+                "room",
+                "window",
+                "neighbour"
+              ]
+            }
           ]
         }
       ],
@@ -70,6 +82,9 @@
               "en": "The upstairs of the house needs painting.",
               "vi": "Tầng trên của ngôi nhà cần sơn lại."
             }
+          ],
+          "pat": [
+            "the upstairs"
           ]
         }
       ]

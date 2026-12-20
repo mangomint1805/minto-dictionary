@@ -21,6 +21,24 @@
               "en": "This is my second visit to Hue.",
               "vi": "Đây là lần thứ hai tôi đến Huế."
             }
+          ],
+          "pat": [
+            "the second + noun",
+            "second only to sb/sth",
+            "the second + superlative (the second biggest)"
+          ],
+          "col": [
+            {
+              "t": "second + danh từ",
+              "w": [
+                "time",
+                "place",
+                "floor",
+                "half",
+                "year",
+                "prize"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +54,22 @@
             {
               "en": "English is my second language.",
               "vi": "Tiếng Anh là ngôn ngữ thứ hai của tôi."
+            }
+          ],
+          "pat": [
+            "a second + noun"
+          ],
+          "col": [
+            {
+              "t": "a second + danh từ",
+              "w": [
+                "chance",
+                "language",
+                "opinion",
+                "job",
+                "home",
+                "car"
+              ]
             }
           ]
         }
@@ -79,6 +113,30 @@
               "en": "There are 60 seconds in a minute.",
               "vi": "Một phút có 60 giây."
             }
+          ],
+          "pat": [
+            "… seconds later",
+            "in … seconds",
+            "every second"
+          ],
+          "col": [
+            {
+              "t": "Số / tính từ + seconds",
+              "w": [
+                "ten",
+                "thirty",
+                "a few",
+                "several"
+              ]
+            },
+            {
+              "t": "seconds + trạng từ",
+              "w": [
+                "later",
+                "ago",
+                "left"
+              ]
+            }
           ]
         },
         {
@@ -118,6 +176,16 @@
               "en": "The shop sells factory seconds.",
               "vi": "Cửa hàng bán hàng lỗi từ nhà máy."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + seconds",
+              "w": [
+                "sell",
+                "buy",
+                "sort out"
+              ]
+            }
           ]
         },
         {
@@ -134,6 +202,21 @@
             {
               "en": "The soup was so good that everyone wanted seconds.",
               "vi": "Súp ngon đến mức ai cũng muốn ăn thêm."
+            }
+          ],
+          "pat": [
+            "have seconds",
+            "ask for / go back for seconds"
+          ],
+          "col": [
+            {
+              "t": "Động từ + seconds",
+              "w": [
+                "have",
+                "want",
+                "ask for",
+                "go back for"
+              ]
             }
           ]
         }
@@ -156,6 +239,9 @@
               "en": "Second, we need more volunteers.",
               "vi": "Thứ hai, chúng ta cần thêm tình nguyện viên."
             }
+          ],
+          "pat": [
+            "First(ly), … Second(ly), …"
           ]
         }
       ]
@@ -178,6 +264,20 @@
             {
               "en": "The proposal was seconded by Ms Lan.",
               "vi": "Đề xuất được cô Lan tán thành."
+            }
+          ],
+          "pat": [
+            "second a motion/proposal"
+          ],
+          "col": [
+            {
+              "t": "second + danh từ",
+              "w": [
+                "a motion",
+                "a proposal",
+                "a suggestion",
+                "an idea"
+              ]
             }
           ]
         }

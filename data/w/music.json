@@ -61,6 +61,26 @@
               "en": "We have music on Tuesdays.",
               "vi": "Chúng tôi có tiết âm nhạc vào thứ Ba."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + music",
+              "w": [
+                "study",
+                "teach",
+                "learn"
+              ]
+            },
+            {
+              "t": "music + danh từ",
+              "w": [
+                "teacher",
+                "lesson",
+                "class",
+                "school",
+                "degree"
+              ]
+            }
           ]
         },
         {
@@ -74,6 +94,10 @@
               "en": "Can you read music?",
               "vi": "Bạn đọc được nốt nhạc không?"
             }
+          ],
+          "pat": [
+            "read music",
+            "can't read music"
           ]
         }
       ],

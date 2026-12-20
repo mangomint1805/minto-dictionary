@@ -64,6 +64,25 @@
               "en": "The newspaper was sold to a new owner.",
               "vi": "Tòa soạn báo đã được bán cho chủ mới."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + newspaper",
+              "w": [
+                "work for",
+                "write for",
+                "own",
+                "run"
+              ]
+            },
+            {
+              "t": "Tính từ + newspaper",
+              "w": [
+                "local",
+                "national",
+                "daily"
+              ]
+            }
           ]
         },
         {
@@ -81,6 +100,10 @@
               "en": "a pile of old newspaper",
               "vi": "một chồng giấy báo cũ"
             }
+          ],
+          "pat": [
+            "wrap sth in newspaper",
+            "a sheet/piece of newspaper"
           ]
         }
       ]

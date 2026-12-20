@@ -25,6 +25,11 @@
               "en": "This is our teacher, Mr Quang.",
               "vi": "Đây là thầy Quang, giáo viên của chúng tôi."
             }
+          ],
+          "pat": [
+            "our + noun",
+            "our own + noun",
+            "a friend of ours"
           ]
         },
         {
@@ -41,6 +46,18 @@
               "en": "Our customer service team is available 24 hours a day.",
               "vi": "Bộ phận chăm sóc khách hàng của chúng tôi làm việc 24 giờ mỗi ngày."
             }
+          ],
+          "col": [
+            {
+              "t": "our + danh từ",
+              "w": [
+                "customers",
+                "staff",
+                "products",
+                "company",
+                "team"
+              ]
+            }
           ]
         },
         {
@@ -56,6 +73,17 @@
             {
               "en": "Sleep is important for our health.",
               "vi": "Giấc ngủ quan trọng đối với sức khỏe của chúng ta."
+            }
+          ],
+          "col": [
+            {
+              "t": "our + danh từ",
+              "w": [
+                "planet",
+                "society",
+                "world",
+                "health"
+              ]
             }
           ]
         }

@@ -67,6 +67,22 @@
               "en": "The ship entered Vietnamese waters.",
               "vi": "Con tàu đi vào lãnh hải Việt Nam."
             }
+          ],
+          "pat": [
+            "in/on/by the water",
+            "in Vietnamese/international waters"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + water(s)",
+              "w": [
+                "deep",
+                "shallow",
+                "open",
+                "coastal",
+                "calm"
+              ]
+            }
           ]
         }
       ],
@@ -106,6 +122,17 @@
               "en": "Don't forget to water the plants.",
               "vi": "Đừng quên tưới cây nhé."
             }
+          ],
+          "col": [
+            {
+              "t": "water + danh từ",
+              "w": [
+                "the plants",
+                "the garden",
+                "the flowers",
+                "the lawn"
+              ]
+            }
           ]
         },
         {
@@ -123,6 +150,10 @@
               "en": "The smell of the food made my mouth water.",
               "vi": "Mùi thức ăn làm tôi chảy nước miếng."
             }
+          ],
+          "pat": [
+            "sth makes your eyes water",
+            "sth makes your mouth water"
           ]
         }
       ],

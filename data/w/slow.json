@@ -66,6 +66,9 @@
               "en": "That clock is always slow.",
               "vi": "Cái đồng hồ đó lúc nào cũng chạy chậm."
             }
+          ],
+          "pat": [
+            "be + time + slow"
           ]
         },
         {
@@ -82,6 +85,26 @@
               "en": "It's been a slow day at the office.",
               "vi": "Hôm nay ở văn phòng khá nhàn."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + slow",
+              "w": [
+                "business",
+                "sales",
+                "trade",
+                "the market"
+              ]
+            },
+            {
+              "t": "slow + danh từ",
+              "w": [
+                "day",
+                "season",
+                "week",
+                "period"
+              ]
+            }
           ]
         },
         {
@@ -97,6 +120,20 @@
             {
               "en": "I was slow to realize what was happening.",
               "vi": "Tôi chậm nhận ra chuyện gì đang xảy ra."
+            }
+          ],
+          "pat": [
+            "slow to understand sth",
+            "slow at sth"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + slow",
+              "w": [
+                "a bit",
+                "a little",
+                "rather"
+              ]
             }
           ]
         }
@@ -154,6 +191,21 @@
             {
               "en": "Drive slow near the school.",
               "vi": "Lái chậm gần trường học."
+            }
+          ],
+          "pat": [
+            "go slow",
+            "drive slow"
+          ],
+          "col": [
+            {
+              "t": "Động từ + slow",
+              "w": [
+                "go",
+                "drive",
+                "walk",
+                "talk"
+              ]
             }
           ]
         }

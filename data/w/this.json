@@ -26,6 +26,18 @@
               "en": "Can you sign this form, please?",
               "vi": "Bạn ký vào mẫu đơn này giúp tôi nhé?"
             }
+          ],
+          "col": [
+            {
+              "t": "this + danh từ",
+              "w": [
+                "one",
+                "way",
+                "side",
+                "seat",
+                "time"
+              ]
+            }
           ]
         },
         {
@@ -75,6 +87,18 @@
               "en": "We discussed this idea at the meeting.",
               "vi": "Chúng tôi đã thảo luận ý tưởng này tại cuộc họp."
             }
+          ],
+          "col": [
+            {
+              "t": "this + danh từ",
+              "w": [
+                "problem",
+                "idea",
+                "issue",
+                "question",
+                "matter"
+              ]
+            }
           ]
         }
       ]
@@ -120,6 +144,11 @@
               "en": "Who told you this?",
               "vi": "Ai đã nói với bạn chuyện này?"
             }
+          ],
+          "pat": [
+            "This is sth.",
+            "This means (that)…",
+            "like this"
           ]
         }
       ]

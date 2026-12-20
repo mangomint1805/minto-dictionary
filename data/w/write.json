@@ -105,6 +105,21 @@
               "en": "He wrote a cheque for $200.",
               "vi": "Ông ấy viết tấm séc 200 đô."
             }
+          ],
+          "pat": [
+            "write sb a cheque/prescription",
+            "write (out) a cheque for + amount"
+          ],
+          "col": [
+            {
+              "t": "write + danh từ",
+              "w": [
+                "a cheque",
+                "a prescription",
+                "a receipt",
+                "a note"
+              ]
+            }
           ]
         },
         {
@@ -117,6 +132,17 @@
             {
               "en": "She writes code for a game company.",
               "vi": "Cô ấy viết code cho một công ty game."
+            }
+          ],
+          "col": [
+            {
+              "t": "write + danh từ",
+              "w": [
+                "code",
+                "a program",
+                "software",
+                "an app"
+              ]
             }
           ]
         }

@@ -45,6 +45,32 @@
               "en": "You should see a doctor.",
               "vi": "Bạn nên đi khám bác sĩ."
             }
+          ],
+          "pat": [
+            "see sb about sth",
+            "go and see sb",
+            "come to see sb"
+          ],
+          "col": [
+            {
+              "t": "see + danh từ",
+              "w": [
+                "a doctor",
+                "a friend",
+                "the manager",
+                "a lawyer"
+              ]
+            },
+            {
+              "t": "see sb + trạng từ",
+              "w": [
+                "again",
+                "soon",
+                "later",
+                "often",
+                "tomorrow"
+              ]
+            }
           ]
         },
         {
@@ -61,6 +87,23 @@
             {
               "en": "We saw a play at the theatre.",
               "vi": "Chúng tôi xem một vở kịch ở nhà hát."
+            }
+          ],
+          "pat": [
+            "go to see sth",
+            "see sth on TV"
+          ],
+          "col": [
+            {
+              "t": "see + danh từ",
+              "w": [
+                "a film",
+                "a movie",
+                "a play",
+                "a show",
+                "a game",
+                "a match"
+              ]
             }
           ]
         },
@@ -128,6 +171,43 @@
           ]
         },
         {
+          "gw": "EXPERIENCE",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "(of a time or place) to be the time or place when or where something happens",
+          "vi": "chứng kiến, diễn ra (dùng với năm, thời kỳ, nơi chốn làm chủ ngữ)",
+          "ex": [
+            {
+              "en": "The last ten years have seen huge changes in how people shop.",
+              "vi": "Mười năm qua đã chứng kiến những thay đổi lớn trong cách mọi người mua sắm."
+            },
+            {
+              "en": "2020 saw a sharp fall in the number of tourists.",
+              "vi": "Năm 2020 số lượng khách du lịch giảm mạnh."
+            },
+            {
+              "en": "This stadium has seen many famous matches.",
+              "vi": "Sân vận động này đã chứng kiến nhiều trận đấu nổi tiếng."
+            }
+          ],
+          "pat": [
+            "year/period/place + see + sth"
+          ],
+          "col": [
+            {
+              "t": "see + danh từ",
+              "w": [
+                "a rise",
+                "a fall",
+                "an increase",
+                "a decline",
+                "a change",
+                "growth"
+              ]
+            }
+          ]
+        },
+        {
           "gw": "ROMANCE",
           "lv": "B2",
           "gram": "[T]",
@@ -142,6 +222,11 @@
               "en": "They've been seeing each other for a year.",
               "vi": "Họ hẹn hò được một năm rồi."
             }
+          ],
+          "pat": [
+            "be seeing sb",
+            "see each other",
+            "be seeing someone"
           ]
         },
         {

@@ -79,6 +79,22 @@
               "en": "He's a second-year student.",
               "vi": "Cậu ấy là sinh viên năm hai."
             }
+          ],
+          "pat": [
+            "be in Year + number",
+            "a first-year/second-year student",
+            "the school/academic year"
+          ],
+          "col": [
+            {
+              "t": "Từ đi kèm + year",
+              "w": [
+                "school",
+                "academic",
+                "first",
+                "final"
+              ]
+            }
           ]
         },
         {
@@ -96,6 +112,12 @@
               "en": "It took years to build the bridge.",
               "vi": "Phải mất nhiều năm mới xây xong cây cầu."
             }
+          ],
+          "pat": [
+            "for years",
+            "in years",
+            "years ago",
+            "years later"
           ]
         }
       ],

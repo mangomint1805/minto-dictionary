@@ -21,6 +21,26 @@
               "en": "Let's have dinner together.",
               "vi": "Cùng ăn tối nhé."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + together",
+              "w": [
+                "live",
+                "work",
+                "go",
+                "study",
+                "play"
+              ]
+            },
+            {
+              "t": "trạng từ + together",
+              "w": [
+                "closely",
+                "happily",
+                "peacefully"
+              ]
+            }
           ]
         },
         {
@@ -37,6 +57,18 @@
               "en": "Put the two tables together.",
               "vi": "Ghép hai cái bàn lại."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + together",
+              "w": [
+                "mix",
+                "put",
+                "add",
+                "join",
+                "tie"
+              ]
+            }
           ]
         },
         {
@@ -49,6 +81,9 @@
               "en": "Don't all talk together!",
               "vi": "Đừng nói cùng lúc!"
             }
+          ],
+          "pat": [
+            "all together"
           ]
         },
         {
@@ -60,6 +95,21 @@
             {
               "en": "They've been together for five years.",
               "vi": "Họ yêu nhau năm năm rồi."
+            }
+          ],
+          "pat": [
+            "be together",
+            "get back together"
+          ],
+          "col": [
+            {
+              "t": "Động từ + together",
+              "w": [
+                "be",
+                "stay",
+                "get back",
+                "live"
+              ]
             }
           ]
         }
@@ -98,6 +148,10 @@
               "en": "She seems very together.",
               "vi": "Cô ấy trông rất điềm tĩnh, chỉn chu."
             }
+          ],
+          "pat": [
+            "get it together",
+            "have it all together"
           ]
         }
       ]

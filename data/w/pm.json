@@ -25,6 +25,10 @@
               "en": "Our flight lands at 11:45 pm local time.",
               "vi": "Chuyến bay của chúng tôi hạ cánh lúc 11 giờ 45 tối giờ địa phương."
             }
+          ],
+          "pat": [
+            "at + time + pm",
+            "from + time + to + time + pm"
           ]
         }
       ]
@@ -46,6 +50,19 @@
             {
               "en": "Reporters waited outside to ask the PM about the new tax.",
               "vi": "Phóng viên đứng chờ bên ngoài để hỏi thủ tướng về khoản thuế mới."
+            }
+          ],
+          "pat": [
+            "the PM"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + PM",
+              "w": [
+                "former",
+                "new",
+                "current"
+              ]
             }
           ]
         }

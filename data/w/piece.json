@@ -146,6 +146,25 @@
               "en": "You lost a piece – it's my turn.",
               "vi": "Bạn mất một quân rồi – đến lượt tôi."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + piece",
+              "w": [
+                "chess",
+                "jigsaw",
+                "puzzle",
+                "game"
+              ]
+            },
+            {
+              "t": "Động từ + piece",
+              "w": [
+                "move",
+                "take",
+                "lose"
+              ]
+            }
           ]
         },
         {
@@ -163,6 +182,10 @@
               "en": "He found a ten-pence piece on the floor.",
               "vi": "Anh ấy nhặt được đồng mười xu trên sàn."
             }
+          ],
+          "pat": [
+            "a 50p/10p piece",
+            "a ten-cent piece"
           ]
         }
       ],

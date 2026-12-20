@@ -105,6 +105,19 @@
               "en": "The head spoke to the whole school.",
               "vi": "Thầy hiệu trưởng phát biểu trước toàn trường."
             }
+          ],
+          "pat": [
+            "the whole school"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + school",
+              "w": [
+                "whole",
+                "entire",
+                "rest of the"
+              ]
+            }
           ]
         },
         {
@@ -121,6 +134,20 @@
             {
               "en": "A school of fish swam past the boat.",
               "vi": "Một đàn cá bơi qua thuyền."
+            }
+          ],
+          "pat": [
+            "a school of + noun"
+          ],
+          "col": [
+            {
+              "t": "a school of + danh từ",
+              "w": [
+                "fish",
+                "dolphins",
+                "whales",
+                "tuna"
+              ]
             }
           ]
         }
@@ -159,6 +186,11 @@
               "en": "He was schooled in good manners.",
               "vi": "Anh ấy được dạy dỗ phép lịch sự."
             }
+          ],
+          "pat": [
+            "be schooled at home",
+            "be schooled in sth",
+            "school sb in sth"
           ]
         }
       ]

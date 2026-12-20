@@ -67,6 +67,22 @@
               "en": "Many ships cross the East Sea.",
               "vi": "Nhiều tàu thuyền đi qua Biển Đông."
             }
+          ],
+          "pat": [
+            "the + name + Sea"
+          ],
+          "col": [
+            {
+              "t": "Tên biển (the … Sea)",
+              "w": [
+                "Red",
+                "Black",
+                "Mediterranean",
+                "North",
+                "South China",
+                "Dead"
+              ]
+            }
           ]
         },
         {

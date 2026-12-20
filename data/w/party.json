@@ -86,6 +86,20 @@
               "en": "Table for a party of six, please.",
               "vi": "Cho một bàn sáu người."
             }
+          ],
+          "pat": [
+            "a party of + number"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + party",
+              "w": [
+                "search",
+                "rescue",
+                "hunting",
+                "wedding"
+              ]
+            }
           ]
         },
         {
@@ -136,6 +150,20 @@
             {
               "en": "They partied all night.",
               "vi": "Họ quẩy cả đêm."
+            }
+          ],
+          "pat": [
+            "party with sb"
+          ],
+          "col": [
+            {
+              "t": "party + trạng từ",
+              "w": [
+                "all night",
+                "hard",
+                "late",
+                "until dawn"
+              ]
             }
           ]
         }

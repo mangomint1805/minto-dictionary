@@ -44,6 +44,10 @@
               "en": "Don't worry, the driver is okay.",
               "vi": "Đừng lo, tài xế không sao cả."
             }
+          ],
+          "pat": [
+            "Are you okay?",
+            "be/feel/look okay"
           ]
         }
       ]
@@ -65,6 +69,11 @@
               "en": "Okay, I'll call you later.",
               "vi": "Được rồi, lát nữa tôi gọi cho bạn."
             }
+          ],
+          "pat": [
+            "Okay, …",
+            "Okay?",
+            "Okay then."
           ]
         },
         {
@@ -81,6 +90,11 @@
               "en": "Okay, so what's the next step?",
               "vi": "Rồi, vậy bước tiếp theo là gì?"
             }
+          ],
+          "pat": [
+            "Okay, so …",
+            "Okay, let's + verb",
+            "Okay, everyone, …"
           ]
         }
       ]
@@ -101,6 +115,17 @@
             {
               "en": "The printer is working okay now.",
               "vi": "Giờ máy in chạy ổn rồi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + okay",
+              "w": [
+                "do",
+                "go",
+                "work",
+                "sleep"
+              ]
             }
           ]
         }

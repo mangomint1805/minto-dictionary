@@ -45,6 +45,22 @@
               "en": "Some shops close early on Sundays.",
               "vi": "Một số cửa hàng đóng cửa sớm vào Chủ nhật."
             }
+          ],
+          "pat": [
+            "some + plural noun …, (and) others …",
+            "some people …"
+          ],
+          "col": [
+            {
+              "t": "some + danh từ",
+              "w": [
+                "people",
+                "students",
+                "children",
+                "days",
+                "places"
+              ]
+            }
           ]
         },
         {
@@ -79,6 +95,22 @@
             {
               "en": "He has worked here for some years.",
               "vi": "Anh ấy đã làm ở đây được khá nhiều năm."
+            }
+          ],
+          "pat": [
+            "for some time",
+            "some time ago",
+            "at some length"
+          ],
+          "col": [
+            {
+              "t": "some + danh từ",
+              "w": [
+                "time",
+                "distance",
+                "length",
+                "years"
+              ]
             }
           ]
         }
@@ -126,6 +158,9 @@
               "en": "The village is some 20 kilometres from the city.",
               "vi": "Ngôi làng cách thành phố chừng 20 ki-lô-mét."
             }
+          ],
+          "pat": [
+            "some + number"
           ]
         }
       ]

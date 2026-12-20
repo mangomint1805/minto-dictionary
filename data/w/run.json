@@ -68,6 +68,23 @@
               "en": "The trains aren't running today.",
               "vi": "Hôm nay tàu không chạy."
             }
+          ],
+          "pat": [
+            "run from A to B",
+            "run every + time",
+            "run between A and B"
+          ],
+          "col": [
+            {
+              "t": "run + trạng từ",
+              "w": [
+                "late",
+                "on time",
+                "every hour",
+                "daily",
+                "smoothly"
+              ]
+            }
           ]
         },
         {
@@ -104,6 +121,22 @@
             {
               "en": "The road runs along the river.",
               "vi": "Con đường chạy dọc bờ sông."
+            }
+          ],
+          "pat": [
+            "run for + time",
+            "run until/till + time",
+            "run from … to …"
+          ],
+          "col": [
+            {
+              "t": "run + trạng từ",
+              "w": [
+                "smoothly",
+                "late",
+                "over (time)",
+                "for weeks"
+              ]
             }
           ]
         },
@@ -265,6 +298,26 @@
             {
               "en": "He scored two runs.",
               "vi": "Anh ấy ghi hai điểm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + run",
+              "w": [
+                "score",
+                "make",
+                "get",
+                "concede"
+              ]
+            },
+            {
+              "t": "Tính từ / danh từ + run",
+              "w": [
+                "home",
+                "winning",
+                "quick",
+                "single"
+              ]
             }
           ]
         }

@@ -84,6 +84,27 @@
               "en": "It's a quiet part of town.",
               "vi": "Đó là một khu yên tĩnh của thị trấn."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + part",
+              "w": [
+                "northern",
+                "southern",
+                "eastern",
+                "western",
+                "remote"
+              ]
+            },
+            {
+              "t": "part of + danh từ",
+              "w": [
+                "the country",
+                "the city",
+                "the world",
+                "the town"
+              ]
+            }
           ]
         },
         {
@@ -122,6 +143,30 @@
             {
               "en": "I have to learn my part by Monday.",
               "vi": "Tôi phải thuộc lời thoại vai mình trước thứ Hai."
+            }
+          ],
+          "pat": [
+            "play the part of sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + part",
+              "w": [
+                "play",
+                "get",
+                "have",
+                "audition for"
+              ]
+            },
+            {
+              "t": "Tính từ + part",
+              "w": [
+                "main",
+                "leading",
+                "small",
+                "minor",
+                "speaking"
+              ]
             }
           ]
         }
@@ -197,6 +242,9 @@
               "en": "He's part Vietnamese, part French.",
               "vi": "Anh ấy lai Việt – Pháp."
             }
+          ],
+          "pat": [
+            "part sth, part sth"
           ]
         }
       ]
