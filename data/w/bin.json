@@ -63,6 +63,17 @@
               "en": "There's a storage bin under the bed.",
               "vi": "Có một thùng chứa đồ dưới gầm giường."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + bin",
+              "w": [
+                "storage",
+                "grain",
+                "bread",
+                "flour"
+              ]
+            }
           ]
         }
       ]
@@ -86,6 +97,10 @@
               "en": "The plan was binned because it cost too much.",
               "vi": "Kế hoạch bị gạt bỏ vì tốn quá nhiều tiền."
             }
+          ],
+          "pat": [
+            "bin sth",
+            "bin the idea/plan"
           ]
         }
       ]

@@ -86,6 +86,17 @@
               "en": "Sailors need accurate charts.",
               "vi": "Thuỷ thủ cần hải đồ chính xác."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + chart",
+              "w": [
+                "sea",
+                "star",
+                "navigation",
+                "weather"
+              ]
+            }
           ]
         }
       ]
@@ -109,6 +120,17 @@
               "en": "Doctors charted his progress.",
               "vi": "Các bác sĩ theo dõi sự tiến triển của anh ấy."
             }
+          ],
+          "col": [
+            {
+              "t": "chart + danh từ",
+              "w": [
+                "progress",
+                "the history of sth",
+                "the rise of sth",
+                "sb's career"
+              ]
+            }
           ]
         },
         {
@@ -125,6 +147,20 @@
             {
               "en": "They charted the route on a map.",
               "vi": "Họ vạch tuyến đường trên bản đồ."
+            }
+          ],
+          "pat": [
+            "chart a course (for sth)"
+          ],
+          "col": [
+            {
+              "t": "chart + danh từ",
+              "w": [
+                "a course",
+                "a path",
+                "a way forward",
+                "the future"
+              ]
             }
           ]
         }

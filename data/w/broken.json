@@ -25,6 +25,22 @@
               "en": "The window has been broken for weeks.",
               "vi": "Cửa sổ bị vỡ mấy tuần rồi."
             }
+          ],
+          "pat": [
+            "get broken"
+          ],
+          "col": [
+            {
+              "t": "broken + danh từ",
+              "w": [
+                "glass",
+                "window",
+                "leg",
+                "arm",
+                "bone",
+                "plate"
+              ]
+            }
           ]
         },
         {
@@ -40,6 +56,21 @@
             {
               "en": "The lift was broken, so we took the stairs.",
               "vi": "Thang máy bị hỏng nên chúng tôi đi cầu thang bộ."
+            }
+          ],
+          "pat": [
+            "be broken"
+          ],
+          "col": [
+            {
+              "t": "broken + danh từ",
+              "w": [
+                "machine",
+                "phone",
+                "lift",
+                "clock",
+                "heater"
+              ]
             }
           ]
         },
@@ -58,6 +89,17 @@
               "en": "The deal ended with a broken contract.",
               "vi": "Thương vụ kết thúc với một hợp đồng bị vi phạm."
             }
+          ],
+          "col": [
+            {
+              "t": "broken + danh từ",
+              "w": [
+                "promise",
+                "agreement",
+                "contract",
+                "deal"
+              ]
+            }
           ]
         },
         {
@@ -74,6 +116,20 @@
             {
               "en": "A broken marriage can be hard on children.",
               "vi": "Hôn nhân tan vỡ có thể là nỗi khổ cho con cái."
+            }
+          ],
+          "pat": [
+            "come from a broken home"
+          ],
+          "col": [
+            {
+              "t": "broken + danh từ",
+              "w": [
+                "home",
+                "family",
+                "marriage",
+                "relationship"
+              ]
             }
           ]
         },
@@ -92,6 +148,10 @@
               "en": "We talked in broken Vietnamese and lots of gestures.",
               "vi": "Chúng tôi nói chuyện bằng tiếng Việt lơ lớ và đủ thứ cử chỉ."
             }
+          ],
+          "pat": [
+            "speak broken English",
+            "in broken English/French"
           ]
         },
         {
@@ -107,6 +167,19 @@
             {
               "en": "She was left with a broken heart.",
               "vi": "Cô ấy mang một trái tim tan vỡ."
+            }
+          ],
+          "pat": [
+            "a broken man/woman"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + broken",
+              "w": [
+                "completely",
+                "totally",
+                "utterly"
+              ]
             }
           ]
         }

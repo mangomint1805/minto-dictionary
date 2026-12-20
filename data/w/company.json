@@ -86,6 +86,20 @@
               "en": "Don't talk about that in company.",
               "vi": "Đừng nói chuyện đó trước mặt người khác."
             }
+          ],
+          "pat": [
+            "have/expect company",
+            "be expecting company"
+          ],
+          "col": [
+            {
+              "t": "Động từ + company",
+              "w": [
+                "have",
+                "expect",
+                "get"
+              ]
+            }
           ]
         },
         {
@@ -102,6 +116,18 @@
             {
               "en": "The theatre company is touring Asia.",
               "vi": "Đoàn kịch đang lưu diễn châu Á."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + company",
+              "w": [
+                "theatre",
+                "dance",
+                "opera",
+                "ballet",
+                "touring"
+              ]
             }
           ]
         }

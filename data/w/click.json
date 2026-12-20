@@ -44,6 +44,25 @@
               "en": "She clicked her fingers.",
               "vi": "Cô ấy búng tay."
             }
+          ],
+          "col": [
+            {
+              "t": "click + danh từ",
+              "w": [
+                "your fingers",
+                "your tongue",
+                "your heels",
+                "a pen"
+              ]
+            },
+            {
+              "t": "Danh từ + click",
+              "w": [
+                "the door",
+                "the lock",
+                "the camera"
+              ]
+            }
           ]
         },
         {
@@ -57,6 +76,20 @@
               "en": "Suddenly it clicked – he was her brother!",
               "vi": "Bỗng nhiên tôi vỡ lẽ – anh ấy là anh trai cô!"
             }
+          ],
+          "pat": [
+            "sth clicks (with sb)"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + click",
+              "w": [
+                "suddenly",
+                "finally",
+                "just",
+                "immediately"
+              ]
+            }
           ]
         },
         {
@@ -69,6 +102,20 @@
             {
               "en": "We clicked as soon as we met.",
               "vi": "Chúng tôi hợp nhau ngay từ lần gặp đầu."
+            }
+          ],
+          "pat": [
+            "click (with sb)"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + click",
+              "w": [
+                "immediately",
+                "instantly",
+                "straight away",
+                "just"
+              ]
             }
           ]
         }
@@ -89,6 +136,26 @@
               "en": "I heard a click and the light came on.",
               "vi": "Tôi nghe tiếng tách và đèn bật sáng."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + click",
+              "w": [
+                "loud",
+                "soft",
+                "sharp",
+                "faint"
+              ]
+            },
+            {
+              "t": "click + of",
+              "w": [
+                "the lock",
+                "a switch",
+                "a camera",
+                "heels"
+              ]
+            }
           ]
         },
         {
@@ -101,6 +168,20 @@
             {
               "en": "You can book tickets with just a few clicks.",
               "vi": "Bạn có thể đặt vé chỉ với vài cú nhấp chuột."
+            }
+          ],
+          "pat": [
+            "at/with the click of a button"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + click",
+              "w": [
+                "single",
+                "double",
+                "right",
+                "mouse"
+              ]
             }
           ]
         }

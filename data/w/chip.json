@@ -23,6 +23,25 @@
               "en": "Would you like chips with that?",
               "vi": "Bạn có muốn ăn kèm khoai tây chiên không?"
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + and chips",
+              "w": [
+                "fish",
+                "egg",
+                "burger",
+                "sausage"
+              ]
+            },
+            {
+              "t": "chip + danh từ",
+              "w": [
+                "shop",
+                "van",
+                "pan"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +58,26 @@
             {
               "en": "chips and salsa",
               "vi": "bánh chiên chấm sốt salsa"
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + chips",
+              "w": [
+                "potato",
+                "tortilla",
+                "corn",
+                "banana"
+              ]
+            },
+            {
+              "t": "Động từ + chips",
+              "w": [
+                "eat",
+                "munch on",
+                "open a bag of",
+                "share"
+              ]
             }
           ]
         },
@@ -89,6 +128,20 @@
               "en": "chocolate chips",
               "vi": "vụn sô-cô-la"
             }
+          ],
+          "pat": [
+            "a chip in/on sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + chip",
+              "w": [
+                "wood",
+                "stone",
+                "glass",
+                "paint"
+              ]
+            }
           ]
         }
       ],
@@ -125,6 +178,18 @@
             {
               "en": "These plates chip easily.",
               "vi": "Mấy cái đĩa này dễ bị sứt."
+            }
+          ],
+          "col": [
+            {
+              "t": "chip + danh từ",
+              "w": [
+                "a tooth",
+                "a cup",
+                "a plate",
+                "the paint",
+                "a nail"
+              ]
             }
           ]
         }

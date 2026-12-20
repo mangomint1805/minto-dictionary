@@ -79,6 +79,25 @@
               "en": "On a clear day you can see the mountains.",
               "vi": "Vào ngày trời quang có thể nhìn thấy núi."
             }
+          ],
+          "col": [
+            {
+              "t": "clear + danh từ",
+              "w": [
+                "sky",
+                "day",
+                "night",
+                "weather"
+              ]
+            },
+            {
+              "t": "Trạng từ + clear",
+              "w": [
+                "perfectly",
+                "beautifully",
+                "mostly"
+              ]
+            }
           ]
         },
         {
@@ -90,6 +109,25 @@
             {
               "en": "The water was so clear we could see the fish.",
               "vi": "Nước trong đến mức chúng tôi nhìn thấy cá."
+            }
+          ],
+          "col": [
+            {
+              "t": "clear + danh từ",
+              "w": [
+                "water",
+                "glass",
+                "plastic",
+                "liquid"
+              ]
+            },
+            {
+              "t": "Trạng từ + clear",
+              "w": [
+                "crystal",
+                "completely",
+                "perfectly"
+              ]
             }
           ]
         },
@@ -103,6 +141,21 @@
               "en": "The road is clear now – you can go.",
               "vi": "Đường thông rồi, bạn đi được rồi."
             }
+          ],
+          "pat": [
+            "be clear of sth",
+            "keep sth clear"
+          ],
+          "col": [
+            {
+              "t": "clear + danh từ",
+              "w": [
+                "road",
+                "path",
+                "view",
+                "way"
+              ]
+            }
           ]
         },
         {
@@ -114,6 +167,20 @@
             {
               "en": "I have a clear conscience.",
               "vi": "Lương tâm tôi thanh thản."
+            }
+          ],
+          "pat": [
+            "have a clear conscience",
+            "with a clear conscience"
+          ],
+          "col": [
+            {
+              "t": "Động từ + clear conscience",
+              "w": [
+                "have",
+                "keep",
+                "with a"
+              ]
             }
           ]
         }
@@ -169,6 +236,20 @@
               "en": "The sky cleared in the afternoon.",
               "vi": "Buổi chiều trời quang đãng trở lại."
             }
+          ],
+          "pat": [
+            "clear up"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + clear",
+              "w": [
+                "the sky",
+                "the weather",
+                "the fog",
+                "the mist"
+              ]
+            }
           ]
         },
         {
@@ -197,6 +278,21 @@
             {
               "en": "The plane was cleared to land.",
               "vi": "Máy bay được phép hạ cánh."
+            }
+          ],
+          "pat": [
+            "clear sth with sb",
+            "be cleared for sth"
+          ],
+          "col": [
+            {
+              "t": "clear + danh từ",
+              "w": [
+                "a plan",
+                "a proposal",
+                "a flight",
+                "customs"
+              ]
             }
           ]
         }

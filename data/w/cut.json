@@ -41,6 +41,29 @@
               "en": "I cut my finger on a broken glass.",
               "vi": "Tôi bị mảnh cốc vỡ cứa đứt tay."
             }
+          ],
+          "pat": [
+            "cut yourself",
+            "cut your finger/hand on sth"
+          ],
+          "col": [
+            {
+              "t": "cut + danh từ",
+              "w": [
+                "your finger",
+                "your hand",
+                "your knee",
+                "yourself"
+              ]
+            },
+            {
+              "t": "cut + trạng từ",
+              "w": [
+                "badly",
+                "deeply",
+                "accidentally"
+              ]
+            }
           ]
         },
         {
@@ -107,6 +130,20 @@
               "en": "Cut and paste the paragraph into a new file.",
               "vi": "Cắt và dán đoạn văn sang một file mới."
             }
+          ],
+          "pat": [
+            "cut and paste sth"
+          ],
+          "col": [
+            {
+              "t": "cut + danh từ",
+              "w": [
+                "the text",
+                "a paragraph",
+                "a section",
+                "a file"
+              ]
+            }
           ]
         },
         {
@@ -119,6 +156,20 @@
             {
               "en": "Several scenes were cut from the film.",
               "vi": "Một số cảnh đã bị cắt khỏi bộ phim."
+            }
+          ],
+          "pat": [
+            "cut sth from sth"
+          ],
+          "col": [
+            {
+              "t": "cut + danh từ",
+              "w": [
+                "a scene",
+                "the ending",
+                "a chapter",
+                "a song"
+              ]
             }
           ]
         }
@@ -222,6 +273,17 @@
               "en": "I need a cut and blow-dry.",
               "vi": "Tôi muốn cắt và sấy tóc."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cut",
+              "w": [
+                "new",
+                "short",
+                "good",
+                "nice"
+              ]
+            }
           ]
         },
         {
@@ -234,6 +296,21 @@
             {
               "en": "Everyone wanted a cut of the profits.",
               "vi": "Ai cũng muốn được chia lợi nhuận."
+            }
+          ],
+          "pat": [
+            "a cut of sth",
+            "take a cut"
+          ],
+          "col": [
+            {
+              "t": "Động từ + cut",
+              "w": [
+                "take",
+                "get",
+                "want",
+                "give sb"
+              ]
             }
           ]
         }

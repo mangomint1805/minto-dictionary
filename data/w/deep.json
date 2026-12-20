@@ -53,6 +53,18 @@
               "en": "They walked deep into the forest.",
               "vi": "Họ đi sâu vào rừng."
             }
+          ],
+          "col": [
+            {
+              "t": "deep + danh từ",
+              "w": [
+                "shelf",
+                "drawer",
+                "cupboard",
+                "pocket",
+                "cut"
+              ]
+            }
           ]
         },
         {
@@ -124,6 +136,18 @@
               "en": "We heard a deep rumble of thunder.",
               "vi": "Chúng tôi nghe tiếng sấm trầm rền."
             }
+          ],
+          "col": [
+            {
+              "t": "deep + danh từ",
+              "w": [
+                "voice",
+                "sound",
+                "laugh",
+                "note",
+                "bass"
+              ]
+            }
           ]
         },
         {
@@ -140,6 +164,18 @@
               "en": "The sea was a deep blue.",
               "vi": "Biển có màu xanh thẫm."
             }
+          ],
+          "col": [
+            {
+              "t": "deep + màu",
+              "w": [
+                "red",
+                "blue",
+                "green",
+                "purple",
+                "brown"
+              ]
+            }
           ]
         },
         {
@@ -155,6 +191,24 @@
             {
               "en": "He fell into a deep sleep.",
               "vi": "Anh ấy chìm vào giấc ngủ say."
+            }
+          ],
+          "col": [
+            {
+              "t": "deep + danh từ",
+              "w": [
+                "sleep",
+                "breath",
+                "breathing"
+              ]
+            },
+            {
+              "t": "Động từ + a deep breath",
+              "w": [
+                "take",
+                "draw",
+                "let out"
+              ]
             }
           ]
         }
@@ -197,6 +251,29 @@
             {
               "en": "We talked deep into the night.",
               "vi": "Chúng tôi nói chuyện đến tận khuya."
+            }
+          ],
+          "pat": [
+            "deep into/inside sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + deep",
+              "w": [
+                "dig",
+                "go",
+                "dive",
+                "breathe"
+              ]
+            },
+            {
+              "t": "deep + giới từ",
+              "w": [
+                "into",
+                "inside",
+                "underground",
+                "down"
+              ]
             }
           ]
         }

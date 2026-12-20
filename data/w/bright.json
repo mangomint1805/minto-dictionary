@@ -22,6 +22,22 @@
               "en": "Children love bright colours.",
               "vi": "Trẻ em thích màu sắc tươi sáng."
             }
+          ],
+          "pat": [
+            "bright red/blue/green",
+            "in bright colours"
+          ],
+          "col": [
+            {
+              "t": "bright + danh từ",
+              "w": [
+                "colour",
+                "red",
+                "yellow",
+                "green",
+                "blue"
+              ]
+            }
           ]
         },
         {
@@ -37,6 +53,28 @@
             {
               "en": "The light is too bright – I can't see.",
               "vi": "Ánh sáng chói quá – tôi không nhìn thấy gì."
+            }
+          ],
+          "col": [
+            {
+              "t": "bright + danh từ",
+              "w": [
+                "light",
+                "sun",
+                "sunshine",
+                "day",
+                "room",
+                "star"
+              ]
+            },
+            {
+              "t": "trạng từ + bright",
+              "w": [
+                "very",
+                "too",
+                "incredibly",
+                "unusually"
+              ]
             }
           ]
         },
@@ -54,6 +92,27 @@
               "en": "He's a bright boy.",
               "vi": "Cậu ấy là một cậu bé sáng dạ."
             }
+          ],
+          "col": [
+            {
+              "t": "bright + danh từ",
+              "w": [
+                "child",
+                "kid",
+                "student",
+                "girl",
+                "boy"
+              ]
+            },
+            {
+              "t": "trạng từ + bright",
+              "w": [
+                "very",
+                "really",
+                "exceptionally",
+                "not very"
+              ]
+            }
           ]
         },
         {
@@ -69,6 +128,21 @@
             {
               "en": "You're bright and cheerful this morning!",
               "vi": "Sáng nay trông bạn tươi tỉnh vui vẻ thế!"
+            }
+          ],
+          "pat": [
+            "bright and cheerful"
+          ],
+          "col": [
+            {
+              "t": "bright + danh từ",
+              "w": [
+                "smile",
+                "eyes",
+                "face",
+                "voice",
+                "mood"
+              ]
             }
           ]
         },
@@ -86,6 +160,20 @@
               "en": "She has a bright future ahead of her.",
               "vi": "Cô ấy có một tương lai sáng lạn phía trước."
             }
+          ],
+          "pat": [
+            "the future looks bright (for sb)"
+          ],
+          "col": [
+            {
+              "t": "bright + danh từ",
+              "w": [
+                "future",
+                "prospects",
+                "start",
+                "outlook"
+              ]
+            }
           ]
         },
         {
@@ -101,6 +189,20 @@
             {
               "en": "That's a bright suggestion.",
               "vi": "Đó là một gợi ý hay."
+            }
+          ],
+          "pat": [
+            "have a bright idea"
+          ],
+          "col": [
+            {
+              "t": "bright + danh từ",
+              "w": [
+                "idea",
+                "suggestion",
+                "plan",
+                "thought"
+              ]
             }
           ]
         }

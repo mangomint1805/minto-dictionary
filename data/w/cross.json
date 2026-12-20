@@ -57,6 +57,21 @@
               "en": "The two roads cross near the station.",
               "vi": "Hai con đường giao nhau gần nhà ga."
             }
+          ],
+          "pat": [
+            "cross each other",
+            "where X crosses Y"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + cross",
+              "w": [
+                "roads",
+                "lines",
+                "paths",
+                "railway lines"
+              ]
+            }
           ]
         },
         {
@@ -169,6 +184,26 @@
             {
               "en": "There was a small cross on top of the church.",
               "vi": "Có một cây thánh giá nhỏ trên nóc nhà thờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cross",
+              "w": [
+                "wooden",
+                "gold",
+                "silver",
+                "small",
+                "red"
+              ]
+            },
+            {
+              "t": "Động từ + cross",
+              "w": [
+                "wear",
+                "make the sign of the",
+                "carry"
+              ]
             }
           ]
         },

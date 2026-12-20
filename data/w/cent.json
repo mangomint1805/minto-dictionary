@@ -23,6 +23,29 @@
               "en": "I don't have a single cent left.",
               "vi": "Tôi chẳng còn một xu nào."
             }
+          ],
+          "pat": [
+            "X cents a/per kilo/litre"
+          ],
+          "col": [
+            {
+              "t": "Số + cents",
+              "w": [
+                "fifty",
+                "ten",
+                "a few",
+                "99"
+              ]
+            },
+            {
+              "t": "Động từ + cent",
+              "w": [
+                "pay",
+                "cost",
+                "save",
+                "not have a"
+              ]
+            }
           ]
         }
       ],

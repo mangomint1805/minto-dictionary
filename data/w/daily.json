@@ -48,6 +48,18 @@
               "en": "The daily rate for the room is $50.",
               "vi": "Giá phòng là 50 đô một ngày."
             }
+          ],
+          "col": [
+            {
+              "t": "daily + danh từ",
+              "w": [
+                "rate",
+                "limit",
+                "allowance",
+                "dose",
+                "average"
+              ]
+            }
           ]
         }
       ]
@@ -69,6 +81,26 @@
               "en": "Take this medicine twice daily.",
               "vi": "Uống thuốc này hai lần mỗi ngày."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + daily",
+              "w": [
+                "check",
+                "exercise",
+                "update",
+                "take sth",
+                "publish"
+              ]
+            },
+            {
+              "t": "daily + cụm từ",
+              "w": [
+                "twice daily",
+                "three times daily",
+                "open daily"
+              ]
+            }
           ]
         }
       ]
@@ -87,6 +119,17 @@
             {
               "en": "The story was in all the dailies.",
               "vi": "Câu chuyện xuất hiện trên tất cả các tờ nhật báo."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + daily",
+              "w": [
+                "national",
+                "local",
+                "morning",
+                "leading"
+              ]
             }
           ]
         }

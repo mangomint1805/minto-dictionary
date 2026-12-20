@@ -61,6 +61,30 @@
               "en": "He went to art college in London.",
               "vi": "Anh ấy học trường mỹ thuật ở London."
             }
+          ],
+          "pat": [
+            "at college",
+            "go to college"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + college",
+              "w": [
+                "art",
+                "technical",
+                "sixth-form",
+                "music"
+              ]
+            },
+            {
+              "t": "Động từ + college",
+              "w": [
+                "go to",
+                "leave",
+                "finish",
+                "apply to"
+              ]
+            }
           ]
         },
         {
@@ -73,6 +97,19 @@
             {
               "en": "Which college are you at in Cambridge?",
               "vi": "Bạn học trường thành viên nào ở Cambridge?"
+            }
+          ],
+          "pat": [
+            "a member of a college"
+          ],
+          "col": [
+            {
+              "t": "Động từ + college",
+              "w": [
+                "belong to",
+                "join",
+                "live in"
+              ]
             }
           ]
         }

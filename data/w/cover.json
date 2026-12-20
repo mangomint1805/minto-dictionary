@@ -64,6 +64,26 @@
               "en": "We covered a lot in today's lesson.",
               "vi": "Hôm nay chúng ta đã học được nhiều nội dung."
             }
+          ],
+          "col": [
+            {
+              "t": "cover + danh từ",
+              "w": [
+                "the topic",
+                "the subject",
+                "the material",
+                "the basics",
+                "the course"
+              ]
+            },
+            {
+              "t": "cover + trạng từ",
+              "w": [
+                "fully",
+                "briefly",
+                "in detail"
+              ]
+            }
           ]
         },
         {
@@ -76,6 +96,17 @@
             {
               "en": "We covered 50 km on our bikes.",
               "vi": "Chúng tôi đạp xe được 50 km."
+            }
+          ],
+          "col": [
+            {
+              "t": "cover + danh từ",
+              "w": [
+                "a distance",
+                "ground",
+                "kilometres",
+                "miles"
+              ]
             }
           ]
         },
@@ -90,6 +121,17 @@
               "en": "The farm covers 200 hectares.",
               "vi": "Trang trại rộng 200 héc-ta."
             }
+          ],
+          "col": [
+            {
+              "t": "cover + danh từ",
+              "w": [
+                "an area",
+                "hectares",
+                "square metres",
+                "most of the island"
+              ]
+            }
           ]
         },
         {
@@ -103,6 +145,18 @@
               "en": "$100 should cover the cost of the meal.",
               "vi": "100 đô chắc đủ trả bữa ăn."
             }
+          ],
+          "col": [
+            {
+              "t": "cover + danh từ",
+              "w": [
+                "the cost",
+                "expenses",
+                "the bill",
+                "rent",
+                "fees"
+              ]
+            }
           ]
         },
         {
@@ -115,6 +169,26 @@
             {
               "en": "She covered the election for the BBC.",
               "vi": "Cô ấy đưa tin về cuộc bầu cử cho BBC."
+            }
+          ],
+          "col": [
+            {
+              "t": "cover + danh từ",
+              "w": [
+                "the story",
+                "the event",
+                "the election",
+                "the news",
+                "the match"
+              ]
+            },
+            {
+              "t": "cover + trạng từ",
+              "w": [
+                "live",
+                "widely",
+                "extensively"
+              ]
             }
           ]
         },
@@ -160,6 +234,17 @@
             {
               "en": "The band covered an old Beatles song.",
               "vi": "Ban nhạc hát lại một bài cũ của Beatles."
+            }
+          ],
+          "col": [
+            {
+              "t": "cover + danh từ",
+              "w": [
+                "a song",
+                "a hit",
+                "a classic",
+                "a track"
+              ]
             }
           ]
         }
@@ -261,6 +346,20 @@
               "en": "Do you have travel cover?",
               "vi": "Bạn có bảo hiểm du lịch không?"
             }
+          ],
+          "pat": [
+            "cover for/against sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cover",
+              "w": [
+                "full",
+                "insurance",
+                "medical",
+                "accident"
+              ]
+            }
           ]
         },
         {
@@ -274,6 +373,28 @@
               "en": "This is a cover of a famous Trinh Cong Son song.",
               "vi": "Đây là bản hát lại một ca khúc nổi tiếng của Trịnh Công Sơn."
             }
+          ],
+          "pat": [
+            "a cover of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cover",
+              "w": [
+                "acoustic",
+                "live",
+                "great"
+              ]
+            },
+            {
+              "t": "Động từ + cover",
+              "w": [
+                "do",
+                "record",
+                "play",
+                "release"
+              ]
+            }
           ]
         },
         {
@@ -286,6 +407,19 @@
             {
               "en": "The shop was a cover for illegal activities.",
               "vi": "Cửa hàng chỉ là vỏ bọc cho các hoạt động phi pháp."
+            }
+          ],
+          "pat": [
+            "a cover for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + cover",
+              "w": [
+                "use sth as",
+                "provide",
+                "blow"
+              ]
             }
           ]
         }

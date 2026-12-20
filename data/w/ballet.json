@@ -52,6 +52,27 @@
               "en": "We went to see a ballet at the Opera House.",
               "vi": "Chúng tôi đi xem một vở ba lê ở Nhà hát Lớn."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + ballet",
+              "w": [
+                "see",
+                "watch",
+                "perform",
+                "stage",
+                "go to"
+              ]
+            },
+            {
+              "t": "Tính từ + ballet",
+              "w": [
+                "classical",
+                "famous",
+                "modern",
+                "new"
+              ]
+            }
           ]
         },
         {
@@ -64,6 +85,20 @@
             {
               "en": "She is a principal dancer with the national ballet.",
               "vi": "Cô ấy là diễn viên chính của đoàn ba lê quốc gia."
+            }
+          ],
+          "pat": [
+            "dance with/for a ballet"
+          ],
+          "col": [
+            {
+              "t": "Động từ + ballet",
+              "w": [
+                "join",
+                "dance with",
+                "lead",
+                "found"
+              ]
             }
           ]
         }

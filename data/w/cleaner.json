@@ -85,6 +85,17 @@
               "en": "The new robot cleaner works while we're at work.",
               "vi": "Robot hút bụi mới chạy trong lúc chúng tôi đi làm."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + cleaner",
+              "w": [
+                "vacuum",
+                "floor",
+                "carpet",
+                "window"
+              ]
+            }
           ]
         },
         {
@@ -101,6 +112,20 @@
             {
               "en": "She took the coat to the dry cleaner's.",
               "vi": "Cô ấy mang áo khoác ra tiệm giặt khô."
+            }
+          ],
+          "pat": [
+            "take sth to the cleaner's",
+            "at the cleaner's"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cleaner's",
+              "w": [
+                "dry",
+                "local",
+                "nearby"
+              ]
             }
           ]
         }

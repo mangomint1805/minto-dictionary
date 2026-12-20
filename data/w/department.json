@@ -60,6 +60,18 @@
               "en": "The shoe department is on the second floor.",
               "vi": "Quầy giày ở tầng hai."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + department",
+              "w": [
+                "toy",
+                "shoe",
+                "menswear",
+                "electrical",
+                "food"
+              ]
+            }
           ]
         },
         {
@@ -76,6 +88,20 @@
             {
               "en": "She got a job at the Department of Health.",
               "vi": "Cô ấy được nhận vào làm ở Sở Y tế."
+            }
+          ],
+          "pat": [
+            "the Department of sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + department",
+              "w": [
+                "health",
+                "education",
+                "transport",
+                "government"
+              ]
             }
           ]
         }

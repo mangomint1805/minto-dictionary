@@ -62,6 +62,25 @@
               "en": "She has a cute boyfriend.",
               "vi": "Cô ấy có anh bạn trai dễ thương."
             }
+          ],
+          "col": [
+            {
+              "t": "cute + danh từ",
+              "w": [
+                "guy",
+                "boy",
+                "girl",
+                "smile"
+              ]
+            },
+            {
+              "t": "Trạng từ + cute",
+              "w": [
+                "really",
+                "so",
+                "pretty"
+              ]
+            }
           ]
         },
         {
@@ -77,6 +96,20 @@
             {
               "en": "That was a cute trick.",
               "vi": "Đó là một mánh khá ranh mãnh."
+            }
+          ],
+          "pat": [
+            "don't get cute with me",
+            "try to be cute"
+          ],
+          "col": [
+            {
+              "t": "cute + danh từ",
+              "w": [
+                "trick",
+                "answer",
+                "idea"
+              ]
             }
           ]
         }

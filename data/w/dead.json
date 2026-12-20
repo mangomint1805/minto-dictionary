@@ -67,6 +67,25 @@
               "en": "Business has been dead this week.",
               "vi": "Tuần này buôn bán ế ẩm."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + dead",
+              "w": [
+                "the town",
+                "the place",
+                "the market",
+                "business"
+              ]
+            },
+            {
+              "t": "Trạng từ + dead",
+              "w": [
+                "completely",
+                "pretty",
+                "really"
+              ]
+            }
           ]
         },
         {
@@ -84,6 +103,10 @@
               "en": "My feet are dead after that walk.",
               "vi": "Đi bộ xong chân tôi rã rời."
             }
+          ],
+          "pat": [
+            "feel dead",
+            "be dead on your feet"
           ]
         },
         {
@@ -100,6 +123,18 @@
             {
               "en": "The car came to a dead stop.",
               "vi": "Chiếc xe dừng hẳn lại."
+            }
+          ],
+          "col": [
+            {
+              "t": "dead + danh từ",
+              "w": [
+                "silence",
+                "centre",
+                "heat",
+                "calm",
+                "end"
+              ]
             }
           ]
         }
@@ -143,6 +178,18 @@
               "en": "You're dead right.",
               "vi": "Bạn hoàn toàn đúng."
             }
+          ],
+          "col": [
+            {
+              "t": "dead + tính từ",
+              "w": [
+                "easy",
+                "serious",
+                "good",
+                "tired",
+                "right"
+              ]
+            }
           ]
         },
         {
@@ -158,6 +205,17 @@
             {
               "en": "She was dead against the idea.",
               "vi": "Cô ấy phản đối kịch liệt ý tưởng đó."
+            }
+          ],
+          "col": [
+            {
+              "t": "dead + từ chỉ vị trí",
+              "w": [
+                "ahead",
+                "straight",
+                "against",
+                "on time"
+              ]
             }
           ]
         }
@@ -176,6 +234,20 @@
             {
               "en": "The dead and injured were taken to hospital.",
               "vi": "Người chết và bị thương được đưa vào bệnh viện."
+            }
+          ],
+          "pat": [
+            "the dead"
+          ],
+          "col": [
+            {
+              "t": "Động từ + the dead",
+              "w": [
+                "bury",
+                "remember",
+                "honour",
+                "mourn"
+              ]
             }
           ]
         }
