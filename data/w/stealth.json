@@ -1,0 +1,80 @@
+{
+  "w": "stealth",
+  "uk": "/stelθ/",
+  "us": "/stelθ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "SECRET ACTION",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "moving or doing something in a quiet, careful and secret way so that nobody notices",
+          "vi": "sự lén lút, sự lặng lẽ, kín đáo",
+          "ex": [
+            {
+              "en": "The fox approached the chickens with great stealth.",
+              "vi": "Con cáo lặng lẽ tiếp cận đàn gà một cách rất kín đáo."
+            },
+            {
+              "en": "The burglars entered by stealth while the family was asleep.",
+              "vi": "Bọn trộm lẻn vào trong lúc cả nhà đang ngủ."
+            }
+          ],
+          "pat": [
+            "by stealth",
+            "with stealth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "HIDDEN",
+          "lv": "C2",
+          "gram": "only before noun",
+          "def": "describing something that is hidden or not easy to notice, especially a military plane or a tax",
+          "vi": "tàng hình (máy bay); ngầm, trá hình (thuế)",
+          "ex": [
+            {
+              "en": "The air force has bought several stealth fighters.",
+              "vi": "Không quân đã mua một số máy bay chiến đấu tàng hình."
+            },
+            {
+              "en": "Critics called the new fee a stealth tax.",
+              "vi": "Giới chỉ trích gọi khoản phí mới là một loại thuế trá hình."
+            }
+          ],
+          "col": [
+            {
+              "t": "stealth + danh từ",
+              "w": [
+                "bomber",
+                "fighter",
+                "tax",
+                "technology"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "stealthy (adj)",
+    "stealthily (adv)"
+  ],
+  "syn": [
+    "secrecy",
+    "furtiveness"
+  ],
+  "opp": [
+    "openness"
+  ],
+  "note": "stealth tax: khoản thuế/phí tăng lên mà người dân khó nhận ra (thường gặp trong báo chí Anh)."
+}
