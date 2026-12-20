@@ -47,6 +47,18 @@
               "en": "His salary is double what I earn.",
               "vi": "Lương anh ấy gấp đôi tôi."
             }
+          ],
+          "col": [
+            {
+              "t": "double + danh từ",
+              "w": [
+                "amount",
+                "size",
+                "dose",
+                "portion",
+                "price"
+              ]
+            }
           ]
         },
         {
@@ -123,6 +135,30 @@
               "en": "They doubled their profits in a year.",
               "vi": "Họ tăng gấp đôi lợi nhuận trong một năm."
             }
+          ],
+          "pat": [
+            "double (sth) in size/number/value"
+          ],
+          "col": [
+            {
+              "t": "danh từ + double",
+              "w": [
+                "price",
+                "population",
+                "number",
+                "sales",
+                "profits"
+              ]
+            },
+            {
+              "t": "double + trạng từ",
+              "w": [
+                "nearly",
+                "almost",
+                "quickly",
+                "overnight"
+              ]
+            }
           ]
         },
         {
@@ -180,6 +216,19 @@
               "en": "She looks like the double of a famous actress.",
               "vi": "Cô ấy trông giống hệt một nữ diễn viên nổi tiếng."
             }
+          ],
+          "pat": [
+            "sb's double"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + double",
+              "w": [
+                "exact",
+                "perfect",
+                "body"
+              ]
+            }
           ]
         },
         {
@@ -196,6 +245,28 @@
             {
               "en": "Do you prefer singles or doubles?",
               "vi": "Bạn thích đánh đơn hay đánh đôi?"
+            }
+          ],
+          "pat": [
+            "play doubles"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + doubles",
+              "w": [
+                "men's",
+                "women's",
+                "mixed"
+              ]
+            },
+            {
+              "t": "doubles + danh từ",
+              "w": [
+                "match",
+                "partner",
+                "title",
+                "final"
+              ]
             }
           ]
         }

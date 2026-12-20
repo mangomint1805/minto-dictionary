@@ -23,6 +23,32 @@
               "en": "We fed the ducks with bread.",
               "vi": "Chúng tôi cho vịt ăn bánh mì."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + duck",
+              "w": [
+                "feed",
+                "watch",
+                "see"
+              ]
+            },
+            {
+              "t": "Tính từ + duck",
+              "w": [
+                "wild",
+                "white",
+                "baby"
+              ]
+            },
+            {
+              "t": "duck + danh từ",
+              "w": [
+                "pond",
+                "egg",
+                "feathers"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +65,25 @@
             {
               "en": "Peking duck is a famous Chinese dish.",
               "vi": "Vịt quay Bắc Kinh là một món ăn nổi tiếng của Trung Quốc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + duck",
+              "w": [
+                "roast",
+                "crispy",
+                "Peking",
+                "grilled"
+              ]
+            },
+            {
+              "t": "duck + danh từ",
+              "w": [
+                "breast",
+                "soup",
+                "legs"
+              ]
             }
           ]
         }
@@ -71,6 +116,20 @@
               "en": "She ducked behind the car so nobody would see her.",
               "vi": "Cô ấy thụp xuống sau chiếc xe để không ai thấy."
             }
+          ],
+          "pat": [
+            "duck down",
+            "duck behind/under sth"
+          ],
+          "col": [
+            {
+              "t": "duck + trạng từ",
+              "w": [
+                "down",
+                "quickly",
+                "low"
+              ]
+            }
           ]
         },
         {
@@ -83,6 +142,19 @@
             {
               "en": "The minister ducked the question about taxes.",
               "vi": "Ông bộ trưởng né câu hỏi về thuế."
+            }
+          ],
+          "pat": [
+            "duck out of sth"
+          ],
+          "col": [
+            {
+              "t": "duck + danh từ",
+              "w": [
+                "the question",
+                "the issue",
+                "responsibility"
+              ]
             }
           ]
         }

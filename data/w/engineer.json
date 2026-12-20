@@ -48,6 +48,26 @@
               "en": "An engineer came to repair the boiler.",
               "vi": "Thợ đến sửa nồi hơi."
             }
+          ],
+          "col": [
+            {
+              "t": "danh từ + engineer",
+              "w": [
+                "service",
+                "repair",
+                "maintenance",
+                "telephone",
+                "computer"
+              ]
+            },
+            {
+              "t": "Động từ + engineer",
+              "w": [
+                "call",
+                "send",
+                "wait for"
+              ]
+            }
           ]
         }
       ]
@@ -67,6 +87,25 @@
               "en": "He engineered a meeting between them.",
               "vi": "Anh ta sắp đặt một cuộc gặp giữa họ."
             }
+          ],
+          "col": [
+            {
+              "t": "engineer + danh từ",
+              "w": [
+                "a meeting",
+                "a deal",
+                "a change",
+                "an escape"
+              ]
+            },
+            {
+              "t": "Trạng từ + engineer",
+              "w": [
+                "carefully",
+                "secretly",
+                "cleverly"
+              ]
+            }
           ]
         },
         {
@@ -79,6 +118,20 @@
             {
               "en": "The car is well engineered.",
               "vi": "Chiếc xe được thiết kế rất tốt."
+            }
+          ],
+          "pat": [
+            "be engineered to do sth"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + engineer",
+              "w": [
+                "well",
+                "carefully",
+                "genetically",
+                "badly"
+              ]
             }
           ]
         }

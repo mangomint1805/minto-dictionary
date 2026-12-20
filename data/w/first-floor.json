@@ -23,6 +23,9 @@
               "en": "Take the stairs to the first floor.",
               "vi": "Đi cầu thang lên tầng một."
             }
+          ],
+          "pat": [
+            "on the first floor"
           ]
         },
         {
@@ -40,6 +43,9 @@
               "en": "In American hotels, the lobby is usually on the first floor.",
               "vi": "Ở khách sạn Mỹ, sảnh thường ở tầng trệt."
             }
+          ],
+          "pat": [
+            "on the first floor"
           ]
         }
       ]
@@ -61,6 +67,18 @@
             {
               "en": "The first-floor windows were open.",
               "vi": "Các cửa sổ tầng một đang mở."
+            }
+          ],
+          "col": [
+            {
+              "t": "first-floor + danh từ",
+              "w": [
+                "flat",
+                "apartment",
+                "room",
+                "window",
+                "office"
+              ]
             }
           ]
         }

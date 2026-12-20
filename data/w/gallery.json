@@ -56,6 +56,21 @@
               "en": "People watched from the public gallery.",
               "vi": "Mọi người theo dõi từ khu ghế dành cho công chúng."
             }
+          ],
+          "pat": [
+            "in the gallery",
+            "play to the gallery"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + gallery",
+              "w": [
+                "public",
+                "press",
+                "upper",
+                "viewing"
+              ]
+            }
           ]
         },
         {
@@ -72,6 +87,28 @@
             {
               "en": "My phone gallery is full of cat pictures.",
               "vi": "Thư viện ảnh của tôi toàn hình mèo."
+            }
+          ],
+          "pat": [
+            "save sth to your gallery",
+            "in your gallery"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + gallery",
+              "w": [
+                "photo",
+                "phone",
+                "image"
+              ]
+            },
+            {
+              "t": "Động từ + gallery",
+              "w": [
+                "open",
+                "check",
+                "scroll through"
+              ]
             }
           ]
         }

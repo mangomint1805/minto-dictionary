@@ -62,6 +62,9 @@
               "en": "The ancient Greeks built many beautiful temples.",
               "vi": "Người Hy Lạp cổ đại đã xây nhiều đền thờ đẹp."
             }
+          ],
+          "pat": [
+            "the ancient Greeks"
           ]
         },
         {
@@ -78,6 +81,28 @@
             {
               "en": "She's learning Greek before her trip to Athens.",
               "vi": "Cô ấy đang học tiếng Hy Lạp trước chuyến đi Athens."
+            }
+          ],
+          "pat": [
+            "in Greek"
+          ],
+          "col": [
+            {
+              "t": "Động từ + Greek",
+              "w": [
+                "speak",
+                "learn",
+                "study",
+                "read"
+              ]
+            },
+            {
+              "t": "Tính từ + Greek",
+              "w": [
+                "ancient",
+                "modern",
+                "classical"
+              ]
             }
           ]
         }

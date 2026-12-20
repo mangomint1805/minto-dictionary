@@ -56,6 +56,27 @@
               "en": "The house has been empty for months.",
               "vi": "Ngôi nhà bỏ trống mấy tháng nay."
             }
+          ],
+          "col": [
+            {
+              "t": "empty + danh từ",
+              "w": [
+                "room",
+                "house",
+                "street",
+                "seat",
+                "road"
+              ]
+            },
+            {
+              "t": "Trạng từ + empty",
+              "w": [
+                "completely",
+                "almost",
+                "nearly",
+                "half"
+              ]
+            }
           ]
         },
         {
@@ -126,6 +147,21 @@
             {
               "en": "The stadium began to empty.",
               "vi": "Sân vận động bắt đầu vãn người."
+            }
+          ],
+          "pat": [
+            "empty of sth",
+            "empty into sth"
+          ],
+          "col": [
+            {
+              "t": "danh từ + empty",
+              "w": [
+                "room",
+                "street",
+                "stadium",
+                "theatre"
+              ]
             }
           ]
         }

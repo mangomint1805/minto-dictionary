@@ -46,6 +46,22 @@
               "en": "Answer the following questions.",
               "vi": "Trả lời các câu hỏi sau đây."
             }
+          ],
+          "pat": [
+            "the following + noun",
+            "as follows"
+          ],
+          "col": [
+            {
+              "t": "the following + danh từ",
+              "w": [
+                "questions",
+                "items",
+                "information",
+                "steps",
+                "points"
+              ]
+            }
           ]
         }
       ]
@@ -92,6 +108,10 @@
               "en": "Please bring the following: a pen, paper and your ID.",
               "vi": "Vui lòng mang theo: bút, giấy và giấy tờ tùy thân."
             }
+          ],
+          "pat": [
+            "the following is/are…",
+            "include the following"
           ]
         }
       ]
@@ -112,6 +132,18 @@
             {
               "en": "The road was closed following the accident.",
               "vi": "Con đường bị đóng sau vụ tai nạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "following + danh từ",
+              "w": [
+                "the meeting",
+                "the accident",
+                "the death of",
+                "the success of",
+                "the decision"
+              ]
             }
           ]
         }

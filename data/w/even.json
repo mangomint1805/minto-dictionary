@@ -21,6 +21,11 @@
               "en": "He didn't even say thank you.",
               "vi": "Anh ta thậm chí không nói cảm ơn."
             }
+          ],
+          "pat": [
+            "not even sth",
+            "not even do sth",
+            "even sb/sth (+ verb)"
           ]
         },
         {
@@ -82,6 +87,17 @@
               "en": "The floor isn't quite even.",
               "vi": "Sàn nhà không được phẳng lắm."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ đi sau even",
+              "w": [
+                "surface",
+                "ground",
+                "floor",
+                "layer"
+              ]
+            }
           ]
         },
         {
@@ -97,6 +113,22 @@
             {
               "en": "The score is even at 2–2.",
               "vi": "Tỉ số đang hoà 2–2."
+            }
+          ],
+          "pat": [
+            "be even",
+            "get even with sb"
+          ],
+          "col": [
+            {
+              "t": "Danh từ đi sau even",
+              "w": [
+                "contest",
+                "match",
+                "fight",
+                "game",
+                "split"
+              ]
             }
           ]
         },
@@ -114,6 +146,17 @@
               "en": "Even-numbered houses are on the left.",
               "vi": "Nhà số chẵn ở bên trái."
             }
+          ],
+          "col": [
+            {
+              "t": "even + danh từ",
+              "w": [
+                "number",
+                "numbers",
+                "page",
+                "pages"
+              ]
+            }
           ]
         },
         {
@@ -129,6 +172,18 @@
             {
               "en": "He spoke in a calm, even voice.",
               "vi": "Anh ấy nói bằng giọng bình tĩnh, đều đều."
+            }
+          ],
+          "col": [
+            {
+              "t": "even + danh từ",
+              "w": [
+                "temperature",
+                "pace",
+                "speed",
+                "voice",
+                "breathing"
+              ]
             }
           ]
         }

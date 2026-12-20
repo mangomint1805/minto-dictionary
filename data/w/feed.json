@@ -49,6 +49,23 @@
               "en": "This dish can feed six people.",
               "vi": "Món này đủ cho sáu người ăn."
             }
+          ],
+          "pat": [
+            "feed sb",
+            "feed a family",
+            "feed sb on sth"
+          ],
+          "col": [
+            {
+              "t": "feed + danh từ",
+              "w": [
+                "a family",
+                "the hungry",
+                "the world",
+                "the people",
+                "five people"
+              ]
+            }
           ]
         },
         {
@@ -134,6 +151,25 @@
               "en": "They buy animal feed in large bags.",
               "vi": "Họ mua thức ăn gia súc theo bao lớn."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + feed",
+              "w": [
+                "animal",
+                "cattle",
+                "chicken",
+                "fish"
+              ]
+            },
+            {
+              "t": "Động từ + feed",
+              "w": [
+                "buy",
+                "give",
+                "produce"
+              ]
+            }
           ]
         },
         {
@@ -178,6 +214,21 @@
             {
               "en": "It's time for her night feed.",
               "vi": "Đến cữ bú đêm của bé rồi."
+            }
+          ],
+          "pat": [
+            "a feed",
+            "the night feed"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + feed",
+              "w": [
+                "night",
+                "morning",
+                "late",
+                "last"
+              ]
             }
           ]
         }

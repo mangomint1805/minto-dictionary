@@ -21,6 +21,22 @@
               "en": "He leaned forward to hear her better.",
               "vi": "Anh ấy nghiêng người về phía trước để nghe cô ấy rõ hơn."
             }
+          ],
+          "pat": [
+            "move/step/lean forward",
+            "forward and back"
+          ],
+          "col": [
+            {
+              "t": "Động từ + forward",
+              "w": [
+                "move",
+                "step",
+                "lean",
+                "walk",
+                "run"
+              ]
+            }
           ]
         },
         {
@@ -37,6 +53,21 @@
               "en": "This new law is a big step forward.",
               "vi": "Luật mới này là một bước tiến lớn."
             }
+          ],
+          "pat": [
+            "from now forward",
+            "move forward with sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + forward",
+              "w": [
+                "move",
+                "go",
+                "push",
+                "take sth"
+              ]
+            }
           ]
         },
         {
@@ -48,6 +79,20 @@
             {
               "en": "The meeting has been brought forward to Monday.",
               "vi": "Cuộc họp đã được dời lên thứ Hai."
+            }
+          ],
+          "pat": [
+            "bring/move sth forward",
+            "put the clocks forward"
+          ],
+          "col": [
+            {
+              "t": "Động từ + sth + forward",
+              "w": [
+                "bring",
+                "move",
+                "put"
+              ]
             }
           ]
         }
@@ -93,6 +138,17 @@
               "en": "The car made a sudden forward movement.",
               "vi": "Chiếc xe đột ngột chuyển động về phía trước."
             }
+          ],
+          "col": [
+            {
+              "t": "forward + danh từ",
+              "w": [
+                "movement",
+                "motion",
+                "position",
+                "step"
+              ]
+            }
           ]
         },
         {
@@ -105,6 +161,16 @@
             {
               "en": "Good forward planning saves time later.",
               "vi": "Lập kế hoạch trước tốt sẽ tiết kiệm thời gian về sau."
+            }
+          ],
+          "col": [
+            {
+              "t": "forward + danh từ",
+              "w": [
+                "planning",
+                "thinking",
+                "look"
+              ]
             }
           ]
         }
@@ -150,6 +216,17 @@
             {
               "en": "He is one of the best forwards in the league.",
               "vi": "Anh ấy là một trong những tiền đạo giỏi nhất giải đấu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + forward",
+              "w": [
+                "centre",
+                "striking",
+                "talented",
+                "young"
+              ]
             }
           ]
         }

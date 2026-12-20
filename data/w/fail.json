@@ -90,6 +90,26 @@
               "en": "His heart was failing.",
               "vi": "Tim ông ấy đang suy."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + fail",
+              "w": [
+                "brakes",
+                "engine",
+                "power",
+                "heart",
+                "kidneys"
+              ]
+            },
+            {
+              "t": "fail + trạng từ",
+              "w": [
+                "completely",
+                "suddenly",
+                "totally"
+              ]
+            }
           ]
         },
         {
@@ -103,6 +123,21 @@
               "en": "I feel I've failed my children.",
               "vi": "Tôi cảm thấy mình đã phụ lòng các con."
             }
+          ],
+          "pat": [
+            "fail sb",
+            "words fail me"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + fail sb",
+              "w": [
+                "memory",
+                "courage",
+                "nerve",
+                "words"
+              ]
+            }
           ]
         },
         {
@@ -115,6 +150,18 @@
             {
               "en": "Many small shops failed during the crisis.",
               "vi": "Nhiều cửa hàng nhỏ phá sản trong cuộc khủng hoảng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + fail",
+              "w": [
+                "business",
+                "company",
+                "bank",
+                "restaurant",
+                "shop"
+              ]
             }
           ]
         }
@@ -148,6 +195,20 @@
             {
               "en": "I got a fail in chemistry.",
               "vi": "Tôi bị trượt môn hóa."
+            }
+          ],
+          "pat": [
+            "get a fail",
+            "a fail in sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + a fail",
+              "w": [
+                "get",
+                "receive",
+                "give sb"
+              ]
             }
           ]
         }

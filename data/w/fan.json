@@ -106,6 +106,25 @@
               "en": "Old ladies waved their fans in the heat.",
               "vi": "Các cụ bà phe phẩy quạt trong cái nóng."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fan",
+              "w": [
+                "paper",
+                "folding",
+                "bamboo",
+                "Chinese"
+              ]
+            },
+            {
+              "t": "Động từ + fan",
+              "w": [
+                "wave",
+                "open",
+                "hold"
+              ]
+            }
           ]
         }
       ]
@@ -129,6 +148,11 @@
               "en": "He fanned the fire to make it burn.",
               "vi": "Anh ấy quạt cho lửa cháy to."
             }
+          ],
+          "pat": [
+            "fan sb/sth",
+            "fan yourself",
+            "fan the flames"
           ]
         }
       ],

@@ -109,6 +109,17 @@
               "en": "They discovered a new oil field off the coast.",
               "vi": "Họ phát hiện một mỏ dầu mới ngoài khơi."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + field",
+              "w": [
+                "oil",
+                "gas",
+                "coal",
+                "gold"
+              ]
+            }
           ]
         },
         {
@@ -122,6 +133,22 @@
               "en": "Please fill in all the required fields.",
               "vi": "Vui lòng điền đầy đủ các ô bắt buộc."
             }
+          ],
+          "pat": [
+            "fill in a field",
+            "a required field"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + field",
+              "w": [
+                "required",
+                "empty",
+                "blank",
+                "text",
+                "search"
+              ]
+            }
           ]
         },
         {
@@ -134,6 +161,21 @@
             {
               "en": "The researchers spent six months in the field.",
               "vi": "Các nhà nghiên cứu ở thực địa sáu tháng."
+            }
+          ],
+          "pat": [
+            "in the field",
+            "work in the field"
+          ],
+          "col": [
+            {
+              "t": "field + danh từ",
+              "w": [
+                "trip",
+                "work",
+                "research",
+                "study"
+              ]
             }
           ]
         }
@@ -173,6 +215,17 @@
             {
               "en": "The minister fielded questions from journalists.",
               "vi": "Bộ trưởng trả lời câu hỏi của các nhà báo."
+            }
+          ],
+          "col": [
+            {
+              "t": "field + danh từ",
+              "w": [
+                "questions",
+                "calls",
+                "complaints",
+                "enquiries"
+              ]
             }
           ]
         }

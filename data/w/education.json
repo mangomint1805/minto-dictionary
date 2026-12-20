@@ -58,6 +58,25 @@
               "en": "He has a degree in education.",
               "vi": "Anh ấy có bằng sư phạm."
             }
+          ],
+          "col": [
+            {
+              "t": "education + danh từ",
+              "w": [
+                "degree",
+                "course",
+                "department",
+                "student"
+              ]
+            },
+            {
+              "t": "Tính từ + education",
+              "w": [
+                "primary",
+                "secondary",
+                "teacher"
+              ]
+            }
           ]
         },
         {
@@ -70,6 +89,19 @@
             {
               "en": "Working in a busy restaurant was a real education.",
               "vi": "Làm ở một nhà hàng đông khách là một bài học thực sự."
+            }
+          ],
+          "pat": [
+            "be an education (for sb)"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + education",
+              "w": [
+                "real",
+                "great",
+                "proper"
+              ]
             }
           ]
         }

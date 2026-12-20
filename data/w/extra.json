@@ -56,6 +56,10 @@
               "vi": "Mặc vest đi dã ngoại thì hơi lố."
             }
           ],
+          "pat": [
+            "be so extra",
+            "be a bit extra"
+          ],
           "tag": "slang"
         }
       ]
@@ -117,6 +121,26 @@
               "en": "The price includes all the extras.",
               "vi": "Giá đã bao gồm mọi khoản phụ."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + extra",
+              "w": [
+                "optional",
+                "hidden",
+                "little",
+                "free"
+              ]
+            },
+            {
+              "t": "Động từ + extras",
+              "w": [
+                "pay for",
+                "include",
+                "add",
+                "charge for"
+              ]
+            }
           ]
         },
         {
@@ -129,6 +153,21 @@
             {
               "en": "He worked as an extra in a Hollywood film.",
               "vi": "Anh ấy làm diễn viên quần chúng trong một bộ phim Hollywood."
+            }
+          ],
+          "pat": [
+            "work as an extra",
+            "an extra in a film"
+          ],
+          "col": [
+            {
+              "t": "Động từ + as an extra",
+              "w": [
+                "work",
+                "appear",
+                "act",
+                "be cast"
+              ]
             }
           ]
         }

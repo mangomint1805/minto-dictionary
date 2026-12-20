@@ -56,6 +56,16 @@
               "en": "The engine pulled ten carriages.",
               "vi": "Đầu máy kéo mười toa."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + engine",
+              "w": [
+                "steam",
+                "diesel",
+                "electric"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +78,19 @@
             {
               "en": "Exports are the engine of economic growth.",
               "vi": "Xuất khẩu là động lực tăng trưởng kinh tế."
+            }
+          ],
+          "pat": [
+            "the engine of sth"
+          ],
+          "col": [
+            {
+              "t": "engine of + danh từ",
+              "w": [
+                "growth",
+                "change",
+                "the economy"
+              ]
             }
           ]
         }
