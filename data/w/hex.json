@@ -1,0 +1,92 @@
+{
+  "w": "hex",
+  "uk": "/heks/",
+  "us": "/heks/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hexes",
+      "senses": [
+        {
+          "gw": "MAGIC",
+          "lv": "C2",
+          "gram": "[C] US",
+          "def": "a magic spell that is believed to bring bad luck to someone",
+          "vi": "lời nguyền, bùa ếm",
+          "ex": [
+            {
+              "en": "In the story, an old witch puts a hex on the village.",
+              "vi": "Trong truyện, một bà phù thuỷ già yểm lời nguyền lên ngôi làng."
+            },
+            {
+              "en": "The fans joked that there was a hex on the team because it kept losing.",
+              "vi": "Người hâm mộ đùa rằng đội bị ếm bùa vì cứ thua mãi."
+            }
+          ],
+          "pat": [
+            "put a hex on sb/sth"
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "short for 'hexadecimal': a system of numbers that uses 16 symbols (0–9 and A–F), often used to write colours and codes on computers",
+          "vi": "hệ thập lục phân, mã hex",
+          "ex": [
+            {
+              "en": "The hex code for pure white is #FFFFFF.",
+              "vi": "Mã hex của màu trắng tinh là #FFFFFF."
+            },
+            {
+              "en": "Copy the colour's hex value into the design software.",
+              "vi": "Hãy chép giá trị hex của màu vào phần mềm thiết kế."
+            }
+          ],
+          "col": [
+            {
+              "t": "hex + danh từ",
+              "w": [
+                "code",
+                "value",
+                "colour",
+                "key"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "hexed, hexed, hexing",
+      "senses": [
+        {
+          "gw": "MAGIC",
+          "lv": "C2",
+          "gram": "[T] US",
+          "def": "to put a magic spell on someone so that bad things happen to them",
+          "vi": "ếm bùa, nguyền rủa",
+          "ex": [
+            {
+              "en": "He joked that his neighbour had hexed his car.",
+              "vi": "Anh ấy đùa rằng ông hàng xóm đã ếm bùa chiếc xe của mình."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hexagon (n)",
+    "hexadecimal (n)"
+  ],
+  "syn": [
+    "curse",
+    "spell",
+    "jinx"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"lời nguyền\" chủ yếu dùng trong tiếng Anh-Mỹ, giọng thân mật. hex key (Anh-Mỹ) = Allen key: lục giác (dụng cụ vặn ốc). Khi nói về màu trên máy tính, hex là viết tắt của hexadecimal."
+}
