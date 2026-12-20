@@ -21,6 +21,21 @@
               "en": "It will take perhaps two hours.",
               "vi": "Sẽ mất có lẽ khoảng hai tiếng."
             }
+          ],
+          "pat": [
+            "Perhaps + clause",
+            "perhaps not",
+            "perhaps so"
+          ],
+          "col": [
+            {
+              "t": "perhaps + số lượng",
+              "w": [
+                "perhaps two",
+                "perhaps ten",
+                "perhaps half"
+              ]
+            }
           ]
         },
         {
@@ -37,6 +52,11 @@
               "en": "Perhaps we should take a break.",
               "vi": "Có lẽ chúng ta nên nghỉ một chút."
             }
+          ],
+          "pat": [
+            "Perhaps you could…?",
+            "Perhaps we should…",
+            "Perhaps you'd like to…"
           ]
         }
       ]

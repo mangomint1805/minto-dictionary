@@ -88,6 +88,19 @@
               "en": "The village has no running water.",
               "vi": "Làng không có nước máy."
             }
+          ],
+          "pat": [
+            "running water"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + running water",
+              "w": [
+                "hot",
+                "cold",
+                "clean"
+              ]
+            }
           ]
         },
         {
@@ -100,6 +113,17 @@
             {
               "en": "It's become a running joke in our family.",
               "vi": "Nó đã thành trò đùa quen thuộc trong nhà tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "running + danh từ",
+              "w": [
+                "battle",
+                "joke",
+                "commentary",
+                "total"
+              ]
             }
           ]
         },
@@ -114,6 +138,9 @@
               "en": "Electric cars have low running costs.",
               "vi": "Xe điện có chi phí vận hành thấp."
             }
+          ],
+          "pat": [
+            "the running costs of sth"
           ]
         }
       ]
@@ -135,6 +162,10 @@
               "en": "It rained for five days running.",
               "vi": "Trời mưa năm ngày liền."
             }
+          ],
+          "pat": [
+            "for the third year running",
+            "three days running"
           ]
         }
       ]

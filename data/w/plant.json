@@ -88,6 +88,24 @@
               "en": "heavy plant",
               "vi": "máy móc hạng nặng"
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + plant",
+              "w": [
+                "heavy",
+                "industrial",
+                "new"
+              ]
+            },
+            {
+              "t": "Động từ + plant",
+              "w": [
+                "hire",
+                "operate",
+                "invest in"
+              ]
+            }
           ]
         }
       ]
@@ -139,6 +157,20 @@
               "en": "He planted a kiss on her cheek.",
               "vi": "Anh ấy đặt một nụ hôn lên má cô."
             }
+          ],
+          "pat": [
+            "plant sth in/on sth",
+            "plant yourself"
+          ],
+          "col": [
+            {
+              "t": "plant + danh từ",
+              "w": [
+                "your feet",
+                "a kiss",
+                "a flag"
+              ]
+            }
           ]
         },
         {
@@ -155,6 +187,21 @@
             {
               "en": "He claimed the drugs had been planted on him.",
               "vi": "Anh ta khẳng định số ma túy đã bị gài vào người mình."
+            }
+          ],
+          "pat": [
+            "plant sth on sb",
+            "plant sth in sth"
+          ],
+          "col": [
+            {
+              "t": "plant + danh từ",
+              "w": [
+                "a bomb",
+                "evidence",
+                "drugs",
+                "a device"
+              ]
             }
           ]
         }

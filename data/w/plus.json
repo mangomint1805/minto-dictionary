@@ -17,6 +17,22 @@
               "en": "Two plus three is five.",
               "vi": "Hai cộng ba bằng năm."
             }
+          ],
+          "pat": [
+            "A plus B",
+            "A plus B equals C"
+          ],
+          "col": [
+            {
+              "t": "plus + danh từ",
+              "w": [
+                "tax",
+                "VAT",
+                "tip",
+                "delivery",
+                "interest"
+              ]
+            }
           ]
         },
         {
@@ -33,6 +49,9 @@
               "en": "There were 20 students plus the teacher.",
               "vi": "Có 20 học sinh cùng với giáo viên."
             }
+          ],
+          "pat": [
+            "sth plus sth"
           ]
         }
       ]
@@ -54,6 +73,10 @@
               "en": "I'm tired. Plus, I have to work early tomorrow.",
               "vi": "Tôi mệt. Vả lại mai tôi phải đi làm sớm."
             }
+          ],
+          "pat": [
+            "…, plus…",
+            "Plus, + clause"
           ]
         }
       ]
@@ -96,6 +119,17 @@
               "en": "Put a plus sign between the numbers.",
               "vi": "Đặt dấu cộng giữa các số."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + plus sign",
+              "w": [
+                "use",
+                "write",
+                "add",
+                "type"
+              ]
+            }
           ]
         }
       ]
@@ -117,6 +151,11 @@
               "en": "She earns $3,000 plus a month.",
               "vi": "Cô ấy kiếm hơn 3.000 đô một tháng."
             }
+          ],
+          "pat": [
+            "20 plus",
+            "18-plus",
+            "£50,000 plus"
           ]
         },
         {
@@ -129,6 +168,10 @@
               "en": "I got a B plus in English.",
               "vi": "Tôi được điểm B cộng môn tiếng Anh."
             }
+          ],
+          "pat": [
+            "B plus",
+            "A plus"
           ]
         }
       ],

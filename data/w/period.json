@@ -50,6 +50,25 @@
               "en": "We have English in the first period.",
               "vi": "Tiết một chúng tôi học tiếng Anh."
             }
+          ],
+          "col": [
+            {
+              "t": "Số thứ tự + period",
+              "w": [
+                "first",
+                "second",
+                "last",
+                "free"
+              ]
+            },
+            {
+              "t": "Động từ + period",
+              "w": [
+                "have",
+                "teach",
+                "miss"
+              ]
+            }
           ]
         },
         {
@@ -67,6 +86,18 @@
               "en": "It was a difficult period in my life.",
               "vi": "Đó là giai đoạn khó khăn trong đời tôi."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + period",
+              "w": [
+                "historical",
+                "Victorian",
+                "medieval",
+                "modern",
+                "post-war"
+              ]
+            }
           ]
         },
         {
@@ -80,6 +111,17 @@
               "en": "Don't forget the period at the end of the sentence.",
               "vi": "Đừng quên dấu chấm ở cuối câu."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + period",
+              "w": [
+                "use",
+                "put",
+                "end with",
+                "add"
+              ]
+            }
           ]
         },
         {
@@ -92,6 +134,26 @@
             {
               "en": "She has period pain.",
               "vi": "Cô ấy bị đau bụng kinh."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + period",
+              "w": [
+                "have",
+                "start",
+                "miss",
+                "get"
+              ]
+            },
+            {
+              "t": "Tính từ + period",
+              "w": [
+                "painful",
+                "heavy",
+                "late",
+                "irregular"
+              ]
             }
           ]
         }
@@ -118,6 +180,17 @@
             {
               "en": "I love watching period dramas.",
               "vi": "Tôi thích xem phim cổ trang."
+            }
+          ],
+          "col": [
+            {
+              "t": "period + danh từ",
+              "w": [
+                "drama",
+                "costume",
+                "furniture",
+                "film"
+              ]
             }
           ]
         }

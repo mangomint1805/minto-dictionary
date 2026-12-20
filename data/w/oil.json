@@ -82,6 +82,25 @@
               "en": "massage oil",
               "vi": "dầu massage"
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + oil",
+              "w": [
+                "baby",
+                "massage",
+                "essential",
+                "sun"
+              ]
+            },
+            {
+              "t": "Động từ + oil",
+              "w": [
+                "rub in",
+                "apply",
+                "massage in"
+              ]
+            }
           ]
         },
         {
@@ -94,6 +113,24 @@
             {
               "en": "She paints in oils.",
               "vi": "Cô ấy vẽ tranh sơn dầu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + in oils",
+              "w": [
+                "paint",
+                "work",
+                "be done"
+              ]
+            },
+            {
+              "t": "oil + danh từ",
+              "w": [
+                "painting",
+                "paints",
+                "colours"
+              ]
             }
           ]
         }
@@ -113,6 +150,20 @@
             {
               "en": "You should oil your bike chain.",
               "vi": "Bạn nên tra dầu vào xích xe đạp."
+            }
+          ],
+          "pat": [
+            "oil sth"
+          ],
+          "col": [
+            {
+              "t": "oil + danh từ",
+              "w": [
+                "a bike chain",
+                "a hinge",
+                "the wheels",
+                "a machine"
+              ]
             }
           ]
         }

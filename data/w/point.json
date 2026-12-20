@@ -202,6 +202,17 @@
               "en": "The point of this pencil is broken.",
               "vi": "Đầu bút chì này bị gãy."
             }
+          ],
+          "col": [
+            {
+              "t": "point of + danh từ",
+              "w": [
+                "a knife",
+                "a pencil",
+                "a needle",
+                "a sword"
+              ]
+            }
           ]
         },
         {
@@ -215,6 +226,9 @@
               "en": "The temperature is 37.5 — thirty-seven point five.",
               "vi": "Nhiệt độ là 37,5 — ba mươi bảy phẩy năm."
             }
+          ],
+          "pat": [
+            "number + point + number (2.5 = two point five)"
           ]
         }
       ],
@@ -302,6 +316,10 @@
               "en": "The arrow points north.",
               "vi": "Mũi tên chỉ về hướng bắc."
             }
+          ],
+          "pat": [
+            "point towards/at sth",
+            "point north/south/east/west"
           ]
         }
       ],

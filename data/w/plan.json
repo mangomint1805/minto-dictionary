@@ -67,6 +67,28 @@
               "en": "Can you draw a floor plan of your flat?",
               "vi": "Bạn vẽ sơ đồ mặt bằng căn hộ được không?"
             }
+          ],
+          "pat": [
+            "a plan of sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + plan",
+              "w": [
+                "floor",
+                "street",
+                "site",
+                "seating"
+              ]
+            },
+            {
+              "t": "Động từ + plan",
+              "w": [
+                "draw",
+                "study",
+                "look at"
+              ]
+            }
           ]
         },
         {
@@ -83,6 +105,27 @@
             {
               "en": "Does your job offer a pension plan?",
               "vi": "Công việc của bạn có chế độ lương hưu không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + plan",
+              "w": [
+                "pension",
+                "savings",
+                "payment",
+                "insurance",
+                "phone"
+              ]
+            },
+            {
+              "t": "Động từ + plan",
+              "w": [
+                "join",
+                "choose",
+                "pay into",
+                "sign up for"
+              ]
             }
           ]
         }
@@ -160,6 +203,20 @@
             {
               "en": "The new town was carefully planned.",
               "vi": "Khu đô thị mới được quy hoạch cẩn thận."
+            }
+          ],
+          "pat": [
+            "plan sth"
+          ],
+          "col": [
+            {
+              "t": "plan + danh từ",
+              "w": [
+                "a building",
+                "a garden",
+                "a city",
+                "a kitchen"
+              ]
             }
           ]
         }

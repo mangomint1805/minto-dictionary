@@ -62,6 +62,17 @@
               "en": "The seat of this chair is broken.",
               "vi": "Mặt ghế này bị hỏng."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + seat",
+              "w": [
+                "hard",
+                "soft",
+                "padded",
+                "wooden"
+              ]
+            }
           ]
         },
         {
@@ -97,6 +108,19 @@
             {
               "en": "Washington is the seat of the US government.",
               "vi": "Washington là nơi đặt trụ sở chính phủ Mỹ."
+            }
+          ],
+          "pat": [
+            "the seat of sth"
+          ],
+          "col": [
+            {
+              "t": "seat + of + danh từ",
+              "w": [
+                "government",
+                "power",
+                "learning"
+              ]
             }
           ]
         }
@@ -152,6 +176,9 @@
               "en": "The stadium seats 40,000 people.",
               "vi": "Sân vận động có sức chứa 40.000 người."
             }
+          ],
+          "pat": [
+            "sth seats 500 (people)"
           ]
         }
       ]

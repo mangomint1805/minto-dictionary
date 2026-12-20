@@ -99,6 +99,27 @@
               "en": "My dad still plays old records.",
               "vi": "Bố tôi vẫn nghe những đĩa nhạc cũ."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + record",
+              "w": [
+                "play",
+                "make",
+                "release",
+                "put on",
+                "buy"
+              ]
+            },
+            {
+              "t": "record + danh từ",
+              "w": [
+                "player",
+                "shop",
+                "label",
+                "company"
+              ]
+            }
           ]
         },
         {
@@ -115,6 +136,22 @@
             {
               "en": "He has a criminal record.",
               "vi": "Anh ta có tiền án."
+            }
+          ],
+          "pat": [
+            "a record of sth",
+            "have a good/bad record"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + record",
+              "w": [
+                "good",
+                "excellent",
+                "poor",
+                "criminal",
+                "safety"
+              ]
             }
           ]
         }
@@ -152,6 +189,19 @@
               "en": "She finished the work in record time.",
               "vi": "Cô ấy hoàn thành công việc trong thời gian kỷ lục."
             }
+          ],
+          "col": [
+            {
+              "t": "record + danh từ",
+              "w": [
+                "number",
+                "level",
+                "high",
+                "low",
+                "time",
+                "profit"
+              ]
+            }
           ]
         }
       ]
@@ -174,6 +224,18 @@
             {
               "en": "The band is recording a new album.",
               "vi": "Ban nhạc đang thu âm album mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "record + danh từ",
+              "w": [
+                "a song",
+                "an album",
+                "a video",
+                "a message",
+                "a conversation"
+              ]
             }
           ]
         },
@@ -204,6 +266,17 @@
             {
               "en": "This is the highest temperature ever recorded in the city.",
               "vi": "Đây là nhiệt độ cao nhất từng được ghi nhận ở thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "record + danh từ",
+              "w": [
+                "the temperature",
+                "speed",
+                "rainfall",
+                "a heartbeat"
+              ]
             }
           ]
         }

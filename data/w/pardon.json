@@ -21,6 +21,11 @@
               "en": "Pardon? Could you speak a bit louder?",
               "vi": "Xin lỗi, anh nói lại được không? Nói to hơn chút được không ạ?"
             }
+          ],
+          "pat": [
+            "Pardon?",
+            "I beg your pardon?",
+            "Pardon me?"
           ]
         },
         {
@@ -37,6 +42,10 @@
               "en": "Oh, pardon me – I thought this was my seat.",
               "vi": "Ôi, xin lỗi – tôi tưởng đây là ghế của tôi."
             }
+          ],
+          "pat": [
+            "Pardon me.",
+            "Pardon me for doing sth"
           ]
         }
       ],
@@ -107,6 +116,20 @@
             {
               "en": "She was later pardoned by the government.",
               "vi": "Sau đó cô ấy được chính phủ ân xá."
+            }
+          ],
+          "pat": [
+            "pardon sb",
+            "be pardoned for sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + pardon",
+              "w": [
+                "the president",
+                "the king",
+                "the governor"
+              ]
             }
           ]
         },

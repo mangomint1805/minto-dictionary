@@ -47,6 +47,16 @@
               "en": "A pilot guided the ship into the harbour.",
               "vi": "Một hoa tiêu dẫn tàu vào cảng."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + pilot",
+              "w": [
+                "ship",
+                "harbour",
+                "river"
+              ]
+            }
           ]
         },
         {
@@ -59,6 +69,25 @@
             {
               "en": "The pilot was so popular that a whole series was made.",
               "vi": "Tập phim thử được ưa thích tới mức họ làm cả loạt phim."
+            }
+          ],
+          "col": [
+            {
+              "t": "pilot + danh từ",
+              "w": [
+                "episode",
+                "study",
+                "scheme",
+                "project"
+              ]
+            },
+            {
+              "t": "Động từ + pilot",
+              "w": [
+                "make",
+                "film",
+                "order"
+              ]
             }
           ]
         }
@@ -112,6 +141,20 @@
               "en": "She piloted the plane safely to the ground.",
               "vi": "Cô ấy lái máy bay hạ cánh an toàn."
             }
+          ],
+          "pat": [
+            "pilot sth"
+          ],
+          "col": [
+            {
+              "t": "pilot + danh từ",
+              "w": [
+                "a plane",
+                "a helicopter",
+                "a boat",
+                "a ship"
+              ]
+            }
           ]
         },
         {
@@ -124,6 +167,20 @@
             {
               "en": "The new course is being piloted in three schools.",
               "vi": "Khóa học mới đang được thí điểm ở ba trường."
+            }
+          ],
+          "pat": [
+            "pilot sth"
+          ],
+          "col": [
+            {
+              "t": "pilot + danh từ",
+              "w": [
+                "a scheme",
+                "a project",
+                "a course",
+                "a system"
+              ]
             }
           ]
         }

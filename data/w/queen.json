@@ -70,6 +70,9 @@
               "en": "the queen of hearts",
               "vi": "quân Q cơ"
             }
+          ],
+          "pat": [
+            "the queen of hearts/spades/diamonds/clubs"
           ]
         },
         {
@@ -86,6 +89,16 @@
             {
               "en": "Worker ants feed the queen.",
               "vi": "Kiến thợ nuôi kiến chúa."
+            }
+          ],
+          "col": [
+            {
+              "t": "queen + danh từ",
+              "w": [
+                "bee",
+                "ant",
+                "termite"
+              ]
             }
           ]
         }

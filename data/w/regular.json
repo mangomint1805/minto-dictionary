@@ -55,6 +55,18 @@
               "en": "What's your regular time to go to bed?",
               "vi": "Bạn thường đi ngủ lúc mấy giờ?"
             }
+          ],
+          "col": [
+            {
+              "t": "regular + danh từ",
+              "w": [
+                "doctor",
+                "routine",
+                "job",
+                "customer",
+                "price"
+              ]
+            }
           ]
         },
         {
@@ -111,6 +123,17 @@
               "en": "She has nice regular teeth.",
               "vi": "Cô ấy có hàm răng đều đẹp."
             }
+          ],
+          "col": [
+            {
+              "t": "regular + danh từ",
+              "w": [
+                "features",
+                "shape",
+                "intervals",
+                "pattern"
+              ]
+            }
           ]
         }
       ]
@@ -130,6 +153,9 @@
               "en": "He's one of the regulars at this café.",
               "vi": "Anh ấy là một trong những khách quen của quán cà phê này."
             }
+          ],
+          "pat": [
+            "a regular at sth"
           ]
         }
       ]

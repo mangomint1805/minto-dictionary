@@ -49,6 +49,21 @@
               "en": "There was a 20 percent rise in sales.",
               "vi": "Doanh số tăng 20 phần trăm."
             }
+          ],
+          "pat": [
+            "a 10 percent increase/discount"
+          ],
+          "col": [
+            {
+              "t": "percent + danh từ",
+              "w": [
+                "increase",
+                "rise",
+                "fall",
+                "discount",
+                "cut"
+              ]
+            }
           ]
         }
       ]
@@ -69,6 +84,20 @@
             {
               "en": "I'm not feeling a hundred percent today.",
               "vi": "Hôm nay tôi thấy không được khỏe lắm."
+            }
+          ],
+          "pat": [
+            "100 percent sure/right"
+          ],
+          "col": [
+            {
+              "t": "100 percent + tính từ",
+              "w": [
+                "sure",
+                "certain",
+                "right",
+                "honest"
+              ]
             }
           ]
         }

@@ -84,6 +84,25 @@
               "en": "He wrote the score for the film.",
               "vi": "Ông ấy viết nhạc cho bộ phim."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + score",
+              "w": [
+                "film",
+                "musical",
+                "original",
+                "orchestral"
+              ]
+            },
+            {
+              "t": "Động từ + score",
+              "w": [
+                "write",
+                "compose",
+                "record"
+              ]
+            }
           ]
         },
         {
@@ -165,6 +184,11 @@
               "en": "He scored highly in maths.",
               "vi": "Cậu ấy được điểm cao môn toán."
             }
+          ],
+          "pat": [
+            "score 90%/ten points",
+            "score well/badly on/in sth",
+            "score high/low"
           ]
         },
         {
@@ -178,6 +202,10 @@
               "en": "The film scored a big hit with teenagers.",
               "vi": "Bộ phim thành công lớn với giới trẻ."
             }
+          ],
+          "pat": [
+            "score a victory/success",
+            "score points (off sb)"
           ]
         }
       ]

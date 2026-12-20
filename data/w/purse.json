@@ -27,6 +27,18 @@
               "en": "My purse was stolen on the bus.",
               "vi": "Ví của tôi bị lấy cắp trên xe buýt."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + purse",
+              "w": [
+                "open",
+                "lose",
+                "leave",
+                "steal",
+                "snatch"
+              ]
+            }
           ]
         },
         {
@@ -43,6 +55,17 @@
             {
               "en": "He offered to hold his wife's purse while she tried on shoes.",
               "vi": "Anh ấy cầm giúp túi xách cho vợ trong lúc cô thử giày."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + purse",
+              "w": [
+                "carry",
+                "open",
+                "grab",
+                "search through"
+              ]
             }
           ]
         },
@@ -87,6 +110,9 @@
               "en": "He pursed his lips while reading the bill.",
               "vi": "Anh ấy mím môi khi đọc hóa đơn."
             }
+          ],
+          "pat": [
+            "purse your lips"
           ]
         }
       ]

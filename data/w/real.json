@@ -41,6 +41,18 @@
               "en": "The flowers look real, but they're plastic.",
               "vi": "Hoa trông như thật nhưng là nhựa."
             }
+          ],
+          "col": [
+            {
+              "t": "real + danh từ",
+              "w": [
+                "leather",
+                "gold",
+                "fur",
+                "money",
+                "name"
+              ]
+            }
           ]
         },
         {
@@ -56,6 +68,18 @@
             {
               "en": "Her real name is Thanh, not Tina.",
               "vi": "Tên thật của cô ấy là Thanh, không phải Tina."
+            }
+          ],
+          "col": [
+            {
+              "t": "real + danh từ",
+              "w": [
+                "reason",
+                "name",
+                "problem",
+                "owner",
+                "age"
+              ]
             }
           ]
         },
@@ -128,6 +152,9 @@
               "en": "Drive real slow.",
               "vi": "Lái thật chậm vào."
             }
+          ],
+          "pat": [
+            "real + adjective"
           ]
         }
       ]
