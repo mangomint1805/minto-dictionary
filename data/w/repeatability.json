@@ -1,0 +1,42 @@
+{
+  "w": "repeatability",
+  "uk": "/rɪˌpiː.təˈbɪl.ə.ti/",
+  "us": "/rɪˌpiː.t̬əˈbɪl.ə.t̬i/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "SAME RESULT",
+          "lv": "C2",
+          "gram": "[U]",
+          "def": "the fact of giving the same result when a test, measurement or experiment is done again in the same way",
+          "vi": "khả năng lặp lại, độ lặp lại (của kết quả)",
+          "ex": [
+            {
+              "en": "Good lab equipment is important for the repeatability of measurements.",
+              "vi": "Thiết bị phòng thí nghiệm tốt rất quan trọng cho độ lặp lại của phép đo."
+            },
+            {
+              "en": "The factory checks the repeatability of each machine every month.",
+              "vi": "Nhà máy kiểm tra độ lặp lại của từng máy mỗi tháng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "repeat (v)",
+    "repeatable (adj)"
+  ],
+  "syn": [
+    "reliability",
+    "consistency",
+    "reproducibility"
+  ],
+  "opp": [],
+  "note": "Phân biệt: repeatability = cùng người, cùng điều kiện làm lại ra cùng kết quả; replicability = người khác, nghiên cứu khác làm lại cũng ra kết quả như vậy."
+}
