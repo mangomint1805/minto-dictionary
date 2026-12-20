@@ -1,0 +1,58 @@
+{
+  "w": "annotator",
+  "uk": "/ˈæn.ə.teɪ.tər/",
+  "us": "/ˈæn.ə.teɪ.t̬ɚ/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: annotators",
+      "senses": [
+        {
+          "gw": "ADDS NOTES",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person who adds notes to a book, text or picture to explain it",
+          "vi": "người chú thích, người chú giải",
+          "ex": [
+            {
+              "en": "The annotator added notes to explain the old words in the poem.",
+              "vi": "Người chú giải thêm ghi chú để giải thích các từ cổ trong bài thơ."
+            },
+            {
+              "en": "Earlier annotators had misunderstood this passage.",
+              "vi": "Những người chú giải trước đã hiểu sai đoạn này."
+            }
+          ]
+        },
+        {
+          "gw": "LABELS DATA",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a person whose job is to label pictures, text or recordings so that a computer program, especially AI, can learn from them",
+          "vi": "người gán nhãn dữ liệu",
+          "ex": [
+            {
+              "en": "The company hired hundreds of annotators to label photos for its AI system.",
+              "vi": "Công ty thuê hàng trăm người gán nhãn ảnh cho hệ thống AI của mình."
+            },
+            {
+              "en": "Data annotators often work from home.",
+              "vi": "Người gán nhãn dữ liệu thường làm việc tại nhà."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "annotate (v)",
+    "annotation (n)",
+    "annotated (adj)"
+  ],
+  "syn": [
+    "commentator",
+    "labeller"
+  ],
+  "opp": []
+}
