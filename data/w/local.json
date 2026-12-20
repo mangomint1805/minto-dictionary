@@ -50,6 +50,19 @@
               "en": "Local elections are held next month.",
               "vi": "Bầu cử địa phương diễn ra tháng tới."
             }
+          ],
+          "col": [
+            {
+              "t": "local + danh từ",
+              "w": [
+                "government",
+                "council",
+                "authority",
+                "election",
+                "official",
+                "police"
+              ]
+            }
           ]
         },
         {
@@ -61,6 +74,16 @@
             {
               "en": "The operation was done under local anaesthetic.",
               "vi": "Ca mổ được làm dưới gây tê cục bộ."
+            }
+          ],
+          "col": [
+            {
+              "t": "local + danh từ",
+              "w": [
+                "anaesthetic",
+                "infection",
+                "treatment"
+              ]
             }
           ]
         }
@@ -85,6 +108,28 @@
               "en": "Ask a local for directions.",
               "vi": "Hỏi đường người dân ở đây."
             }
+          ],
+          "pat": [
+            "the locals"
+          ],
+          "col": [
+            {
+              "t": "Động từ + locals",
+              "w": [
+                "meet",
+                "chat with",
+                "ask",
+                "talk to"
+              ]
+            },
+            {
+              "t": "Tính từ + locals",
+              "w": [
+                "friendly",
+                "helpful",
+                "welcoming"
+              ]
+            }
           ]
         },
         {
@@ -98,6 +143,9 @@
               "en": "We had a drink at the local.",
               "vi": "Chúng tôi làm vài ly ở quán gần nhà."
             }
+          ],
+          "pat": [
+            "at/down the local"
           ]
         }
       ]

@@ -25,6 +25,17 @@
               "en": "He finished ninth in the race.",
               "vi": "Anh ấy về thứ chín trong cuộc đua."
             }
+          ],
+          "col": [
+            {
+              "t": "ninth + danh từ",
+              "w": [
+                "floor",
+                "grade",
+                "birthday",
+                "place"
+              ]
+            }
           ]
         }
       ]
@@ -48,6 +59,10 @@
               "en": "We're leaving on the ninth.",
               "vi": "Chúng tôi đi vào ngày mùng chín."
             }
+          ],
+          "pat": [
+            "on the ninth (of + month)",
+            "May the ninth"
           ]
         },
         {
@@ -61,6 +76,9 @@
               "en": "A ninth of the budget was spent on advertising.",
               "vi": "Một phần chín ngân sách được chi cho quảng cáo."
             }
+          ],
+          "pat": [
+            "a/one ninth of sth"
           ]
         }
       ]

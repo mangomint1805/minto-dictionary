@@ -68,6 +68,16 @@
               "en": "A water main burst and flooded the street.",
               "vi": "Một đường ống nước chính bị vỡ làm ngập phố."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + main",
+              "w": [
+                "water",
+                "gas",
+                "sewer"
+              ]
+            }
           ]
         },
         {
@@ -80,6 +90,21 @@
             {
               "en": "Turn the power off at the mains.",
               "vi": "Ngắt điện ở cầu dao tổng."
+            }
+          ],
+          "pat": [
+            "from/on the mains",
+            "switch sth off at the mains"
+          ],
+          "col": [
+            {
+              "t": "mains + danh từ",
+              "w": [
+                "electricity",
+                "water",
+                "supply",
+                "power"
+              ]
             }
           ]
         }

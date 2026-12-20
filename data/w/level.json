@@ -116,6 +116,22 @@
               "en": "The car park has three levels.",
               "vi": "Bãi đỗ xe có ba tầng."
             }
+          ],
+          "pat": [
+            "on level 1/2/3…",
+            "on the top/lower level"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + level",
+              "w": [
+                "top",
+                "lower",
+                "upper",
+                "ground",
+                "basement"
+              ]
+            }
           ]
         },
         {
@@ -165,6 +181,20 @@
               "en": "Make sure the table is level.",
               "vi": "Đảm bảo cái bàn được đặt cân bằng."
             }
+          ],
+          "pat": [
+            "keep sth level"
+          ],
+          "col": [
+            {
+              "t": "level + danh từ",
+              "w": [
+                "ground",
+                "surface",
+                "floor",
+                "road"
+              ]
+            }
           ]
         },
         {
@@ -199,6 +229,17 @@
             {
               "en": "The earthquake levelled the town.",
               "vi": "Trận động đất san phẳng thị trấn."
+            }
+          ],
+          "col": [
+            {
+              "t": "level + danh từ",
+              "w": [
+                "the ground",
+                "a building",
+                "a city",
+                "a village"
+              ]
             }
           ]
         }

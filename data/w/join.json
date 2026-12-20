@@ -98,6 +98,21 @@
               "en": "Walk until the path joins the main road.",
               "vi": "Đi đến khi con đường mòn nhập vào đường chính."
             }
+          ],
+          "pat": [
+            "A joins B",
+            "A and B join (at + place)"
+          ],
+          "col": [
+            {
+              "t": "Danh từ (chủ ngữ) + join",
+              "w": [
+                "roads",
+                "rivers",
+                "streets",
+                "paths"
+              ]
+            }
           ]
         },
         {

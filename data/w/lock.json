@@ -23,6 +23,21 @@
               "en": "The car locks automatically.",
               "vi": "Xe tự động khóa."
             }
+          ],
+          "pat": [
+            "be locked"
+          ],
+          "col": [
+            {
+              "t": "lock + danh từ",
+              "w": [
+                "the door",
+                "the car",
+                "the gate",
+                "the window",
+                "the room"
+              ]
+            }
           ]
         },
         {
@@ -56,6 +71,20 @@
             {
               "en": "The wheels locked and the car skidded.",
               "vi": "Bánh xe bị bó cứng và xe trượt đi."
+            }
+          ],
+          "pat": [
+            "lock into place/position"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + lock",
+              "w": [
+                "wheels",
+                "brakes",
+                "jaw",
+                "knees"
+              ]
             }
           ]
         }

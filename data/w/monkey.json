@@ -23,6 +23,17 @@
               "en": "Visitors are asked not to feed the monkeys.",
               "vi": "Du khách được yêu cầu không cho khỉ ăn."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + monkey",
+              "w": [
+                "wild",
+                "baby",
+                "pet",
+                "little"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +47,9 @@
               "en": "Come here, you little monkey!",
               "vi": "Lại đây nào, nhóc quỷ!"
             }
+          ],
+          "pat": [
+            "you (little/cheeky) monkey!"
           ]
         }
       ],
@@ -63,6 +77,9 @@
               "en": "Stop monkeying around and finish your homework.",
               "vi": "Đừng nghịch nữa, làm xong bài tập đi."
             }
+          ],
+          "pat": [
+            "monkey around with sth"
           ]
         }
       ]

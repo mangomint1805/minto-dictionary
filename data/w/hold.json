@@ -84,6 +84,10 @@
               "en": "The stadium holds 40,000 people.",
               "vi": "Sân vận động chứa được 40.000 người."
             }
+          ],
+          "pat": [
+            "can hold + number/amount",
+            "hold up to + number"
           ]
         },
         {
@@ -118,6 +122,11 @@
               "en": "Please hold – I'll put you through.",
               "vi": "Xin giữ máy, tôi sẽ nối máy cho anh."
             }
+          ],
+          "pat": [
+            "hold the line",
+            "please hold",
+            "Can you hold?"
           ]
         },
         {
@@ -160,6 +169,20 @@
               "en": "Let's hope the good weather holds.",
               "vi": "Mong là thời tiết đẹp sẽ kéo dài."
             }
+          ],
+          "pat": [
+            "hold true (for sth)"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + hold",
+              "w": [
+                "the weather",
+                "luck",
+                "the offer",
+                "the ceasefire"
+              ]
+            }
           ]
         },
         {
@@ -173,6 +196,11 @@
               "en": "The men were held for three days.",
               "vi": "Những người đàn ông bị giam giữ ba ngày."
             }
+          ],
+          "pat": [
+            "hold sb prisoner/hostage/captive",
+            "be held in prison/custody",
+            "hold sb for + time"
           ]
         }
       ],
@@ -265,6 +293,19 @@
             {
               "en": "The boxes were stored in the ship's hold.",
               "vi": "Những thùng hàng được để trong khoang tàu."
+            }
+          ],
+          "pat": [
+            "in the hold"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + hold",
+              "w": [
+                "cargo",
+                "luggage",
+                "baggage"
+              ]
             }
           ]
         }

@@ -136,6 +136,24 @@
               "en": "The notes explain the difficult words.",
               "vi": "Phần chú thích giải nghĩa các từ khó."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + note",
+              "w": [
+                "add",
+                "see",
+                "read"
+              ]
+            },
+            {
+              "t": "Tính từ + note",
+              "w": [
+                "brief",
+                "short",
+                "explanatory"
+              ]
+            }
           ]
         },
         {
@@ -214,6 +232,10 @@
               "en": "The teacher noted that my spelling had improved.",
               "vi": "Cô giáo nhận xét rằng chính tả của tôi đã tiến bộ."
             }
+          ],
+          "pat": [
+            "note that…",
+            "as noted above"
           ]
         }
       ],

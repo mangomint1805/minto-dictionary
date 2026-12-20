@@ -27,6 +27,10 @@
               "en": "We had two inches of rain last night.",
               "vi": "Đêm qua mưa khoảng 5 cm."
             }
+          ],
+          "pat": [
+            "number + inches + long/wide/high/tall",
+            "a + number-inch + noun (a 15-inch laptop)"
           ]
         },
         {
@@ -44,6 +48,12 @@
               "en": "He didn't move an inch.",
               "vi": "Anh ấy không nhúc nhích một chút nào."
             }
+          ],
+          "pat": [
+            "by inches",
+            "inch by inch",
+            "every inch of sth",
+            "not move/give an inch"
           ]
         }
       ],
@@ -81,6 +91,10 @@
               "en": "She inched her way along the narrow path.",
               "vi": "Cô ấy nhích từng bước trên lối đi hẹp."
             }
+          ],
+          "pat": [
+            "inch forward/along/closer/towards sth",
+            "inch your way + adverb/preposition"
           ]
         }
       ]

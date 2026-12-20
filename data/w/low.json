@@ -22,6 +22,27 @@
               "en": "There's a low wall around the garden.",
               "vi": "Có một bức tường thấp quanh vườn."
             }
+          ],
+          "col": [
+            {
+              "t": "low + danh từ",
+              "w": [
+                "wall",
+                "table",
+                "ceiling",
+                "hill",
+                "bridge"
+              ]
+            },
+            {
+              "t": "trạng từ + low",
+              "w": [
+                "very",
+                "quite",
+                "too",
+                "fairly"
+              ]
+            }
           ]
         },
         {
@@ -101,6 +122,20 @@
               "en": "Turn the volume down low.",
               "vi": "Vặn nhỏ âm lượng xuống."
             }
+          ],
+          "pat": [
+            "in a low voice"
+          ],
+          "col": [
+            {
+              "t": "low + danh từ",
+              "w": [
+                "voice",
+                "tone",
+                "note",
+                "sound"
+              ]
+            }
           ]
         },
         {
@@ -112,6 +147,20 @@
             {
               "en": "She's been feeling a bit low since she lost her job.",
               "vi": "Cô ấy hơi buồn chán từ khi mất việc."
+            }
+          ],
+          "pat": [
+            "feel low"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + low",
+              "w": [
+                "a bit",
+                "very",
+                "quite",
+                "really"
+              ]
             }
           ]
         }
@@ -143,6 +192,20 @@
             {
               "en": "The plane flew low over the village.",
               "vi": "Máy bay bay thấp qua ngôi làng."
+            }
+          ],
+          "pat": [
+            "low down"
+          ],
+          "col": [
+            {
+              "t": "Động từ + low",
+              "w": [
+                "fly",
+                "bend",
+                "hang",
+                "sit"
+              ]
             }
           ]
         }

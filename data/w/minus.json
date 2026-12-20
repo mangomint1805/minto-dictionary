@@ -21,6 +21,9 @@
               "en": "What's 50 minus 18?",
               "vi": "50 trừ 18 bằng bao nhiêu?"
             }
+          ],
+          "pat": [
+            "A minus B equals/is C"
           ]
         },
         {
@@ -58,6 +61,9 @@
               "en": "A minus number times a minus number gives a plus number.",
               "vi": "Số âm nhân số âm thì ra số dương."
             }
+          ],
+          "pat": [
+            "minus + number (+ degrees)"
           ]
         },
         {
@@ -71,6 +77,9 @@
               "en": "I got a B minus for my essay.",
               "vi": "Bài luận của tôi được điểm B trừ."
             }
+          ],
+          "pat": [
+            "A minus / B minus / C minus"
           ]
         }
       ]
@@ -94,6 +103,21 @@
               "en": "Let's list the pluses and minuses of each plan.",
               "vi": "Hãy liệt kê ưu điểm và nhược điểm của từng kế hoạch."
             }
+          ],
+          "pat": [
+            "pluses and minuses (of sth)",
+            "on the minus side"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + minus",
+              "w": [
+                "big",
+                "major",
+                "real",
+                "slight"
+              ]
+            }
           ]
         },
         {
@@ -107,6 +131,9 @@
               "en": "Don't forget the minus in front of the number.",
               "vi": "Đừng quên dấu trừ trước con số."
             }
+          ],
+          "pat": [
+            "a minus sign"
           ]
         }
       ],

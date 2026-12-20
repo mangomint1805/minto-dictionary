@@ -68,6 +68,26 @@
               "en": "A snake was hiding in a hole.",
               "vi": "Một con rắn nấp trong hang."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + hole",
+              "w": [
+                "rabbit",
+                "mouse",
+                "fox",
+                "snake"
+              ]
+            },
+            {
+              "t": "Động từ + hole",
+              "w": [
+                "dig",
+                "hide in",
+                "crawl into",
+                "come out of"
+              ]
+            }
           ]
         },
         {
@@ -84,6 +104,21 @@
             {
               "en": "The police found holes in his story.",
               "vi": "Cảnh sát tìm ra chỗ vô lý trong lời khai của anh ta."
+            }
+          ],
+          "pat": [
+            "a hole in sth (a plan/an argument/a story)"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + hole",
+              "w": [
+                "big",
+                "serious",
+                "obvious",
+                "gaping",
+                "major"
+              ]
             }
           ]
         },
@@ -102,6 +137,21 @@
               "en": "It's an 18-hole golf course.",
               "vi": "Đó là sân gôn 18 lỗ."
             }
+          ],
+          "pat": [
+            "the first/last/18th hole",
+            "a nine-hole/18-hole course"
+          ],
+          "col": [
+            {
+              "t": "Động từ + hole",
+              "w": [
+                "play",
+                "win",
+                "lose",
+                "finish"
+              ]
+            }
           ]
         },
         {
@@ -118,6 +168,19 @@
             {
               "en": "I can't live in this hole any longer.",
               "vi": "Tôi không thể sống ở cái chỗ tồi tàn này nữa."
+            }
+          ],
+          "pat": [
+            "sth is a (real) hole"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + hole",
+              "w": [
+                "real",
+                "absolute",
+                "complete"
+              ]
             }
           ]
         }
