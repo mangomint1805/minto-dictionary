@@ -1,0 +1,62 @@
+{
+  "w": "roll back",
+  "uk": "/ˌrəʊl ˈbæk/",
+  "us": "/ˌroʊl ˈbæk/",
+  "entries": [
+    {
+      "pos": "phrasal verb",
+      "forms": "rolled, rolled, rolling",
+      "senses": [
+        {
+          "gw": "REDUCE",
+          "gram": "[T, separable]",
+          "def": "to reduce prices, costs or the power of a law or system",
+          "vi": "giảm (giá); cắt giảm, thu hẹp (luật, quyền)",
+          "ex": [
+            {
+              "en": "The store rolled back prices on hundreds of products.",
+              "vi": "Cửa hàng đã giảm giá hàng trăm sản phẩm."
+            },
+            {
+              "en": "The new government plans to roll back some environmental rules.",
+              "vi": "Chính phủ mới định nới bỏ một số quy định về môi trường."
+            }
+          ],
+          "pat": [
+            "roll sth back / roll back sth"
+          ]
+        },
+        {
+          "gw": "UNDO CHANGE",
+          "gram": "[T, separable]",
+          "def": "to return something, such as software, to an earlier state",
+          "vi": "quay lại (phiên bản/trạng thái trước)",
+          "ex": [
+            {
+              "en": "We rolled back the update because it caused errors.",
+              "vi": "Chúng tôi quay lại phiên bản cũ vì bản cập nhật gây lỗi."
+            },
+            {
+              "en": "The team can roll the system back in minutes.",
+              "vi": "Nhóm có thể khôi phục hệ thống về trạng thái trước trong vài phút."
+            }
+          ],
+          "pat": [
+            "roll sth back (to sth)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rollback (n)"
+  ],
+  "syn": [
+    "reduce",
+    "cut",
+    "reverse"
+  ],
+  "opp": [
+    "roll out"
+  ]
+}

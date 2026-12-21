@@ -1,0 +1,75 @@
+{
+  "w": "lock away",
+  "uk": "/ˌlɒk əˈweɪ/",
+  "us": "/ˌlɑːk əˈweɪ/",
+  "entries": [
+    {
+      "pos": "phrasal verb",
+      "forms": "locked away, locked away, locking away",
+      "senses": [
+        {
+          "gw": "KEEP SAFE",
+          "gram": "[T, separable]",
+          "def": "to put something in a safe place and lock it",
+          "vi": "cất kỹ, khoá lại",
+          "ex": [
+            {
+              "en": "Lock your valuables away before you leave the hotel room.",
+              "vi": "Hãy cất kỹ đồ quý giá trước khi rời phòng khách sạn."
+            },
+            {
+              "en": "The documents are locked away in a safe.",
+              "vi": "Giấy tờ được khoá trong két sắt."
+            }
+          ],
+          "pat": [
+            "lock sth away"
+          ]
+        },
+        {
+          "gw": "PRISON",
+          "gram": "[T, separable]",
+          "def": "to put someone in prison or in a place they cannot leave",
+          "vi": "nhốt, tống giam",
+          "ex": [
+            {
+              "en": "Dangerous criminals should be locked away.",
+              "vi": "Tội phạm nguy hiểm phải bị giam giữ."
+            },
+            {
+              "en": "He was locked away for ten years.",
+              "vi": "Hắn bị giam mười năm."
+            }
+          ],
+          "pat": [
+            "lock sb away"
+          ]
+        },
+        {
+          "gw": "STAY ALONE",
+          "gram": "[T]",
+          "def": "lock yourself away: to stay alone in a room so that nobody disturbs you",
+          "vi": "giam mình (trong phòng)",
+          "ex": [
+            {
+              "en": "She locked herself away in her room to study for the exam.",
+              "vi": "Cô ấy giam mình trong phòng để ôn thi."
+            }
+          ],
+          "pat": [
+            "lock yourself away"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lock (v)",
+    "lock (n)"
+  ],
+  "syn": [
+    "lock up",
+    "shut away"
+  ],
+  "opp": []
+}
