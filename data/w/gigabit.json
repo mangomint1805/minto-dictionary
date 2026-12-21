@@ -1,0 +1,30 @@
+{
+  "w": "gigabit",
+  "uk": "/ˈɡɪɡ.ə.bɪt/",
+  "us": "/ˈɡɪɡ.ə.bɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: gigabits",
+      "senses": [
+        {
+          "gw": "UNIT OF DATA",
+          "gram": "[C]",
+          "def": "a unit for measuring computer data, equal to about one billion bits; often used for internet speed",
+          "vi": "gigabit (đơn vị dữ liệu, khoảng một tỷ bit; hay dùng đo tốc độ mạng)",
+          "ex": [
+            { "en": "The new fibre service offers speeds of one gigabit per second.", "vi": "Dịch vụ cáp quang mới cung cấp tốc độ một gigabit mỗi giây." },
+            { "en": "Most homes don't need gigabit internet.", "vi": "Phần lớn gia đình không cần mạng tốc độ gigabit." }
+          ],
+          "col": [
+            { "t": "gigabit + danh từ", "w": ["internet", "broadband", "Ethernet", "connection", "speed"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["gigabyte (n)", "megabit (n)"],
+  "syn": [],
+  "opp": [],
+  "note": "Viết tắt Gb hoặc Gbit (tốc độ: Gbps). Đừng nhầm với gigabyte (GB): 1 byte = 8 bit, nên 1 gigabit chỉ bằng 1/8 gigabyte. Tốc độ mạng tính bằng bit, dung lượng ổ cứng tính bằng byte."
+}

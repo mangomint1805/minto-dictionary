@@ -1,0 +1,32 @@
+{
+  "w": "biomarker",
+  "uk": "/ˈbaɪ.əʊˌmɑː.kər/",
+  "us": "/ˈbaɪ.oʊˌmɑːr.kɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: biomarkers",
+      "senses": [
+        {
+          "gw": "SIGN IN BODY",
+          "gram": "[C]",
+          "def": "(medical) a substance or feature in the body that can be measured and shows a disease, a condition or how well a treatment works",
+          "vi": "dấu ấn sinh học, chỉ dấu sinh học",
+          "ex": [
+            { "en": "Doctors use blood biomarkers to detect heart damage.", "vi": "Bác sĩ dùng các dấu ấn sinh học trong máu để phát hiện tổn thương tim." },
+            { "en": "Researchers are looking for an early biomarker of the disease.", "vi": "Các nhà nghiên cứu đang tìm một dấu ấn sinh học sớm của căn bệnh này." }
+          ],
+          "pat": ["a biomarker for/of sth"],
+          "col": [
+            { "t": "Tính từ + biomarker", "w": ["reliable", "early", "potential", "blood", "genetic"] },
+            { "t": "Động từ + biomarker", "w": ["identify", "measure", "detect", "use"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["marker (n)"],
+  "syn": ["marker", "indicator"],
+  "opp": [],
+  "note": "Hay gặp trong bài đọc IELTS về y học, nghiên cứu. Cụm hay gặp: a biomarker for cancer / Alzheimer's."
+}

@@ -1,0 +1,54 @@
+{
+  "w": "transducer",
+  "uk": "/trænzˈdjuː.sər/",
+  "us": "/trænzˈduː.sɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: transducers",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "gram": "[C]",
+          "def": "(technical) a device that changes one form of energy into another, for example sound into an electrical signal",
+          "vi": "bộ chuyển đổi (năng lượng), bộ cảm biến; đầu dò (siêu âm)",
+          "ex": [
+            {
+              "en": "A microphone is a transducer that turns sound into electrical signals.",
+              "vi": "Micro là bộ chuyển đổi biến âm thanh thành tín hiệu điện."
+            },
+            {
+              "en": "The doctor moved the ultrasound transducer over her stomach.",
+              "vi": "Bác sĩ di chuyển đầu dò siêu âm trên bụng cô ấy."
+            },
+            {
+              "en": "Pressure transducers are used in car engines.",
+              "vi": "Bộ cảm biến áp suất được dùng trong động cơ ô tô."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + transducer",
+              "w": [
+                "ultrasound",
+                "pressure",
+                "temperature",
+                "acoustic"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "transduce (v)",
+    "transduction (n)"
+  ],
+  "syn": [
+    "sensor",
+    "converter"
+  ],
+  "opp": [],
+  "note": "Từ kỹ thuật (điện tử, y tế). Trong phòng siêu âm, transducer hay được gọi là probe (đầu dò)."
+}

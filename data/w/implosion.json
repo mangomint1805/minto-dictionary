@@ -1,0 +1,41 @@
+{
+  "w": "implosion",
+  "uk": "/ɪmˈpləʊ.ʒən/",
+  "us": "/ɪmˈploʊ.ʒən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: implosions",
+      "senses": [
+        {
+          "gw": "FALLING INWARDS",
+          "gram": "[C or U]",
+          "def": "the act of something falling or breaking violently inwards",
+          "vi": "sự nổ hướng vào trong, sự sụp vào trong",
+          "ex": [
+            { "en": "The deep-sea submarine was destroyed by an implosion.", "vi": "Chiếc tàu ngầm biển sâu bị phá huỷ do vụ nổ hướng vào trong." },
+            { "en": "The old tower was brought down by controlled implosion.", "vi": "Toà tháp cũ được phá sập bằng kỹ thuật nổ có kiểm soát cho sụp vào trong." }
+          ],
+          "col": [
+            { "t": "Tính từ + implosion", "w": ["controlled", "sudden", "catastrophic"] }
+          ]
+        },
+        {
+          "gw": "SUDDEN FAILURE",
+          "gram": "[C or U]",
+          "def": "a sudden failure or collapse of an organization, system, team, etc. from the inside",
+          "vi": "sự sụp đổ từ bên trong (công ty, đội, hệ thống)",
+          "ex": [
+            { "en": "The scandal led to the implosion of the company.", "vi": "Vụ bê bối dẫn tới sự sụp đổ của công ty từ bên trong." },
+            { "en": "Fans watched the team's implosion in the second half.", "vi": "Người hâm mộ chứng kiến đội nhà sụp đổ trong hiệp hai." }
+          ],
+          "pat": ["the implosion of sth"]
+        }
+      ]
+    }
+  ],
+  "fam": ["implode (v)", "explosion (n)"],
+  "syn": ["collapse", "breakdown"],
+  "opp": ["explosion"],
+  "note": "Ngược với explosion (nổ tung ra ngoài): implosion = sụp/nổ vào trong. Nghĩa bóng (một đội, một công ty \"implode\") hay gặp trong tin thể thao và kinh doanh."
+}

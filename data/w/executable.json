@@ -1,0 +1,84 @@
+{
+  "w": "executable",
+  "uk": "/ɪɡˈzek.jʊ.tə.bəl/",
+  "us": "/ɪɡˈzek.jə.t̬ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAN BE RUN",
+          "def": "(of a computer file or program) able to be run by a computer",
+          "vi": "chạy được, thực thi được (tin học)",
+          "ex": [
+            {
+              "en": "Don't open executable files from unknown emails.",
+              "vi": "Đừng mở tệp thực thi từ email lạ."
+            },
+            {
+              "en": "The code is compiled into an executable program.",
+              "vi": "Mã nguồn được biên dịch thành một chương trình chạy được."
+            }
+          ],
+          "col": [
+            {
+              "t": "executable + danh từ",
+              "w": [
+                "file",
+                "code",
+                "program"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CAN BE CARRIED OUT",
+          "def": "(formal) able to be done or put into action",
+          "vi": "có thể thực hiện được",
+          "ex": [
+            {
+              "en": "We need a plan that is clear and executable.",
+              "vi": "Chúng ta cần một kế hoạch rõ ràng và khả thi."
+            },
+            {
+              "en": "Is the strategy actually executable?",
+              "vi": "Chiến lược này có thực sự làm được không?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: executables",
+      "senses": [
+        {
+          "gw": "FILE",
+          "gram": "[C]",
+          "def": "a computer file that contains a program that can be run",
+          "vi": "tệp thực thi (.exe…)",
+          "ex": [
+            {
+              "en": "The installer is a small executable.",
+              "vi": "Trình cài đặt là một tệp thực thi nhỏ."
+            },
+            {
+              "en": "Antivirus software scans every executable before it runs.",
+              "vi": "Phần mềm diệt virus quét mọi tệp thực thi trước khi chạy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "execute (v)",
+    "execution (n)"
+  ],
+  "syn": [
+    "runnable",
+    "feasible"
+  ],
+  "opp": [],
+  "note": "Đuôi .exe trên Windows là viết tắt của executable. Trọng âm khác động từ: execute nhấn âm đầu EX-e-cute, còn executable nhấn âm hai ex-EC-u-ta-ble."
+}

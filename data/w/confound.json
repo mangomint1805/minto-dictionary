@@ -1,0 +1,55 @@
+{
+  "w": "confound",
+  "uk": "/kənˈfaʊnd/",
+  "us": "/kənˈfaʊnd/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "confounded, confounded, confounding",
+      "senses": [
+        {
+          "gw": "CONFUSE",
+          "gram": "[T]",
+          "def": "to make someone feel very surprised and confused, because they cannot understand or explain something",
+          "vi": "làm bối rối, làm khó hiểu, làm ngỡ ngàng",
+          "ex": [
+            { "en": "The strange results confounded the scientists.", "vi": "Những kết quả lạ lùng khiến các nhà khoa học bối rối." },
+            { "en": "His sudden decision confounded his friends.", "vi": "Quyết định đột ngột của anh ấy làm bạn bè ngỡ ngàng." }
+          ]
+        },
+        {
+          "gw": "PROVE WRONG",
+          "gram": "[T]",
+          "def": "to show that someone or something is wrong, by doing better than people expected",
+          "vi": "làm cho (ai/điều gì) sai, bác bỏ (dự đoán, lời chê)",
+          "ex": [
+            { "en": "The team confounded the critics by winning the cup.", "vi": "Đội bóng khiến giới phê bình phải câm nín khi giành cúp." },
+            { "en": "The economy confounded expectations and grew by 5%.", "vi": "Nền kinh tế vượt mọi dự đoán khi tăng trưởng 5%." }
+          ],
+          "pat": ["confound expectations / predictions", "confound the critics / sceptics"],
+          "col": [
+            { "t": "confound + danh từ", "w": ["expectations", "critics", "predictions", "sceptics (Anh-Anh) / skeptics (Anh-Mỹ)"] }
+          ]
+        },
+        {
+          "gw": "MIX UP",
+          "gram": "[T]",
+          "def": "(formal) to confuse one thing with another, or to make a problem more difficult",
+          "vi": "nhầm lẫn (cái này với cái kia); làm rối thêm",
+          "ex": [
+            { "en": "Don't confound correlation with cause.", "vi": "Đừng nhầm lẫn mối tương quan với nguyên nhân." },
+            { "en": "Other factors may confound the results of the study.", "vi": "Các yếu tố khác có thể làm sai lệch kết quả nghiên cứu." }
+          ],
+          "pat": ["confound A with B"]
+        }
+      ],
+      "phr": [
+        { "p": "confound it!", "def": "(old-fashioned) used to show you are annoyed", "vi": "khỉ thật!, chết tiệt! (kiểu cũ)", "ex": "Confound it! I've lost my glasses again." }
+      ]
+    }
+  ],
+  "fam": ["confounded (adj)", "confounding (adj)"],
+  "syn": ["baffle", "puzzle", "bewilder", "perplex"],
+  "opp": ["clarify", "explain"],
+  "note": "Trong nghiên cứu khoa học, \"confounding factor / variable\" = yếu tố gây nhiễu (hay gặp trong bài đọc IELTS). Đừng nhầm với confront (đối mặt)."
+}

@@ -1,0 +1,70 @@
+{
+  "w": "parametric",
+  "uk": "/ˌpær.əˈmet.rɪk/",
+  "us": "/ˌper.əˈmet.rɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "USING PARAMETERS",
+          "def": "relating to or using parameters (fixed values or limits that control how something works or is calculated)",
+          "vi": "(thuộc) tham số, dùng tham số",
+          "ex": [
+            {
+              "en": "We used a parametric model to predict the cost.",
+              "vi": "Chúng tôi dùng một mô hình tham số để dự đoán chi phí."
+            },
+            {
+              "en": "Parametric equations describe a curve using a third variable.",
+              "vi": "Phương trình tham số mô tả một đường cong bằng một biến thứ ba."
+            }
+          ],
+          "col": [
+            {
+              "t": "parametric + danh từ",
+              "w": [
+                "equation",
+                "model",
+                "test",
+                "design",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN STATISTICS",
+          "def": "(statistics) based on the idea that data follow a known type of distribution, such as the normal distribution",
+          "vi": "tham số (trong thống kê, giả định dữ liệu theo một phân phối đã biết)",
+          "ex": [
+            {
+              "en": "A t-test is a parametric test.",
+              "vi": "Kiểm định t là một kiểm định tham số."
+            }
+          ]
+        },
+        {
+          "gw": "IN DESIGN",
+          "def": "(of design or architecture) using computer programs where changing one value changes the whole shape",
+          "vi": "thiết kế tham số (kiến trúc, đồ hoạ: đổi một giá trị thì cả hình thay đổi theo)",
+          "ex": [
+            {
+              "en": "The building's curved roof was created with parametric design software.",
+              "vi": "Mái cong của toà nhà được tạo bằng phần mềm thiết kế tham số."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "parameter (n)",
+    "parametrically (adv)"
+  ],
+  "syn": [],
+  "opp": [
+    "non-parametric"
+  ],
+  "note": "Trọng âm rơi vào âm tiết thứ ba: para-MET-ric, khác với pa-RA-meter."
+}

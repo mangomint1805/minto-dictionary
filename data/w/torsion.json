@@ -1,0 +1,42 @@
+{
+  "w": "torsion",
+  "uk": "/ˈtɔː.ʃən/",
+  "us": "/ˈtɔːr.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "TWISTING",
+          "gram": "[U]",
+          "def": "(technical) the action of twisting something, or the force that twists it",
+          "vi": "sự xoắn, lực xoắn (vật lý, kỹ thuật)",
+          "ex": [
+            { "en": "The metal bar broke under torsion.", "vi": "Thanh kim loại bị gãy do lực xoắn." },
+            { "en": "Engineers tested the bridge for torsion in strong winds.", "vi": "Các kỹ sư kiểm tra độ xoắn của cây cầu khi gió mạnh." }
+          ],
+          "col": [
+            { "t": "torsion + danh từ", "w": ["bar", "spring", "test", "balance"] }
+          ]
+        },
+        {
+          "gw": "IN MEDICINE",
+          "gram": "[U]",
+          "def": "(medical) a condition in which an organ or body part becomes twisted, which can stop blood reaching it",
+          "vi": "chứng xoắn (cơ quan trong cơ thể bị xoắn lại)",
+          "ex": [
+            { "en": "Testicular torsion needs surgery very quickly.", "vi": "Xoắn tinh hoàn cần phẫu thuật rất gấp." },
+            { "en": "The vet said the dog was suffering from stomach torsion.", "vi": "Bác sĩ thú y nói con chó bị xoắn dạ dày." }
+          ],
+          "col": [
+            { "t": "Tính từ + torsion", "w": ["testicular", "ovarian", "gastric"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["torsional (adj)"],
+  "syn": ["twisting", "twist"],
+  "opp": [],
+  "note": "Từ chuyên ngành (vật lý, cơ khí, y khoa). Văn nói thường dùng twist / twisting."
+}

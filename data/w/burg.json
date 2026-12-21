@@ -1,0 +1,39 @@
+{
+  "w": "burg",
+  "uk": "/bɜːɡ/",
+  "us": "/bɝːɡ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: burgs",
+      "senses": [
+        {
+          "gw": "TOWN",
+          "gram": "[C] (thân mật, Anh-Mỹ)",
+          "def": "(informal, US) a town or city, especially a small or boring one",
+          "vi": "thị trấn, thành phố (thường là nhỏ, buồn tẻ)",
+          "ex": [
+            { "en": "Nothing ever happens in this sleepy little burg.", "vi": "Chẳng bao giờ có chuyện gì xảy ra ở cái thị trấn nhỏ buồn ngủ này." },
+            { "en": "He grew up in a quiet burg in Ohio.", "vi": "Anh ấy lớn lên ở một thị trấn yên tĩnh ở Ohio." }
+          ],
+          "col": [
+            { "t": "Tính từ + burg", "w": ["little", "small", "sleepy", "quiet"] }
+          ]
+        },
+        {
+          "gw": "OLD TOWN",
+          "gram": "[C]",
+          "def": "(history) a town with walls or a castle in the Middle Ages",
+          "vi": "thành trì, thị trấn có tường thành (thời Trung Cổ)",
+          "ex": [
+            { "en": "The burg was built around a castle on the hill.", "vi": "Thành trì được xây quanh một lâu đài trên đồi." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["borough (n)", "burgher (n)"],
+  "syn": ["town", "city"],
+  "opp": [],
+  "note": "Nghĩa \"thị trấn\" là cách nói thân mật của Anh-Mỹ, hơi cũ, hay gặp trong phim. Không dùng trong bài thi. Đuôi -burg/-burgh trong tên thành phố (Pittsburgh, Hamburg, Edinburgh) cũng có gốc từ này. Đừng nhầm với burger (bánh mì kẹp)."
+}

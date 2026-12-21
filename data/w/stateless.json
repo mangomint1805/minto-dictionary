@@ -1,0 +1,71 @@
+{
+  "w": "stateless",
+  "uk": "/ˈsteɪt.ləs/",
+  "us": "/ˈsteɪt.ləs/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NO NATIONALITY",
+          "def": "not officially a citizen of any country",
+          "vi": "không quốc tịch",
+          "ex": [
+            {
+              "en": "Thousands of stateless people live in the camps without passports.",
+              "vi": "Hàng nghìn người không quốc tịch sống trong các trại mà không có hộ chiếu."
+            },
+            {
+              "en": "Children born there can end up stateless.",
+              "vi": "Trẻ em sinh ra ở đó có thể rơi vào cảnh không quốc tịch."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + stateless",
+              "w": [
+                "be",
+                "become",
+                "be left",
+                "end up"
+              ]
+            },
+            {
+              "t": "stateless + danh từ",
+              "w": [
+                "person",
+                "people",
+                "refugee",
+                "children"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "def": "(of a system or program) not keeping any information about earlier actions or requests",
+          "vi": "phi trạng thái, không lưu trạng thái (tin học)",
+          "ex": [
+            {
+              "en": "HTTP is a stateless protocol.",
+              "vi": "HTTP là một giao thức phi trạng thái."
+            },
+            {
+              "en": "A stateless server treats every request as new.",
+              "vi": "Máy chủ phi trạng thái xử lý mỗi yêu cầu như một yêu cầu mới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "state (n)",
+    "statelessness (n)"
+  ],
+  "syn": [
+    "without citizenship"
+  ],
+  "opp": [],
+  "note": "Hậu tố -less = không có: stateless = không có nhà nước/quốc tịch. Danh từ: statelessness (tình trạng không quốc tịch)."
+}

@@ -1,0 +1,49 @@
+{
+  "w": "ingress",
+  "uk": "/ˈɪŋ.ɡres/",
+  "us": "/ˈɪŋ.ɡres/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WAY IN",
+          "gram": "[U]",
+          "def": "(formal) the act of going into a place, or the right or way to go in",
+          "vi": "sự đi vào, lối vào, quyền vào",
+          "ex": [
+            { "en": "The building has two points of ingress for emergency vehicles.", "vi": "Toà nhà có hai lối vào cho xe cấp cứu." },
+            { "en": "Visitors must have a pass for ingress and egress.", "vi": "Khách phải có thẻ để ra vào." }
+          ],
+          "pat": ["ingress and egress", "means/point of ingress"]
+        },
+        {
+          "gw": "GETTING IN",
+          "gram": "[U]",
+          "def": "(technical) the way water, dirt, air, etc. gets into something",
+          "vi": "sự xâm nhập (của nước, bụi, khí…)",
+          "ex": [
+            { "en": "The seal prevents water ingress into the phone.", "vi": "Lớp gioăng ngăn nước lọt vào điện thoại." },
+            { "en": "Damp walls are often caused by rain ingress.", "vi": "Tường ẩm thường là do nước mưa thấm vào." }
+          ],
+          "col": [
+            { "t": "Danh từ + ingress", "w": ["water", "moisture", "dust", "air"] }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[U]",
+          "def": "(technical) data or traffic coming into a network",
+          "vi": "lưu lượng vào (mạng máy tính)",
+          "ex": [
+            { "en": "The cloud provider does not charge for data ingress.", "vi": "Nhà cung cấp đám mây không tính phí dữ liệu đi vào." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["egress (n)"],
+  "syn": ["entry", "entrance", "access"],
+  "opp": ["egress", "exit"],
+  "note": "Từ trang trọng/kỹ thuật, hay gặp trong luật, xây dựng, IT. Thường đi cặp với egress (lối ra): ingress and egress = ra vào. Văn thường nói entry / entrance. Chỉ số IP (vd IP68) đo khả năng chống bụi, nước = Ingress Protection."
+}

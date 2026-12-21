@@ -1,0 +1,73 @@
+{
+  "w": "lowercase",
+  "uk": "/ˌləʊ.əˈkeɪs/",
+  "us": "/ˌloʊ.ɚˈkeɪs/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SMALL LETTERS",
+          "gram": "[U]",
+          "def": "small letters such as a, b and c, not capital letters",
+          "vi": "chữ thường (không viết hoa)",
+          "ex": [
+            {
+              "en": "Type your password in lowercase.",
+              "vi": "Gõ mật khẩu bằng chữ thường."
+            },
+            {
+              "en": "The brand name is always written in lowercase.",
+              "vi": "Tên thương hiệu luôn được viết bằng chữ thường."
+            }
+          ],
+          "pat": [
+            "in lowercase"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SMALL LETTERS",
+          "def": "(of letters) small, not capital",
+          "vi": "(chữ) thường, không viết hoa",
+          "ex": [
+            {
+              "en": "Email addresses are usually written in lowercase letters.",
+              "vi": "Địa chỉ email thường được viết bằng chữ thường."
+            },
+            {
+              "en": "Use a lowercase 'b' here, not a capital 'B'.",
+              "vi": "Dùng chữ 'b' thường ở đây, không phải chữ 'B' hoa."
+            }
+          ],
+          "col": [
+            {
+              "t": "lowercase + danh từ",
+              "w": [
+                "letter",
+                "character",
+                "text"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "uppercase (n, adj)"
+  ],
+  "syn": [
+    "small letters"
+  ],
+  "opp": [
+    "uppercase",
+    "capital letters",
+    "capitals"
+  ],
+  "note": "Có thể viết lowercase, lower-case hoặc lower case (Anh-Anh hay tách). Trái nghĩa: uppercase/capital letters. Trong mật khẩu: \"at least one uppercase and one lowercase letter\" = ít nhất một chữ hoa và một chữ thường."
+}

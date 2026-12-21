@@ -1,0 +1,67 @@
+{
+  "w": "placeholder",
+  "uk": "/ˈpleɪsˌhəʊl.dər/",
+  "us": "/ˈpleɪsˌhoʊl.dɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: placeholders",
+      "senses": [
+        {
+          "gw": "TEMPORARY THING",
+          "gram": "[C]",
+          "def": "something or someone used for a short time until the real or final one is ready",
+          "vi": "cái tạm thời, thứ giữ chỗ",
+          "ex": [
+            {
+              "en": "The title is just a placeholder until we think of a better one.",
+              "vi": "Tiêu đề này chỉ là tạm thời cho tới khi nghĩ ra cái hay hơn."
+            },
+            {
+              "en": "He was seen as a placeholder until a new CEO was found.",
+              "vi": "Ông ấy được coi là người giữ chỗ tạm cho tới khi tìm được CEO mới."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "text or a symbol that shows where real text or data should go, for example in a form or a design",
+          "vi": "chữ giữ chỗ, nội dung mẫu (trong ô nhập, bản thiết kế)",
+          "ex": [
+            {
+              "en": "The search box shows 'Type a word…' as placeholder text.",
+              "vi": "Ô tìm kiếm hiện chữ mẫu 'Type a word…'."
+            },
+            {
+              "en": "Replace the placeholder images with real photos before launch.",
+              "vi": "Thay ảnh giữ chỗ bằng ảnh thật trước khi ra mắt."
+            },
+            {
+              "en": "In maths, zero acts as a placeholder in numbers like 105.",
+              "vi": "Trong toán, số 0 đóng vai trò giữ chỗ trong những số như 105."
+            }
+          ],
+          "col": [
+            {
+              "t": "placeholder + danh từ",
+              "w": [
+                "text",
+                "image",
+                "name",
+                "value"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "stand-in",
+    "stopgap"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong thiết kế web, lập trình, soạn thảo. Văn bản giữ chỗ quen thuộc nhất là \"Lorem ipsum…\"."
+}

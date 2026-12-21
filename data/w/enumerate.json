@@ -1,0 +1,65 @@
+{
+  "w": "enumerate",
+  "uk": "/ɪˈnjuː.mə.reɪt/",
+  "us": "/ɪˈnuː.mə.reɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "enumerated, enumerated, enumerating",
+      "senses": [
+        {
+          "gw": "LIST",
+          "gram": "[T]",
+          "def": "(formal) to name things on a list one by one",
+          "vi": "liệt kê, kể ra từng cái",
+          "ex": [
+            {
+              "en": "The report enumerates the main causes of the problem.",
+              "vi": "Báo cáo liệt kê các nguyên nhân chính của vấn đề."
+            },
+            {
+              "en": "She enumerated all the reasons why we should not go.",
+              "vi": "Cô ấy kể ra từng lý do vì sao chúng ta không nên đi."
+            }
+          ],
+          "col": [
+            {
+              "t": "enumerate + danh từ",
+              "w": [
+                "reasons",
+                "causes",
+                "rights",
+                "benefits",
+                "steps"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COUNT",
+          "gram": "[T]",
+          "def": "(formal or technical) to count",
+          "vi": "đếm",
+          "ex": [
+            {
+              "en": "The program enumerates every file in the folder.",
+              "vi": "Chương trình đếm từng tệp trong thư mục."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "enumeration (n)",
+    "enumerable (adj)",
+    "number (n)"
+  ],
+  "syn": [
+    "list",
+    "itemize",
+    "count"
+  ],
+  "opp": [],
+  "note": "Từ trang trọng, dùng trong văn bản học thuật, luật, lập trình. Văn nói thường dùng list."
+}

@@ -1,0 +1,49 @@
+{
+  "w": "negation",
+  "uk": "/nɪˈɡeɪ.ʃən/",
+  "us": "/nɪˈɡeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "OPPOSITE",
+          "gram": "[S or U]",
+          "def": "(formal) the exact opposite of something, or something that destroys or cancels it",
+          "vi": "sự phủ nhận, sự đi ngược lại hoàn toàn",
+          "ex": [
+            { "en": "War is the negation of everything civilised.", "vi": "Chiến tranh là sự phủ định mọi điều văn minh." },
+            { "en": "The new law is a negation of free speech.", "vi": "Luật mới đi ngược hoàn toàn với tự do ngôn luận." }
+          ],
+          "pat": ["the negation of sth"]
+        },
+        {
+          "gw": "IN GRAMMAR",
+          "gram": "[U]",
+          "def": "the use of words such as 'not' or 'no' to make a sentence negative",
+          "vi": "phép phủ định (ngữ pháp)",
+          "ex": [
+            { "en": "In English, negation usually needs an auxiliary verb: I do not know.", "vi": "Trong tiếng Anh, câu phủ định thường cần trợ động từ: I do not know." },
+            { "en": "Double negation is common in some dialects.", "vi": "Phủ định kép khá phổ biến ở một số phương ngữ." }
+          ],
+          "col": [
+            { "t": "Tính từ + negation", "w": ["double", "sentence"] }
+          ]
+        },
+        {
+          "gw": "SAYING NO",
+          "gram": "[U]",
+          "def": "(formal) the act of saying that something is not true or refusing it",
+          "vi": "sự bác bỏ, sự phủ nhận",
+          "ex": [
+            { "en": "He shook his head in negation.", "vi": "Anh ấy lắc đầu phủ nhận." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["negate (v)", "negative (adj, n)"],
+  "syn": ["denial", "opposite", "contradiction"],
+  "opp": ["affirmation"],
+  "note": "Trong ngữ pháp, \"negation\" = cách tạo câu phủ định; \"negative sentence\" = câu phủ định. Đừng nhầm với negotiation (đàm phán)."
+}
