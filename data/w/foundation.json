@@ -57,6 +57,26 @@
               "en": "The workers are laying the foundations of the new school.",
               "vi": "Công nhân đang đổ móng cho ngôi trường mới."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + foundation(s)",
+              "w": [
+                "lay",
+                "dig",
+                "build",
+                "shake"
+              ]
+            },
+            {
+              "t": "Tính từ + foundation(s)",
+              "w": [
+                "solid",
+                "strong",
+                "concrete",
+                "deep"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +88,25 @@
             {
               "en": "The foundation supports children with cancer.",
               "vi": "Quỹ hỗ trợ trẻ em mắc bệnh ung thư."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + foundation",
+              "w": [
+                "set up",
+                "establish",
+                "fund",
+                "run"
+              ]
+            },
+            {
+              "t": "Tính từ + foundation",
+              "w": [
+                "charitable",
+                "private",
+                "non-profit"
+              ]
             }
           ]
         },
@@ -81,6 +120,10 @@
               "en": "The school has grown since its foundation in 1990.",
               "vi": "Trường đã phát triển từ khi thành lập năm 1990."
             }
+          ],
+          "pat": [
+            "since its foundation",
+            "the foundation of sth"
           ]
         },
         {
@@ -92,6 +135,17 @@
             {
               "en": "She put on some foundation.",
               "vi": "Cô ấy thoa một ít kem nền."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + foundation",
+              "w": [
+                "apply",
+                "wear",
+                "put on",
+                "blend"
+              ]
             }
           ]
         }

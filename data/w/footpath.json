@@ -21,6 +21,27 @@
               "en": "Please keep your dog on a lead on this footpath.",
               "vi": "Vui lòng giữ chó bằng dây xích trên lối đi bộ này."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + footpath",
+              "w": [
+                "narrow",
+                "public",
+                "muddy",
+                "coastal",
+                "steep"
+              ]
+            },
+            {
+              "t": "Động từ + footpath",
+              "w": [
+                "follow",
+                "take",
+                "walk along",
+                "block"
+              ]
+            }
           ]
         },
         {
@@ -33,6 +54,9 @@
               "en": "Don't ride your bike on the footpath.",
               "vi": "Đừng đi xe đạp trên vỉa hè."
             }
+          ],
+          "pat": [
+            "on the footpath"
           ]
         }
       ]

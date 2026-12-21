@@ -51,6 +51,21 @@
               "en": "These pancakes are really fluffy.",
               "vi": "Mấy cái bánh pancake này xốp thật."
             }
+          ],
+          "pat": [
+            "light and fluffy"
+          ],
+          "col": [
+            {
+              "t": "fluffy + danh từ",
+              "w": [
+                "eggs",
+                "rice",
+                "pancakes",
+                "cake",
+                "omelette"
+              ]
+            }
           ]
         },
         {
@@ -61,6 +76,17 @@
             {
               "en": "The article was a bit fluffy and had no real facts.",
               "vi": "Bài báo hơi hời hợt và không có thông tin thật sự nào."
+            }
+          ],
+          "col": [
+            {
+              "t": "fluffy + danh từ",
+              "w": [
+                "article",
+                "piece",
+                "story",
+                "content"
+              ]
             }
           ]
         }
