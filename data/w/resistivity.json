@@ -1,0 +1,49 @@
+{
+  "w": "resistivity",
+  "uk": "/ˌriː.zɪˈstɪv.ə.ti/",
+  "us": "/ˌriː.zɪˈstɪv.ə.t̬i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ELECTRICITY",
+          "gram": "[U]",
+          "def": "(physics) how strongly a material stops electricity from passing through it",
+          "vi": "điện trở suất",
+          "ex": [
+            {
+              "en": "Copper has a very low resistivity, so it is used in wires.",
+              "vi": "Đồng có điện trở suất rất thấp nên được dùng làm dây điện."
+            },
+            {
+              "en": "The resistivity of the metal rises as it gets hotter.",
+              "vi": "Điện trở suất của kim loại tăng khi nó nóng lên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + resistivity",
+              "w": [
+                "high",
+                "low",
+                "electrical"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "resist (v)",
+    "resistance (n)",
+    "resistor (n)",
+    "resistive (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "conductivity"
+  ],
+  "note": "Phân biệt: resistance (điện trở của một vật cụ thể) và resistivity (điện trở suất, tính chất của vật liệu). Trọng âm rơi vào âm \"-sis-\"."
+}

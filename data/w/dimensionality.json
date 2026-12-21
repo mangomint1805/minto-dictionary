@@ -1,0 +1,50 @@
+{
+  "w": "dimensionality",
+  "uk": "/daɪˌmen.ʃənˈæl.ə.ti/",
+  "us": "/daɪˌmen.ʃəˈnæl.ə.t̬i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NUMBER OF DIMENSIONS",
+          "gram": "[U]",
+          "def": "the number of dimensions that something has, for example the number of features in a set of data",
+          "vi": "số chiều, tính đa chiều",
+          "ex": [
+            {
+              "en": "Reducing the dimensionality of the data makes it easier to analyse.",
+              "vi": "Giảm số chiều của dữ liệu giúp phân tích dễ hơn."
+            },
+            {
+              "en": "The model works well even with high dimensionality.",
+              "vi": "Mô hình vẫn chạy tốt ngay cả khi dữ liệu có số chiều lớn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + dimensionality",
+              "w": [
+                "high",
+                "low"
+              ]
+            },
+            {
+              "t": "Động từ + dimensionality",
+              "w": [
+                "reduce"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "dimension (n)",
+    "dimensional (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong toán, học máy (machine learning): dimensionality reduction = giảm chiều dữ liệu; the curse of dimensionality = \"lời nguyền số chiều\"."
+}

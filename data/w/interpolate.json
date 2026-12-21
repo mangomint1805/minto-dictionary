@@ -1,0 +1,55 @@
+{
+  "w": "interpolate",
+  "uk": "/ɪnˈtɜː.pə.leɪt/",
+  "us": "/ɪnˈtɝː.pə.leɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "interpolated, interpolated, interpolating",
+      "senses": [
+        {
+          "gw": "ADD WORDS",
+          "gram": "[T]",
+          "def": "to add words to a text or a conversation, often in a way that changes it",
+          "vi": "chêm vào, xen vào (lời nói, đoạn văn)",
+          "ex": [
+            {
+              "en": "Someone had interpolated a few lines into the original letter.",
+              "vi": "Ai đó đã chêm vài dòng vào bức thư gốc."
+            },
+            {
+              "en": "\"That's not true,\" he interpolated.",
+              "vi": "\"Không đúng,\" anh ta chen vào."
+            }
+          ],
+          "pat": [
+            "interpolate sth into sth"
+          ]
+        },
+        {
+          "gw": "IN MATHS",
+          "gram": "[T or I]",
+          "def": "to estimate a value between two known values",
+          "vi": "nội suy (toán học)",
+          "ex": [
+            {
+              "en": "We can interpolate the missing data from the values on each side.",
+              "vi": "Ta có thể nội suy dữ liệu bị thiếu từ các giá trị hai bên."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "interpolation (n)"
+  ],
+  "syn": [
+    "insert",
+    "interject"
+  ],
+  "opp": [
+    "extrapolate"
+  ],
+  "note": "Trong toán/thống kê: interpolate (nội suy, ước tính bên trong khoảng đã biết) ≠ extrapolate (ngoại suy, đoán ra ngoài khoảng). Trọng âm: in-TER-po-late."
+}

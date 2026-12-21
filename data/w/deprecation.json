@@ -1,0 +1,76 @@
+{
+  "w": "deprecation",
+  "uk": "/ˌdep.rəˈkeɪ.ʃən/",
+  "us": "/ˌdep.rəˈkeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DISAPPROVAL",
+          "gram": "[U]",
+          "def": "(formal) the act of strongly disapproving of something",
+          "vi": "(trang trọng) sự phản đối, sự chê bai",
+          "ex": [
+            {
+              "en": "He spoke with gentle self-deprecation about his own mistakes.",
+              "vi": "Anh ấy nhẹ nhàng tự giễu về những lỗi lầm của mình."
+            },
+            {
+              "en": "The plan met with deprecation from the experts.",
+              "vi": "Kế hoạch bị các chuyên gia phản đối."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ ghép",
+              "w": [
+                "self-deprecation"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "(computing) the act of marking a feature as old and not recommended because it will be removed later",
+          "vi": "(phần mềm) việc đánh dấu lỗi thời, ngừng khuyến khích dùng",
+          "ex": [
+            {
+              "en": "The deprecation of the old API was announced last year.",
+              "vi": "Việc ngừng hỗ trợ API cũ đã được thông báo từ năm ngoái."
+            },
+            {
+              "en": "You will see a deprecation warning when you run the code.",
+              "vi": "Bạn sẽ thấy cảnh báo lỗi thời khi chạy đoạn mã."
+            }
+          ],
+          "col": [
+            {
+              "t": "deprecation + danh từ",
+              "w": [
+                "warning",
+                "notice",
+                "period"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deprecate (v)",
+    "deprecated (adj)",
+    "self-deprecating (adj)",
+    "deprecatory (adj)"
+  ],
+  "syn": [
+    "disapproval",
+    "criticism"
+  ],
+  "opp": [
+    "approval"
+  ],
+  "note": "Hay gặp nhất trong self-deprecation (tự giễu) và trong lập trình (deprecation warning). Đừng nhầm với depreciation (khấu hao, mất giá)."
+}

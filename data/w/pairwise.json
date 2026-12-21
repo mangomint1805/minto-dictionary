@@ -1,0 +1,65 @@
+{
+  "w": "pairwise",
+  "uk": "/ˈpeə.waɪz/",
+  "us": "/ˈper.waɪz/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN PAIRS",
+          "gram": "only before noun",
+          "def": "done by taking things two at a time and comparing or combining each pair",
+          "vi": "theo từng cặp, từng đôi một",
+          "ex": [
+            {
+              "en": "The study used pairwise comparisons of all ten products.",
+              "vi": "Nghiên cứu dùng phép so sánh theo từng cặp cho cả mười sản phẩm."
+            },
+            {
+              "en": "We calculated the pairwise distance between every two cities.",
+              "vi": "Chúng tôi tính khoảng cách giữa từng cặp thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "pairwise + danh từ",
+              "w": [
+                "comparison",
+                "distance",
+                "correlation",
+                "interaction"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "IN PAIRS",
+          "def": "in pairs; two at a time",
+          "vi": "theo từng cặp",
+          "ex": [
+            {
+              "en": "The samples were compared pairwise.",
+              "vi": "Các mẫu được so sánh theo từng cặp."
+            },
+            {
+              "en": "The numbers are added pairwise.",
+              "vi": "Các số được cộng theo từng cặp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pair (n, v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ hay gặp trong toán, thống kê, khoa học máy tính và báo cáo nghiên cứu. Văn nói thường thay bằng in pairs."
+}

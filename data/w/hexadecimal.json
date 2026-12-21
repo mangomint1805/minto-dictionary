@@ -1,0 +1,68 @@
+{
+  "w": "hexadecimal",
+  "uk": "/ˌhek.səˈdes.ɪ.məl/",
+  "us": "/ˌhek.səˈdes.ə.məl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NUMBER SYSTEM",
+          "def": "using a system of numbers based on 16, with the numbers 0–9 and the letters A–F, used especially in computing",
+          "vi": "thập lục phân, hệ cơ số 16 (dùng số 0–9 và chữ A–F)",
+          "ex": [
+            {
+              "en": "The colour is written in hexadecimal as #FF0000.",
+              "vi": "Màu này được viết ở dạng thập lục phân là #FF0000."
+            },
+            {
+              "en": "Memory addresses are usually shown in hexadecimal.",
+              "vi": "Địa chỉ bộ nhớ thường được hiển thị ở hệ thập lục phân."
+            }
+          ],
+          "col": [
+            {
+              "t": "hexadecimal + danh từ",
+              "w": [
+                "number",
+                "code",
+                "value",
+                "notation",
+                "digit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SYSTEM",
+          "gram": "[U]",
+          "def": "the hexadecimal number system",
+          "vi": "hệ thập lục phân",
+          "ex": [
+            {
+              "en": "In hexadecimal, the number 255 is written FF.",
+              "vi": "Trong hệ thập lục phân, số 255 được viết là FF."
+            }
+          ],
+          "pat": [
+            "in hexadecimal"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decimal (adj, n)",
+    "binary (adj, n)"
+  ],
+  "syn": [
+    "hex"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ tin học, hay viết tắt là hex (hex code = mã màu như #FFFFFF). So sánh: binary (nhị phân, cơ số 2), decimal (thập phân, cơ số 10), hexadecimal (cơ số 16)."
+}

@@ -1,0 +1,82 @@
+{
+  "w": "belay",
+  "uk": "/bɪˈleɪ/",
+  "us": "/bɪˈleɪ/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "belayed, belayed, belaying",
+      "senses": [
+        {
+          "gw": "IN CLIMBING",
+          "gram": "[T or I]",
+          "def": "to control the rope for a climber so that they will not fall far if they slip",
+          "vi": "giữ dây bảo hiểm cho người leo núi",
+          "ex": [
+            {
+              "en": "Can you belay me while I climb this wall?",
+              "vi": "Bạn giữ dây cho mình leo bức tường này được không?"
+            },
+            {
+              "en": "You must learn to belay properly before climbing outdoors.",
+              "vi": "Bạn phải học cách giữ dây đúng trước khi leo ngoài trời."
+            }
+          ],
+          "pat": [
+            "belay sb"
+          ]
+        },
+        {
+          "gw": "ON A SHIP",
+          "gram": "[T]",
+          "def": "to tie a rope firmly around a post or pin on a ship",
+          "vi": "buộc chặt dây (vào cọc trên tàu)",
+          "ex": [
+            {
+              "en": "The sailor belayed the rope to stop the sail from moving.",
+              "vi": "Người thủy thủ buộc chặt dây để cánh buồm không xê dịch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: belays",
+      "senses": [
+        {
+          "gw": "IN CLIMBING",
+          "gram": "[C]",
+          "def": "the act of holding the rope for a climber, or a place where a climber can be held safely",
+          "vi": "sự giữ dây bảo hiểm; điểm neo bảo hiểm",
+          "ex": [
+            {
+              "en": "He set up a belay at the top of the cliff.",
+              "vi": "Anh ấy dựng điểm neo bảo hiểm trên đỉnh vách đá."
+            }
+          ],
+          "col": [
+            {
+              "t": "belay + danh từ",
+              "w": [
+                "device",
+                "partner",
+                "station",
+                "rope"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "belayer (n)"
+  ],
+  "syn": [
+    "secure",
+    "anchor"
+  ],
+  "opp": [],
+  "note": "Từ chuyên dùng trong leo núi, leo tường nhân tạo. Câu cổ \"Belay that!\" trên tàu nghĩa là \"Dừng lại / thôi đi!\" (hay gặp trong phim cướp biển)."
+}

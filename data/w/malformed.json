@@ -1,0 +1,68 @@
+{
+  "w": "malformed",
+  "uk": "/mælˈfɔːmd/",
+  "us": "/mælˈfɔːrmd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BODY",
+          "def": "having a shape that is not normal or correct, especially because it grew badly",
+          "vi": "dị dạng, phát triển không bình thường",
+          "ex": [
+            {
+              "en": "The baby was born with a malformed heart.",
+              "vi": "Em bé sinh ra với tim bị dị dạng."
+            },
+            {
+              "en": "Pollution has led to malformed fish in the river.",
+              "vi": "Ô nhiễm đã khiến cá trên sông bị dị dạng."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "def": "(of data or code) not written in the correct form, so a computer cannot read it",
+          "vi": "(dữ liệu, mã) sai định dạng, không hợp lệ",
+          "ex": [
+            {
+              "en": "The program crashed because of a malformed file.",
+              "vi": "Chương trình bị lỗi vì một tệp sai định dạng."
+            },
+            {
+              "en": "Error: malformed request.",
+              "vi": "Lỗi: yêu cầu không hợp lệ."
+            }
+          ],
+          "col": [
+            {
+              "t": "malformed + danh từ",
+              "w": [
+                "data",
+                "input",
+                "request",
+                "URL",
+                "file"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "malformation (n)",
+    "form (n)"
+  ],
+  "syn": [
+    "deformed",
+    "misshapen",
+    "invalid"
+  ],
+  "opp": [
+    "normal",
+    "well-formed"
+  ],
+  "note": "Mal- nghĩa là \"xấu, sai\" (giống malfunction, malnutrition). Nghĩa tin học rất hay gặp trong thông báo lỗi."
+}

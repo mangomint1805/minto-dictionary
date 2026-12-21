@@ -1,0 +1,43 @@
+{
+  "w": "flyweight",
+  "uk": "/ˈflaɪ.weɪt/",
+  "us": "/ˈflaɪ.weɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SPORT",
+          "gram": "[C or U]",
+          "def": "the lightest regular weight class in boxing and other fighting sports; a fighter in this class",
+          "vi": "hạng ruồi (quyền anh, võ thuật); võ sĩ hạng ruồi",
+          "ex": [
+            {
+              "en": "She became the women's flyweight champion.",
+              "vi": "Cô ấy trở thành nhà vô địch hạng ruồi nữ."
+            },
+            {
+              "en": "The flyweight bout was the most exciting fight of the night.",
+              "vi": "Trận hạng ruồi là trận hấp dẫn nhất đêm đó."
+            }
+          ],
+          "col": [
+            {
+              "t": "flyweight + danh từ",
+              "w": [
+                "title",
+                "champion",
+                "division",
+                "bout"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "Thứ tự: flyweight (hạng ruồi) < bantamweight (hạng gà) < featherweight (hạng lông) < lightweight (hạng nhẹ). Trong lập trình còn có \"flyweight pattern\" (mẫu thiết kế tiết kiệm bộ nhớ)."
+}

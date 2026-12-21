@@ -1,0 +1,63 @@
+{
+  "w": "polymorphic",
+  "uk": "/ˌpɒl.iˈmɔː.fɪk/",
+  "us": "/ˌpɑː.liˈmɔːr.fɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MANY FORMS",
+          "def": "(specialized) having or appearing in many different forms",
+          "vi": "đa hình, có nhiều dạng",
+          "ex": [
+            {
+              "en": "Some insects are polymorphic, with very different adult forms.",
+              "vi": "Một số loài côn trùng là đa hình, con trưởng thành có nhiều dạng rất khác nhau."
+            },
+            {
+              "en": "The gene is highly polymorphic.",
+              "vi": "Gen này có tính đa hình cao."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "def": "(computing) able to work with different types of data or objects through one interface",
+          "vi": "(lập trình) đa hình",
+          "ex": [
+            {
+              "en": "Polymorphic code makes the program easier to extend.",
+              "vi": "Mã đa hình giúp chương trình dễ mở rộng hơn."
+            },
+            {
+              "en": "The virus uses polymorphic code to avoid detection.",
+              "vi": "Con virus dùng mã đa hình để tránh bị phát hiện."
+            }
+          ],
+          "col": [
+            {
+              "t": "polymorphic + danh từ",
+              "w": [
+                "code",
+                "function",
+                "virus",
+                "type"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "polymorphism (n)"
+  ],
+  "syn": [
+    "multiform"
+  ],
+  "opp": [
+    "monomorphic"
+  ],
+  "note": "Hay gặp trong sinh học (gen, loài) và lập trình hướng đối tượng (polymorphism – tính đa hình)."
+}

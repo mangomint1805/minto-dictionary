@@ -1,0 +1,61 @@
+{
+  "w": "classifier",
+  "uk": "/ˈklæs.ɪ.faɪ.ər/",
+  "us": "/ˈklæs.ə.faɪ.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: classifiers",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "gram": "[C]",
+          "def": "a word used with a noun to show what type of thing it is, as in many Asian languages",
+          "vi": "loại từ (con, cái, chiếc…)",
+          "ex": [
+            {
+              "en": "In Vietnamese, 'con' is a classifier used for animals.",
+              "vi": "Trong tiếng Việt, 'con' là loại từ dùng cho động vật."
+            },
+            {
+              "en": "English does not use classifiers like Chinese does.",
+              "vi": "Tiếng Anh không dùng loại từ như tiếng Trung."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a program or model that puts data into groups",
+          "vi": "bộ phân loại (trong máy học)",
+          "ex": [
+            {
+              "en": "We trained a classifier to detect spam emails.",
+              "vi": "Chúng tôi huấn luyện một bộ phân loại để phát hiện thư rác."
+            }
+          ]
+        },
+        {
+          "gw": "PERSON OR THING",
+          "gram": "[C]",
+          "def": "a person or machine that sorts things into groups",
+          "vi": "người/máy phân loại",
+          "ex": [
+            {
+              "en": "The mine uses a classifier to separate sand by size.",
+              "vi": "Mỏ dùng máy phân loại để tách cát theo kích cỡ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "classify (v)",
+    "classification (n)",
+    "class (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Người Việt học tiếng Anh nên biết: tiếng Anh không có loại từ như 'con, cái, chiếc'; thay vào đó dùng mạo từ a/an/the hoặc cụm như a piece of, a cup of."
+}

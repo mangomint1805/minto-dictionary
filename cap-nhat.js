@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-21f6', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 6)', items: [ 'Thêm khoảng 410 từ trong nhóm 50.000–90.000 từ phổ biến, như ginormous, malarkey, shindig, oodles, boondocks, lambaste, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21f5', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 5)', items: [ 'Thêm khoảng 415 từ trong nhóm 50.000–90.000 từ phổ biến, như doozy, meanie, zilch, gazillion, foible, ensconce, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21f4', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 4)', items: [ 'Thêm khoảng 420 từ trong nhóm 50.000–70.000 từ phổ biến, như perchance, knave, snafu, shtick, antsy, facepalm, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21f3', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 3)', items: [ 'Thêm khoảng 425 từ trong nhóm 50.000–70.000 từ phổ biến, như moxie, hocus-pocus, misconstrue, emolument, suffuse, ganglion, có phát âm Anh–Mỹ.' ] },

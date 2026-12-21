@@ -1,0 +1,66 @@
+{
+  "w": "bitmap",
+  "uk": "/ˈbɪt.mæp/",
+  "us": "/ˈbɪt.mæp/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bitmaps",
+      "senses": [
+        {
+          "gw": "IMAGE",
+          "gram": "[C]",
+          "def": "a computer image that is made of a grid of tiny dots (pixels), each with its own colour",
+          "vi": "ảnh bitmap, ảnh điểm (ảnh tạo từ lưới điểm ảnh)",
+          "ex": [
+            {
+              "en": "If you make a bitmap bigger, it looks blurry.",
+              "vi": "Nếu phóng to ảnh bitmap, nó sẽ bị mờ."
+            },
+            {
+              "en": "The game uses bitmap fonts for a retro look.",
+              "vi": "Game dùng font bitmap để tạo cảm giác cổ điển."
+            }
+          ],
+          "col": [
+            {
+              "t": "bitmap + danh từ",
+              "w": [
+                "image",
+                "graphics",
+                "font",
+                "file"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bitmapped, bitmapped, bitmapping",
+      "senses": [
+        {
+          "gw": "CONVERT",
+          "gram": "[T]",
+          "def": "to change an image into a bitmap",
+          "vi": "chuyển (ảnh) sang dạng bitmap",
+          "ex": [
+            {
+              "en": "The logo was bitmapped and lost its sharp edges.",
+              "vi": "Logo bị chuyển sang bitmap nên mất nét sắc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "raster image"
+  ],
+  "opp": [
+    "vector image"
+  ],
+  "note": "Phân biệt: bitmap/raster (ảnh điểm, phóng to bị vỡ) ≠ vector (ảnh vectơ, phóng to vẫn nét). Hay gặp khi làm pixel art, thiết kế."
+}
