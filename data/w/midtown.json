@@ -21,6 +21,21 @@
               "en": "Traffic in midtown is heavy at rush hour.",
               "vi": "Giờ cao điểm khu giữa phố kẹt xe lắm."
             }
+          ],
+          "pat": [
+            "in midtown"
+          ],
+          "col": [
+            {
+              "t": "midtown + danh từ",
+              "w": [
+                "Manhattan",
+                "office",
+                "hotel",
+                "area",
+                "apartment"
+              ]
+            }
           ]
         }
       ]

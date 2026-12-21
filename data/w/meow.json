@@ -21,6 +21,26 @@
               "en": "The kitten gave a hungry meow.",
               "vi": "Chú mèo con kêu meo meo vì đói."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + meow",
+              "w": [
+                "loud",
+                "soft",
+                "little",
+                "hungry",
+                "sad"
+              ]
+            },
+            {
+              "t": "Động từ + meow",
+              "w": [
+                "give",
+                "hear",
+                "let out"
+              ]
+            }
           ]
         }
       ]
@@ -42,6 +62,21 @@
             {
               "en": "Why is your cat meowing so loudly?",
               "vi": "Sao con mèo nhà bạn kêu to thế?"
+            }
+          ],
+          "pat": [
+            "meow at sb/sth",
+            "meow for sth"
+          ],
+          "col": [
+            {
+              "t": "meow + trạng từ",
+              "w": [
+                "loudly",
+                "softly",
+                "sadly",
+                "all night"
+              ]
             }
           ]
         }

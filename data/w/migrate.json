@@ -40,6 +40,21 @@
               "en": "His family migrated from the countryside in the 1990s.",
               "vi": "Gia đình anh ấy chuyển từ nông thôn lên thành phố vào những năm 1990."
             }
+          ],
+          "pat": [
+            "migrate from sth to sth",
+            "migrate to sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + migrate",
+              "w": [
+                "workers",
+                "families",
+                "farmers",
+                "people"
+              ]
+            }
           ]
         },
         {
@@ -55,6 +70,22 @@
             {
               "en": "The company migrated to a cloud system last year.",
               "vi": "Công ty đã chuyển sang hệ thống đám mây năm ngoái."
+            }
+          ],
+          "pat": [
+            "migrate sth to sth",
+            "migrate from sth to sth"
+          ],
+          "col": [
+            {
+              "t": "migrate + danh từ",
+              "w": [
+                "data",
+                "users",
+                "files",
+                "system",
+                "website"
+              ]
             }
           ]
         }

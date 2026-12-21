@@ -21,6 +21,26 @@
               "en": "Attachments must be smaller than 10 megabytes.",
               "vi": "Tệp đính kèm phải nhỏ hơn 10 megabyte."
             }
+          ],
+          "col": [
+            {
+              "t": "Số/Tính từ + megabyte",
+              "w": [
+                "one",
+                "ten",
+                "a few",
+                "hundreds of"
+              ]
+            },
+            {
+              "t": "Động từ + megabyte",
+              "w": [
+                "use",
+                "take up",
+                "download",
+                "save"
+              ]
+            }
           ]
         }
       ]

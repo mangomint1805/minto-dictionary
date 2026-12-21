@@ -22,6 +22,18 @@
               "en": "We walked along the misty river.",
               "vi": "Chúng tôi đi dọc dòng sông mờ sương."
             }
+          ],
+          "col": [
+            {
+              "t": "misty + danh từ",
+              "w": [
+                "morning",
+                "day",
+                "evening",
+                "hills",
+                "valley"
+              ]
+            }
           ]
         },
         {
@@ -32,6 +44,20 @@
             {
               "en": "Her eyes went misty when she talked about her mother.",
               "vi": "Mắt cô ấy rưng rưng khi kể về mẹ."
+            }
+          ],
+          "pat": [
+            "sb's eyes go/become misty"
+          ],
+          "col": [
+            {
+              "t": "Động từ + misty",
+              "w": [
+                "go",
+                "become",
+                "get",
+                "turn"
+              ]
             }
           ]
         }

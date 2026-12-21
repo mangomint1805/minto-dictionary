@@ -21,6 +21,27 @@
               "en": "She cleaned the kitchen floor with a wet mop.",
               "vi": "Cô ấy lau sàn bếp bằng cây lau nhà ướt."
             }
+          ],
+          "pat": [
+            "a mop and bucket"
+          ],
+          "col": [
+            {
+              "t": "mop + danh từ",
+              "w": [
+                "bucket",
+                "head",
+                "handle"
+              ]
+            },
+            {
+              "t": "Động từ + mop",
+              "w": [
+                "use",
+                "wring out",
+                "rinse"
+              ]
+            }
           ]
         },
         {
@@ -57,6 +78,17 @@
             {
               "en": "I've just mopped the floor, so don't walk on it.",
               "vi": "Tôi vừa lau sàn xong, đừng đi lên đó nhé."
+            }
+          ],
+          "col": [
+            {
+              "t": "mop + danh từ",
+              "w": [
+                "the floor",
+                "the kitchen",
+                "the hall",
+                "the deck"
+              ]
             }
           ]
         },

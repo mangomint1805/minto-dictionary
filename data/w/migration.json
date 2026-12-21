@@ -47,6 +47,26 @@
               "en": "We watched the migration of birds in autumn.",
               "vi": "Chúng tôi ngắm chim di trú vào mùa thu."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + migration",
+              "w": [
+                "annual",
+                "seasonal",
+                "bird",
+                "animal",
+                "mass"
+              ]
+            },
+            {
+              "t": "migration + danh từ",
+              "w": [
+                "route",
+                "pattern",
+                "season"
+              ]
+            }
           ]
         },
         {
@@ -58,6 +78,21 @@
             {
               "en": "The data migration took two weeks.",
               "vi": "Việc chuyển dữ liệu mất hai tuần."
+            }
+          ],
+          "pat": [
+            "migration to sth",
+            "migration from sth to sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + migration",
+              "w": [
+                "data",
+                "system",
+                "cloud",
+                "server"
+              ]
             }
           ]
         }

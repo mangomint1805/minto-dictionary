@@ -46,6 +46,25 @@
               "en": "He's a very moral person.",
               "vi": "Ông ấy là người rất có đạo đức."
             }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + moral",
+              "w": [
+                "deeply",
+                "highly",
+                "very"
+              ]
+            },
+            {
+              "t": "moral + danh từ",
+              "w": [
+                "person",
+                "man",
+                "woman",
+                "life"
+              ]
+            }
           ]
         }
       ]
@@ -79,6 +98,28 @@
             {
               "en": "He has no morals at all.",
               "vi": "Hắn chẳng có chút đạo đức nào."
+            }
+          ],
+          "pat": [
+            "have no morals"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + morals",
+              "w": [
+                "strict",
+                "loose",
+                "high",
+                "traditional"
+              ]
+            },
+            {
+              "t": "Động từ + morals",
+              "w": [
+                "have",
+                "lack",
+                "corrupt"
+              ]
             }
           ]
         }
