@@ -1,0 +1,46 @@
+{
+  "w": "hypertext",
+  "uk": "/ˈhaɪ.pə.tekst/",
+  "us": "/ˈhaɪ.pɚ.tekst/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "text on a computer that contains links you can click to go to other text or pages",
+          "vi": "siêu văn bản (văn bản có liên kết bấm vào để chuyển trang)",
+          "ex": [
+            {
+              "en": "Web pages are written in HTML, which stands for HyperText Markup Language.",
+              "vi": "Trang web được viết bằng HTML, viết tắt của Ngôn ngữ Đánh dấu Siêu văn bản."
+            },
+            {
+              "en": "Hypertext lets readers jump from one page to another.",
+              "vi": "Siêu văn bản giúp người đọc nhảy từ trang này sang trang khác."
+            }
+          ],
+          "col": [
+            {
+              "t": "hypertext + danh từ",
+              "w": [
+                "link",
+                "document",
+                "system"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hyperlink (n)"
+  ],
+  "syn": [
+    "hyperlink"
+  ],
+  "opp": [],
+  "note": "Chữ \"HT\" trong HTML và HTTP chính là HyperText. Hyperlink = đường liên kết cụ thể; hypertext = văn bản chứa các liên kết đó."
+}

@@ -1,0 +1,66 @@
+{
+  "w": "nominative",
+  "uk": "/ˈnɒm.ɪ.nə.tɪv/",
+  "us": "/ˈnɑː.mə.nə.tɪv/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "gram": "[S]",
+          "def": "(grammar) the form of a noun or pronoun used when it is the subject of a verb",
+          "vi": "(ngữ pháp) cách chủ ngữ, danh cách",
+          "ex": [
+            {
+              "en": "\"I\" is in the nominative, but \"me\" is not.",
+              "vi": "\"I\" ở cách chủ ngữ, còn \"me\" thì không."
+            },
+            {
+              "en": "In German, the subject is always in the nominative.",
+              "vi": "Trong tiếng Đức, chủ ngữ luôn ở danh cách."
+            }
+          ],
+          "pat": [
+            "in the nominative"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "def": "(grammar) in or relating to the nominative case",
+          "vi": "(ngữ pháp) thuộc cách chủ ngữ",
+          "ex": [
+            {
+              "en": "\"He\" and \"they\" are nominative pronouns.",
+              "vi": "\"He\" và \"they\" là đại từ cách chủ ngữ."
+            }
+          ],
+          "col": [
+            {
+              "t": "nominative + danh từ",
+              "w": [
+                "case",
+                "pronoun",
+                "form"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "subjective case"
+  ],
+  "opp": [
+    "accusative",
+    "objective"
+  ],
+  "note": "Thuật ngữ ngữ pháp: nominative = dạng làm chủ ngữ (I, he, she, we, they); accusative/objective = dạng làm tân ngữ (me, him, her, us, them)."
+}

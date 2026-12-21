@@ -1,0 +1,80 @@
+{
+  "w": "parallelism",
+  "uk": "/ˈpær.ə.lel.ɪ.zəm/",
+  "us": "/ˈper.ə.lel.ɪ.zəm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: parallelisms",
+      "senses": [
+        {
+          "gw": "SIMILARITY",
+          "gram": "[C or U]",
+          "def": "(formal) the state of being similar to something else, or a point of similarity",
+          "vi": "sự tương đồng, điểm giống nhau",
+          "ex": [
+            {
+              "en": "There is a clear parallelism between the two stories.",
+              "vi": "Có sự tương đồng rõ ràng giữa hai câu chuyện."
+            },
+            {
+              "en": "The writer points out parallelisms between ancient and modern wars.",
+              "vi": "Tác giả chỉ ra những điểm tương đồng giữa chiến tranh xưa và nay."
+            }
+          ],
+          "pat": [
+            "parallelism between A and B"
+          ]
+        },
+        {
+          "gw": "IN GRAMMAR AND WRITING",
+          "gram": "[U]",
+          "def": "the use of the same grammatical form for words or phrases that have the same function in a sentence",
+          "vi": "phép song hành, cấu trúc song song (trong ngữ pháp, tu từ)",
+          "ex": [
+            {
+              "en": "\"I like swimming, running and cycling\" uses parallelism.",
+              "vi": "\"I like swimming, running and cycling\" dùng cấu trúc song song."
+            },
+            {
+              "en": "Faulty parallelism is a common error in TOEIC Part 5.",
+              "vi": "Lỗi không song hành là lỗi thường gặp trong TOEIC Part 5."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + parallelism",
+              "w": [
+                "faulty",
+                "grammatical"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[U]",
+          "def": "(technical) the use of many processors or tasks working at the same time",
+          "vi": "tính song song, xử lý song song (tin học)",
+          "ex": [
+            {
+              "en": "Modern graphics cards are built for massive parallelism.",
+              "vi": "Card đồ hoạ hiện đại được thiết kế cho xử lý song song quy mô lớn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "parallel (adj, n)"
+  ],
+  "syn": [
+    "similarity",
+    "correspondence"
+  ],
+  "opp": [
+    "difference"
+  ],
+  "note": "Trong ngữ pháp: các vế nối bằng and/or/but, both…and, not only…but also phải cùng dạng (V-ing với V-ing, to V với to V). Ví dụ sai: She likes reading and to swim → đúng: reading and swimming."
+}

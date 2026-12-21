@@ -1,0 +1,65 @@
+{
+  "w": "epistemic",
+  "uk": "/ˌep.ɪˈstiː.mɪk/",
+  "us": "/ˌep.əˈstiː.mɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "KNOWLEDGE",
+          "def": "(formal) connected with knowledge and how we know things",
+          "vi": "thuộc về tri thức, nhận thức (cách con người biết một điều)",
+          "ex": [
+            {
+              "en": "Philosophers study the epistemic value of evidence.",
+              "vi": "Các triết gia nghiên cứu giá trị nhận thức của bằng chứng."
+            },
+            {
+              "en": "There are epistemic limits to what science can tell us.",
+              "vi": "Khoa học có những giới hạn về mặt nhận thức."
+            }
+          ],
+          "col": [
+            {
+              "t": "epistemic + danh từ",
+              "w": [
+                "value",
+                "limits",
+                "uncertainty",
+                "humility",
+                "status"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GRAMMAR",
+          "def": "(linguistics) used to describe words like 'must' or 'might' when they show how sure the speaker is",
+          "vi": "(ngữ pháp) chỉ mức độ chắc chắn (động từ khuyết thiếu: must, might, may…)",
+          "ex": [
+            {
+              "en": "In 'He must be tired', 'must' has an epistemic meaning.",
+              "vi": "Trong câu 'He must be tired', 'must' mang nghĩa suy đoán chắc chắn."
+            },
+            {
+              "en": "Epistemic modals show how certain the speaker is.",
+              "vi": "Động từ khuyết thiếu chỉ khả năng cho thấy người nói chắc chắn đến đâu."
+            }
+          ],
+          "pat": [
+            "epistemic modal/modality"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "epistemology (n)",
+    "epistemological (adj)",
+    "epistemically (adv)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ học thuật. Trong ngữ pháp: must/might/could dùng để đoán (epistemic) khác với dùng để bắt buộc/cho phép (deontic): You must go (bắt buộc) ≠ He must be home (chắc là ở nhà)."
+}

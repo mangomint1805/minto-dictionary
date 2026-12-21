@@ -1,0 +1,51 @@
+{
+  "w": "computationally",
+  "uk": "/ˌkɒm.pjəˈteɪ.ʃən.əl.i/",
+  "us": "/ˌkɑːm.pjəˈteɪ.ʃən.əl.i/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "USING COMPUTERS",
+          "def": "in a way that involves calculating with computers",
+          "vi": "về mặt tính toán (bằng máy tính)",
+          "ex": [
+            {
+              "en": "This method is computationally expensive and needs a powerful computer.",
+              "vi": "Phương pháp này tốn nhiều tài nguyên tính toán và cần máy tính mạnh."
+            },
+            {
+              "en": "The problem was solved computationally.",
+              "vi": "Bài toán được giải bằng tính toán trên máy tính."
+            },
+            {
+              "en": "Training large AI models is computationally demanding.",
+              "vi": "Huấn luyện các mô hình AI lớn đòi hỏi khối lượng tính toán rất lớn."
+            }
+          ],
+          "col": [
+            {
+              "t": "computationally + tính từ",
+              "w": [
+                "expensive",
+                "intensive",
+                "efficient",
+                "demanding",
+                "feasible"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "compute (v)",
+    "computation (n)",
+    "computational (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong văn khoa học, công nghệ, AI: computationally expensive/intensive = tốn nhiều tài nguyên tính toán."
+}

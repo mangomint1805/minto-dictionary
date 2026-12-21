@@ -1,0 +1,64 @@
+{
+  "w": "adjuvant",
+  "uk": "/ˈædʒ.ə.vənt/",
+  "us": "/ˈædʒ.ə.vənt/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "EXTRA TREATMENT",
+          "gram": "only before noun",
+          "def": "(medical) used together with the main treatment to make it work better",
+          "vi": "(điều trị) hỗ trợ, bổ trợ",
+          "ex": [
+            {
+              "en": "She had adjuvant chemotherapy after the operation.",
+              "vi": "Cô ấy được hoá trị bổ trợ sau ca phẫu thuật."
+            },
+            {
+              "en": "Adjuvant therapy lowers the risk of the cancer coming back.",
+              "vi": "Liệu pháp bổ trợ làm giảm nguy cơ ung thư tái phát."
+            }
+          ],
+          "col": [
+            {
+              "t": "adjuvant + danh từ",
+              "w": [
+                "therapy",
+                "treatment",
+                "chemotherapy",
+                "radiotherapy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: adjuvants",
+      "senses": [
+        {
+          "gw": "IN A VACCINE",
+          "gram": "[C]",
+          "def": "(medical) a substance added to a vaccine or drug to make it work better",
+          "vi": "chất bổ trợ (trong vắc-xin, thuốc)",
+          "ex": [
+            {
+              "en": "Aluminium salts are a common adjuvant in vaccines.",
+              "vi": "Muối nhôm là chất bổ trợ phổ biến trong vắc-xin."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "supplementary",
+    "additional"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ y khoa, hay gặp trong bài báo về ung thư và vắc-xin. Đối lại: neoadjuvant = điều trị trước phẫu thuật."
+}

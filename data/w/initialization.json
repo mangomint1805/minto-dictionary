@@ -1,0 +1,46 @@
+{
+  "w": "initialization",
+  "uk": "/ɪˌnɪʃ.əl.aɪˈzeɪ.ʃən/",
+  "us": "/ɪˌnɪʃ.əl.əˈzeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "the process of preparing a computer program, device or variable so that it is ready to use, often by giving it a starting value",
+          "vi": "sự khởi tạo (chương trình, thiết bị, biến)",
+          "ex": [
+            {
+              "en": "The app crashed during initialization.",
+              "vi": "Ứng dụng bị treo trong lúc khởi tạo."
+            },
+            {
+              "en": "Variable initialization helps avoid errors.",
+              "vi": "Khởi tạo biến giúp tránh lỗi."
+            }
+          ],
+          "col": [
+            {
+              "t": "initialization + danh từ",
+              "w": [
+                "process",
+                "error",
+                "file",
+                "value"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "initialize (v)",
+    "initial (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Anh-Anh có thể viết initialisation. Trong lập trình hay viết tắt là init."
+}

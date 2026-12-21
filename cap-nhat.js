@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-21f3', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 3)', items: [ 'Thêm khoảng 425 từ trong nhóm 50.000–70.000 từ phổ biến, như moxie, hocus-pocus, misconstrue, emolument, suffuse, ganglion, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21f2', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 2)', items: [ 'Thêm khoảng 420 từ trong nhóm 30.000–70.000 từ phổ biến, như indefatigable, malady, purveyor, miscellany, moxie, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21f1', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 1)', items: [ 'Thêm 425 từ trong nhóm 30.000–70.000 từ phổ biến, như primeval, frenetic, indigent, inane, overzealous, allay, congruent, headlong, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21e4', date: '21/12/2026', title: 'Lấp từ hay gặp còn thiếu (đợt 5, phần 3)', items: [ 'Thêm 300 từ trong nhóm 30.000–50.000 từ phổ biến, như erudite, decrepit, odious, vestige, unconscionable, indomitable, usurp, sojourn, có phát âm Anh–Mỹ.' ] },

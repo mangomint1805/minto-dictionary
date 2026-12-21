@@ -1,0 +1,57 @@
+{
+  "w": "covariance",
+  "uk": "/kəʊˈveə.ri.əns/",
+  "us": "/koʊˈver.i.əns/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: covariances",
+      "senses": [
+        {
+          "gw": "STATISTICS",
+          "gram": "[C or U]",
+          "def": "(specialized) in statistics, a measure of how much two quantities change together",
+          "vi": "hiệp phương sai (thống kê: mức độ hai đại lượng cùng biến thiên)",
+          "ex": [
+            {
+              "en": "A positive covariance means the two values tend to rise together.",
+              "vi": "Hiệp phương sai dương nghĩa là hai giá trị có xu hướng cùng tăng."
+            },
+            {
+              "en": "We calculated the covariance between height and weight.",
+              "vi": "Chúng tôi đã tính hiệp phương sai giữa chiều cao và cân nặng."
+            }
+          ],
+          "pat": [
+            "covariance between A and B",
+            "covariance of A and B"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + covariance",
+              "w": [
+                "positive",
+                "negative",
+                "zero"
+              ]
+            },
+            {
+              "t": "covariance + danh từ",
+              "w": [
+                "matrix"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "variance (n)",
+    "vary (v)",
+    "correlation (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ thống kê, kinh tế lượng, học máy. Phân biệt: variance (phương sai, một biến) – covariance (hiệp phương sai, hai biến) – correlation (hệ số tương quan)."
+}

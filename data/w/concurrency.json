@@ -1,0 +1,58 @@
+{
+  "w": "concurrency",
+  "uk": "/kənˈkʌr.ən.si/",
+  "us": "/kənˈkɝː.ən.si/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "(computing) the ability of a program or system to do several tasks at the same time",
+          "vi": "tính đồng thời, xử lý đồng thời (tin học)",
+          "ex": [
+            {
+              "en": "Go is popular because it makes concurrency easy.",
+              "vi": "Go được ưa chuộng vì giúp lập trình đồng thời dễ dàng."
+            },
+            {
+              "en": "Bugs caused by concurrency can be very hard to find.",
+              "vi": "Lỗi do xử lý đồng thời có thể rất khó tìm."
+            }
+          ],
+          "col": [
+            {
+              "t": "concurrency + danh từ",
+              "w": [
+                "control",
+                "issue",
+                "bug",
+                "model"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AT THE SAME TIME",
+          "gram": "[U]",
+          "def": "(formal) the fact of two or more things happening at the same time",
+          "vi": "sự xảy ra đồng thời",
+          "ex": [
+            {
+              "en": "The concurrency of the two events was not a coincidence.",
+              "vi": "Việc hai sự kiện xảy ra cùng lúc không phải là ngẫu nhiên."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "concurrent (adj)",
+    "concurrently (adv)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Chủ yếu dùng trong công nghệ thông tin. Phân biệt với parallelism (song song thật sự trên nhiều bộ xử lý)."
+}

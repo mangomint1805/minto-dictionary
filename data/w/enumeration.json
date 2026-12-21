@@ -1,0 +1,67 @@
+{
+  "w": "enumeration",
+  "uk": "/ɪˌnjuː.məˈreɪ.ʃən/",
+  "us": "/ɪˌnuː.məˈreɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: enumerations",
+      "senses": [
+        {
+          "gw": "LISTING",
+          "gram": "[U]",
+          "def": "(formal) the act of naming things on a list one by one",
+          "vi": "sự liệt kê, việc kể ra từng cái",
+          "ex": [
+            {
+              "en": "The report begins with an enumeration of the main risks.",
+              "vi": "Bản báo cáo bắt đầu bằng việc liệt kê các rủi ro chính."
+            },
+            {
+              "en": "A simple enumeration of facts is not enough for a good essay.",
+              "vi": "Chỉ liệt kê sự kiện thôi thì chưa đủ cho một bài luận hay."
+            }
+          ],
+          "pat": [
+            "an enumeration of sth"
+          ]
+        },
+        {
+          "gw": "COUNTING",
+          "gram": "[U]",
+          "def": "(formal) the act of counting, especially of people in a census",
+          "vi": "việc đếm, kiểm đếm (nhất là điều tra dân số)",
+          "ex": [
+            {
+              "en": "The enumeration of voters took several weeks.",
+              "vi": "Việc kiểm đếm cử tri mất vài tuần."
+            }
+          ]
+        },
+        {
+          "gw": "LIST",
+          "gram": "[C]",
+          "def": "(formal) a list of things",
+          "vi": "bản liệt kê, danh sách",
+          "ex": [
+            {
+              "en": "The contract contains a long enumeration of rules.",
+              "vi": "Hợp đồng có một danh sách quy định rất dài."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "enumerate (v)",
+    "enumerable (adj)"
+  ],
+  "syn": [
+    "listing",
+    "list",
+    "count"
+  ],
+  "opp": [],
+  "note": "Từ trang trọng, hay gặp trong văn bản học thuật, luật, lập trình (enum = enumeration). Văn nói dùng list."
+}

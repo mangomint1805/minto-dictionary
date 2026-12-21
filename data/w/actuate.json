@@ -1,0 +1,55 @@
+{
+  "w": "actuate",
+  "uk": "/ˈæk.tʃu.eɪt/",
+  "us": "/ˈæk.tʃu.eɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "actuated, actuated, actuating",
+      "senses": [
+        {
+          "gw": "MAKE WORK",
+          "gram": "[T]",
+          "def": "(technical) to make a machine or device start working",
+          "vi": "kích hoạt, khởi động (máy móc, thiết bị)",
+          "ex": [
+            {
+              "en": "The valve is actuated by an electric motor.",
+              "vi": "Van được kích hoạt bằng một động cơ điện."
+            },
+            {
+              "en": "Pressing the pedal actuates the brakes.",
+              "vi": "Đạp bàn đạp sẽ kích hoạt phanh."
+            }
+          ]
+        },
+        {
+          "gw": "CAUSE TO ACT",
+          "gram": "[T usually passive]",
+          "def": "(formal) to make someone act in a particular way",
+          "vi": "thúc đẩy, khiến (ai) hành động",
+          "ex": [
+            {
+              "en": "He was actuated by a desire for revenge.",
+              "vi": "Anh ta hành động vì muốn trả thù."
+            }
+          ],
+          "pat": [
+            "be actuated by sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "actuator (n)",
+    "actuation (n)"
+  ],
+  "syn": [
+    "activate",
+    "trigger",
+    "motivate"
+  ],
+  "opp": [],
+  "note": "Nghĩa kỹ thuật gặp nhiều hơn (actuator = bộ truyền động). Trong văn thường dùng activate hoặc trigger. Dạng actuated (bị động) rất hay gặp."
+}
