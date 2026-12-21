@@ -39,6 +39,16 @@
               "en": "I found the key in the letterbox by the gate.",
               "vi": "Tôi tìm thấy chìa khóa trong hộp thư cạnh cổng."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + letterbox",
+              "w": [
+                "check",
+                "open",
+                "empty"
+              ]
+            }
           ]
         },
         {
@@ -52,6 +62,9 @@
               "en": "Could you drop this card in the letterbox on your way to work?",
               "vi": "Trên đường đi làm, bạn bỏ giúp tấm thiệp này vào hòm thư nhé?"
             }
+          ],
+          "pat": [
+            "post sth in the letterbox"
           ]
         }
       ]

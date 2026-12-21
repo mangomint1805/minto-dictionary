@@ -49,6 +49,17 @@
               "en": "The flight stops at an intermediate airport to refuel.",
               "vi": "Chuyến bay dừng ở một sân bay trung gian để tiếp nhiên liệu."
             }
+          ],
+          "col": [
+            {
+              "t": "intermediate + danh từ",
+              "w": [
+                "stage",
+                "step",
+                "level",
+                "point"
+              ]
+            }
           ]
         }
       ]
@@ -68,6 +79,9 @@
               "en": "The class is for intermediates, not complete beginners.",
               "vi": "Lớp này dành cho người trình độ trung cấp, không phải người mới bắt đầu hoàn toàn."
             }
+          ],
+          "pat": [
+            "a course/class for intermediates"
           ]
         }
       ]

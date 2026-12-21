@@ -146,6 +146,21 @@
               "en": "The company leads the world in battery technology.",
               "vi": "Công ty đi đầu thế giới về công nghệ pin."
             }
+          ],
+          "pat": [
+            "lead the way (in sth)",
+            "lead the world in sth"
+          ],
+          "col": [
+            {
+              "t": "lead + danh từ",
+              "w": [
+                "the world",
+                "the market",
+                "the field",
+                "the way"
+              ]
+            }
           ]
         }
       ],
@@ -229,6 +244,20 @@
               "en": "She plays the lead in the new film.",
               "vi": "Cô ấy đóng vai chính trong phim mới."
             }
+          ],
+          "pat": [
+            "play the lead (in sth)"
+          ],
+          "col": [
+            {
+              "t": "lead + danh từ",
+              "w": [
+                "role",
+                "singer",
+                "actor",
+                "part"
+              ]
+            }
           ]
         },
         {
@@ -242,6 +271,12 @@
               "en": "Keep your dog on a lead in the park.",
               "vi": "Hãy buộc dây dắt chó khi vào công viên."
             }
+          ],
+          "pat": [
+            "on a lead",
+            "off the lead",
+            "keep a dog on a lead",
+            "let a dog off the lead"
           ]
         },
         {
@@ -254,6 +289,89 @@
             {
               "en": "The police have no leads in the case.",
               "vi": "Cảnh sát không có manh mối nào trong vụ án."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + lead",
+              "w": [
+                "follow (up)",
+                "have",
+                "give sb",
+                "get"
+              ]
+            },
+            {
+              "t": "Tính từ + lead",
+              "w": [
+                "good",
+                "new",
+                "promising",
+                "strong"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "uk": "/led/",
+      "us": "/led/",
+      "senses": [
+        {
+          "gw": "METAL",
+          "lv": "B2",
+          "gram": "[U]",
+          "def": "a soft, heavy, grey metal that was used in the past for water pipes and paint",
+          "vi": "chì (kim loại)",
+          "ex": [
+            {
+              "en": "Old houses sometimes still have lead pipes.",
+              "vi": "Nhà cũ đôi khi vẫn còn ống nước bằng chì."
+            },
+            {
+              "en": "Lead is dangerous for young children.",
+              "vi": "Chì rất nguy hiểm cho trẻ nhỏ."
+            }
+          ],
+          "col": [
+            {
+              "t": "lead + danh từ",
+              "w": [
+                "pipes",
+                "paint",
+                "poisoning",
+                "levels"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN A PENCIL",
+          "lv": "B2",
+          "gram": "[C or U]",
+          "def": "the thin grey part inside a pencil that makes marks on paper",
+          "vi": "ruột bút chì",
+          "ex": [
+            {
+              "en": "The lead in my pencil keeps breaking.",
+              "vi": "Ruột bút chì của mình cứ gãy hoài."
+            },
+            {
+              "en": "Do you have any spare leads for this pencil?",
+              "vi": "Bạn có ruột chì dự phòng cho cây bút này không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + lead",
+              "w": [
+                "soft",
+                "hard",
+                "broken",
+                "spare"
+              ]
             }
           ]
         }

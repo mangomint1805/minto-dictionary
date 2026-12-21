@@ -112,6 +112,19 @@
               "en": "Print the document in landscape.",
               "vi": "In tài liệu theo khổ ngang."
             }
+          ],
+          "pat": [
+            "in landscape (format)"
+          ],
+          "col": [
+            {
+              "t": "landscape + danh từ",
+              "w": [
+                "format",
+                "mode",
+                "orientation"
+              ]
+            }
           ]
         }
       ]
@@ -130,6 +143,24 @@
             {
               "en": "The hotel grounds have been beautifully landscaped.",
               "vi": "Khuôn viên khách sạn được thiết kế cảnh quan rất đẹp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + landscape",
+              "w": [
+                "beautifully",
+                "attractively",
+                "professionally"
+              ]
+            },
+            {
+              "t": "landscape + danh từ",
+              "w": [
+                "a garden",
+                "the grounds",
+                "a park"
+              ]
             }
           ]
         }

@@ -23,6 +23,24 @@
               "en": "I called the landlady to fix the heating.",
               "vi": "Tôi gọi bà chủ nhà sửa máy sưởi."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + landlady",
+              "w": [
+                "friendly",
+                "strict",
+                "elderly"
+              ]
+            },
+            {
+              "t": "Động từ + landlady",
+              "w": [
+                "pay the rent to",
+                "complain to",
+                "contact"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +54,9 @@
               "en": "The landlady of the pub welcomed us warmly.",
               "vi": "Bà chủ quán rượu đón chúng tôi rất niềm nở."
             }
+          ],
+          "pat": [
+            "the landlady of sth"
           ]
         }
       ]

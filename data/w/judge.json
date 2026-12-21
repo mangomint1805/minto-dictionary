@@ -126,6 +126,17 @@
               "en": "Who is judging the singing contest?",
               "vi": "Ai làm giám khảo cuộc thi hát?"
             }
+          ],
+          "col": [
+            {
+              "t": "judge + danh từ",
+              "w": [
+                "a competition",
+                "a contest",
+                "a show",
+                "the entries"
+              ]
+            }
           ]
         },
         {
@@ -139,6 +150,9 @@
               "en": "He was judged guilty of murder.",
               "vi": "Hắn bị tuyên có tội giết người."
             }
+          ],
+          "pat": [
+            "judge sb (to be) guilty/innocent"
           ]
         }
       ],

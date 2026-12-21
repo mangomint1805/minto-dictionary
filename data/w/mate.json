@@ -46,6 +46,11 @@
               "en": "Are you OK, mate?",
               "vi": "Ổn không đấy, ông bạn?"
             }
+          ],
+          "pat": [
+            "Thanks, mate.",
+            "Cheers, mate.",
+            "All right, mate?"
           ]
         },
         {
@@ -63,6 +68,18 @@
               "en": "My classmates and I studied together for the TOEIC test.",
               "vi": "Tôi và các bạn cùng lớp cùng ôn thi TOEIC."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + mate",
+              "w": [
+                "class",
+                "team",
+                "room",
+                "flat",
+                "work"
+              ]
+            }
           ]
         },
         {
@@ -79,6 +96,16 @@
             {
               "en": "Some animals stay with the same mate for life.",
               "vi": "Một số loài vật sống với một bạn tình suốt đời."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + mate",
+              "w": [
+                "find",
+                "choose",
+                "attract"
+              ]
             }
           ]
         }

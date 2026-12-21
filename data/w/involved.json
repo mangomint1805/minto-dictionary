@@ -63,6 +63,26 @@
               "en": "It's a long and involved story.",
               "vi": "Đó là một câu chuyện dài và rắc rối."
             }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + involved",
+              "w": [
+                "very",
+                "quite",
+                "rather",
+                "too"
+              ]
+            },
+            {
+              "t": "involved + danh từ",
+              "w": [
+                "process",
+                "story",
+                "explanation",
+                "plot"
+              ]
+            }
           ]
         },
         {
@@ -99,6 +119,20 @@
             {
               "en": "I was so involved in the book that I missed my stop.",
               "vi": "Tôi mải đọc sách đến mức lỡ trạm xuống."
+            }
+          ],
+          "pat": [
+            "be/get involved with sth/sb"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + involved",
+              "w": [
+                "deeply",
+                "emotionally",
+                "personally",
+                "too"
+              ]
             }
           ]
         }

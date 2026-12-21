@@ -82,6 +82,17 @@
               "en": "We need to spread the load more evenly.",
               "vi": "Chúng ta cần chia đều công việc hơn."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + load",
+              "w": [
+                "heavy",
+                "light",
+                "full",
+                "extra"
+              ]
+            }
           ]
         }
       ],
@@ -140,6 +151,29 @@
               "en": "Load the software onto your laptop.",
               "vi": "Hãy cài phần mềm lên máy tính xách tay."
             }
+          ],
+          "pat": [
+            "load sth onto/into sth",
+            "sth loads (slowly/quickly)"
+          ],
+          "col": [
+            {
+              "t": "load + danh từ",
+              "w": [
+                "a page",
+                "a program",
+                "a file",
+                "a game"
+              ]
+            },
+            {
+              "t": "X + trạng từ",
+              "w": [
+                "slowly",
+                "quickly",
+                "properly"
+              ]
+            }
           ]
         },
         {
@@ -157,6 +191,11 @@
               "en": "Do you know how to load this camera?",
               "vi": "Bạn có biết lắp phim vào máy ảnh này không?"
             }
+          ],
+          "pat": [
+            "load a gun (with bullets)",
+            "load film into a camera",
+            "load sth with sth"
           ]
         }
       ]

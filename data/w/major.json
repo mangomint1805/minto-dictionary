@@ -46,6 +46,19 @@
               "en": "The song is in C major.",
               "vi": "Bài hát ở giọng Đô trưởng."
             }
+          ],
+          "pat": [
+            "in a major key"
+          ],
+          "col": [
+            {
+              "t": "major + danh từ",
+              "w": [
+                "key",
+                "chord",
+                "scale"
+              ]
+            }
           ]
         }
       ]
@@ -68,6 +81,20 @@
             {
               "en": "She's an English major.",
               "vi": "Cô ấy là sinh viên chuyên ngành tiếng Anh."
+            }
+          ],
+          "pat": [
+            "sb's major is sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + major",
+              "w": [
+                "English",
+                "history",
+                "business",
+                "computer science"
+              ]
             }
           ]
         },

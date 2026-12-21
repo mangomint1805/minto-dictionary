@@ -87,6 +87,20 @@
               "en": "The book is twice the length of her last one.",
               "vi": "Cuốn sách dài gấp đôi cuốn trước của cô ấy."
             }
+          ],
+          "pat": [
+            "be (500 words) in length"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + length",
+              "w": [
+                "maximum",
+                "minimum",
+                "recommended",
+                "total"
+              ]
+            }
           ]
         },
         {
@@ -123,6 +137,19 @@
             {
               "en": "Can you swim a length underwater?",
               "vi": "Bạn có bơi được một chiều bể dưới nước không?"
+            }
+          ],
+          "pat": [
+            "swim (ten) lengths"
+          ],
+          "col": [
+            {
+              "t": "Động từ + length",
+              "w": [
+                "swim",
+                "do",
+                "complete"
+              ]
             }
           ]
         }

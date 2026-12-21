@@ -55,6 +55,24 @@
               "en": "Your last login was on Monday.",
               "vi": "Lần đăng nhập gần nhất của bạn là vào thứ Hai."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + login",
+              "w": [
+                "failed",
+                "successful",
+                "automatic"
+              ]
+            },
+            {
+              "t": "login + danh từ",
+              "w": [
+                "page",
+                "screen",
+                "attempt"
+              ]
+            }
           ]
         }
       ]
