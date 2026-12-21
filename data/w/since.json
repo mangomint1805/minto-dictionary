@@ -66,6 +66,10 @@
               "en": "We took a taxi, since we were late.",
               "vi": "Chúng tôi đi taxi vì bị muộn."
             }
+          ],
+          "pat": [
+            "Since + clause, + clause",
+            "clause + since + clause"
           ]
         }
       ]
@@ -86,6 +90,22 @@
             {
               "en": "She has since moved to Da Nang.",
               "vi": "Từ đó cô ấy đã chuyển vào Đà Nẵng."
+            }
+          ],
+          "pat": [
+            "ever since",
+            "have (has) since + V3",
+            "long since"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + since",
+              "w": [
+                "ever",
+                "long",
+                "not long",
+                "shortly"
+              ]
             }
           ]
         }

@@ -39,6 +39,30 @@
               "en": "Are you married or single?",
               "vi": "Anh đã lập gia đình hay còn độc thân?"
             }
+          ],
+          "pat": [
+            "be single",
+            "stay single"
+          ],
+          "col": [
+            {
+              "t": "Động từ + single",
+              "w": [
+                "be",
+                "stay",
+                "remain",
+                "be still"
+              ]
+            },
+            {
+              "t": "single + danh từ",
+              "w": [
+                "man",
+                "woman",
+                "people",
+                "life"
+              ]
+            }
           ]
         },
         {
@@ -56,6 +80,17 @@
               "en": "a single bed",
               "vi": "giường đơn"
             }
+          ],
+          "col": [
+            {
+              "t": "single + danh từ",
+              "w": [
+                "bed",
+                "room",
+                "sheet",
+                "cream"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +103,16 @@
             {
               "en": "A single ticket to London, please.",
               "vi": "Cho một vé một chiều đi London."
+            }
+          ],
+          "col": [
+            {
+              "t": "single + danh từ",
+              "w": [
+                "ticket",
+                "fare",
+                "journey"
+              ]
             }
           ]
         },
@@ -111,6 +156,29 @@
               "en": "Two singles to Oxford, please.",
               "vi": "Cho hai vé một chiều đi Oxford."
             }
+          ],
+          "pat": [
+            "a single to + place",
+            "a single from A to B"
+          ],
+          "col": [
+            {
+              "t": "Động từ + single",
+              "w": [
+                "buy",
+                "get",
+                "book"
+              ]
+            },
+            {
+              "t": "Tính từ + single",
+              "w": [
+                "adult",
+                "child",
+                "first-class",
+                "standard"
+              ]
+            }
           ]
         },
         {
@@ -124,6 +192,26 @@
               "en": "Her new single is number one.",
               "vi": "Đĩa đơn mới của cô ấy đứng số một."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + single",
+              "w": [
+                "release",
+                "put out",
+                "record",
+                "drop"
+              ]
+            },
+            {
+              "t": "Tính từ + single",
+              "w": [
+                "new",
+                "debut",
+                "hit",
+                "latest"
+              ]
+            }
           ]
         },
         {
@@ -136,6 +224,25 @@
             {
               "en": "She won the women's singles.",
               "vi": "Cô ấy vô địch đơn nữ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + singles",
+              "w": [
+                "men's",
+                "women's",
+                "mixed"
+              ]
+            },
+            {
+              "t": "singles + danh từ",
+              "w": [
+                "match",
+                "title",
+                "final",
+                "player"
+              ]
             }
           ]
         }

@@ -98,6 +98,25 @@
               "en": "Someone with a sick mind did this.",
               "vi": "Kẻ có đầu óc bệnh hoạn đã làm điều này."
             }
+          ],
+          "col": [
+            {
+              "t": "sick + danh từ",
+              "w": [
+                "joke",
+                "mind",
+                "humour",
+                "person"
+              ]
+            },
+            {
+              "t": "trạng từ + sick",
+              "w": [
+                "really",
+                "pretty",
+                "totally"
+              ]
+            }
           ]
         },
         {
@@ -114,6 +133,20 @@
             {
               "en": "They've got a sick new car.",
               "vi": "Họ có chiếc xe mới cực chất."
+            }
+          ],
+          "pat": [
+            "That's sick!"
+          ],
+          "col": [
+            {
+              "t": "sick + danh từ",
+              "w": [
+                "beat",
+                "trick",
+                "move",
+                "shot"
+              ]
             }
           ],
           "tag": "slang"

@@ -49,6 +49,27 @@
               "en": "The walls in this flat are very thin.",
               "vi": "Tường căn hộ này rất mỏng."
             }
+          ],
+          "col": [
+            {
+              "t": "thin + danh từ",
+              "w": [
+                "slice",
+                "layer",
+                "line",
+                "wall",
+                "paper"
+              ]
+            },
+            {
+              "t": "Trạng từ + thin",
+              "w": [
+                "very",
+                "quite",
+                "too",
+                "extremely"
+              ]
+            }
           ]
         },
         {
@@ -60,6 +81,17 @@
             {
               "en": "The soup is a bit thin.",
               "vi": "Món súp hơi loãng."
+            }
+          ],
+          "col": [
+            {
+              "t": "thin + danh từ",
+              "w": [
+                "soup",
+                "sauce",
+                "mixture",
+                "paint"
+              ]
             }
           ]
         },
@@ -77,6 +109,9 @@
               "en": "The crowd was thin at the start of the match.",
               "vi": "Đầu trận đấu khán giả khá thưa thớt."
             }
+          ],
+          "pat": [
+            "be thin on the ground"
           ]
         },
         {
@@ -88,6 +123,17 @@
             {
               "en": "His excuse was rather thin.",
               "vi": "Lời bào chữa của anh ta khá yếu."
+            }
+          ],
+          "col": [
+            {
+              "t": "thin + danh từ",
+              "w": [
+                "excuse",
+                "evidence",
+                "argument",
+                "plot"
+              ]
             }
           ]
         }
@@ -131,6 +177,21 @@
             {
               "en": "The traffic began to thin out after eight.",
               "vi": "Sau tám giờ xe cộ bắt đầu thưa dần."
+            }
+          ],
+          "pat": [
+            "sth thins (out)",
+            "thin sth (down) with sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + thin",
+              "w": [
+                "hair",
+                "crowd",
+                "traffic",
+                "fog"
+              ]
             }
           ]
         }

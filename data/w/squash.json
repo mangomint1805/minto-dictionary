@@ -47,6 +47,25 @@
               "en": "Would you like some orange squash?",
               "vi": "Bạn có muốn uống chút nước cam pha không?"
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + squash",
+              "w": [
+                "orange",
+                "lemon",
+                "blackcurrant",
+                "fruit"
+              ]
+            },
+            {
+              "t": "Động từ + squash",
+              "w": [
+                "drink",
+                "dilute",
+                "make"
+              ]
+            }
           ]
         },
         {
@@ -64,6 +83,26 @@
               "en": "Squash grows well in warm weather.",
               "vi": "Bí phát triển tốt khi trời ấm."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + squash",
+              "w": [
+                "butternut",
+                "summer",
+                "winter",
+                "roasted"
+              ]
+            },
+            {
+              "t": "Động từ + squash",
+              "w": [
+                "roast",
+                "peel",
+                "cut",
+                "cook"
+              ]
+            }
           ]
         },
         {
@@ -77,6 +116,10 @@
               "en": "It was a bit of a squash with six of us in the car.",
               "vi": "Sáu người ngồi trong xe thì hơi chật."
             }
+          ],
+          "pat": [
+            "it's a squash",
+            "a bit of a squash"
           ]
         }
       ]
@@ -99,6 +142,21 @@
             {
               "en": "My sandwich got squashed at the bottom of my bag.",
               "vi": "Cái bánh mì kẹp của tôi bị đè bẹp dưới đáy túi."
+            }
+          ],
+          "pat": [
+            "squash sth flat",
+            "get squashed"
+          ],
+          "col": [
+            {
+              "t": "squash + danh từ",
+              "w": [
+                "a bug",
+                "a box",
+                "a hat",
+                "a tomato"
+              ]
             }
           ]
         },
@@ -132,6 +190,18 @@
             {
               "en": "The manager quickly squashed the rumour.",
               "vi": "Người quản lý nhanh chóng dập tắt tin đồn."
+            }
+          ],
+          "col": [
+            {
+              "t": "squash + danh từ",
+              "w": [
+                "a rumour",
+                "an idea",
+                "a plan",
+                "hopes",
+                "a protest"
+              ]
             }
           ]
         }

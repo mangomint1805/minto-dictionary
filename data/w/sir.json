@@ -22,6 +22,11 @@
               "en": "Yes, sir, I'll do it right away.",
               "vi": "Vâng thưa sếp, tôi làm ngay ạ."
             }
+          ],
+          "pat": [
+            "Yes, sir.",
+            "Can I help you, sir?",
+            "Excuse me, sir."
           ]
         },
         {
@@ -58,6 +63,9 @@
               "en": "He became Sir Andy Murray in 2019.",
               "vi": "Anh ấy được phong tước hiệp sĩ, trở thành Ngài Andy Murray năm 2019."
             }
+          ],
+          "pat": [
+            "Sir + first name (+ surname)"
           ]
         }
       ]

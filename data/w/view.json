@@ -124,6 +124,17 @@
               "en": "The video has over a million views.",
               "vi": "Video có hơn một triệu lượt xem."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + views",
+              "w": [
+                "get",
+                "have",
+                "reach",
+                "hit"
+              ]
+            }
           ]
         }
       ],
@@ -187,6 +198,21 @@
             {
               "en": "The house is available to view on Saturday.",
               "vi": "Có thể xem nhà vào thứ Bảy."
+            }
+          ],
+          "pat": [
+            "view sth online"
+          ],
+          "col": [
+            {
+              "t": "view + danh từ",
+              "w": [
+                "a property",
+                "the results",
+                "a page",
+                "photos",
+                "a file"
+              ]
             }
           ]
         }

@@ -25,6 +25,16 @@
               "en": "She finished twentieth out of fifty runners.",
               "vi": "Cô ấy về đích thứ hai mươi trong số năm mươi vận động viên."
             }
+          ],
+          "col": [
+            {
+              "t": "twentieth + danh từ",
+              "w": [
+                "century",
+                "anniversary",
+                "birthday"
+              ]
+            }
           ]
         },
         {
@@ -41,6 +51,10 @@
               "en": "My birthday is on March twentieth.",
               "vi": "Sinh nhật tôi vào ngày 20 tháng Ba."
             }
+          ],
+          "pat": [
+            "the twentieth of + month",
+            "on the twentieth"
           ]
         }
       ]
@@ -60,6 +74,9 @@
               "en": "About a twentieth of the budget is spent on training.",
               "vi": "Khoảng một phần hai mươi ngân sách được chi cho đào tạo."
             }
+          ],
+          "pat": [
+            "a/one twentieth of sth"
           ]
         }
       ]

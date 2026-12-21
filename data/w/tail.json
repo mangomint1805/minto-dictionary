@@ -79,6 +79,21 @@
               "en": "It landed tails up.",
               "vi": "Đồng xu rơi mặt sấp."
             }
+          ],
+          "pat": [
+            "heads or tails?",
+            "it's tails"
+          ],
+          "col": [
+            {
+              "t": "Động từ + tails",
+              "w": [
+                "call",
+                "choose",
+                "land on",
+                "come up"
+              ]
+            }
           ]
         }
       ],
@@ -115,6 +130,19 @@
             {
               "en": "I think we're being tailed.",
               "vi": "Hình như chúng ta đang bị theo dõi."
+            }
+          ],
+          "pat": [
+            "be tailed by sb"
+          ],
+          "col": [
+            {
+              "t": "tail + danh từ",
+              "w": [
+                "a suspect",
+                "a car",
+                "sb home"
+              ]
             }
           ]
         }

@@ -21,6 +21,19 @@
               "en": "She looked through the window.",
               "vi": "Cô ấy nhìn qua cửa sổ."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + through",
+              "w": [
+                "go",
+                "walk",
+                "drive",
+                "pass",
+                "look",
+                "run"
+              ]
+            }
           ]
         },
         {
@@ -56,6 +69,18 @@
             {
               "en": "She learned English through watching films.",
               "vi": "Cô ấy học tiếng Anh qua việc xem phim."
+            }
+          ],
+          "col": [
+            {
+              "t": "through + danh từ",
+              "w": [
+                "hard work",
+                "experience",
+                "practice",
+                "a friend",
+                "the internet"
+              ]
             }
           ]
         },
@@ -98,6 +123,18 @@
               "en": "Read it through before you sign.",
               "vi": "Đọc hết một lượt trước khi ký."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + through",
+              "w": [
+                "go",
+                "let sb",
+                "get",
+                "come",
+                "pass"
+              ]
+            }
           ]
         },
         {
@@ -114,6 +151,10 @@
               "en": "I'll put you through to the manager.",
               "vi": "Tôi sẽ nối máy cho bạn với quản lý."
             }
+          ],
+          "pat": [
+            "put sb through (to sb)",
+            "get through (to sb)"
           ]
         }
       ]
@@ -136,6 +177,10 @@
               "en": "We're through!",
               "vi": "Chúng ta chấm dứt rồi!"
             }
+          ],
+          "pat": [
+            "be through with sth",
+            "be through with sb"
           ]
         }
       ],

@@ -65,6 +65,16 @@
               "en": "The dress has no shoulders.",
               "vi": "Chiếc váy này hở vai."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + shoulder",
+              "w": [
+                "padded",
+                "bare",
+                "off-the-shoulder"
+              ]
+            }
           ]
         },
         {
@@ -81,6 +91,25 @@
             {
               "en": "Don't drive on the shoulder.",
               "vi": "Đừng lái xe trên làn khẩn cấp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + shoulder",
+              "w": [
+                "hard",
+                "soft",
+                "narrow"
+              ]
+            },
+            {
+              "t": "Động từ + on the shoulder",
+              "w": [
+                "pull over",
+                "stop",
+                "park",
+                "drive"
+              ]
             }
           ]
         }

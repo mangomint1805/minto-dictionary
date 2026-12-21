@@ -22,6 +22,27 @@
               "en": "The walls are very thick.",
               "vi": "Tường rất dày."
             }
+          ],
+          "col": [
+            {
+              "t": "thick + danh từ",
+              "w": [
+                "book",
+                "wall",
+                "coat",
+                "slice",
+                "line",
+                "layer"
+              ]
+            },
+            {
+              "t": "trạng từ + thick",
+              "w": [
+                "very",
+                "quite",
+                "fairly"
+              ]
+            }
           ]
         },
         {
@@ -34,6 +55,10 @@
               "en": "The ice is 10 centimetres thick.",
               "vi": "Lớp băng dày 10 cm."
             }
+          ],
+          "pat": [
+            "… cm/inches thick",
+            "How thick is sth?"
           ]
         },
         {
@@ -50,6 +75,21 @@
               "en": "a thick forest",
               "vi": "khu rừng rậm rạp"
             }
+          ],
+          "pat": [
+            "be thick with sth"
+          ],
+          "col": [
+            {
+              "t": "thick + danh từ",
+              "w": [
+                "hair",
+                "forest",
+                "beard",
+                "fur",
+                "grass"
+              ]
+            }
           ]
         },
         {
@@ -62,6 +102,18 @@
               "en": "thick soup",
               "vi": "súp đặc"
             }
+          ],
+          "col": [
+            {
+              "t": "thick + danh từ",
+              "w": [
+                "soup",
+                "sauce",
+                "cream",
+                "paint",
+                "mud"
+              ]
+            }
           ]
         },
         {
@@ -73,6 +125,21 @@
             {
               "en": "The fog was so thick we couldn't see the road.",
               "vi": "Sương mù dày đặc đến mức chúng tôi không thấy đường."
+            }
+          ],
+          "pat": [
+            "be thick with smoke/dust"
+          ],
+          "col": [
+            {
+              "t": "thick + danh từ",
+              "w": [
+                "fog",
+                "smoke",
+                "cloud",
+                "mist",
+                "dust"
+              ]
             }
           ]
         },
@@ -87,6 +154,9 @@
               "en": "Don't be so thick!",
               "vi": "Đừng có ngốc thế!"
             }
+          ],
+          "pat": [
+            "as thick as two short planks"
           ]
         },
         {
@@ -98,6 +168,18 @@
             {
               "en": "He speaks with a thick Scottish accent.",
               "vi": "Anh ấy nói giọng Scotland rất nặng."
+            }
+          ],
+          "col": [
+            {
+              "t": "thick + Tính từ + accent",
+              "w": [
+                "Scottish",
+                "Irish",
+                "French",
+                "Southern",
+                "Russian"
+              ]
             }
           ]
         }

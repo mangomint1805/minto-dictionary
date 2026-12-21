@@ -57,6 +57,31 @@
               "en": "The US has fifty states.",
               "vi": "Nước Mỹ có năm mươi bang."
             }
+          ],
+          "pat": [
+            "in the state of …",
+            "the state of California/Texas…"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + state",
+              "w": [
+                "southern",
+                "northern",
+                "neighbouring",
+                "home",
+                "whole"
+              ]
+            },
+            {
+              "t": "state + danh từ",
+              "w": [
+                "capital",
+                "law",
+                "border",
+                "governor"
+              ]
+            }
           ]
         },
         {
@@ -73,6 +98,26 @@
             {
               "en": "It became an independent state in 1991.",
               "vi": "Nước này trở thành quốc gia độc lập năm 1991."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + state",
+              "w": [
+                "independent",
+                "sovereign",
+                "member",
+                "modern",
+                "democratic"
+              ]
+            },
+            {
+              "t": "Động từ + state",
+              "w": [
+                "form",
+                "establish",
+                "become"
+              ]
             }
           ]
         },
@@ -119,6 +164,10 @@
               "en": "She was in a real state before the exam.",
               "vi": "Trước kỳ thi cô ấy rất hoảng."
             }
+          ],
+          "pat": [
+            "be in a state",
+            "get (yourself) into a state (about sth)"
           ]
         }
       ],
@@ -181,6 +230,19 @@
             {
               "en": "Most children go to state schools.",
               "vi": "Hầu hết trẻ em học trường công."
+            }
+          ],
+          "col": [
+            {
+              "t": "state + danh từ",
+              "w": [
+                "school",
+                "education",
+                "pension",
+                "visit",
+                "funeral",
+                "control"
+              ]
             }
           ]
         }

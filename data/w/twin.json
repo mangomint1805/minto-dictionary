@@ -45,6 +45,35 @@
       "pos": "adjective",
       "senses": [
         {
+          "gw": "CHILD",
+          "lv": "B1",
+          "gram": "only before noun",
+          "def": "being one of two children born to the same mother at the same time",
+          "vi": "sinh đôi",
+          "ex": [
+            {
+              "en": "I share a room with my twin sister.",
+              "vi": "Tôi ở chung phòng với chị/em gái sinh đôi."
+            },
+            {
+              "en": "Their twin boys started school this year.",
+              "vi": "Hai cậu con trai sinh đôi của họ năm nay bắt đầu đi học."
+            }
+          ],
+          "col": [
+            {
+              "t": "twin + danh từ",
+              "w": [
+                "brother",
+                "sister",
+                "babies",
+                "boys",
+                "girls"
+              ]
+            }
+          ]
+        },
+        {
           "gw": "PAIR",
           "lv": "B2",
           "gram": "only before noun",
@@ -62,6 +91,18 @@
             {
               "en": "twin problems of poverty and crime",
               "vi": "hai vấn đề song hành là nghèo đói và tội phạm"
+            }
+          ],
+          "col": [
+            {
+              "t": "twin + danh từ",
+              "w": [
+                "beds",
+                "room",
+                "towers",
+                "engines",
+                "peaks"
+              ]
             }
           ]
         }
@@ -86,6 +127,9 @@
               "en": "twin cities",
               "vi": "các thành phố kết nghĩa"
             }
+          ],
+          "pat": [
+            "be twinned with sth"
           ]
         }
       ]

@@ -72,6 +72,26 @@
               "en": "She was wearing a white top and jeans.",
               "vi": "Cô ấy mặc áo trắng và quần jean."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + top",
+              "w": [
+                "tight",
+                "sleeveless",
+                "loose",
+                "black"
+              ]
+            },
+            {
+              "t": "Động từ + top",
+              "w": [
+                "wear",
+                "put on",
+                "buy",
+                "try on"
+              ]
+            }
           ]
         },
         {
@@ -89,6 +109,25 @@
               "en": "I can't get the top off this jar.",
               "vi": "Tôi không mở được nắp lọ này."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + top",
+              "w": [
+                "put on",
+                "take off",
+                "screw on",
+                "unscrew"
+              ]
+            },
+            {
+              "t": "Danh từ + top",
+              "w": [
+                "bottle",
+                "pen",
+                "jar"
+              ]
+            }
           ]
         },
         {
@@ -102,6 +141,10 @@
               "en": "The table top was covered in dust.",
               "vi": "Mặt bàn phủ đầy bụi."
             }
+          ],
+          "pat": [
+            "on top of sth",
+            "the top of the table/desk/car"
           ]
         }
       ],
@@ -156,6 +199,18 @@
               "en": "We live on the top floor.",
               "vi": "Chúng tôi sống ở tầng trên cùng."
             }
+          ],
+          "col": [
+            {
+              "t": "top + danh từ",
+              "w": [
+                "floor",
+                "shelf",
+                "drawer",
+                "step",
+                "corner"
+              ]
+            }
           ]
         },
         {
@@ -207,6 +262,20 @@
             {
               "en": "The song topped the charts for six weeks.",
               "vi": "Bài hát đứng đầu bảng xếp hạng sáu tuần."
+            }
+          ],
+          "pat": [
+            "top + amount (e.g. top $1 million)"
+          ],
+          "col": [
+            {
+              "t": "top + danh từ",
+              "w": [
+                "the list",
+                "the charts",
+                "the table",
+                "the league"
+              ]
             }
           ]
         },

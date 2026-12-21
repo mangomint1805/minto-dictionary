@@ -21,6 +21,27 @@
               "en": "He walked slowly towards the door.",
               "vi": "Anh ấy chậm rãi bước về phía cửa."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + slowly",
+              "w": [
+                "walk",
+                "drive",
+                "speak",
+                "move",
+                "eat"
+              ]
+            },
+            {
+              "t": "trạng từ + slowly",
+              "w": [
+                "very",
+                "really",
+                "too",
+                "quite"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +57,21 @@
             {
               "en": "The economy is slowly recovering.",
               "vi": "Nền kinh tế đang dần hồi phục."
+            }
+          ],
+          "pat": [
+            "slowly but surely"
+          ],
+          "col": [
+            {
+              "t": "slowly + động từ",
+              "w": [
+                "improve",
+                "recover",
+                "change",
+                "grow",
+                "get better"
+              ]
             }
           ]
         }

@@ -23,6 +23,22 @@
               "en": "The park closes at sunset.",
               "vi": "Công viên đóng cửa lúc mặt trời lặn."
             }
+          ],
+          "pat": [
+            "at sunset",
+            "before/after sunset",
+            "until sunset"
+          ],
+          "col": [
+            {
+              "t": "giới từ + sunset",
+              "w": [
+                "at",
+                "before",
+                "after",
+                "until"
+              ]
+            }
           ]
         },
         {

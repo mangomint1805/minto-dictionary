@@ -33,7 +33,9 @@
               "t": "Động từ + theater",
               "w": [
                 "go to",
-                "visit"
+                "visit",
+                "fill",
+                "leave"
               ]
             },
             {
@@ -67,7 +69,9 @@
             {
               "t": "Danh từ + theater",
               "w": [
-                "movie"
+                "movie",
+                "drive-in",
+                "IMAX"
               ]
             }
           ]
@@ -87,6 +91,30 @@
               "en": "He studied theater at college.",
               "vi": "Anh ấy học kịch nghệ ở đại học."
             }
+          ],
+          "pat": [
+            "work in theater"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + theater",
+              "w": [
+                "musical",
+                "live",
+                "modern",
+                "political",
+                "children's"
+              ]
+            },
+            {
+              "t": "theater + danh từ",
+              "w": [
+                "company",
+                "director",
+                "critic",
+                "group"
+              ]
+            }
           ]
         },
         {
@@ -100,6 +128,9 @@
               "en": "The patient is in the operating theater.",
               "vi": "Bệnh nhân đang ở trong phòng mổ."
             }
+          ],
+          "pat": [
+            "in the operating theater"
           ]
         }
       ]

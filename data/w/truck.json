@@ -71,6 +71,16 @@
               "en": "The train pulled twenty trucks.",
               "vi": "Đoàn tàu kéo hai mươi toa hàng."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + truck",
+              "w": [
+                "coal",
+                "goods",
+                "cattle"
+              ]
+            }
           ]
         }
       ],
@@ -102,6 +112,10 @@
               "en": "They truck vegetables to the city every morning.",
               "vi": "Mỗi sáng họ chở rau vào thành phố bằng xe tải."
             }
+          ],
+          "pat": [
+            "truck sth to/from/into somewhere",
+            "be trucked in"
           ]
         }
       ]

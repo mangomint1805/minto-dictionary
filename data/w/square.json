@@ -23,6 +23,29 @@
               "en": "Cut the cake into squares.",
               "vi": "Cắt bánh thành từng miếng vuông."
             }
+          ],
+          "pat": [
+            "cut sth into squares"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + square",
+              "w": [
+                "small",
+                "large",
+                "perfect",
+                "black",
+                "white"
+              ]
+            },
+            {
+              "t": "Động từ + square",
+              "w": [
+                "draw",
+                "cut",
+                "fold"
+              ]
+            }
           ]
         },
         {
@@ -64,6 +87,9 @@
               "en": "The square of 4 is 16.",
               "vi": "Bình phương của 4 là 16."
             }
+          ],
+          "pat": [
+            "the square of sth"
           ]
         }
       ],
@@ -94,6 +120,26 @@
               "en": "The room is almost square.",
               "vi": "Căn phòng gần như vuông."
             }
+          ],
+          "col": [
+            {
+              "t": "square + danh từ",
+              "w": [
+                "box",
+                "table",
+                "window",
+                "face",
+                "shape"
+              ]
+            },
+            {
+              "t": "trạng từ + square",
+              "w": [
+                "perfectly",
+                "almost",
+                "roughly"
+              ]
+            }
           ]
         },
         {
@@ -123,6 +169,10 @@
               "en": "You paid for lunch, so now we're square.",
               "vi": "Cậu trả tiền bữa trưa rồi nên giờ mình huề nhé."
             }
+          ],
+          "pat": [
+            "be square (with sb)",
+            "call it square"
           ]
         }
       ],
@@ -150,6 +200,10 @@
               "en": "Three squared is nine.",
               "vi": "Ba bình phương bằng chín."
             }
+          ],
+          "pat": [
+            "square a number",
+            "be squared"
           ]
         }
       ],

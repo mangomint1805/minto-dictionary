@@ -83,6 +83,29 @@
               "en": "It was a simple mistake.",
               "vi": "Đó chỉ là một lỗi nhỏ."
             }
+          ],
+          "pat": [
+            "the simple fact/truth is (that)…",
+            "It's simple:…"
+          ],
+          "col": [
+            {
+              "t": "simple + danh từ",
+              "w": [
+                "fact",
+                "truth",
+                "reason",
+                "answer"
+              ]
+            },
+            {
+              "t": "trạng từ + simple",
+              "w": [
+                "quite",
+                "very",
+                "really"
+              ]
+            }
           ]
         },
         {
@@ -95,6 +118,17 @@
             {
               "en": "\"I play\" is in the present simple.",
               "vi": "\"I play\" ở thì hiện tại đơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "simple + danh từ",
+              "w": [
+                "tense",
+                "past",
+                "present",
+                "future"
+              ]
             }
           ]
         }

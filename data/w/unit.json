@@ -23,6 +23,20 @@
               "en": "This unit is about food and drink.",
               "vi": "Bài này nói về đồ ăn và đồ uống."
             }
+          ],
+          "pat": [
+            "Unit + number (e.g. Unit 5)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + unit",
+              "w": [
+                "start",
+                "finish",
+                "complete",
+                "revise"
+              ]
+            }
           ]
         },
         {
@@ -70,6 +84,17 @@
             {
               "en": "The building has 40 apartment units.",
               "vi": "Tòa nhà có 40 căn hộ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + unit",
+              "w": [
+                "basic",
+                "single",
+                "separate",
+                "family"
+              ]
             }
           ]
         },

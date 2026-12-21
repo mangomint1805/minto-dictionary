@@ -61,6 +61,20 @@
               "en": "The hotel has a beautiful situation by the lake.",
               "vi": "Khách sạn có vị trí đẹp bên hồ."
             }
+          ],
+          "pat": [
+            "a + adj + situation"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + situation",
+              "w": [
+                "good",
+                "beautiful",
+                "convenient",
+                "quiet"
+              ]
+            }
           ]
         }
       ],

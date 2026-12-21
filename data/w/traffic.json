@@ -89,6 +89,17 @@
               "en": "There is a lot of shipping traffic on the river.",
               "vi": "Có rất nhiều tàu bè qua lại trên sông."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + traffic",
+              "w": [
+                "air",
+                "sea",
+                "rail",
+                "river"
+              ]
+            }
           ]
         },
         {
@@ -132,6 +143,9 @@
               "en": "Thousands of women are trafficked every year.",
               "vi": "Hàng nghìn phụ nữ bị buôn bán mỗi năm."
             }
+          ],
+          "pat": [
+            "traffic (in) drugs/weapons/people"
           ]
         }
       ]

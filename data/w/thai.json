@@ -61,6 +61,21 @@
               "en": "She learned some Thai before her trip to Bangkok.",
               "vi": "Cô ấy học một ít tiếng Thái trước chuyến đi Bangkok."
             }
+          ],
+          "pat": [
+            "speak Thai",
+            "in Thai"
+          ],
+          "col": [
+            {
+              "t": "Động từ + Thai",
+              "w": [
+                "speak",
+                "learn",
+                "understand",
+                "read"
+              ]
+            }
           ]
         },
         {
@@ -78,6 +93,10 @@
               "en": "The Thai are proud of their food and festivals.",
               "vi": "Người Thái tự hào về ẩm thực và lễ hội của họ."
             }
+          ],
+          "pat": [
+            "a Thai",
+            "the Thais"
           ]
         }
       ]

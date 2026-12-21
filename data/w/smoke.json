@@ -62,6 +62,21 @@
               "en": "Do you fancy a smoke?",
               "vi": "Hút điếu thuốc không?"
             }
+          ],
+          "pat": [
+            "have a smoke",
+            "go out for a smoke"
+          ],
+          "col": [
+            {
+              "t": "Động từ + smoke",
+              "w": [
+                "have",
+                "need",
+                "go out for",
+                "take a break for"
+              ]
+            }
           ]
         }
       ],
@@ -135,6 +150,18 @@
               "en": "The chimney was smoking.",
               "vi": "Ống khói đang bốc khói."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + smoke",
+              "w": [
+                "chimney",
+                "engine",
+                "fire",
+                "pan",
+                "volcano"
+              ]
+            }
           ]
         },
         {
@@ -151,6 +178,18 @@
             {
               "en": "I love smoked salmon.",
               "vi": "Tôi rất thích cá hồi hun khói."
+            }
+          ],
+          "col": [
+            {
+              "t": "smoked + danh từ",
+              "w": [
+                "salmon",
+                "fish",
+                "meat",
+                "ham",
+                "sausage"
+              ]
             }
           ]
         }
