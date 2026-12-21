@@ -1,0 +1,46 @@
+{
+  "w": "duress",
+  "uk": "/djʊˈres/",
+  "us": "/duˈres/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FORCE",
+          "gram": "[U]",
+          "def": "(formal) threats or force used to make someone do something they do not want to do",
+          "vi": "sự cưỡng ép, sự ép buộc (bằng đe doạ hoặc vũ lực)",
+          "ex": [
+            { "en": "He says he signed the confession under duress.", "vi": "Anh ta nói mình đã ký bản nhận tội trong lúc bị ép buộc." },
+            { "en": "A contract signed under duress is not valid.", "vi": "Hợp đồng ký khi bị cưỡng ép thì không có hiệu lực." },
+            { "en": "The hostages made the video under duress.", "vi": "Các con tin quay đoạn video đó vì bị ép." }
+          ],
+          "pat": ["under duress", "do sth under duress"],
+          "col": [
+            { "t": "Động từ + under duress", "w": ["sign", "confess", "agree", "act", "give a statement"] },
+            { "t": "Tính từ + duress", "w": ["economic", "physical", "mental"] }
+          ]
+        },
+        {
+          "gw": "DIFFICULT SITUATION",
+          "gram": "[U]",
+          "def": "a situation of great pressure, stress or difficulty",
+          "vi": "tình thế căng thẳng, áp lực lớn",
+          "ex": [
+            { "en": "The team kept calm even under duress in the final minutes.", "vi": "Cả đội vẫn bình tĩnh dù chịu áp lực lớn trong những phút cuối." },
+            { "en": "Good leaders make clear decisions under duress.", "vi": "Người lãnh đạo giỏi đưa ra quyết định rõ ràng ngay cả khi chịu áp lực." }
+          ],
+          "pat": ["under duress"]
+        }
+      ],
+      "phr": [
+        { "p": "under duress", "def": "because someone forces or threatens you", "vi": "do bị ép buộc, trong tình thế bị cưỡng ép", "ex": "She only agreed under duress." }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": ["force", "pressure", "coercion", "compulsion"],
+  "opp": ["free will", "consent"],
+  "note": "Gần như chỉ dùng trong cụm under duress (hay gặp trong luật, báo chí, phim hình sự). Không nói \"by duress\" hay \"with duress\". Văn nói thường thay bằng: I was forced to…"
+}
