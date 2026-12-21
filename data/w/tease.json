@@ -43,6 +43,38 @@
           ]
         },
         {
+          "gw": "HINT",
+          "lv": "C1",
+          "gram": "[T]",
+          "def": "to show or mention a small part of something new to make people excited about it before it comes out",
+          "vi": "hé lộ, nhá hàng (để gây tò mò)",
+          "ex": [
+            {
+              "en": "The band teased their new album on social media.",
+              "vi": "Ban nhạc nhá hàng album mới trên mạng xã hội."
+            },
+            {
+              "en": "The company has teased a new phone for weeks.",
+              "vi": "Công ty đã hé lộ chiếc điện thoại mới suốt mấy tuần nay."
+            }
+          ],
+          "pat": [
+            "tease sth (on sth)"
+          ],
+          "col": [
+            {
+              "t": "tease + danh từ",
+              "w": [
+                "a new album",
+                "a trailer",
+                "a product",
+                "a sequel",
+                "an announcement"
+              ]
+            }
+          ]
+        },
+        {
           "gw": "ANNOY ANIMAL",
           "lv": "C1",
           "gram": "[T]",
@@ -80,6 +112,10 @@
               "en": "Don't listen to him — he's such a tease.",
               "vi": "Đừng nghe nó, nó hay trêu người lắm."
             }
+          ],
+          "pat": [
+            "be a tease",
+            "only/just a tease"
           ]
         }
       ]

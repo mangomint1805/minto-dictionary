@@ -57,6 +57,27 @@
               "en": "The knee is the largest joint in the body.",
               "vi": "Đầu gối là khớp lớn nhất trong cơ thể."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + joint",
+              "w": [
+                "stiff",
+                "painful",
+                "swollen",
+                "aching"
+              ]
+            },
+            {
+              "t": "Danh từ + joint",
+              "w": [
+                "knee",
+                "hip",
+                "finger",
+                "elbow",
+                "shoulder"
+              ]
+            }
           ]
         },
         {
@@ -70,6 +91,17 @@
               "en": "Water was leaking from a joint in the pipe.",
               "vi": "Nước rỉ ra từ một chỗ nối trên ống."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + joint",
+              "w": [
+                "seal",
+                "repair",
+                "glue",
+                "strengthen"
+              ]
+            }
           ]
         },
         {
@@ -82,6 +114,49 @@
             {
               "en": "There's a great burger joint near the station.",
               "vi": "Có một quán burger ngon gần nhà ga."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + joint",
+              "w": [
+                "burger",
+                "pizza",
+                "fast-food",
+                "chicken"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEAT",
+          "lv": "C1",
+          "gram": "[C]",
+          "def": "a large piece of meat that is cooked in the oven, often for a family meal",
+          "vi": "tảng thịt (để quay/nướng)",
+          "ex": [
+            {
+              "en": "We had a joint of beef for Sunday lunch.",
+              "vi": "Bữa trưa Chủ nhật nhà tôi ăn một tảng thịt bò nướng."
+            },
+            {
+              "en": "Put the joint in the oven for two hours.",
+              "vi": "Cho tảng thịt vào lò nướng trong hai tiếng."
+            }
+          ],
+          "pat": [
+            "a joint of beef/lamb/pork"
+          ],
+          "col": [
+            {
+              "t": "Từ + joint",
+              "w": [
+                "roast",
+                "Sunday",
+                "beef",
+                "lamb",
+                "pork"
+              ]
             }
           ]
         }

@@ -55,6 +55,26 @@
               "en": "The dog's name is written on its collar.",
               "vi": "Tên con chó được ghi trên vòng cổ của nó."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + collar",
+              "w": [
+                "dog",
+                "cat",
+                "flea",
+                "leather"
+              ]
+            },
+            {
+              "t": "Động từ + collar",
+              "w": [
+                "put on",
+                "wear",
+                "take off",
+                "slip out of"
+              ]
+            }
           ]
         }
       ],
@@ -92,6 +112,10 @@
               "en": "The police collared the thief near the station.",
               "vi": "Cảnh sát tóm tên trộm gần nhà ga."
             }
+          ],
+          "pat": [
+            "collar sb",
+            "collar sb about sth"
           ]
         }
       ]
