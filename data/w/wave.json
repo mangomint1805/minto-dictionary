@@ -31,6 +31,30 @@
           ]
         },
         {
+          "gw": "SIGNAL",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to move your hand to tell someone to go somewhere or do something",
+          "vi": "vẫy tay ra hiệu (cho ai đi/làm gì)",
+          "ex": [
+            {
+              "en": "The police officer waved us through.",
+              "vi": "Anh cảnh sát vẫy tay cho chúng tôi đi qua."
+            },
+            {
+              "en": "She waved me over to her table.",
+              "vi": "Cô ấy vẫy tôi lại bàn của cô ấy."
+            },
+            {
+              "en": "The guard waved the car on.",
+              "vi": "Người bảo vệ vẫy tay cho chiếc xe chạy tiếp."
+            }
+          ],
+          "pat": [
+            "wave sb through/on/over/away"
+          ]
+        },
+        {
           "gw": "MOVE",
           "lv": "B2",
           "gram": "[I or T]",
@@ -44,6 +68,22 @@
             {
               "en": "The flags waved in the wind.",
               "vi": "Những lá cờ phấp phới trong gió."
+            }
+          ],
+          "pat": [
+            "wave sth at sb",
+            "wave sth around/about"
+          ],
+          "col": [
+            {
+              "t": "wave + danh từ",
+              "w": [
+                "a flag",
+                "your arms",
+                "a stick",
+                "a ticket",
+                "a sign"
+              ]
             }
           ]
         }
@@ -96,6 +136,10 @@
               "en": "He answered with a wave of his hand.",
               "vi": "Anh ấy trả lời bằng một cái vẫy tay."
             }
+          ],
+          "pat": [
+            "give sb a wave",
+            "with a wave (of your hand)"
           ]
         },
         {
@@ -143,6 +187,17 @@
             {
               "en": "radio waves",
               "vi": "sóng vô tuyến"
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + wave",
+              "w": [
+                "sound",
+                "radio",
+                "light",
+                "shock"
+              ]
             }
           ]
         }

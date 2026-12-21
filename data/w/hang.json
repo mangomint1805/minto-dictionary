@@ -29,6 +29,32 @@
           ]
         },
         {
+          "gw": "BEND DOWN",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to bend or fall downwards loosely, or to let something do this",
+          "vi": "rủ xuống, buông xuống; cúi (đầu)",
+          "ex": [
+            {
+              "en": "Her long hair hung down her back.",
+              "vi": "Mái tóc dài của cô ấy buông xuống lưng."
+            },
+            {
+              "en": "He hung his head in shame when the teacher asked about the broken window.",
+              "vi": "Cậu ấy cúi gằm mặt xấu hổ khi cô giáo hỏi về cái cửa sổ vỡ."
+            },
+            {
+              "en": "The branches hung low over the river.",
+              "vi": "Những cành cây rủ thấp xuống mặt sông."
+            }
+          ],
+          "pat": [
+            "hang down",
+            "hang your head",
+            "hang loose"
+          ]
+        },
+        {
           "gw": "KILL",
           "lv": "B2",
           "gram": "[T]",
@@ -43,6 +69,10 @@
               "en": "She hanged herself.",
               "vi": "Bà ta treo cổ tự tử."
             }
+          ],
+          "pat": [
+            "be hanged for sth",
+            "hang yourself"
           ]
         },
         {
@@ -60,6 +90,25 @@
               "en": "A heavy smell hung in the air.",
               "vi": "Một mùi nặng nề lơ lửng trong không khí."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + hang",
+              "w": [
+                "smoke",
+                "fog",
+                "mist",
+                "a smell"
+              ]
+            },
+            {
+              "t": "hang + giới từ",
+              "w": [
+                "over",
+                "in",
+                "above"
+              ]
+            }
           ]
         },
         {
@@ -76,6 +125,18 @@
             {
               "en": "The app hung and I lost my work.",
               "vi": "Ứng dụng bị treo và tôi mất hết bài."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + hang",
+              "w": [
+                "computer",
+                "laptop",
+                "phone",
+                "program",
+                "browser"
+              ]
             }
           ]
         }

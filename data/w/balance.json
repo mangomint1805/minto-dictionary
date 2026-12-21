@@ -140,6 +140,10 @@
               "en": "The children balanced on the wall.",
               "vi": "Bọn trẻ đứng giữ thăng bằng trên bức tường."
             }
+          ],
+          "pat": [
+            "balance sth on sth",
+            "balance on sth"
           ]
         },
         {
@@ -160,6 +164,33 @@
           ],
           "pat": [
             "balance A and/with B"
+          ]
+        },
+        {
+          "gw": "MONEY",
+          "lv": "B2",
+          "gram": "[T]",
+          "def": "to make the amount of money you spend equal to the amount you receive",
+          "vi": "cân đối (ngân sách, sổ sách thu chi)",
+          "ex": [
+            {
+              "en": "The government is trying to balance the budget this year.",
+              "vi": "Chính phủ đang cố gắng cân đối ngân sách năm nay."
+            },
+            {
+              "en": "It took me an hour to balance the shop's accounts.",
+              "vi": "Tôi mất một tiếng để cân đối sổ sách thu chi của cửa hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "balance + danh từ",
+              "w": [
+                "the budget",
+                "the books",
+                "the accounts"
+              ]
+            }
           ]
         }
       ]
