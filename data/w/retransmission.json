@@ -1,0 +1,51 @@
+{
+  "w": "retransmission",
+  "uk": "/ˌriː.trænzˈmɪʃ.ən/",
+  "us": "/ˌriː.trænzˈmɪʃ.ən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: retransmissions",
+      "senses": [
+        {
+          "gw": "SEND AGAIN",
+          "gram": "[C or U]",
+          "def": "the act of sending a signal, message or data again, or of broadcasting a programme again",
+          "vi": "sự truyền lại, sự phát lại (tín hiệu, dữ liệu, chương trình)",
+          "ex": [
+            {
+              "en": "Lost data packets require retransmission.",
+              "vi": "Các gói dữ liệu bị mất cần được truyền lại."
+            },
+            {
+              "en": "The channel paid for the retransmission rights.",
+              "vi": "Kênh đó đã trả tiền mua quyền phát lại."
+            }
+          ],
+          "col": [
+            {
+              "t": "retransmission + danh từ",
+              "w": [
+                "rights",
+                "fee",
+                "rate",
+                "request"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "retransmit (v)",
+    "transmission (n)",
+    "transmit (v)"
+  ],
+  "syn": [
+    "rebroadcast",
+    "resending"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong công nghệ mạng (TCP retransmission) và truyền hình (retransmission fee = phí phát lại kênh)."
+}

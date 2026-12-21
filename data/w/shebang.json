@@ -1,0 +1,59 @@
+{
+  "w": "shebang",
+  "uk": "/ʃɪˈbæŋ/",
+  "us": "/ʃɪˈbæŋ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "EVERYTHING",
+          "gram": "[S]",
+          "def": "(informal) everything; the whole thing, used in the phrase 'the whole shebang'",
+          "vi": "toàn bộ, tất tần tật",
+          "ex": [
+            {
+              "en": "We sold the house, the car, the furniture, the whole shebang.",
+              "vi": "Chúng tôi bán nhà, bán xe, bán đồ đạc, bán tất tần tật."
+            },
+            {
+              "en": "He's in charge of the whole shebang.",
+              "vi": "Anh ta phụ trách toàn bộ mọi thứ."
+            }
+          ],
+          "pat": [
+            "the whole shebang"
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "the characters #! at the start of a computer script, showing which program should run it",
+          "vi": "dòng shebang (#!) ở đầu tập lệnh máy tính",
+          "ex": [
+            {
+              "en": "Add a shebang line at the top of the script.",
+              "vi": "Thêm dòng shebang ở đầu tập lệnh."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the whole shebang",
+          "def": "everything; all of something",
+          "vi": "tất cả, toàn bộ",
+          "ex": "The package includes flights, hotel, meals, the whole shebang."
+        }
+      ]
+    }
+  ],
+  "syn": [
+    "everything",
+    "the works",
+    "the whole thing"
+  ],
+  "note": "Nghĩa thường gặp chỉ nằm trong cụm thân mật the whole shebang (= tất tần tật), dùng khi nói chuyện, không dùng trong bài viết trang trọng. Nghĩa #! là thuật ngữ lập trình.",
+  "fam": [],
+  "opp": []
+}

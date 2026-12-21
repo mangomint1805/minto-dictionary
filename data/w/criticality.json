@@ -1,0 +1,73 @@
+{
+  "w": "criticality",
+  "uk": "/ˌkrɪt.ɪˈkæl.ə.ti/",
+  "us": "/ˌkrɪt̬.əˈkæl.ə.t̬i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "IMPORTANCE",
+          "gram": "[U]",
+          "def": "how important or serious something is, especially how much damage there would be if it failed",
+          "vi": "mức độ quan trọng, mức độ trọng yếu",
+          "ex": [
+            {
+              "en": "Each system is ranked by its criticality to the business.",
+              "vi": "Mỗi hệ thống được xếp hạng theo mức độ quan trọng với doanh nghiệp."
+            },
+            {
+              "en": "We need to assess the criticality of these risks.",
+              "vi": "Chúng ta cần đánh giá mức độ nghiêm trọng của những rủi ro này."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + criticality",
+              "w": [
+                "assess",
+                "determine",
+                "rank by"
+              ]
+            },
+            {
+              "t": "criticality + danh từ",
+              "w": [
+                "assessment",
+                "analysis",
+                "level",
+                "rating"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NUCLEAR",
+          "gram": "[U]",
+          "def": "(physics) the point at which a nuclear chain reaction keeps going by itself",
+          "vi": "trạng thái tới hạn (của phản ứng hạt nhân)",
+          "ex": [
+            {
+              "en": "The reactor reached criticality for the first time last month.",
+              "vi": "Lò phản ứng lần đầu đạt trạng thái tới hạn vào tháng trước."
+            }
+          ],
+          "pat": [
+            "reach/achieve criticality"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "critical (adj)",
+    "critically (adv)",
+    "supercritical (adj)"
+  ],
+  "syn": [
+    "importance",
+    "seriousness"
+  ],
+  "opp": [],
+  "note": "Từ chuyên ngành (quản lý rủi ro, kỹ thuật, hạt nhân). Không dùng criticality với nghĩa 'sự chỉ trích' → dùng criticism."
+}

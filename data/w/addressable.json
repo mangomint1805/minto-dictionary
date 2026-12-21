@@ -1,0 +1,63 @@
+{
+  "w": "addressable",
+  "uk": "/əˈdres.ə.bəl/",
+  "us": "/əˈdres.ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAN BE DEALT WITH",
+          "def": "(of a problem or issue) able to be dealt with or solved",
+          "vi": "có thể giải quyết, có thể xử lý được",
+          "ex": [
+            {
+              "en": "Most of these problems are easily addressable.",
+              "vi": "Phần lớn những vấn đề này dễ dàng giải quyết được."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "def": "(computing) having an address so that a computer can find it, store data in it or send data to it",
+          "vi": "có địa chỉ (để máy tính truy cập, gửi dữ liệu tới)",
+          "ex": [
+            {
+              "en": "Each device on the network is addressable.",
+              "vi": "Mỗi thiết bị trong mạng đều có địa chỉ riêng."
+            }
+          ],
+          "col": [
+            {
+              "t": "addressable + danh từ",
+              "w": [
+                "memory",
+                "device"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BUSINESS",
+          "def": "(business) used to describe the part of a market that a company is able to reach and sell to",
+          "vi": "(thị trường) có thể tiếp cận được",
+          "ex": [
+            {
+              "en": "The total addressable market for the app is about 10 million users.",
+              "vi": "Tổng thị trường có thể tiếp cận của ứng dụng là khoảng 10 triệu người dùng."
+            }
+          ],
+          "pat": [
+            "total addressable market (TAM)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "address (v, n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong kinh doanh, khởi nghiệp: total addressable market (TAM) = tổng quy mô thị trường có thể khai thác."
+}

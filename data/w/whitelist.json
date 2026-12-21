@@ -1,0 +1,65 @@
+{
+  "w": "whitelist",
+  "uk": "/ˈwaɪt.lɪst/",
+  "us": "/ˈwaɪt.lɪst/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: whitelists",
+      "senses": [
+        {
+          "gw": "APPROVED LIST",
+          "gram": "[C]",
+          "def": "a list of people, websites, email addresses, etc. that are allowed or trusted",
+          "vi": "danh sách cho phép, danh sách tin cậy",
+          "ex": [
+            {
+              "en": "Add our address to your email whitelist so our messages don't go to spam.",
+              "vi": "Hãy thêm địa chỉ của chúng tôi vào danh sách tin cậy để thư không bị vào mục spam."
+            },
+            {
+              "en": "Only apps on the whitelist can be installed on company phones.",
+              "vi": "Chỉ những ứng dụng trong danh sách cho phép mới được cài trên điện thoại công ty."
+            }
+          ],
+          "pat": [
+            "on a whitelist",
+            "add sth to a whitelist"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "whitelisted, whitelisted, whitelisting",
+      "senses": [
+        {
+          "gw": "ALLOW",
+          "gram": "[T]",
+          "def": "to put someone or something on a list of approved or trusted things",
+          "vi": "đưa vào danh sách cho phép",
+          "ex": [
+            {
+              "en": "You need to whitelist the website before it will load.",
+              "vi": "Bạn cần đưa trang web vào danh sách cho phép thì nó mới tải được."
+            },
+            {
+              "en": "Our IP address has been whitelisted.",
+              "vi": "Địa chỉ IP của chúng tôi đã được cho phép."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "allowlist",
+    "safelist"
+  ],
+  "opp": [
+    "blacklist",
+    "blocklist"
+  ],
+  "note": "Từ công nghệ thông tin, hay gặp trong email, bảo mật. Hiện nhiều công ty chuyển sang dùng allowlist (và blocklist thay cho blacklist) vì muốn tránh gắn trắng = tốt, đen = xấu."
+}

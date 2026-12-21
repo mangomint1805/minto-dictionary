@@ -1,0 +1,70 @@
+{
+  "w": "granularity",
+  "uk": "/ˌɡræn.jəˈlær.ə.ti/",
+  "us": "/ˌɡræn.jəˈler.ə.t̬i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DETAIL",
+          "gram": "[U]",
+          "def": "the level of detail in a set of information or data",
+          "vi": "mức độ chi tiết (của dữ liệu, thông tin)",
+          "ex": [
+            {
+              "en": "The report needs more granularity about regional sales.",
+              "vi": "Báo cáo cần chi tiết hơn về doanh số từng vùng."
+            },
+            {
+              "en": "You can change the granularity of the chart from days to months.",
+              "vi": "Bạn có thể đổi mức chi tiết của biểu đồ từ ngày sang tháng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + granularity",
+              "w": [
+                "fine",
+                "greater",
+                "more",
+                "coarse"
+              ]
+            },
+            {
+              "t": "Động từ + granularity",
+              "w": [
+                "add",
+                "provide",
+                "increase"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GRAINS",
+          "gram": "[U]",
+          "def": "the quality of being made of small grains",
+          "vi": "tính chất dạng hạt, độ hạt",
+          "ex": [
+            {
+              "en": "The granularity of the sand affects how water drains.",
+              "vi": "Độ hạt của cát ảnh hưởng tới việc thoát nước."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "granular (adj)",
+    "grain (n)",
+    "granule (n)"
+  ],
+  "syn": [
+    "detail",
+    "level of detail"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong môi trường công sở, công nghệ, phân tích dữ liệu: 'at a finer granularity' = ở mức chi tiết hơn."
+}

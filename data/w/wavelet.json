@@ -1,0 +1,64 @@
+{
+  "w": "wavelet",
+  "uk": "/ˈweɪv.lət/",
+  "us": "/ˈweɪv.lət/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: wavelets",
+      "senses": [
+        {
+          "gw": "SMALL WAVE",
+          "gram": "[C]",
+          "def": "a small wave on the surface of water",
+          "vi": "gợn sóng nhỏ, sóng lăn tăn",
+          "ex": [
+            {
+              "en": "Tiny wavelets lapped against the side of the boat.",
+              "vi": "Những gợn sóng nhỏ vỗ nhẹ vào mạn thuyền."
+            },
+            {
+              "en": "A light wind made wavelets on the lake.",
+              "vi": "Gió nhẹ làm mặt hồ gợn sóng lăn tăn."
+            }
+          ]
+        },
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "(mathematics) a short wave-like signal used to analyse sounds, images and other data",
+          "vi": "sóng con, wavelet (hàm dùng phân tích tín hiệu, ảnh)",
+          "ex": [
+            {
+              "en": "Wavelets are used to compress digital images.",
+              "vi": "Wavelet được dùng để nén ảnh số."
+            },
+            {
+              "en": "The researchers used a wavelet transform to study the signal.",
+              "vi": "Các nhà nghiên cứu dùng biến đổi wavelet để phân tích tín hiệu."
+            }
+          ],
+          "col": [
+            {
+              "t": "wavelet + danh từ",
+              "w": [
+                "transform",
+                "analysis",
+                "compression",
+                "coefficient"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wave (n)"
+  ],
+  "syn": [
+    "ripple"
+  ],
+  "opp": [],
+  "note": "Hậu tố -let = nhỏ (như booklet, piglet). Nghĩa toán học hay gặp trong xử lý tín hiệu, nén ảnh (JPEG 2000)."
+}

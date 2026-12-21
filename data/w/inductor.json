@@ -1,0 +1,49 @@
+{
+  "w": "inductor",
+  "uk": "/ɪnˈdʌk.tər/",
+  "us": "/ɪnˈdʌk.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: inductors",
+      "senses": [
+        {
+          "gw": "ELECTRICITY",
+          "gram": "[C]",
+          "def": "(specialized) a part of an electric circuit, usually a coil of wire, that stores energy in a magnetic field",
+          "vi": "(điện) cuộn cảm",
+          "ex": [
+            {
+              "en": "The circuit uses an inductor and a capacitor.",
+              "vi": "Mạch điện dùng một cuộn cảm và một tụ điện."
+            },
+            {
+              "en": "An inductor resists sudden changes in current.",
+              "vi": "Cuộn cảm cản trở sự thay đổi đột ngột của dòng điện."
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "a person who formally introduces someone into a new job or organization",
+          "vi": "người giới thiệu/làm lễ nhậm chức cho người mới",
+          "ex": [
+            {
+              "en": "The inductor read out the new members' names.",
+              "vi": "Người chủ trì đọc tên các thành viên mới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "induct (v)",
+    "induction (n)",
+    "inductance (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nghĩa thường gặp: cuộn cảm (vật lý, điện tử). Phân biệt capacitor (tụ điện), resistor (điện trở)."
+}

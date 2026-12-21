@@ -1,0 +1,59 @@
+{
+  "w": "impute",
+  "uk": "/ɪmˈpjuːt/",
+  "us": "/ɪmˈpjuːt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "imputed, imputed, imputing",
+      "senses": [
+        {
+          "gw": "BLAME/GIVE CREDIT",
+          "gram": "[T]",
+          "def": "(formal) to say that someone or something is responsible for something, or that someone has a particular quality, often without proof",
+          "vi": "quy cho, đổ cho, gán cho (trách nhiệm, phẩm chất…)",
+          "ex": [
+            {
+              "en": "They imputed the failure to poor management.",
+              "vi": "Họ quy thất bại đó cho việc quản lý kém."
+            },
+            {
+              "en": "It is unfair to impute bad motives to everyone who disagrees with you.",
+              "vi": "Thật không công bằng khi gán động cơ xấu cho bất kỳ ai bất đồng với bạn."
+            }
+          ],
+          "pat": [
+            "impute sth to sb/sth"
+          ]
+        },
+        {
+          "gw": "CALCULATE",
+          "gram": "[T]",
+          "def": "(technical) to give a value to something by calculating or estimating it from other information",
+          "vi": "ước tính, gán giá trị (dựa trên dữ liệu khác)",
+          "ex": [
+            {
+              "en": "Missing data were imputed using average values.",
+              "vi": "Dữ liệu bị thiếu được ước tính bằng giá trị trung bình."
+            },
+            {
+              "en": "The tax office imputed income from the rented flat.",
+              "vi": "Cơ quan thuế tính thu nhập giả định từ căn hộ cho thuê."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "imputation (n)",
+    "imputed (adj)"
+  ],
+  "syn": [
+    "attribute",
+    "ascribe",
+    "assign"
+  ],
+  "opp": [],
+  "note": "Từ trang trọng, hay gặp trong luật, học thuật và thống kê (impute missing data). Cấu trúc giống attribute: impute sth TO sb/sth. Đừng nhầm với input (nhập vào) hay compute (tính toán)."
+}

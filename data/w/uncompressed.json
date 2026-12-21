@@ -1,0 +1,49 @@
+{
+  "w": "uncompressed",
+  "uk": "/ˌʌn.kəmˈprest/",
+  "us": "/ˌʌn.kəmˈprest/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT MADE SMALLER",
+          "def": "(of computer files, audio or video) not made smaller by compression, so that full quality is kept",
+          "vi": "không nén (tệp, âm thanh, hình ảnh)",
+          "ex": [
+            {
+              "en": "Uncompressed audio files take up a lot of space.",
+              "vi": "Tệp âm thanh không nén chiếm rất nhiều dung lượng."
+            },
+            {
+              "en": "Photographers often save images in an uncompressed format.",
+              "vi": "Thợ ảnh thường lưu ảnh ở định dạng không nén."
+            }
+          ],
+          "col": [
+            {
+              "t": "uncompressed + danh từ",
+              "w": [
+                "file",
+                "audio",
+                "video",
+                "format",
+                "data"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "compress (v)",
+    "compressed (adj)",
+    "compression (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "compressed"
+  ],
+  "note": "Hay gặp khi nói về máy tính, âm thanh: WAV, FLAC (lossless) khác uncompressed: WAV thường là không nén, FLAC là nén không mất dữ liệu."
+}
