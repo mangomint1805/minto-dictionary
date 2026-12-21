@@ -1,5 +1,7 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-22tuc', date: '22/12/2026', title: 'Thêm từ thô tục và từ miệt thị (ẩn mặc định)', items: [ 'Thêm 91 cụm từ thô tục, tiếng lóng tục và từ miệt thị để học viên nhận ra khi gặp. Mỗi từ ghi rõ mức độ xúc phạm và từ nên nói thay. Các từ này ẩn mặc định, không có trong gợi ý, quiz hay từ của ngày.' ] },
+  { id: '2026-12-22cum', date: '22/12/2026', title: 'Thêm cụm động từ, thành ngữ và cụm từ hay gặp trong TOEIC, IELTS', items: [ 'Thêm 1751 cụm từ nhiều chữ: cụm từ công việc TOEIC (sick leave, press release…), cụm từ học thuật IELTS (carbon footprint, life expectancy…), cụm động từ và thành ngữ. Có nghĩa, ví dụ và phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21f7', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 7)', items: [ 'Thêm khoảng 410 từ trong nhóm 50.000–90.000 từ phổ biến, như profligate, flotsam, kerfuffle, hogwash, spiffy, comely, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21f6', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 6)', items: [ 'Thêm khoảng 410 từ trong nhóm 50.000–90.000 từ phổ biến, như ginormous, malarkey, shindig, oodles, boondocks, lambaste, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21f5', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 5)', items: [ 'Thêm khoảng 415 từ trong nhóm 50.000–90.000 từ phổ biến, như doozy, meanie, zilch, gazillion, foible, ensconce, có phát âm Anh–Mỹ.' ] },
