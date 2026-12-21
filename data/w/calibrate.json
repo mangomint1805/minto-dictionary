@@ -1,0 +1,73 @@
+{
+  "w": "calibrate",
+  "uk": "/ˈkæl.ɪ.breɪt/",
+  "us": "/ˈkæl.ə.breɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "calibrated, calibrated, calibrating",
+      "senses": [
+        {
+          "gw": "MEASURING TOOL",
+          "gram": "[T]",
+          "def": "to check or adjust a measuring tool or machine so that it gives correct results",
+          "vi": "hiệu chỉnh, hiệu chuẩn (máy đo, thiết bị)",
+          "ex": [
+            {
+              "en": "The scales are calibrated every month.",
+              "vi": "Cân được hiệu chuẩn hằng tháng."
+            },
+            {
+              "en": "A technician came to calibrate the printer colours.",
+              "vi": "Một kỹ thuật viên đến hiệu chỉnh màu của máy in."
+            },
+            {
+              "en": "If the sensor is not calibrated, the readings will be wrong.",
+              "vi": "Nếu cảm biến không được hiệu chỉnh, số đo sẽ sai."
+            }
+          ],
+          "col": [
+            {
+              "t": "calibrate + danh từ",
+              "w": [
+                "instrument",
+                "equipment",
+                "scales",
+                "sensor",
+                "monitor"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ADJUST CAREFULLY",
+          "gram": "[T]",
+          "def": "to plan or change something carefully so that it suits a particular purpose",
+          "vi": "điều chỉnh cho phù hợp, cân chỉnh",
+          "ex": [
+            {
+              "en": "The company calibrated its prices to attract young buyers.",
+              "vi": "Công ty điều chỉnh giá để thu hút người mua trẻ."
+            },
+            {
+              "en": "Teachers need to calibrate their lessons to the students' level.",
+              "vi": "Giáo viên cần điều chỉnh bài học cho hợp với trình độ học sinh."
+            }
+          ],
+          "pat": [
+            "calibrate sth to sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "calibration (n)"
+  ],
+  "syn": [
+    "adjust",
+    "set",
+    "tune"
+  ],
+  "opp": []
+}

@@ -1,0 +1,85 @@
+{
+  "w": "cull",
+  "uk": "/kʌl/",
+  "us": "/kʌl/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "culled, culled, culling",
+      "senses": [
+        {
+          "gw": "KILL ANIMALS",
+          "gram": "[T]",
+          "def": "to kill some of the animals of a particular group, to keep the number under control or because they are sick",
+          "vi": "giết bớt, tiêu hủy (động vật để kiểm soát số lượng hoặc vì bị bệnh)",
+          "ex": [
+            {
+              "en": "Thousands of chickens were culled after the bird flu outbreak.",
+              "vi": "Hàng nghìn con gà bị tiêu hủy sau đợt bùng phát cúm gia cầm."
+            },
+            {
+              "en": "Some people believe deer should be culled to protect young trees.",
+              "vi": "Một số người cho rằng nên giết bớt hươu để bảo vệ cây non."
+            }
+          ],
+          "lv": "C2"
+        },
+        {
+          "gw": "CHOOSE",
+          "gram": "[T]",
+          "def": "to choose and collect information, ideas, etc. from different places",
+          "vi": "chọn lọc, thu thập (thông tin, tư liệu từ nhiều nguồn)",
+          "ex": [
+            {
+              "en": "The report culls data from over fifty surveys.",
+              "vi": "Bản báo cáo chọn lọc dữ liệu từ hơn năm mươi cuộc khảo sát."
+            }
+          ],
+          "pat": [
+            "cull sth from sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: culls",
+      "senses": [
+        {
+          "gw": "KILLING",
+          "gram": "[C]",
+          "def": "the act of killing some animals of a group to reduce their number",
+          "vi": "đợt giết bớt, đợt tiêu hủy (động vật)",
+          "ex": [
+            {
+              "en": "The government announced a badger cull to stop the spread of disease.",
+              "vi": "Chính phủ công bố đợt giết bớt lửng để ngăn dịch bệnh lây lan."
+            },
+            {
+              "en": "Animal rights groups protested against the seal cull.",
+              "vi": "Các nhóm bảo vệ quyền động vật phản đối đợt giết bớt hải cẩu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + cull",
+              "w": [
+                "carry out",
+                "call for",
+                "oppose"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "slaughter",
+    "thin out",
+    "select"
+  ],
+  "opp": []
+}

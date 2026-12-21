@@ -1,0 +1,101 @@
+{
+  "w": "ebb",
+  "uk": "/eb/",
+  "us": "/eb/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SEA",
+          "gram": "[S]",
+          "def": "the period when the sea moves away from the coast and the water level goes down",
+          "vi": "thủy triều xuống",
+          "ex": [
+            {
+              "en": "The fishing boats left the harbour on the ebb.",
+              "vi": "Các thuyền đánh cá rời cảng khi triều xuống."
+            },
+            {
+              "en": "At the ebb, you can walk across the sand to the island.",
+              "vi": "Khi triều rút, bạn có thể đi bộ trên cát ra đảo."
+            }
+          ],
+          "col": [
+            {
+              "t": "Cụm thường gặp",
+              "w": [
+                "ebb tide",
+                "the ebb and flow"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "the ebb and flow",
+          "def": "the regular rise and fall or change of something",
+          "vi": "sự lên xuống, thăng trầm",
+          "ex": "He accepted the ebb and flow of business."
+        },
+        {
+          "p": "at a low ebb",
+          "def": "in a weak or bad state",
+          "vi": "ở mức thấp, sa sút",
+          "ex": "Her confidence was at a low ebb after the exam."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "ebbed, ebbed, ebbing",
+      "senses": [
+        {
+          "gw": "SEA",
+          "gram": "[I]",
+          "def": "when the sea ebbs, it moves away from the coast",
+          "vi": "(thủy triều) xuống, rút",
+          "ex": [
+            {
+              "en": "We waited for the tide to ebb before exploring the rocks.",
+              "vi": "Chúng tôi đợi triều rút rồi mới đi khám phá những tảng đá."
+            }
+          ],
+          "lv": "C2"
+        },
+        {
+          "gw": "BECOME LESS",
+          "gram": "[I]",
+          "def": "to become gradually weaker or smaller",
+          "vi": "suy yếu dần, giảm dần",
+          "ex": [
+            {
+              "en": "His enthusiasm began to ebb after a few weeks.",
+              "vi": "Sự hăng hái của anh ấy bắt đầu giảm dần sau vài tuần."
+            },
+            {
+              "en": "The pain slowly ebbed away.",
+              "vi": "Cơn đau dần dần dịu đi."
+            }
+          ],
+          "pat": [
+            "ebb away"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "recede",
+    "decline",
+    "fade",
+    "subside"
+  ],
+  "opp": [
+    "flow",
+    "rise"
+  ]
+}
