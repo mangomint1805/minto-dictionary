@@ -1,0 +1,49 @@
+{
+  "w": "whereabouts",
+  "uk": "/ˈweə.rə.baʊts/",
+  "us": "/ˈwer.ə.baʊts/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PLACE",
+          "gram": "[U, + sing/pl verb]",
+          "def": "the place where a person or thing is",
+          "vi": "chỗ ở, nơi ở, tung tích, nơi đang có mặt",
+          "ex": [
+            { "en": "The whereabouts of the stolen painting is still unknown.", "vi": "Tung tích bức tranh bị đánh cắp vẫn chưa rõ." },
+            { "en": "Police are asking for information about his whereabouts.", "vi": "Cảnh sát đang tìm thông tin về nơi ở của anh ta." },
+            { "en": "Her current whereabouts are a secret.", "vi": "Chỗ ở hiện tại của cô ấy được giữ bí mật." }
+          ],
+          "pat": ["the whereabouts of sb/sth", "sb's whereabouts"],
+          "col": [
+            { "t": "Tính từ + whereabouts", "w": ["exact", "precise", "current", "present"] },
+            { "t": "whereabouts + is/are", "w": ["unknown", "a mystery", "a secret"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "uk": "/ˌweə.rəˈbaʊts/",
+      "us": "/ˌwer.əˈbaʊts/",
+      "senses": [
+        {
+          "gw": "WHERE",
+          "def": "(informal, mainly UK) used to ask in what general area someone or something is",
+          "vi": "ở chỗ nào, ở khoảng đâu",
+          "ex": [
+            { "en": "Whereabouts in London do you live?", "vi": "Bạn sống ở khu nào của London?" },
+            { "en": "I lost my wallet. Whereabouts did you last see it?", "vi": "Tôi mất ví rồi. Lần cuối bạn thấy nó ở khoảng chỗ nào?" }
+          ],
+          "pat": ["Whereabouts in + nơi chốn…?"]
+        }
+      ]
+    }
+  ],
+  "fam": ["where (adv)"],
+  "syn": ["location", "position", "where"],
+  "opp": [],
+  "note": "Danh từ whereabouts luôn có -s nhưng có thể đi với động từ số ít hoặc số nhiều (is/are đều đúng). Hay gặp trong tin tức về người mất tích, tội phạm. Nhấn âm: danh từ WHERE-a-bouts, trạng từ where-a-BOUTS."
+}

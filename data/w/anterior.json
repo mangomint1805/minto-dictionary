@@ -1,0 +1,38 @@
+{
+  "w": "anterior",
+  "uk": "/ænˈtɪə.ri.ər/",
+  "us": "/ænˈtɪr.i.ɚ/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "AT THE FRONT",
+          "gram": "only before noun",
+          "def": "(specialized) at or near the front of the body or of a body part",
+          "vi": "(y học, giải phẫu) trước, phía trước",
+          "ex": [
+            { "en": "He tore the anterior cruciate ligament in his knee.", "vi": "Anh ấy bị đứt dây chằng chéo trước ở đầu gối." },
+            { "en": "The anterior part of the brain controls planning.", "vi": "Phần trước của não điều khiển việc lập kế hoạch." }
+          ],
+          "col": [{ "t": "anterior + danh từ", "w": ["cruciate ligament", "part", "wall", "surface", "lobe"] }]
+        },
+        {
+          "gw": "EARLIER",
+          "gram": "not before noun",
+          "def": "(formal) coming before something in time",
+          "vi": "(trang trọng) trước, có trước (về thời gian)",
+          "ex": [
+            { "en": "These events were anterior to the war.", "vi": "Những sự kiện này xảy ra trước chiến tranh." },
+            { "en": "The document is anterior to the contract.", "vi": "Văn bản này có trước hợp đồng." }
+          ],
+          "pat": ["anterior to sth"]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": ["front", "prior", "earlier"],
+  "opp": ["posterior"],
+  "note": "Từ chuyên ngành y, giải phẫu. Hay gặp nhất trong \"anterior cruciate ligament\" (ACL, dây chằng chéo trước) – chấn thương phổ biến của cầu thủ. Từ trái nghĩa: posterior (sau)."
+}

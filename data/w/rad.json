@@ -1,0 +1,45 @@
+{
+  "w": "rad",
+  "uk": "/ræd/",
+  "us": "/ræd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rads",
+      "senses": [
+        {
+          "gw": "RADIATION UNIT",
+          "gram": "[C]",
+          "def": "(specialized) a unit for measuring the amount of radiation absorbed by something",
+          "vi": "rad (đơn vị đo liều bức xạ hấp thụ)",
+          "ex": [
+            { "en": "The workers were exposed to about 50 rads.", "vi": "Các công nhân bị nhiễm khoảng 50 rad." },
+            { "en": "The rad has mostly been replaced by the gray.", "vi": "Đơn vị rad hầu như đã được thay bằng gray." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "radder, raddest",
+      "senses": [
+        {
+          "gw": "EXCELLENT",
+          "gram": "(tiếng lóng)",
+          "tag": "slang",
+          "def": "(informal, mainly US, old-fashioned) very good or exciting",
+          "vi": "đỉnh, ngầu, chất (lóng Mỹ, hơi cũ)",
+          "ex": [
+            { "en": "That skateboard trick was totally rad!", "vi": "Cú trượt ván đó đỉnh thật sự!" },
+            { "en": "Your new jacket looks rad.", "vi": "Áo khoác mới của bạn trông ngầu ghê." }
+          ],
+          "col": [{ "t": "trạng từ + rad", "w": ["totally", "so", "pretty"] }]
+        }
+      ]
+    }
+  ],
+  "fam": ["radical (adj)", "radiation (n)"],
+  "syn": ["cool", "awesome", "great"],
+  "opp": ["lame", "boring"],
+  "note": "Nghĩa \"đỉnh, ngầu\" là tiếng lóng Mỹ (rút từ radical), thịnh hành thập niên 80–90 trong giới trượt ván, lướt sóng; nay nghe hơi cũ, hay dùng đùa vui. Chỉ dùng với bạn bè, mạng xã hội, KHÔNG dùng trong email công việc hay bài thi."
+}

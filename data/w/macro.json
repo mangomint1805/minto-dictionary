@@ -1,0 +1,119 @@
+{
+  "w": "macro",
+  "uk": "/ˈmæk.rəʊ/",
+  "us": "/ˈmæk.roʊ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: macros",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a single instruction in a computer program that makes a series of actions happen automatically",
+          "vi": "macro (lệnh tự động hoá một chuỗi thao tác)",
+          "ex": [
+            {
+              "en": "I wrote a macro in Excel to format the report.",
+              "vi": "Mình viết một macro trong Excel để định dạng báo cáo."
+            },
+            {
+              "en": "You can record a macro and run it with one click.",
+              "vi": "Bạn có thể ghi một macro và chạy nó chỉ bằng một cú nhấp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + macro",
+              "w": [
+                "record",
+                "run",
+                "write",
+                "create"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FOOD",
+          "gram": "[C, usually plural]",
+          "def": "(informal) short for macronutrient: one of the three main parts of food (protein, fat and carbohydrate)",
+          "vi": "chất dinh dưỡng đa lượng (đạm, béo, tinh bột)",
+          "ex": [
+            {
+              "en": "He counts his macros to build muscle.",
+              "vi": "Anh ấy tính lượng đạm, béo, tinh bột để tăng cơ."
+            }
+          ],
+          "pat": [
+            "count/track your macros"
+          ]
+        },
+        {
+          "gw": "PHOTOGRAPHY",
+          "gram": "[C or U]",
+          "def": "a type of photography or lens used to take very close pictures of small things",
+          "vi": "chụp cận cảnh (macro); ống kính macro",
+          "ex": [
+            {
+              "en": "She took a macro shot of a bee on a flower.",
+              "vi": "Cô ấy chụp cận cảnh một con ong trên bông hoa."
+            }
+          ],
+          "col": [
+            {
+              "t": "macro + danh từ",
+              "w": [
+                "lens",
+                "shot",
+                "photography",
+                "mode"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "LARGE SCALE",
+          "gram": "only before noun",
+          "def": "relating to the whole of something large, especially a whole economy, rather than its small parts",
+          "vi": "vĩ mô, tổng thể",
+          "ex": [
+            {
+              "en": "We need to look at the macro picture, not just one shop.",
+              "vi": "Ta cần nhìn bức tranh tổng thể, không chỉ một cửa hàng."
+            },
+            {
+              "en": "Macro factors like inflation affect all companies.",
+              "vi": "Các yếu tố vĩ mô như lạm phát ảnh hưởng đến mọi công ty."
+            }
+          ],
+          "col": [
+            {
+              "t": "macro + danh từ",
+              "w": [
+                "level",
+                "picture",
+                "factors",
+                "trends"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "macroeconomics (n)",
+    "macroeconomic (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "micro"
+  ],
+  "note": "Tiền tố macro- = lớn, vĩ mô (macroeconomics = kinh tế vĩ mô), ngược với micro- = nhỏ, vi mô."
+}

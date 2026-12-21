@@ -1,0 +1,55 @@
+{
+  "w": "gazette",
+  "uk": "/ɡəˈzet/",
+  "us": "/ɡəˈzet/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: gazettes",
+      "senses": [
+        {
+          "gw": "NEWSPAPER",
+          "gram": "[C]",
+          "def": "a newspaper or magazine (now mostly used in the names of newspapers)",
+          "vi": "tờ báo, tờ tin (hay dùng trong tên báo)",
+          "ex": [
+            { "en": "I read about the festival in the Montreal Gazette.", "vi": "Tôi đọc về lễ hội trên tờ Montreal Gazette." },
+            { "en": "The school publishes a monthly gazette for parents.", "vi": "Trường phát hành một bản tin hằng tháng cho phụ huynh." }
+          ]
+        },
+        {
+          "gw": "OFFICIAL",
+          "gram": "[C]",
+          "def": "an official government publication that gives news of laws, appointments and public notices",
+          "vi": "công báo (ấn phẩm chính thức của chính phủ)",
+          "ex": [
+            { "en": "The new law was published in the official gazette.", "vi": "Luật mới đã được đăng trên công báo." },
+            { "en": "Company closures must be announced in the gazette.", "vi": "Việc đóng cửa công ty phải được thông báo trên công báo." }
+          ],
+          "col": [{ "t": "Tính từ + gazette", "w": ["official", "government"] }]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "gazetted, gazetted, gazetting",
+      "senses": [
+        {
+          "gw": "ANNOUNCE OFFICIALLY",
+          "gram": "[T] (Anh-Anh, trang trọng)",
+          "def": "(UK, formal) to announce something officially in a government gazette",
+          "vi": "đăng công báo, công bố chính thức",
+          "ex": [
+            { "en": "The area was gazetted as a national park in 1990.", "vi": "Khu vực này được chính thức công bố là vườn quốc gia năm 1990." },
+            { "en": "The new rules will be gazetted next month.", "vi": "Quy định mới sẽ được đăng công báo vào tháng sau." }
+          ],
+          "pat": ["be gazetted as sth"]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": ["newspaper", "journal", "bulletin"],
+  "opp": [],
+  "note": "Nhấn âm thứ hai: ga-ZETTE /ɡəˈzet/. Ngày nay ít dùng như danh từ chung; chủ yếu gặp trong tên báo (The Gazette) và trong văn bản hành chính (official gazette = công báo)."
+}

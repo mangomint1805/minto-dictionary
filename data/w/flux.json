@@ -1,0 +1,94 @@
+{
+  "w": "flux",
+  "uk": "/flʌks/",
+  "us": "/flʌks/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CHANGE",
+          "gram": "[U]",
+          "def": "continuous change",
+          "vi": "sự thay đổi liên tục, tình trạng biến động",
+          "ex": [
+            {
+              "en": "The fashion industry is always in a state of flux.",
+              "vi": "Ngành thời trang luôn trong tình trạng biến động."
+            },
+            {
+              "en": "Our plans are in flux, so I'll confirm the date later.",
+              "vi": "Kế hoạch của chúng tôi còn đang thay đổi, nên tôi sẽ xác nhận ngày sau."
+            }
+          ],
+          "pat": [
+            "in (a state of) flux"
+          ],
+          "col": [
+            {
+              "t": "Động từ + flux",
+              "w": [
+                "be in",
+                "remain in"
+              ]
+            },
+            {
+              "t": "Tính từ + flux",
+              "w": [
+                "constant",
+                "continual"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SCIENCE",
+          "gram": "[C or U]",
+          "def": "(specialized) the rate of flow of energy, particles or a field through a surface",
+          "vi": "thông lượng (vật lý)",
+          "ex": [
+            {
+              "en": "The scientists measured the magnetic flux.",
+              "vi": "Các nhà khoa học đo từ thông."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + flux",
+              "w": [
+                "magnetic",
+                "heat",
+                "light"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "METAL",
+          "gram": "[U]",
+          "def": "(specialized) a substance used to help metals join together when soldering",
+          "vi": "chất trợ hàn",
+          "ex": [
+            {
+              "en": "Add a little flux before you solder the wires.",
+              "vi": "Cho một ít chất trợ hàn trước khi hàn dây."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fluctuate (v)",
+    "fluctuation (n)"
+  ],
+  "syn": [
+    "change",
+    "instability",
+    "fluctuation"
+  ],
+  "opp": [
+    "stability"
+  ],
+  "note": "Cụm hay gặp nhất: \"in a state of flux\" / \"in flux\" = đang thay đổi, chưa ổn định."
+}

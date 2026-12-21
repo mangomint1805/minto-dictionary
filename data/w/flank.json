@@ -1,0 +1,65 @@
+{
+  "w": "flank",
+  "uk": "/flæŋk/",
+  "us": "/flæŋk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: flanks",
+      "senses": [
+        {
+          "gw": "SIDE OF ARMY/TEAM",
+          "gram": "[C]",
+          "def": "the left or right side of an army, a group of soldiers or a sports team",
+          "vi": "cánh, sườn (quân đội, đội bóng)",
+          "ex": [
+            { "en": "The enemy attacked the left flank.", "vi": "Quân địch tấn công cánh trái." },
+            { "en": "He is fast and loves to run down the right flank.", "vi": "Cậu ấy nhanh và thích đột phá bên cánh phải." }
+          ],
+          "col": [{ "t": "Tính từ + flank", "w": ["left", "right", "eastern", "southern"] }]
+        },
+        {
+          "gw": "BODY",
+          "gram": "[C]",
+          "def": "the side of an animal's or person's body, between the ribs and the hip",
+          "vi": "hông, sườn (của người, con vật)",
+          "ex": [
+            { "en": "The horse had a cut on its flank.", "vi": "Con ngựa bị một vết cắt ở hông." },
+            { "en": "Flank steak is a cheap but tasty cut of beef.", "vi": "Thịt sườn bò (flank steak) rẻ mà ngon." }
+          ]
+        },
+        {
+          "gw": "SIDE OF HILL",
+          "gram": "[C]",
+          "def": "the side of a hill, mountain or building",
+          "vi": "sườn (đồi, núi); mặt bên (toà nhà)",
+          "ex": [
+            { "en": "Small villages lie on the flanks of the volcano.", "vi": "Những ngôi làng nhỏ nằm trên sườn núi lửa." },
+            { "en": "Trees cover the northern flank of the mountain.", "vi": "Cây cối phủ kín sườn bắc của ngọn núi." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "flanked, flanked, flanking",
+      "senses": [
+        {
+          "gw": "BE AT THE SIDE",
+          "gram": "[T]",
+          "def": "to be at the side of someone or something, or on both sides",
+          "vi": "đứng hai bên, ở hai bên (ai/cái gì)",
+          "ex": [
+            { "en": "The president walked in, flanked by two bodyguards.", "vi": "Tổng thống bước vào, hai bên là hai vệ sĩ." },
+            { "en": "The road is flanked by tall trees.", "vi": "Hai bên đường là hàng cây cao." }
+          ],
+          "pat": ["be flanked by sb/sth"]
+        }
+      ]
+    }
+  ],
+  "fam": ["flanking (adj)"],
+  "syn": ["side", "wing"],
+  "opp": ["centre"],
+  "note": "Động từ flank hay dùng ở thể bị động: be flanked by (hai bên có…). Trong game và quân sự, \"flank\" còn là đánh vòng sang sườn đối phương."
+}
