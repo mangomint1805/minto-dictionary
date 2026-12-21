@@ -52,6 +52,18 @@
               "en": "The code must be approved by a reviewer.",
               "vi": "Mã nguồn phải được người duyệt chấp thuận."
             }
+          ],
+          "col": [
+            {
+              "t": "Từ đi trước + reviewer",
+              "w": [
+                "peer",
+                "code",
+                "independent",
+                "anonymous",
+                "external"
+              ]
+            }
           ]
         }
       ]

@@ -42,6 +42,17 @@
               "en": "I'll need a second-class stamp for this letter.",
               "vi": "Tôi cần một con tem hạng hai cho lá thư này."
             }
+          ],
+          "col": [
+            {
+              "t": "second-class + danh từ",
+              "w": [
+                "post",
+                "stamp",
+                "letter",
+                "mail"
+              ]
+            }
           ]
         },
         {
@@ -53,6 +64,17 @@
             {
               "en": "A second-class ticket costs half the price.",
               "vi": "Vé hạng hai chỉ bằng nửa giá."
+            }
+          ],
+          "col": [
+            {
+              "t": "second-class + danh từ",
+              "w": [
+                "ticket",
+                "carriage",
+                "cabin",
+                "seat"
+              ]
             }
           ]
         }
@@ -74,6 +96,10 @@
               "en": "We travelled second class to save money.",
               "vi": "Chúng tôi đi hạng hai để tiết kiệm tiền."
             }
+          ],
+          "pat": [
+            "send sth second-class",
+            "travel second-class"
           ]
         }
       ]

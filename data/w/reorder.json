@@ -25,6 +25,20 @@
               "en": "The system tells us when it is time to reorder.",
               "vi": "Hệ thống báo cho chúng tôi khi nào cần đặt hàng lại."
             }
+          ],
+          "pat": [
+            "reorder sth from sb"
+          ],
+          "col": [
+            {
+              "t": "reorder + danh từ",
+              "w": [
+                "stock",
+                "supplies",
+                "parts",
+                "items"
+              ]
+            }
           ]
         },
         {
@@ -40,6 +54,20 @@
             {
               "en": "We reordered the agenda to discuss the budget first.",
               "vi": "Chúng tôi sắp xếp lại chương trình để bàn về ngân sách trước."
+            }
+          ],
+          "pat": [
+            "reorder sth by date/name/size"
+          ],
+          "col": [
+            {
+              "t": "reorder + danh từ",
+              "w": [
+                "the list",
+                "the slides",
+                "the columns",
+                "the photos"
+              ]
             }
           ]
         }

@@ -45,6 +45,10 @@
               "en": "He was retried and found not guilty.",
               "vi": "Anh ta được xét xử lại và được tuyên vô tội."
             }
+          ],
+          "pat": [
+            "retry a case",
+            "be retried (for sth)"
           ]
         }
       ]
@@ -68,6 +72,17 @@
             {
               "en": "Click Retry if the page does not load.",
               "vi": "Nhấn Retry (Thử lại) nếu trang không tải được."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + Retry",
+              "w": [
+                "click",
+                "tap",
+                "press",
+                "hit"
+              ]
             }
           ]
         }

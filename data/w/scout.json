@@ -21,6 +21,20 @@
               "en": "The scouts learned how to put up a tent and light a fire.",
               "vi": "Các hướng đạo sinh học cách dựng lều và nhóm lửa."
             }
+          ],
+          "pat": [
+            "join the Scouts"
+          ],
+          "col": [
+            {
+              "t": "scout + danh từ",
+              "w": [
+                "camp",
+                "leader",
+                "troop",
+                "badge"
+              ]
+            }
           ]
         },
         {
@@ -59,6 +73,9 @@
               "en": "The army sent scouts ahead to check the road.",
               "vi": "Quân đội cử lính trinh sát đi trước để kiểm tra con đường."
             }
+          ],
+          "pat": [
+            "send out/ahead scouts"
           ]
         }
       ]

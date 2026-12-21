@@ -62,6 +62,20 @@
               "en": "Old Vietnamese texts used Chinese script.",
               "vi": "Văn bản tiếng Việt xưa dùng chữ Hán."
             }
+          ],
+          "pat": [
+            "in Latin/Arabic/Chinese script"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + script",
+              "w": [
+                "Latin",
+                "Arabic",
+                "Chinese",
+                "Cyrillic"
+              ]
+            }
           ]
         },
         {
@@ -73,6 +87,17 @@
             {
               "en": "I wrote a script to rename all the files.",
               "vi": "Tôi viết một đoạn mã để đổi tên toàn bộ tệp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + script",
+              "w": [
+                "write",
+                "run",
+                "edit",
+                "test"
+              ]
             }
           ]
         }
@@ -91,6 +116,19 @@
             {
               "en": "The interview felt carefully scripted.",
               "vi": "Buổi phỏng vấn có vẻ được dàn dựng kỹ."
+            }
+          ],
+          "pat": [
+            "be scripted by sb"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + scripted",
+              "w": [
+                "carefully",
+                "well",
+                "tightly"
+              ]
             }
           ]
         }

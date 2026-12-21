@@ -62,6 +62,17 @@
               "en": "Troops controlled the northern sector.",
               "vi": "Quân đội kiểm soát khu vực phía bắc."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + sector",
+              "w": [
+                "northern",
+                "eastern",
+                "western",
+                "military"
+              ]
+            }
           ]
         },
         {
@@ -78,6 +89,9 @@
               "en": "Each sector of the pie chart shows a percentage.",
               "vi": "Mỗi hình quạt của biểu đồ tròn thể hiện một tỉ lệ phần trăm."
             }
+          ],
+          "pat": [
+            "a sector of a circle"
           ]
         }
       ]

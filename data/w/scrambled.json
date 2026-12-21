@@ -44,6 +44,17 @@
               "en": "The phone line was scrambled for security.",
               "vi": "Đường dây điện thoại được mã hóa để bảo mật."
             }
+          ],
+          "col": [
+            {
+              "t": "scrambled + danh từ",
+              "w": [
+                "signal",
+                "message",
+                "code",
+                "data"
+              ]
+            }
           ]
         },
         {
@@ -59,6 +70,19 @@
             {
               "en": "The letters in each word are scrambled; put them in the right order.",
               "vi": "Các chữ cái trong mỗi từ bị xáo trộn; hãy sắp xếp lại cho đúng."
+            }
+          ],
+          "pat": [
+            "sb's brain/thoughts feel scrambled"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + scrambled",
+              "w": [
+                "completely",
+                "totally",
+                "a bit"
+              ]
             }
           ]
         }

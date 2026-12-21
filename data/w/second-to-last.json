@@ -20,6 +20,17 @@
               "en": "The answer is on the second-to-last page.",
               "vi": "Đáp án nằm ở trang kế cuối."
             }
+          ],
+          "col": [
+            {
+              "t": "second-to-last + danh từ",
+              "w": [
+                "day",
+                "question",
+                "chapter",
+                "round"
+              ]
+            }
           ]
         }
       ]
@@ -36,6 +47,9 @@
               "en": "She finished second-to-last in the race.",
               "vi": "Cô ấy về đích áp chót trong cuộc đua."
             }
+          ],
+          "pat": [
+            "finish/come second-to-last"
           ]
         }
       ]

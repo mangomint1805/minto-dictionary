@@ -50,6 +50,9 @@
               "en": "The less savoury details of the story were left out.",
               "vi": "Những chi tiết khó nghe của câu chuyện đã bị lược bỏ."
             }
+          ],
+          "pat": [
+            "not (very) savoury"
           ]
         }
       ]
@@ -67,6 +70,16 @@
             {
               "en": "They served tea with cakes and savouries.",
               "vi": "Họ phục vụ trà kèm bánh ngọt và các món mặn nhỏ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + savouries",
+              "w": [
+                "serve",
+                "make",
+                "bake"
+              ]
             }
           ]
         }
