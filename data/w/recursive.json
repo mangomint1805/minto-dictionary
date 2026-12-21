@@ -1,0 +1,37 @@
+{
+  "w": "recursive",
+  "uk": "/rɪˈkɜː.sɪv/",
+  "us": "/rɪˈkɝː.sɪv/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "REPEATING",
+          "def": "involving a process or rule that is used again and again, each time on the result of the last step",
+          "vi": "đệ quy; lặp đi lặp lại",
+          "ex": [
+            {
+              "en": "A recursive function calls itself until it reaches a simple case.",
+              "vi": "Hàm đệ quy tự gọi lại chính nó cho đến khi gặp trường hợp đơn giản."
+            },
+            {
+              "en": "Writing is a recursive process: you draft, revise and draft again.",
+              "vi": "Viết là một quá trình lặp đi lặp lại: viết nháp, chỉnh sửa rồi lại viết."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "recursion (n)",
+    "recursively (adv)"
+  ],
+  "syn": [
+    "repetitive",
+    "iterative"
+  ],
+  "opp": [],
+  "note": "Trong tin học và toán học dịch là \"đệ quy\". Trong bài đọc về ngôn ngữ, cách viết… hiểu là \"lặp đi lặp lại, quay vòng\"."
+}
