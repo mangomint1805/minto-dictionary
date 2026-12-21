@@ -1,0 +1,49 @@
+{
+  "w": "kill switch",
+  "uk": "/ˈkɪl ˌswɪtʃ/",
+  "us": "/ˈkɪl ˌswɪtʃ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: kill switches",
+      "senses": [
+        {
+          "gw": "TURN OFF",
+          "gram": "[C]",
+          "def": "a switch or system that shuts down a machine, vehicle or piece of software quickly, especially in an emergency",
+          "vi": "công tắc ngắt khẩn cấp, cơ chế tắt khẩn cấp",
+          "ex": [
+            {
+              "en": "The machine has a kill switch in case a worker gets trapped.",
+              "vi": "Máy có công tắc ngắt khẩn cấp phòng khi công nhân bị kẹt."
+            },
+            {
+              "en": "The app includes a kill switch that cuts the internet if the VPN fails.",
+              "vi": "Ứng dụng có cơ chế ngắt mạng nếu VPN gặp sự cố."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + kill switch",
+              "w": [
+                "activate",
+                "hit",
+                "pull",
+                "build in"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "kill (v)",
+    "switch (n)"
+  ],
+  "syn": [
+    "emergency stop",
+    "off switch"
+  ],
+  "opp": []
+}

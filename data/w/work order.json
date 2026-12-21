@@ -1,0 +1,46 @@
+{
+  "w": "work order",
+  "uk": "/ˈwɜːk ˌɔː.də/",
+  "us": "/ˈwɝːk ˌɔːr.dɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: work orders",
+      "senses": [
+        {
+          "gw": "INSTRUCTION",
+          "gram": "[C]",
+          "def": "a written instruction that tells workers to do a particular job, for example a repair, and gives details about it",
+          "vi": "phiếu giao việc, lệnh sản xuất/sửa chữa",
+          "ex": [
+            {
+              "en": "Maintenance received a work order to fix the air conditioning on the third floor.",
+              "vi": "Bộ phận bảo trì nhận phiếu giao việc sửa máy lạnh ở tầng ba."
+            },
+            {
+              "en": "No repair can start until the manager signs the work order.",
+              "vi": "Không việc sửa chữa nào được bắt đầu cho đến khi quản lý ký phiếu giao việc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + work order",
+              "w": [
+                "issue",
+                "create",
+                "submit",
+                "complete",
+                "close"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "job order"
+  ],
+  "opp": []
+}
