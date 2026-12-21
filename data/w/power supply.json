@@ -1,0 +1,75 @@
+{
+  "w": "power supply",
+  "uk": "/ˈpaʊə səˌplaɪ/",
+  "us": "/ˈpaʊ.ɚ səˌplaɪ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: power supplies",
+      "senses": [
+        {
+          "gw": "ELECTRICITY",
+          "gram": "[C, usually singular]",
+          "def": "the electricity that is provided to a building, area or machine",
+          "vi": "nguồn điện, việc cung cấp điện",
+          "ex": [
+            {
+              "en": "The storm cut off the power supply to the whole village.",
+              "vi": "Cơn bão làm mất nguồn điện của cả ngôi làng."
+            },
+            {
+              "en": "The factory needs a stable power supply to run its machines.",
+              "vi": "Nhà máy cần nguồn điện ổn định để vận hành máy móc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + power supply",
+              "w": [
+                "cut off",
+                "restore",
+                "provide",
+                "interrupt"
+              ]
+            },
+            {
+              "t": "Tính từ + power supply",
+              "w": [
+                "stable",
+                "reliable",
+                "main",
+                "backup"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEVICE",
+          "gram": "[C]",
+          "def": "a part or device that gives electricity of the right kind to a computer or other machine",
+          "vi": "bộ nguồn",
+          "ex": [
+            {
+              "en": "The computer won't start because the power supply is broken.",
+              "vi": "Máy tính không khởi động được vì bộ nguồn bị hỏng."
+            },
+            {
+              "en": "Use only the power supply that came with the printer.",
+              "vi": "Chỉ dùng bộ nguồn đi kèm máy in."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "power (n)",
+    "supply (n, v)",
+    "supplier (n)"
+  ],
+  "syn": [
+    "electricity supply",
+    "power source"
+  ],
+  "opp": []
+}

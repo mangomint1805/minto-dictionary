@@ -1,0 +1,62 @@
+{
+  "w": "shipping label",
+  "uk": "/ˈʃɪp.ɪŋ ˌleɪ.bəl/",
+  "us": "/ˈʃɪp.ɪŋ ˌleɪ.bəl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shipping labels",
+      "senses": [
+        {
+          "gw": "LABEL ON A PARCEL",
+          "gram": "[C]",
+          "def": "a label on a parcel that shows where it is going and who sent it, often with a barcode and tracking number",
+          "vi": "nhãn vận chuyển, nhãn gửi hàng",
+          "ex": [
+            {
+              "en": "The warehouse prints a shipping label for every order.",
+              "vi": "Kho in một nhãn vận chuyển cho mỗi đơn hàng."
+            },
+            {
+              "en": "The parcel was delayed because the shipping label was damaged.",
+              "vi": "Bưu kiện bị giao chậm vì nhãn gửi hàng bị hỏng."
+            },
+            {
+              "en": "You can track your package using the number on the shipping label.",
+              "vi": "Bạn có thể theo dõi kiện hàng bằng mã số trên nhãn vận chuyển."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + shipping label",
+              "w": [
+                "print",
+                "create",
+                "attach",
+                "scan"
+              ]
+            },
+            {
+              "t": "Tính từ + shipping label",
+              "w": [
+                "prepaid",
+                "printed"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ship (v)",
+    "shipping (n)",
+    "label (n, v)"
+  ],
+  "syn": [
+    "mailing label",
+    "delivery label"
+  ],
+  "opp": [],
+  "note": "Ở Anh-Anh hay nói delivery label hoặc postage label; ship (gửi hàng) dùng cho mọi phương tiện, không chỉ tàu thuỷ."
+}
