@@ -50,6 +50,18 @@
               "en": "prime beef",
               "vi": "thịt bò hảo hạng"
             }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "location",
+                "position",
+                "land",
+                "beef",
+                "property"
+              ]
+            }
           ]
         },
         {
@@ -61,6 +73,19 @@
             {
               "en": "This building is a prime example of French architecture.",
               "vi": "Tòa nhà này là ví dụ điển hình của kiến trúc Pháp."
+            }
+          ],
+          "pat": [
+            "a prime example of sth"
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "example",
+                "case",
+                "candidate"
+              ]
             }
           ]
         }
@@ -118,6 +143,21 @@
             {
               "en": "She had been primed for the interview.",
               "vi": "Cô ấy đã được chuẩn bị kỹ cho buổi phỏng vấn."
+            }
+          ],
+          "pat": [
+            "prime sb for sth",
+            "prime sb to do sth",
+            "be primed for sth"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + X",
+              "w": [
+                "well",
+                "fully",
+                "perfectly"
+              ]
             }
           ]
         }

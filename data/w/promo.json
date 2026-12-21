@@ -47,6 +47,25 @@
               "en": "The coffee shop is running a buy-one-get-one promo this week.",
               "vi": "Quán cà phê đang có khuyến mãi mua một tặng một trong tuần này."
             }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "code",
+                "price",
+                "deal",
+                "period"
+              ]
+            },
+            {
+              "t": "Động từ + X",
+              "w": [
+                "run",
+                "offer",
+                "use"
+              ]
+            }
           ]
         }
       ],

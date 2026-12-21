@@ -45,6 +45,21 @@
               "en": "They knelt in prayer.",
               "vi": "Họ quỳ xuống cầu nguyện."
             }
+          ],
+          "pat": [
+            "in prayer",
+            "kneel in prayer"
+          ],
+          "col": [
+            {
+              "t": "prayer + danh từ",
+              "w": [
+                "meeting",
+                "book",
+                "room",
+                "time"
+              ]
+            }
           ]
         },
         {
@@ -57,6 +72,10 @@
               "en": "My prayers were answered when I got the job.",
               "vi": "Ước nguyện của tôi đã thành khi tôi nhận được công việc."
             }
+          ],
+          "pat": [
+            "sb's prayers are answered",
+            "it is sb's prayer that…"
           ]
         }
       ],

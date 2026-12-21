@@ -52,6 +52,20 @@
               "en": "Please arrive promptly so we can leave on schedule.",
               "vi": "Vui lòng đến đúng giờ để chúng ta khởi hành theo lịch."
             }
+          ],
+          "pat": [
+            "promptly at + giờ: promptly at 9 a.m."
+          ],
+          "col": [
+            {
+              "t": "Động từ + X",
+              "w": [
+                "start",
+                "begin",
+                "arrive",
+                "leave"
+              ]
+            }
           ]
         },
         {
@@ -62,6 +76,20 @@
             {
               "en": "He sat down on the sofa and promptly fell asleep.",
               "vi": "Anh ấy ngồi xuống ghế sofa và ngủ thiếp đi ngay."
+            }
+          ],
+          "pat": [
+            "and promptly + V-ed"
+          ],
+          "col": [
+            {
+              "t": "Động từ + X",
+              "w": [
+                "fall asleep",
+                "forget",
+                "leave",
+                "lose"
+              ]
             }
           ]
         }

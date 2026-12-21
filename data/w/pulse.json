@@ -62,6 +62,25 @@
               "en": "Add some pulses to your soup to make it more filling.",
               "vi": "Cho thêm ít đậu vào súp để ăn no hơn."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + X",
+              "w": [
+                "beans",
+                "lentils",
+                "peas",
+                "chickpeas"
+              ]
+            },
+            {
+              "t": "Động từ + X",
+              "w": [
+                "eat",
+                "cook",
+                "grow"
+              ]
+            }
           ]
         },
         {
@@ -73,6 +92,28 @@
             {
               "en": "The machine sends out short electrical pulses.",
               "vi": "Cỗ máy phát ra các xung điện ngắn."
+            }
+          ],
+          "pat": [
+            "a pulse of light/energy/sound"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + X",
+              "w": [
+                "electrical",
+                "electric",
+                "electronic",
+                "short"
+              ]
+            },
+            {
+              "t": "Động từ + X",
+              "w": [
+                "send",
+                "emit",
+                "give off"
+              ]
             }
           ]
         }
@@ -99,6 +140,21 @@
             {
               "en": "Loud music pulsed through the club.",
               "vi": "Tiếng nhạc dồn dập vang khắp câu lạc bộ."
+            }
+          ],
+          "pat": [
+            "pulse through sth",
+            "pulse with sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + X",
+              "w": [
+                "blood",
+                "music",
+                "energy",
+                "heart"
+              ]
             }
           ]
         }

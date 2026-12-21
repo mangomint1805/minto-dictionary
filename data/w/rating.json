@@ -55,6 +55,34 @@
             {
               "en": "The show is top of the ratings.",
               "vi": "Chương trình đứng đầu về lượng người xem."
+            },
+            {
+              "en": "The new quiz show has done well in the ratings.",
+              "vi": "Chương trình đố vui mới đạt tỷ suất người xem cao."
+            }
+          ],
+          "pat": [
+            "in the ratings"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + ratings",
+              "w": [
+                "high",
+                "low",
+                "good",
+                "poor",
+                "record"
+              ]
+            },
+            {
+              "t": "Động từ + ratings",
+              "w": [
+                "boost",
+                "get",
+                "attract",
+                "drop in"
+              ]
             }
           ]
         },
@@ -67,6 +95,33 @@
             {
               "en": "The film has an 18 rating.",
               "vi": "Bộ phim được dán nhãn 18+."
+            },
+            {
+              "en": "The film got a 16+ rating because of its violent scenes.",
+              "vi": "Bộ phim bị gắn nhãn 16+ vì có cảnh bạo lực."
+            }
+          ],
+          "pat": [
+            "be given a(n) … rating"
+          ],
+          "col": [
+            {
+              "t": "Động từ + rating",
+              "w": [
+                "give",
+                "get",
+                "have",
+                "receive"
+              ]
+            },
+            {
+              "t": "Danh từ + rating",
+              "w": [
+                "age",
+                "film (Anh-Anh)",
+                "movie",
+                "content"
+              ]
             }
           ]
         }

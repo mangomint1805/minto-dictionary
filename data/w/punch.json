@@ -113,6 +113,27 @@
               "en": "We served fruit punch at the party.",
               "vi": "Chúng tôi phục vụ nước trái cây pha ở bữa tiệc."
             }
+          ],
+          "pat": [
+            "a glass/bowl of punch"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + X",
+              "w": [
+                "fruit",
+                "rum",
+                "hot"
+              ]
+            },
+            {
+              "t": "X + danh từ",
+              "w": [
+                "bowl",
+                "glass",
+                "cup"
+              ]
+            }
           ]
         },
         {
@@ -125,6 +146,29 @@
               "en": "The speech lacked punch.",
               "vi": "Bài phát biểu thiếu sức thuyết phục."
             }
+          ],
+          "pat": [
+            "pack a punch",
+            "lack punch"
+          ],
+          "col": [
+            {
+              "t": "Động từ + X",
+              "w": [
+                "pack",
+                "have",
+                "add",
+                "lack"
+              ]
+            },
+            {
+              "t": "Tính từ + X",
+              "w": [
+                "real",
+                "extra",
+                "emotional"
+              ]
+            }
           ]
         },
         {
@@ -136,6 +180,16 @@
             {
               "en": "Can I borrow your hole punch?",
               "vi": "Cho tôi mượn cái bấm lỗ được không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + X",
+              "w": [
+                "hole",
+                "paper",
+                "leather"
+              ]
             }
           ]
         }

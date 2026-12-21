@@ -58,6 +58,20 @@
               "en": "Job cuts are a strong probability.",
               "vi": "Cắt giảm việc làm là điều rất có thể xảy ra."
             }
+          ],
+          "pat": [
+            "be a (real/strong) probability",
+            "in all probability"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + X",
+              "w": [
+                "real",
+                "strong",
+                "distinct"
+              ]
+            }
           ]
         },
         {
@@ -73,6 +87,28 @@
             {
               "en": "We studied probability and statistics last year.",
               "vi": "Năm ngoái chúng tôi học xác suất thống kê."
+            }
+          ],
+          "pat": [
+            "the probability of sth",
+            "a probability of 0.5/50%"
+          ],
+          "col": [
+            {
+              "t": "Động từ + X",
+              "w": [
+                "calculate",
+                "estimate",
+                "work out"
+              ]
+            },
+            {
+              "t": "Tính từ + X",
+              "w": [
+                "high",
+                "low",
+                "equal"
+              ]
             }
           ]
         }

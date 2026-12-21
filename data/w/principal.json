@@ -57,6 +57,21 @@
               "en": "You need to see the principal.",
               "vi": "Em cần gặp hiệu trưởng."
             }
+          ],
+          "pat": [
+            "the principal of a school"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + X",
+              "w": [
+                "school",
+                "high school",
+                "assistant",
+                "vice",
+                "new"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +83,20 @@
             {
               "en": "You pay back the principal plus interest.",
               "vi": "Bạn trả tiền gốc cộng lãi."
+            }
+          ],
+          "pat": [
+            "pay back the principal"
+          ],
+          "col": [
+            {
+              "t": "Động từ + X",
+              "w": [
+                "repay",
+                "pay back",
+                "invest",
+                "lose"
+              ]
             }
           ]
         }

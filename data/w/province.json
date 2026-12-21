@@ -47,6 +47,19 @@
               "en": "Life in the provinces is slower than in the capital.",
               "vi": "Cuộc sống ở các tỉnh chậm rãi hơn ở thủ đô."
             }
+          ],
+          "pat": [
+            "in the provinces"
+          ],
+          "col": [
+            {
+              "t": "X + giới từ",
+              "w": [
+                "in the provinces",
+                "from the provinces",
+                "throughout the provinces"
+              ]
+            }
           ]
         },
         {
@@ -58,6 +71,21 @@
             {
               "en": "Finance is not really my province.",
               "vi": "Tài chính không thực sự là lĩnh vực của tôi."
+            }
+          ],
+          "pat": [
+            "be sb's province",
+            "be outside sb's province",
+            "be the province of sb"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + X",
+              "w": [
+                "exclusive",
+                "sole",
+                "own"
+              ]
             }
           ]
         }

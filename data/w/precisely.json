@@ -25,6 +25,17 @@
               "en": "Follow the instructions precisely.",
               "vi": "Làm theo hướng dẫn thật chính xác."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + precisely",
+              "w": [
+                "describe",
+                "measure",
+                "define",
+                "know"
+              ]
+            }
           ]
         },
         {
@@ -55,6 +66,10 @@
               "en": "\"So we need more time?\" \"Precisely.\"",
               "vi": "\"Vậy là chúng ta cần thêm thời gian?\" \"Chính xác.\""
             }
+          ],
+          "pat": [
+            "Precisely.",
+            "Precisely!"
           ]
         }
       ]

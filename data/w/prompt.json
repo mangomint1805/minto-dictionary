@@ -131,6 +131,26 @@
               "en": "Type your name at the prompt and press Enter.",
               "vi": "Gõ tên của bạn tại dấu nhắc rồi nhấn Enter."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + X",
+              "w": [
+                "command",
+                "password",
+                "on-screen",
+                "system"
+              ]
+            },
+            {
+              "t": "Động từ + X",
+              "w": [
+                "see",
+                "get",
+                "follow",
+                "respond to"
+              ]
+            }
           ]
         },
         {
@@ -142,6 +162,20 @@
             {
               "en": "He couldn't answer the question without a prompt from the teacher.",
               "vi": "Cậu ấy không trả lời được câu hỏi nếu không có thầy gợi ý."
+            }
+          ],
+          "pat": [
+            "give sb a prompt",
+            "without (a) prompt(ing)"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + X",
+              "w": [
+                "gentle",
+                "visual",
+                "verbal"
+              ]
             }
           ]
         }

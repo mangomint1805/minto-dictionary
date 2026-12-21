@@ -21,6 +21,26 @@
               "en": "progressive policies",
               "vi": "những chính sách cấp tiến"
             }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "ideas",
+                "policies",
+                "views",
+                "party",
+                "school"
+              ]
+            },
+            {
+              "t": "Trạng từ + X",
+              "w": [
+                "very",
+                "politically",
+                "socially"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +56,18 @@
               "en": "There has been a progressive increase in prices.",
               "vi": "Giá cả tăng dần đều."
             }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "disease",
+                "loss",
+                "increase",
+                "decline",
+                "damage"
+              ]
+            }
           ]
         },
         {
@@ -50,6 +82,19 @@
             {
               "en": "'I am eating' is in the progressive form.",
               "vi": "'I am eating' ở dạng tiếp diễn."
+            }
+          ],
+          "pat": [
+            "be + V-ing (the present/past progressive)"
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "form",
+                "tense",
+                "aspect"
+              ]
             }
           ]
         }

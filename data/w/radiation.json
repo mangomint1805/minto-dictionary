@@ -69,6 +69,32 @@
             {
               "en": "She is having radiation treatment.",
               "vi": "Cô ấy đang xạ trị."
+            },
+            {
+              "en": "After the operation, she had six weeks of radiation.",
+              "vi": "Sau ca mổ, cô ấy xạ trị sáu tuần."
+            }
+          ],
+          "pat": [
+            "be treated with radiation"
+          ],
+          "col": [
+            {
+              "t": "Động từ + radiation",
+              "w": [
+                "have",
+                "receive",
+                "undergo",
+                "finish"
+              ]
+            },
+            {
+              "t": "radiation + danh từ",
+              "w": [
+                "therapy",
+                "treatment",
+                "session"
+              ]
             }
           ]
         }
