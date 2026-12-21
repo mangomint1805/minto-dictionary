@@ -1,0 +1,59 @@
+{
+  "w": "logarithmic",
+  "uk": "/ˌlɒɡ.əˈrɪð.mɪk/",
+  "us": "/ˌlɑː.ɡəˈrɪð.mɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(mathematics) using or connected with logarithms",
+          "vi": "(toán học) logarit, thuộc về logarit",
+          "ex": [
+            {
+              "en": "The Richter scale is logarithmic.",
+              "vi": "Thang độ Richter là thang logarit."
+            },
+            {
+              "en": "Draw the data on a logarithmic scale.",
+              "vi": "Vẽ dữ liệu trên thang logarit."
+            }
+          ],
+          "col": [
+            {
+              "t": "logarithmic + danh từ",
+              "w": [
+                "scale",
+                "function",
+                "graph",
+                "growth"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GROWING SLOWLY",
+          "def": "(of growth) increasing quickly at first and then more and more slowly",
+          "vi": "(tăng trưởng) nhanh lúc đầu rồi chậm dần",
+          "ex": [
+            {
+              "en": "After the first year, sales showed logarithmic growth.",
+              "vi": "Sau năm đầu, doanh số tăng theo kiểu nhanh rồi chậm dần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "logarithm (n)",
+    "logarithmically (adv)",
+    "log (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "exponential"
+  ],
+  "note": "Trọng âm ở -RITH-: lo-ga-RITH-mic, âm \"th\" là /ð/ (như this). Học sinh Việt gặp trong môn Toán lớp 12 (hàm số logarit). Đừng nhầm với exponential (hàm mũ, tăng ngày càng nhanh)."
+}

@@ -1,0 +1,75 @@
+{
+  "w": "binomial",
+  "uk": "/baɪˈnəʊ.mi.əl/",
+  "us": "/baɪˈnoʊ.mi.əl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: binomials",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "(in maths) an expression that has two terms joined by + or −, for example a + b",
+          "vi": "nhị thức",
+          "ex": [
+            {
+              "en": "x + 3 is a simple binomial.",
+              "vi": "x + 3 là một nhị thức đơn giản."
+            },
+            {
+              "en": "Students learned how to multiply two binomials.",
+              "vi": "Học sinh học cách nhân hai nhị thức."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TWO TERMS",
+          "def": "(in maths) having two terms",
+          "vi": "(thuộc) nhị thức",
+          "ex": [
+            {
+              "en": "The binomial theorem helps us expand (a + b)ⁿ.",
+              "vi": "Định lý nhị thức giúp ta khai triển (a + b)ⁿ."
+            },
+            {
+              "en": "A binomial distribution has only two possible results, such as yes or no.",
+              "vi": "Phân phối nhị thức chỉ có hai kết quả, ví dụ có hoặc không."
+            }
+          ],
+          "col": [
+            {
+              "t": "binomial + danh từ",
+              "w": [
+                "theorem",
+                "distribution",
+                "expansion",
+                "coefficient"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TWO NAMES",
+          "def": "(in biology) using two Latin names, one for the genus and one for the species",
+          "vi": "(hệ thống) danh pháp hai phần",
+          "ex": [
+            {
+              "en": "Homo sapiens is an example of binomial nomenclature.",
+              "vi": "Homo sapiens là ví dụ về danh pháp hai phần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ toán và sinh học. Đọc nhấn âm 2: bai-NOH-mi-ul. Tương tự: monomial (đơn thức), polynomial (đa thức)."
+}

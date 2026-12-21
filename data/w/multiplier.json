@@ -1,0 +1,74 @@
+{
+  "w": "multiplier",
+  "uk": "/ˈmʌl.tɪ.plaɪ.ər/",
+  "us": "/ˈmʌl.t̬ə.plaɪ.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: multipliers",
+      "senses": [
+        {
+          "gw": "IN MATHS",
+          "gram": "[C]",
+          "def": "a number that another number is multiplied by",
+          "vi": "số nhân",
+          "ex": [
+            {
+              "en": "In 6 × 4, 4 is the multiplier.",
+              "vi": "Trong phép 6 × 4, 4 là số nhân."
+            },
+            {
+              "en": "Change the multiplier to see how the result changes.",
+              "vi": "Đổi số nhân để xem kết quả thay đổi thế nào."
+            }
+          ]
+        },
+        {
+          "gw": "INCREASE",
+          "gram": "[C]",
+          "def": "something that makes an effect bigger, or a value that shows how much something is increased",
+          "vi": "hệ số nhân, yếu tố khuếch đại",
+          "ex": [
+            {
+              "en": "In the game, this item gives you a 2x score multiplier.",
+              "vi": "Trong game, vật phẩm này cho bạn hệ số nhân điểm gấp đôi."
+            },
+            {
+              "en": "Tourism acts as a multiplier for the local economy.",
+              "vi": "Du lịch đóng vai trò thúc đẩy nhân lên cho kinh tế địa phương."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + multiplier",
+              "w": [
+                "score",
+                "damage",
+                "force",
+                "price"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "multiplier effect",
+          "def": "when a change in one thing causes a bigger change in other things",
+          "vi": "hiệu ứng số nhân, hiệu ứng lan toả",
+          "ex": "New factories have a multiplier effect on jobs."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "multiply (v)",
+    "multiplication (n)",
+    "multiple (adj, n)"
+  ],
+  "syn": [],
+  "opp": [
+    "divisor"
+  ],
+  "note": "force multiplier = yếu tố nhân sức mạnh (hay gặp trong quân sự, kinh doanh, game)."
+}

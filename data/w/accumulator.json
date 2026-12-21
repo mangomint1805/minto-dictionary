@@ -1,0 +1,72 @@
+{
+  "w": "accumulator",
+  "uk": "/əˈkjuː.mjə.leɪ.tər/",
+  "us": "/əˈkjuː.mjə.leɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: accumulators",
+      "senses": [
+        {
+          "gw": "BATTERY",
+          "gram": "[C]",
+          "def": "(UK) a large battery that can be charged again and used many times",
+          "vi": "bình ắc quy, bộ tích điện",
+          "ex": [
+            {
+              "en": "The car's accumulator needs to be recharged.",
+              "vi": "Ắc quy của xe cần được sạc lại."
+            },
+            {
+              "en": "Solar panels charge the accumulator during the day.",
+              "vi": "Tấm pin mặt trời sạc bộ tích điện vào ban ngày."
+            }
+          ]
+        },
+        {
+          "gw": "BET",
+          "gram": "[C]",
+          "def": "(UK) a bet on several races or matches, where the winnings from each one are bet on the next",
+          "vi": "cược xâu (cược nhiều trận, thắng trận trước dồn sang trận sau)",
+          "ex": [
+            {
+              "en": "He won a lot of money on a five-team accumulator.",
+              "vi": "Anh ta thắng nhiều tiền nhờ một vé cược xâu năm đội."
+            },
+            {
+              "en": "Accumulators pay well but are very hard to win.",
+              "vi": "Cược xâu trả thưởng cao nhưng rất khó thắng."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "(specialized) a part of a computer's processor where the results of calculations are stored",
+          "vi": "thanh ghi tích lũy (trong máy tính)",
+          "ex": [
+            {
+              "en": "The result of the addition is stored in the accumulator.",
+              "vi": "Kết quả phép cộng được lưu trong thanh ghi tích lũy."
+            },
+            {
+              "en": "In this loop, the variable 'total' works as an accumulator.",
+              "vi": "Trong vòng lặp này, biến \"total\" đóng vai trò biến tích lũy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "accumulate (v)",
+    "accumulation (n)",
+    "accumulative (adj)"
+  ],
+  "syn": [
+    "battery",
+    "storage battery"
+  ],
+  "opp": [],
+  "note": "Nghĩa ắc quy và cược xâu chủ yếu là Anh-Anh (Anh-Mỹ nói battery, parlay). Trọng âm: ac-CU-mu-la-tor."
+}

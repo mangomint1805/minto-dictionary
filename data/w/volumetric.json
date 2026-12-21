@@ -1,0 +1,72 @@
+{
+  "w": "volumetric",
+  "uk": "/ˌvɒl.jəˈmet.rɪk/",
+  "us": "/ˌvɑːl.jəˈmet.rɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MEASURING VOLUME",
+          "def": "connected with measuring the volume (amount of space) of something",
+          "vi": "thuộc về thể tích, theo thể tích",
+          "ex": [
+            {
+              "en": "Water use is calculated using a volumetric meter.",
+              "vi": "Lượng nước dùng được tính bằng đồng hồ đo thể tích."
+            },
+            {
+              "en": "We used a volumetric flask in the chemistry lab.",
+              "vi": "Chúng tôi dùng bình định mức trong phòng thí nghiệm hoá."
+            }
+          ],
+          "col": [
+            {
+              "t": "volumetric + danh từ",
+              "w": [
+                "flask",
+                "analysis",
+                "flow",
+                "measurement",
+                "pricing"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "3D",
+          "def": "(technical) showing or recording something in three dimensions, as a solid object",
+          "vi": "dạng khối, ba chiều (công nghệ hình ảnh, video)",
+          "ex": [
+            {
+              "en": "The concert was filmed as volumetric video for VR headsets.",
+              "vi": "Buổi hoà nhạc được quay dạng video khối cho kính thực tế ảo."
+            },
+            {
+              "en": "Volumetric lighting makes the game look more realistic.",
+              "vi": "Hiệu ứng ánh sáng khối giúp trò chơi trông chân thực hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "volumetric + danh từ",
+              "w": [
+                "video",
+                "display",
+                "lighting",
+                "capture"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "volume (n)",
+    "volumetrically (adv)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trọng âm ở -MET-: vo-lu-MET-ric. Gặp trong hoá học (volumetric flask = bình định mức), vận chuyển (volumetric weight = trọng lượng thể tích), game/đồ hoạ (volumetric lighting = ánh sáng khối)."
+}

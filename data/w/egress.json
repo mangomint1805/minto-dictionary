@@ -1,0 +1,61 @@
+{
+  "w": "egress",
+  "uk": "/ˈiː.ɡres/",
+  "us": "/ˈiː.ɡres/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: egresses",
+      "senses": [
+        {
+          "gw": "WAY OUT",
+          "gram": "[U]",
+          "def": "(formal) the act of leaving a place, or the right to leave it",
+          "vi": "sự đi ra; quyền đi ra",
+          "ex": [
+            {
+              "en": "Do not block the means of egress from the building.",
+              "vi": "Không được chặn lối thoát ra khỏi tòa nhà."
+            },
+            {
+              "en": "The tenants have the right of egress through the back garden.",
+              "vi": "Người thuê nhà có quyền đi ra qua khu vườn phía sau."
+            }
+          ],
+          "pat": [
+            "the right of egress",
+            "means of egress"
+          ]
+        },
+        {
+          "gw": "EXIT",
+          "gram": "[C]",
+          "def": "(formal) a way out of a place",
+          "vi": "lối ra",
+          "ex": [
+            {
+              "en": "The hall has two points of egress.",
+              "vi": "Hội trường có hai lối ra."
+            },
+            {
+              "en": "Emergency egress routes must be clearly marked.",
+              "vi": "Các lối thoát hiểm phải được đánh dấu rõ ràng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "exit",
+    "way out",
+    "departure"
+  ],
+  "opp": [
+    "ingress",
+    "entry",
+    "entrance"
+  ],
+  "note": "Từ rất trang trọng, dùng trong luật, quy định an toàn cháy nổ, kỹ thuật mạng (egress traffic = lưu lượng đi ra). Văn thường nói exit. Cặp đối: ingress (lối vào)."
+}

@@ -1,0 +1,41 @@
+{
+  "w": "asymptotic",
+  "uk": "/ˌæs.ɪmpˈtɒt.ɪk/",
+  "us": "/ˌæs.ɪmpˈtɑː.t̬ɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(specialized) getting closer and closer to a line or value but never reaching it",
+          "vi": "tiệm cận",
+          "ex": [
+            {
+              "en": "The curve is asymptotic to the x-axis.",
+              "vi": "Đường cong tiệm cận với trục x."
+            },
+            {
+              "en": "Asymptotic analysis describes how an algorithm behaves with very large inputs.",
+              "vi": "Phân tích tiệm cận mô tả cách thuật toán chạy khi dữ liệu đầu vào rất lớn."
+            },
+            {
+              "en": "Growth slowed in an asymptotic way, approaching a limit.",
+              "vi": "Mức tăng trưởng chậm dần theo kiểu tiệm cận, tiến sát tới một giới hạn."
+            }
+          ],
+          "pat": [
+            "asymptotic to sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "asymptote (n)",
+    "asymptotically (adv)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ toán học, tin học (asymptotic notation = ký hiệu Big-O). Chữ p trong asymptote thường đọc rất nhẹ hoặc câm: /ˈæs.ɪm.təʊt/. Trọng âm của tính từ: a-sym-PTO-tic."
+}

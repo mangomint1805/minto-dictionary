@@ -1,0 +1,49 @@
+{
+  "w": "modulator",
+  "uk": "/ˈmɒd.jə.leɪ.tər/",
+  "us": "/ˈmɑː.dʒə.leɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: modulators",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "gram": "[C]",
+          "def": "(technical) a device that changes a signal, such as a radio wave, so that it can carry information or sound",
+          "vi": "bộ điều biến (tín hiệu)",
+          "ex": [
+            {
+              "en": "The modulator converts the audio into a radio signal.",
+              "vi": "Bộ điều biến chuyển âm thanh thành tín hiệu vô tuyến."
+            },
+            {
+              "en": "A modem contains both a modulator and a demodulator.",
+              "vi": "Modem gồm cả bộ điều biến lẫn bộ giải điều biến."
+            }
+          ]
+        },
+        {
+          "gw": "SUBSTANCE",
+          "gram": "[C]",
+          "def": "(biology) a substance or thing that changes how something in the body works",
+          "vi": "chất điều biến, chất điều hoà",
+          "ex": [
+            {
+              "en": "The drug acts as a modulator of the immune system.",
+              "vi": "Thuốc này hoạt động như một chất điều hoà hệ miễn dịch."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "modulate (v)",
+    "modulation (n)",
+    "demodulator (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ kỹ thuật (điện tử, viễn thông, y sinh). Modem = MOdulator + DEModulator."
+}

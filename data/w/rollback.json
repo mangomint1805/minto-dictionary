@@ -1,0 +1,89 @@
+{
+  "w": "rollback",
+  "uk": "/ˈrəʊl.bæk/",
+  "us": "/ˈroʊl.bæk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rollbacks",
+      "senses": [
+        {
+          "gw": "RETURN TO EARLIER",
+          "gram": "[C or U]",
+          "def": "the act of changing something back to how it was before, especially a law, policy or computer system",
+          "vi": "sự quay lại như cũ, sự đảo ngược (chính sách, luật lệ); (tin học) sự khôi phục về phiên bản trước",
+          "ex": [
+            {
+              "en": "Environmental groups protested the rollback of pollution rules.",
+              "vi": "Các nhóm môi trường phản đối việc huỷ bỏ quy định về ô nhiễm."
+            },
+            {
+              "en": "After the update failed, the team did a quick rollback.",
+              "vi": "Sau khi bản cập nhật bị lỗi, nhóm đã nhanh chóng khôi phục về phiên bản cũ."
+            },
+            {
+              "en": "The database supports automatic rollback if a transaction fails.",
+              "vi": "Cơ sở dữ liệu hỗ trợ tự động khôi phục nếu một giao dịch thất bại."
+            }
+          ],
+          "col": [
+            {
+              "t": "rollback + of",
+              "w": [
+                "regulations",
+                "rules",
+                "reforms",
+                "rights"
+              ]
+            },
+            {
+              "t": "Động từ + rollback",
+              "w": [
+                "perform",
+                "do",
+                "trigger",
+                "announce"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PRICE CUT",
+          "gram": "[C]",
+          "def": "(mainly US) a reduction in prices, taxes, etc. to an earlier level",
+          "vi": "(chủ yếu Anh-Mỹ) sự giảm giá, giảm thuế về mức cũ",
+          "ex": [
+            {
+              "en": "The store advertised a big price rollback.",
+              "vi": "Cửa hàng quảng cáo đợt giảm giá lớn."
+            },
+            {
+              "en": "Voters supported a rollback of the gas tax.",
+              "vi": "Cử tri ủng hộ việc giảm thuế xăng về mức cũ."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + rollback",
+              "w": [
+                "price",
+                "tax",
+                "rate"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "roll back (phrasal verb)"
+  ],
+  "syn": [
+    "reversal",
+    "reduction",
+    "revert"
+  ],
+  "opp": [],
+  "note": "Danh từ viết liền (rollback); động từ tách rời: roll back (to roll back a change). Rất hay gặp trong lập trình (rollback a deployment / database) và tin tức chính trị."
+}

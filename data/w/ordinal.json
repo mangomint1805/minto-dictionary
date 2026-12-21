@@ -1,0 +1,66 @@
+{
+  "w": "ordinal",
+  "uk": "/ˈɔː.dɪ.nəl/",
+  "us": "/ˈɔːr.dən.əl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ordinals",
+      "senses": [
+        {
+          "gw": "NUMBER",
+          "gram": "[C]",
+          "def": "a number that shows position in a list, such as first, second or third",
+          "vi": "số thứ tự",
+          "ex": [
+            {
+              "en": "\"Fifth\" is an ordinal, but \"five\" is a cardinal number.",
+              "vi": "\"Fifth\" là số thứ tự, còn \"five\" là số đếm."
+            },
+            {
+              "en": "Children learn ordinals by lining up in order.",
+              "vi": "Trẻ học số thứ tự bằng cách xếp hàng theo thứ tự."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SHOWING ORDER",
+          "def": "showing position or order in a series",
+          "vi": "(thuộc) thứ tự",
+          "ex": [
+            {
+              "en": "Write the date with an ordinal number, like 21st.",
+              "vi": "Viết ngày bằng số thứ tự, ví dụ 21st."
+            },
+            {
+              "en": "The survey uses an ordinal scale from 1 to 5.",
+              "vi": "Khảo sát dùng thang đo thứ bậc từ 1 đến 5."
+            }
+          ],
+          "col": [
+            {
+              "t": "ordinal + danh từ",
+              "w": [
+                "number",
+                "numeral",
+                "scale",
+                "position"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "cardinal (number)"
+  ],
+  "note": "ordinal number (số thứ tự: first, second, 3rd) ≠ cardinal number (số đếm: one, two, three). Lỗi hay gặp: viết ngày tháng \"May 21th\" → đúng là May 21st; nói \"the twenty-one of May\" → đúng là the twenty-first of May."
+}

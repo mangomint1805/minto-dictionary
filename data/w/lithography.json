@@ -1,0 +1,58 @@
+{
+  "w": "lithography",
+  "uk": "/lɪˈθɒɡ.rə.fi/",
+  "us": "/lɪˈθɑː.ɡrə.fi/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PRINTING",
+          "gram": "[U]",
+          "def": "a way of printing in which the image is drawn on a flat stone or metal plate with a greasy substance",
+          "vi": "kỹ thuật in thạch bản, in li-tô",
+          "ex": [
+            {
+              "en": "The artist made these posters using lithography.",
+              "vi": "Họa sĩ làm những tấm áp phích này bằng kỹ thuật in thạch bản."
+            },
+            {
+              "en": "Lithography was invented in Germany in the 1790s.",
+              "vi": "In thạch bản được phát minh ở Đức vào những năm 1790."
+            }
+          ]
+        },
+        {
+          "gw": "MICROCHIPS",
+          "gram": "[U]",
+          "def": "(technical) a process that uses light to print very small patterns onto computer chips",
+          "vi": "quang khắc (kỹ thuật in mạch lên chip bán dẫn)",
+          "ex": [
+            {
+              "en": "Advanced lithography machines are needed to make modern chips.",
+              "vi": "Cần máy quang khắc tiên tiến để sản xuất chip hiện đại."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + lithography",
+              "w": [
+                "EUV",
+                "optical",
+                "advanced"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lithograph (n)",
+    "lithographic (adj)",
+    "lithographer (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trọng âm: li-THOG-ra-phy. Trong tin tức công nghệ, lithography thường chỉ máy quang khắc chip (ví dụ máy EUV)."
+}

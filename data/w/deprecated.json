@@ -1,0 +1,67 @@
+{
+  "w": "deprecated",
+  "uk": "/ˈdep.rə.keɪ.tɪd/",
+  "us": "/ˈdep.rə.keɪ.t̬ɪd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "gram": "(specialized)",
+          "def": "(of software features) still available but no longer recommended, because it may be removed in a future version",
+          "vi": "(tin học) không còn được khuyến dùng, sắp bị loại bỏ",
+          "ex": [
+            {
+              "en": "This function is deprecated, so please use the new one instead.",
+              "vi": "Hàm này đã không còn được khuyến dùng, vui lòng dùng hàm mới."
+            },
+            {
+              "en": "The old API is deprecated and will stop working next year.",
+              "vi": "API cũ không còn được hỗ trợ và sẽ ngừng hoạt động vào năm sau."
+            },
+            {
+              "en": "You'll see a warning if your code uses deprecated features.",
+              "vi": "Bạn sẽ thấy cảnh báo nếu mã dùng tính năng đã bị khai tử."
+            }
+          ],
+          "col": [
+            {
+              "t": "deprecated + danh từ",
+              "w": [
+                "function",
+                "method",
+                "feature",
+                "API"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DISAPPROVED OF",
+          "gram": "(formal)",
+          "def": "considered bad or not acceptable",
+          "vi": "bị phản đối, bị chê, không được chấp nhận",
+          "ex": [
+            {
+              "en": "The use of this word is now deprecated.",
+              "vi": "Cách dùng từ này nay bị coi là không chuẩn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deprecate (v)",
+    "deprecation (n)",
+    "self-deprecating (adj)"
+  ],
+  "syn": [
+    "obsolete",
+    "outdated",
+    "disapproved"
+  ],
+  "opp": [],
+  "note": "Rất hay gặp trong lập trình (deprecated warning). Đừng nhầm với depreciated (bị mất giá, khấu hao)."
+}
