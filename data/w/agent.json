@@ -52,6 +52,17 @@
               "en": "FBI agents searched the house.",
               "vi": "Các đặc vụ FBI khám xét ngôi nhà."
             }
+          ],
+          "col": [
+            {
+              "t": "Từ + agent",
+              "w": [
+                "secret",
+                "undercover",
+                "double",
+                "FBI"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +79,19 @@
             {
               "en": "a cleaning agent",
               "vi": "chất tẩy rửa"
+            }
+          ],
+          "pat": [
+            "an agent of change"
+          ],
+          "col": [
+            {
+              "t": "Từ + agent",
+              "w": [
+                "cleaning",
+                "chemical",
+                "active"
+              ]
             }
           ]
         }

@@ -54,6 +54,9 @@
               "en": "She was always the academic one in the family.",
               "vi": "Cô ấy luôn là người học giỏi nhất nhà."
             }
+          ],
+          "pat": [
+            "not (very) academic"
           ]
         },
         {
@@ -69,6 +72,19 @@
             {
               "en": "The question is purely academic.",
               "vi": "Câu hỏi đó thuần túy lý thuyết."
+            }
+          ],
+          "pat": [
+            "sth is academic"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + academic",
+              "w": [
+                "purely",
+                "largely",
+                "entirely"
+              ]
             }
           ]
         }
@@ -92,6 +108,17 @@
             {
               "en": "Academics from many countries attended the conference.",
               "vi": "Các học giả từ nhiều nước dự hội thảo."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + academic",
+              "w": [
+                "leading",
+                "senior",
+                "respected",
+                "distinguished"
+              ]
             }
           ]
         }
