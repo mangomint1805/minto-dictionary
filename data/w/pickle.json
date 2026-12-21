@@ -23,6 +23,18 @@
               "en": "She made a jar of mango pickle.",
               "vi": "Cô ấy làm một hũ xoài ngâm chua."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + pickle",
+              "w": [
+                "sweet",
+                "spicy",
+                "homemade",
+                "mango",
+                "lime"
+              ]
+            }
           ]
         },
         {
@@ -38,6 +50,16 @@
             {
               "en": "The sandwich comes with chips and a pickle.",
               "vi": "Bánh sandwich ăn kèm khoai tây chiên và một quả dưa leo muối."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + pickle",
+              "w": [
+                "dill",
+                "sweet",
+                "sliced"
+              ]
             }
           ]
         }
@@ -68,6 +90,21 @@
             {
               "en": "You can pickle onions in a few days.",
               "vi": "Bạn có thể ngâm hành chua trong vài ngày."
+            }
+          ],
+          "pat": [
+            "pickle sth in vinegar/brine"
+          ],
+          "col": [
+            {
+              "t": "pickled + danh từ",
+              "w": [
+                "onions",
+                "cucumbers",
+                "ginger",
+                "cabbage",
+                "eggs"
+              ]
             }
           ]
         }

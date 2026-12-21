@@ -61,6 +61,25 @@
               "en": "She plays the organ at church on Sundays.",
               "vi": "Chủ nhật cô ấy chơi đàn organ ở nhà thờ."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + organ",
+              "w": [
+                "play",
+                "practise",
+                "learn"
+              ]
+            },
+            {
+              "t": "organ + danh từ",
+              "w": [
+                "music",
+                "pipe",
+                "recital",
+                "player"
+              ]
+            }
           ]
         },
         {
@@ -72,6 +91,20 @@
             {
               "en": "The newspaper is the official organ of the party.",
               "vi": "Tờ báo là cơ quan ngôn luận chính thức của đảng."
+            }
+          ],
+          "pat": [
+            "an organ of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + organ",
+              "w": [
+                "official",
+                "government",
+                "party",
+                "state"
+              ]
             }
           ]
         }

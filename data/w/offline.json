@@ -57,6 +57,18 @@
               "en": "The company holds offline events for its customers.",
               "vi": "Công ty tổ chức các sự kiện trực tiếp cho khách hàng."
             }
+          ],
+          "col": [
+            {
+              "t": "offline + danh từ",
+              "w": [
+                "event",
+                "meeting",
+                "class",
+                "shop",
+                "world"
+              ]
+            }
           ]
         }
       ]
@@ -77,6 +89,18 @@
               "en": "The server went offline last night.",
               "vi": "Máy chủ bị mất kết nối tối qua."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + offline",
+              "w": [
+                "go",
+                "work",
+                "play",
+                "be taken",
+                "read"
+              ]
+            }
           ]
         },
         {
@@ -91,6 +115,20 @@
             {
               "en": "I'll take this offline with you tomorrow.",
               "vi": "Mai tôi sẽ trao đổi riêng chuyện này với anh."
+            }
+          ],
+          "pat": [
+            "take sth offline"
+          ],
+          "col": [
+            {
+              "t": "Động từ + offline",
+              "w": [
+                "talk",
+                "discuss",
+                "take this",
+                "chat"
+              ]
             }
           ]
         }

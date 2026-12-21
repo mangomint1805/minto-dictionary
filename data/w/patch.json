@@ -79,6 +79,17 @@
               "en": "We grow potatoes in our vegetable patch.",
               "vi": "Chúng tôi trồng khoai tây trên luống rau."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + patch",
+              "w": [
+                "vegetable",
+                "cabbage",
+                "pumpkin",
+                "strawberry"
+              ]
+            }
           ]
         },
         {
@@ -106,6 +117,25 @@
               "en": "Download the latest security patch.",
               "vi": "Hãy tải bản vá bảo mật mới nhất."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + patch",
+              "w": [
+                "release",
+                "install",
+                "download",
+                "apply"
+              ]
+            },
+            {
+              "t": "Danh từ + patch",
+              "w": [
+                "security",
+                "software",
+                "emergency"
+              ]
+            }
           ]
         }
       ],
@@ -131,6 +161,21 @@
               "en": "She patched the holes in his trousers.",
               "vi": "Cô ấy vá những lỗ thủng trên quần anh ấy."
             }
+          ],
+          "pat": [
+            "patch sth (with sth)",
+            "patch up sth"
+          ],
+          "col": [
+            {
+              "t": "patch + danh từ",
+              "w": [
+                "hole",
+                "jeans",
+                "tyre",
+                "roof"
+              ]
+            }
           ]
         },
         {
@@ -142,6 +187,17 @@
             {
               "en": "The bug was patched in the latest update.",
               "vi": "Lỗi đã được vá trong bản cập nhật mới nhất."
+            }
+          ],
+          "col": [
+            {
+              "t": "patch + danh từ",
+              "w": [
+                "bug",
+                "vulnerability",
+                "software",
+                "security hole"
+              ]
             }
           ]
         }

@@ -54,6 +54,25 @@
               "en": "Check the output on the screen.",
               "vi": "Kiểm tra kết quả xuất ra trên màn hình."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + output",
+              "w": [
+                "audio",
+                "video",
+                "power",
+                "data"
+              ]
+            },
+            {
+              "t": "output + danh từ",
+              "w": [
+                "device",
+                "port",
+                "signal"
+              ]
+            }
           ]
         }
       ]
@@ -71,6 +90,20 @@
             {
               "en": "The program outputs the results as a table.",
               "vi": "Chương trình xuất kết quả dưới dạng bảng."
+            }
+          ],
+          "pat": [
+            "output sth to sth"
+          ],
+          "col": [
+            {
+              "t": "output + danh từ",
+              "w": [
+                "data",
+                "results",
+                "text",
+                "a signal"
+              ]
             }
           ]
         }

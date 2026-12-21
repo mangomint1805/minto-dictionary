@@ -23,6 +23,25 @@
               "en": "He lost his paddle in the river.",
               "vi": "Anh ấy làm rơi mái chèo xuống sông."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + paddle",
+              "w": [
+                "hold",
+                "dip",
+                "pull",
+                "use"
+              ]
+            },
+            {
+              "t": "Tính từ + paddle",
+              "w": [
+                "wooden",
+                "plastic",
+                "double-bladed"
+              ]
+            }
           ]
         },
         {
@@ -35,6 +54,10 @@
               "en": "The kids went for a paddle in the sea.",
               "vi": "Bọn trẻ đi lội nước ở biển."
             }
+          ],
+          "pat": [
+            "go for a paddle",
+            "have a paddle"
           ]
         },
         {
@@ -46,6 +69,16 @@
             {
               "en": "She bought a new ping-pong paddle.",
               "vi": "Cô ấy mua một chiếc vợt bóng bàn mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + paddle",
+              "w": [
+                "ping-pong",
+                "table tennis",
+                "pickleball"
+              ]
             }
           ]
         }
@@ -70,6 +103,20 @@
               "en": "They paddled the canoe to the island.",
               "vi": "Họ chèo xuồng ra đảo."
             }
+          ],
+          "pat": [
+            "paddle (sth) across/down/up sth",
+            "paddle a canoe/kayak"
+          ],
+          "col": [
+            {
+              "t": "paddle + danh từ",
+              "w": [
+                "canoe",
+                "kayak",
+                "boat"
+              ]
+            }
           ]
         },
         {
@@ -86,6 +133,10 @@
               "en": "We paddled in the sea all afternoon.",
               "vi": "Chúng tôi lội nước ở biển cả buổi chiều."
             }
+          ],
+          "pat": [
+            "paddle in the sea/water",
+            "go paddling"
           ]
         },
         {
@@ -97,6 +148,20 @@
             {
               "en": "The dog paddled back to the shore.",
               "vi": "Con chó bơi quẫy trở lại bờ."
+            }
+          ],
+          "pat": [
+            "paddle around/about",
+            "paddle across sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + paddle",
+              "w": [
+                "dog",
+                "duck",
+                "swan"
+              ]
             }
           ]
         }

@@ -21,6 +21,19 @@
               "en": "Check your outbox to make sure the report was sent.",
               "vi": "Hãy kiểm tra hộp thư đi để chắc chắn bản báo cáo đã được gửi."
             }
+          ],
+          "pat": [
+            "in sb's outbox"
+          ],
+          "col": [
+            {
+              "t": "Động từ + outbox",
+              "w": [
+                "check",
+                "clear",
+                "empty"
+              ]
+            }
           ]
         },
         {
@@ -37,6 +50,9 @@
               "en": "Her outbox was full by the end of the day.",
               "vi": "Đến cuối ngày, khay giấy tờ đã xử lý của cô ấy đã đầy."
             }
+          ],
+          "pat": [
+            "put sth in the outbox"
           ]
         }
       ]
