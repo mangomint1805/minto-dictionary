@@ -1,0 +1,36 @@
+{
+  "w": "functor",
+  "uk": "/ˈfʌŋk.tər/",
+  "us": "/ˈfʌŋk.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: functors",
+      "senses": [
+        {
+          "gw": "MATHS, COMPUTING",
+          "gram": "[C]",
+          "def": "(specialized) in mathematics and computer programming, something that maps one structure to another, or an object that can be used like a function",
+          "vi": "hàm tử (toán học); đối tượng hàm (lập trình)",
+          "ex": [
+            {
+              "en": "In C++, a functor is an object that can be called like a function.",
+              "vi": "Trong C++, functor là một đối tượng có thể gọi như một hàm."
+            },
+            {
+              "en": "The course explains functors in category theory.",
+              "vi": "Khoá học giải thích khái niệm hàm tử trong lý thuyết phạm trù."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "function (n)",
+    "functional (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ chuyên ngành toán và lập trình (C++, Haskell); không dùng trong tiếng Anh hằng ngày."
+}

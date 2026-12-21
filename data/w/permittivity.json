@@ -1,0 +1,45 @@
+{
+  "w": "permittivity",
+  "uk": "/ˌpɜː.mɪˈtɪv.ə.ti/",
+  "us": "/ˌpɝː.mɪˈtɪv.ə.t̬i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "IN PHYSICS",
+          "gram": "[U]",
+          "def": "(physics) a measure of how easily an electric field can pass through a material",
+          "vi": "độ điện thẩm, hằng số điện môi",
+          "ex": [
+            {
+              "en": "Water has a high permittivity.",
+              "vi": "Nước có độ điện thẩm cao."
+            },
+            {
+              "en": "The permittivity of the material affects the capacitor's value.",
+              "vi": "Độ điện thẩm của vật liệu ảnh hưởng đến điện dung của tụ điện."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + permittivity",
+              "w": [
+                "relative",
+                "vacuum",
+                "high",
+                "low"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "permit (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ vật lý điện: relative permittivity = hằng số điện môi tương đối; vacuum permittivity = hằng số điện môi chân không (ε₀). Đừng nhầm với permeability (độ từ thẩm)."
+}

@@ -1,0 +1,43 @@
+{
+  "w": "braze",
+  "uk": "/breɪz/",
+  "us": "/breɪz/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "brazed, brazed, brazing",
+      "senses": [
+        {
+          "gw": "JOIN METAL",
+          "gram": "[T]",
+          "def": "to join two pieces of metal using a melted metal such as brass",
+          "vi": "hàn đồng, hàn vảy cứng (nối kim loại bằng kim loại nóng chảy)",
+          "ex": [
+            {
+              "en": "The pipes are brazed together at the joints.",
+              "vi": "Các ống được hàn đồng với nhau ở chỗ nối."
+            },
+            {
+              "en": "Brazing is stronger than soldering.",
+              "vi": "Hàn vảy cứng chắc hơn hàn thiếc."
+            }
+          ],
+          "pat": [
+            "braze sth to sth",
+            "braze sth together"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "brazing (n)",
+    "brass (n)"
+  ],
+  "syn": [
+    "solder",
+    "weld"
+  ],
+  "opp": [],
+  "note": "Phân biệt: solder = hàn thiếc (nhiệt thấp), braze = hàn vảy cứng (nhiệt cao hơn, không làm chảy kim loại gốc), weld = hàn nóng chảy kim loại gốc."
+}

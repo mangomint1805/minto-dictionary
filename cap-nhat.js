@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-21g2', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ (lượt 12)', items: [ 'Thêm khoảng 400 từ ít gặp hơn, như schlock, natch, toff, fatso, carouse, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21g1', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 11)', items: [ 'Thêm khoảng 420 từ ít gặp hơn, như knucklehead, tarnation, behoove, nosh, confectionery, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21g0', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 10)', items: [ 'Thêm khoảng 380 từ trong nhóm 50.000–90.000 từ phổ biến, như svelte, ritzy, bodacious, moonbeam, tautology, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21f9', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ phổ biến (lượt 9)', items: [ 'Thêm khoảng 400 từ trong nhóm 50.000–90.000 từ phổ biến, như bonehead, fathead, beefcake, bedfellow, aspersion, có phát âm Anh–Mỹ, và cho tra được khoảng 330 cách viết Anh–Mỹ khác (visualise, gruelling, appetiser...).' ] },

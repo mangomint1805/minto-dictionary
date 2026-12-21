@@ -1,0 +1,46 @@
+{
+  "w": "acyclic",
+  "uk": "/eɪˈsaɪ.klɪk/",
+  "us": "/eɪˈsaɪ.klɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NO CYCLE",
+          "def": "(technical) not forming a cycle or ring; in computing, having no path that leads back to where it started",
+          "vi": "không có chu trình, không tạo vòng (thuật ngữ toán, tin học, hoá học)",
+          "ex": [
+            {
+              "en": "A family tree is an example of an acyclic graph.",
+              "vi": "Cây gia phả là một ví dụ về đồ thị không có chu trình."
+            },
+            {
+              "en": "Git stores its history as a directed acyclic graph.",
+              "vi": "Git lưu lịch sử dưới dạng đồ thị có hướng không chu trình."
+            }
+          ],
+          "col": [
+            {
+              "t": "acyclic + danh từ",
+              "w": [
+                "graph",
+                "compound",
+                "structure"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cycle (n)",
+    "cyclic (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "cyclic"
+  ],
+  "note": "Hay gặp nhất trong cụm directed acyclic graph (DAG) của tin học. a- = không."
+}

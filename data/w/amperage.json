@@ -1,0 +1,47 @@
+{
+  "w": "amperage",
+  "uk": "/ˈæm.pər.ɪdʒ/",
+  "us": "/ˈæm.pɚ.ɪdʒ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ELECTRIC CURRENT",
+          "gram": "[U]",
+          "def": "the strength of an electric current, measured in amps",
+          "vi": "cường độ dòng điện (tính bằng ampe)",
+          "ex": [
+            {
+              "en": "Check the amperage before you plug in the heater.",
+              "vi": "Kiểm tra cường độ dòng điện trước khi cắm máy sưởi."
+            },
+            {
+              "en": "This charger has a higher amperage, so it charges faster.",
+              "vi": "Củ sạc này có cường độ dòng lớn hơn nên sạc nhanh hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + amperage",
+              "w": [
+                "high",
+                "low",
+                "maximum"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "amp (n)",
+    "ampere (n)"
+  ],
+  "syn": [
+    "current"
+  ],
+  "opp": [],
+  "note": "Phân biệt: amperage (ampe, A) ≠ voltage (vôn, V) ≠ wattage (oát, W)."
+}

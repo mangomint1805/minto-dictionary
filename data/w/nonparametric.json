@@ -1,0 +1,47 @@
+{
+  "w": "nonparametric",
+  "uk": "/ˌnɒn.pær.əˈmet.rɪk/",
+  "us": "/ˌnɑːn.per.əˈmet.rɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN STATISTICS",
+          "def": "(specialized) used to describe statistical methods that do not assume the data follow a particular distribution",
+          "vi": "(thống kê) phi tham số",
+          "ex": [
+            {
+              "en": "We used a nonparametric test because the sample was small.",
+              "vi": "Chúng tôi dùng kiểm định phi tham số vì mẫu nhỏ."
+            },
+            {
+              "en": "Nonparametric methods are useful when data are not normally distributed.",
+              "vi": "Phương pháp phi tham số hữu ích khi dữ liệu không có phân phối chuẩn."
+            }
+          ],
+          "col": [
+            {
+              "t": "nonparametric + danh từ",
+              "w": [
+                "test",
+                "method",
+                "statistics",
+                "analysis"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "parametric (adj)",
+    "parameter (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "parametric"
+  ],
+  "note": "Thuật ngữ thống kê; cũng viết non-parametric."
+}

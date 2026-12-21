@@ -1,0 +1,57 @@
+{
+  "w": "monotonic",
+  "uk": "/ˌmɒn.əˈtɒn.ɪk/",
+  "us": "/ˌmɑː.nəˈtɑː.nɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN MATHS",
+          "def": "(specialized) always increasing or always decreasing, never changing direction",
+          "vi": "(toán) đơn điệu (luôn tăng hoặc luôn giảm)",
+          "ex": [
+            {
+              "en": "The function is monotonic on this interval.",
+              "vi": "Hàm số đơn điệu trên khoảng này."
+            },
+            {
+              "en": "The data show a monotonic increase over time.",
+              "vi": "Số liệu cho thấy một xu hướng tăng đều theo thời gian."
+            }
+          ],
+          "col": [
+            {
+              "t": "monotonic + danh từ",
+              "w": [
+                "function",
+                "increase",
+                "decrease",
+                "sequence"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SAME SOUND",
+          "def": "(of a voice or sound) staying on the same note; boring because it does not change",
+          "vi": "(giọng, âm thanh) đều đều một tông",
+          "ex": [
+            {
+              "en": "He read the report in a monotonic voice.",
+              "vi": "Anh ấy đọc bản báo cáo bằng giọng đều đều."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "monotonically (adv)",
+    "monotone (n, adj)",
+    "monotonous (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nghĩa toán học là chính. Để nói \"buồn tẻ, đơn điệu\" trong đời thường, dùng monotonous (The job is monotonous), không dùng monotonic."
+}

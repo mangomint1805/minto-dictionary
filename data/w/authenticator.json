@@ -1,0 +1,63 @@
+{
+  "w": "authenticator",
+  "uk": "/ɔːˈθen.tɪ.keɪ.tər/",
+  "us": "/ɑːˈθen.t̬ɪ.keɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: authenticators",
+      "senses": [
+        {
+          "gw": "APP OR DEVICE",
+          "gram": "[C]",
+          "def": "an app or device that creates codes to prove who you are when you sign in to an account",
+          "vi": "ứng dụng/thiết bị xác thực (tạo mã đăng nhập)",
+          "ex": [
+            {
+              "en": "Open the authenticator app and type the six-digit code.",
+              "vi": "Mở ứng dụng xác thực và nhập mã sáu số."
+            },
+            {
+              "en": "I lost my phone, so I can't use my authenticator.",
+              "vi": "Tôi làm mất điện thoại nên không dùng được ứng dụng xác thực."
+            }
+          ],
+          "col": [
+            {
+              "t": "authenticator + danh từ",
+              "w": [
+                "app",
+                "code",
+                "device"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "a person whose job is to check whether something such as art or a document is real",
+          "vi": "người giám định, người xác minh tính thật (tranh, cổ vật, giấy tờ)",
+          "ex": [
+            {
+              "en": "The painting was examined by an independent authenticator.",
+              "vi": "Bức tranh đã được một chuyên gia giám định độc lập kiểm tra."
+            },
+            {
+              "en": "Sports authenticators check signed shirts before they are sold.",
+              "vi": "Người giám định thể thao kiểm tra áo có chữ ký trước khi bán."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "authentic (adj)",
+    "authenticate (v)",
+    "authentication (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nghĩa hay gặp nhất là ứng dụng xác thực hai lớp (Google Authenticator…)."
+}

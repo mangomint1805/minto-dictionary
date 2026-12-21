@@ -1,0 +1,73 @@
+{
+  "w": "condenser",
+  "uk": "/kənˈden.sər/",
+  "us": "/kənˈden.sɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: condensers",
+      "senses": [
+        {
+          "gw": "COOLING DEVICE",
+          "gram": "[C]",
+          "def": "a device that cools gas or steam so that it becomes liquid, for example in an air conditioner or fridge",
+          "vi": "dàn ngưng, bình ngưng (thiết bị làm hơi/khí ngưng tụ thành chất lỏng, như cục nóng máy lạnh)",
+          "ex": [
+            {
+              "en": "The air conditioner's condenser is outside the house.",
+              "vi": "Dàn nóng (dàn ngưng) của máy lạnh nằm ngoài nhà."
+            },
+            {
+              "en": "Clean the condenser coils once a year.",
+              "vi": "Vệ sinh ống dàn ngưng mỗi năm một lần."
+            }
+          ],
+          "col": [
+            {
+              "t": "condenser + danh từ",
+              "w": [
+                "coil",
+                "unit",
+                "fan"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ELECTRICAL PART",
+          "gram": "[C]",
+          "def": "(old-fashioned) a capacitor, a part that stores electricity",
+          "vi": "(cũ) tụ điện",
+          "ex": [
+            {
+              "en": "The radio stopped working because of a faulty condenser.",
+              "vi": "Radio hỏng vì tụ điện bị lỗi."
+            },
+            {
+              "en": "A condenser microphone needs power to work.",
+              "vi": "Micro tụ điện cần có nguồn điện mới hoạt động."
+            }
+          ],
+          "col": [
+            {
+              "t": "condenser + danh từ",
+              "w": [
+                "microphone",
+                "mic"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "condense (v)",
+    "condensation (n)"
+  ],
+  "syn": [
+    "capacitor"
+  ],
+  "opp": [],
+  "note": "Trong thu âm, condenser microphone = micro thu âm (micro tụ điện), khác dynamic microphone."
+}

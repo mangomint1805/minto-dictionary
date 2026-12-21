@@ -1,0 +1,50 @@
+{
+  "w": "encoder",
+  "uk": "/ɪnˈkəʊ.dər/",
+  "us": "/ɪnˈkoʊ.dɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: encoders",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "gram": "[C]",
+          "def": "a device or computer program that changes information into a code or into a different digital format",
+          "vi": "bộ mã hoá, chương trình mã hoá",
+          "ex": [
+            {
+              "en": "The video encoder converts the files into MP4 format.",
+              "vi": "Bộ mã hoá video chuyển các tệp sang định dạng MP4."
+            },
+            {
+              "en": "A rotary encoder measures how far a motor has turned.",
+              "vi": "Bộ mã hoá quay đo xem động cơ đã quay được bao nhiêu."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + encoder",
+              "w": [
+                "video",
+                "audio",
+                "rotary",
+                "digital"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "encode (v)",
+    "decoder (n)",
+    "encoding (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "decoder"
+  ],
+  "note": "Thuật ngữ kỹ thuật (IT, điện tử, AI: mô hình encoder–decoder). Đối lập: decoder = bộ giải mã."
+}

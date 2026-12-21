@@ -1,0 +1,82 @@
+{
+  "w": "triangulate",
+  "uk": "/traɪˈæŋ.ɡjə.leɪt/",
+  "us": "/traɪˈæŋ.ɡjə.leɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "triangulated, triangulated, triangulating",
+      "senses": [
+        {
+          "gw": "FIND POSITION",
+          "gram": "[T]",
+          "def": "to find the exact position of something by measuring angles or distances from two or more known points",
+          "vi": "định vị (bằng phép đo tam giác)",
+          "ex": [
+            {
+              "en": "Police triangulated the phone signal to find the missing hiker.",
+              "vi": "Cảnh sát định vị tín hiệu điện thoại để tìm người leo núi mất tích."
+            },
+            {
+              "en": "Sailors used the stars to triangulate their position.",
+              "vi": "Thủy thủ dùng các vì sao để xác định vị trí của mình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Triangulate + danh từ",
+              "w": [
+                "a position",
+                "a location",
+                "a signal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHECK WITH SOURCES",
+          "gram": "[I or T]",
+          "def": "to check that information is correct by comparing two or more different sources or methods",
+          "vi": "đối chiếu (nhiều nguồn/phương pháp) để kiểm chứng",
+          "ex": [
+            {
+              "en": "Researchers triangulated the survey data with interviews.",
+              "vi": "Các nhà nghiên cứu đối chiếu dữ liệu khảo sát với phỏng vấn."
+            },
+            {
+              "en": "Good journalists triangulate their facts before publishing.",
+              "vi": "Nhà báo giỏi đối chiếu sự thật từ nhiều nguồn trước khi đăng."
+            }
+          ],
+          "pat": [
+            "triangulate sth with sth"
+          ]
+        },
+        {
+          "gw": "IN POLITICS",
+          "gram": "[I]",
+          "def": "(politics) to take ideas from both sides in an argument so that you are in the middle",
+          "vi": "(chính trị) đứng giữa, lấy ý của cả hai phe",
+          "ex": [
+            {
+              "en": "The candidate tried to triangulate between the left and the right.",
+              "vi": "Ứng viên cố đứng ở giữa cánh tả và cánh hữu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "triangulation (n)",
+    "triangle (n)",
+    "triangular (adj)"
+  ],
+  "syn": [
+    "locate",
+    "pinpoint",
+    "cross-check"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong phim hình sự (triangulate a phone) và nghiên cứu khoa học (data triangulation = đối chiếu dữ liệu)."
+}

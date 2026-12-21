@@ -1,0 +1,36 @@
+{
+  "w": "hypervisor",
+  "uk": "/ˈhaɪ.pə.vaɪ.zər/",
+  "us": "/ˈhaɪ.pɚ.vaɪ.zɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hypervisors",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "software that lets one computer run several virtual machines, each with its own operating system",
+          "vi": "trình ảo hoá, phần mềm quản lý máy ảo (hypervisor)",
+          "ex": [
+            {
+              "en": "The hypervisor lets us run Windows and Linux on the same server.",
+              "vi": "Trình ảo hoá cho phép chạy Windows và Linux trên cùng một máy chủ."
+            },
+            {
+              "en": "Cloud companies use hypervisors to share hardware among many customers.",
+              "vi": "Các công ty điện toán đám mây dùng hypervisor để chia sẻ phần cứng cho nhiều khách hàng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "virtual machine (n)",
+    "virtualization (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ IT (VMware, Hyper-V, KVM). Dân IT Việt Nam thường giữ nguyên chữ hypervisor."
+}

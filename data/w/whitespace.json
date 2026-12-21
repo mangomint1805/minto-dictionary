@@ -1,0 +1,69 @@
+{
+  "w": "whitespace",
+  "uk": "/ˈwaɪt.speɪs/",
+  "us": "/ˈwaɪt.speɪs/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "EMPTY AREA",
+          "gram": "[U]",
+          "def": "the empty area on a page, screen or design that has no text or pictures",
+          "vi": "khoảng trắng, khoảng trống (trên trang giấy, màn hình, bản thiết kế)",
+          "ex": [
+            {
+              "en": "Good design uses plenty of whitespace.",
+              "vi": "Thiết kế tốt tận dụng nhiều khoảng trắng."
+            },
+            {
+              "en": "Leave more whitespace between the paragraphs.",
+              "vi": "Hãy chừa thêm khoảng trắng giữa các đoạn."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[U]",
+          "def": "(computing) characters such as spaces, tabs and new lines that do not show as marks",
+          "vi": "(tin học) ký tự trắng (dấu cách, tab, xuống dòng)",
+          "ex": [
+            {
+              "en": "The program removes extra whitespace from the input.",
+              "vi": "Chương trình xóa bớt các ký tự trắng thừa trong dữ liệu nhập vào."
+            },
+            {
+              "en": "In Python, whitespace at the start of a line matters.",
+              "vi": "Trong Python, khoảng trắng ở đầu dòng có ý nghĩa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + whitespace",
+              "w": [
+                "extra",
+                "leading",
+                "trailing"
+              ]
+            },
+            {
+              "t": "Động từ + whitespace",
+              "w": [
+                "remove",
+                "trim",
+                "strip"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "white space",
+    "blank space"
+  ],
+  "opp": [],
+  "note": "Cũng viết tách: white space. Hay gặp trong thiết kế, lập trình."
+}

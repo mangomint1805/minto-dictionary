@@ -1,0 +1,35 @@
+{
+  "w": "palindrome",
+  "uk": "/ˈpæl.ɪn.drəʊm/",
+  "us": "/ˈpæl.ɪn.droʊm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: palindromes",
+      "senses": [
+        {
+          "gw": "WORD",
+          "gram": "[C]",
+          "def": "a word, number or sentence that reads the same backwards as forwards, for example 'level' or '1221'",
+          "vi": "từ/câu/số đối xứng (đọc xuôi hay ngược đều giống nhau)",
+          "ex": [
+            {
+              "en": "'Racecar' and 'noon' are palindromes.",
+              "vi": "'Racecar' và 'noon' là những từ đọc xuôi ngược như nhau."
+            },
+            {
+              "en": "Write a program that checks whether a word is a palindrome.",
+              "vi": "Hãy viết chương trình kiểm tra một từ có đối xứng hay không."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "palindromic (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong bài tập lập trình và trò chơi chữ. Tiếng Việt cũng có câu đọc xuôi ngược tương tự (thơ thuận nghịch độc)."
+}
