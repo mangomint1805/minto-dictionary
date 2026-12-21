@@ -66,6 +66,18 @@
               "en": "Iron is a chemical element.",
               "vi": "Sắt là một nguyên tố hóa học."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + element",
+              "w": [
+                "chemical",
+                "rare",
+                "natural",
+                "radioactive",
+                "heavy"
+              ]
+            }
           ]
         },
         {
@@ -78,6 +90,22 @@
             {
               "en": "The old house was open to the elements.",
               "vi": "Ngôi nhà cũ phơi ra trước mưa gió."
+            }
+          ],
+          "pat": [
+            "exposed to the elements",
+            "brave the elements"
+          ],
+          "col": [
+            {
+              "t": "Động từ + the elements",
+              "w": [
+                "brave",
+                "face",
+                "protect from",
+                "shelter from",
+                "be exposed to"
+              ]
             }
           ]
         }

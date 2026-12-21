@@ -23,6 +23,21 @@
               "en": "What is the estimated time of arrival?",
               "vi": "Thời gian dự kiến đến nơi là khi nào?"
             }
+          ],
+          "pat": [
+            "an estimated + number + noun"
+          ],
+          "col": [
+            {
+              "t": "estimated + danh từ",
+              "w": [
+                "cost",
+                "value",
+                "number",
+                "time",
+                "population"
+              ]
+            }
           ]
         }
       ]

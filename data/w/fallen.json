@@ -50,6 +50,16 @@
               "en": "They laid flowers for their fallen comrades.",
               "vi": "Họ đặt hoa cho những đồng đội đã hy sinh."
             }
+          ],
+          "col": [
+            {
+              "t": "fallen + danh từ",
+              "w": [
+                "soldiers",
+                "heroes",
+                "comrades"
+              ]
+            }
           ]
         },
         {
@@ -62,6 +72,17 @@
             {
               "en": "The film tells the story of a fallen star trying to make a comeback.",
               "vi": "Bộ phim kể về một ngôi sao đã sa cơ đang cố gắng trở lại."
+            }
+          ],
+          "col": [
+            {
+              "t": "fallen + danh từ",
+              "w": [
+                "star",
+                "hero",
+                "idol",
+                "angel"
+              ]
             }
           ]
         }
@@ -80,6 +101,19 @@
             {
               "en": "A minute's silence was held to remember the fallen.",
               "vi": "Mọi người dành một phút mặc niệm để tưởng nhớ những người đã hy sinh."
+            }
+          ],
+          "pat": [
+            "the fallen"
+          ],
+          "col": [
+            {
+              "t": "Động từ + the fallen",
+              "w": [
+                "remember",
+                "honour",
+                "mourn"
+              ]
             }
           ]
         }

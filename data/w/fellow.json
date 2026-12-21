@@ -61,6 +61,17 @@
               "en": "Who's that fellow by the door?",
               "vi": "Gã đứng cạnh cửa là ai thế?"
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fellow",
+              "w": [
+                "nice",
+                "good",
+                "poor",
+                "old"
+              ]
+            }
           ]
         },
         {
@@ -77,6 +88,19 @@
             {
               "en": "He's a research fellow at Oxford.",
               "vi": "Anh ấy là nghiên cứu viên ở Oxford."
+            }
+          ],
+          "pat": [
+            "a fellow of sth (a college/the Royal Society)"
+          ],
+          "col": [
+            {
+              "t": "Từ + fellow",
+              "w": [
+                "research",
+                "teaching",
+                "senior"
+              ]
             }
           ]
         }
