@@ -1,0 +1,81 @@
+{
+  "w": "granular",
+  "uk": "/ˈɡræn.jə.lər/",
+  "us": "/ˈɡræn.jə.lɚ/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN GRAINS",
+          "def": "made of, or looking like, many small grains or pieces",
+          "vi": "dạng hạt, có hạt",
+          "ex": [
+            {
+              "en": "Sand is a granular material.",
+              "vi": "Cát là một vật liệu dạng hạt."
+            },
+            {
+              "en": "Add two spoons of granular sugar.",
+              "vi": "Cho hai thìa đường hạt."
+            },
+            {
+              "en": "The soil here has a granular texture.",
+              "vi": "Đất ở đây có kết cấu dạng hạt."
+            }
+          ],
+          "col": [
+            {
+              "t": "granular + danh từ",
+              "w": [
+                "material",
+                "texture",
+                "structure",
+                "fertilizer"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DETAILED",
+          "def": "(of information) very detailed, showing many small parts",
+          "vi": "chi tiết, tỉ mỉ (dữ liệu, thông tin)",
+          "ex": [
+            {
+              "en": "The new software gives us more granular data about our customers.",
+              "vi": "Phần mềm mới cho chúng tôi dữ liệu chi tiết hơn về khách hàng."
+            },
+            {
+              "en": "We need a more granular view of the costs.",
+              "vi": "Chúng ta cần cái nhìn chi tiết hơn về chi phí."
+            }
+          ],
+          "col": [
+            {
+              "t": "granular + danh từ",
+              "w": [
+                "data",
+                "detail",
+                "level",
+                "control"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "grain (n)",
+    "granule (n)",
+    "granulated (adj)",
+    "granularity (n)"
+  ],
+  "syn": [
+    "grainy",
+    "detailed"
+  ],
+  "opp": [
+    "smooth"
+  ]
+}
