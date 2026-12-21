@@ -45,6 +45,18 @@
               "en": "The magazine has a mainly female audience.",
               "vi": "Tạp chí có lượng độc giả chủ yếu là nữ."
             }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "voice",
+                "name",
+                "form",
+                "perspective",
+                "friendship"
+              ]
+            }
           ]
         }
       ]
@@ -67,6 +79,20 @@
             {
               "en": "The study included 200 males and 300 females.",
               "vi": "Nghiên cứu có 200 nam và 300 nữ."
+            }
+          ],
+          "pat": [
+            "males and females"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + female",
+              "w": [
+                "adult",
+                "young",
+                "pregnant",
+                "dominant"
+              ]
             }
           ]
         }

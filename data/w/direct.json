@@ -123,6 +123,21 @@
               "en": "The film was directed by Tran Anh Hung.",
               "vi": "Bộ phim do Trần Anh Hùng đạo diễn."
             }
+          ],
+          "pat": [
+            "be directed by sb"
+          ],
+          "col": [
+            {
+              "t": "direct + danh từ",
+              "w": [
+                "a film",
+                "a movie",
+                "a play",
+                "a musical",
+                "an episode"
+              ]
+            }
           ]
         },
         {
@@ -172,6 +187,18 @@
               "en": "A police officer was directing the traffic.",
               "vi": "Một cảnh sát đang điều khiển giao thông."
             }
+          ],
+          "col": [
+            {
+              "t": "direct + danh từ",
+              "w": [
+                "operations",
+                "traffic",
+                "a project",
+                "an investigation",
+                "the work"
+              ]
+            }
           ]
         },
         {
@@ -213,6 +240,20 @@
               "en": "You can fly direct from Hanoi to Paris.",
               "vi": "Bạn có thể bay thẳng từ Hà Nội đến Paris."
             }
+          ],
+          "pat": [
+            "fly/go direct to/from a place"
+          ],
+          "col": [
+            {
+              "t": "Động từ + direct",
+              "w": [
+                "fly",
+                "go",
+                "travel",
+                "drive"
+              ]
+            }
           ]
         },
         {
@@ -224,6 +265,22 @@
             {
               "en": "Buy direct from the factory and save money.",
               "vi": "Mua trực tiếp từ nhà máy để tiết kiệm tiền."
+            }
+          ],
+          "pat": [
+            "buy/sell sth direct from/to sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + direct",
+              "w": [
+                "buy",
+                "sell",
+                "contact sb",
+                "deal",
+                "apply",
+                "write"
+              ]
             }
           ]
         }

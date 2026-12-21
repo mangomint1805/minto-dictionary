@@ -67,6 +67,10 @@
               "en": "The risk is reduced by a factor of ten.",
               "vi": "Rủi ro giảm đi mười lần."
             }
+          ],
+          "pat": [
+            "by a factor of X",
+            "increase/rise by a factor of X"
           ]
         },
         {
@@ -83,6 +87,19 @@
             {
               "en": "Find the common factors of 18 and 24.",
               "vi": "Hãy tìm các ước chung của 18 và 24."
+            }
+          ],
+          "pat": [
+            "X is a factor of Y"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + factor",
+              "w": [
+                "common",
+                "prime",
+                "highest common"
+              ]
             }
           ]
         }

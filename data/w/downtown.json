@@ -23,6 +23,18 @@
               "en": "She works downtown in a big office building.",
               "vi": "Cô ấy làm việc ở trung tâm, trong một toà nhà văn phòng lớn."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + downtown",
+              "w": [
+                "go",
+                "drive",
+                "head",
+                "live",
+                "work"
+              ]
+            }
           ]
         }
       ]
@@ -76,6 +88,10 @@
               "en": "Downtown is very busy during the day.",
               "vi": "Khu trung tâm rất đông đúc vào ban ngày."
             }
+          ],
+          "pat": [
+            "in/around/across downtown",
+            "downtown + city name: downtown Chicago"
           ]
         }
       ]

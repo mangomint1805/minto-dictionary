@@ -55,6 +55,10 @@
               "en": "The road sign is yellow and diamond-shaped.",
               "vi": "Biển báo màu vàng và có hình thoi."
             }
+          ],
+          "pat": [
+            "in the shape of a diamond",
+            "diamond-shaped sth"
           ]
         },
         {
@@ -67,6 +71,21 @@
             {
               "en": "He played the queen of diamonds.",
               "vi": "Anh ấy đánh ra quân Q rô."
+            }
+          ],
+          "pat": [
+            "the ace/king/queen of diamonds"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + of diamonds",
+              "w": [
+                "ace",
+                "king",
+                "queen",
+                "jack",
+                "ten"
+              ]
             }
           ]
         }

@@ -59,6 +59,18 @@
               "en": "The book was edited by Professor Lan.",
               "vi": "Cuốn sách do Giáo sư Lan chủ biên."
             }
+          ],
+          "col": [
+            {
+              "t": "edit + danh từ",
+              "w": [
+                "a newspaper",
+                "a magazine",
+                "a book",
+                "a journal",
+                "a collection"
+              ]
+            }
           ]
         },
         {
@@ -75,6 +87,21 @@
             {
               "en": "The interview was edited for TV.",
               "vi": "Cuộc phỏng vấn đã được biên tập lại để phát trên TV."
+            }
+          ],
+          "pat": [
+            "edit sth out",
+            "edit sth together"
+          ],
+          "col": [
+            {
+              "t": "edit + danh từ",
+              "w": [
+                "a film",
+                "a video",
+                "footage",
+                "a recording"
+              ]
             }
           ]
         }

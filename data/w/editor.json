@@ -52,6 +52,17 @@
               "en": "He works as a film editor.",
               "vi": "Anh ấy làm biên tập phim."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + editor",
+              "w": [
+                "copy",
+                "film",
+                "video",
+                "book"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +79,18 @@
             {
               "en": "a free photo editor",
               "vi": "một phần mềm chỉnh ảnh miễn phí"
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + editor",
+              "w": [
+                "text",
+                "photo",
+                "video",
+                "code",
+                "image"
+              ]
             }
           ]
         }

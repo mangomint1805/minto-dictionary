@@ -104,6 +104,10 @@
               "en": "Look at Figure 3 on page 20.",
               "vi": "Xem Hình 3 ở trang 20."
             }
+          ],
+          "pat": [
+            "see Figure X",
+            "in Figure X"
           ]
         },
         {
@@ -116,6 +120,18 @@
             {
               "en": "a small wooden figure",
               "vi": "một bức tượng gỗ nhỏ"
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + figure",
+              "w": [
+                "action",
+                "wax",
+                "plastic",
+                "clay",
+                "stone"
+              ]
             }
           ]
         }

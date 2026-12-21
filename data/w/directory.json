@@ -64,6 +64,30 @@
               "en": "The program creates a new directory for each user.",
               "vi": "Chương trình tạo một thư mục mới cho mỗi người dùng."
             }
+          ],
+          "pat": [
+            "in a directory"
+          ],
+          "col": [
+            {
+              "t": "Động từ + directory",
+              "w": [
+                "create",
+                "open",
+                "delete",
+                "rename",
+                "copy"
+              ]
+            },
+            {
+              "t": "Tính từ / danh từ + directory",
+              "w": [
+                "root",
+                "home",
+                "current",
+                "shared"
+              ]
+            }
           ]
         }
       ],

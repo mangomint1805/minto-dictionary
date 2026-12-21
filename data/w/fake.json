@@ -54,6 +54,19 @@
               "en": "The flowers are fake.",
               "vi": "Những bông hoa đó là hoa giả."
             }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "fur",
+                "leather",
+                "tan",
+                "flowers",
+                "grass",
+                "plants"
+              ]
+            }
           ]
         }
       ]
@@ -77,6 +90,20 @@
               "en": "The market sells cheap fakes of designer bags.",
               "vi": "Chợ bán túi hiệu nhái giá rẻ."
             }
+          ],
+          "pat": [
+            "sth is a fake"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fake",
+              "w": [
+                "obvious",
+                "clever",
+                "cheap",
+                "good"
+              ]
+            }
           ]
         },
         {
@@ -94,6 +121,10 @@
               "en": "I think he's a fake – he's never nice to anyone really.",
               "vi": "Tôi nghĩ anh ta giả tạo – thực ra chẳng tử tế với ai."
             }
+          ],
+          "pat": [
+            "sb is a fake",
+            "call sb a fake"
           ]
         }
       ]
@@ -117,6 +148,18 @@
               "en": "The results of the test were faked.",
               "vi": "Kết quả xét nghiệm đã bị làm giả."
             }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "a signature",
+                "documents",
+                "results",
+                "photos",
+                "money"
+              ]
+            }
           ]
         },
         {
@@ -133,6 +176,22 @@
             {
               "en": "He's not really hurt – he's faking it.",
               "vi": "Anh ta không bị đau thật đâu – giả vờ đấy."
+            }
+          ],
+          "pat": [
+            "fake it",
+            "fake being ill"
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "an illness",
+                "a smile",
+                "an injury",
+                "interest",
+                "surprise"
+              ]
             }
           ]
         }
