@@ -1,0 +1,72 @@
+{
+  "w": "occlude",
+  "uk": "/əˈkluːd/",
+  "us": "/əˈkluːd/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "occluded, occluded, occluding",
+      "senses": [
+        {
+          "gw": "BLOCK",
+          "gram": "[T]",
+          "def": "(formal) to block or close a tube, opening or passage so that nothing can go through",
+          "vi": "làm tắc, bít, che lấp",
+          "ex": [
+            {
+              "en": "A blood clot occluded the artery.",
+              "vi": "Một cục máu đông làm tắc động mạch."
+            },
+            {
+              "en": "The view was partly occluded by tall buildings.",
+              "vi": "Tầm nhìn bị các toà nhà cao che khuất một phần."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BLOCKED",
+          "def": "blocked or closed so that nothing can pass",
+          "vi": "bị tắc, bị bít",
+          "ex": [
+            {
+              "en": "The doctor found an occluded vein in his leg.",
+              "vi": "Bác sĩ phát hiện một tĩnh mạch bị tắc ở chân anh ấy."
+            },
+            {
+              "en": "An occluded front often brings rain.",
+              "vi": "Frông cố ti (frông bị che lấp) thường mang theo mưa."
+            }
+          ],
+          "col": [
+            {
+              "t": "occluded + danh từ",
+              "w": [
+                "artery",
+                "vessel",
+                "front"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "occlusion (n)"
+  ],
+  "syn": [
+    "block",
+    "obstruct",
+    "clog"
+  ],
+  "opp": [
+    "open",
+    "clear"
+  ],
+  "note": "Từ trang trọng, chủ yếu trong y khoa (mạch máu bị tắc), nha khoa và khí tượng (occluded front). Trong giao tiếp thường nói block."
+}

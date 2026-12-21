@@ -1,0 +1,60 @@
+{
+  "w": "destructor",
+  "uk": "/dɪˈstrʌk.tər/",
+  "us": "/dɪˈstrʌk.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: destructors",
+      "senses": [
+        {
+          "gw": "IN PROGRAMMING",
+          "gram": "[C]",
+          "def": "(computing) a special function in some programming languages that runs when an object is deleted, to free memory or clean up",
+          "vi": "hàm hủy (lập trình hướng đối tượng)",
+          "ex": [
+            {
+              "en": "The destructor closes the file when the object is destroyed.",
+              "vi": "Hàm hủy đóng tệp khi đối tượng bị xóa."
+            },
+            {
+              "en": "In C++, a destructor has the same name as the class with a ~ in front.",
+              "vi": "Trong C++, hàm hủy có tên trùng với lớp, thêm dấu ~ phía trước."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + destructor",
+              "w": [
+                "virtual",
+                "default"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INCINERATOR",
+          "gram": "[C]",
+          "def": "(UK, old-fashioned) a large furnace for burning rubbish",
+          "vi": "lò đốt rác",
+          "ex": [
+            {
+              "en": "The town's rubbish was taken to the old destructor.",
+              "vi": "Rác của thị trấn được đưa tới lò đốt cũ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "destroy (v)",
+    "destruction (n)",
+    "destructive (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "constructor"
+  ],
+  "note": "Nghĩa hay gặp nhất là trong lập trình (C++, PHP, Python): constructor = hàm tạo, destructor = hàm hủy."
+}

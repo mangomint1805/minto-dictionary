@@ -1,0 +1,65 @@
+{
+  "w": "reformat",
+  "uk": "/ˌriːˈfɔː.mæt/",
+  "us": "/ˌriːˈfɔːr.mæt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "reformatted, reformatted, reformatting",
+      "senses": [
+        {
+          "gw": "COMPUTER DISK",
+          "gram": "[T]",
+          "def": "to prepare a computer disk or drive again so that it can store data, usually deleting everything on it",
+          "vi": "định dạng lại, format lại (ổ đĩa, thẻ nhớ…; thường xoá hết dữ liệu)",
+          "ex": [
+            {
+              "en": "I had to reformat the hard drive and reinstall Windows.",
+              "vi": "Mình phải format lại ổ cứng và cài lại Windows."
+            },
+            {
+              "en": "Reformatting the memory card will delete all your photos.",
+              "vi": "Format lại thẻ nhớ sẽ xoá hết ảnh của bạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "reformat + danh từ",
+              "w": [
+                "hard drive",
+                "disk",
+                "USB drive",
+                "memory card"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHANGE LAYOUT",
+          "gram": "[T]",
+          "def": "to change the way a document, text or data is arranged or presented",
+          "vi": "trình bày lại, đổi định dạng (văn bản, dữ liệu)",
+          "ex": [
+            {
+              "en": "Can you reformat the table so it fits on one page?",
+              "vi": "Bạn trình bày lại cái bảng cho vừa một trang được không?"
+            },
+            {
+              "en": "The file was reformatted for mobile phones.",
+              "vi": "Tệp đã được đổi định dạng cho điện thoại."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "format (n, v)"
+  ],
+  "syn": [
+    "format",
+    "wipe"
+  ],
+  "opp": [],
+  "note": "Chú ý gấp đôi t: reformatted, reformatting. Dân công nghệ Việt hay nói \"format lại máy\" = reformat (the computer)."
+}

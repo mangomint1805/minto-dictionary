@@ -1,0 +1,80 @@
+{
+  "w": "backspace",
+  "uk": "/ˈbæk.speɪs/",
+  "us": "/ˈbæk.speɪs/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: backspaces",
+      "senses": [
+        {
+          "gw": "KEY",
+          "gram": "[C usually singular]",
+          "def": "the key on a computer keyboard that you press to move back and delete the character before the cursor",
+          "vi": "phím xoá lùi (Backspace)",
+          "ex": [
+            {
+              "en": "Press backspace to delete the last letter.",
+              "vi": "Nhấn phím Backspace để xoá chữ cuối."
+            },
+            {
+              "en": "My backspace key is broken, so I can't fix typos.",
+              "vi": "Phím xoá lùi của mình bị hỏng nên không sửa lỗi gõ được."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + backspace",
+              "w": [
+                "press",
+                "hit",
+                "hold down"
+              ]
+            },
+            {
+              "t": "backspace + danh từ",
+              "w": [
+                "key",
+                "button"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "backspaced, backspaced, backspacing",
+      "senses": [
+        {
+          "gw": "DELETE",
+          "gram": "[I]",
+          "def": "to move back and delete text by pressing the backspace key",
+          "vi": "xoá lùi (bằng phím Backspace)",
+          "ex": [
+            {
+              "en": "She typed a reply, then backspaced and deleted it.",
+              "vi": "Cô ấy gõ một câu trả lời rồi xoá lùi hết."
+            },
+            {
+              "en": "Backspace over the mistake and type it again.",
+              "vi": "Xoá lùi chỗ sai rồi gõ lại."
+            }
+          ],
+          "pat": [
+            "backspace over sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "space (n)",
+    "delete (v)"
+  ],
+  "syn": [
+    "delete"
+  ],
+  "opp": [],
+  "note": "So sánh: Backspace xoá ký tự bên TRÁI con trỏ, còn Delete (Del) xoá ký tự bên PHẢI con trỏ."
+}

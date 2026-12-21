@@ -1,0 +1,70 @@
+{
+  "w": "breakpoint",
+  "uk": "/ˈbreɪk.pɔɪnt/",
+  "us": "/ˈbreɪk.pɔɪnt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: breakpoints",
+      "senses": [
+        {
+          "gw": "IN PROGRAMMING",
+          "gram": "[C]",
+          "def": "a place in a computer program where you make it stop running so you can check for problems",
+          "vi": "điểm dừng (khi gỡ lỗi chương trình)",
+          "ex": [
+            {
+              "en": "Set a breakpoint on line 20 and run the code again.",
+              "vi": "Đặt điểm dừng ở dòng 20 rồi chạy lại code."
+            },
+            {
+              "en": "The program paused at the breakpoint.",
+              "vi": "Chương trình tạm dừng tại điểm dừng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + breakpoint",
+              "w": [
+                "set",
+                "add",
+                "remove",
+                "hit"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN WEB DESIGN",
+          "gram": "[C]",
+          "def": "a screen width at which a website changes its layout",
+          "vi": "điểm ngắt (độ rộng màn hình mà bố cục web thay đổi)",
+          "ex": [
+            {
+              "en": "At the mobile breakpoint, the menu turns into a button.",
+              "vi": "Ở điểm ngắt cho điện thoại, thanh menu biến thành một nút."
+            }
+          ]
+        },
+        {
+          "gw": "LIMIT",
+          "gram": "[C]",
+          "def": "a point at which something changes or can no longer continue",
+          "vi": "điểm giới hạn, điểm bước ngoặt",
+          "ex": [
+            {
+              "en": "The team reached a breakpoint after months of overtime.",
+              "vi": "Cả nhóm đã chạm tới giới hạn sau nhiều tháng tăng ca."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "breaking point (nghĩa giới hạn)"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ lập trình và thiết kế web (responsive design). Nghĩa \"giới hạn chịu đựng\" thì người bản ngữ hay nói breaking point hơn. Trong tennis, \"break point\" (hai chữ) là điểm có thể bẻ game giao bóng của đối thủ."
+}

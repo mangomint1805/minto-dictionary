@@ -1,0 +1,44 @@
+{
+  "w": "specular",
+  "uk": "/ˈspek.jə.lər/",
+  "us": "/ˈspek.jə.lɚ/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "LIKE A MIRROR",
+          "def": "(technical) connected with reflecting light like a mirror",
+          "vi": "(kỹ thuật) phản xạ gương, phản chiếu như gương",
+          "ex": [
+            {
+              "en": "Specular reflection happens on smooth surfaces like glass.",
+              "vi": "Phản xạ gương xảy ra trên bề mặt nhẵn như kính."
+            },
+            {
+              "en": "Turn down the specular setting to make the material look less shiny.",
+              "vi": "Giảm thông số specular để vật liệu trông bớt bóng."
+            }
+          ],
+          "col": [
+            {
+              "t": "specular + danh từ",
+              "w": [
+                "reflection",
+                "highlight",
+                "map",
+                "surface"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "diffuse"
+  ],
+  "note": "Thuật ngữ vật lý (quang học) và đồ họa 3D/game: specular highlight = điểm sáng bóng trên bề mặt. Đừng nhầm với spectacular (ngoạn mục)."
+}

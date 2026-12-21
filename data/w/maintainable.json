@@ -1,0 +1,63 @@
+{
+  "w": "maintainable",
+  "uk": "/meɪnˈteɪ.nə.bəl/",
+  "us": "/meɪnˈteɪ.nə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "EASY TO KEEP",
+          "def": "able to be kept in good condition or continued at the same level",
+          "vi": "có thể duy trì được, dễ bảo trì",
+          "ex": [
+            {
+              "en": "We need a budget that is maintainable over five years.",
+              "vi": "Chúng ta cần một ngân sách có thể duy trì được trong năm năm."
+            },
+            {
+              "en": "Clean code is easier to read and more maintainable.",
+              "vi": "Mã nguồn gọn gàng dễ đọc hơn và dễ bảo trì hơn."
+            },
+            {
+              "en": "Is this speed maintainable for a whole marathon?",
+              "vi": "Tốc độ này có giữ được suốt một cuộc marathon không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + maintainable",
+              "w": [
+                "easily",
+                "highly",
+                "more"
+              ]
+            },
+            {
+              "t": "maintainable + danh từ",
+              "w": [
+                "code",
+                "system",
+                "pace",
+                "level"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "maintain (v)",
+    "maintenance (n)",
+    "maintainability (n)"
+  ],
+  "syn": [
+    "sustainable",
+    "manageable"
+  ],
+  "opp": [
+    "unsustainable"
+  ],
+  "note": "Hay gặp trong ngành phần mềm (maintainable code = mã dễ bảo trì). Chú ý chính tả: maintain → maintainable (giữ ai), nhưng danh từ là maintenance (không phải \"maintainance\")."
+}

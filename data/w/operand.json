@@ -1,0 +1,36 @@
+{
+  "w": "operand",
+  "uk": "/ˈɒp.ər.ænd/",
+  "us": "/ˈɑː.pɚ.ænd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: operands",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "(specialized) a number or value that a mathematical or computer operation is done on",
+          "vi": "toán hạng",
+          "ex": [
+            {
+              "en": "In 3 + 5, the numbers 3 and 5 are the operands.",
+              "vi": "Trong 3 + 5, hai số 3 và 5 là các toán hạng."
+            },
+            {
+              "en": "The instruction takes two operands.",
+              "vi": "Lệnh này nhận hai toán hạng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "operator (n)",
+    "operation (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ toán, lập trình: operator (toán tử, như +, ×) tác động lên operand (toán hạng)."
+}

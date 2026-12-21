@@ -1,0 +1,36 @@
+{
+  "w": "regex",
+  "uk": "/ˈreɡ.eks/",
+  "us": "/ˈreɡ.eks/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: regular expression; cách đọc: thành từ /ˈreɡ.eks/ (cũng có người đọc /ˈredʒ.eks/)",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C or U]",
+          "def": "short for 'regular expression'; a pattern of characters used to search for or match text in computer programs",
+          "vi": "biểu thức chính quy (mẫu ký tự dùng để tìm, khớp chuỗi trong lập trình)",
+          "ex": [
+            {
+              "en": "I wrote a regex to check email addresses.",
+              "vi": "Tôi viết một biểu thức chính quy để kiểm tra địa chỉ email."
+            },
+            {
+              "en": "Use regex to find all the phone numbers in the file.",
+              "vi": "Dùng regex để tìm mọi số điện thoại trong tệp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "regexp (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "regex = regular expression, thuật ngữ lập trình. Đọc thành từ \"réc-ghéc\" /ˈreɡ.eks/ hoặc /ˈredʒ.eks/. Dùng trong tài liệu kỹ thuật, chat giữa lập trình viên; văn trang trọng viết đầy đủ regular expression. Số nhiều: regexes."
+}

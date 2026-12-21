@@ -1,0 +1,47 @@
+{
+  "w": "subtractive",
+  "uk": "/səbˈtræk.tɪv/",
+  "us": "/səbˈtræk.tɪv/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TAKING AWAY",
+          "def": "involving taking something away, or making something by removing parts",
+          "vi": "mang tính trừ đi, bớt đi (bằng cách loại bỏ)",
+          "ex": [
+            {
+              "en": "Carving wood is a subtractive process.",
+              "vi": "Khắc gỗ là quá trình tạo hình bằng cách bớt vật liệu."
+            },
+            {
+              "en": "Subtractive colour mixing is used in printing.",
+              "vi": "Pha màu trừ được dùng trong in ấn."
+            }
+          ],
+          "col": [
+            {
+              "t": "subtractive + danh từ",
+              "w": [
+                "process",
+                "manufacturing",
+                "colour",
+                "method"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "subtract (v)",
+    "subtraction (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "additive"
+  ],
+  "note": "Đi cặp với additive: subtractive manufacturing (gia công cắt gọt) ≠ additive manufacturing (in 3D). Màu trừ (CMY, in ấn) ≠ màu cộng (RGB, màn hình)."
+}

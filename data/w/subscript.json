@@ -1,0 +1,51 @@
+{
+  "w": "subscript",
+  "uk": "/ˈsʌb.skrɪpt/",
+  "us": "/ˈsʌb.skrɪpt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subscripts",
+      "senses": [
+        {
+          "gw": "SMALL TEXT",
+          "gram": "[C or U]",
+          "def": "a letter, number or symbol written slightly below and smaller than the normal line of writing",
+          "vi": "chỉ số dưới (chữ/số nhỏ viết thấp hơn dòng chữ)",
+          "ex": [
+            {
+              "en": "In H₂O, the 2 is written as a subscript.",
+              "vi": "Trong H₂O, số 2 được viết dưới dạng chỉ số dưới."
+            },
+            {
+              "en": "You can add a subscript in Word by pressing Ctrl and =.",
+              "vi": "Bạn có thể gõ chỉ số dưới trong Word bằng cách nhấn Ctrl và =."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WRITTEN BELOW",
+          "def": "written slightly below the normal line of writing",
+          "vi": "viết ở dạng chỉ số dưới",
+          "ex": [
+            {
+              "en": "Use subscript numbers in chemical formulas.",
+              "vi": "Dùng số chỉ số dưới trong công thức hóa học."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "superscript"
+  ],
+  "note": "Đối lập: superscript (chỉ số trên, như số mũ x²). Trong lập trình, subscript còn chỉ chỉ số mảng (array[3])."
+}

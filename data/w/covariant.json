@@ -1,0 +1,47 @@
+{
+  "w": "covariant",
+  "uk": "/ˌkəʊˈveə.ri.ənt/",
+  "us": "/ˌkoʊˈver.i.ənt/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(mathematics, physics) changing in the same way as another quantity when conditions change",
+          "vi": "hiệp biến",
+          "ex": [
+            {
+              "en": "The equations are written in a covariant form.",
+              "vi": "Các phương trình được viết dưới dạng hiệp biến."
+            },
+            {
+              "en": "Covariant vectors change with the coordinate system.",
+              "vi": "Vectơ hiệp biến thay đổi theo hệ tọa độ."
+            }
+          ],
+          "col": [
+            {
+              "t": "covariant + danh từ",
+              "w": [
+                "form",
+                "vector",
+                "derivative"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "covariance (n)",
+    "vary (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "contravariant",
+    "invariant"
+  ],
+  "note": "Thuật ngữ toán, vật lý, lập trình (kiểu dữ liệu covariant). Khác covariance trong thống kê (hiệp phương sai)."
+}

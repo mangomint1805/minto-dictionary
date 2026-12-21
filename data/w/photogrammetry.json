@@ -1,0 +1,45 @@
+{
+  "w": "photogrammetry",
+  "uk": "/ˌfəʊ.təʊˈɡræm.ə.tri/",
+  "us": "/ˌfoʊ.t̬oʊˈɡræm.ə.tri/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MEASURING WITH PHOTOS",
+          "gram": "[U]",
+          "def": "the use of many photographs to measure things or to make maps or 3D models",
+          "vi": "phép đo ảnh, quang trắc (dùng nhiều ảnh chụp để đo đạc, vẽ bản đồ hoặc dựng mô hình 3D)",
+          "ex": [
+            {
+              "en": "We scanned the statue with photogrammetry to make a 3D model.",
+              "vi": "Chúng tôi quét bức tượng bằng phép đo ảnh để dựng mô hình 3D."
+            },
+            {
+              "en": "Drones and photogrammetry are used to map the construction site.",
+              "vi": "Máy bay không người lái và phép đo ảnh được dùng để lập bản đồ công trường."
+            }
+          ],
+          "col": [
+            {
+              "t": "photogrammetry + danh từ",
+              "w": [
+                "software",
+                "scan",
+                "model",
+                "survey"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "photogrammetric (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trong làm game/3D, photogrammetry là kỹ thuật chụp vật thật từ nhiều góc rồi phần mềm ghép thành mô hình 3D có texture thật."
+}

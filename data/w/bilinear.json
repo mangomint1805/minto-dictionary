@@ -1,0 +1,44 @@
+{
+  "w": "bilinear",
+  "uk": "/baɪˈlɪn.i.ər/",
+  "us": "/baɪˈlɪn.i.ɚ/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(mathematics) having two variables, where the result changes in a straight-line way with each one separately",
+          "vi": "song tuyến tính",
+          "ex": [
+            {
+              "en": "A bilinear form takes two vectors and gives a number.",
+              "vi": "Một dạng song tuyến tính nhận hai vectơ và cho ra một số."
+            },
+            {
+              "en": "The image was resized using bilinear interpolation.",
+              "vi": "Ảnh được thay đổi kích thước bằng phép nội suy song tuyến tính."
+            }
+          ],
+          "col": [
+            {
+              "t": "bilinear + danh từ",
+              "w": [
+                "form",
+                "map",
+                "interpolation",
+                "filtering"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "linear (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ toán và xử lý ảnh/đồ họa. \"Bilinear filtering\" hay thấy trong cài đặt đồ họa game."
+}

@@ -1,0 +1,39 @@
+{
+  "w": "centroid",
+  "uk": "/ˈsen.trɔɪd/",
+  "us": "/ˈsen.trɔɪd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: centroids",
+      "senses": [
+        {
+          "gw": "CENTRE POINT",
+          "gram": "[C]",
+          "def": "(technical) the centre point of a shape or of a group of points; in a triangle, the point where the three lines from each corner to the middle of the opposite side meet",
+          "vi": "(toán) trọng tâm (của hình, của tập điểm)",
+          "ex": [
+            {
+              "en": "Find the centroid of the triangle ABC.",
+              "vi": "Tìm trọng tâm của tam giác ABC."
+            },
+            {
+              "en": "The algorithm moves each centroid to the middle of its cluster.",
+              "vi": "Thuật toán dời mỗi tâm cụm về giữa cụm của nó."
+            }
+          ],
+          "pat": [
+            "the centroid of sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "centre of mass",
+    "barycentre"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ toán học, vật lý và học máy (k-means: mỗi cụm có một centroid = tâm cụm). Trọng tâm tam giác = centroid; trực tâm = orthocentre; tâm đường tròn ngoại tiếp = circumcentre."
+}

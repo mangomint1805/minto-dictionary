@@ -1,0 +1,49 @@
+{
+  "w": "assignee",
+  "uk": "/ˌæs.aɪˈniː/",
+  "us": "/ˌæs.əˈniː/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: assignees",
+      "senses": [
+        {
+          "gw": "PERSON GIVEN A TASK",
+          "gram": "[C]",
+          "def": "a person who has been given a job or task to do",
+          "vi": "người được giao việc, người phụ trách",
+          "ex": [
+            {
+              "en": "Each ticket in the system has one assignee.",
+              "vi": "Mỗi phiếu công việc trong hệ thống có một người phụ trách."
+            },
+            {
+              "en": "Change the assignee if you can't finish the task.",
+              "vi": "Hãy đổi người được giao nếu bạn không làm xong việc."
+            }
+          ]
+        },
+        {
+          "gw": "LAW",
+          "gram": "[C]",
+          "def": "(law) a person to whom a right or property is legally given",
+          "vi": "người được chuyển nhượng (quyền, tài sản)",
+          "ex": [
+            {
+              "en": "The patent was transferred to the assignee.",
+              "vi": "Bằng sáng chế đã được chuyển cho bên nhận chuyển nhượng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "assign (v)",
+    "assignment (n)",
+    "assignor (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Đuôi -ee chỉ người nhận hành động (employee, trainee, interviewee). Hay gặp trong phần mềm quản lý công việc (Jira, Trello) và văn bản pháp lý."
+}
