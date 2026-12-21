@@ -23,6 +23,19 @@
               "en": "I have two aces in my hand.",
               "vi": "Tôi có hai con át trên tay."
             }
+          ],
+          "col": [
+            {
+              "t": "ace of + danh từ",
+              "w": [
+                [
+                  "spades",
+                  "hearts",
+                  "diamonds",
+                  "clubs"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -40,6 +53,19 @@
               "en": "She's an ace at maths.",
               "vi": "Cô ấy cực giỏi toán."
             }
+          ],
+          "col": [
+            {
+              "t": "ace + danh từ",
+              "w": [
+                [
+                  "pilot",
+                  "player",
+                  "striker",
+                  "detective"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -52,6 +78,18 @@
             {
               "en": "He served twelve aces in the match.",
               "vi": "Anh ấy có mười hai cú ace trong trận đấu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + ace",
+              "w": [
+                [
+                  "serve",
+                  "hit",
+                  "fire"
+                ]
+              ]
             }
           ]
         }

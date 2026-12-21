@@ -60,6 +60,29 @@
               "en": "This law was passed under the previous administration.",
               "vi": "Luật này được thông qua dưới thời chính quyền trước."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + administration",
+              "w": [
+                [
+                  "current",
+                  "previous",
+                  "new",
+                  "last"
+                ]
+              ]
+            },
+            {
+              "t": "administration + danh từ",
+              "w": [
+                [
+                  "official",
+                  "policy",
+                  "spokesperson"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -73,6 +96,19 @@
               "en": "Complaints should be sent to the administration.",
               "vi": "Khiếu nại xin gửi về ban quản lý."
             }
+          ],
+          "col": [
+            {
+              "t": "danh từ + administration",
+              "w": [
+                [
+                  "school",
+                  "hospital",
+                  "university",
+                  "college"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -85,6 +121,22 @@
             {
               "en": "The administration of the drug must be done by a nurse.",
               "vi": "Việc cho dùng thuốc phải do y tá thực hiện."
+            }
+          ],
+          "pat": [
+            "administration of sth"
+          ],
+          "col": [
+            {
+              "t": "administration of + danh từ",
+              "w": [
+                [
+                  "drugs",
+                  "medicine",
+                  "treatment",
+                  "a vaccine"
+                ]
+              ]
             }
           ]
         }

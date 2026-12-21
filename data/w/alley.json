@@ -23,6 +23,32 @@
               "en": "It's not safe to walk through dark alleys at night.",
               "vi": "Đi qua những con hẻm tối vào ban đêm không an toàn."
             }
+          ],
+          "pat": [
+            "down/up an alley"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + alley",
+              "w": [
+                [
+                  "narrow",
+                  "dark",
+                  "back",
+                  "small"
+                ]
+              ]
+            },
+            {
+              "t": "Động từ + alley",
+              "w": [
+                [
+                  "walk down",
+                  "run down",
+                  "turn into"
+                ]
+              ]
+            }
           ]
         }
       ],

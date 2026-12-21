@@ -56,6 +56,31 @@
               "en": "Young children absorb new languages very quickly.",
               "vi": "Trẻ nhỏ tiếp thu ngôn ngữ mới rất nhanh."
             }
+          ],
+          "col": [
+            {
+              "t": "absorb + danh từ",
+              "w": [
+                [
+                  "information",
+                  "knowledge",
+                  "facts",
+                  "ideas",
+                  "details"
+                ]
+              ]
+            },
+            {
+              "t": "trạng từ + absorb",
+              "w": [
+                [
+                  "quickly",
+                  "easily",
+                  "fully",
+                  "slowly"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -93,6 +118,10 @@
               "en": "The city has absorbed many nearby villages.",
               "vi": "Thành phố đã sáp nhập nhiều làng lân cận."
             }
+          ],
+          "pat": [
+            "absorb sth into sth",
+            "be absorbed into sth"
           ]
         },
         {
@@ -105,6 +134,20 @@
             {
               "en": "The company will absorb the extra costs instead of raising prices.",
               "vi": "Công ty sẽ tự gánh khoản chi phí tăng thêm thay vì tăng giá."
+            }
+          ],
+          "col": [
+            {
+              "t": "absorb + danh từ",
+              "w": [
+                [
+                  "costs",
+                  "losses",
+                  "the impact",
+                  "the shock",
+                  "price increases"
+                ]
+              ]
             }
           ]
         }
