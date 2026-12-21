@@ -50,6 +50,23 @@
               "en": "The campaign is gathering steam.",
               "vi": "Chiến dịch đang lấy đà."
             }
+          ],
+          "pat": [
+            "run out of steam",
+            "let off steam",
+            "under your own steam"
+          ],
+          "col": [
+            {
+              "t": "Động từ + steam",
+              "w": [
+                "run out of",
+                "lose",
+                "gather",
+                "pick up",
+                "let off"
+              ]
+            }
           ]
         }
       ],
@@ -93,6 +110,28 @@
               "en": "I prefer steamed vegetables.",
               "vi": "Tôi thích rau hấp hơn."
             }
+          ],
+          "pat": [
+            "steam sth for (time)"
+          ],
+          "col": [
+            {
+              "t": "steam + danh từ",
+              "w": [
+                "vegetables",
+                "fish",
+                "rice",
+                "dumplings",
+                "buns"
+              ]
+            },
+            {
+              "t": "Trạng từ + steam",
+              "w": [
+                "lightly",
+                "gently"
+              ]
+            }
           ]
         },
         {
@@ -105,6 +144,21 @@
             {
               "en": "A cup of coffee was steaming on the table.",
               "vi": "Tách cà phê đang bốc khói trên bàn."
+            }
+          ],
+          "pat": [
+            "steam up",
+            "sth is steaming"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + steam",
+              "w": [
+                "kettle",
+                "soup",
+                "coffee",
+                "pot"
+              ]
             }
           ]
         }

@@ -123,6 +123,20 @@
               "en": "When the clock strikes midnight, the party ends.",
               "vi": "Khi đồng hồ điểm nửa đêm, bữa tiệc kết thúc."
             }
+          ],
+          "pat": [
+            "strike + giờ"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + strike",
+              "w": [
+                "the clock",
+                "the bell",
+                "midnight",
+                "noon"
+              ]
+            }
           ]
         },
         {
@@ -139,6 +153,16 @@
             {
               "en": "She struck a match in the dark.",
               "vi": "Cô ấy quẹt diêm trong bóng tối."
+            }
+          ],
+          "col": [
+            {
+              "t": "strike + danh từ",
+              "w": [
+                "a match",
+                "a light",
+                "a lighter"
+              ]
             }
           ]
         }
@@ -255,6 +279,24 @@
             {
               "en": "The lightning strike damaged the roof.",
               "vi": "Cú sét đánh làm hỏng mái nhà."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + strike",
+              "w": [
+                "powerful",
+                "clean",
+                "first",
+                "late"
+              ]
+            },
+            {
+              "t": "Động từ + strike",
+              "w": [
+                "score with",
+                "miss with"
+              ]
             }
           ]
         }

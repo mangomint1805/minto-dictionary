@@ -82,6 +82,19 @@
               "en": "There was total silence in the room.",
               "vi": "Căn phòng im lặng tuyệt đối."
             }
+          ],
+          "col": [
+            {
+              "t": "total + danh từ",
+              "w": [
+                "disaster",
+                "failure",
+                "mess",
+                "waste of time",
+                "stranger",
+                "control"
+              ]
+            }
           ]
         }
       ]
@@ -101,6 +114,21 @@
               "en": "Sales totalled $1 million last year.",
               "vi": "Doanh số năm ngoái đạt tổng cộng 1 triệu đô."
             }
+          ],
+          "pat": [
+            "total + số/amount"
+          ],
+          "col": [
+            {
+              "t": "total + số lượng",
+              "w": [
+                "$5,000",
+                "100 people",
+                "more than …",
+                "almost …",
+                "nearly …"
+              ]
+            }
           ]
         },
         {
@@ -113,6 +141,16 @@
             {
               "en": "He totaled his dad's car.",
               "vi": "Cậu ta làm nát xe của bố."
+            }
+          ],
+          "col": [
+            {
+              "t": "total + danh từ",
+              "w": [
+                "a car",
+                "the car",
+                "your car"
+              ]
             }
           ]
         }

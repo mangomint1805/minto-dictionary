@@ -81,6 +81,20 @@
               "en": "The strings played the opening tune.",
               "vi": "Bộ dây chơi giai điệu mở đầu."
             }
+          ],
+          "pat": [
+            "the strings"
+          ],
+          "col": [
+            {
+              "t": "string + danh từ",
+              "w": [
+                "section",
+                "quartet",
+                "orchestra",
+                "player"
+              ]
+            }
           ]
         },
         {
@@ -148,6 +162,17 @@
             {
               "en": "Type the search string into the box.",
               "vi": "Gõ chuỗi tìm kiếm vào ô."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + string",
+              "w": [
+                "empty",
+                "text",
+                "search",
+                "long"
+              ]
             }
           ]
         }

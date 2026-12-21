@@ -23,6 +23,31 @@
               "en": "Try turning the subtitles off to practise your listening.",
               "vi": "Thử tắt phụ đề để luyện nghe."
             }
+          ],
+          "pat": [
+            "with subtitles",
+            "in subtitles"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + subtitles",
+              "w": [
+                "English",
+                "Vietnamese",
+                "foreign",
+                "automatic"
+              ]
+            },
+            {
+              "t": "Động từ + subtitles",
+              "w": [
+                "read",
+                "turn on",
+                "turn off",
+                "add",
+                "watch with"
+              ]
+            }
           ]
         },
         {
@@ -35,6 +60,16 @@
             {
               "en": "The book's subtitle is 'A Short History of Coffee'.",
               "vi": "Tiêu đề phụ của cuốn sách là 'Lược sử cà phê'."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + subtitle",
+              "w": [
+                "have",
+                "give",
+                "add"
+              ]
             }
           ]
         }
@@ -54,6 +89,20 @@
             {
               "en": "The film has been subtitled in Vietnamese.",
               "vi": "Bộ phim đã được làm phụ đề tiếng Việt."
+            }
+          ],
+          "pat": [
+            "be subtitled in (language)"
+          ],
+          "col": [
+            {
+              "t": "subtitle + danh từ",
+              "w": [
+                "a film",
+                "a video",
+                "a show",
+                "an episode"
+              ]
             }
           ]
         }

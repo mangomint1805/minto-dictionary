@@ -60,6 +60,27 @@
               "en": "The old structure was knocked down.",
               "vi": "Công trình cũ đã bị phá bỏ."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + structure",
+              "w": [
+                "tall",
+                "wooden",
+                "steel",
+                "temporary",
+                "modern"
+              ]
+            },
+            {
+              "t": "Động từ + structure",
+              "w": [
+                "build",
+                "design",
+                "put up",
+                "support"
+              ]
+            }
           ]
         },
         {
@@ -72,6 +93,21 @@
             {
               "en": "Children need some structure in their lives.",
               "vi": "Trẻ em cần có nề nếp trong cuộc sống."
+            }
+          ],
+          "pat": [
+            "lack structure",
+            "give sth structure"
+          ],
+          "col": [
+            {
+              "t": "Động từ + structure",
+              "w": [
+                "need",
+                "lack",
+                "give",
+                "provide"
+              ]
             }
           ]
         }

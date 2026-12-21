@@ -64,6 +64,22 @@
               "en": "The building trade is doing well.",
               "vi": "Ngành xây dựng đang phát triển tốt."
             }
+          ],
+          "pat": [
+            "the + danh từ + trade",
+            "in the trade"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + trade",
+              "w": [
+                "tourist",
+                "building",
+                "fashion",
+                "drug",
+                "arms"
+              ]
+            }
           ]
         },
         {
@@ -97,6 +113,20 @@
             {
               "en": "Let's do a trade: my apple for your sandwich.",
               "vi": "Đổi nhé: táo của mình lấy bánh mì của cậu."
+            }
+          ],
+          "pat": [
+            "a trade for sth",
+            "do/make a trade"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + trade",
+              "w": [
+                "fair",
+                "good",
+                "straight"
+              ]
             }
           ]
         }
@@ -173,6 +203,20 @@
             {
               "en": "Shares were trading at $15 yesterday.",
               "vi": "Cổ phiếu được giao dịch ở mức 15 đô hôm qua."
+            }
+          ],
+          "pat": [
+            "trade at + giá"
+          ],
+          "col": [
+            {
+              "t": "trade + trạng từ",
+              "w": [
+                "higher",
+                "lower",
+                "publicly",
+                "actively"
+              ]
             }
           ]
         }

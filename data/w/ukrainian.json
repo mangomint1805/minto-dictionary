@@ -56,6 +56,24 @@
               "en": "My manager is a Ukrainian who has lived in Vietnam for ten years.",
               "vi": "Quản lý của tôi là người Ukraina đã sống ở Việt Nam mười năm."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + Ukrainian",
+              "w": [
+                "young",
+                "fellow",
+                "many"
+              ]
+            },
+            {
+              "t": "Danh từ + of Ukrainians",
+              "w": [
+                "thousands",
+                "millions",
+                "group"
+              ]
+            }
           ]
         },
         {
@@ -72,6 +90,20 @@
             {
               "en": "Ukrainian and Russian look similar but they are different languages.",
               "vi": "Tiếng Ukraina và tiếng Nga trông giống nhau nhưng là hai ngôn ngữ khác nhau."
+            }
+          ],
+          "pat": [
+            "in Ukrainian"
+          ],
+          "col": [
+            {
+              "t": "Động từ + Ukrainian",
+              "w": [
+                "speak",
+                "learn",
+                "understand",
+                "translate into"
+              ]
             }
           ]
         }

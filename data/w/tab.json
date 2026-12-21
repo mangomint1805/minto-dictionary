@@ -55,6 +55,19 @@
               "en": "Use the tab key to make the line start further in.",
               "vi": "Dùng phím Tab để thụt đầu dòng vào."
             }
+          ],
+          "pat": [
+            "press Tab"
+          ],
+          "col": [
+            {
+              "t": "Động từ + the Tab key",
+              "w": [
+                "press",
+                "hit",
+                "use"
+              ]
+            }
           ]
         },
         {
@@ -71,6 +84,23 @@
             {
               "en": "The company picked up the tab for the dinner.",
               "vi": "Công ty đã trả tiền bữa tối."
+            }
+          ],
+          "pat": [
+            "pick up the tab (for sth)",
+            "put sth on sb's tab",
+            "run a tab"
+          ],
+          "col": [
+            {
+              "t": "Động từ + tab",
+              "w": [
+                "pick up",
+                "pay",
+                "run",
+                "open",
+                "settle"
+              ]
             }
           ]
         },
@@ -89,6 +119,9 @@
               "en": "Each section of the folder has a coloured tab.",
               "vi": "Mỗi phần của bìa hồ sơ có một nhãn màu."
             }
+          ],
+          "pat": [
+            "pull/lift the tab (to open sth)"
           ]
         }
       ],

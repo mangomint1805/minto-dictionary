@@ -99,6 +99,26 @@
               "en": "I like warm tones in a picture.",
               "vi": "Tôi thích các tông màu ấm trong tranh."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + tone",
+              "w": [
+                "warm",
+                "cool",
+                "neutral",
+                "pastel",
+                "skin"
+              ]
+            },
+            {
+              "t": "Danh từ + tone",
+              "w": [
+                "skin",
+                "earth",
+                "flesh"
+              ]
+            }
           ]
         },
         {
@@ -144,6 +164,26 @@
               "en": "Changing the tone changes the meaning of the word.",
               "vi": "Đổi thanh thì nghĩa của từ thay đổi."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + tone",
+              "w": [
+                "rising",
+                "falling",
+                "high",
+                "low",
+                "level"
+              ]
+            },
+            {
+              "t": "tone + danh từ",
+              "w": [
+                "language",
+                "mark",
+                "system"
+              ]
+            }
           ]
         },
         {
@@ -161,6 +201,18 @@
               "en": "Her singing has a rich tone.",
               "vi": "Giọng hát cô ấy có âm sắc đầy đặn."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + tone",
+              "w": [
+                "rich",
+                "deep",
+                "clear",
+                "warm",
+                "bright"
+              ]
+            }
           ]
         },
         {
@@ -177,6 +229,25 @@
             {
               "en": "This cream is good for skin tone.",
               "vi": "Kem này tốt cho làn da."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + tone",
+              "w": [
+                "muscle",
+                "skin",
+                "body"
+              ]
+            },
+            {
+              "t": "Động từ + tone",
+              "w": [
+                "improve",
+                "lose",
+                "build",
+                "have good"
+              ]
             }
           ]
         }
@@ -200,6 +271,21 @@
             {
               "en": "She has a toned body.",
               "vi": "Cô ấy có thân hình săn chắc."
+            }
+          ],
+          "pat": [
+            "tone (sth) up"
+          ],
+          "col": [
+            {
+              "t": "tone + danh từ",
+              "w": [
+                "your body",
+                "your muscles",
+                "your arms",
+                "your legs",
+                "your stomach"
+              ]
             }
           ]
         }

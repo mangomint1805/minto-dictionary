@@ -51,6 +51,20 @@
               "en": "The diver came back to the surface.",
               "vi": "Thợ lặn ngoi lên mặt nước."
             }
+          ],
+          "pat": [
+            "on/below/beneath the surface (of the water)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + to the surface",
+              "w": [
+                "rise",
+                "come",
+                "float",
+                "swim"
+              ]
+            }
           ]
         },
         {
@@ -99,6 +113,18 @@
               "en": "New problems have surfaced.",
               "vi": "Những vấn đề mới đã lộ ra."
             }
+          ],
+          "col": [
+            {
+              "t": "Chủ ngữ hay gặp + surface",
+              "w": [
+                "problems",
+                "rumours",
+                "reports",
+                "evidence",
+                "doubts"
+              ]
+            }
           ]
         },
         {
@@ -111,6 +137,20 @@
             {
               "en": "The submarine surfaced.",
               "vi": "Tàu ngầm nổi lên."
+            }
+          ],
+          "pat": [
+            "surface for air"
+          ],
+          "col": [
+            {
+              "t": "Chủ ngữ hay gặp + surface",
+              "w": [
+                "submarine",
+                "whale",
+                "diver",
+                "dolphin"
+              ]
             }
           ]
         }

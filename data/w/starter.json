@@ -23,6 +23,30 @@
               "en": "Would you like a starter before your main course?",
               "vi": "Quý khách có muốn dùng món khai vị trước món chính không?"
             }
+          ],
+          "pat": [
+            "for a starter",
+            "as a starter"
+          ],
+          "col": [
+            {
+              "t": "Động từ + starter",
+              "w": [
+                "have",
+                "order",
+                "share",
+                "serve"
+              ]
+            },
+            {
+              "t": "Tính từ + starter",
+              "w": [
+                "light",
+                "cold",
+                "hot",
+                "vegetarian"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +60,16 @@
               "en": "He has been a starter in every game this season.",
               "vi": "Anh ấy đá chính ở mọi trận mùa này."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + starter",
+              "w": [
+                "regular",
+                "first-choice",
+                "usual"
+              ]
+            }
           ]
         },
         {
@@ -48,6 +82,16 @@
             {
               "en": "The car won't start — maybe the starter is broken.",
               "vi": "Xe không nổ máy — có lẽ bộ khởi động bị hỏng."
+            }
+          ],
+          "col": [
+            {
+              "t": "starter + danh từ",
+              "w": [
+                "motor",
+                "button",
+                "engine"
+              ]
             }
           ]
         }

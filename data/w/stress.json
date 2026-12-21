@@ -104,6 +104,25 @@
               "en": "The bridge can't take much more stress.",
               "vi": "Cây cầu không chịu thêm sức ép được nữa."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + stress",
+              "w": [
+                "physical",
+                "heavy",
+                "repeated"
+              ]
+            },
+            {
+              "t": "Động từ + stress",
+              "w": [
+                "put",
+                "place",
+                "reduce",
+                "cause"
+              ]
+            }
           ]
         }
       ]
@@ -147,6 +166,20 @@
             {
               "en": "Which syllable is stressed?",
               "vi": "Âm tiết nào được nhấn trọng âm?"
+            }
+          ],
+          "pat": [
+            "stress the first/second syllable"
+          ],
+          "col": [
+            {
+              "t": "stress + danh từ",
+              "w": [
+                "the first syllable",
+                "the second syllable",
+                "a word",
+                "a vowel"
+              ]
             }
           ]
         },

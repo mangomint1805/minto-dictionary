@@ -133,6 +133,27 @@
               "en": "The car left tyre tracks in the mud.",
               "vi": "Chiếc xe để lại vết bánh trên bùn."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + tracks",
+              "w": [
+                "animal",
+                "tyre",
+                "muddy",
+                "fresh",
+                "deer"
+              ]
+            },
+            {
+              "t": "Động từ + tracks",
+              "w": [
+                "leave",
+                "follow",
+                "find",
+                "cover"
+              ]
+            }
           ]
         }
       ],
@@ -181,6 +202,22 @@
             {
               "en": "Hunters tracked the deer through the forest.",
               "vi": "Thợ săn lần theo dấu con nai xuyên rừng."
+            }
+          ],
+          "pat": [
+            "track sb/sth down",
+            "track sb to somewhere"
+          ],
+          "col": [
+            {
+              "t": "track + danh từ",
+              "w": [
+                "an animal",
+                "a criminal",
+                "the suspect",
+                "a package",
+                "a parcel"
+              ]
             }
           ]
         },
