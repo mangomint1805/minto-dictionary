@@ -23,6 +23,28 @@
               "en": "The head teacher spoke at the school assembly.",
               "vi": "Thầy hiệu trưởng phát biểu trong buổi sinh hoạt toàn trường."
             }
+          ],
+          "pat": [
+            "at/in assembly"
+          ],
+          "col": [
+            {
+              "t": "Động từ + assembly",
+              "w": [
+                "attend",
+                "hold",
+                "have",
+                "go to"
+              ]
+            },
+            {
+              "t": "Danh từ/tính từ + assembly",
+              "w": [
+                "school",
+                "morning",
+                "weekly"
+              ]
+            }
           ]
         },
         {
@@ -93,6 +115,20 @@
             {
               "en": "The assembly point is in the car park.",
               "vi": "Điểm tập trung là ở bãi đỗ xe."
+            }
+          ],
+          "pat": [
+            "freedom of assembly",
+            "the right of assembly"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + assembly",
+              "w": [
+                "public",
+                "peaceful",
+                "lawful"
+              ]
             }
           ]
         }

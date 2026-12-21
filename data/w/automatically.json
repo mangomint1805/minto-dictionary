@@ -21,6 +21,18 @@
               "en": "The computer saves your work automatically.",
               "vi": "Máy tính tự động lưu bài của bạn."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + automatically",
+              "w": [
+                "turn off",
+                "update",
+                "save",
+                "open",
+                "lock"
+              ]
+            }
           ]
         },
         {
@@ -37,6 +49,16 @@
               "en": "She answered automatically.",
               "vi": "Cô ấy trả lời như cái máy."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + automatically",
+              "w": [
+                "react",
+                "respond",
+                "answer"
+              ]
+            }
           ]
         },
         {
@@ -48,6 +70,20 @@
             {
               "en": "Passing the exam doesn't automatically mean you'll get the job.",
               "vi": "Đỗ kỳ thi không đương nhiên có nghĩa là bạn sẽ có việc."
+            }
+          ],
+          "pat": [
+            "automatically qualify for sth"
+          ],
+          "col": [
+            {
+              "t": "automatically + động từ",
+              "w": [
+                "qualify",
+                "become",
+                "receive",
+                "get"
+              ]
             }
           ]
         }

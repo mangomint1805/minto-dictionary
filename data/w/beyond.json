@@ -21,6 +21,26 @@
               "en": "From the hill you can see the sea beyond the city.",
               "vi": "Từ đồi có thể thấy biển phía sau thành phố."
             }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + beyond",
+              "w": [
+                "just",
+                "far",
+                "well",
+                "somewhere"
+              ]
+            },
+            {
+              "t": "beyond + danh từ",
+              "w": [
+                "the hills",
+                "the river",
+                "the border",
+                "the horizon"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +56,25 @@
             {
               "en": "Few people plan beyond the next year.",
               "vi": "Ít người lên kế hoạch xa hơn năm tới."
+            }
+          ],
+          "col": [
+            {
+              "t": "beyond + danh từ",
+              "w": [
+                "midnight",
+                "the deadline",
+                "retirement",
+                "that"
+              ]
+            },
+            {
+              "t": "Trạng từ + beyond",
+              "w": [
+                "well",
+                "long",
+                "far"
+              ]
             }
           ]
         },
@@ -82,6 +121,10 @@
               "en": "I know nothing about him beyond his name.",
               "vi": "Ngoài cái tên ra, tôi chẳng biết gì về anh ta."
             }
+          ],
+          "pat": [
+            "nothing/little beyond sth",
+            "(not) anything beyond sth"
           ]
         }
       ],
@@ -117,6 +160,10 @@
               "en": "Plans for 2030 and beyond.",
               "vi": "Kế hoạch cho năm 2030 và những năm sau đó."
             }
+          ],
+          "pat": [
+            "… and beyond",
+            "the … beyond"
           ]
         }
       ]
