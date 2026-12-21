@@ -1,0 +1,77 @@
+{
+  "w": "adder",
+  "uk": "/ˈæd.ər/",
+  "us": "/ˈæd.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: adders",
+      "senses": [
+        {
+          "gw": "SNAKE",
+          "gram": "[C]",
+          "def": "a small poisonous snake found in Europe and northern Asia, with a dark zigzag pattern on its back",
+          "vi": "rắn vipe (rắn lục châu Âu, có hoa văn ziczac trên lưng)",
+          "ex": [
+            {
+              "en": "The adder is the only poisonous snake in Britain.",
+              "vi": "Rắn vipe là loài rắn độc duy nhất ở nước Anh."
+            },
+            {
+              "en": "A walker was bitten by an adder on the hill.",
+              "vi": "Một người đi bộ bị rắn vipe cắn trên đồi."
+            },
+            {
+              "en": "Adders like to lie in the sun on warm days.",
+              "vi": "Rắn vipe thích phơi nắng vào những ngày ấm."
+            }
+          ],
+          "col": [
+            {
+              "t": "adder + danh từ",
+              "w": [
+                "bite",
+                "venom"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "(technical) an electronic circuit or device that adds numbers",
+          "vi": "bộ cộng (mạch điện tử thực hiện phép cộng)",
+          "ex": [
+            {
+              "en": "Students built a simple adder in the electronics lab.",
+              "vi": "Sinh viên lắp một bộ cộng đơn giản trong phòng thí nghiệm điện tử."
+            },
+            {
+              "en": "A full adder adds three binary digits.",
+              "vi": "Bộ cộng đầy đủ cộng ba chữ số nhị phân."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + adder",
+              "w": [
+                "full",
+                "half",
+                "binary"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "add (v)",
+    "addition (n)"
+  ],
+  "syn": [
+    "viper"
+  ],
+  "opp": [],
+  "note": "Nghĩa con rắn hay gặp trong văn học Anh, truyện, game. Nghĩa bộ cộng gặp trong môn điện tử số, kiến trúc máy tính (half adder, full adder)."
+}

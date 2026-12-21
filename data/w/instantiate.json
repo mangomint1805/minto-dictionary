@@ -1,0 +1,66 @@
+{
+  "w": "instantiate",
+  "uk": "/ɪnˈstæn.ʃi.eɪt/",
+  "us": "/ɪnˈstæn.ʃi.eɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "instantiated, instantiated, instantiating",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[T]",
+          "def": "to create a particular object or example from a general class, especially in computer programming",
+          "vi": "tạo thể hiện (instance), khởi tạo (đối tượng) trong lập trình",
+          "ex": [
+            {
+              "en": "The program instantiates a new object for each user.",
+              "vi": "Chương trình khởi tạo một đối tượng mới cho mỗi người dùng."
+            },
+            {
+              "en": "You must instantiate the class before you can use it.",
+              "vi": "Bạn phải khởi tạo lớp trước khi dùng được nó."
+            }
+          ],
+          "pat": [
+            "instantiate sth"
+          ],
+          "col": [
+            {
+              "t": "instantiate + danh từ",
+              "w": [
+                "an object",
+                "a class",
+                "a variable",
+                "a template"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GIVE AN EXAMPLE",
+          "gram": "[T]",
+          "def": "(formal) to be or give a real example of a general idea",
+          "vi": "là ví dụ cụ thể của, cụ thể hoá (một ý tưởng chung)",
+          "ex": [
+            {
+              "en": "Her story instantiates the problems many migrants face.",
+              "vi": "Câu chuyện của cô ấy là ví dụ cụ thể cho những khó khăn mà nhiều người di cư gặp phải."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "instance (n)",
+    "instantiation (n)"
+  ],
+  "syn": [
+    "create",
+    "exemplify",
+    "embody"
+  ],
+  "opp": [],
+  "note": "Hay gặp nhất trong lập trình (lập trình hướng đối tượng). Đọc: in-STAN-shi-ây, chữ \"ti\" đọc /ʃi/."
+}

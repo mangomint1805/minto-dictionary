@@ -1,0 +1,58 @@
+{
+  "w": "maintainability",
+  "uk": "/meɪnˌteɪ.nəˈbɪl.ə.ti/",
+  "us": "/meɪnˌteɪ.nəˈbɪl.ə.t̬i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "EASY TO KEEP WORKING",
+          "gram": "[U]",
+          "def": "how easy it is to keep something, especially software or a machine, in good condition, and to fix or change it",
+          "vi": "khả năng bảo trì, tính dễ bảo trì",
+          "ex": [
+            {
+              "en": "Clean code improves the maintainability of the system.",
+              "vi": "Code sạch giúp hệ thống dễ bảo trì hơn."
+            },
+            {
+              "en": "Engineers chose the design for its low cost and good maintainability.",
+              "vi": "Các kỹ sư chọn thiết kế này vì chi phí thấp và dễ bảo trì."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + maintainability",
+              "w": [
+                "good",
+                "high",
+                "long-term",
+                "poor"
+              ]
+            },
+            {
+              "t": "Động từ + maintainability",
+              "w": [
+                "improve",
+                "increase",
+                "affect",
+                "reduce"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "maintain (v)",
+    "maintenance (n)",
+    "maintainable (adj)"
+  ],
+  "syn": [
+    "serviceability"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong lập trình và kỹ thuật. Nhấn âm \"BIL\": main-tai-na-BIL-i-ty."
+}

@@ -1,0 +1,53 @@
+{
+  "w": "recode",
+  "uk": "/ˌriːˈkəʊd/",
+  "us": "/ˌriːˈkoʊd/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "recoded, recoded, recoding",
+      "senses": [
+        {
+          "gw": "CODE AGAIN",
+          "gram": "[T]",
+          "def": "to put information into a different code or system, or to write computer code again",
+          "vi": "mã hoá lại; viết lại mã",
+          "ex": [
+            {
+              "en": "The data had to be recoded for the new software.",
+              "vi": "Dữ liệu phải được mã hoá lại cho phần mềm mới."
+            },
+            {
+              "en": "We recoded the survey answers into five groups.",
+              "vi": "Chúng tôi mã hoá lại câu trả lời khảo sát thành năm nhóm."
+            }
+          ],
+          "pat": [
+            "recode sth (as/into sth)"
+          ],
+          "col": [
+            {
+              "t": "recode + danh từ",
+              "w": [
+                "data",
+                "variables",
+                "answers",
+                "the program"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "code (n, v)",
+    "encode (v)",
+    "decode (v)"
+  ],
+  "syn": [
+    "re-encode",
+    "rewrite"
+  ],
+  "opp": []
+}

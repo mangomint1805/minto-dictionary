@@ -1,0 +1,37 @@
+{
+  "w": "eigenvector",
+  "uk": "/ˈaɪ.ɡənˌvek.tər/",
+  "us": "/ˈaɪ.ɡənˌvek.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: eigenvectors",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "(mathematics) a vector that does not change direction when a particular linear change (matrix) is applied to it, only its size changes",
+          "vi": "vectơ riêng",
+          "ex": [
+            {
+              "en": "Find the eigenvectors of this matrix.",
+              "vi": "Hãy tìm các vectơ riêng của ma trận này."
+            },
+            {
+              "en": "Each eigenvector has a matching eigenvalue.",
+              "vi": "Mỗi vectơ riêng có một trị riêng tương ứng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "eigenvalue (n)",
+    "vector (n)",
+    "matrix (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ toán (đại số tuyến tính). eigen đọc /ˈaɪ.ɡən/ (AI-gần), gốc tiếng Đức nghĩa là \"riêng\"."
+}

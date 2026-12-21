@@ -1,0 +1,40 @@
+{
+  "w": "megabit",
+  "uk": "/ˈmeɡ.ə.bɪt/",
+  "us": "/ˈmeɡ.ə.bɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: megabits; viết tắt: Mb, Mbit",
+      "senses": [
+        {
+          "gw": "UNIT OF DATA",
+          "gram": "[C]",
+          "def": "a unit for measuring computer data, equal to about one million bits; often used to measure internet speed",
+          "vi": "megabit (đơn vị dữ liệu, khoảng một triệu bit)",
+          "ex": [
+            {
+              "en": "Our internet speed is 100 megabits per second.",
+              "vi": "Tốc độ mạng của chúng tôi là 100 megabit mỗi giây."
+            },
+            {
+              "en": "A megabit is one eighth of a megabyte.",
+              "vi": "Một megabit bằng một phần tám megabyte."
+            }
+          ],
+          "pat": [
+            "megabits per second (Mbps)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bit (n)",
+    "megabyte (n)",
+    "gigabit (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Đừng nhầm megabit (Mb, chữ b thường) với megabyte (MB, chữ B hoa): 1 MB = 8 Mb. Tốc độ mạng đo bằng Mbps (megabit/giây), dung lượng file đo bằng MB."
+}

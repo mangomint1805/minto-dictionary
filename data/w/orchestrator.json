@@ -1,0 +1,68 @@
+{
+  "w": "orchestrator",
+  "uk": "/ˈɔː.kɪ.streɪ.tər/",
+  "us": "/ˈɔːr.kɪ.streɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: orchestrators",
+      "senses": [
+        {
+          "gw": "ORGANIZER",
+          "gram": "[C]",
+          "def": "a person who carefully plans or organizes a complicated event or situation, often secretly",
+          "vi": "người dàn dựng, người đứng sau sắp đặt (một sự kiện, kế hoạch)",
+          "ex": [
+            {
+              "en": "Police believe he was the orchestrator of the attack.",
+              "vi": "Cảnh sát tin rằng hắn là kẻ dàn dựng vụ tấn công."
+            },
+            {
+              "en": "She was the main orchestrator of the company's comeback.",
+              "vi": "Cô ấy là người chủ chốt đứng sau sự hồi sinh của công ty."
+            }
+          ],
+          "pat": [
+            "the orchestrator of sth"
+          ]
+        },
+        {
+          "gw": "MUSIC",
+          "gram": "[C]",
+          "def": "a person who arranges music for an orchestra",
+          "vi": "người phối khí cho dàn nhạc",
+          "ex": [
+            {
+              "en": "The film's orchestrator worked closely with the composer.",
+              "vi": "Người phối khí của bộ phim làm việc sát sao với nhà soạn nhạc."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "software that controls and coordinates many automated tasks or systems",
+          "vi": "(tin học) trình điều phối, phần mềm điều phối các tác vụ/hệ thống",
+          "ex": [
+            {
+              "en": "Kubernetes is a popular container orchestrator.",
+              "vi": "Kubernetes là một trình điều phối container phổ biến."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "orchestrate (v)",
+    "orchestration (n)",
+    "orchestra (n)"
+  ],
+  "syn": [
+    "organizer",
+    "mastermind",
+    "architect"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"kẻ dàn dựng\" thường đi với việc xấu (vụ tấn công, âm mưu), nhưng cũng dùng tích cực. Nhấn âm đầu: /ˈɔː.kɪ.streɪ.tər/."
+}

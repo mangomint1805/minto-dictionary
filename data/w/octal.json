@@ -1,0 +1,63 @@
+{
+  "w": "octal",
+  "uk": "/ˈɒk.təl/",
+  "us": "/ˈɑːk.təl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BASE 8",
+          "def": "using a number system based on 8, with the digits 0 to 7",
+          "vi": "(hệ) bát phân, cơ số 8",
+          "ex": [
+            {
+              "en": "In octal, the number 8 is written as 10.",
+              "vi": "Trong hệ bát phân, số 8 được viết là 10."
+            },
+            {
+              "en": "File permissions on Linux are often written in octal, like 755.",
+              "vi": "Quyền truy cập file trên Linux thường được viết theo hệ bát phân, như 755."
+            }
+          ],
+          "col": [
+            {
+              "t": "octal + danh từ",
+              "w": [
+                "number",
+                "notation",
+                "system",
+                "digit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NUMBER SYSTEM",
+          "gram": "[U]",
+          "def": "the number system based on 8",
+          "vi": "hệ bát phân",
+          "ex": [
+            {
+              "en": "Convert this binary number to octal.",
+              "vi": "Hãy đổi số nhị phân này sang hệ bát phân."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "binary (adj)",
+    "decimal (adj)",
+    "hexadecimal (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ tin học/toán. So sánh: binary (cơ số 2), decimal (cơ số 10), hexadecimal (cơ số 16)."
+}

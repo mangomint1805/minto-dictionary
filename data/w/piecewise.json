@@ -1,0 +1,61 @@
+{
+  "w": "piecewise",
+  "uk": "/ˈpiːs.waɪz/",
+  "us": "/ˈpiːs.waɪz/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN MATHS",
+          "def": "(maths) made of separate parts, each with its own rule",
+          "vi": "(toán) từng khúc, từng đoạn",
+          "ex": [
+            {
+              "en": "A piecewise function uses different formulas for different values of x.",
+              "vi": "Hàm từng khúc dùng các công thức khác nhau cho các giá trị x khác nhau."
+            },
+            {
+              "en": "The graph is piecewise linear.",
+              "vi": "Đồ thị là tuyến tính từng đoạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "piecewise + danh từ/tính từ",
+              "w": [
+                "function",
+                "linear",
+                "continuous",
+                "defined"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "PART BY PART",
+          "def": "one part at a time",
+          "vi": "từng phần, từng bước một",
+          "ex": [
+            {
+              "en": "The data was collected piecewise over several years.",
+              "vi": "Dữ liệu được thu thập từng phần trong nhiều năm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "piecemeal",
+    "step by step"
+  ],
+  "opp": [],
+  "note": "Chủ yếu là thuật ngữ toán (piecewise function = hàm từng khúc). Văn thường hay dùng piecemeal hơn."
+}

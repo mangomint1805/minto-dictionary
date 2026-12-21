@@ -1,0 +1,44 @@
+{
+  "w": "iterator",
+  "uk": "/ˈɪt.ər.eɪ.tər/",
+  "us": "/ˈɪt̬.ə.reɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: iterators",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) an object or piece of code that lets you go through the items in a list or collection one by one",
+          "vi": "bộ lặp, con trỏ duyệt (trong lập trình)",
+          "ex": [
+            {
+              "en": "The function returns an iterator over the list.",
+              "vi": "Hàm trả về một bộ lặp duyệt qua danh sách."
+            },
+            {
+              "en": "In Python, you can use an iterator in a for loop.",
+              "vi": "Trong Python, bạn có thể dùng bộ lặp trong vòng lặp for."
+            },
+            {
+              "en": "Calling next() moves the iterator to the next item.",
+              "vi": "Gọi next() sẽ đưa bộ lặp sang phần tử tiếp theo."
+            }
+          ],
+          "pat": [
+            "an iterator over sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "iterate (v)",
+    "iteration (n)",
+    "iterative (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ chuyên ngành lập trình. Trọng âm âm đầu: Í-tơ-rây-tờ. Phân biệt iterator (đối tượng dùng để duyệt) với iterable (thứ có thể duyệt được, như list)."
+}

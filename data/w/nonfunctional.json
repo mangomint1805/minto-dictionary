@@ -1,0 +1,73 @@
+{
+  "w": "nonfunctional",
+  "uk": "/ˌnɒnˈfʌŋk.ʃən.əl/",
+  "us": "/ˌnɑːnˈfʌŋk.ʃən.əl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT WORKING",
+          "def": "not working, or not able to work as it should",
+          "vi": "không hoạt động, hỏng",
+          "ex": [
+            {
+              "en": "Half of the street lights were nonfunctional.",
+              "vi": "Một nửa số đèn đường không hoạt động."
+            },
+            {
+              "en": "The old factory machines are now nonfunctional.",
+              "vi": "Máy móc cũ trong nhà máy giờ đã hỏng hết."
+            }
+          ]
+        },
+        {
+          "gw": "FOR DECORATION",
+          "def": "not having a practical use; only for decoration",
+          "vi": "không có công dụng thực tế, chỉ để trang trí",
+          "ex": [
+            {
+              "en": "The fireplace is nonfunctional, but it looks nice.",
+              "vi": "Lò sưởi chỉ để trang trí, nhưng trông đẹp."
+            }
+          ]
+        },
+        {
+          "gw": "IN SOFTWARE",
+          "gram": "only before noun",
+          "def": "(computing) relating to how well a system works, such as speed and security, rather than what it does",
+          "vi": "phi chức năng",
+          "ex": [
+            {
+              "en": "Speed and security are nonfunctional requirements.",
+              "vi": "Tốc độ và bảo mật là các yêu cầu phi chức năng."
+            }
+          ],
+          "col": [
+            {
+              "t": "nonfunctional + danh từ",
+              "w": [
+                "requirements",
+                "testing"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "function (n, v)",
+    "functional (adj)"
+  ],
+  "syn": [
+    "broken",
+    "inoperative",
+    "out of order"
+  ],
+  "opp": [
+    "functional",
+    "working"
+  ],
+  "note": "Cũng viết non-functional (Anh-Anh hay có gạch nối)."
+}

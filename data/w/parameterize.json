@@ -1,0 +1,39 @@
+{
+  "w": "parameterize",
+  "uk": "/pəˈræm.ɪ.tər.aɪz/",
+  "us": "/pəˈræm.ə.t̬ɚ.aɪz/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "parameterized, parameterized, parameterizing; Anh-Anh: parameterise; cũng viết parametrize",
+      "senses": [
+        {
+          "gw": "USE PARAMETERS",
+          "gram": "[T]",
+          "def": "(specialized) to describe or set up something using parameters (values that can be changed), especially in computing and mathematics",
+          "vi": "tham số hoá, viết/thiết lập theo tham số",
+          "ex": [
+            {
+              "en": "We parameterized the function so it works with any file name.",
+              "vi": "Chúng tôi tham số hoá hàm để nó chạy được với bất kỳ tên tệp nào."
+            },
+            {
+              "en": "Always use parameterized queries to protect the database.",
+              "vi": "Luôn dùng truy vấn tham số hoá để bảo vệ cơ sở dữ liệu."
+            }
+          ],
+          "pat": [
+            "a parameterized query/test/model"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "parameter (n)",
+    "parameterization (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ chuyên ngành lập trình, toán. Dạng hay gặp nhất là tính từ parameterized (parameterized query = truy vấn tham số hoá, cách chống tấn công SQL injection). Anh-Anh viết -ise."
+}

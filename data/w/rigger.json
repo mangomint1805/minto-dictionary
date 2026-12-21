@@ -1,0 +1,48 @@
+{
+  "w": "rigger",
+  "uk": "/ˈrɪɡ.ər/",
+  "us": "/ˈrɪɡ.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: riggers",
+      "senses": [
+        {
+          "gw": "WORKER",
+          "gram": "[C]",
+          "def": "a person whose job is to put up and move heavy equipment, ropes, lights, scaffolding or the ropes and sails on a ship",
+          "vi": "thợ dựng giàn, thợ lắp dây cáp (sân khấu, công trường, tàu buồm)",
+          "ex": [
+            {
+              "en": "The riggers set up the stage lights before the concert.",
+              "vi": "Đội thợ dựng giàn lắp đèn sân khấu trước buổi hòa nhạc."
+            },
+            {
+              "en": "He works as a rigger on an oil platform.",
+              "vi": "Anh ấy làm thợ lắp cáp trên giàn khoan dầu."
+            }
+          ]
+        },
+        {
+          "gw": "IN 3D ANIMATION",
+          "gram": "[C]",
+          "def": "a person who builds the digital skeleton and controls that let a 3D character move",
+          "vi": "người làm rig (dựng khung xương điều khiển cho nhân vật 3D)",
+          "ex": [
+            {
+              "en": "The studio is hiring a character rigger for its new game.",
+              "vi": "Studio đang tuyển người làm rig nhân vật cho game mới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rig (v, n)",
+    "rigging (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trong ngành game, hoạt hình 3D, rigger là vị trí riêng: sau khi sculpt và làm model, rigger gắn xương để animator làm chuyển động."
+}

@@ -1,0 +1,70 @@
+{
+  "w": "extensibility",
+  "uk": "/ɪkˌsten.sɪˈbɪl.ə.ti/",
+  "us": "/ɪkˌsten.səˈbɪl.ə.t̬i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "the quality of a system or program that makes it easy to add new features later",
+          "vi": "khả năng mở rộng (của phần mềm, hệ thống)",
+          "ex": [
+            {
+              "en": "Extensibility was a key goal when we designed the framework.",
+              "vi": "Khả năng mở rộng là mục tiêu chính khi chúng tôi thiết kế framework."
+            },
+            {
+              "en": "Plugins give the editor great extensibility.",
+              "vi": "Các plugin giúp trình soạn thảo có khả năng mở rộng rất cao."
+            },
+            {
+              "en": "The new version improves the extensibility of the API.",
+              "vi": "Phiên bản mới cải thiện khả năng mở rộng của API."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + extensibility",
+              "w": [
+                "great",
+                "high",
+                "limited"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STRETCHING",
+          "gram": "[U]",
+          "def": "(technical) the ability of a material to be stretched longer",
+          "vi": "độ giãn, khả năng kéo giãn (của vật liệu)",
+          "ex": [
+            {
+              "en": "The muscle's extensibility decreases with age.",
+              "vi": "Độ giãn của cơ giảm theo tuổi tác."
+            },
+            {
+              "en": "Engineers tested the extensibility of the new fabric.",
+              "vi": "Các kỹ sư thử độ giãn của loại vải mới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "extensible (adj)",
+    "extend (v)",
+    "extension (n)"
+  ],
+  "syn": [
+    "scalability",
+    "flexibility",
+    "elasticity"
+  ],
+  "opp": [],
+  "note": "Phân biệt: extensibility = dễ thêm tính năng mới; scalability = chịu được tải lớn hơn (nhiều người dùng, dữ liệu hơn). Hay gặp trong tài liệu lập trình."
+}
