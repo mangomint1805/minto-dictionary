@@ -1,0 +1,71 @@
+{
+  "w": "emulation",
+  "uk": "/ˌem.jəˈleɪ.ʃən/",
+  "us": "/ˌem.jəˈleɪ.ʃən/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COPYING",
+          "gram": "[U]",
+          "def": "the act of trying to be like someone or something you admire",
+          "vi": "sự noi gương, sự bắt chước (người mình ngưỡng mộ)",
+          "ex": [
+            {
+              "en": "Young players often learn by emulation of their heroes.",
+              "vi": "Cầu thủ trẻ thường học bằng cách bắt chước thần tượng."
+            },
+            {
+              "en": "Her success is worthy of emulation.",
+              "vi": "Thành công của cô ấy đáng để noi theo."
+            }
+          ],
+          "pat": [
+            "in emulation of sb/sth",
+            "worthy of emulation"
+          ],
+          "lv": "C2"
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "the use of a program or device to make one computer system work like a different one",
+          "vi": "sự giả lập (máy tính, máy chơi game)",
+          "ex": [
+            {
+              "en": "The software uses emulation to run old games on a modern PC.",
+              "vi": "Phần mềm dùng giả lập để chạy game cũ trên máy tính đời mới."
+            },
+            {
+              "en": "Terminal emulation lets you connect to the old server.",
+              "vi": "Giả lập thiết bị đầu cuối giúp bạn kết nối với máy chủ cũ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + emulation",
+              "w": [
+                "console",
+                "software",
+                "hardware",
+                "terminal"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "emulate (v)",
+    "emulator (n)"
+  ],
+  "syn": [
+    "imitation",
+    "simulation"
+  ],
+  "opp": [],
+  "note": "emulator = trình giả lập (vd giả lập Android, máy game). Phân biệt: emulation (giả lập để chạy được như máy thật) và simulation (mô phỏng để nghiên cứu, luyện tập)."
+}

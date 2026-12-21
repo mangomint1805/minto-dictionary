@@ -1,0 +1,65 @@
+{
+  "w": "simplex",
+  "uk": "/ˈsɪm.pleks/",
+  "us": "/ˈsɪm.pleks/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: simplexes hoặc simplices",
+      "senses": [
+        {
+          "gw": "COLD SORE VIRUS",
+          "gram": "[U]",
+          "def": "short for herpes simplex: a virus that causes cold sores",
+          "vi": "virus herpes simplex (gây mụn rộp)",
+          "ex": [
+            {
+              "en": "Cold sores are caused by the herpes simplex virus.",
+              "vi": "Mụn rộp ở môi do virus herpes simplex gây ra."
+            }
+          ]
+        },
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "(specialized) in mathematics, the simplest shape with straight sides in any number of dimensions, e.g. a triangle",
+          "vi": "đơn hình (toán học)",
+          "ex": [
+            {
+              "en": "A triangle is a two-dimensional simplex.",
+              "vi": "Tam giác là một đơn hình hai chiều."
+            },
+            {
+              "en": "The simplex method is used to solve planning problems.",
+              "vi": "Phương pháp đơn hình được dùng để giải bài toán quy hoạch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ONE DIRECTION",
+          "gram": "only before noun",
+          "def": "(specialized) describing a communication system that sends signals in only one direction",
+          "vi": "đơn công (truyền tín hiệu một chiều)",
+          "ex": [
+            {
+              "en": "A radio broadcast is a simplex system.",
+              "vi": "Phát thanh là một hệ thống đơn công."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "duplex",
+    "complex"
+  ],
+  "note": "Từ chuyên ngành: hay gặp nhất trong \"herpes simplex\" (y khoa), \"simplex method\" (toán, kinh tế) và viễn thông (simplex ≠ duplex: truyền một chiều ≠ hai chiều)."
+}

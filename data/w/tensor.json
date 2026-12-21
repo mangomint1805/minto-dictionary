@@ -1,0 +1,52 @@
+{
+  "w": "tensor",
+  "uk": "/ˈten.sər/",
+  "us": "/ˈten.sɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tensors",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "(mathematics, physics, computing) a mathematical object that holds numbers in several dimensions, more general than a vector or matrix",
+          "vi": "tenxơ",
+          "ex": [
+            {
+              "en": "A vector is a simple kind of tensor.",
+              "vi": "Vectơ là một dạng tenxơ đơn giản."
+            },
+            {
+              "en": "Neural networks process data stored as tensors.",
+              "vi": "Mạng nơ-ron xử lý dữ liệu được lưu dưới dạng tenxơ."
+            }
+          ]
+        },
+        {
+          "gw": "MUSCLE",
+          "gram": "[C]",
+          "def": "(anatomy) a muscle that tightens or stretches a part of the body",
+          "vi": "cơ căng",
+          "ex": [
+            {
+              "en": "The tensor muscle in the ear protects it from loud sounds.",
+              "vi": "Cơ căng trong tai bảo vệ tai khỏi tiếng ồn lớn."
+            },
+            {
+              "en": "He injured a tensor muscle in his hip.",
+              "vi": "Anh ấy bị chấn thương cơ căng ở hông."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tension (n)",
+    "tense (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Gặp nhiều trong AI/học máy (TensorFlow, PyTorch). Trong lập trình, tensor thường chỉ là mảng số nhiều chiều."
+}

@@ -1,0 +1,62 @@
+{
+  "w": "invariant",
+  "uk": "/ɪnˈveə.ri.ənt/",
+  "us": "/ɪnˈver.i.ənt/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NEVER CHANGING",
+          "def": "(formal) never changing; always the same",
+          "vi": "bất biến, không thay đổi",
+          "ex": [
+            {
+              "en": "The speed of light is invariant.",
+              "vi": "Tốc độ ánh sáng là bất biến."
+            },
+            {
+              "en": "The rules remained invariant over the years.",
+              "vi": "Các quy tắc vẫn giữ nguyên qua nhiều năm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: invariants",
+      "senses": [
+        {
+          "gw": "MATHS/SCIENCE",
+          "gram": "[C]",
+          "def": "(mathematics, science) a quantity or property that does not change when other things change",
+          "vi": "(đại lượng) bất biến",
+          "ex": [
+            {
+              "en": "Energy is an important invariant in physics.",
+              "vi": "Năng lượng là một đại lượng bất biến quan trọng trong vật lý."
+            },
+            {
+              "en": "The algorithm keeps this invariant true at every step.",
+              "vi": "Thuật toán giữ cho tính bất biến này đúng ở mọi bước."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "vary (v)",
+    "invariable (adj)",
+    "invariably (adv)"
+  ],
+  "syn": [
+    "constant",
+    "unchanging"
+  ],
+  "opp": [
+    "variable"
+  ],
+  "note": "Chủ yếu dùng trong toán, vật lý, lập trình. Trong văn thường dùng invariable hoặc unchanging; invariably (adv) = luôn luôn, lúc nào cũng vậy."
+}

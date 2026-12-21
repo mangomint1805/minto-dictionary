@@ -1,0 +1,101 @@
+{
+  "w": "tether",
+  "uk": "/ˈteð.ər/",
+  "us": "/ˈteð.ɚ/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "tethered, tethered, tethering",
+      "senses": [
+        {
+          "gw": "TIE",
+          "gram": "[T]",
+          "def": "to tie an animal or object with a rope or chain so that it can only move in a small area",
+          "vi": "buộc, cột (bằng dây, xích)",
+          "ex": [
+            {
+              "en": "The goat was tethered to a tree.",
+              "vi": "Con dê bị cột vào một cái cây."
+            },
+            {
+              "en": "Tether the boat so it doesn't drift away.",
+              "vi": "Buộc thuyền lại để nó không trôi mất."
+            }
+          ],
+          "pat": [
+            "tether sth/sb to sth"
+          ]
+        },
+        {
+          "gw": "CONNECT PHONE",
+          "gram": "[I or T]",
+          "def": "to connect a device such as a laptop to a phone so that it can use the phone's internet connection",
+          "vi": "chia sẻ kết nối mạng từ điện thoại (phát hotspot)",
+          "ex": [
+            {
+              "en": "I tethered my laptop to my phone at the airport.",
+              "vi": "Tôi bắt mạng điện thoại cho laptop ở sân bay."
+            }
+          ],
+          "pat": [
+            "tether sth to sth"
+          ]
+        },
+        {
+          "gw": "LIMIT FREEDOM",
+          "gram": "[T often passive]",
+          "def": "to limit someone's freedom by keeping them attached to a place, job, etc.",
+          "vi": "trói buộc, ràng buộc",
+          "ex": [
+            {
+              "en": "I don't want to be tethered to my desk all day.",
+              "vi": "Tôi không muốn bị trói chân ở bàn làm việc cả ngày."
+            }
+          ],
+          "pat": [
+            "be tethered to sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tethers",
+      "senses": [
+        {
+          "gw": "ROPE",
+          "gram": "[C]",
+          "def": "a rope or chain used to tie an animal or object",
+          "vi": "dây buộc, dây cột",
+          "ex": [
+            {
+              "en": "The horse pulled at its tether.",
+              "vi": "Con ngựa giật mạnh sợi dây buộc."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at the end of your tether",
+          "def": "(UK) so tired, worried or annoyed that you cannot deal with a situation any more",
+          "vi": "hết chịu nổi, cùng đường",
+          "ex": "After three sleepless nights, I'm at the end of my tether."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tethering (n)"
+  ],
+  "syn": [
+    "tie",
+    "fasten",
+    "chain"
+  ],
+  "opp": [
+    "release",
+    "untie"
+  ],
+  "note": "Thành ngữ: at the end of your tether (Anh-Anh) = at the end of your rope (Anh-Mỹ) = hết chịu nổi. Th đọc /ð/ như trong \"the\"."
+}

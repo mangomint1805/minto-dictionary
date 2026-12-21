@@ -1,0 +1,83 @@
+{
+  "w": "backdoor",
+  "uk": "/ˈbæk.dɔːr/",
+  "us": "/ˈbæk.dɔːr/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SECRET",
+          "gram": "only before noun",
+          "def": "done secretly or unofficially, often in an unfair or dishonest way",
+          "vi": "ngầm, lén lút, kiểu đi cửa sau",
+          "ex": [
+            {
+              "en": "Critics called the plan a backdoor tax increase.",
+              "vi": "Giới phê bình gọi kế hoạch đó là tăng thuế trá hình."
+            },
+            {
+              "en": "They made a backdoor deal with the minister.",
+              "vi": "Họ thoả thuận ngầm với ông bộ trưởng."
+            }
+          ],
+          "col": [
+            {
+              "t": "backdoor + danh từ",
+              "w": [
+                "deal",
+                "route",
+                "way",
+                "tax",
+                "access"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: backdoors",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a hidden way of getting into a computer system or program that avoids the normal security checks",
+          "vi": "cửa hậu (lỗ hổng/lối vào ẩn trong hệ thống máy tính)",
+          "ex": [
+            {
+              "en": "Hackers installed a backdoor on the server.",
+              "vi": "Tin tặc đã cài một cửa hậu trên máy chủ."
+            },
+            {
+              "en": "The app was found to contain a secret backdoor.",
+              "vi": "Người ta phát hiện ứng dụng có một cửa hậu bí mật."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + backdoor",
+              "w": [
+                "install",
+                "create",
+                "find",
+                "close"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "back door (n)"
+  ],
+  "syn": [
+    "secret",
+    "covert",
+    "underhand"
+  ],
+  "opp": [],
+  "note": "Viết liền (backdoor) khi là tính từ hoặc thuật ngữ máy tính; viết rời \"back door\" khi là cửa sau của ngôi nhà. Thành ngữ \"through the back door\" = vào bằng cửa sau (không chính đáng). Anh-Anh đọc /ˈbæk.dɔː/."
+}

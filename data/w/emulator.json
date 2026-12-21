@@ -1,0 +1,57 @@
+{
+  "w": "emulator",
+  "uk": "/ˈem.jə.leɪ.tər/",
+  "us": "/ˈem.jə.leɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: emulators",
+      "senses": [
+        {
+          "gw": "SOFTWARE",
+          "gram": "[C]",
+          "def": "a computer program that lets one computer or device behave like a different one, for example to run old games",
+          "vi": "phần mềm giả lập, trình giả lập",
+          "ex": [
+            {
+              "en": "I play old Nintendo games on an emulator.",
+              "vi": "Tôi chơi game Nintendo cũ trên trình giả lập."
+            },
+            {
+              "en": "Developers test their apps on an Android emulator.",
+              "vi": "Lập trình viên thử ứng dụng trên trình giả lập Android."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + emulator",
+              "w": [
+                "Android",
+                "console",
+                "game",
+                "terminal"
+              ]
+            },
+            {
+              "t": "Động từ + emulator",
+              "w": [
+                "run",
+                "install",
+                "use"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "emulate (v)",
+    "emulation (n)"
+  ],
+  "syn": [
+    "simulator"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong công nghệ, game. Emulator (giả lập phần cứng/hệ máy để chạy phần mềm thật) khác simulator (mô phỏng tình huống, vd. mô phỏng lái máy bay)."
+}

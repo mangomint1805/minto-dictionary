@@ -1,0 +1,97 @@
+{
+  "w": "jailbreak",
+  "uk": "/ˈdʒeɪl.breɪk/",
+  "us": "/ˈdʒeɪl.breɪk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: jailbreaks",
+      "senses": [
+        {
+          "gw": "ESCAPE",
+          "gram": "[C]",
+          "def": "an escape from prison, especially by several people",
+          "vi": "vụ vượt ngục",
+          "ex": [
+            {
+              "en": "Three prisoners took part in the jailbreak.",
+              "vi": "Ba tù nhân đã tham gia vụ vượt ngục."
+            },
+            {
+              "en": "The film is about a daring jailbreak.",
+              "vi": "Bộ phim kể về một vụ vượt ngục táo bạo."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + jailbreak",
+              "w": [
+                "plan",
+                "attempt",
+                "stage",
+                "escape in"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEVICE",
+          "gram": "[C]",
+          "def": "a way of removing the limits that a company puts on a phone or other device, so that you can install any software",
+          "vi": "việc bẻ khoá (điện thoại, thiết bị) để cài phần mềm ngoài",
+          "ex": [
+            {
+              "en": "The latest jailbreak works on older iPhones only.",
+              "vi": "Bản bẻ khoá mới nhất chỉ chạy trên iPhone đời cũ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "jailbroke hoặc jailbreaked, jailbroken hoặc jailbreaked, jailbreaking",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "gram": "[T]",
+          "def": "to remove the limits on a phone or other device so that you can install software the maker does not allow",
+          "vi": "bẻ khoá, jailbreak (điện thoại, thiết bị)",
+          "ex": [
+            {
+              "en": "If you jailbreak your phone, the warranty may no longer be valid.",
+              "vi": "Nếu bạn bẻ khoá điện thoại, chế độ bảo hành có thể không còn hiệu lực."
+            },
+            {
+              "en": "He jailbroke his tablet to install some free apps.",
+              "vi": "Anh ấy bẻ khoá máy tính bảng để cài vài ứng dụng miễn phí."
+            }
+          ]
+        },
+        {
+          "gw": "AI",
+          "gram": "[T]",
+          "def": "to trick an AI program into ignoring its safety rules",
+          "vi": "lừa, \"bẻ khoá\" một chương trình AI để nó bỏ qua quy tắc an toàn",
+          "ex": [
+            {
+              "en": "Researchers tried to jailbreak the chatbot with clever questions.",
+              "vi": "Các nhà nghiên cứu thử bẻ khoá chatbot bằng những câu hỏi khéo léo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "jail (n)",
+    "break (v)"
+  ],
+  "syn": [
+    "prison break",
+    "escape",
+    "hack"
+  ],
+  "opp": [],
+  "note": "Nghĩa gốc là vượt ngục; nghĩa công nghệ (bẻ khoá iPhone, \"jailbreak\" AI) rất phổ biến hiện nay. Với Android người ta thường nói root (rooting) thay vì jailbreak. Quá khứ thường dùng jailbroke / jailbroken."
+}

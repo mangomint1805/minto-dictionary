@@ -1,0 +1,79 @@
+{
+  "w": "depository",
+  "uk": "/dɪˈpɒz.ɪ.tər.i/",
+  "us": "/dɪˈpɑː.zə.tɔːr.i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: depositories",
+      "senses": [
+        {
+          "gw": "STORAGE PLACE",
+          "gram": "[C]",
+          "def": "a place where things are stored and kept safe",
+          "vi": "kho lưu trữ, nơi cất giữ",
+          "ex": [
+            {
+              "en": "The old books are kept in a depository outside the city.",
+              "vi": "Sách cũ được cất trong một kho lưu trữ ngoài thành phố."
+            },
+            {
+              "en": "The bank has a night depository for after-hours deposits.",
+              "vi": "Ngân hàng có hộp gửi tiền ban đêm cho khách gửi ngoài giờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + depository",
+              "w": [
+                "book",
+                "document",
+                "night",
+                "central",
+                "legal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FINANCE",
+          "gram": "[C]",
+          "def": "a company or bank that holds money, shares or other valuable things for people",
+          "vi": "tổ chức lưu ký (tiền, chứng khoán)",
+          "ex": [
+            {
+              "en": "Shares are held electronically by a central depository.",
+              "vi": "Cổ phiếu được lưu giữ điện tử tại một trung tâm lưu ký."
+            },
+            {
+              "en": "Depository institutions accept deposits from customers.",
+              "vi": "Các tổ chức nhận tiền gửi nhận tiền gửi của khách hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "depository + danh từ",
+              "w": [
+                "institution",
+                "bank",
+                "receipt"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deposit (n, v)",
+    "depositor (n)",
+    "depot (n)"
+  ],
+  "syn": [
+    "repository",
+    "storehouse",
+    "depot"
+  ],
+  "opp": [],
+  "note": "Dễ nhầm với repository (kho chứa, cũng dùng cho kho mã nguồn) và depot (kho hàng, bến xe). Depository hay gặp trong tài chính: depository receipt = chứng chỉ lưu ký."
+}

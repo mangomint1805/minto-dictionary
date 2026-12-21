@@ -1,0 +1,77 @@
+{
+  "w": "federated",
+  "uk": "/ˈfed.ər.eɪ.tɪd/",
+  "us": "/ˈfed.ə.reɪ.t̬ɪd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "UNITED",
+          "def": "joined together into a larger group or state, while each part keeps some control over its own affairs",
+          "vi": "liên bang, liên kết, hợp nhất (mỗi phần vẫn tự quản)",
+          "ex": [
+            {
+              "en": "The Federated States of Micronesia is a country in the Pacific.",
+              "vi": "Liên bang Micronesia là một quốc gia ở Thái Bình Dương."
+            },
+            {
+              "en": "The union is a federated group of smaller unions.",
+              "vi": "Công đoàn này là một liên hiệp gồm nhiều công đoàn nhỏ hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "federated + danh từ",
+              "w": [
+                "states",
+                "union",
+                "system",
+                "network"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "def": "(specialized) describing a computer system where separate servers or services work together and share information",
+          "vi": "liên kết, phân tán (hệ thống máy tính)",
+          "ex": [
+            {
+              "en": "Mastodon is a federated social network.",
+              "vi": "Mastodon là mạng xã hội phân tán liên kết."
+            },
+            {
+              "en": "Federated login lets you use one account on many websites.",
+              "vi": "Đăng nhập liên kết cho phép dùng một tài khoản trên nhiều trang web."
+            }
+          ],
+          "col": [
+            {
+              "t": "federated + danh từ",
+              "w": [
+                "network",
+                "search",
+                "learning",
+                "identity",
+                "login"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "federate (v)",
+    "federation (n)",
+    "federal (adj)"
+  ],
+  "syn": [
+    "allied",
+    "united",
+    "confederated"
+  ],
+  "opp": [],
+  "note": "Phân biệt: federal (thuộc liên bang, như federal government) hay gặp hơn; federated nhấn mạnh việc các phần đã kết hợp lại. Trong công nghệ: federated learning, federated identity."
+}
