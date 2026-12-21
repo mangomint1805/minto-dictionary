@@ -1,0 +1,57 @@
+{
+  "w": "import tax",
+  "uk": "/ˈɪm.pɔːt ˌtæks/",
+  "us": "/ˈɪm.pɔːrt ˌtæks/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: import taxes",
+      "senses": [
+        {
+          "gw": "ON GOODS IN",
+          "gram": "[C or U]",
+          "def": "money that the government charges on goods that are brought into the country from abroad",
+          "vi": "thuế nhập khẩu",
+          "ex": [
+            {
+              "en": "The price of imported cars is high because of the import tax.",
+              "vi": "Giá xe nhập khẩu cao vì thuế nhập khẩu."
+            },
+            {
+              "en": "The government plans to cut import taxes on medical equipment.",
+              "vi": "Chính phủ dự định giảm thuế nhập khẩu với thiết bị y tế."
+            }
+          ],
+          "pat": [
+            "import tax on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + import tax",
+              "w": [
+                "pay",
+                "charge",
+                "impose",
+                "raise",
+                "cut"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "import (v)(n)",
+    "importer (n)",
+    "tax (n)(v)"
+  ],
+  "syn": [
+    "import duty",
+    "tariff",
+    "customs duty"
+  ],
+  "opp": [
+    "export tax"
+  ]
+}

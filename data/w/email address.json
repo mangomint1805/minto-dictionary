@@ -1,0 +1,48 @@
+{
+  "w": "email address",
+  "uk": "/ˈiː.meɪl əˌdres/",
+  "us": "/ˈiː.meɪl ˌæd.res/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: email addresses",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "gram": "[C]",
+          "def": "the series of letters and symbols, with @ in it, that is used to send email to a particular person",
+          "vi": "địa chỉ email",
+          "ex": [
+            {
+              "en": "Please enter a valid email address.",
+              "vi": "Vui lòng nhập một địa chỉ email hợp lệ."
+            },
+            {
+              "en": "Can I have your email address so I can send you the file?",
+              "vi": "Cho tôi xin địa chỉ email để gửi bạn tệp nhé?"
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + email address",
+              "w": [
+                "enter",
+                "give",
+                "provide",
+                "confirm",
+                "change"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "email (n, v)",
+    "address (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Đọc dấu @ là \"at\", dấu chấm là \"dot\": lan@gmail.com → \"lan at gmail dot com\". Anh-Anh cũng viết e-mail address."
+}

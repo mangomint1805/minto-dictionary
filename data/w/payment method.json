@@ -1,0 +1,57 @@
+{
+  "w": "payment method",
+  "uk": "/ˈpeɪ.mənt ˌmeθ.əd/",
+  "us": "/ˈpeɪ.mənt ˌmeθ.əd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WAY OF PAYING",
+          "gram": "[C]",
+          "def": "a way of paying for something, such as cash, card or bank transfer",
+          "vi": "phương thức thanh toán, hình thức thanh toán",
+          "ex": [
+            {
+              "en": "We accept all major payment methods, including credit cards and PayPal.",
+              "vi": "Chúng tôi chấp nhận mọi phương thức thanh toán phổ biến, kể cả thẻ tín dụng và PayPal."
+            },
+            {
+              "en": "Please choose your payment method at checkout.",
+              "vi": "Vui lòng chọn hình thức thanh toán khi thanh toán đơn hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + payment method",
+              "w": [
+                "choose",
+                "select",
+                "accept",
+                "update",
+                "add"
+              ]
+            },
+            {
+              "t": "Tính từ + payment method",
+              "w": [
+                "preferred",
+                "secure",
+                "online"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pay (v)",
+    "payment (n)"
+  ],
+  "syn": [
+    "method of payment",
+    "payment option"
+  ],
+  "opp": []
+}
