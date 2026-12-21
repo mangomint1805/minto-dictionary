@@ -1,0 +1,39 @@
+{
+  "w": "ablation",
+  "uk": "/əˈbleɪ.ʃən/",
+  "us": "/əˈbleɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MEDICAL",
+          "gram": "[C or U]",
+          "def": "(medical) the removal or destruction of body tissue, often using heat, cold or a laser",
+          "vi": "(y học) sự cắt bỏ, đốt bỏ mô (bằng nhiệt, lạnh, laser)",
+          "ex": [
+            { "en": "Doctors used ablation to treat her irregular heartbeat.", "vi": "Bác sĩ dùng phương pháp đốt điện để điều trị chứng loạn nhịp tim của cô ấy." },
+            { "en": "Laser ablation can remove small tumours without major surgery.", "vi": "Đốt laser có thể loại bỏ khối u nhỏ mà không cần đại phẫu." }
+          ],
+          "col": [
+            { "t": "Danh từ/Tính từ + ablation", "w": ["laser", "catheter", "radiofrequency", "cardiac"] }
+          ]
+        },
+        {
+          "gw": "LOSS OF MATERIAL",
+          "gram": "[U]",
+          "def": "(technical) the slow loss of ice, rock or other material from a surface, for example by melting or wearing away",
+          "vi": "(khoa học) sự hao mòn, tan mất dần lớp bề mặt (băng, đá…)",
+          "ex": [
+            { "en": "Warmer summers have increased the ablation of the glacier.", "vi": "Mùa hè ấm hơn làm sông băng tan mất nhiều hơn." },
+            { "en": "The heat shield protects the spacecraft through ablation.", "vi": "Tấm chắn nhiệt bảo vệ tàu vũ trụ bằng cách tự bào mòn dần." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["ablate (v)"],
+  "syn": ["removal", "erosion"],
+  "opp": [],
+  "note": "Thuật ngữ chuyên ngành (y khoa, địa lý, hàng không vũ trụ). Trong y khoa Việt Nam thường gọi \"đốt\" (đốt điện, đốt sóng cao tần)."
+}

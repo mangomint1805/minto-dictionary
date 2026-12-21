@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-21e4', date: '21/12/2026', title: 'Lấp từ hay gặp còn thiếu (đợt 5, phần 3)', items: [ 'Thêm 300 từ trong nhóm 30.000–50.000 từ phổ biến, như erudite, decrepit, odious, vestige, unconscionable, indomitable, usurp, sojourn, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21e3', date: '21/12/2026', title: 'Lấp từ hay gặp còn thiếu (đợt 5, phần 2)', items: [ 'Thêm 292 từ trong nhóm 30.000–50.000 từ phổ biến, như kaleidoscope, foreboding, raucous, mercurial, cognizant, bereft, consternation, epitaph, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21e2', date: '21/12/2026', title: 'Lấp từ hay gặp còn thiếu (đợt 5)', items: [ 'Thêm 290 từ trong nhóm 30.000–50.000 từ phổ biến, như erstwhile, pernicious, stalwart, opulent, innuendo, purview, chagrin, inkling, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21e1', date: '21/12/2026', title: 'Lấp từ hay gặp còn thiếu (đợt 4, phần 3)', items: [ 'Thêm 228 từ trong nhóm 20.000–50.000 từ phổ biến, như ephemeral, nefarious, untenable, tantamount, travesty, mishap, amiss, awry, có phát âm Anh–Mỹ.' ] },

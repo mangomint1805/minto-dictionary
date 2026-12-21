@@ -1,0 +1,93 @@
+{
+  "w": "loader",
+  "uk": "/ˈləʊ.dər/",
+  "us": "/ˈloʊ.dɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: loaders",
+      "senses": [
+        {
+          "gw": "MACHINE",
+          "gram": "[C]",
+          "def": "a machine or vehicle used for lifting and moving heavy things such as earth or stones",
+          "vi": "máy xúc lật, máy bốc xếp",
+          "ex": [
+            {
+              "en": "A front loader moved the sand onto the truck.",
+              "vi": "Một chiếc máy xúc lật đưa cát lên xe tải."
+            },
+            {
+              "en": "The construction company bought two new loaders.",
+              "vi": "Công ty xây dựng mua hai chiếc máy xúc mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/tính từ + loader",
+              "w": [
+                "front",
+                "wheel",
+                "skid-steer",
+                "front-end"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "a person whose job is to put goods onto or take them off vehicles, ships or planes",
+          "vi": "công nhân bốc xếp",
+          "ex": [
+            {
+              "en": "He works as a baggage loader at the airport.",
+              "vi": "Anh ấy làm công nhân bốc xếp hành lý ở sân bay."
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE TYPE",
+          "gram": "[C]",
+          "def": "front-loader / top-loader: a washing machine that you put clothes into from the front or the top",
+          "vi": "máy giặt cửa trước / cửa trên",
+          "ex": [
+            {
+              "en": "Front-loaders usually use less water than top-loaders.",
+              "vi": "Máy giặt cửa trước thường tốn ít nước hơn máy giặt cửa trên."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "a program that puts other programs or data into a computer's memory so that they can run",
+          "vi": "(tin học) trình nạp",
+          "ex": [
+            {
+              "en": "The boot loader starts the operating system.",
+              "vi": "Trình nạp khởi động sẽ khởi chạy hệ điều hành."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + loader",
+              "w": [
+                "boot",
+                "program",
+                "module"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "load (v, n)",
+    "loading (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp ở TOEIC (kho bãi, sân bay, công trường): loading dock = bến bốc dỡ hàng, loader = máy xúc hoặc người bốc xếp."
+}

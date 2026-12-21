@@ -1,0 +1,56 @@
+{
+  "w": "indenture",
+  "uk": "/ɪnˈden.tʃər/",
+  "us": "/ɪnˈden.tʃɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: indentures",
+      "senses": [
+        {
+          "gw": "WORK CONTRACT",
+          "gram": "[C or U]",
+          "def": "(old use) a written agreement that made a person work for an employer for a fixed number of years, often in exchange for travel, food or training",
+          "vi": "khế ước giao kèo làm công (thời xưa), hợp đồng học nghề",
+          "ex": [
+            { "en": "Many workers came to the colony under indenture.", "vi": "Nhiều người lao động đến thuộc địa theo khế ước làm công." },
+            { "en": "He signed an indenture to work on the farm for seven years.", "vi": "Anh ấy ký giao kèo làm việc ở nông trại trong bảy năm." }
+          ],
+          "pat": ["under indenture"]
+        },
+        {
+          "gw": "LEGAL DOCUMENT",
+          "gram": "[C]",
+          "def": "(law) a formal legal agreement, especially one about a loan or bonds",
+          "vi": "văn tự, hợp đồng pháp lý (đặc biệt về trái phiếu, khoản vay)",
+          "ex": [
+            { "en": "The bond indenture sets out the interest rate.", "vi": "Hợp đồng trái phiếu quy định lãi suất." }
+          ],
+          "col": [
+            { "t": "danh từ + indenture", "w": ["bond", "trust"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "indentured, indentured, indenturing",
+      "senses": [
+        {
+          "gw": "BIND BY CONTRACT",
+          "gram": "[T usually passive]",
+          "def": "(old use) to make someone work for an employer for a fixed time by a written agreement",
+          "vi": "ràng buộc (ai) làm công theo khế ước",
+          "ex": [
+            { "en": "He was indentured to a carpenter at the age of twelve.", "vi": "Năm mười hai tuổi cậu bị buộc theo giao kèo đi học nghề với một thợ mộc." }
+          ],
+          "pat": ["be indentured to sb"]
+        }
+      ]
+    }
+  ],
+  "fam": ["indentured (adj)"],
+  "syn": ["contract", "agreement", "apprenticeship"],
+  "opp": [],
+  "note": "Hay gặp trong bài đọc lịch sử (IELTS Reading): indentured servants/labourers = người làm công theo khế ước. Đừng nhầm với indent (thụt đầu dòng)."
+}

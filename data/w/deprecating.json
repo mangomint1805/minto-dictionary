@@ -1,0 +1,81 @@
+{
+  "w": "deprecating",
+  "uk": "/ˈdep.rə.keɪ.tɪŋ/",
+  "us": "/ˈdep.rə.keɪ.t̬ɪŋ/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DISAPPROVING",
+          "def": "(formal) showing that you do not approve of something or think it is not important",
+          "vi": "tỏ ý chê, coi nhẹ, không tán thành",
+          "ex": [
+            {
+              "en": "She gave a deprecating shrug.",
+              "vi": "Cô ấy nhún vai vẻ coi thường."
+            },
+            {
+              "en": "He spoke about his success in a deprecating way.",
+              "vi": "Anh ấy nói về thành công của mình với giọng hạ thấp."
+            }
+          ]
+        },
+        {
+          "gw": "SELF-DEPRECATING",
+          "def": "making yourself seem less important or skilful than you are, often to be funny or modest",
+          "vi": "tự giễu, tự hạ thấp mình (để khiêm tốn hoặc gây cười)",
+          "ex": [
+            {
+              "en": "Her self-deprecating humour makes the audience love her.",
+              "vi": "Lối hài hước tự giễu của cô ấy khiến khán giả yêu mến."
+            },
+            {
+              "en": "He made a few self-deprecating jokes about his cooking.",
+              "vi": "Anh ấy kể vài câu đùa tự giễu về tài nấu ăn của mình."
+            }
+          ],
+          "pat": [
+            "self-deprecating humour/jokes/remarks"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "dạng -ing của deprecate: deprecate, deprecated, deprecated, deprecating",
+      "senses": [
+        {
+          "gw": "SOFTWARE",
+          "gram": "[T]",
+          "def": "(computing) present participle of deprecate: to mark a feature of software as old and not recommended, because it will be removed later",
+          "vi": "đánh dấu lỗi thời, ngừng khuyến khích dùng (trong lập trình)",
+          "ex": [
+            {
+              "en": "The team is deprecating the old API next year.",
+              "vi": "Nhóm sẽ đánh dấu API cũ là lỗi thời vào năm sau."
+            },
+            {
+              "en": "This function is deprecated, so use the new one instead.",
+              "vi": "Hàm này đã lỗi thời, hãy dùng hàm mới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deprecate (v)",
+    "deprecation (n)",
+    "self-deprecating (adj)",
+    "self-deprecation (n)"
+  ],
+  "syn": [
+    "disparaging",
+    "modest"
+  ],
+  "opp": [
+    "boastful"
+  ],
+  "note": "Hay gặp nhất trong self-deprecating (tự giễu, tự hạ mình). Đừng nhầm deprecate (chê, coi nhẹ; đánh dấu lỗi thời) với depreciate (mất giá, giảm giá trị). Lập trình viên hay nói \"deprecated\" = đã lỗi thời, sắp bỏ."
+}

@@ -1,0 +1,46 @@
+{
+  "w": "polygraph",
+  "uk": "/ˈpɒl.i.ɡrɑːf/",
+  "us": "/ˈpɑː.li.ɡræf/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: polygraphs",
+      "senses": [
+        {
+          "gw": "LIE DETECTOR",
+          "gram": "[C]",
+          "def": "a machine that measures changes in heart rate, breathing, etc. to try to show whether someone is telling the truth",
+          "vi": "máy phát hiện nói dối",
+          "ex": [
+            { "en": "The suspect agreed to take a polygraph.", "vi": "Nghi phạm đồng ý kiểm tra bằng máy phát hiện nói dối." },
+            { "en": "Polygraph results are not always accepted in court.", "vi": "Kết quả máy phát hiện nói dối không phải lúc nào cũng được toà chấp nhận." }
+          ],
+          "col": [
+            { "t": "Động từ + polygraph", "w": ["take", "pass", "fail", "undergo"] },
+            { "t": "polygraph + danh từ", "w": ["test", "examination", "results"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "polygraphed, polygraphed, polygraphing",
+      "senses": [
+        {
+          "gw": "TEST",
+          "gram": "[T]",
+          "def": "(mainly US) to test someone with a polygraph",
+          "vi": "kiểm tra (ai) bằng máy phát hiện nói dối",
+          "ex": [
+            { "en": "All new employees were polygraphed.", "vi": "Tất cả nhân viên mới đều bị kiểm tra bằng máy phát hiện nói dối." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": ["lie detector"],
+  "opp": [],
+  "note": "Văn nói thường dùng lie detector (test). Trọng âm ở âm đầu: PO-ly-graph."
+}

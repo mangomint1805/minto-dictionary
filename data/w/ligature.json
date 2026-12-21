@@ -1,0 +1,49 @@
+{
+  "w": "ligature",
+  "uk": "/ˈlɪɡ.ə.tʃər/",
+  "us": "/ˈlɪɡ.ə.tʃɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ligatures",
+      "senses": [
+        {
+          "gw": "CORD",
+          "gram": "[C]",
+          "def": "(specialized) a thread, cord or band used to tie something tightly, for example to stop blood flowing from a blood vessel",
+          "vi": "dây buộc, chỉ thắt (trong y khoa: chỉ thắt mạch máu)",
+          "ex": [
+            { "en": "The surgeon tied a ligature around the artery.", "vi": "Bác sĩ phẫu thuật thắt một sợi chỉ quanh động mạch." },
+            { "en": "Police found ligature marks on the victim's neck.", "vi": "Cảnh sát phát hiện vết dây siết trên cổ nạn nhân." }
+          ],
+          "col": [
+            { "t": "ligature + danh từ", "w": ["mark", "point"] }
+          ]
+        },
+        {
+          "gw": "IN WRITING",
+          "gram": "[C]",
+          "def": "two or more letters joined together and printed as one character, such as æ or ﬁ",
+          "vi": "chữ ghép, ký tự nối (hai chữ cái dính liền thành một ký hiệu, vd æ)",
+          "ex": [
+            { "en": "Some fonts use a ligature for the letters f and i.", "vi": "Một số phông chữ dùng ký tự nối cho chữ f và i." },
+            { "en": "The ligature æ appears in old English texts.", "vi": "Chữ ghép æ xuất hiện trong các văn bản tiếng Anh cổ." }
+          ]
+        },
+        {
+          "gw": "IN MUSIC",
+          "gram": "[C]",
+          "def": "a curved line in written music that joins notes to be played smoothly; also, the metal band that holds the reed on a clarinet or saxophone",
+          "vi": "dấu nối, dấu luyến (trong nhạc); vòng kẹp dăm kèn (clarinet, saxophone)",
+          "ex": [
+            { "en": "Tighten the ligature so the reed does not move.", "vi": "Vặn chặt vòng kẹp để dăm kèn không bị xê dịch." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["ligate (v)", "ligament (n)"],
+  "syn": ["tie", "bond", "binding"],
+  "opp": [],
+  "note": "Từ chuyên ngành (y khoa, pháp y, in ấn, âm nhạc). ligature marks (vết dây siết) hay gặp trong phim, truyện trinh thám. Đừng nhầm với ligament (dây chằng)."
+}

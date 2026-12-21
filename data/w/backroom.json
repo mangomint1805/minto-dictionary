@@ -1,0 +1,58 @@
+{
+  "w": "backroom",
+  "uk": "/ˈbæk.ruːm/",
+  "us": "/ˈbæk.ruːm/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SECRET",
+          "gram": "only before noun",
+          "def": "done secretly by a small group of powerful people, not in public",
+          "vi": "(thoả thuận, đàm phán) ngầm, kín, sau hậu trường",
+          "ex": [
+            { "en": "The law was the result of a backroom deal between two parties.", "vi": "Đạo luật là kết quả của một thoả thuận ngầm giữa hai đảng." },
+            { "en": "Voters are tired of backroom politics.", "vi": "Cử tri đã chán kiểu chính trị đi đêm." }
+          ],
+          "col": [
+            { "t": "backroom + danh từ", "w": ["deal", "negotiations", "politics", "talks", "agreement"] }
+          ]
+        },
+        {
+          "gw": "BEHIND THE SCENES",
+          "gram": "only before noun",
+          "def": "working behind the scenes, not with customers or the public",
+          "vi": "(nhân viên, bộ phận) hậu cần, làm phía sau, không tiếp xúc khách",
+          "ex": [
+            { "en": "The backroom staff prepare all the reports.", "vi": "Nhân viên phía sau chuẩn bị tất cả các báo cáo." },
+            { "en": "The coach praised his backroom team after the win.", "vi": "HLV khen ban huấn luyện, hậu cần sau chiến thắng." }
+          ],
+          "col": [
+            { "t": "backroom + danh từ", "w": ["staff", "team", "role", "work"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "thường viết rời: back room; số nhiều: back rooms",
+      "senses": [
+        {
+          "gw": "ROOM",
+          "gram": "[C]",
+          "def": "a room at the back of a building, especially one that is private",
+          "vi": "phòng phía sau, phòng trong (của cửa hàng, quán)",
+          "ex": [
+            { "en": "The shop keeps extra stock in the back room.", "vi": "Cửa hàng để hàng dự trữ ở phòng phía sau." },
+            { "en": "They held the meeting in the backroom of a café.", "vi": "Họ họp ở phòng trong của một quán cà phê." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": ["secret", "behind-the-scenes"],
+  "opp": ["public", "open"],
+  "note": "Tính từ thường viết liền backroom (backroom deal); danh từ hay viết rời back room. Báo chí rất hay dùng \"backroom deal\" = thoả thuận ngầm, mang nghĩa tiêu cực."
+}

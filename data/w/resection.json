@@ -1,0 +1,32 @@
+{
+  "w": "resection",
+  "uk": "/rɪˈsek.ʃən/",
+  "us": "/rɪˈsek.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: resections",
+      "senses": [
+        {
+          "gw": "SURGERY",
+          "gram": "[C or U]",
+          "def": "(medical) an operation to cut out part of an organ or other body tissue",
+          "vi": "(y học) phẫu thuật cắt bỏ một phần cơ quan hoặc mô",
+          "ex": [
+            { "en": "She needed a resection of the bowel after the tumour was found.", "vi": "Bà ấy cần phẫu thuật cắt một đoạn ruột sau khi phát hiện khối u." },
+            { "en": "Liver resection is often the best treatment for this cancer.", "vi": "Cắt bỏ một phần gan thường là cách điều trị tốt nhất cho loại ung thư này." }
+          ],
+          "pat": ["resection of sth"],
+          "col": [
+            { "t": "Danh từ/Tính từ + resection", "w": ["surgical", "liver", "bowel", "lung", "partial", "complete"] },
+            { "t": "Động từ + resection", "w": ["perform", "undergo", "need"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["resect (v)"],
+  "syn": ["excision", "removal"],
+  "opp": [],
+  "note": "Thuật ngữ y khoa. Phân biệt với section (lát cắt, phần) và recession (suy thoái). Bệnh án thường ghi \"partial resection\" = cắt một phần."
+}

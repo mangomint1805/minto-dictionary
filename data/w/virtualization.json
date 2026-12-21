@@ -1,0 +1,56 @@
+{
+  "w": "virtualization",
+  "uk": "/ˌvɜː.tʃu.ə.laɪˈzeɪ.ʃən/",
+  "us": "/ˌvɝː.tʃu.ə.ləˈzeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "(computing) the use of software to create a virtual version of a computer, server or storage, so one machine can work like several",
+          "vi": "ảo hoá (máy tính)",
+          "ex": [
+            {
+              "en": "Virtualization lets us run five servers on one physical machine.",
+              "vi": "Ảo hoá cho phép chạy năm máy chủ trên một máy vật lý."
+            },
+            {
+              "en": "You need to turn on virtualization in the BIOS to use this software.",
+              "vi": "Bạn cần bật ảo hoá trong BIOS để dùng phần mềm này."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + virtualization",
+              "w": [
+                "server",
+                "storage",
+                "network",
+                "desktop",
+                "hardware"
+              ]
+            },
+            {
+              "t": "virtualization + danh từ",
+              "w": [
+                "software",
+                "technology",
+                "platform"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "virtual (adj)",
+    "virtualize (v)",
+    "virtually (adv)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Cách viết Anh-Anh: virtualisation. Thuật ngữ IT hay gặp: virtual machine (máy ảo), VM, hypervisor."
+}

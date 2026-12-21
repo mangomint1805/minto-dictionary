@@ -1,0 +1,81 @@
+{
+  "w": "transitive",
+  "uk": "/ˈtræn.sə.tɪv/",
+  "us": "/ˈtræn.sə.t̬ɪv/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "def": "a transitive verb needs an object (a noun or pronoun after it), for example 'make' in 'make a cake'",
+          "vi": "(động từ) ngoại động, cần có tân ngữ",
+          "ex": [
+            {
+              "en": "'Enjoy' is a transitive verb, so you must say 'enjoy something'.",
+              "vi": "\"Enjoy\" là ngoại động từ nên phải nói \"enjoy something\"."
+            },
+            {
+              "en": "Some verbs can be both transitive and intransitive.",
+              "vi": "Một số động từ vừa là ngoại động vừa là nội động."
+            },
+            {
+              "en": "In the dictionary, transitive verbs are marked [T].",
+              "vi": "Trong từ điển, ngoại động từ được ký hiệu là [T]."
+            }
+          ],
+          "col": [
+            {
+              "t": "transitive + danh từ",
+              "w": [
+                "verb",
+                "use",
+                "sense"
+              ]
+            }
+          ],
+          "lv": "B2"
+        },
+        {
+          "gw": "MATHS",
+          "def": "(specialized) a relation is transitive if, when A is related to B and B to C, A is also related to C",
+          "vi": "(toán học, logic) có tính bắc cầu",
+          "ex": [
+            {
+              "en": "'Is taller than' is a transitive relation.",
+              "vi": "\"Cao hơn\" là một quan hệ có tính bắc cầu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "VERB",
+          "gram": "[C]",
+          "def": "a transitive verb",
+          "vi": "ngoại động từ",
+          "ex": [
+            {
+              "en": "'Bring' is a transitive and needs an object.",
+              "vi": "\"Bring\" là ngoại động từ và cần có tân ngữ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "intransitive (adj)",
+    "transitively (adv)",
+    "transitivity (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "intransitive"
+  ],
+  "note": "Lỗi hay gặp: dùng ngoại động từ mà thiếu tân ngữ (\"I enjoyed.\" ✗ → \"I enjoyed it.\") hoặc thêm giới từ thừa (\"discuss about\" ✗ → discuss the plan; \"reach to\" ✗ → reach the station). Trong từ điển này: [T] = ngoại động, [I] = nội động."
+}

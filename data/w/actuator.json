@@ -1,0 +1,49 @@
+{
+  "w": "actuator",
+  "uk": "/ˈæk.tʃu.eɪ.tər/",
+  "us": "/ˈæk.tʃu.eɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MACHINE PART",
+          "gram": "[C]",
+          "def": "a part of a machine that makes something move or work when it receives a signal or power",
+          "vi": "bộ truyền động, cơ cấu chấp hành (bộ phận làm máy chuyển động)",
+          "ex": [
+            {
+              "en": "The robot arm is moved by electric actuators.",
+              "vi": "Cánh tay robot được điều khiển bởi các bộ truyền động điện."
+            },
+            {
+              "en": "A faulty actuator stopped the door from closing.",
+              "vi": "Bộ truyền động bị hỏng khiến cửa không đóng được."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + actuator",
+              "w": [
+                "electric",
+                "hydraulic",
+                "linear",
+                "pneumatic"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "actuate (v)",
+    "actuation (n)"
+  ],
+  "syn": [
+    "motor",
+    "drive"
+  ],
+  "opp": [],
+  "note": "Từ kỹ thuật (cơ khí, ô tô, robot). Đọc AC-chu-ây-tơ."
+}

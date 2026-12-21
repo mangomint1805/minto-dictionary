@@ -1,0 +1,45 @@
+{
+  "w": "homey",
+  "uk": "/ˈhəʊ.mi/",
+  "us": "/ˈhoʊ.mi/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "forms": "homier, homiest; cũng viết: homy",
+      "senses": [
+        {
+          "gw": "COSY",
+          "def": "(mainly US, informal) comfortable and pleasant, making you feel as if you are at home",
+          "vi": "ấm cúng, thân thuộc như ở nhà",
+          "ex": [
+            { "en": "The café has a warm, homey feel.", "vi": "Quán cà phê có cảm giác ấm áp, thân thuộc như ở nhà." },
+            { "en": "We stayed in a small, homey guesthouse in the mountains.", "vi": "Chúng tôi ở một nhà nghỉ nhỏ ấm cúng trên núi." }
+          ],
+          "col": [
+            { "t": "homey + danh từ", "w": ["feel", "atmosphere", "kitchen", "restaurant", "touch"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: homeys",
+      "senses": [
+        {
+          "gw": "FRIEND",
+          "gram": "(tiếng lóng)",
+          "tag": "slang",
+          "def": "(slang, mainly US) a close friend, or a friend from your area; another spelling of 'homie'",
+          "vi": "(tiếng lóng) bạn thân, anh em (= homie)",
+          "ex": [
+            { "en": "He's hanging out with his homeys from school.", "vi": "Cậu ấy đang tụ tập với đám anh em hồi đi học." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["home (n)", "homely (adj)", "homie (n)"],
+  "syn": ["cosy (Anh-Anh)", "cozy (Anh-Mỹ)", "homely (Anh-Anh)", "welcoming"],
+  "opp": ["cold", "unwelcoming"],
+  "note": "Bẫy Anh–Mỹ: ở Mỹ, homey = ấm cúng (khen), còn homely lại nghĩa là xấu, không ưa nhìn; ở Anh, homely = ấm cúng. Nghĩa danh từ \"bạn thân\" là tiếng lóng, thường viết homie, chỉ dùng với bạn bè, không dùng trong bài thi."
+}

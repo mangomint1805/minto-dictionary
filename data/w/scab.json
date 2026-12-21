@@ -1,0 +1,86 @@
+{
+  "w": "scab",
+  "uk": "/skæb/",
+  "us": "/skæb/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: scabs",
+      "senses": [
+        {
+          "gw": "ON A WOUND",
+          "gram": "[C]",
+          "def": "a hard, dry layer of dried blood that forms over a cut or wound as it heals",
+          "vi": "vảy (vết thương đang lành)",
+          "ex": [
+            {
+              "en": "Don't pick at the scab or the cut will take longer to heal.",
+              "vi": "Đừng cạy vảy, không thì vết đứt sẽ lâu lành hơn."
+            },
+            {
+              "en": "A scab formed on his knee after he fell off his bike.",
+              "vi": "Đầu gối cậu ấy đóng vảy sau khi ngã xe đạp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + scab",
+              "w": [
+                "pick (at)",
+                "form",
+                "fall off",
+                "scratch"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WORKER",
+          "gram": "[C]",
+          "def": "(disapproving) a worker who keeps working or takes the job of someone who is on strike",
+          "vi": "kẻ phá đình công (người vẫn đi làm hoặc làm thay khi người khác đình công)",
+          "ex": [
+            {
+              "en": "The striking workers shouted at the scabs entering the factory.",
+              "vi": "Công nhân đình công la ó những người phá đình công đi vào nhà máy."
+            },
+            {
+              "en": "The company hired scabs to keep the mines open.",
+              "vi": "Công ty thuê người làm thay để mỏ vẫn hoạt động."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "scabbed, scabbed, scabbing",
+      "senses": [
+        {
+          "gw": "FORM A SCAB",
+          "gram": "[I]",
+          "def": "(of a wound) to become covered with a scab",
+          "vi": "đóng vảy",
+          "ex": [
+            {
+              "en": "The cut scabbed over in a few days.",
+              "vi": "Vết đứt đóng vảy sau vài ngày."
+            }
+          ],
+          "pat": [
+            "scab over"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "scabby (adj)"
+  ],
+  "syn": [
+    "crust",
+    "strikebreaker"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"kẻ phá đình công\" mang tính chê bai, hơi xúc phạm. Đừng nhầm scab với scabies (bệnh ghẻ)."
+}

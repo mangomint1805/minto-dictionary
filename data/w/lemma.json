@@ -1,0 +1,40 @@
+{
+  "w": "lemma",
+  "uk": "/ˈlem.ə/",
+  "us": "/ˈlem.ə/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: lemmas hoặc lemmata",
+      "senses": [
+        {
+          "gw": "IN MATHS",
+          "gram": "[C]",
+          "def": "(specialized) a small statement that has been proved and is used to help prove a bigger, more important one",
+          "vi": "bổ đề (toán học)",
+          "ex": [
+            { "en": "We first need to prove a simple lemma.", "vi": "Trước hết ta cần chứng minh một bổ đề đơn giản." },
+            { "en": "The proof uses a well-known lemma from geometry.", "vi": "Phép chứng minh dùng một bổ đề nổi tiếng trong hình học." }
+          ],
+          "col": [
+            { "t": "Động từ + lemma", "w": ["prove", "use", "apply", "state"] }
+          ]
+        },
+        {
+          "gw": "IN LANGUAGE",
+          "gram": "[C]",
+          "def": "(specialized) the basic form of a word that you look up in a dictionary, for example 'go' for 'went', 'gone' and 'going'",
+          "vi": "dạng gốc của từ (mục từ tra trong từ điển)",
+          "ex": [
+            { "en": "'Run' is the lemma of 'ran' and 'running'.", "vi": "\"Run\" là dạng gốc của \"ran\" và \"running\"." },
+            { "en": "The dictionary has about 35,000 lemmas.", "vi": "Cuốn từ điển có khoảng 35.000 mục từ gốc." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["lemmatize (v)", "dilemma (n)"],
+  "syn": ["headword", "proposition"],
+  "opp": [],
+  "note": "Từ chuyên ngành toán học và ngôn ngữ học. Đừng nhầm với dilemma (tình thế khó xử)."
+}

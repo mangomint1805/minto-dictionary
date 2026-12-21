@@ -1,0 +1,51 @@
+{
+  "w": "conjugation",
+  "uk": "/ˌkɒn.dʒəˈɡeɪ.ʃən/",
+  "us": "/ˌkɑːn.dʒəˈɡeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: conjugations",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "gram": "[C or U]",
+          "def": "the way a verb changes its form to show tense, person, number, etc.; or a list of these forms",
+          "vi": "sự chia động từ; bảng chia động từ",
+          "ex": [
+            { "en": "English verb conjugation is easier than French.", "vi": "Chia động từ tiếng Anh dễ hơn tiếng Pháp." },
+            { "en": "Learn the conjugation of 'to be' first: am, is, are, was, were.", "vi": "Hãy học cách chia động từ \"to be\" trước: am, is, are, was, were." },
+            { "en": "The app shows full conjugation tables for every verb.", "vi": "Ứng dụng hiển thị bảng chia đầy đủ cho mọi động từ." }
+          ],
+          "pat": ["the conjugation of sth"],
+          "col": [
+            { "t": "conjugation + danh từ", "w": ["table", "chart", "rule", "pattern"] },
+            { "t": "Tính từ + conjugation", "w": ["regular", "irregular", "verb"] }
+          ]
+        },
+        {
+          "gw": "GROUP OF VERBS",
+          "gram": "[C]",
+          "def": "a group of verbs that change their forms in the same way",
+          "vi": "nhóm động từ chia giống nhau",
+          "ex": [
+            { "en": "Latin verbs are divided into four conjugations.", "vi": "Động từ tiếng Latinh được chia thành bốn nhóm." }
+          ]
+        },
+        {
+          "gw": "JOINING",
+          "gram": "[U]",
+          "def": "(specialized) the joining of two things, for example two cells in biology",
+          "vi": "sự tiếp hợp, sự kết hợp (sinh học, hoá học)",
+          "ex": [
+            { "en": "Bacteria can share genes through conjugation.", "vi": "Vi khuẩn có thể trao đổi gen qua quá trình tiếp hợp." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["conjugate (v)", "conjugal (adj)"],
+  "syn": ["inflection"],
+  "opp": [],
+  "note": "Đừng nhầm conjugation (chia động từ) với conjunction (liên từ: and, but, because). Động từ: conjugate a verb = chia động từ."
+}

@@ -1,0 +1,81 @@
+{
+  "w": "ruck",
+  "uk": "/rʌk/",
+  "us": "/rʌk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rucks",
+      "senses": [
+        {
+          "gw": "IN RUGBY",
+          "gram": "[C]",
+          "def": "in rugby, a group of players from both teams pushing against each other to win the ball when it is on the ground",
+          "vi": "(bóng bầu dục) pha tranh bóng tập thể khi bóng nằm trên sân",
+          "ex": [
+            { "en": "He won the ball at the ruck and passed it quickly.", "vi": "Anh ấy giành được bóng trong pha tranh bóng và chuyền nhanh." },
+            { "en": "The forwards were strong in the rucks all game.", "vi": "Hàng tiền đạo chơi rất mạnh trong các pha tranh bóng suốt trận." }
+          ]
+        },
+        {
+          "gw": "CROWD",
+          "gram": "[C]",
+          "def": "a crowd of people pushed close together, or a fight among a group of people",
+          "vi": "đám đông chen chúc; vụ ẩu đả lộn xộn",
+          "ex": [
+            { "en": "A ruck broke out between the two sets of fans.", "vi": "Một vụ ẩu đả nổ ra giữa hai nhóm cổ động viên." }
+          ]
+        },
+        {
+          "gw": "ORDINARY PEOPLE",
+          "gram": "[S]",
+          "def": "(literary) ordinary people or things, not special or successful ones",
+          "vi": "(văn chương) số đông tầm thường, đám đông bình thường",
+          "ex": [
+            { "en": "Her talent lifted her out of the ruck of young singers.", "vi": "Tài năng giúp cô vượt lên khỏi đám đông ca sĩ trẻ." }
+          ],
+          "pat": ["the ruck (of sth)"]
+        },
+        {
+          "gw": "FOLD",
+          "gram": "[C]",
+          "def": "a fold or crease in cloth",
+          "vi": "nếp nhăn, nếp gấp (trên vải)",
+          "ex": [
+            { "en": "There was a ruck in the carpet and I tripped.", "vi": "Thảm bị gợn lên một nếp và tôi vấp ngã." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "rucked, rucked, rucking",
+      "senses": [
+        {
+          "gw": "FOLD",
+          "gram": "[I or T]",
+          "def": "to form folds or lines, or to make cloth do this",
+          "vi": "nhăn lại, xô lên (vải); làm nhàu",
+          "ex": [
+            { "en": "Her skirt had rucked up when she sat down.", "vi": "Váy cô ấy bị xô lên khi cô ngồi xuống." },
+            { "en": "The sheet keeps rucking up at the bottom of the bed.", "vi": "Ga giường cứ bị nhăn dúm ở cuối giường." }
+          ],
+          "pat": ["ruck up", "ruck sth up"]
+        },
+        {
+          "gw": "IN RUGBY",
+          "gram": "[I]",
+          "def": "to take part in a ruck in rugby",
+          "vi": "(bóng bầu dục) tham gia tranh bóng tập thể",
+          "ex": [
+            { "en": "He's very good at rucking and tackling.", "vi": "Anh ấy rất giỏi tranh bóng và vào bóng." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["rucksack (n)"],
+  "syn": ["crease", "fold", "scrum"],
+  "opp": [],
+  "note": "Nghĩa phổ biến nhất là trong bóng bầu dục (rugby). Phân biệt ruck (tranh bóng khi bóng nằm đất) với scrum (đội hình xô ép cố định) và maul (tranh bóng khi bóng đang được cầm)."
+}

@@ -1,0 +1,69 @@
+{
+  "w": "permutation",
+  "uk": "/ˌpɜː.mjʊˈteɪ.ʃən/",
+  "us": "/ˌpɝː.mjəˈteɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: permutations",
+      "senses": [
+        {
+          "gw": "ARRANGEMENT",
+          "gram": "[C]",
+          "def": "one of the different ways in which a set of things can be arranged or combined",
+          "vi": "cách sắp xếp, cách kết hợp (một trong nhiều cách)",
+          "ex": [
+            {
+              "en": "We tried every permutation of the team, but nothing worked.",
+              "vi": "Chúng tôi đã thử đủ mọi cách sắp xếp đội hình nhưng không cách nào hiệu quả."
+            },
+            {
+              "en": "There are endless permutations of these five colours.",
+              "vi": "Năm màu này có thể phối với nhau theo vô số cách."
+            }
+          ],
+          "pat": [
+            "permutation of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + permutation",
+              "w": [
+                "possible",
+                "different",
+                "every",
+                "endless"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN MATHS",
+          "gram": "[C]",
+          "def": "(specialized) in mathematics, an ordered arrangement of a set of items",
+          "vi": "hoán vị (toán học)",
+          "ex": [
+            {
+              "en": "The letters A, B and C have six permutations.",
+              "vi": "Ba chữ A, B, C có sáu hoán vị."
+            },
+            {
+              "en": "Calculate the number of permutations of eight objects.",
+              "vi": "Hãy tính số hoán vị của tám vật."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "permute (v)"
+  ],
+  "syn": [
+    "combination",
+    "arrangement",
+    "variation"
+  ],
+  "opp": [],
+  "note": "Trong toán: permutation = hoán vị (có thứ tự), combination = tổ hợp (không tính thứ tự). Trọng âm: per-mu-TA-tion."
+}

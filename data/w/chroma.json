@@ -1,0 +1,38 @@
+{
+  "w": "chroma",
+  "uk": "/ˈkrəʊ.mə/",
+  "us": "/ˈkroʊ.mə/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COLOUR",
+          "gram": "[U]",
+          "def": "(specialized) how pure or strong a colour is",
+          "vi": "độ thuần sắc, độ đậm của màu (sắc độ)",
+          "ex": [
+            { "en": "Colours with high chroma look bright and strong.", "vi": "Màu có độ thuần sắc cao trông tươi và đậm." },
+            { "en": "The artist lowered the chroma to make the scene look calm.", "vi": "Hoạ sĩ giảm độ đậm màu để cảnh trông yên bình." }
+          ]
+        },
+        {
+          "gw": "VIDEO",
+          "gram": "[U]",
+          "def": "(specialized) the colour information in a video signal or image, separate from brightness",
+          "vi": "tín hiệu màu (trong video, tách riêng với độ sáng)",
+          "ex": [
+            { "en": "The camera records chroma at a lower resolution than brightness.", "vi": "Máy quay ghi tín hiệu màu ở độ phân giải thấp hơn độ sáng." }
+          ],
+          "col": [
+            { "t": "chroma + danh từ", "w": ["key", "subsampling", "noise"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["chromatic (adj)", "chrome (n)", "monochrome (adj)"],
+  "syn": ["saturation", "intensity"],
+  "opp": [],
+  "note": "Từ chuyên ngành mỹ thuật, nhiếp ảnh, dựng phim. chroma key = kỹ thuật phông xanh (green screen) để tách nền. Chữ ch đọc /k/: \"KRÂU-mơ\"."
+}

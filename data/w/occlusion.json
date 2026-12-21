@@ -1,0 +1,86 @@
+{
+  "w": "occlusion",
+  "uk": "/əˈkluː.ʒən/",
+  "us": "/əˈkluː.ʒən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: occlusions",
+      "senses": [
+        {
+          "gw": "BLOCKING",
+          "gram": "[C or U]",
+          "def": "(specialized) the blocking of a tube, opening or blood vessel in the body",
+          "vi": "sự tắc, sự nghẽn (mạch máu, ống dẫn)",
+          "ex": [
+            {
+              "en": "An occlusion of the artery can cause a heart attack.",
+              "vi": "Tắc động mạch có thể gây nhồi máu cơ tim."
+            },
+            {
+              "en": "Doctors found a partial occlusion in the vein.",
+              "vi": "Bác sĩ phát hiện tĩnh mạch bị tắc một phần."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + occlusion",
+              "w": [
+                "arterial",
+                "partial",
+                "total",
+                "coronary"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TEETH",
+          "gram": "[U]",
+          "def": "(specialized) the way the upper and lower teeth fit together when the mouth is closed",
+          "vi": "khớp cắn",
+          "ex": [
+            {
+              "en": "The dentist checked her occlusion before fitting the crown.",
+              "vi": "Nha sĩ kiểm tra khớp cắn của cô trước khi lắp mão răng."
+            }
+          ]
+        },
+        {
+          "gw": "WEATHER",
+          "gram": "[C]",
+          "def": "(specialized) an occluded front: a weather front formed when a cold front catches up with a warm front",
+          "vi": "frông cố tù (khí tượng)",
+          "ex": [
+            {
+              "en": "The map shows an occlusion moving across the country.",
+              "vi": "Bản đồ cho thấy một frông cố tù đang di chuyển qua đất nước."
+            }
+          ]
+        },
+        {
+          "gw": "IN GRAPHICS",
+          "gram": "[U]",
+          "def": "(specialized) in computer graphics, the way objects block light or the view of other objects",
+          "vi": "sự che khuất (đồ họa máy tính)",
+          "ex": [
+            {
+              "en": "Ambient occlusion makes 3D scenes look more realistic.",
+              "vi": "Ambient occlusion (che khuất ánh sáng môi trường) làm cảnh 3D trông chân thật hơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "occlude (v)",
+    "occluded (adj)"
+  ],
+  "syn": [
+    "blockage",
+    "obstruction"
+  ],
+  "opp": [],
+  "note": "Từ chuyên ngành y, nha khoa, khí tượng, đồ họa. Game thủ hay gặp trong cài đặt đồ họa: ambient occlusion (AO). Đọc \"ơ-CLU-giần\"."
+}

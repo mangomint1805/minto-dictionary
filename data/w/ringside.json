@@ -1,0 +1,58 @@
+{
+  "w": "ringside",
+  "uk": "/ˈrɪŋ.saɪd/",
+  "us": "/ˈrɪŋ.saɪd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "AREA BY A RING",
+          "gram": "[U]",
+          "def": "the area right next to a boxing or wrestling ring, or a circus ring",
+          "vi": "khu sát võ đài, hàng ghế sát sàn đấu",
+          "ex": [
+            { "en": "Famous actors sat at ringside for the big fight.", "vi": "Nhiều diễn viên nổi tiếng ngồi sát võ đài xem trận đấu lớn." },
+            { "en": "His coach was shouting from the ringside.", "vi": "HLV của anh ấy hét to từ bên cạnh sàn đấu." }
+          ],
+          "pat": ["at (the) ringside"]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CLOSE TO THE ACTION",
+          "gram": "only before noun",
+          "def": "very close to a ring, or in a position where you can see something very clearly",
+          "vi": "sát võ đài; ở vị trí xem rõ nhất",
+          "ex": [
+            { "en": "We paid a lot for ringside seats.", "vi": "Chúng tôi trả nhiều tiền cho ghế sát võ đài." },
+            { "en": "Journalists had a ringside view of the protest.", "vi": "Các nhà báo được chứng kiến cuộc biểu tình từ vị trí rất gần." }
+          ],
+          "col": [
+            { "t": "ringside + danh từ", "w": ["seat", "view", "commentator", "doctor"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "BY A RING",
+          "def": "in a position next to a ring",
+          "vi": "(ngồi, xem) ngay sát võ đài",
+          "ex": [
+            { "en": "We sat ringside and could hear every punch.", "vi": "Chúng tôi ngồi ngay sát võ đài và nghe rõ từng cú đấm." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["ring (n)"],
+  "syn": ["front-row"],
+  "opp": [],
+  "note": "Nghĩa bóng hay gặp: a ringside seat/view = được chứng kiến tận mắt, từ vị trí rất gần (giống \"ngồi hàng ghế đầu\")."
+}

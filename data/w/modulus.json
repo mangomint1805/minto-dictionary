@@ -1,0 +1,65 @@
+{
+  "w": "modulus",
+  "uk": "/ˈmɒd.jə.ləs/",
+  "us": "/ˈmɑː.dʒə.ləs/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: moduli",
+      "senses": [
+        {
+          "gw": "MATHS: SIZE",
+          "gram": "[C]",
+          "def": "(mathematics) the size of a number or vector without its sign or direction; absolute value",
+          "vi": "môđun, giá trị tuyệt đối (toán)",
+          "ex": [
+            {
+              "en": "The modulus of -5 is 5.",
+              "vi": "Giá trị tuyệt đối của -5 là 5."
+            },
+            {
+              "en": "Find the modulus of the complex number 3 + 4i.",
+              "vi": "Tìm môđun của số phức 3 + 4i."
+            }
+          ]
+        },
+        {
+          "gw": "MATHS: DIVISION",
+          "gram": "[C]",
+          "def": "(mathematics) the number you divide by in modular arithmetic",
+          "vi": "môđun, số chia (trong phép đồng dư)",
+          "ex": [
+            {
+              "en": "In clock arithmetic, the modulus is 12.",
+              "vi": "Trong số học kiểu đồng hồ, môđun là 12."
+            }
+          ]
+        },
+        {
+          "gw": "PHYSICS",
+          "gram": "[C]",
+          "def": "(physics) a number that shows how a material reacts to a force, for example how much it stretches",
+          "vi": "môđun, hệ số (đàn hồi…)",
+          "ex": [
+            {
+              "en": "Steel has a high modulus of elasticity.",
+              "vi": "Thép có môđun đàn hồi cao."
+            }
+          ],
+          "pat": [
+            "modulus of elasticity"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "modular (adj)",
+    "modulo (prep)"
+  ],
+  "syn": [
+    "absolute value"
+  ],
+  "opp": [],
+  "note": "Số nhiều: moduli /ˈmɒd.jə.laɪ/. Thuật ngữ toán, lý, lập trình (phép % gọi là modulo)."
+}

@@ -1,0 +1,31 @@
+{
+  "w": "undiagnosed",
+  "uk": "/ʌnˌdaɪ.əɡˈnəʊzd/",
+  "us": "/ʌnˌdaɪ.əɡˈnoʊst/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ILLNESS",
+          "def": "an illness or health problem that is undiagnosed has not been found or named by a doctor",
+          "vi": "chưa được chẩn đoán, chưa được phát hiện (bệnh)",
+          "ex": [
+            { "en": "Many people live with undiagnosed diabetes.", "vi": "Nhiều người sống chung với bệnh tiểu đường mà không biết vì chưa được chẩn đoán." },
+            { "en": "His learning problems went undiagnosed for years.", "vi": "Chứng khó khăn trong học tập của cậu ấy suốt nhiều năm không được phát hiện." },
+            { "en": "The test can find undiagnosed heart conditions.", "vi": "Xét nghiệm có thể phát hiện các bệnh tim chưa được chẩn đoán." }
+          ],
+          "pat": ["go/remain undiagnosed"],
+          "col": [
+            { "t": "Động từ + undiagnosed", "w": ["go", "remain", "be left"] },
+            { "t": "undiagnosed + danh từ", "w": ["condition", "illness", "disease", "infection", "case"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["diagnose (v)", "diagnosis (n)", "diagnosed (adj)", "misdiagnose (v)"],
+  "syn": ["unidentified", "undetected", "unrecognized"],
+  "opp": ["diagnosed"],
+  "note": "Cụm hay dùng: go undiagnosed = không được phát hiện (go ở đây nghĩa là \"vẫn ở trạng thái\"). Chữ g trong diagnose phát âm /ɡ/ rõ."
+}
