@@ -1,0 +1,80 @@
+{
+  "w": "airfreight",
+  "uk": "/ˈeə.freɪt/",
+  "us": "/ˈer.freɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "SENDING BY PLANE",
+          "gram": "[U]",
+          "def": "goods that are sent by plane, or the system of sending goods by plane",
+          "vi": "hàng hóa vận chuyển bằng đường hàng không; vận tải hàng không",
+          "ex": [
+            {
+              "en": "Airfreight is faster but much more expensive than shipping by sea.",
+              "vi": "Vận chuyển hàng không nhanh hơn nhưng đắt hơn nhiều so với đường biển."
+            },
+            {
+              "en": "The parts arrived by airfreight the next morning.",
+              "vi": "Linh kiện được gửi bằng đường hàng không và đến vào sáng hôm sau."
+            }
+          ],
+          "pat": [
+            "by airfreight"
+          ],
+          "col": [
+            {
+              "t": "airfreight + danh từ",
+              "w": [
+                "costs",
+                "charges",
+                "company",
+                "service"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "airfreighted, airfreighted, airfreighting",
+      "senses": [
+        {
+          "gw": "SEND BY PLANE",
+          "gram": "[T]",
+          "def": "to send goods somewhere by plane",
+          "vi": "gửi (hàng) bằng đường hàng không",
+          "ex": [
+            {
+              "en": "We will airfreight the samples to your office.",
+              "vi": "Chúng tôi sẽ gửi mẫu đến văn phòng quý vị bằng đường hàng không."
+            },
+            {
+              "en": "Fresh flowers are airfreighted from Kenya every day.",
+              "vi": "Hoa tươi được chở bằng máy bay từ Kenya mỗi ngày."
+            }
+          ],
+          "pat": [
+            "airfreight sth to sb/sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "freight (n)",
+    "air (n)"
+  ],
+  "syn": [
+    "air cargo",
+    "air shipping"
+  ],
+  "opp": [
+    "sea freight"
+  ],
+  "note": "Cũng viết air freight (hai chữ). Hay gặp trong TOEIC về giao hàng: \"send by airfreight\" nhanh nhưng tốn chi phí hơn \"by sea\"."
+}
