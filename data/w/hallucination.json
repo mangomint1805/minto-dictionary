@@ -1,0 +1,77 @@
+{
+  "w": "hallucination",
+  "uk": "/həˌluː.sɪˈneɪ.ʃən/",
+  "us": "/həˌluː.səˈneɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: hallucinations",
+      "senses": [
+        {
+          "gw": "NOT REAL",
+          "gram": "[C or U]",
+          "def": "the experience of seeing, hearing or feeling something that is not really there, usually because of illness, drugs or lack of sleep",
+          "vi": "ảo giác",
+          "ex": [
+            {
+              "en": "High fever can cause hallucinations.",
+              "vi": "Sốt cao có thể gây ảo giác."
+            },
+            {
+              "en": "After three days without sleep, he began to have hallucinations.",
+              "vi": "Sau ba ngày không ngủ, anh ấy bắt đầu bị ảo giác."
+            },
+            {
+              "en": "The drug is known to cause hallucination in some patients.",
+              "vi": "Loại thuốc này được biết là gây ảo giác ở một số bệnh nhân."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + hallucination",
+              "w": [
+                "have",
+                "experience",
+                "suffer from",
+                "cause"
+              ]
+            },
+            {
+              "t": "Tính từ + hallucination",
+              "w": [
+                "visual",
+                "auditory",
+                "vivid"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "AI",
+          "gram": "[C]",
+          "def": "false information that an AI system produces and presents as if it were true",
+          "vi": "(AI) thông tin bịa đặt, \"ảo giác\" của AI",
+          "ex": [
+            {
+              "en": "Always check the facts, because chatbots can produce hallucinations.",
+              "vi": "Luôn kiểm tra lại thông tin, vì chatbot có thể bịa ra nội dung sai."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hallucinate (v)",
+    "hallucinatory (adj)",
+    "hallucinogen (n)",
+    "hallucinogenic (adj)"
+  ],
+  "syn": [
+    "illusion",
+    "vision",
+    "delusion"
+  ],
+  "opp": [],
+  "note": "Phân biệt: hallucination = thấy/nghe thứ không có thật; illusion = hiểu sai một thứ có thật (ảo ảnh); delusion = tin chắc vào điều sai (hoang tưởng)."
+}

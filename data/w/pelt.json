@@ -1,0 +1,97 @@
+{
+  "w": "pelt",
+  "uk": "/pelt/",
+  "us": "/pelt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "pelted, pelted, pelting",
+      "senses": [
+        {
+          "gw": "THROW",
+          "gram": "[T]",
+          "def": "to throw a lot of things at someone or something quickly",
+          "vi": "ném tới tấp",
+          "ex": [
+            {
+              "en": "The children pelted each other with snowballs.",
+              "vi": "Bọn trẻ ném tuyết tới tấp vào nhau."
+            },
+            {
+              "en": "Angry fans pelted the players with bottles.",
+              "vi": "Người hâm mộ giận dữ ném chai tới tấp vào các cầu thủ."
+            }
+          ],
+          "pat": [
+            "pelt sb/sth with sth"
+          ]
+        },
+        {
+          "gw": "RAIN",
+          "gram": "[I]",
+          "def": "(of rain) to fall very heavily",
+          "vi": "(mưa) trút xuống, mưa như trút",
+          "ex": [
+            {
+              "en": "It was pelting down when we left the office.",
+              "vi": "Trời đang mưa như trút khi chúng tôi rời văn phòng."
+            }
+          ],
+          "pat": [
+            "pelt (down)"
+          ]
+        },
+        {
+          "gw": "RUN",
+          "gram": "[I]",
+          "def": "(informal) to run somewhere very fast",
+          "vi": "(thân mật) chạy hết tốc lực",
+          "ex": [
+            {
+              "en": "He pelted down the street to catch the bus.",
+              "vi": "Anh ấy chạy hết tốc lực xuống phố để bắt xe buýt."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "at full pelt",
+          "def": "as fast as possible",
+          "vi": "hết tốc lực",
+          "ex": "She ran at full pelt towards the station."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pelts",
+      "senses": [
+        {
+          "gw": "SKIN",
+          "gram": "[C]",
+          "def": "the skin and fur of a dead animal",
+          "vi": "da lông thú",
+          "ex": [
+            {
+              "en": "Hunters used to sell beaver pelts.",
+              "vi": "Thợ săn ngày xưa bán da lông hải ly."
+            },
+            {
+              "en": "The museum displays a bear pelt.",
+              "vi": "Bảo tàng trưng bày một tấm da lông gấu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "bombard",
+    "pour",
+    "hide",
+    "fur"
+  ],
+  "opp": []
+}
