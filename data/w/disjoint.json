@@ -1,0 +1,67 @@
+{
+  "w": "disjoint",
+  "uk": "/dɪsˈdʒɔɪnt/",
+  "us": "/dɪsˈdʒɔɪnt/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NO SHARED PARTS",
+          "def": "(technical) having no members or parts in common",
+          "vi": "(toán học) rời nhau, không có phần tử chung",
+          "ex": [
+            {
+              "en": "A and B are disjoint sets, so their intersection is empty.",
+              "vi": "A và B là hai tập rời nhau, nên giao của chúng là tập rỗng."
+            },
+            {
+              "en": "The two groups of users are completely disjoint.",
+              "vi": "Hai nhóm người dùng hoàn toàn tách biệt nhau."
+            }
+          ],
+          "col": [
+            {
+              "t": "disjoint + danh từ",
+              "w": [
+                "sets",
+                "union",
+                "groups"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "disjointed, disjointed, disjointing",
+      "senses": [
+        {
+          "gw": "SEPARATE",
+          "gram": "[T]",
+          "def": "(formal) to separate something into parts or disturb its order",
+          "vi": "làm rời ra, làm rời rạc",
+          "ex": [
+            {
+              "en": "The sudden changes disjointed the whole plan.",
+              "vi": "Những thay đổi đột ngột khiến cả kế hoạch bị rời rạc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "disjointed (adj)",
+    "joint (n, adj)"
+  ],
+  "syn": [
+    "separate",
+    "distinct"
+  ],
+  "opp": [
+    "overlapping"
+  ],
+  "note": "Tính từ disjoint chủ yếu dùng trong toán (disjoint sets = các tập rời nhau). Khi muốn nói bài nói, câu chuyện \"rời rạc, thiếu mạch lạc\" thì dùng disjointed, KHÔNG dùng disjoint."
+}

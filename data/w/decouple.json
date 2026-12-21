@@ -1,0 +1,62 @@
+{
+  "w": "decouple",
+  "uk": "/diːˈkʌp.əl/",
+  "us": "/diːˈkʌp.əl/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "decoupled, decoupled, decoupling",
+      "senses": [
+        {
+          "gw": "SEPARATE",
+          "gram": "[T]",
+          "def": "(formal) to end the connection between two things, so that one no longer depends on the other",
+          "vi": "tách rời, tách biệt (hai thứ vốn gắn liền)",
+          "ex": [
+            {
+              "en": "Many countries want to decouple economic growth from pollution.",
+              "vi": "Nhiều nước muốn tách tăng trưởng kinh tế khỏi ô nhiễm."
+            },
+            {
+              "en": "The two economies cannot easily be decoupled.",
+              "vi": "Hai nền kinh tế không dễ tách rời nhau."
+            },
+            {
+              "en": "Good software design decouples the interface from the data.",
+              "vi": "Thiết kế phần mềm tốt tách giao diện khỏi dữ liệu."
+            }
+          ],
+          "pat": [
+            "decouple sth from sth"
+          ]
+        },
+        {
+          "gw": "DISCONNECT",
+          "gram": "[T]",
+          "def": "to disconnect two parts of a machine, train, etc. that were joined",
+          "vi": "tháo rời, tách (toa tàu, bộ phận máy)",
+          "ex": [
+            {
+              "en": "The last carriage was decoupled from the train.",
+              "vi": "Toa cuối được tách khỏi đoàn tàu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decoupling (n)"
+  ],
+  "syn": [
+    "separate",
+    "disconnect",
+    "detach"
+  ],
+  "opp": [
+    "couple",
+    "link",
+    "connect"
+  ],
+  "note": "Hay gặp trong báo kinh tế (Mỹ - Trung \"decoupling\"), môi trường và lập trình. Danh từ: decoupling (sự tách rời)."
+}

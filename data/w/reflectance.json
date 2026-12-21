@@ -1,0 +1,49 @@
+{
+  "w": "reflectance",
+  "uk": "/rɪˈflek.təns/",
+  "us": "/rɪˈflek.təns/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "LIGHT",
+          "gram": "[U]",
+          "def": "(physics) the amount of light or other energy that a surface reflects, compared with the amount that reaches it",
+          "vi": "(vật lý) hệ số phản xạ, độ phản xạ",
+          "ex": [
+            {
+              "en": "Snow has a very high reflectance.",
+              "vi": "Tuyết có hệ số phản xạ rất cao."
+            },
+            {
+              "en": "The satellite measures the reflectance of the ocean surface.",
+              "vi": "Vệ tinh đo độ phản xạ của bề mặt đại dương."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + reflectance",
+              "w": [
+                "high",
+                "low",
+                "surface",
+                "spectral"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reflect (v)",
+    "reflection (n)",
+    "reflective (adj)"
+  ],
+  "syn": [
+    "albedo",
+    "reflectivity"
+  ],
+  "opp": []
+}

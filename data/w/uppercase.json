@@ -1,0 +1,73 @@
+{
+  "w": "uppercase",
+  "uk": "/ˌʌp.əˈkeɪs/",
+  "us": "/ˌʌp.ɚˈkeɪs/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CAPITAL LETTERS",
+          "gram": "[U]",
+          "def": "capital letters such as A, B and C",
+          "vi": "chữ hoa, chữ in hoa",
+          "ex": [
+            {
+              "en": "Write your name in uppercase.",
+              "vi": "Viết tên bạn bằng chữ in hoa."
+            },
+            {
+              "en": "The title is all in uppercase.",
+              "vi": "Tiêu đề viết toàn bằng chữ hoa."
+            }
+          ],
+          "pat": [
+            "in uppercase"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAPITAL LETTERS",
+          "def": "(of letters) capital, not small",
+          "vi": "(chữ) hoa, in hoa",
+          "ex": [
+            {
+              "en": "Your password must contain at least one uppercase letter.",
+              "vi": "Mật khẩu phải có ít nhất một chữ cái viết hoa."
+            },
+            {
+              "en": "Is that an uppercase 'I' or a lowercase 'l'?",
+              "vi": "Đó là chữ 'I' hoa hay chữ 'l' thường?"
+            }
+          ],
+          "col": [
+            {
+              "t": "uppercase + danh từ",
+              "w": [
+                "letter",
+                "character",
+                "text"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lowercase (n, adj)"
+  ],
+  "syn": [
+    "capital letters",
+    "capitals",
+    "upper case"
+  ],
+  "opp": [
+    "lowercase"
+  ],
+  "note": "Có thể viết uppercase, upper-case hoặc upper case. Trong đời thường người ta hay nói capital letters hoặc capitals hơn. Nói \"viết bằng chữ in hoa\" = write in capitals / in uppercase / in block capitals."
+}

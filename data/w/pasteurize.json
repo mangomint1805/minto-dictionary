@@ -1,0 +1,84 @@
+{
+  "w": "pasteurize",
+  "uk": "/ˈpɑːs.tʃər.aɪz/",
+  "us": "/ˈpæs.tʃə.raɪz/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "pasteurized, pasteurized, pasteurizing; Anh-Anh: pasteurise",
+      "senses": [
+        {
+          "gw": "HEAT FOOD",
+          "gram": "[T]",
+          "def": "to heat milk or another liquid to a high temperature in order to kill harmful bacteria",
+          "vi": "tiệt trùng (theo phương pháp Pasteur), thanh trùng (sữa, nước ép…)",
+          "ex": [
+            {
+              "en": "All the milk sold in shops has been pasteurized.",
+              "vi": "Toàn bộ sữa bán ở cửa hàng đều đã được thanh trùng."
+            },
+            {
+              "en": "The juice is pasteurized to keep it safe for longer.",
+              "vi": "Nước ép được thanh trùng để giữ an toàn lâu hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "pasteurize + danh từ",
+              "w": [
+                "milk",
+                "juice",
+                "eggs",
+                "cheese"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "forms": "dạng: pasteurized (Anh-Anh: pasteurised)",
+      "senses": [
+        {
+          "gw": "TREATED",
+          "def": "(of milk, juice, etc.) heated in order to kill harmful bacteria",
+          "vi": "đã thanh trùng, đã tiệt trùng",
+          "ex": [
+            {
+              "en": "Pregnant women should only eat cheese made from pasteurized milk.",
+              "vi": "Phụ nữ mang thai chỉ nên ăn phô mai làm từ sữa đã thanh trùng."
+            },
+            {
+              "en": "Is this orange juice pasteurized?",
+              "vi": "Nước cam này đã thanh trùng chưa?"
+            }
+          ],
+          "col": [
+            {
+              "t": "pasteurized + danh từ",
+              "w": [
+                "milk",
+                "juice",
+                "egg",
+                "cheese"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pasteurization (n)",
+    "unpasteurized (adj)"
+  ],
+  "syn": [
+    "sterilize"
+  ],
+  "opp": [
+    "raw",
+    "unpasteurized"
+  ],
+  "note": "Đặt theo tên nhà khoa học Louis Pasteur. Anh-Anh viết pasteurise/pasteurised, Anh-Mỹ viết pasteurize/pasteurized. Trên nhãn hộp sữa hay gặp \"pasteurized milk\" (sữa thanh trùng, cần giữ lạnh) khác với \"UHT milk\" (sữa tiệt trùng, để được ở nhiệt độ thường)."
+}

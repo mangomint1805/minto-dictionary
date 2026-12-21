@@ -1,0 +1,36 @@
+{
+  "w": "isomorphic",
+  "uk": "/ˌaɪ.səʊˈmɔː.fɪk/",
+  "us": "/ˌaɪ.soʊˈmɔːr.fɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SAME FORM",
+          "def": "(technical) having the same form or structure, especially in mathematics, chemistry or computing",
+          "vi": "đẳng cấu, có cùng dạng / cấu trúc",
+          "ex": [
+            {
+              "en": "The two graphs are isomorphic.",
+              "vi": "Hai đồ thị này đẳng cấu với nhau."
+            },
+            {
+              "en": "An isomorphic app uses the same code on the server and in the browser.",
+              "vi": "Ứng dụng isomorphic dùng chung mã trên máy chủ và trong trình duyệt."
+            }
+          ],
+          "pat": [
+            "be isomorphic to/with sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "isomorphism (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "iso- = bằng nhau, morph = hình dạng. Gặp trong toán, hoá và lập trình web (isomorphic JavaScript)."
+}

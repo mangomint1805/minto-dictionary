@@ -1,0 +1,45 @@
+{
+  "w": "kinematic",
+  "uk": "/ˌkɪn.ɪˈmæt.ɪk/",
+  "us": "/ˌkɪn.əˈmæt̬.ɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MOVEMENT",
+          "def": "(technical) relating to the study of how things move, without looking at the forces that cause the movement",
+          "vi": "thuộc động học",
+          "ex": [
+            {
+              "en": "Engineers built a kinematic model of the robot arm.",
+              "vi": "Các kỹ sư xây dựng mô hình động học của cánh tay robot."
+            },
+            {
+              "en": "The software records the athlete's kinematic data.",
+              "vi": "Phần mềm ghi lại dữ liệu động học của vận động viên."
+            }
+          ],
+          "col": [
+            {
+              "t": "kinematic + danh từ",
+              "w": [
+                "model",
+                "analysis",
+                "data",
+                "equations"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "kinematics (n)",
+    "kinetic (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Dùng trong vật lý, cơ khí, thể thao. Đừng nhầm với kinetic (thuộc động năng): kinetic energy."
+}

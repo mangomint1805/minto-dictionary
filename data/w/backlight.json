@@ -1,0 +1,92 @@
+{
+  "w": "backlight",
+  "uk": "/ˈbæk.laɪt/",
+  "us": "/ˈbæk.laɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SCREEN LIGHT",
+          "gram": "[C or U]",
+          "def": "a light behind a screen or keyboard that makes it easier to see in the dark",
+          "vi": "đèn nền (màn hình, bàn phím)",
+          "ex": [
+            {
+              "en": "Turn on the keyboard backlight so you can type in the dark.",
+              "vi": "Bật đèn nền bàn phím để gõ được trong bóng tối."
+            },
+            {
+              "en": "The phone's backlight uses a lot of battery.",
+              "vi": "Đèn nền điện thoại tốn khá nhiều pin."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + backlight",
+              "w": [
+                "keyboard",
+                "screen",
+                "LED",
+                "RGB"
+              ]
+            },
+            {
+              "t": "Động từ + backlight",
+              "w": [
+                "turn on",
+                "turn off",
+                "adjust"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PHOTOGRAPHY",
+          "gram": "[U]",
+          "def": "light that comes from behind the person or thing in a photo or film",
+          "vi": "ánh sáng ngược, nguồn sáng phía sau (khi chụp ảnh)",
+          "ex": [
+            {
+              "en": "Strong backlight made her face look dark in the photo.",
+              "vi": "Ánh sáng ngược mạnh làm mặt cô ấy tối trong ảnh."
+            },
+            {
+              "en": "The photographer used backlight to make the hair glow.",
+              "vi": "Nhiếp ảnh gia dùng đèn chiếu từ phía sau để tóc ánh lên."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "backlit hoặc backlighted, backlit hoặc backlighted, backlighting",
+      "senses": [
+        {
+          "gw": "LIGHT FROM BEHIND",
+          "gram": "[T]",
+          "def": "to light something from behind",
+          "vi": "chiếu sáng từ phía sau",
+          "ex": [
+            {
+              "en": "The stage was backlit in blue.",
+              "vi": "Sân khấu được chiếu đèn xanh từ phía sau."
+            },
+            {
+              "en": "The sign is backlit so you can read it at night.",
+              "vi": "Biển hiệu có đèn phía sau nên đọc được vào ban đêm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "backlit (adj)",
+    "backlighting (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Quá khứ thường gặp là backlit: a backlit keyboard = bàn phím có đèn nền."
+}

@@ -1,0 +1,57 @@
+{
+  "w": "actuation",
+  "uk": "/ˌæk.tʃuˈeɪ.ʃən/",
+  "us": "/ˌæk.tʃuˈeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MAKING WORK",
+          "gram": "[U]",
+          "def": "the act of making a machine or device start to move or work",
+          "vi": "sự kích hoạt, sự truyền động (máy móc)",
+          "ex": [
+            {
+              "en": "The valve opens through electric actuation.",
+              "vi": "Van mở nhờ truyền động bằng điện."
+            },
+            {
+              "en": "Mechanical keyboards have a short actuation distance.",
+              "vi": "Bàn phím cơ có hành trình kích hoạt ngắn."
+            }
+          ],
+          "col": [
+            {
+              "t": "actuation + danh từ",
+              "w": [
+                "force",
+                "point",
+                "distance",
+                "system"
+              ]
+            },
+            {
+              "t": "Tính từ + actuation",
+              "w": [
+                "electric",
+                "hydraulic",
+                "manual"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "actuate (v)",
+    "actuator (n)"
+  ],
+  "syn": [
+    "activation",
+    "operation"
+  ],
+  "opp": [],
+  "note": "Từ kỹ thuật. Dân chơi bàn phím cơ hay gặp actuation point / actuation force (điểm kích hoạt, lực nhấn để phím ăn)."
+}

@@ -1,0 +1,54 @@
+{
+  "w": "glob",
+  "uk": "/ɡlɒb/",
+  "us": "/ɡlɑːb/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: globs",
+      "senses": [
+        {
+          "gw": "ROUND LUMP",
+          "gram": "[C]",
+          "def": "(informal) a small amount of a thick liquid or soft substance, often in a round shape",
+          "vi": "cục, giọt (chất đặc, sệt)",
+          "ex": [
+            {
+              "en": "There's a glob of toothpaste on the mirror.",
+              "vi": "Có một cục kem đánh răng dính trên gương."
+            },
+            {
+              "en": "She put a big glob of mayonnaise on her burger.",
+              "vi": "Cô ấy cho một cục sốt mayonnaise to lên bánh burger."
+            }
+          ],
+          "pat": [
+            "a glob of sth"
+          ],
+          "col": [
+            {
+              "t": "glob of + danh từ",
+              "w": [
+                "paint",
+                "glue",
+                "toothpaste",
+                "mud",
+                "sauce"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "globule (n)"
+  ],
+  "syn": [
+    "blob",
+    "lump",
+    "dollop"
+  ],
+  "opp": [],
+  "note": "Từ thân mật, gần nghĩa blob. Trong lập trình, glob còn là mẫu tìm tên file có ký tự * (vd *.txt)."
+}

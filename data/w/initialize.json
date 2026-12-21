@@ -1,0 +1,71 @@
+{
+  "w": "initialize",
+  "uk": "/ɪˈnɪʃ.əl.aɪz/",
+  "us": "/ɪˈnɪʃ.əl.aɪz/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "initialized, initialized, initializing",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "gram": "[T]",
+          "def": "to prepare a computer, program or device so that it is ready to start working, often by setting its starting values",
+          "vi": "khởi tạo, khởi động (máy tính, chương trình)",
+          "ex": [
+            {
+              "en": "The program initializes all the variables to zero.",
+              "vi": "Chương trình khởi tạo tất cả biến bằng 0."
+            },
+            {
+              "en": "Please wait while the system initializes.",
+              "vi": "Vui lòng chờ trong khi hệ thống khởi động."
+            }
+          ],
+          "pat": [
+            "initialize sth"
+          ],
+          "col": [
+            {
+              "t": "initialize + danh từ",
+              "w": [
+                "variable",
+                "system",
+                "device",
+                "disk",
+                "settings"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WRITE INITIALS",
+          "gram": "[T]",
+          "def": "(US) to write your initials on a document to show you have read or agreed to it",
+          "vi": "ký tắt",
+          "ex": [
+            {
+              "en": "Please initialize each page of the contract.",
+              "vi": "Vui lòng ký tắt vào từng trang của hợp đồng."
+            },
+            {
+              "en": "She initialized the changes in the margin.",
+              "vi": "Cô ấy ký tắt bên lề cạnh các chỗ sửa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "initialization (n)",
+    "initial (adj, n)"
+  ],
+  "syn": [
+    "set up",
+    "boot",
+    "initial (v)"
+  ],
+  "opp": [],
+  "note": "Anh-Anh viết initialise. Nghĩa \"ký tắt\" thì chuẩn hơn là dùng động từ initial (Please initial each page)."
+}

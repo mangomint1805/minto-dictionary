@@ -1,0 +1,91 @@
+{
+  "w": "jitter",
+  "uk": "/ˈdʒɪt.ər/",
+  "us": "/ˈdʒɪt̬.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SHAKING",
+          "gram": "[U]",
+          "def": "small, quick, unwanted movements or changes in a picture, signal or machine",
+          "vi": "sự rung, giật (hình ảnh, tín hiệu)",
+          "ex": [
+            {
+              "en": "The camera has a stabilizer to reduce jitter.",
+              "vi": "Máy quay có bộ chống rung để giảm hiện tượng giật hình."
+            },
+            {
+              "en": "Network jitter can make video calls choppy.",
+              "vi": "Độ trễ dao động của mạng có thể làm cuộc gọi video bị giật."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + jitter",
+              "w": [
+                "network",
+                "camera",
+                "signal",
+                "screen"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NERVOUS FEELING",
+          "gram": "[C usually plural]",
+          "def": "a feeling of being nervous or anxious",
+          "vi": "sự bồn chồn, hồi hộp",
+          "ex": [
+            {
+              "en": "I always get the jitters before an exam.",
+              "vi": "Trước kỳ thi tôi luôn thấy bồn chồn."
+            },
+            {
+              "en": "Pre-wedding jitters are completely normal.",
+              "vi": "Hồi hộp trước đám cưới là chuyện hoàn toàn bình thường."
+            }
+          ],
+          "pat": [
+            "get/have the jitters"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "jittered, jittered, jittering",
+      "senses": [
+        {
+          "gw": "MOVE NERVOUSLY",
+          "gram": "[I]",
+          "def": "to make small quick movements, often because you are nervous",
+          "vi": "run, giật nhẹ, cựa quậy (vì bồn chồn)",
+          "ex": [
+            {
+              "en": "The image jittered on the old TV screen.",
+              "vi": "Hình ảnh rung giật trên màn hình TV cũ."
+            },
+            {
+              "en": "His leg kept jittering under the table.",
+              "vi": "Chân anh ấy cứ rung liên tục dưới gầm bàn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "jitters (n)",
+    "jittery (adj)"
+  ],
+  "syn": [
+    "shake",
+    "tremble",
+    "nervousness"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"bồn chồn\" gần như luôn ở dạng số nhiều the jitters (I've got the jitters). Trong game, video, mạng, jitter là hiện tượng giật/độ trễ không đều."
+}

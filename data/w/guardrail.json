@@ -1,0 +1,89 @@
+{
+  "w": "guardrail",
+  "uk": "/ˈɡɑːd.reɪl/",
+  "us": "/ˈɡɑːrd.reɪl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: guardrails",
+      "senses": [
+        {
+          "gw": "BARRIER",
+          "gram": "[C]",
+          "def": "a strong fence or bar along the side of a road, bridge or stairs that stops vehicles or people from going over the edge",
+          "vi": "lan can, rào chắn, dải phân cách",
+          "ex": [
+            {
+              "en": "The car hit the guardrail but nobody was hurt.",
+              "vi": "Chiếc xe đâm vào rào chắn nhưng không ai bị thương."
+            },
+            {
+              "en": "Hold on to the guardrail when you go down the stairs.",
+              "vi": "Hãy vịn lan can khi đi xuống cầu thang."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + guardrail",
+              "w": [
+                "hit",
+                "crash into",
+                "install",
+                "hold on to"
+              ]
+            },
+            {
+              "t": "Tính từ + guardrail",
+              "w": [
+                "metal",
+                "steel",
+                "concrete"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LIMIT",
+          "gram": "[C, usually plural]",
+          "def": "a rule or limit that stops something from going wrong or causing harm",
+          "vi": "giới hạn an toàn, rào chắn bảo vệ (quy tắc ngăn rủi ro)",
+          "ex": [
+            {
+              "en": "Experts want stronger guardrails for artificial intelligence.",
+              "vi": "Các chuyên gia muốn có những giới hạn an toàn chặt chẽ hơn cho trí tuệ nhân tạo."
+            },
+            {
+              "en": "The new law puts guardrails on how banks can use customer data.",
+              "vi": "Luật mới đặt ra giới hạn về cách ngân hàng được dùng dữ liệu khách hàng."
+            }
+          ],
+          "pat": [
+            "guardrails on/for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + guardrails",
+              "w": [
+                "put in place",
+                "set",
+                "need",
+                "remove"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "guard (n, v)",
+    "rail (n)"
+  ],
+  "syn": [
+    "railing",
+    "barrier",
+    "safeguard"
+  ],
+  "opp": [],
+  "note": "Cũng viết guard rail. Anh-Anh hay dùng crash barrier cho rào chắn ven đường. Nghĩa bóng \"guardrails\" (quy tắc an toàn) rất hay gặp trong tin công nghệ, AI, kinh tế."
+}
