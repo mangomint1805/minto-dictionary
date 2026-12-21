@@ -54,6 +54,20 @@
               "en": "I need a volunteer to clean the board. Any volunteers?",
               "vi": "Cô cần một bạn xung phong lau bảng. Có ai không?"
             }
+          ],
+          "pat": [
+            "ask for volunteers",
+            "Any volunteers?"
+          ],
+          "col": [
+            {
+              "t": "Động từ + volunteers",
+              "w": [
+                "ask for",
+                "need",
+                "call for"
+              ]
+            }
           ]
         }
       ]
@@ -94,6 +108,20 @@
             {
               "en": "He didn't volunteer any information about his past.",
               "vi": "Anh ấy không tự kể gì về quá khứ của mình."
+            }
+          ],
+          "pat": [
+            "volunteer sth",
+            "volunteer that…"
+          ],
+          "col": [
+            {
+              "t": "volunteer + danh từ",
+              "w": [
+                "information",
+                "opinion",
+                "details"
+              ]
             }
           ]
         }

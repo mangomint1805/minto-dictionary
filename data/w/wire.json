@@ -38,7 +38,9 @@
               "t": "Động từ + wire",
               "w": [
                 "cut",
-                "connect"
+                "connect",
+                "bend",
+                "twist"
               ]
             }
           ]
@@ -54,6 +56,9 @@
               "en": "He sent a wire to say he had arrived.",
               "vi": "Ông ấy đánh điện báo đã đến nơi."
             }
+          ],
+          "pat": [
+            "send sb a wire"
           ]
         }
       ],

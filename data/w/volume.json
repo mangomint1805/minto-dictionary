@@ -92,6 +92,20 @@
               "en": "The tank has a volume of 50 litres.",
               "vi": "Bể có dung tích 50 lít."
             }
+          ],
+          "pat": [
+            "have a volume of …",
+            "in volume"
+          ],
+          "col": [
+            {
+              "t": "Động từ + volume",
+              "w": [
+                "measure",
+                "calculate",
+                "increase"
+              ]
+            }
           ]
         },
         {
@@ -108,6 +122,20 @@
             {
               "en": "I've only read the first volume.",
               "vi": "Tôi mới đọc tập một."
+            }
+          ],
+          "pat": [
+            "Volume 1/2/3 of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + volume",
+              "w": [
+                "first",
+                "second",
+                "final",
+                "new"
+              ]
             }
           ]
         }

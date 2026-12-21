@@ -25,6 +25,17 @@
               "en": "There is a car park underneath the building.",
               "vi": "Có một bãi đỗ xe bên dưới tòa nhà."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + underneath",
+              "w": [
+                "look",
+                "hide",
+                "find",
+                "lie"
+              ]
+            }
           ]
         }
       ]
@@ -46,6 +57,17 @@
               "en": "The cake looks fine on top, but it's burnt underneath.",
               "vi": "Mặt trên bánh trông ổn, nhưng mặt dưới bị cháy."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + underneath",
+              "w": [
+                "wear",
+                "look",
+                "check",
+                "hide"
+              ]
+            }
           ]
         },
         {
@@ -58,6 +80,10 @@
               "en": "He seems tough, but underneath he's very kind.",
               "vi": "Anh ấy trông cứng rắn, nhưng thật ra bên trong rất tốt bụng."
             }
+          ],
+          "pat": [
+            "underneath it all",
+            "be + adj + underneath (She's kind underneath.)"
           ]
         }
       ]

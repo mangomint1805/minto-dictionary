@@ -63,6 +63,18 @@
               "en": "She ordered two scoops of vanilla ice cream.",
               "vi": "Cô ấy gọi hai viên kem vani."
             }
+          ],
+          "col": [
+            {
+              "t": "vanilla + danh từ",
+              "w": [
+                "ice cream",
+                "cake",
+                "sauce",
+                "flavour",
+                "latte"
+              ]
+            }
           ]
         },
         {
@@ -80,6 +92,10 @@
               "en": "They offer a plain vanilla savings account.",
               "vi": "Họ cung cấp một tài khoản tiết kiệm loại cơ bản."
             }
+          ],
+          "pat": [
+            "plain vanilla",
+            "a vanilla version (of sth)"
           ]
         }
       ]

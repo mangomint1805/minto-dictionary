@@ -22,6 +22,25 @@
               "en": "The office was untidy, with papers everywhere.",
               "vi": "Văn phòng bừa bộn, giấy tờ vương vãi khắp nơi."
             }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + untidy",
+              "w": [
+                "very",
+                "a bit",
+                "terribly"
+              ]
+            },
+            {
+              "t": "untidy + danh từ",
+              "w": [
+                "room",
+                "desk",
+                "house",
+                "garden"
+              ]
+            }
           ]
         },
         {
@@ -41,6 +60,20 @@
             {
               "en": "I'm quite an untidy person, I'm afraid.",
               "vi": "Tôi e là tôi khá bừa bộn."
+            }
+          ],
+          "pat": [
+            "look untidy"
+          ],
+          "col": [
+            {
+              "t": "untidy + danh từ",
+              "w": [
+                "hair",
+                "handwriting",
+                "person",
+                "appearance"
+              ]
             }
           ]
         }

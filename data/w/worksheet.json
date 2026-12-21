@@ -63,6 +63,26 @@
               "en": "The file has a separate worksheet for each month.",
               "vi": "Tệp này có một trang tính riêng cho mỗi tháng."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + worksheet",
+              "w": [
+                "add",
+                "open",
+                "rename",
+                "delete",
+                "copy"
+              ]
+            },
+            {
+              "t": "Tính từ + worksheet",
+              "w": [
+                "new",
+                "blank",
+                "separate"
+              ]
+            }
           ]
         }
       ]

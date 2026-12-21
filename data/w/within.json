@@ -21,6 +21,22 @@
               "en": "He finished the work within an hour.",
               "vi": "Anh ấy làm xong trong vòng một giờ."
             }
+          ],
+          "pat": [
+            "within + time",
+            "within (the next) … days/weeks"
+          ],
+          "col": [
+            {
+              "t": "within + danh từ",
+              "w": [
+                "minutes",
+                "hours",
+                "days",
+                "a week",
+                "a year"
+              ]
+            }
           ]
         },
         {
@@ -57,6 +73,22 @@
               "en": "That's within the rules.",
               "vi": "Điều đó nằm trong quy định."
             }
+          ],
+          "pat": [
+            "within the law/rules",
+            "within your budget/power"
+          ],
+          "col": [
+            {
+              "t": "within + danh từ",
+              "w": [
+                "limits",
+                "reason",
+                "budget",
+                "the rules",
+                "the law"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +100,18 @@
             {
               "en": "There are problems within the company.",
               "vi": "Có vấn đề trong nội bộ công ty."
+            }
+          ],
+          "col": [
+            {
+              "t": "within + danh từ",
+              "w": [
+                "the company",
+                "the team",
+                "the family",
+                "the community",
+                "the government"
+              ]
             }
           ]
         }
@@ -86,6 +130,9 @@
               "en": "Apply within.",
               "vi": "Liên hệ bên trong."
             }
+          ],
+          "pat": [
+            "from within"
           ]
         }
       ]

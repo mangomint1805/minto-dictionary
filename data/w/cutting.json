@@ -23,6 +23,27 @@
               "en": "a box of old newspaper cuttings",
               "vi": "một hộp mẩu báo cũ"
             }
+          ],
+          "pat": [
+            "a cutting from a newspaper/magazine"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + cutting",
+              "w": [
+                "newspaper",
+                "press",
+                "magazine"
+              ]
+            },
+            {
+              "t": "Động từ + cutting",
+              "w": [
+                "keep",
+                "collect",
+                "send"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +60,20 @@
             {
               "en": "Take cuttings in spring.",
               "vi": "Hãy giâm cành vào mùa xuân."
+            }
+          ],
+          "pat": [
+            "take a cutting from sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + cutting",
+              "w": [
+                "take",
+                "plant",
+                "root",
+                "grow"
+              ]
             }
           ]
         }
@@ -60,6 +95,45 @@
             {
               "en": "Her reply was short and cutting.",
               "vi": "Câu trả lời của cô ấy ngắn gọn mà cay nghiệt."
+            }
+          ],
+          "col": [
+            {
+              "t": "cutting + danh từ",
+              "w": [
+                "remark",
+                "comment",
+                "words",
+                "criticism",
+                "reply"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WIND",
+          "lv": "C1",
+          "gram": "only before noun",
+          "def": "(of wind or cold) very cold and unpleasant, so that it feels sharp on your skin",
+          "vi": "(gió) buốt, cắt da cắt thịt",
+          "ex": [
+            {
+              "en": "A cutting wind was blowing across the field.",
+              "vi": "Một cơn gió buốt thổi ngang cánh đồng."
+            },
+            {
+              "en": "We walked home in the cutting cold of the night.",
+              "vi": "Chúng tôi đi bộ về nhà trong cái lạnh cắt da của đêm."
+            }
+          ],
+          "col": [
+            {
+              "t": "cutting + danh từ",
+              "w": [
+                "wind",
+                "cold",
+                "breeze"
+              ]
             }
           ]
         }

@@ -23,6 +23,17 @@
               "en": "Our old vacuum is very noisy.",
               "vi": "Cái máy hút bụi cũ nhà tôi rất ồn."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + the vacuum",
+              "w": [
+                "use",
+                "run",
+                "turn on",
+                "empty"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +50,19 @@
             {
               "en": "The coffee is sealed in a vacuum to keep it fresh.",
               "vi": "Cà phê được hút chân không để giữ tươi."
+            }
+          ],
+          "pat": [
+            "in a vacuum"
+          ],
+          "col": [
+            {
+              "t": "vacuum + danh từ",
+              "w": [
+                "flask",
+                "pump",
+                "seal"
+              ]
             }
           ]
         },
@@ -103,6 +127,21 @@
             {
               "en": "Have you vacuumed the stairs yet?",
               "vi": "Bạn hút bụi cầu thang chưa?"
+            }
+          ],
+          "pat": [
+            "vacuum (sth) up"
+          ],
+          "col": [
+            {
+              "t": "vacuum + danh từ",
+              "w": [
+                "floor",
+                "carpet",
+                "sofa",
+                "car",
+                "rug"
+              ]
             }
           ]
         }
