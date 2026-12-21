@@ -1,0 +1,45 @@
+{
+  "w": "ferrite",
+  "uk": "/ˈfer.aɪt/",
+  "us": "/ˈfer.aɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MATERIAL",
+          "gram": "[U]",
+          "def": "(technical) a magnetic material made of iron oxide and other metals, used in electronics",
+          "vi": "ferit (vật liệu từ tính chứa oxit sắt, dùng trong điện tử)",
+          "ex": [
+            {
+              "en": "The cable has a small ferrite bead to reduce noise.",
+              "vi": "Dây cáp có một hạt ferit nhỏ để giảm nhiễu."
+            },
+            {
+              "en": "Ferrite magnets are cheap and strong.",
+              "vi": "Nam châm ferit rẻ và mạnh."
+            }
+          ],
+          "col": [
+            {
+              "t": "ferrite + danh từ",
+              "w": [
+                "core",
+                "bead",
+                "magnet",
+                "ring"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ferrous (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Cục tròn nhỏ trên dây sạc laptop chính là ferrite bead/core (lõi ferit chống nhiễu)."
+}

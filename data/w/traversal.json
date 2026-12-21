@@ -1,0 +1,65 @@
+{
+  "w": "traversal",
+  "uk": "/trəˈvɜː.səl/",
+  "us": "/trəˈvɝː.səl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: traversals",
+      "senses": [
+        {
+          "gw": "CROSSING",
+          "gram": "[C or U]",
+          "def": "(formal) the act of moving across or through an area",
+          "vi": "sự đi qua, sự băng qua",
+          "ex": [
+            {
+              "en": "The traversal of the desert took three weeks.",
+              "vi": "Chuyến băng qua sa mạc mất ba tuần."
+            },
+            {
+              "en": "The game rewards fast traversal across the map.",
+              "vi": "Trò chơi thưởng cho việc di chuyển nhanh khắp bản đồ."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C or U]",
+          "def": "(computing) the process of visiting every item in a data structure, such as a tree or list, in a fixed order",
+          "vi": "duyệt (cây, danh sách) trong lập trình",
+          "ex": [
+            {
+              "en": "We studied tree traversal in the algorithms class.",
+              "vi": "Chúng tôi học duyệt cây trong lớp giải thuật."
+            },
+            {
+              "en": "In-order traversal visits the left side first.",
+              "vi": "Duyệt trung thứ tự thăm nhánh trái trước."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + traversal",
+              "w": [
+                "tree",
+                "graph",
+                "in-order",
+                "breadth-first"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "traverse (v)"
+  ],
+  "syn": [
+    "crossing",
+    "passage"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong lập trình (tree traversal = duyệt cây) và game (traversal = cách nhân vật di chuyển trên bản đồ). Đọc nhấn âm 2: trə-VƠ-səl."
+}

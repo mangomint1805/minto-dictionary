@@ -1,0 +1,46 @@
+{
+  "w": "recursively",
+  "uk": "/rɪˈkɜː.sɪv.li/",
+  "us": "/rɪˈkɝː.sɪv.li/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "REPEATING ITSELF",
+          "def": "(specialized) in a way that repeats a rule or process on the result of itself, especially in computing and mathematics",
+          "vi": "một cách đệ quy",
+          "ex": [
+            {
+              "en": "The function calls itself recursively until the list is empty.",
+              "vi": "Hàm tự gọi lại chính nó một cách đệ quy cho đến khi danh sách rỗng."
+            },
+            {
+              "en": "The program searches all the folders recursively.",
+              "vi": "Chương trình tìm kiếm đệ quy trong tất cả các thư mục."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + recursively",
+              "w": [
+                "call",
+                "search",
+                "apply",
+                "define",
+                "delete"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "recursive (adj)",
+    "recursion (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong lập trình: \"call a function recursively\" = gọi hàm đệ quy. Trọng âm ở âm tiết thứ hai: re-CUR-sive-ly."
+}

@@ -1,0 +1,60 @@
+{
+  "w": "orthographic",
+  "uk": "/ˌɔː.θəˈɡræf.ɪk/",
+  "us": "/ˌɔːr.θəˈɡræf.ɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SPELLING",
+          "def": "(technical) relating to the way words are spelled or the rules of a writing system",
+          "vi": "(thuộc) chính tả",
+          "ex": [
+            {
+              "en": "English has many orthographic rules with exceptions.",
+              "vi": "Tiếng Anh có nhiều quy tắc chính tả kèm ngoại lệ."
+            },
+            {
+              "en": "The two words differ only in orthographic form.",
+              "vi": "Hai từ chỉ khác nhau về cách viết."
+            }
+          ],
+          "col": [
+            {
+              "t": "orthographic + danh từ",
+              "w": [
+                "rules",
+                "system",
+                "conventions",
+                "errors"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DRAWING",
+          "def": "(technical) (of a drawing) showing an object from the front, side or top without perspective",
+          "vi": "(hình chiếu) vuông góc, trực giao",
+          "ex": [
+            {
+              "en": "Engineers use orthographic drawings to show exact sizes.",
+              "vi": "Kỹ sư dùng bản vẽ hình chiếu vuông góc để thể hiện kích thước chính xác."
+            }
+          ],
+          "pat": [
+            "orthographic projection/view"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "orthography (n)"
+  ],
+  "syn": [
+    "spelling"
+  ],
+  "opp": [],
+  "note": "Nghĩa 1 gặp trong ngôn ngữ học; nghĩa 2 (orthographic projection/view) gặp trong vẽ kỹ thuật, đồ hoạ 3D (camera orthographic không có phối cảnh xa gần)."
+}

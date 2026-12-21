@@ -1,0 +1,46 @@
+{
+  "w": "modulo",
+  "uk": "/ˈmɒd.jə.ləʊ/",
+  "us": "/ˈmɑː.dʒə.loʊ/",
+  "entries": [
+    {
+      "pos": "preposition",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "used in maths to show which number you divide by to find the remainder",
+          "vi": "mô-đun, đồng dư theo (toán học)",
+          "ex": [
+            {
+              "en": "17 is equal to 2 modulo 5.",
+              "vi": "17 đồng dư với 2 theo mô-đun 5."
+            },
+            {
+              "en": "In programming, 10 modulo 3 gives 1.",
+              "vi": "Trong lập trình, 10 chia lấy dư cho 3 được 1."
+            }
+          ]
+        },
+        {
+          "gw": "EXCEPT FOR",
+          "def": "(informal) except for; not counting",
+          "vi": "ngoại trừ, không tính (cách nói thân mật của dân kỹ thuật)",
+          "ex": [
+            {
+              "en": "The code works, modulo a few small bugs.",
+              "vi": "Code chạy được, trừ vài lỗi nhỏ."
+            },
+            {
+              "en": "The plan is fine, modulo the budget.",
+              "vi": "Kế hoạch ổn, trừ phần ngân sách."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "Trong lập trình, phép modulo thường viết bằng dấu % (10 % 3 = 1). Nghĩa 'ngoại trừ' là cách nói đùa của dân IT, toán; không dùng trong văn trang trọng thường."
+}

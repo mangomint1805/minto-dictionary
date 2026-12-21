@@ -1,0 +1,76 @@
+{
+  "w": "tare",
+  "uk": "/teər/",
+  "us": "/ter/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WEIGHT",
+          "gram": "[U or S]",
+          "def": "the weight of an empty container or vehicle, which is taken away from the total weight to find the weight of the goods",
+          "vi": "bì, trọng lượng bì (của thùng, xe rỗng)",
+          "ex": [
+            {
+              "en": "The tare of the truck is printed on its side.",
+              "vi": "Trọng lượng bì của xe tải được in ở thành xe."
+            },
+            {
+              "en": "Press \"tare\" on the scale before you add the flour.",
+              "vi": "Bấm nút \"tare\" trên cân trước khi cho bột vào."
+            }
+          ],
+          "col": [
+            {
+              "t": "tare + danh từ",
+              "w": [
+                "weight",
+                "button"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "WEED",
+          "gram": "[C]",
+          "def": "(old use, in the Bible) a type of weed that grows among crops",
+          "vi": "cỏ lùng (cỏ dại trong Kinh Thánh)",
+          "ex": [
+            {
+              "en": "The story tells of tares growing among the wheat.",
+              "vi": "Câu chuyện kể về cỏ lùng mọc lẫn trong lúa mì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "tared, tared, taring",
+      "senses": [
+        {
+          "gw": "SCALE",
+          "gram": "[T]",
+          "def": "to set a scale to zero so that it does not count the weight of the container",
+          "vi": "trừ bì (đưa cân về 0 khi đã đặt thùng/bát)",
+          "ex": [
+            {
+              "en": "Tare the scale with the empty bowl on it.",
+              "vi": "Đặt bát không lên rồi trừ bì cân."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "tare weight"
+  ],
+  "opp": [
+    "gross weight",
+    "net weight"
+  ],
+  "note": "Hay gặp trên cân điện tử (nút TARE) và trong vận chuyển: gross weight (tổng) – tare (bì) = net weight (tịnh). Đọc giống tear (xé) /teər/, không phải tear (nước mắt)."
+}

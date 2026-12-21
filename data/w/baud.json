@@ -1,0 +1,46 @@
+{
+  "w": "baud",
+  "uk": "/bɔːd/",
+  "us": "/bɑːd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: baud hoặc bauds",
+      "senses": [
+        {
+          "gw": "SPEED UNIT",
+          "gram": "[C]",
+          "def": "a unit for measuring how fast signals or information are sent through a modem or communication line",
+          "vi": "baud (đơn vị đo tốc độ truyền tín hiệu, dữ liệu)",
+          "ex": [
+            {
+              "en": "Old modems sent data at only 300 baud.",
+              "vi": "Modem đời cũ chỉ truyền dữ liệu ở tốc độ 300 baud."
+            },
+            {
+              "en": "Set the baud rate to 9600 before connecting the device.",
+              "vi": "Đặt tốc độ baud là 9600 trước khi kết nối thiết bị."
+            }
+          ],
+          "pat": [
+            "baud rate"
+          ],
+          "col": [
+            {
+              "t": "baud + danh từ",
+              "w": [
+                "rate"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "baud rate"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ tin học, điện tử, hay gặp trong cụm baud rate khi cài đặt cổng serial, Arduino, modem. Đọc /bɔːd/ giống board trong Anh-Anh (không đọc \"bau\")."
+}
