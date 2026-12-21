@@ -1,0 +1,64 @@
+{
+  "w": "programmatic",
+  "uk": "/ˌprəʊ.ɡrəˈmæt.ɪk/",
+  "us": "/ˌproʊ.ɡrəˈmæt̬.ɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BY A PLAN",
+          "def": "following a plan, policy or programme",
+          "vi": "theo chương trình, theo kế hoạch có hệ thống",
+          "ex": [
+            {
+              "en": "The party took a programmatic approach to reform.",
+              "vi": "Đảng chọn cách cải cách theo một chương trình có hệ thống."
+            },
+            {
+              "en": "The report makes several programmatic recommendations.",
+              "vi": "Báo cáo đưa ra một số khuyến nghị mang tính chương trình."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "def": "done by a computer program automatically, not by a person",
+          "vi": "bằng lập trình, tự động qua chương trình máy tính",
+          "ex": [
+            {
+              "en": "The app provides programmatic access to its data through an API.",
+              "vi": "Ứng dụng cho phép truy cập dữ liệu bằng lập trình qua API."
+            },
+            {
+              "en": "Programmatic advertising uses software to buy ads.",
+              "vi": "Quảng cáo programmatic dùng phần mềm để mua quảng cáo tự động."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "access",
+                "advertising",
+                "control",
+                "approach"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "programme (n)",
+    "program (n, v)",
+    "programmatically (adv)"
+  ],
+  "syn": [
+    "systematic",
+    "automated"
+  ],
+  "opp": [],
+  "note": "Trong marketing/công nghệ, programmatic advertising = quảng cáo mua bán tự động bằng phần mềm. Viết giống nhau ở cả Anh-Anh và Anh-Mỹ."
+}

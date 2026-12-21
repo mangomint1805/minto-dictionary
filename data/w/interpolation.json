@@ -1,0 +1,64 @@
+{
+  "w": "interpolation",
+  "uk": "/ɪnˌtɜː.pəˈleɪ.ʃən/",
+  "us": "/ɪnˌtɝː.pəˈleɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: interpolations",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[U]",
+          "def": "(mathematics) the process of finding an unknown value between two known values",
+          "vi": "phép nội suy",
+          "ex": [
+            {
+              "en": "We used linear interpolation to fill the missing data.",
+              "vi": "Chúng tôi dùng phép nội suy tuyến tính để điền dữ liệu bị thiếu."
+            },
+            {
+              "en": "The software uses interpolation to make the video smoother.",
+              "vi": "Phần mềm dùng phép nội suy để video mượt hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + interpolation",
+              "w": [
+                "linear",
+                "polynomial",
+                "frame",
+                "spatial"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ADDED WORDS",
+          "gram": "[C or U]",
+          "def": "words added to a text or a conversation, especially words that were not in the original",
+          "vi": "đoạn thêm vào, lời chen vào (văn bản, câu chuyện)",
+          "ex": [
+            {
+              "en": "Scholars think this line is a later interpolation.",
+              "vi": "Các học giả cho rằng dòng này là đoạn được thêm vào về sau."
+            },
+            {
+              "en": "His speech was full of jokes and interpolations.",
+              "vi": "Bài phát biểu của anh ấy đầy những câu đùa và lời chen ngang."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "interpolate (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "extrapolation (ngoại suy)"
+  ],
+  "note": "Interpolation (nội suy: ước lượng giá trị NẰM GIỮA các giá trị đã biết) ≠ extrapolation (ngoại suy: ước lượng giá trị NGOÀI khoảng đã biết). Hay gặp trong toán, xử lý dữ liệu, đồ hoạ (frame interpolation = nội suy khung hình)."
+}

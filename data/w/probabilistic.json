@@ -1,0 +1,52 @@
+{
+  "w": "probabilistic",
+  "uk": "/ˌprɒb.ə.bɪˈlɪs.tɪk/",
+  "us": "/ˌprɑː.bə.bɪˈlɪs.tɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BASED ON CHANCE",
+          "def": "based on how likely something is to happen, not on certainty",
+          "vi": "(dựa trên) xác suất",
+          "ex": [
+            {
+              "en": "The weather forecast uses probabilistic models.",
+              "vi": "Dự báo thời tiết dùng các mô hình xác suất."
+            },
+            {
+              "en": "AI language models make probabilistic predictions about the next word.",
+              "vi": "Các mô hình ngôn ngữ AI đưa ra dự đoán xác suất về từ tiếp theo."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "model",
+                "approach",
+                "reasoning",
+                "forecast",
+                "method"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "probability (n)",
+    "probable (adj)",
+    "probably (adv)"
+  ],
+  "syn": [
+    "statistical",
+    "stochastic"
+  ],
+  "opp": [
+    "deterministic"
+  ],
+  "note": "Từ học thuật (toán, khoa học dữ liệu, AI). Trái nghĩa: deterministic (tất định, chắc chắn ra một kết quả)."
+}

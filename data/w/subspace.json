@@ -1,0 +1,58 @@
+{
+  "w": "subspace",
+  "uk": "/ˈsʌb.speɪs/",
+  "us": "/ˈsʌb.speɪs/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subspaces",
+      "senses": [
+        {
+          "gw": "IN MATHEMATICS",
+          "gram": "[C]",
+          "def": "(technical) a smaller space inside a larger mathematical space that follows the same rules, for example a line or plane inside a vector space",
+          "vi": "không gian con (toán học)",
+          "ex": [
+            {
+              "en": "Prove that the set of solutions is a subspace of R³.",
+              "vi": "Chứng minh rằng tập nghiệm là một không gian con của R³."
+            },
+            {
+              "en": "A plane through the origin is a subspace of three-dimensional space.",
+              "vi": "Một mặt phẳng đi qua gốc toạ độ là một không gian con của không gian ba chiều."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + subspace",
+              "w": [
+                "linear",
+                "vector",
+                "invariant",
+                "proper"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN SCIENCE FICTION",
+          "gram": "[U]",
+          "def": "(in science fiction) an imaginary space outside normal space that allows very fast travel or communication",
+          "vi": "không gian phụ (trong truyện, phim khoa học viễn tưởng)",
+          "ex": [
+            {
+              "en": "The ship sent a message through subspace to Earth.",
+              "vi": "Con tàu gửi một thông điệp qua không gian phụ về Trái Đất."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "space (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ toán (đại số tuyến tính): subspace = không gian con. Nghĩa viễn tưởng phổ biến qua phim Star Trek."
+}

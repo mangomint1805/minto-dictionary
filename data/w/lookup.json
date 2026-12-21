@@ -1,0 +1,76 @@
+{
+  "w": "lookup",
+  "uk": "/ˈlʊk.ʌp/",
+  "us": "/ˈlʊk.ʌp/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: lookups",
+      "senses": [
+        {
+          "gw": "SEARCH",
+          "gram": "[C or U]",
+          "def": "the act of searching for information in a list, table or computer system",
+          "vi": "sự tra cứu, sự tìm kiếm (thông tin trong bảng, cơ sở dữ liệu)",
+          "ex": [
+            {
+              "en": "The app does a quick lookup of the word in its dictionary.",
+              "vi": "Ứng dụng tra nhanh từ đó trong từ điển của nó."
+            },
+            {
+              "en": "A reverse phone lookup shows who owns a number.",
+              "vi": "Tra cứu ngược số điện thoại cho biết số đó của ai."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ / danh từ + lookup",
+              "w": [
+                "quick",
+                "reverse",
+                "address",
+                "DNS",
+                "word"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TABLE",
+          "gram": "[C]",
+          "def": "(also lookup table) a table of data that a computer or spreadsheet uses to find a value quickly",
+          "vi": "bảng tra (bảng dữ liệu dùng để tra giá trị)",
+          "ex": [
+            {
+              "en": "Use a lookup to find the price for each product code.",
+              "vi": "Dùng bảng tra để tìm giá cho từng mã sản phẩm."
+            },
+            {
+              "en": "VLOOKUP is a popular lookup function in Excel.",
+              "vi": "VLOOKUP là một hàm tra cứu phổ biến trong Excel."
+            }
+          ],
+          "col": [
+            {
+              "t": "lookup + danh từ",
+              "w": [
+                "table",
+                "function",
+                "value"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "look up (phrasal verb)"
+  ],
+  "syn": [
+    "search",
+    "query"
+  ],
+  "opp": [],
+  "note": "Danh từ viết liền: a lookup; động từ viết tách: look sth up (I looked it up). Không viết \"I lookup the word\"."
+}

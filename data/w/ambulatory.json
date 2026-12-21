@@ -1,0 +1,82 @@
+{
+  "w": "ambulatory",
+  "uk": "/ˈæm.bjə.lə.tər.i/",
+  "us": "/ˈæm.bjə.lə.tɔːr.i/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MEDICAL CARE",
+          "gram": "only before noun",
+          "def": "(medical) relating to patients who can walk and do not need to stay in hospital",
+          "vi": "ngoại trú (bệnh nhân đi lại được, không phải nằm viện)",
+          "ex": [
+            {
+              "en": "The hospital offers ambulatory care for minor surgery.",
+              "vi": "Bệnh viện có dịch vụ chăm sóc ngoại trú cho các ca tiểu phẫu."
+            },
+            {
+              "en": "Ambulatory patients can go home on the same day.",
+              "vi": "Bệnh nhân ngoại trú có thể về nhà trong ngày."
+            }
+          ],
+          "col": [
+            {
+              "t": "ambulatory + danh từ",
+              "w": [
+                "care",
+                "patient",
+                "surgery",
+                "clinic",
+                "services"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ABLE TO WALK",
+          "def": "(medical) able to walk; not having to stay in bed",
+          "vi": "đi lại được (không phải nằm liệt giường)",
+          "ex": [
+            {
+              "en": "Two days after the operation, he was fully ambulatory.",
+              "vi": "Hai ngày sau ca mổ, ông ấy đã đi lại bình thường."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ambulatories",
+      "senses": [
+        {
+          "gw": "IN A CHURCH",
+          "gram": "[C]",
+          "def": "a covered place for walking, especially around the back of a church or in a monastery",
+          "vi": "hành lang đi bộ có mái (quanh phần sau nhà thờ, tu viện)",
+          "ex": [
+            {
+              "en": "Visitors walked slowly through the ambulatory of the cathedral.",
+              "vi": "Du khách chậm rãi đi qua hành lang phía sau thánh đường."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ambulance (n)",
+    "ambulate (v)"
+  ],
+  "syn": [
+    "outpatient (nghĩa 1)",
+    "mobile (nghĩa 2)"
+  ],
+  "opp": [
+    "inpatient",
+    "bedridden"
+  ],
+  "note": "Thuật ngữ y khoa, hay gặp trong tài liệu bệnh viện (Anh-Mỹ). Tiếng Anh thường ngày nói outpatient (ngoại trú). Nhấn âm đầu: ÁM-biu-lơ-tơ-ri."
+}

@@ -1,0 +1,59 @@
+{
+  "w": "servo",
+  "uk": "/ˈsɜː.vəʊ/",
+  "us": "/ˈsɝː.voʊ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: servos",
+      "senses": [
+        {
+          "gw": "MOTOR",
+          "gram": "[C]",
+          "def": "(specialized) a small motor or device that controls the exact position or movement of part of a machine; short for servomotor or servomechanism",
+          "vi": "động cơ servo, cơ cấu trợ động (gọi tắt của servomotor)",
+          "ex": [
+            {
+              "en": "The robot arm uses four servos to move.",
+              "vi": "Cánh tay robot dùng bốn động cơ servo để cử động."
+            },
+            {
+              "en": "The steering has a servo that makes it easier to turn.",
+              "vi": "Hệ thống lái có cơ cấu trợ lực giúp xoay dễ hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ / tính từ + servo",
+              "w": [
+                "digital",
+                "steering",
+                "brake"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PETROL STATION",
+          "gram": "(tiếng lóng)",
+          "def": "(Australian informal) a petrol station",
+          "vi": "cây xăng (tiếng Úc thân mật)",
+          "ex": [
+            {
+              "en": "Let's stop at the next servo for fuel.",
+              "vi": "Ghé cây xăng kế tiếp đổ xăng đi."
+            }
+          ],
+          "tag": "slang"
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "servomotor",
+    "actuator"
+  ],
+  "opp": [],
+  "note": "Nghĩa kỹ thuật hay gặp trong robot, mô hình, ô tô. Nghĩa \"cây xăng\" chỉ dùng ở Úc, thân mật."
+}

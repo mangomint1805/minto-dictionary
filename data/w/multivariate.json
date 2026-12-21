@@ -1,0 +1,53 @@
+{
+  "w": "multivariate",
+  "uk": "/ˌmʌl.tiˈveə.ri.ət/",
+  "us": "/ˌmʌl.tiˈver.i.ət/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "STATISTICS",
+          "gram": "only before noun",
+          "def": "(technical) involving several different variables (things that can change), especially in statistics",
+          "vi": "đa biến (trong thống kê: có nhiều biến số)",
+          "ex": [
+            {
+              "en": "We used multivariate analysis to study the effects of age, income and education.",
+              "vi": "Chúng tôi dùng phân tích đa biến để nghiên cứu ảnh hưởng của tuổi, thu nhập và học vấn."
+            },
+            {
+              "en": "The website ran a multivariate test on several page designs.",
+              "vi": "Trang web chạy thử nghiệm đa biến trên nhiều mẫu thiết kế trang."
+            }
+          ],
+          "col": [
+            {
+              "t": "multivariate + danh từ",
+              "w": [
+                "analysis",
+                "regression",
+                "statistics",
+                "model",
+                "test",
+                "data"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "variable (n)",
+    "variate (n)"
+  ],
+  "syn": [
+    "multivariable"
+  ],
+  "opp": [
+    "univariate",
+    "bivariate"
+  ],
+  "note": "Thuật ngữ thống kê, hay gặp trong bài báo khoa học, luận văn, marketing (multivariate testing). Đọc mân-ti-VE-ri-ơt."
+}

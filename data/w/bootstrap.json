@@ -1,0 +1,99 @@
+{
+  "w": "bootstrap",
+  "uk": "/ˈbuːt.stræp/",
+  "us": "/ˈbuːt.stræp/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bootstrapped, bootstrapped, bootstrapping",
+      "senses": [
+        {
+          "gw": "BUSINESS",
+          "gram": "[I or T]",
+          "def": "to start a business or project using only your own money and effort, without help from investors",
+          "vi": "tự gây dựng (doanh nghiệp, dự án) bằng vốn và sức của chính mình, không gọi vốn",
+          "ex": [
+            {
+              "en": "They bootstrapped the company for three years before finding investors.",
+              "vi": "Họ tự gây dựng công ty bằng vốn riêng ba năm trước khi tìm được nhà đầu tư."
+            },
+            {
+              "en": "Many small startups choose to bootstrap.",
+              "vi": "Nhiều startup nhỏ chọn tự lực bằng vốn tự có."
+            }
+          ],
+          "col": [
+            {
+              "t": "bootstrap + danh từ",
+              "w": [
+                "a company",
+                "a startup",
+                "a business"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "gram": "[T]",
+          "def": "(computing) to start a computer or program by loading a small program first, which then loads the rest",
+          "vi": "khởi động (máy tính, chương trình) bằng một chương trình nạp ban đầu",
+          "ex": [
+            {
+              "en": "The system bootstraps itself from a small piece of code.",
+              "vi": "Hệ thống tự khởi động từ một đoạn mã nhỏ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bootstraps",
+      "senses": [
+        {
+          "gw": "ON A BOOT",
+          "gram": "[C usually plural]",
+          "def": "a strip of leather or cloth at the back or side of a boot that helps you pull it on",
+          "vi": "quai kéo ở cổ giày ống (giúp xỏ giày)",
+          "ex": [
+            {
+              "en": "He pulled on his boots by the bootstraps.",
+              "vi": "Anh ấy cầm quai kéo xỏ đôi ủng vào."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTER",
+          "gram": "[U]",
+          "def": "(computing) the process of starting a computer or program",
+          "vi": "quá trình khởi động (máy tính)",
+          "ex": [
+            {
+              "en": "The bootstrap process takes only a few seconds.",
+              "vi": "Quá trình khởi động chỉ mất vài giây."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "pull yourself up by your bootstraps",
+          "def": "to improve your situation by your own hard work, without help from others",
+          "vi": "tự lực vươn lên, tự thân làm nên",
+          "ex": "He pulled himself up by his bootstraps and built a successful business."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "boot (n, v)",
+    "bootstrapped (adj)",
+    "bootstrapping (n)"
+  ],
+  "syn": [
+    "self-fund (nghĩa 1)"
+  ],
+  "opp": [],
+  "note": "Nghĩa hay gặp nhất hiện nay là trong khởi nghiệp: a bootstrapped startup = startup tự bỏ vốn, không gọi vốn. Thành ngữ pull yourself up by your bootstraps = tự thân vận động. Bootstrap cũng là tên một thư viện thiết kế web nổi tiếng."
+}

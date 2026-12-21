@@ -1,0 +1,73 @@
+{
+  "w": "automata",
+  "uk": "/ɔːˈtɒm.ə.tə/",
+  "us": "/ɑːˈtɑː.mə.t̬ə/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số ít: automaton /ɔːˈtɒm.ə.tən/ (số nhiều: automata hoặc automatons)",
+      "senses": [
+        {
+          "gw": "MACHINES",
+          "gram": "[plural]",
+          "def": "plural of automaton: machines, often in the shape of people or animals, that move by themselves using a hidden mechanism",
+          "vi": "những cỗ máy tự động (thường có hình người hoặc con vật, chuyển động nhờ bộ máy bên trong)",
+          "ex": [
+            {
+              "en": "The museum has a collection of 18th-century automata that can write and play music.",
+              "vi": "Bảo tàng có một bộ sưu tập máy tự động thế kỷ 18 biết viết chữ và chơi nhạc."
+            },
+            {
+              "en": "The workers moved like automata, repeating the same task all day.",
+              "vi": "Công nhân cử động như những cỗ máy, lặp đi lặp lại cùng một việc cả ngày."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[plural]",
+          "def": "(technical) simple models of machines or computer programs that change from one state to another following fixed rules",
+          "vi": "ôtômat (mô hình máy trạng thái trong khoa học máy tính)",
+          "ex": [
+            {
+              "en": "Automata theory is an important part of computer science.",
+              "vi": "Lý thuyết ôtômat là một phần quan trọng của khoa học máy tính."
+            },
+            {
+              "en": "We studied finite automata in our second-year course.",
+              "vi": "Chúng tôi học ôtômat hữu hạn trong môn năm hai."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + automata",
+              "w": [
+                "finite",
+                "cellular",
+                "mechanical"
+              ]
+            },
+            {
+              "t": "automata + danh từ",
+              "w": [
+                "theory"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "automaton (n)",
+    "automatic (adj)",
+    "automate (v)",
+    "automation (n)"
+  ],
+  "syn": [
+    "robots",
+    "machines"
+  ],
+  "opp": [],
+  "note": "automata là dạng số nhiều của automaton (gốc Hy Lạp, như phenomenon → phenomena). Đọc nhấn âm thứ hai: /ɔːˈtɒm.ə.tə/, không đọc \"ô-tô-ma-ta\" nhấn đầu. Trong khoa học máy tính hay gặp: automata theory, finite automata."
+}

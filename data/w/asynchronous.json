@@ -1,0 +1,77 @@
+{
+  "w": "asynchronous",
+  "uk": "/eɪˈsɪŋ.krə.nəs/",
+  "us": "/eɪˈsɪŋ.krə.nəs/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT AT SAME TIME",
+          "def": "(of communication or learning) not happening at the same time for everyone, so people can take part when they want",
+          "vi": "không đồng bộ, không cùng lúc (học/giao tiếp theo thời gian riêng của mỗi người)",
+          "ex": [
+            {
+              "en": "The course uses asynchronous lessons, so you can study any time.",
+              "vi": "Khoá học dùng bài giảng không đồng bộ, nên bạn có thể học bất cứ lúc nào."
+            },
+            {
+              "en": "Email is a form of asynchronous communication.",
+              "vi": "Email là một hình thức giao tiếp không đồng thời."
+            }
+          ],
+          "col": [
+            {
+              "t": "asynchronous + danh từ",
+              "w": [
+                "learning",
+                "communication",
+                "course",
+                "class"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "def": "(of computer processes) not happening one after another in a fixed order, so one task does not have to wait for another to finish",
+          "vi": "bất đồng bộ (lập trình, máy tính)",
+          "ex": [
+            {
+              "en": "The app loads data with asynchronous requests.",
+              "vi": "Ứng dụng tải dữ liệu bằng các yêu cầu bất đồng bộ."
+            },
+            {
+              "en": "JavaScript often uses asynchronous functions.",
+              "vi": "JavaScript thường dùng các hàm bất đồng bộ."
+            }
+          ],
+          "col": [
+            {
+              "t": "asynchronous + danh từ",
+              "w": [
+                "request",
+                "function",
+                "call",
+                "process",
+                "programming"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "synchronous (adj)",
+    "asynchronously (adv)",
+    "synchronize (v)"
+  ],
+  "syn": [
+    "async (informal, computing)"
+  ],
+  "opp": [
+    "synchronous"
+  ],
+  "note": "Hay gặp trong học trực tuyến (asynchronous vs synchronous learning: tự học theo giờ mình vs học trực tiếp cùng giờ) và lập trình (async). Chữ a- đầu đọc /eɪ/ \"ây\": ây-SING-crờ-nợt."
+}

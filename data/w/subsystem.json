@@ -1,0 +1,49 @@
+{
+  "w": "subsystem",
+  "uk": "/ˈsʌbˌsɪs.təm/",
+  "us": "/ˈsʌbˌsɪs.təm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subsystems",
+      "senses": [
+        {
+          "gw": "PART OF SYSTEM",
+          "gram": "[C]",
+          "def": "a system that is one part of a larger system",
+          "vi": "hệ thống con, phân hệ",
+          "ex": [
+            {
+              "en": "The car's braking subsystem is controlled by a computer.",
+              "vi": "Hệ thống con điều khiển phanh của ô tô do máy tính điều khiển."
+            },
+            {
+              "en": "Each subsystem was tested before the launch.",
+              "vi": "Mỗi phân hệ đều được kiểm tra trước khi phóng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + subsystem",
+              "w": [
+                "electrical",
+                "software",
+                "power",
+                "security"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "system (n)"
+  ],
+  "syn": [
+    "component",
+    "module"
+  ],
+  "opp": [],
+  "note": "Tiền tố sub- = \"phụ, con, bên dưới\" (subsystem, subway, subtitle). Hay gặp trong kỹ thuật, công nghệ thông tin."
+}

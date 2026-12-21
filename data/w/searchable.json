@@ -1,0 +1,57 @@
+{
+  "w": "searchable",
+  "uk": "/ˈsɜː.tʃə.bəl/",
+  "us": "/ˈsɝː.tʃə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "EASY TO SEARCH",
+          "def": "(of information, especially on a computer) arranged so that you can search it easily to find what you want",
+          "vi": "có thể tìm kiếm, tra cứu được (dữ liệu, văn bản, nhất là trên máy tính)",
+          "ex": [
+            {
+              "en": "The library has a searchable online database of all its books.",
+              "vi": "Thư viện có cơ sở dữ liệu trực tuyến tra cứu được về toàn bộ sách."
+            },
+            {
+              "en": "Scanned documents are not searchable unless the text is recognised.",
+              "vi": "Tài liệu scan không tìm kiếm chữ được trừ khi văn bản được nhận dạng."
+            }
+          ],
+          "col": [
+            {
+              "t": "searchable + danh từ",
+              "w": [
+                "database",
+                "archive",
+                "list",
+                "text",
+                "PDF"
+              ]
+            },
+            {
+              "t": "trạng từ + searchable",
+              "w": [
+                "fully",
+                "easily"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "search (v, n)",
+    "search engine (n)"
+  ],
+  "syn": [
+    "indexed"
+  ],
+  "opp": [
+    "unsearchable"
+  ],
+  "note": "Hay gặp trong công nghệ, mô tả website/ứng dụng: a searchable PDF = file PDF tìm được chữ bên trong (đã OCR)."
+}

@@ -1,0 +1,63 @@
+{
+  "w": "elliptic",
+  "uk": "/iˈlɪp.tɪk/",
+  "us": "/iˈlɪp.tɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "OVAL",
+          "def": "(specialized) shaped like an ellipse (a long oval)",
+          "vi": "có hình elip, hình bầu dục",
+          "ex": [
+            {
+              "en": "The planets move in elliptic orbits around the sun.",
+              "vi": "Các hành tinh chuyển động theo quỹ đạo hình elip quanh Mặt Trời."
+            },
+            {
+              "en": "Elliptic curves are used in modern cryptography.",
+              "vi": "Đường cong elliptic được dùng trong mật mã học hiện đại."
+            }
+          ],
+          "col": [
+            {
+              "t": "elliptic + danh từ",
+              "w": [
+                "orbit",
+                "curve",
+                "shape",
+                "galaxy",
+                "leaf"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LEAVING OUT WORDS",
+          "def": "another form of elliptical (= leaving out words, so that the meaning is not clear)",
+          "vi": "tỉnh lược, nói lửng (như elliptical)",
+          "ex": [
+            {
+              "en": "His reply was brief and rather elliptic.",
+              "vi": "Câu trả lời của anh ta ngắn và khá lấp lửng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ellipse (n)",
+    "ellipsis (n)",
+    "elliptical (adj)"
+  ],
+  "syn": [
+    "elliptical",
+    "oval"
+  ],
+  "opp": [
+    "circular"
+  ],
+  "note": "Dạng thường gặp hơn là elliptical. elliptic chủ yếu xuất hiện trong toán học, thiên văn (elliptic curve, elliptic orbit)."
+}

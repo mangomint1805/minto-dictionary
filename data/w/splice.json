@@ -1,0 +1,73 @@
+{
+  "w": "splice",
+  "uk": "/splaɪs/",
+  "us": "/splaɪs/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "spliced, spliced, splicing",
+      "senses": [
+        {
+          "gw": "JOIN",
+          "gram": "[T]",
+          "def": "to join two pieces of rope, film, wire, DNA, etc. by connecting their ends",
+          "vi": "nối, ghép (dây, phim, băng, gen…)",
+          "ex": [
+            {
+              "en": "The editor spliced the two scenes together.",
+              "vi": "Người dựng phim ghép hai cảnh lại với nhau."
+            },
+            {
+              "en": "Scientists can splice a gene into the DNA of a plant.",
+              "vi": "Các nhà khoa học có thể ghép một gen vào ADN của cây trồng."
+            },
+            {
+              "en": "He spliced the broken cable.",
+              "vi": "Anh ấy nối sợi cáp bị đứt."
+            }
+          ],
+          "pat": [
+            "splice sth together",
+            "splice sth into/onto sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: splices",
+      "senses": [
+        {
+          "gw": "JOINT",
+          "gram": "[C]",
+          "def": "the place where two pieces of something have been joined",
+          "vi": "chỗ nối, mối nối",
+          "ex": [
+            {
+              "en": "You can hardly see the splice in the film.",
+              "vi": "Hầu như không nhận ra chỗ nối trong đoạn phim."
+            },
+            {
+              "en": "Check every splice in the rope before climbing.",
+              "vi": "Hãy kiểm tra từng mối nối trên dây trước khi leo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "splicing (n)",
+    "splicer (n)"
+  ],
+  "syn": [
+    "join",
+    "connect",
+    "attach"
+  ],
+  "opp": [
+    "split",
+    "separate"
+  ],
+  "note": "Hay gặp trong dựng phim, điện, di truyền học (gene splicing = ghép gen). Đừng nhầm với slice (cắt lát) hay split (tách ra)."
+}
