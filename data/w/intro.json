@@ -1,0 +1,43 @@
+{
+  "w": "intro",
+  "uk": "/ˈɪn.trəʊ/",
+  "us": "/ˈɪn.troʊ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: intros",
+      "senses": [
+        {
+          "gw": "START OF SONG/SHOW",
+          "gram": "[C]",
+          "def": "(informal) the first part of a song, film, TV show, speech or piece of writing",
+          "vi": "đoạn mở đầu, phần dạo đầu (bài hát), phần giới thiệu",
+          "ex": [
+            { "en": "I love the guitar intro of this song.", "vi": "Mình mê đoạn dạo đầu bằng guitar của bài này." },
+            { "en": "You can skip the intro and go straight to episode 2.", "vi": "Bạn có thể bỏ qua đoạn mở đầu và xem luôn tập 2." },
+            { "en": "Keep the intro of your essay short and clear.", "vi": "Phần mở bài của bài luận nên ngắn gọn, rõ ràng." }
+          ],
+          "col": [
+            { "t": "Động từ + intro", "w": ["skip", "write", "record"] },
+            { "t": "Tính từ / danh từ + intro", "w": ["short", "quick", "guitar", "piano", "opening"] }
+          ]
+        },
+        {
+          "gw": "MEETING PEOPLE",
+          "gram": "[C]",
+          "def": "(informal) the act of introducing one person to another",
+          "vi": "lời giới thiệu (hai người với nhau)",
+          "ex": [
+            { "en": "Thanks for the intro – I'll email her tomorrow.", "vi": "Cảm ơn đã giới thiệu nhé, mai mình sẽ email cho chị ấy." },
+            { "en": "Could you make an intro to your manager?", "vi": "Bạn giới thiệu mình với quản lý của bạn được không?" }
+          ],
+          "pat": ["make an intro to sb", "an intro to sth (bài/khóa nhập môn)"]
+        }
+      ]
+    }
+  ],
+  "fam": ["introduction (n)", "introduce (v)", "introductory (adj)"],
+  "syn": ["introduction", "opening", "beginning"],
+  "opp": ["outro", "ending", "conclusion"],
+  "note": "intro là cách nói ngắn, thân mật của introduction. Trong bài thi, bài luận nên viết introduction. Phần kết của bài hát/video gọi là 'outro'. 'An intro to Python' = bài/khóa nhập môn Python."
+}

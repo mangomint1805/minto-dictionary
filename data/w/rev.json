@@ -1,0 +1,71 @@
+{
+  "w": "rev",
+  "uk": "/rev/",
+  "us": "/rev/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "revved, revved, revving",
+      "senses": [
+        {
+          "gw": "ENGINE",
+          "gram": "[T or I]",
+          "def": "to make an engine run faster, usually while the vehicle is not moving",
+          "vi": "rồ ga, nẹt pô (làm động cơ chạy nhanh hơn)",
+          "ex": [
+            { "en": "He revved the engine and drove off.", "vi": "Anh ta rồ ga rồi phóng đi." },
+            { "en": "Stop revving your motorbike outside my house!", "vi": "Đừng nẹt pô xe máy trước nhà tôi nữa!" }
+          ],
+          "pat": ["rev (up) the engine"]
+        }
+      ],
+      "phr": [
+        { "p": "rev up", "def": "to become or make something more active, exciting or powerful", "vi": "khởi động mạnh, đẩy mạnh, làm sôi động lên", "ex": "The company is revving up production for the holidays." }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: revs",
+      "senses": [
+        {
+          "gw": "ENGINE SPEED",
+          "gram": "[C usually plural]",
+          "def": "(informal) a revolution of an engine; one complete turn, used to measure how fast an engine is working",
+          "vi": "(thân mật) vòng tua (động cơ)",
+          "ex": [
+            { "en": "The car makes a strange noise at high revs.", "vi": "Xe kêu lạ khi vòng tua cao." },
+            { "en": "Keep the revs low when the engine is cold.", "vi": "Giữ vòng tua thấp khi máy còn nguội." }
+          ],
+          "col": [
+            { "t": "Tính từ + revs", "w": ["high", "low"] }
+          ]
+        },
+        {
+          "gw": "PRIEST",
+          "gram": "used before a name",
+          "tag": "abbr",
+          "def": "written abbreviation for Reverend, a title used before the name of a Christian priest or minister",
+          "vi": "Mục sư, Linh mục (viết tắt Rev., đặt trước tên)",
+          "ex": [
+            { "en": "The wedding was led by Rev. John Miller.", "vi": "Lễ cưới do Mục sư John Miller cử hành." },
+            { "en": "Letters should be addressed to the Rev. Dr Green.", "vi": "Thư gửi cho Mục sư Tiến sĩ Green." }
+          ]
+        },
+        {
+          "gw": "REVISION",
+          "gram": "[C]",
+          "tag": "abbr",
+          "def": "written abbreviation for revision or revised, used for a new version of a document or product",
+          "vi": "bản sửa đổi, phiên bản (viết tắt rev.)",
+          "ex": [
+            { "en": "Please use the drawing marked Rev. 3.", "vi": "Vui lòng dùng bản vẽ ghi Rev. 3 (bản sửa lần 3)." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["revolution (n)", "reverend (n)", "revision (n)", "revise (v)"],
+  "syn": ["accelerate", "Reverend"],
+  "opp": [],
+  "note": "Rev có nhiều nghĩa: (1) động từ rev (rev the engine: rồ ga) và danh từ revs (vòng tua), đều là dạng ngắn của revolution, dùng như từ thường, đọc /rev/. (2) Chữ viết tắt Rev. = Reverend (danh xưng mục sư, linh mục), luôn viết hoa và đọc đầy đủ \"the Reverend\" /ˈrev.ər.ənd/. (3) rev. = revision trong tài liệu kỹ thuật, đọc \"revision\". Rev up còn hay dùng nghĩa bóng: làm sôi động, đẩy mạnh."
+}

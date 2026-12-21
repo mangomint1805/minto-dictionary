@@ -1,0 +1,65 @@
+{
+  "w": "node",
+  "uk": "/nəʊd/",
+  "us": "/noʊd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: nodes",
+      "senses": [
+        {
+          "gw": "CONNECTING POINT",
+          "gram": "[C]",
+          "def": "a point where lines, paths or parts of a system meet or connect",
+          "vi": "nút, điểm giao, điểm nối",
+          "ex": [
+            { "en": "The city is a major node in the country's rail network.", "vi": "Thành phố là đầu mối quan trọng trong mạng lưới đường sắt cả nước." },
+            { "en": "Each node in the diagram stands for one idea.", "vi": "Mỗi nút trong sơ đồ đại diện cho một ý." }
+          ],
+          "col": [
+            { "t": "Tính từ / danh từ + node", "w": ["transport", "central", "key", "major"] }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "a computer or other device that is connected to a network; also one item in a data structure such as a tree or list",
+          "vi": "(tin học) nút mạng, máy/thiết bị trong mạng; nút trong cấu trúc dữ liệu",
+          "ex": [
+            { "en": "If one node fails, the rest of the network keeps working.", "vi": "Nếu một nút hỏng, phần còn lại của mạng vẫn chạy." },
+            { "en": "Each node in the tree has a value and two children.", "vi": "Mỗi nút trong cây có một giá trị và hai nút con." }
+          ],
+          "col": [
+            { "t": "danh từ / tính từ + node", "w": ["network", "parent", "child", "root", "leaf"] }
+          ]
+        },
+        {
+          "gw": "IN THE BODY",
+          "gram": "[C]",
+          "def": "a small hard lump in the body, especially a lymph node",
+          "vi": "hạch (bạch huyết), u nhỏ",
+          "ex": [
+            { "en": "The doctor checked the lymph nodes in her neck.", "vi": "Bác sĩ kiểm tra các hạch bạch huyết ở cổ cô ấy." },
+            { "en": "Swollen nodes can be a sign of infection.", "vi": "Hạch sưng có thể là dấu hiệu nhiễm trùng." }
+          ],
+          "col": [
+            { "t": "Tính từ / danh từ + node", "w": ["lymph", "swollen", "enlarged"] }
+          ]
+        },
+        {
+          "gw": "ON A PLANT",
+          "gram": "[C]",
+          "def": "the place on the stem of a plant where a leaf or branch grows",
+          "vi": "(thực vật) mắt, mấu, đốt (chỗ lá hoặc cành mọc ra trên thân)",
+          "ex": [
+            { "en": "Cut the stem just below a node.", "vi": "Cắt cành ngay dưới mắt lá." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["nodal (adj)", "nodule (n)"],
+  "syn": ["junction", "hub", "point", "lump"],
+  "opp": [],
+  "note": "Đọc /nəʊd/ (Anh-Mỹ /noʊd/), giống \"nốt\" kéo dài, không đọc \"nốt-đờ\". Đừng nhầm với nod (gật đầu) /nɒd/ hay note (ghi chú). Dân lập trình hay gặp \"Node.js\" là tên một nền tảng chạy JavaScript."
+}

@@ -1,0 +1,42 @@
+{
+  "w": "pic",
+  "uk": "/pɪk/",
+  "us": "/pɪk/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: picture; cách đọc: đọc thành từ /pɪk/; số nhiều: pics",
+      "senses": [
+        {
+          "gw": "PHOTO",
+          "gram": "[C]",
+          "def": "(informal) a photograph or picture, especially one taken with a phone and shared online",
+          "vi": "ảnh, hình (cách nói tắt, thân mật của picture)",
+          "ex": [
+            { "en": "Send me some pics from the trip!", "vi": "Gửi mình vài tấm ảnh chuyến đi với!" },
+            { "en": "She posted a pic of her new cat.", "vi": "Cô ấy đăng một tấm ảnh con mèo mới." },
+            { "en": "Can I take a quick pic of you two?", "vi": "Cho mình chụp nhanh hai bạn một tấm nhé?" }
+          ],
+          "col": [
+            { "t": "Động từ + pic", "w": ["take", "post", "send", "share", "upload"] },
+            { "t": "Tính từ / danh từ + pic", "w": ["profile", "cute", "holiday", "group"] }
+          ]
+        },
+        {
+          "gw": "FILM",
+          "gram": "[C]",
+          "def": "(informal, old-fashioned) a film or movie",
+          "vi": "(cũ, thân mật) bộ phim",
+          "ex": [
+            { "en": "It was the best picture of the year, a real hit pic.", "vi": "Đó là phim hay nhất năm, một bộ phim ăn khách thật sự." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["picture (n, v)"],
+  "syn": ["photo", "picture", "image", "snap"],
+  "opp": [],
+  "note": "Pic là dạng nói tắt thân mật của picture, rất hay dùng khi nhắn tin, trên mạng xã hội (\"profile pic\" = ảnh đại diện, \"pic or it didn't happen\" = không có ảnh là không tin). Đọc /pɪk/ giống \"pick\". Không dùng trong email công việc hay bài thi: viết photo, picture hoặc image."
+}

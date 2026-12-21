@@ -1,0 +1,56 @@
+{
+  "w": "packer",
+  "uk": "/ˈpæk.ər/",
+  "us": "/ˈpæk.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: packers",
+      "senses": [
+        {
+          "gw": "WORKER",
+          "gram": "[C]",
+          "def": "a person whose job is to put goods into boxes or containers so they can be sent or sold",
+          "vi": "công nhân đóng gói, người đóng hàng",
+          "ex": [
+            { "en": "The warehouse is hiring packers for the holiday season.", "vi": "Kho hàng đang tuyển công nhân đóng gói cho mùa lễ." },
+            { "en": "Packers check each item before sealing the box.", "vi": "Người đóng gói kiểm tra từng món trước khi dán thùng." }
+          ],
+          "col": [
+            { "t": "danh từ + packer", "w": ["warehouse", "fruit", "meat"] }
+          ]
+        },
+        {
+          "gw": "COMPANY / MACHINE",
+          "gram": "[C]",
+          "def": "a company that prepares and packs food to be sold, or a machine that packs things",
+          "vi": "công ty chế biến và đóng gói (thực phẩm); máy đóng gói",
+          "ex": [
+            { "en": "He worked for one of the biggest meat packers in Chicago.", "vi": "Ông ấy làm cho một trong những công ty đóng gói thịt lớn nhất Chicago." },
+            { "en": "The new packer can fill 500 bags an hour.", "vi": "Máy đóng gói mới đóng được 500 túi mỗi giờ." }
+          ],
+          "col": [
+            { "t": "danh từ + packer", "w": ["meat", "food", "fish"] }
+          ]
+        },
+        {
+          "gw": "TRAVELLER",
+          "gram": "[C]",
+          "def": "used to describe how someone packs a bag for a trip",
+          "vi": "người soạn hành lý (gọn nhẹ hay mang nhiều đồ)",
+          "ex": [
+            { "en": "I'm a light packer; one small bag is enough for a week.", "vi": "Tôi đi gọn nhẹ lắm, một túi nhỏ là đủ cho cả tuần." },
+            { "en": "My sister is a terrible packer; she always forgets something.", "vi": "Em gái tôi soạn đồ dở tệ, lúc nào cũng quên thứ gì đó." }
+          ],
+          "col": [
+            { "t": "Tính từ + packer", "w": ["light", "heavy", "good", "terrible"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["pack (v, n)", "package (n)", "packaging (n)", "packing (n)"],
+  "syn": ["wrapper", "packaging worker"],
+  "opp": ["unpacker"],
+  "note": "Packer = pack + -er (người/máy làm việc đóng gói). \"Packers and movers\" là dịch vụ đóng gói và chuyển nhà. Green Bay Packers là tên một đội bóng bầu dục Mỹ nổi tiếng."
+}

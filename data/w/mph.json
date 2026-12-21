@@ -1,0 +1,32 @@
+{
+  "w": "mph",
+  "uk": "/ˌem.piːˈeɪtʃ/",
+  "us": "/ˌem.piːˈeɪtʃ/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: miles per hour; cách đọc: từng chữ M-P-H hoặc đọc đầy đủ 'miles per hour'",
+      "senses": [
+        {
+          "gw": "SPEED",
+          "gram": "[plural]",
+          "def": "abbreviation for 'miles per hour'; a unit for measuring speed",
+          "vi": "dặm/giờ (đơn vị đo tốc độ)",
+          "ex": [
+            { "en": "The speed limit here is 30 mph.", "vi": "Tốc độ tối đa ở đây là 30 dặm/giờ." },
+            { "en": "Winds reached 70 mph during the storm.", "vi": "Gió đạt 70 dặm/giờ trong cơn bão." }
+          ],
+          "pat": ["số + mph", "at + số + mph"],
+          "col": [
+            { "t": "mph + ...", "w": ["speed limit", "winds", "zone"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["mile (n)", "km/h (abbr)"],
+  "syn": ["miles per hour"],
+  "opp": [],
+  "note": "mph = miles per hour (dặm/giờ), dùng ở Mỹ và Anh trên biển báo, bản tin thời tiết, xe hơi. 1 mph ≈ 1,6 km/h (60 mph ≈ 97 km/h). Khi đọc to, người bản xứ thường nói đầy đủ 'thirty miles per hour' (hoặc 'miles an hour') hơn là đọc từng chữ M-P-H. Viết thường, không có dấu chấm (Anh-Mỹ đôi khi viết m.p.h.). Các nước dùng hệ mét như Việt Nam dùng km/h."
+}

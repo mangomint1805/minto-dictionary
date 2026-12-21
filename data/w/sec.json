@@ -1,0 +1,50 @@
+{
+  "w": "sec",
+  "uk": "/sek/",
+  "us": "/sek/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: second; secretary; cách đọc: \"a sec\" đọc thành từ /sek/; khi là chữ viết tắt trong văn bản (5 sec, Sec. of State) thì đọc đầy đủ \"seconds\", \"Secretary\"; số nhiều: secs",
+      "senses": [
+        {
+          "gw": "SHORT TIME",
+          "gram": "[S]",
+          "def": "(informal) a very short time; a second",
+          "vi": "(thân mật) một giây, một chút, một lát",
+          "ex": [
+            { "en": "Wait a sec, I'll get my keys.", "vi": "Chờ chút, mình lấy chìa khóa đã." },
+            { "en": "I'll be back in a sec.", "vi": "Mình quay lại ngay." },
+            { "en": "Have you got a sec? I need to ask you something.", "vi": "Bạn rảnh chút không? Mình cần hỏi một chuyện." }
+          ],
+          "pat": ["wait/hang on a sec", "in a sec", "have you got a sec?"]
+        },
+        {
+          "gw": "UNIT OF TIME",
+          "gram": "[C]",
+          "def": "written abbreviation for second, a unit for measuring time",
+          "vi": "giây (đơn vị thời gian, viết tắt)",
+          "ex": [
+            { "en": "Heat in the microwave for 30 sec.", "vi": "Hâm trong lò vi sóng 30 giây." },
+            { "en": "Her best time is 1 min 12 secs.", "vi": "Thành tích tốt nhất của cô ấy là 1 phút 12 giây." }
+          ]
+        },
+        {
+          "gw": "SECRETARY",
+          "gram": "[C]",
+          "def": "written abbreviation for secretary, often used before a title, for example in the US government",
+          "vi": "bộ trưởng; thư ký (viết tắt, thường viết Sec.)",
+          "ex": [
+            { "en": "Sec. of State Smith will visit Japan next week.", "vi": "Ngoại trưởng Smith sẽ thăm Nhật Bản tuần tới." },
+            { "en": "Club Sec.: Anna Brown", "vi": "Thư ký câu lạc bộ: Anna Brown" }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["second (n)", "secretary (n)"],
+  "syn": ["second", "moment", "minute"],
+  "opp": [],
+  "note": "\"Wait a sec\" / \"Just a sec\" là cách nói thân mật rất phổ biến (= wait a second, wait a moment), đọc /sek/; dùng với bạn bè, đồng nghiệp; với khách hàng nên nói \"Just a moment, please\". Trong văn bản, sec/secs là viết tắt của seconds (giây), đọc đầy đủ \"seconds\". Sec. còn là viết tắt Secretary (Sec. of State: ngoại trưởng Mỹ). SEC (viết hoa) là Ủy ban Chứng khoán Mỹ."
+}

@@ -1,0 +1,74 @@
+{
+  "w": "freestyle",
+  "uk": "/ˈfriː.staɪl/",
+  "us": "/ˈfriː.staɪl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SWIMMING",
+          "gram": "[U]",
+          "def": "a swimming race in which you can use any stroke, usually the fastest one (front crawl)",
+          "vi": "bơi tự do",
+          "ex": [
+            { "en": "She won the 100-metre freestyle.", "vi": "Cô ấy thắng nội dung 100 mét bơi tự do." },
+            { "en": "Freestyle is the fastest swimming style.", "vi": "Bơi tự do là kiểu bơi nhanh nhất." }
+          ],
+          "col": [
+            { "t": "số + freestyle", "w": ["50-metre", "100-metre", "200m"] },
+            { "t": "freestyle + danh từ", "w": ["race", "relay", "event", "swimmer"] }
+          ]
+        },
+        {
+          "gw": "IN RAP/SPORT",
+          "gram": "[C or U]",
+          "def": "a style of rapping, dancing or doing a sport in which you make up what you do as you go, without a plan",
+          "vi": "freestyle, ứng tác (rap/nhảy tự do không chuẩn bị trước); phong cách tự do (trượt tuyết, bóng đá…)",
+          "ex": [
+            { "en": "He dropped a two-minute freestyle on the radio show.", "vi": "Anh ấy rap freestyle hai phút trên chương trình radio." },
+            { "en": "The freestyle skiing event was amazing.", "vi": "Nội dung trượt tuyết tự do thật tuyệt." }
+          ],
+          "col": [
+            { "t": "freestyle + danh từ", "w": ["rap", "battle", "skiing", "football", "dance"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "freestyled, freestyled, freestyling",
+      "senses": [
+        {
+          "gw": "IMPROVISE",
+          "gram": "[I]",
+          "def": "to rap, dance, play or speak by making it up as you go, without preparing",
+          "vi": "rap/nhảy/nói ngẫu hứng, ứng tác",
+          "ex": [
+            { "en": "The rapper freestyled for ten minutes without stopping.", "vi": "Rapper đó rap ngẫu hứng mười phút không ngừng." },
+            { "en": "I forgot my notes, so I had to freestyle the presentation.", "vi": "Mình quên ghi chú nên phải thuyết trình ngẫu hứng." }
+          ],
+          "pat": ["freestyle (sth)"]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT FOLLOWING RULES",
+          "gram": "only before noun",
+          "def": "done in any style you like, without fixed rules",
+          "vi": "tự do, theo phong cách tự do",
+          "ex": [
+            { "en": "We had a freestyle drawing session with the kids.", "vi": "Chúng tôi có buổi vẽ tự do với bọn trẻ." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["freestyler (n)", "free (adj)", "style (n)"],
+  "syn": ["improvise", "front crawl (bơi)", "ad-lib"],
+  "opp": [],
+  "note": "Trong bơi lội, 'freestyle' trên lý thuyết là được bơi kiểu nào cũng được, nhưng hầu như ai cũng bơi sải (front crawl) nên người ta hay dùng freestyle = bơi sải. Trong hip-hop, 'freestyle' là rap ứng tác không viết lời trước."
+}

@@ -1,0 +1,81 @@
+{
+  "w": "operative",
+  "uk": "/ˈɒp.ər.ə.tɪv/",
+  "us": "/ˈɑː.pɚ.ə.t̬ɪv/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WORKING",
+          "gram": "not before noun",
+          "def": "(formal) working, being used or having an effect",
+          "vi": "(trang trọng) đang hoạt động, có hiệu lực",
+          "ex": [
+            { "en": "The new rules will become operative next month.", "vi": "Quy định mới sẽ có hiệu lực từ tháng sau." },
+            { "en": "Only two of the four machines are operative.", "vi": "Chỉ hai trong bốn máy đang hoạt động." }
+          ],
+          "pat": ["become operative", "be fully operative"]
+        },
+        {
+          "gw": "MOST IMPORTANT",
+          "gram": "only before noun",
+          "def": "used to say which word in a sentence is the most important one",
+          "vi": "(từ) then chốt, quan trọng nhất",
+          "ex": [
+            { "en": "The car is cheap, but \"was\" is the operative word: the price has gone up.", "vi": "Chiếc xe từng rẻ, nhưng chữ quan trọng là \"từng\": giá đã tăng rồi." }
+          ],
+          "pat": ["the operative word"]
+        },
+        {
+          "gw": "MEDICAL",
+          "gram": "only before noun",
+          "def": "connected with a medical operation",
+          "vi": "(y khoa) thuộc phẫu thuật",
+          "ex": [
+            { "en": "The patient needs careful post-operative care.", "vi": "Bệnh nhân cần được chăm sóc kỹ sau phẫu thuật." },
+            { "en": "Operative treatment is not always necessary.", "vi": "Không phải lúc nào cũng cần điều trị bằng phẫu thuật." }
+          ],
+          "col": [
+            { "t": "tiền tố + operative", "w": ["post-operative", "pre-operative", "intra-operative"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: operatives",
+      "senses": [
+        {
+          "gw": "SECRET AGENT",
+          "gram": "[C]",
+          "def": "a person who works secretly for a government or organization, for example a spy",
+          "vi": "điệp viên, mật vụ, nhân viên hoạt động bí mật",
+          "ex": [
+            { "en": "The film is about a CIA operative who goes undercover.", "vi": "Bộ phim kể về một điệp viên CIA hoạt động bí mật." },
+            { "en": "Two enemy operatives were arrested at the airport.", "vi": "Hai điệp viên đối phương bị bắt ở sân bay." }
+          ],
+          "col": [
+            { "t": "Tính từ / danh từ + operative", "w": ["secret", "undercover", "intelligence", "political"] }
+          ]
+        },
+        {
+          "gw": "WORKER",
+          "gram": "[C]",
+          "def": "(formal) a worker, especially one who works with machines in a factory",
+          "vi": "(trang trọng) công nhân, thợ vận hành",
+          "ex": [
+            { "en": "The factory employs 200 skilled operatives.", "vi": "Nhà máy thuê 200 công nhân lành nghề." }
+          ],
+          "col": [
+            { "t": "Tính từ / danh từ + operative", "w": ["skilled", "machine", "factory"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["operate (v)", "operation (n)", "operator (n)", "operational (adj)", "inoperative (adj)"],
+  "syn": ["in effect", "functioning", "agent", "spy"],
+  "opp": ["inoperative"],
+  "note": "Trọng âm ở âm đầu: OP-er-a-tive. Phân biệt operative (có hiệu lực, đang hoạt động – trang trọng) với operational (sẵn sàng hoạt động, thuộc vận hành: operational costs = chi phí vận hành). \"The operative word\" là cách nói hay gặp để nhấn mạnh một chữ."
+}

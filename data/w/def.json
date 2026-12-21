@@ -1,0 +1,56 @@
+{
+  "w": "def",
+  "uk": "/def/",
+  "us": "/def/",
+  "tag": "slang",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "DEFINITELY",
+          "gram": "(tiếng lóng)",
+          "def": "(informal) short for definitely",
+          "vi": "chắc chắn, nhất định",
+          "ex": [
+            { "en": "I'm def coming to your party.", "vi": "Mình chắc chắn sẽ đến tiệc của bạn." },
+            { "en": "That restaurant is def worth a try.", "vi": "Nhà hàng đó nhất định đáng thử." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "EXCELLENT",
+          "gram": "(tiếng lóng, cũ)",
+          "def": "(old-fashioned slang) excellent; very good, especially of music",
+          "vi": "đỉnh, cực chất (tiếng lóng hip-hop thập niên 80–90)",
+          "ex": [
+            { "en": "That beat is def!", "vi": "Đoạn nhạc nền đó chất thật!" }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DEFINITION",
+          "gram": "(viết tắt)",
+          "tag": "abbr",
+          "def": "a short way of writing 'definition', used in notes",
+          "vi": "định nghĩa (viết tắt trong ghi chép)",
+          "ex": [
+            { "en": "Write the def of each word in your notebook.", "vi": "Ghi định nghĩa của từng từ vào vở." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["definitely (adv)", "definition (n)", "definite (adj)"],
+  "syn": ["definitely", "for sure", "cool"],
+  "opp": [],
+  "note": "def là tiếng lóng: hay gặp nhất là 'def' = definitely (chắc chắn) khi nhắn tin, bình luận mạng xã hội với bạn bè. Nghĩa 'đỉnh, chất' là tiếng lóng hip-hop cũ (Def Jam, Mos Def). KHÔNG dùng trong email công việc hay bài thi; dùng definitely, certainly. Trong lập trình (Python) 'def' là từ khóa để định nghĩa hàm, không phải tiếng lóng."
+}

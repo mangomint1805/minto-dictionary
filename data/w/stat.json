@@ -1,0 +1,58 @@
+{
+  "w": "stat",
+  "uk": "/stæt/",
+  "us": "/stæt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: stats",
+      "senses": [
+        {
+          "gw": "NUMBER",
+          "gram": "[C usually plural]",
+          "def": "(informal) short for statistic: a number that shows a fact, such as how often something happens",
+          "vi": "số liệu, chỉ số thống kê",
+          "ex": [
+            { "en": "Let me check the stats for our website this month.", "vi": "Để tôi xem số liệu của trang web tháng này." },
+            { "en": "Here's a fun stat: most people check their phones 90 times a day.", "vi": "Một số liệu thú vị: đa số người ta xem điện thoại 90 lần mỗi ngày." }
+          ],
+          "col": [
+            { "t": "Tính từ + stat(s)", "w": ["key", "latest", "official", "impressive"] },
+            { "t": "Động từ + stats", "w": ["check", "look at", "track", "post"] }
+          ]
+        },
+        {
+          "gw": "IN GAMES/SPORT",
+          "gram": "[C usually plural]",
+          "def": "(informal) a number that shows how strong or good a player or game character is, or how well they did",
+          "vi": "chỉ số (của nhân vật game, cầu thủ, vận động viên)",
+          "ex": [
+            { "en": "This sword boosts your attack stats by 20%.", "vi": "Thanh kiếm này tăng chỉ số tấn công của bạn thêm 20%." },
+            { "en": "His stats this season are the best on the team.", "vi": "Thành tích mùa này của anh ấy tốt nhất đội." }
+          ],
+          "col": [
+            { "t": "Danh từ + stats", "w": ["player", "attack", "defence (Anh-Anh) / defense (Anh-Mỹ)", "career", "season"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "IMMEDIATELY",
+          "def": "(informal) immediately; used especially by doctors and nurses in an emergency",
+          "vi": "ngay lập tức, khẩn (trong y tế)",
+          "ex": [
+            { "en": "We need a blood test, stat!", "vi": "Cần xét nghiệm máu ngay lập tức!" },
+            { "en": "The doctor ordered an X-ray stat.", "vi": "Bác sĩ yêu cầu chụp X-quang ngay." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["statistic (n)", "statistics (n)", "statistical (adj)"],
+  "syn": ["statistic", "figure", "immediately"],
+  "opp": [],
+  "note": "stat (danh từ) là cách nói ngắn, thân mật của statistic; trong văn viết trang trọng, báo cáo, bài thi nên dùng statistic/statistics hoặc figures. 'Stat!' (ngay lập tức) bắt nguồn từ tiếng Latin statim, hay nghe trong phim về bệnh viện."
+}

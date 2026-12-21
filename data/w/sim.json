@@ -1,0 +1,89 @@
+{
+  "w": "sim",
+  "uk": "/sɪm/",
+  "us": "/sɪm/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: subscriber identity module (SIM) / simulation (sim); cách đọc: thành từ /sɪm/ (\"xim\"); số nhiều: sims",
+      "senses": [
+        {
+          "gw": "PHONE CARD",
+          "gram": "[C]",
+          "def": "(usually SIM) a SIM card; a small card inside a mobile phone that connects it to a phone network and stores your number",
+          "vi": "thẻ SIM, sim điện thoại",
+          "ex": [
+            {
+              "en": "I need to buy a local SIM when I arrive in Japan.",
+              "vi": "Tôi cần mua sim địa phương khi tới Nhật."
+            },
+            {
+              "en": "Insert the SIM card before you turn on the phone.",
+              "vi": "Lắp thẻ SIM trước khi bật điện thoại."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + SIM",
+              "w": [
+                "insert",
+                "remove",
+                "buy",
+                "activate",
+                "top up"
+              ]
+            },
+            {
+              "t": "SIM + danh từ",
+              "w": [
+                "card",
+                "tray",
+                "lock"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SIMULATION",
+          "gram": "[C]",
+          "def": "(informal) a simulation; a computer game or program that copies a real activity, such as flying a plane or driving a car",
+          "vi": "game mô phỏng",
+          "ex": [
+            {
+              "en": "He spends hours playing a flight sim.",
+              "vi": "Anh ấy dành hàng giờ chơi game mô phỏng lái máy bay."
+            },
+            {
+              "en": "Racing sims are getting very realistic.",
+              "vi": "Game mô phỏng đua xe ngày càng chân thực."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + sim",
+              "w": [
+                "flight",
+                "racing",
+                "farming",
+                "life",
+                "city"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "simulate (v)",
+    "simulation (n)",
+    "simulator (n)"
+  ],
+  "syn": [
+    "SIM card",
+    "simulation"
+  ],
+  "opp": [],
+  "note": "SIM (thường viết hoa) = subscriber identity module, đọc thành từ \"xim\", KHÔNG đọc từng chữ. Nói \"SIM card\" hoặc \"SIM\". Gần đây có eSIM (sim điện tử, không cần thẻ). sim viết thường trong cộng đồng game = simulation game (game mô phỏng), ví dụ The Sims, flight sim. Đều là cách nói rút gọn, dùng hằng ngày được; văn bản kỹ thuật có thể viết đầy đủ."
+}

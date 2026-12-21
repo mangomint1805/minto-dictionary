@@ -1,0 +1,70 @@
+{
+  "w": "rep",
+  "uk": "/rep/",
+  "us": "/rep/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: reps",
+      "senses": [
+        {
+          "gw": "REPRESENTATIVE",
+          "gram": "[C]",
+          "def": "(informal) short for representative: a person who speaks or acts for a company or group, especially someone who sells its products",
+          "vi": "người đại diện; nhân viên kinh doanh/bán hàng",
+          "ex": [
+            { "en": "A sales rep will contact you within 24 hours.", "vi": "Nhân viên kinh doanh sẽ liên hệ với bạn trong vòng 24 giờ." },
+            { "en": "Please hold for the next customer service rep.", "vi": "Vui lòng giữ máy chờ nhân viên chăm sóc khách hàng tiếp theo." },
+            { "en": "She's the class rep this year.", "vi": "Năm nay cô ấy là đại diện lớp." }
+          ],
+          "col": [
+            { "t": "Danh từ + rep", "w": ["sales", "customer service", "company", "union", "class"] }
+          ]
+        },
+        {
+          "gw": "IN EXERCISE",
+          "gram": "[C]",
+          "def": "(informal) short for repetition: one time that you do an exercise, such as lifting a weight",
+          "vi": "lần lặp (một động tác tập thể dục)",
+          "ex": [
+            { "en": "Do three sets of twelve reps.", "vi": "Tập ba hiệp, mỗi hiệp mười hai lần." },
+            { "en": "I can only manage five reps with this weight.", "vi": "Với mức tạ này mình chỉ làm được năm lần." }
+          ],
+          "pat": ["sets of + số + reps"]
+        },
+        {
+          "gw": "REPUTATION",
+          "gram": "(tiếng lóng)",
+          "tag": "slang",
+          "def": "(informal) reputation; the opinion people have of someone",
+          "vi": "danh tiếng, tiếng tăm",
+          "ex": [
+            { "en": "He's got a rep for being late.", "vi": "Anh ta nổi tiếng là hay đi trễ." }
+          ],
+          "pat": ["have a rep for sth"]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "repped, repped, repping",
+      "senses": [
+        {
+          "gw": "REPRESENT",
+          "gram": "(tiếng lóng)",
+          "tag": "slang",
+          "def": "(informal) to show you are proud to come from or belong to a place or group",
+          "vi": "đại diện, tự hào thể hiện (quê hương, nhóm mình)",
+          "ex": [
+            { "en": "He always reps his hometown in his songs.", "vi": "Anh ấy luôn tự hào nhắc tới quê nhà trong các bài hát." }
+          ],
+          "pat": ["rep sth"]
+        }
+      ]
+    }
+  ],
+  "fam": ["representative (n)", "represent (v)", "repetition (n)", "reputation (n)"],
+  "syn": ["representative", "agent", "repetition", "reputation"],
+  "opp": [],
+  "note": "rep là cách nói ngắn, thân mật của nhiều từ: representative (đại diện, nhân viên bán hàng – rất hay gặp trong TOEIC: sales rep, customer service rep), repetition (số lần lặp khi tập gym) và reputation (danh tiếng – tiếng lóng). Trong văn viết trang trọng dùng từ đầy đủ."
+}

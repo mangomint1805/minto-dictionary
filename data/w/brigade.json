@@ -1,0 +1,54 @@
+{
+  "w": "brigade",
+  "uk": "/brɪˈɡeɪd/",
+  "us": "/brɪˈɡeɪd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: brigades",
+      "senses": [
+        {
+          "gw": "ARMY GROUP",
+          "gram": "[C, + sing/pl verb]",
+          "def": "a large group of soldiers that forms part of an army division",
+          "vi": "lữ đoàn (quân đội)",
+          "ex": [
+            { "en": "He commanded an infantry brigade during the war.", "vi": "Ông ấy chỉ huy một lữ đoàn bộ binh trong chiến tranh." },
+            { "en": "The brigade was sent to the border.", "vi": "Lữ đoàn được điều đến biên giới." }
+          ],
+          "col": [
+            { "t": "danh từ / tính từ + brigade", "w": ["infantry", "armoured (Anh-Anh) / armored", "tank", "artillery"] }
+          ]
+        },
+        {
+          "gw": "ORGANIZED GROUP",
+          "gram": "[C, + sing/pl verb]",
+          "def": "a group of people who are organized to do a particular job",
+          "vi": "đội, đoàn (nhóm người được tổ chức làm một việc)",
+          "ex": [
+            { "en": "The fire brigade arrived within ten minutes.", "vi": "Đội cứu hỏa đến trong vòng mười phút." },
+            { "en": "A brigade of volunteers cleaned the beach.", "vi": "Một đội tình nguyện viên đã dọn sạch bãi biển." }
+          ],
+          "col": [
+            { "t": "danh từ + brigade", "w": ["fire", "volunteer", "youth"] }
+          ]
+        },
+        {
+          "gw": "GROUP WITH SAME VIEWS",
+          "gram": "[C usually singular]",
+          "def": "(informal, disapproving) a group of people who have the same opinion or are similar in some way, often in an annoying way",
+          "vi": "(thân mật, chê) hội, phe, đám người cùng quan điểm",
+          "ex": [
+            { "en": "Here comes the grammar police brigade again.", "vi": "Hội cảnh sát ngữ pháp lại tới rồi đấy." },
+            { "en": "The anti-car brigade will hate this new road.", "vi": "Phe chống ô tô chắc sẽ ghét con đường mới này." }
+          ],
+          "pat": ["the + noun/adj + brigade"]
+        }
+      ]
+    }
+  ],
+  "fam": ["brigadier (n)", "brigadier general (n)"],
+  "syn": ["unit", "squad", "team", "corps"],
+  "opp": [],
+  "note": "Trọng âm ở âm cuối: bri-GADE /brɪˈɡeɪd/. Anh-Anh nói \"fire brigade\" (đội cứu hỏa); Anh-Mỹ thường nói \"fire department\". Trong quân đội: squad (tiểu đội) < platoon (trung đội) < company (đại đội) < battalion (tiểu đoàn) < brigade (lữ đoàn) < division (sư đoàn)."
+}

@@ -1,0 +1,50 @@
+{
+  "w": "daemon",
+  "uk": "/ˈdiː.mən/",
+  "us": "/ˈdiː.mən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: daemons",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "a computer program that runs in the background and does a particular job without the user controlling it directly",
+          "vi": "(tin học) tiến trình chạy ngầm, daemon",
+          "ex": [
+            { "en": "The print daemon sends documents to the printer.", "vi": "Tiến trình in chạy ngầm gửi tài liệu đến máy in." },
+            { "en": "Restart the SSH daemon after you change the settings.", "vi": "Khởi động lại daemon SSH sau khi đổi cấu hình." }
+          ],
+          "col": [
+            { "t": "Động từ + daemon", "w": ["run", "start", "stop", "restart"] },
+            { "t": "danh từ + daemon", "w": ["print", "mail", "system", "background"] }
+          ]
+        },
+        {
+          "gw": "SPIRIT",
+          "gram": "[C]",
+          "def": "(literary) in ancient Greek stories, a spirit that is half god and half human; also a person's inner spirit or genius",
+          "vi": "(văn chương) thần linh, thần hộ mệnh (thần thoại Hy Lạp); linh hồn, thiên tài bên trong con người",
+          "ex": [
+            { "en": "The Greeks believed each person had a daemon that guided them.", "vi": "Người Hy Lạp tin mỗi người có một vị thần hộ mệnh dẫn lối." },
+            { "en": "In the novel, every child has an animal daemon.", "vi": "Trong tiểu thuyết, mỗi đứa trẻ đều có một linh thú đồng hành." }
+          ]
+        },
+        {
+          "gw": "DEMON",
+          "gram": "[C]",
+          "def": "(old use) another spelling of demon: an evil spirit",
+          "vi": "(cách viết cũ của demon) ác quỷ",
+          "ex": [
+            { "en": "The old book is full of stories about daemons and witches.", "vi": "Cuốn sách cổ đầy chuyện về quỷ dữ và phù thủy." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["demon (n)", "daemonic (adj)"],
+  "syn": ["background process", "spirit", "demon"],
+  "opp": [],
+  "note": "Đọc /ˈdiː.mən/ giống demon (\"đi-mần\"), không đọc \"đê-môn\". Nghĩa người học hay gặp nhất là trong tin học (Linux, macOS): các chương trình chạy ngầm thường có tên kết thúc bằng chữ d như sshd, httpd. Nghĩa thần linh gặp trong thần thoại Hy Lạp và tiểu thuyết \"His Dark Materials\" (linh thú)."
+}

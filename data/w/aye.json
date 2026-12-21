@@ -1,0 +1,49 @@
+{
+  "w": "aye",
+  "uk": "/aɪ/",
+  "us": "/aɪ/",
+  "entries": [
+    {
+      "pos": "exclamation",
+      "senses": [
+        {
+          "gw": "YES",
+          "def": "(Scottish, Northern English or old use) yes",
+          "vi": "vâng, ừ, có (tiếng Scotland, miền Bắc nước Anh hoặc kiểu nói cổ)",
+          "ex": [
+            { "en": "\"Are you coming to the pub?\" \"Aye, I'll be there.\"", "vi": "\"Cậu có ra quán không?\" \"Ừ, tớ sẽ tới.\"" },
+            { "en": "\"Aye aye, captain!\"", "vi": "\"Tuân lệnh, thuyền trưởng!\"" }
+          ]
+        },
+        {
+          "gw": "IN VOTING",
+          "def": "(formal) used to vote yes, especially in a parliament or meeting",
+          "vi": "tán thành (khi biểu quyết)",
+          "ex": [
+            { "en": "All those in favour, say aye.", "vi": "Ai tán thành thì nói 'aye'." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ayes",
+      "senses": [
+        {
+          "gw": "YES VOTE",
+          "gram": "[C usually plural]",
+          "def": "a vote for something, or a person who votes yes",
+          "vi": "phiếu thuận, người bỏ phiếu thuận",
+          "ex": [
+            { "en": "There were 300 ayes and 250 noes.", "vi": "Có 300 phiếu thuận và 250 phiếu chống." },
+            { "en": "The ayes have it.", "vi": "Phe tán thành thắng." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": ["yes", "yea"],
+  "opp": ["no", "nay"],
+  "note": "Đọc /aɪ/ giống chữ I và eye. Dùng hằng ngày ở Scotland và miền Bắc nước Anh; ở nơi khác chủ yếu gặp trong biểu quyết ở quốc hội ('The ayes have it'), phim về hải tặc, hải quân ('Aye aye, sir!' = Rõ, thưa ngài/Tuân lệnh). Không dùng thay 'yes' trong bài thi."
+}

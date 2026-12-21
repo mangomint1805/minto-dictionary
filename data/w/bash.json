@@ -1,0 +1,85 @@
+{
+  "w": "bash",
+  "uk": "/bæʃ/",
+  "us": "/bæʃ/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bashed, bashed, bashing",
+      "senses": [
+        {
+          "gw": "HIT",
+          "gram": "[T or I]",
+          "def": "to hit someone or something very hard, or to hit against something by accident",
+          "vi": "đánh mạnh, đập mạnh; va mạnh vào",
+          "ex": [
+            { "en": "I bashed my head on the cupboard door.", "vi": "Tôi đập đầu vào cửa tủ." },
+            { "en": "The thieves bashed the window with a hammer.", "vi": "Bọn trộm dùng búa đập cửa sổ." },
+            { "en": "Waves bashed against the rocks.", "vi": "Sóng đập mạnh vào đá." }
+          ],
+          "pat": ["bash sth on/against sth", "bash into sb/sth"]
+        },
+        {
+          "gw": "CRITICIZE",
+          "gram": "[T]",
+          "def": "(informal) to criticize someone or something strongly and often unfairly",
+          "vi": "(thân mật) chỉ trích nặng nề, \"ném đá\"",
+          "ex": [
+            { "en": "Fans bashed the director online after the final episode.", "vi": "Người hâm mộ \"ném đá\" đạo diễn trên mạng sau tập cuối." },
+            { "en": "It's easy to bash the government, but what's your solution?", "vi": "Chê chính phủ thì dễ, nhưng giải pháp của bạn là gì?" }
+          ],
+          "col": [
+            { "t": "danh từ + -bashing", "w": ["media", "government", "immigrant", "boss"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bashes",
+      "senses": [
+        {
+          "gw": "PARTY",
+          "gram": "[C]",
+          "def": "(informal) a big party or celebration",
+          "vi": "(thân mật) bữa tiệc lớn, tiệc tùng",
+          "ex": [
+            { "en": "She's having a big bash for her 30th birthday.", "vi": "Cô ấy tổ chức tiệc lớn mừng sinh nhật 30 tuổi." },
+            { "en": "The company's end-of-year bash was great fun.", "vi": "Tiệc cuối năm của công ty vui cực." }
+          ],
+          "col": [
+            { "t": "Tính từ / danh từ + bash", "w": ["big", "birthday", "end-of-year", "office"] },
+            { "t": "Động từ + bash", "w": ["have", "throw", "go to"] }
+          ]
+        },
+        {
+          "gw": "HIT",
+          "gram": "[C]",
+          "def": "a hard hit",
+          "vi": "cú đánh mạnh, cú va",
+          "ex": [
+            { "en": "He got a nasty bash on the knee.", "vi": "Anh ấy bị một cú va đau điếng vào đầu gối." }
+          ]
+        },
+        {
+          "gw": "ATTEMPT",
+          "gram": "[S]",
+          "def": "(UK, informal) an attempt to do something",
+          "vi": "(Anh-Anh, thân mật) sự thử làm",
+          "ex": [
+            { "en": "I've never surfed before, but I'll have a bash.", "vi": "Mình chưa lướt sóng bao giờ, nhưng cứ thử xem." }
+          ],
+          "pat": ["have a bash (at sth)", "give sth a bash"]
+        }
+      ],
+      "phr": [
+        { "p": "bash out", "def": "(informal) to write or produce something quickly and without much care", "vi": "viết vội, làm vội cho xong", "ex": "I bashed out the report in an hour." },
+        { "p": "bash in", "def": "to break something by hitting it hard", "vi": "đập vỡ, đập lõm", "ex": "Someone bashed in the car door." }
+      ]
+    }
+  ],
+  "fam": ["basher (n)", "bashing (n)"],
+  "syn": ["hit", "smash", "criticize", "party"],
+  "opp": ["praise"],
+  "note": "Nghĩa \"chỉ trích\" thường gặp dạng ghép -bashing (media-bashing, Japan-bashing). Đừng nhầm với bashful /ˈbæʃ.fəl/ (bẽn lẽn, nhút nhát) – không liên quan nghĩa. Trong tin học, Bash (viết hoa) là tên chương trình dòng lệnh trên Linux/macOS."
+}

@@ -1,0 +1,51 @@
+{
+  "w": "variant",
+  "uk": "/ˈveə.ri.ənt/",
+  "us": "/ˈver.i.ənt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: variants",
+      "senses": [
+        {
+          "gw": "DIFFERENT FORM",
+          "gram": "[C]",
+          "def": "a form of something that is slightly different from other forms of the same thing",
+          "vi": "biến thể, dạng khác (của một thứ)",
+          "ex": [
+            { "en": "Scientists are studying a new variant of the virus.", "vi": "Các nhà khoa học đang nghiên cứu một biến thể mới của vi-rút." },
+            { "en": "\"Colour\" and \"color\" are spelling variants.", "vi": "\"Colour\" và \"color\" là hai biến thể chính tả." },
+            { "en": "The phone comes in three variants with different storage sizes.", "vi": "Điện thoại có ba phiên bản với dung lượng bộ nhớ khác nhau." }
+          ],
+          "pat": ["a variant of/on sth"],
+          "col": [
+            { "t": "Tính từ + variant", "w": ["new", "regional", "spelling", "genetic", "dangerous"] },
+            { "t": "Động từ + variant", "w": ["detect", "identify", "spread"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DIFFERENT",
+          "gram": "only before noun",
+          "def": "(formal) slightly different from other forms of the same thing",
+          "vi": "(trang trọng) khác biệt, biến thể",
+          "ex": [
+            { "en": "The dictionary lists variant spellings of some words.", "vi": "Từ điển liệt kê các cách viết khác của một số từ." },
+            { "en": "There are many variant forms of this folk song.", "vi": "Bài dân ca này có nhiều dị bản." }
+          ],
+          "col": [
+            { "t": "variant + danh từ", "w": ["spelling", "form", "reading", "version"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["vary (v)", "variation (n)", "variety (n)", "various (adj)", "variable (adj, n)", "invariant (adj)"],
+  "syn": ["version", "form", "variation", "type"],
+  "opp": ["original", "standard"],
+  "note": "Phân biệt: variant (một dạng/phiên bản khác: a new variant) – variation (sự thay đổi, mức khác nhau: price variation) – variety (sự đa dạng, chủng loại: a variety of food). Đọc /ˈveə.ri.ənt/, ba âm tiết, trọng âm ở âm đầu."
+}

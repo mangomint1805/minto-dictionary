@@ -1,0 +1,48 @@
+{
+  "w": "interstate",
+  "uk": "/ˌɪn.təˈsteɪt/",
+  "us": "/ˌɪn.t̬ɚˈsteɪt/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BETWEEN STATES",
+          "gram": "only before noun",
+          "def": "between or involving two or more states, especially in the US",
+          "vi": "liên bang, giữa các bang",
+          "ex": [
+            { "en": "Interstate trade is controlled by federal law.", "vi": "Thương mại giữa các bang do luật liên bang quản lý." },
+            { "en": "The company runs interstate bus services.", "vi": "Công ty khai thác các tuyến xe buýt liên bang." }
+          ],
+          "col": [
+            { "t": "interstate + danh từ", "w": ["highway", "travel", "trade", "commerce", "border"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "uk": "/ˈɪn.tə.steɪt/",
+      "us": "/ˈɪn.t̬ɚ.steɪt/",
+      "forms": "số nhiều: interstates",
+      "senses": [
+        {
+          "gw": "ROAD",
+          "gram": "[C]",
+          "def": "(US) a big, fast road that goes from one state to another",
+          "vi": "đường cao tốc liên bang (ở Mỹ)",
+          "ex": [
+            { "en": "We drove for six hours on the interstate.", "vi": "Chúng tôi lái xe sáu tiếng trên đường cao tốc liên bang." },
+            { "en": "Take Interstate 95 north to Boston.", "vi": "Đi đường cao tốc liên bang 95 hướng bắc đến Boston." }
+          ],
+          "pat": ["on the interstate", "Interstate + số (I-95)"]
+        }
+      ]
+    }
+  ],
+  "fam": ["state (n)", "intrastate (adj)"],
+  "syn": ["highway", "freeway", "motorway (Anh-Anh)"],
+  "opp": ["intrastate"],
+  "note": "Phân biệt: interstate = giữa các bang; intrastate = trong cùng một bang; international = giữa các nước. Ở Mỹ, đường cao tốc liên bang hay viết tắt là I- + số: I-95, I-5. Người Anh gọi đường cao tốc là motorway."
+}

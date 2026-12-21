@@ -1,0 +1,70 @@
+{
+  "w": "vector",
+  "uk": "/ˈvek.tər/",
+  "us": "/ˈvek.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: vectors",
+      "senses": [
+        {
+          "gw": "IN MATHS/PHYSICS",
+          "gram": "[C]",
+          "def": "a quantity that has both a size and a direction, often shown as an arrow, such as force or speed in a particular direction",
+          "vi": "vectơ (toán, vật lý)",
+          "ex": [
+            { "en": "Velocity is a vector because it has both speed and direction.", "vi": "Vận tốc là một vectơ vì nó có cả độ lớn lẫn hướng." },
+            { "en": "Draw a vector from point A to point B.", "vi": "Vẽ một vectơ từ điểm A đến điểm B." }
+          ],
+          "col": [
+            { "t": "Tính từ + vector", "w": ["unit", "zero", "position", "force"] }
+          ]
+        },
+        {
+          "gw": "CARRIER OF DISEASE",
+          "gram": "[C]",
+          "def": "an insect or animal that carries a disease and passes it to humans or other animals",
+          "vi": "vật trung gian truyền bệnh (muỗi, ve, chuột…)",
+          "ex": [
+            { "en": "Mosquitoes are the main vector of dengue fever.", "vi": "Muỗi là vật trung gian chính truyền bệnh sốt xuất huyết." },
+            { "en": "Rats can act as vectors for several diseases.", "vi": "Chuột có thể là vật trung gian truyền nhiều loại bệnh." }
+          ],
+          "pat": ["vector of/for sth"],
+          "col": [
+            { "t": "Tính từ + vector", "w": ["main", "disease", "insect"] }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "an image or graphic made from lines and shapes described by mathematics, so it stays sharp at any size",
+          "vi": "(đồ họa) ảnh vector, hình vẽ dạng vector",
+          "ex": [
+            { "en": "The logo should be saved as a vector so it can be printed at any size.", "vi": "Logo nên lưu dạng vector để in kích cỡ nào cũng được." },
+            { "en": "Vector graphics don't get blurry when you zoom in.", "vi": "Đồ họa vector không bị mờ khi phóng to." }
+          ],
+          "col": [
+            { "t": "vector + danh từ", "w": ["graphics", "image", "file", "illustration"] }
+          ]
+        },
+        {
+          "gw": "WAY / ROUTE",
+          "gram": "[C]",
+          "def": "a way in which something bad, such as a disease or a computer attack, can spread or get in; also a direction of travel for a plane",
+          "vi": "con đường, phương thức lây lan/xâm nhập; hướng bay",
+          "ex": [
+            { "en": "Email attachments are a common attack vector for hackers.", "vi": "Tệp đính kèm email là con đường tấn công phổ biến của tin tặc." },
+            { "en": "The pilot was given a new vector by air traffic control.", "vi": "Phi công được đài kiểm soát không lưu chỉ một hướng bay mới." }
+          ],
+          "col": [
+            { "t": "danh từ + vector", "w": ["attack", "infection", "threat"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["vectorial (adj)", "vectorize (v)"],
+  "syn": ["carrier", "route"],
+  "opp": ["scalar (toán, vật lý: đại lượng vô hướng)"],
+  "note": "Học sinh Việt quen gọi \"véc-tơ\"; tiếng Anh đọc /ˈvek.tər/, trọng âm ở âm đầu. Trong file thiết kế, \"vector file\" (.svg, .ai, .eps) khác với ảnh pixel/raster (.jpg, .png)."
+}

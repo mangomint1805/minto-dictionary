@@ -1,0 +1,112 @@
+{
+  "w": "parameter",
+  "uk": "/pəˈræm.ɪ.tər/",
+  "us": "/pəˈræm.ə.t̬ɚ/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: parameters",
+      "senses": [
+        {
+          "gw": "LIMIT",
+          "gram": "[C usually plural]",
+          "def": "a fixed limit or rule that controls how something can be done",
+          "vi": "giới hạn, khuôn khổ, thông số quy định",
+          "ex": [
+            {
+              "en": "The project must stay within the parameters of the budget.",
+              "vi": "Dự án phải nằm trong khuôn khổ ngân sách."
+            },
+            {
+              "en": "The manager set clear parameters for the new team.",
+              "vi": "Người quản lý đặt ra những giới hạn rõ ràng cho nhóm mới."
+            },
+            {
+              "en": "We need to define the parameters of the study first.",
+              "vi": "Trước hết chúng ta cần xác định phạm vi của nghiên cứu."
+            }
+          ],
+          "pat": [
+            "within the parameters of sth",
+            "parameters for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + parameters",
+              "w": [
+                "set",
+                "define",
+                "establish",
+                "fall within",
+                "stay within"
+              ]
+            },
+            {
+              "t": "Tính từ + parameters",
+              "w": [
+                "clear",
+                "strict",
+                "broad",
+                "narrow"
+              ]
+            }
+          ],
+          "lv": "C1"
+        },
+        {
+          "gw": "IN MATHS/COMPUTING",
+          "gram": "[C]",
+          "def": "a value or setting that can be changed and that affects how a system, calculation or computer program works",
+          "vi": "tham số, thông số (toán học, máy tính, kỹ thuật)",
+          "ex": [
+            {
+              "en": "The function takes two parameters: a name and an age.",
+              "vi": "Hàm này nhận hai tham số: tên và tuổi."
+            },
+            {
+              "en": "Doctors check several parameters, such as blood pressure and heart rate.",
+              "vi": "Bác sĩ kiểm tra nhiều thông số như huyết áp và nhịp tim."
+            },
+            {
+              "en": "You can adjust the parameters in the settings menu.",
+              "vi": "Bạn có thể điều chỉnh các thông số trong mục cài đặt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + parameter",
+              "w": [
+                "adjust",
+                "change",
+                "pass (lập trình)",
+                "measure"
+              ]
+            },
+            {
+              "t": "Tính từ / danh từ + parameter",
+              "w": [
+                "key",
+                "important",
+                "input",
+                "default"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "parametric (adj)",
+    "parameterize (v)"
+  ],
+  "syn": [
+    "limit",
+    "guideline",
+    "boundary",
+    "variable"
+  ],
+  "opp": [],
+  "note": "Trọng âm ở âm thứ hai: pa-RAM-e-ter /pəˈræm.ɪ.tər/. Đừng nhầm với perimeter /pəˈrɪm.ɪ.tər/ (chu vi, vành đai). Nghĩa \"giới hạn, khuôn khổ\" thường dùng số nhiều: within the parameters of…"
+}

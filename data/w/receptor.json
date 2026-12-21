@@ -1,0 +1,32 @@
+{
+  "w": "receptor",
+  "uk": "/rɪˈsep.tər/",
+  "us": "/rɪˈsep.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: receptors",
+      "senses": [
+        {
+          "gw": "IN THE BODY",
+          "gram": "[C]",
+          "def": "a nerve ending or part of a cell that reacts to something such as light, heat, a chemical or a drug, and sends a signal",
+          "vi": "thụ thể; cơ quan thụ cảm",
+          "ex": [
+            { "en": "Pain receptors in the skin send signals to the brain.", "vi": "Các thụ thể đau ở da gửi tín hiệu lên não." },
+            { "en": "The drug works by blocking certain receptors in the brain.", "vi": "Thuốc hoạt động bằng cách chặn một số thụ thể trong não." },
+            { "en": "We have taste receptors on our tongue.", "vi": "Chúng ta có các thụ thể vị giác trên lưỡi." }
+          ],
+          "col": [
+            { "t": "Danh từ + receptor", "w": ["pain", "taste", "smell", "dopamine", "hormone"] },
+            { "t": "Động từ + receptor", "w": ["block", "bind to", "activate", "stimulate"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["receive (v)", "receptive (adj)", "reception (n)"],
+  "syn": ["sensor"],
+  "opp": [],
+  "note": "Thuật ngữ sinh học, y khoa. Đừng nhầm với receptionist (lễ tân) hay receiver (người nhận, ống nghe). Trọng âm rơi vào âm thứ hai: re-CEP-tor."
+}

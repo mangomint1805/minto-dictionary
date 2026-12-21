@@ -1,0 +1,71 @@
+{
+  "w": "cardinal",
+  "uk": "/ˈkɑː.dɪ.nəl/",
+  "us": "/ˈkɑːr.dən.əl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cardinals",
+      "senses": [
+        {
+          "gw": "PRIEST",
+          "gram": "[C]",
+          "def": "a very important priest in the Catholic Church, who wears red clothes and helps choose the Pope",
+          "vi": "hồng y (Giáo hội Công giáo)",
+          "ex": [
+            { "en": "The cardinals met in Rome to elect a new Pope.", "vi": "Các hồng y họp tại Rome để bầu Giáo hoàng mới." },
+            { "en": "He was made a cardinal in 2015.", "vi": "Ông được phong hồng y năm 2015." }
+          ],
+          "pat": ["Cardinal + tên (Cardinal Newman)"]
+        },
+        {
+          "gw": "BIRD",
+          "gram": "[C]",
+          "def": "a North American bird; the male is bright red",
+          "vi": "chim hồng y (chim ở Bắc Mỹ, con trống màu đỏ tươi)",
+          "ex": [
+            { "en": "A red cardinal landed on the bird feeder.", "vi": "Một chú chim hồng y đỏ đậu xuống máng ăn cho chim." }
+          ]
+        },
+        {
+          "gw": "NUMBER",
+          "gram": "[C]",
+          "def": "a number such as 1, 2 or 3 that shows how many of something there are, not their order",
+          "vi": "số đếm",
+          "ex": [
+            { "en": "One, two and three are cardinals; first, second and third are ordinals.", "vi": "One, two, three là số đếm; first, second, third là số thứ tự." }
+          ],
+          "col": [
+            { "t": "cardinal + danh từ", "w": ["number", "numeral"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MOST IMPORTANT",
+          "gram": "only before noun",
+          "def": "(formal) most important; basic",
+          "vi": "cơ bản, quan trọng nhất, hàng đầu",
+          "ex": [
+            { "en": "The cardinal rule of cooking is to taste as you go.", "vi": "Nguyên tắc vàng khi nấu ăn là vừa nấu vừa nếm." },
+            { "en": "Being late for an interview is a cardinal sin.", "vi": "Đi trễ buổi phỏng vấn là lỗi nghiêm trọng nhất." }
+          ],
+          "col": [
+            { "t": "cardinal + danh từ", "w": ["rule", "sin", "virtue", "principle", "importance"] }
+          ]
+        }
+      ],
+      "phr": [
+        { "p": "cardinal points", "def": "the four main directions: north, south, east and west", "vi": "bốn phương chính (bắc, nam, đông, tây)", "ex": "A compass shows the four cardinal points." },
+        { "p": "cardinal sin", "def": "a very serious mistake or wrong thing to do", "vi": "tội lớn, lỗi nghiêm trọng nhất", "ex": "In journalism, getting the facts wrong is a cardinal sin." }
+      ]
+    }
+  ],
+  "fam": ["cardinally (adv)"],
+  "syn": ["main", "chief", "fundamental", "basic"],
+  "opp": ["ordinal (số)", "minor"],
+  "note": "Phân biệt cardinal number (số đếm: one, two, three) và ordinal number (số thứ tự: first, second, third). 'Cardinal rule' và 'cardinal sin' là hai cụm rất hay gặp, nghĩa là nguyên tắc/lỗi quan trọng nhất. Màu 'cardinal red' là đỏ thẫm như áo hồng y."
+}

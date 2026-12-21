@@ -1,0 +1,58 @@
+{
+  "w": "prep",
+  "uk": "/prep/",
+  "us": "/prep/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PREPARATION",
+          "gram": "[U]",
+          "def": "(informal) short for preparation: the work you do to get ready for something, such as an exam or cooking a meal",
+          "vi": "sự chuẩn bị, khâu sơ chế (nấu ăn), luyện thi",
+          "ex": [
+            { "en": "Meal prep on Sunday saves me a lot of time during the week.", "vi": "Chuẩn bị đồ ăn sẵn vào Chủ nhật giúp mình tiết kiệm nhiều thời gian trong tuần." },
+            { "en": "Prep time for this recipe is only 10 minutes.", "vi": "Thời gian sơ chế cho công thức này chỉ 10 phút." },
+            { "en": "She's taking a TOEIC prep course.", "vi": "Cô ấy đang học khóa luyện thi TOEIC." }
+          ],
+          "col": [
+            { "t": "Danh từ + prep", "w": ["meal", "test", "exam", "food"] },
+            { "t": "prep + danh từ", "w": ["time", "work", "course", "cook", "school"] }
+          ]
+        },
+        {
+          "gw": "HOMEWORK",
+          "gram": "[U]",
+          "def": "(UK, old-fashioned) school work that students do after lessons, especially at a boarding school",
+          "vi": "bài tập về nhà, giờ tự học (ở trường nội trú Anh)",
+          "ex": [
+            { "en": "We had two hours of prep every evening.", "vi": "Tối nào chúng tôi cũng có hai tiếng tự học." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "prepped, prepped, prepping",
+      "senses": [
+        {
+          "gw": "GET READY",
+          "gram": "[I or T]",
+          "def": "(informal) to prepare someone or something, or to get ready for something",
+          "vi": "chuẩn bị, sơ chế; chuẩn bị (bệnh nhân) trước phẫu thuật",
+          "ex": [
+            { "en": "I'm prepping the vegetables for dinner.", "vi": "Mình đang sơ chế rau cho bữa tối." },
+            { "en": "The nurses prepped the patient for surgery.", "vi": "Các y tá chuẩn bị cho bệnh nhân trước ca mổ." },
+            { "en": "He spent the weekend prepping for his interview.", "vi": "Anh ấy dành cả cuối tuần chuẩn bị cho buổi phỏng vấn." }
+          ],
+          "pat": ["prep sth", "prep sb for sth", "prep for sth"]
+        }
+      ]
+    }
+  ],
+  "fam": ["prepare (v)", "preparation (n)", "preparatory (adj)", "prep school (n)"],
+  "syn": ["preparation", "prepare", "get ready"],
+  "opp": [],
+  "note": "prep là cách nói ngắn, thân mật của preparation/prepare; rất hay gặp trong công thức nấu ăn (prep time), 'meal prep' và tên khóa học (TOEIC prep). Trong văn viết trang trọng dùng preparation/prepare. Động từ nhân đôi p: prepped, prepping. 'Prep school': ở Mỹ là trường tư chuẩn bị vào đại học; ở Anh là trường tư cho trẻ 7–13 tuổi."
+}

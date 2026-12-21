@@ -1,0 +1,66 @@
+{
+  "w": "cannon",
+  "uk": "/ˈkæn.ən/",
+  "us": "/ˈkæn.ən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: cannon hoặc cannons",
+      "senses": [
+        {
+          "gw": "BIG GUN",
+          "gram": "[C]",
+          "def": "a large, heavy gun, especially an old one on wheels, that fires heavy metal or stone balls",
+          "vi": "khẩu pháo, súng thần công",
+          "ex": [
+            { "en": "Old cannons stand outside the castle walls.", "vi": "Những khẩu thần công cổ đặt bên ngoài tường thành." },
+            { "en": "The ship fired its cannon at the enemy.", "vi": "Con tàu khai hỏa đại bác vào quân địch." },
+            { "en": "A cannon is fired at noon every day to mark the time.", "vi": "Ngày nào cũng có một phát đại bác bắn lúc giữa trưa để báo giờ." }
+          ],
+          "col": [
+            { "t": "Động từ + cannon", "w": ["fire", "load", "aim"] },
+            { "t": "cannon + danh từ", "w": ["ball", "fire", "shot"] }
+          ]
+        },
+        {
+          "gw": "OTHER GUN",
+          "gram": "[C]",
+          "def": "a large automatic gun on a plane or tank, or a machine that shoots water, snow, etc. with great force",
+          "vi": "pháo tự động (trên máy bay, xe tăng); vòi phun (vòi rồng, súng phun tuyết)",
+          "ex": [
+            { "en": "Police used water cannon to control the crowd.", "vi": "Cảnh sát dùng vòi rồng để kiểm soát đám đông." },
+            { "en": "Snow cannons keep the ski slopes white all winter.", "vi": "Máy phun tuyết giữ cho dốc trượt tuyết trắng xóa cả mùa đông." }
+          ],
+          "col": [
+            { "t": "danh từ + cannon", "w": ["water", "snow", "confetti", "laser"] }
+          ]
+        }
+      ],
+      "phr": [
+        { "p": "loose cannon", "def": "a person who is difficult to control and may cause problems by doing unexpected things", "vi": "người khó lường, không kiểm soát được, dễ gây rắc rối", "ex": "The new player is talented but a bit of a loose cannon." },
+        { "p": "cannon fodder", "def": "soldiers or people who are treated as if their lives are not important", "vi": "bia đỡ đạn", "ex": "The young soldiers were used as cannon fodder." }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "cannoned, cannoned, cannoning",
+      "senses": [
+        {
+          "gw": "HIT",
+          "gram": "[I]",
+          "def": "(UK) to hit something or someone with force while moving fast",
+          "vi": "(Anh-Anh) lao vào, đâm sầm vào, bật ra",
+          "ex": [
+            { "en": "He came running round the corner and cannoned into me.", "vi": "Anh ta chạy vòng qua góc và đâm sầm vào tôi." },
+            { "en": "The ball cannoned off the post and into the net.", "vi": "Bóng đập cột dọc rồi bật vào lưới." }
+          ],
+          "pat": ["cannon into/off sb/sth"]
+        }
+      ]
+    }
+  ],
+  "fam": ["cannonball (n)", "cannonade (n)"],
+  "syn": ["gun", "artillery"],
+  "opp": [],
+  "note": "Đừng nhầm cannon (khẩu pháo, hai chữ n ở giữa) với canon (quy tắc, kinh điển, tác phẩm chính thức – một chữ n ở giữa) và Canon (hãng máy ảnh). Hai từ đọc gần như giống nhau /ˈkæn.ən/. Số nhiều có thể giữ nguyên cannon hoặc thêm -s."
+}
