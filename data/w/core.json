@@ -44,6 +44,24 @@
               "en": "Cut the pear in half and remove the core.",
               "vi": "Cắt đôi quả lê và bỏ lõi."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + core",
+              "w": [
+                "apple",
+                "pear",
+                "pineapple"
+              ]
+            },
+            {
+              "t": "Động từ + core",
+              "w": [
+                "remove",
+                "cut out",
+                "throw away"
+              ]
+            }
           ]
         },
         {
@@ -61,6 +79,20 @@
               "en": "The reactor core was damaged.",
               "vi": "Lõi lò phản ứng bị hư hại."
             }
+          ],
+          "pat": [
+            "the core of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + core",
+              "w": [
+                "inner",
+                "outer",
+                "molten",
+                "solid"
+              ]
+            }
           ]
         },
         {
@@ -77,6 +109,20 @@
             {
               "en": "The team has a strong core of experienced players.",
               "vi": "Đội có lực lượng cầu thủ kinh nghiệm nòng cốt vững vàng."
+            }
+          ],
+          "pat": [
+            "a core of sb"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + core",
+              "w": [
+                "small",
+                "hard",
+                "loyal",
+                "dedicated"
+              ]
             }
           ]
         }

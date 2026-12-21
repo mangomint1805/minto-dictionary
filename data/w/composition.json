@@ -43,6 +43,29 @@
               "en": "She studied composition at university.",
               "vi": "Cô ấy học sáng tác ở đại học."
             }
+          ],
+          "pat": [
+            "a composition for piano/orchestra"
+          ],
+          "col": [
+            {
+              "t": "Động từ + composition",
+              "w": [
+                "write",
+                "perform",
+                "play",
+                "study"
+              ]
+            },
+            {
+              "t": "Tính từ + composition",
+              "w": [
+                "original",
+                "musical",
+                "early",
+                "famous"
+              ]
+            }
           ]
         },
         {
@@ -60,6 +83,20 @@
               "en": "an English composition",
               "vi": "bài luận tiếng Anh"
             }
+          ],
+          "pat": [
+            "a composition about/on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + composition",
+              "w": [
+                "write",
+                "hand in",
+                "mark",
+                "correct"
+              ]
+            }
           ]
         },
         {
@@ -76,6 +113,20 @@
             {
               "en": "rules of composition",
               "vi": "các quy tắc bố cục"
+            }
+          ],
+          "pat": [
+            "the composition of a photo/painting"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + composition",
+              "w": [
+                "good",
+                "balanced",
+                "simple",
+                "striking"
+              ]
             }
           ]
         }

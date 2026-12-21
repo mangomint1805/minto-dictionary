@@ -78,6 +78,21 @@
               "en": "The patient is in a critical condition.",
               "vi": "Bệnh nhân đang trong tình trạng nguy kịch."
             }
+          ],
+          "pat": [
+            "in (a) critical condition"
+          ],
+          "col": [
+            {
+              "t": "critical + danh từ",
+              "w": [
+                "condition",
+                "state",
+                "situation",
+                "stage",
+                "point"
+              ]
+            }
           ]
         },
         {
@@ -94,6 +109,18 @@
             {
               "en": "The film was a critical success.",
               "vi": "Bộ phim được giới phê bình đánh giá cao."
+            }
+          ],
+          "col": [
+            {
+              "t": "critical + danh từ",
+              "w": [
+                "thinking",
+                "analysis",
+                "review",
+                "acclaim",
+                "success"
+              ]
             }
           ]
         }

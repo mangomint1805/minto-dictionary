@@ -64,6 +64,30 @@
               "en": "Type the command and press Enter.",
               "vi": "Gõ lệnh rồi nhấn Enter."
             }
+          ],
+          "pat": [
+            "a command to do sth",
+            "the command for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + command",
+              "w": [
+                "type",
+                "enter",
+                "run",
+                "use",
+                "execute"
+              ]
+            },
+            {
+              "t": "command + danh từ",
+              "w": [
+                "line",
+                "key",
+                "prompt"
+              ]
+            }
           ]
         },
         {
@@ -115,6 +139,22 @@
               "en": "He commanded a unit of 200 soldiers.",
               "vi": "Ông chỉ huy một đơn vị 200 lính."
             }
+          ],
+          "pat": [
+            "command sth",
+            "be commanded by sb"
+          ],
+          "col": [
+            {
+              "t": "command + danh từ",
+              "w": [
+                "an army",
+                "troops",
+                "a ship",
+                "a unit",
+                "forces"
+              ]
+            }
           ]
         },
         {
@@ -127,6 +167,21 @@
             {
               "en": "She commands great respect from her staff.",
               "vi": "Bà ấy rất được nhân viên kính trọng."
+            }
+          ],
+          "pat": [
+            "command sb's respect/attention"
+          ],
+          "col": [
+            {
+              "t": "command + danh từ",
+              "w": [
+                "respect",
+                "attention",
+                "loyalty",
+                "a high price",
+                "support"
+              ]
             }
           ]
         }

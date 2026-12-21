@@ -23,6 +23,27 @@
               "en": "Can the hotel provide a cot for our son?",
               "vi": "Khách sạn có thể cung cấp giường cũi cho con trai chúng tôi không?"
             }
+          ],
+          "pat": [
+            "put a baby in a cot"
+          ],
+          "col": [
+            {
+              "t": "cot + danh từ",
+              "w": [
+                "bed",
+                "sheet",
+                "mattress"
+              ]
+            },
+            {
+              "t": "Danh từ + cot",
+              "w": [
+                "travel",
+                "wooden",
+                "baby's"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +60,24 @@
             {
               "en": "We set up a cot in the living room for my cousin.",
               "vi": "Chúng tôi kê một chiếc giường xếp ở phòng khách cho em họ tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cot",
+              "w": [
+                "folding",
+                "army",
+                "camp"
+              ]
+            },
+            {
+              "t": "Động từ + cot",
+              "w": [
+                "sleep on",
+                "set up",
+                "fold up"
+              ]
             }
           ]
         }

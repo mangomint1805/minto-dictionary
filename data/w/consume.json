@@ -60,6 +60,18 @@
               "en": "Do not consume alcohol while taking this medicine.",
               "vi": "Không uống rượu bia khi đang dùng thuốc này."
             }
+          ],
+          "col": [
+            {
+              "t": "consume + danh từ",
+              "w": [
+                "food",
+                "alcohol",
+                "calories",
+                "meat",
+                "sugar"
+              ]
+            }
           ]
         },
         {
@@ -92,6 +104,19 @@
             {
               "en": "The fire quickly consumed the old wooden house.",
               "vi": "Ngọn lửa nhanh chóng thiêu rụi ngôi nhà gỗ cũ."
+            }
+          ],
+          "pat": [
+            "be consumed by fire/flames"
+          ],
+          "col": [
+            {
+              "t": "Chủ ngữ + consume",
+              "w": [
+                "fire",
+                "flames",
+                "blaze"
+              ]
             }
           ]
         }
