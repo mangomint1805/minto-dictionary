@@ -1,0 +1,72 @@
+{
+  "w": "tributary",
+  "uk": "/ˈtrɪb.jə.tər.i/",
+  "us": "/ˈtrɪb.jə.ter.i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tributaries",
+      "senses": [
+        {
+          "gw": "RIVER",
+          "gram": "[C]",
+          "def": "a river or stream that flows into a larger river or a lake",
+          "vi": "sông nhánh, phụ lưu",
+          "ex": [
+            {
+              "en": "The Ohio River is a major tributary of the Mississippi.",
+              "vi": "Sông Ohio là một phụ lưu lớn của sông Mississippi."
+            },
+            {
+              "en": "Dozens of small tributaries feed the lake.",
+              "vi": "Hàng chục con sông nhỏ đổ nước vào hồ."
+            },
+            {
+              "en": "Fish swim up the tributaries to lay their eggs.",
+              "vi": "Cá bơi ngược các sông nhánh để đẻ trứng."
+            }
+          ],
+          "pat": [
+            "a tributary of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + tributary",
+              "w": [
+                "main",
+                "major",
+                "small",
+                "northern"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "RIVER",
+          "gram": "only before noun",
+          "def": "(of a river or stream) flowing into a larger river or a lake",
+          "vi": "(thuộc) sông nhánh",
+          "ex": [
+            {
+              "en": "Heavy rain flooded the tributary streams.",
+              "vi": "Mưa lớn làm ngập các dòng suối nhánh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "branch",
+    "feeder"
+  ],
+  "opp": [
+    "main river"
+  ]
+}
