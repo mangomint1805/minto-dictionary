@@ -125,6 +125,17 @@
               "en": "The temperature was negative all week.",
               "vi": "Nhiệt độ âm cả tuần."
             }
+          ],
+          "col": [
+            {
+              "t": "negative + danh từ",
+              "w": [
+                "number",
+                "value",
+                "figure",
+                "temperature"
+              ]
+            }
           ]
         }
       ]
@@ -147,6 +158,20 @@
             {
               "en": "Let's look at the positives and negatives.",
               "vi": "Hãy xem xét mặt tốt và mặt xấu."
+            }
+          ],
+          "pat": [
+            "the positives and (the) negatives (of sth)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + negatives",
+              "w": [
+                "focus on",
+                "weigh up",
+                "outweigh",
+                "see"
+              ]
             }
           ]
         },

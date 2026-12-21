@@ -47,6 +47,17 @@
               "en": "My roommate is very neat, so our room is never messy.",
               "vi": "Bạn cùng phòng tôi rất ngăn nắp nên phòng chẳng bao giờ bừa bộn."
             }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + neat",
+              "w": [
+                "very",
+                "naturally",
+                "always",
+                "quite"
+              ]
+            }
           ]
         },
         {
@@ -63,6 +74,20 @@
               "en": "Check out this neat little app.",
               "vi": "Xem thử ứng dụng nhỏ mà hay ho này đi."
             }
+          ],
+          "pat": [
+            "That's (really) neat!"
+          ],
+          "col": [
+            {
+              "t": "neat + danh từ",
+              "w": [
+                "idea",
+                "trick",
+                "feature",
+                "place"
+              ]
+            }
           ]
         },
         {
@@ -74,6 +99,21 @@
             {
               "en": "She came up with a neat solution to the problem.",
               "vi": "Cô ấy nghĩ ra một giải pháp khéo léo cho vấn đề."
+            }
+          ],
+          "pat": [
+            "a neat way of doing sth"
+          ],
+          "col": [
+            {
+              "t": "neat + danh từ",
+              "w": [
+                "solution",
+                "trick",
+                "way",
+                "answer",
+                "idea"
+              ]
             }
           ]
         },
@@ -87,6 +127,10 @@
               "en": "He drinks his whisky neat.",
               "vi": "Ông ấy uống rượu whisky nguyên chất."
             }
+          ],
+          "pat": [
+            "drink sth neat",
+            "have/take sth neat"
           ]
         }
       ]

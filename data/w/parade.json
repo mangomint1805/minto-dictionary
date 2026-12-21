@@ -86,6 +86,17 @@
               "en": "Soldiers paraded through the capital.",
               "vi": "Binh lính diễu hành qua thủ đô."
             }
+          ],
+          "col": [
+            {
+              "t": "parade + giới từ",
+              "w": [
+                "through",
+                "down",
+                "along",
+                "past"
+              ]
+            }
           ]
         },
         {
@@ -99,6 +110,10 @@
               "en": "He paraded around in his new jacket.",
               "vi": "Anh ta đi tới đi lui khoe chiếc áo khoác mới."
             }
+          ],
+          "pat": [
+            "parade around (in sth)",
+            "parade sth (in front of sb)"
           ]
         }
       ]

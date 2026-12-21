@@ -26,6 +26,28 @@
               "en": "The kids came home with muddy knees.",
               "vi": "Bọn trẻ về nhà với đầu gối lấm lem bùn."
             }
+          ],
+          "col": [
+            {
+              "t": "muddy + danh từ",
+              "w": [
+                "boots",
+                "shoes",
+                "path",
+                "field",
+                "road",
+                "water"
+              ]
+            },
+            {
+              "t": "Động từ + muddy",
+              "w": [
+                "get",
+                "be",
+                "become",
+                "look"
+              ]
+            }
           ]
         },
         {
@@ -41,6 +63,18 @@
             {
               "en": "I don't like this muddy green colour.",
               "vi": "Tôi không thích màu xanh xỉn này."
+            }
+          ],
+          "col": [
+            {
+              "t": "muddy + từ",
+              "w": [
+                "water",
+                "river",
+                "brown",
+                "colour",
+                "green"
+              ]
             }
           ]
         }
@@ -65,6 +99,9 @@
               "en": "Too many details only muddy the main message.",
               "vi": "Quá nhiều chi tiết chỉ làm rối thông điệp chính."
             }
+          ],
+          "pat": [
+            "muddy the waters (thành ngữ)"
           ]
         }
       ],

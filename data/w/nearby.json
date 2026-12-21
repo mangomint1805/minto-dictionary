@@ -22,6 +22,19 @@
               "en": "Students from nearby schools joined the event.",
               "vi": "Học sinh các trường lân cận tham gia sự kiện."
             }
+          ],
+          "col": [
+            {
+              "t": "nearby + danh từ",
+              "w": [
+                "town",
+                "village",
+                "shop",
+                "restaurant",
+                "hotel",
+                "park"
+              ]
+            }
           ]
         }
       ]
@@ -42,6 +55,21 @@
             {
               "en": "My parents live nearby.",
               "vi": "Bố mẹ tôi sống ở gần."
+            }
+          ],
+          "pat": [
+            "somewhere nearby"
+          ],
+          "col": [
+            {
+              "t": "Động từ + nearby",
+              "w": [
+                "live",
+                "stand",
+                "stay",
+                "park",
+                "work"
+              ]
             }
           ]
         }

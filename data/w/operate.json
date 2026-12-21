@@ -23,6 +23,18 @@
               "en": "The crane is operated by one person.",
               "vi": "Cần cẩu do một người điều khiển."
             }
+          ],
+          "col": [
+            {
+              "t": "operate + danh từ",
+              "w": [
+                "a machine",
+                "machinery",
+                "equipment",
+                "a vehicle",
+                "a crane"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +51,21 @@
             {
               "en": "The new system operates on solar power.",
               "vi": "Hệ thống mới chạy bằng năng lượng mặt trời."
+            }
+          ],
+          "pat": [
+            "operate on electricity/batteries/solar power"
+          ],
+          "col": [
+            {
+              "t": "operate + trạng từ",
+              "w": [
+                "normally",
+                "smoothly",
+                "efficiently",
+                "properly",
+                "automatically"
+              ]
             }
           ]
         },

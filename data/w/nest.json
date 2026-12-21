@@ -50,6 +50,27 @@
               "en": "Ants carry food back to their nest.",
               "vi": "Kiến tha thức ăn về tổ."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + nest",
+              "w": [
+                "ant",
+                "wasp",
+                "bee",
+                "rat",
+                "mouse"
+              ]
+            },
+            {
+              "t": "Động từ + nest",
+              "w": [
+                "build",
+                "find",
+                "destroy",
+                "disturb"
+              ]
+            }
           ]
         },
         {
@@ -63,6 +84,10 @@
               "en": "Most young people leave the nest in their twenties.",
               "vi": "Phần lớn người trẻ rời gia đình ra ở riêng ở độ tuổi hai mươi."
             }
+          ],
+          "pat": [
+            "leave the nest",
+            "fly the nest"
           ]
         }
       ],
@@ -96,6 +121,9 @@
               "en": "Swallows nest under bridges and roofs.",
               "vi": "Chim én làm tổ dưới cầu và mái nhà."
             }
+          ],
+          "pat": [
+            "nest in/on sth"
           ]
         }
       ]

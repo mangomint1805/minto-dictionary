@@ -119,6 +119,18 @@
               "en": "The interview will be shown on all networks.",
               "vi": "Cuộc phỏng vấn sẽ được phát trên tất cả các kênh."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/tính từ + network",
+              "w": [
+                "television",
+                "TV",
+                "radio",
+                "cable",
+                "national"
+              ]
+            }
           ]
         }
       ]
@@ -142,6 +154,9 @@
               "en": "He spent the evening networking with clients.",
               "vi": "Anh ấy dành cả buổi tối giao lưu với khách hàng."
             }
+          ],
+          "pat": [
+            "network with sb"
           ]
         },
         {
@@ -159,6 +174,10 @@
               "en": "The printers are networked to every office.",
               "vi": "Máy in được nối mạng tới mọi văn phòng."
             }
+          ],
+          "pat": [
+            "network sth",
+            "be networked (together)"
           ]
         }
       ]

@@ -71,6 +71,17 @@
               "en": "There is an option to change the language.",
               "vi": "Có tuỳ chọn để đổi ngôn ngữ."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + option",
+              "w": [
+                "select",
+                "choose",
+                "click (on)",
+                "tick"
+              ]
+            }
           ]
         },
         {
@@ -104,6 +115,21 @@
             {
               "en": "Staff receive share options as a bonus.",
               "vi": "Nhân viên được nhận quyền mua cổ phiếu như một khoản thưởng."
+            }
+          ],
+          "pat": [
+            "an option to buy/sell sth",
+            "an option on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + option",
+              "w": [
+                "have",
+                "buy",
+                "grant",
+                "exercise"
+              ]
             }
           ]
         }

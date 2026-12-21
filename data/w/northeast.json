@@ -53,6 +53,18 @@
               "en": "A cold northeast wind blew all night.",
               "vi": "Gió đông bắc lạnh thổi suốt đêm."
             }
+          ],
+          "col": [
+            {
+              "t": "northeast + danh từ",
+              "w": [
+                "coast",
+                "corner",
+                "region",
+                "wind",
+                "side"
+              ]
+            }
           ]
         }
       ]
@@ -73,6 +85,21 @@
             {
               "en": "We drove northeast towards the mountains.",
               "vi": "Chúng tôi lái xe về hướng đông bắc, về phía núi."
+            }
+          ],
+          "pat": [
+            "northeast of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + northeast",
+              "w": [
+                "head",
+                "drive",
+                "travel",
+                "move",
+                "face"
+              ]
             }
           ]
         }

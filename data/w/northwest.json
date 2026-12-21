@@ -19,6 +19,10 @@
               "en": "The wind is blowing from the northwest.",
               "vi": "Gió đang thổi từ hướng tây bắc."
             }
+          ],
+          "pat": [
+            "from/to the northwest",
+            "to the northwest of sth"
           ]
         },
         {
@@ -32,6 +36,9 @@
               "en": "Sa Pa is in the northwest of Vietnam.",
               "vi": "Sa Pa nằm ở vùng Tây Bắc Việt Nam."
             }
+          ],
+          "pat": [
+            "in the northwest (of sth)"
           ]
         }
       ]
@@ -55,6 +62,18 @@
               "en": "A cold northwest wind was blowing.",
               "vi": "Một cơn gió tây bắc lạnh đang thổi."
             }
+          ],
+          "col": [
+            {
+              "t": "northwest + danh từ",
+              "w": [
+                "coast",
+                "corner",
+                "region",
+                "wind",
+                "side"
+              ]
+            }
           ]
         }
       ]
@@ -73,6 +92,21 @@
             {
               "en": "We drove northwest for three hours.",
               "vi": "Chúng tôi lái xe về hướng tây bắc ba tiếng."
+            }
+          ],
+          "pat": [
+            "northwest of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + northwest",
+              "w": [
+                "head",
+                "drive",
+                "travel",
+                "move",
+                "face"
+              ]
             }
           ]
         }

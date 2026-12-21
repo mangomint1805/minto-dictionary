@@ -76,6 +76,20 @@
               "en": "1, 3 and 5 are odd numbers.",
               "vi": "1, 3 và 5 là số lẻ."
             }
+          ],
+          "pat": [
+            "odd and even numbers"
+          ],
+          "col": [
+            {
+              "t": "odd + danh từ",
+              "w": [
+                "number",
+                "page",
+                "year",
+                "day"
+              ]
+            }
           ]
         },
         {
@@ -88,6 +102,17 @@
             {
               "en": "He was wearing odd socks.",
               "vi": "Anh ấy đi đôi tất lệch chiếc."
+            }
+          ],
+          "col": [
+            {
+              "t": "odd + danh từ",
+              "w": [
+                "sock",
+                "glove",
+                "shoe",
+                "earring"
+              ]
             }
           ]
         },
@@ -102,6 +127,10 @@
               "en": "There were thirty-odd people at the party.",
               "vi": "Có ba mươi mấy người ở bữa tiệc."
             }
+          ],
+          "pat": [
+            "twenty-odd, thirty-odd, etc.",
+            "number + -odd + noun (forty-odd years)"
           ]
         }
       ],

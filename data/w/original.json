@@ -76,6 +76,18 @@
               "en": "Please bring your original documents.",
               "vi": "Vui lòng mang theo giấy tờ bản gốc."
             }
+          ],
+          "col": [
+            {
+              "t": "original + danh từ",
+              "w": [
+                "painting",
+                "document",
+                "manuscript",
+                "receipt",
+                "version"
+              ]
+            }
           ]
         }
       ]
@@ -98,6 +110,20 @@
             {
               "en": "The original is in a museum in Paris.",
               "vi": "Bản gốc nằm trong một bảo tàng ở Paris."
+            }
+          ],
+          "pat": [
+            "the original of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + the original",
+              "w": [
+                "keep",
+                "sign",
+                "see",
+                "compare with"
+              ]
             }
           ]
         },
