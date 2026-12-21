@@ -59,6 +59,29 @@
               "en": "The tree fell with a loud crash.",
               "vi": "Cái cây đổ xuống đánh rầm."
             }
+          ],
+          "pat": [
+            "with a crash",
+            "a crash of thunder"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + crash",
+              "w": [
+                "loud",
+                "huge",
+                "almighty",
+                "sudden"
+              ]
+            },
+            {
+              "t": "Động từ + crash",
+              "w": [
+                "hear",
+                "make",
+                "be woken by"
+              ]
+            }
           ]
         },
         {
@@ -72,6 +95,25 @@
               "en": "I lost my work in a computer crash.",
               "vi": "Tôi mất hết bài vì máy tính bị sập."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + crash",
+              "w": [
+                "system",
+                "computer",
+                "server",
+                "software"
+              ]
+            },
+            {
+              "t": "Động từ + crash",
+              "w": [
+                "cause",
+                "recover from",
+                "prevent"
+              ]
+            }
           ]
         },
         {
@@ -84,6 +126,17 @@
             {
               "en": "Many people lost their savings in the stock market crash.",
               "vi": "Nhiều người mất hết tiền tiết kiệm trong đợt sụp đổ thị trường chứng khoán."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + crash",
+              "w": [
+                "stock market",
+                "market",
+                "financial",
+                "property"
+              ]
             }
           ]
         }
@@ -128,6 +181,26 @@
               "en": "The website crashed because too many people visited it.",
               "vi": "Trang web bị sập vì quá nhiều người truy cập."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + crash",
+              "w": [
+                "computer",
+                "system",
+                "website",
+                "app",
+                "server"
+              ]
+            },
+            {
+              "t": "Trạng từ + crash",
+              "w": [
+                "suddenly",
+                "constantly",
+                "frequently"
+              ]
+            }
           ]
         },
         {
@@ -145,6 +218,11 @@
               "en": "A plate crashed to the floor.",
               "vi": "Một chiếc đĩa rơi loảng xoảng xuống sàn."
             }
+          ],
+          "pat": [
+            "crash into/against sth",
+            "crash to the ground/floor",
+            "come crashing down"
           ]
         },
         {
@@ -158,6 +236,11 @@
               "en": "Can I crash at your place tonight?",
               "vi": "Tối nay tớ ngủ nhờ nhà cậu được không?"
             }
+          ],
+          "pat": [
+            "crash at sb's place",
+            "crash on the sofa/couch",
+            "crash out"
           ]
         },
         {
@@ -170,6 +253,20 @@
             {
               "en": "Share prices crashed yesterday.",
               "vi": "Giá cổ phiếu hôm qua giảm mạnh."
+            }
+          ],
+          "pat": [
+            "crash by X%"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + crash",
+              "w": [
+                "prices",
+                "shares",
+                "the market",
+                "the stock market"
+              ]
             }
           ]
         }

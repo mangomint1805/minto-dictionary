@@ -94,6 +94,26 @@
               "en": "Turn off the current before you touch the wires.",
               "vi": "Ngắt điện trước khi chạm vào dây."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + current",
+              "w": [
+                "electric",
+                "electrical",
+                "strong",
+                "weak"
+              ]
+            },
+            {
+              "t": "Động từ + current",
+              "w": [
+                "carry",
+                "conduct",
+                "produce",
+                "switch off"
+              ]
+            }
           ]
         },
         {
@@ -106,6 +126,20 @@
             {
               "en": "There is a strong current of anger among young voters.",
               "vi": "Có một luồng phẫn nộ mạnh mẽ trong cử tri trẻ."
+            }
+          ],
+          "pat": [
+            "a current of opinion/feeling"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + current",
+              "w": [
+                "political",
+                "strong",
+                "growing",
+                "popular"
+              ]
             }
           ]
         }

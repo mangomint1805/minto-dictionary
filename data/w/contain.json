@@ -23,6 +23,22 @@
               "en": "Oranges contain a lot of vitamin C.",
               "vi": "Cam chứa nhiều vitamin C."
             }
+          ],
+          "pat": [
+            "contain sth"
+          ],
+          "col": [
+            {
+              "t": "contain + danh từ",
+              "w": [
+                "information",
+                "details",
+                "sugar",
+                "chemicals",
+                "errors",
+                "mistakes"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +55,27 @@
             {
               "en": "She couldn't contain her excitement.",
               "vi": "Cô ấy không kìm được sự phấn khích."
+            }
+          ],
+          "col": [
+            {
+              "t": "contain + danh từ",
+              "w": [
+                "the fire",
+                "the spread",
+                "the outbreak",
+                "the virus",
+                "the damage"
+              ]
+            },
+            {
+              "t": "Động từ + to contain",
+              "w": [
+                "try",
+                "manage",
+                "fail",
+                "struggle"
+              ]
             }
           ]
         }

@@ -57,6 +57,30 @@
               "en": "The email client downloads messages from the server.",
               "vi": "Trình duyệt thư tải thư từ máy chủ về."
             }
+          ],
+          "pat": [
+            "client-server"
+          ],
+          "col": [
+            {
+              "t": "Danh từ/tính từ + client",
+              "w": [
+                "email",
+                "web",
+                "desktop",
+                "mobile",
+                "FTP"
+              ]
+            },
+            {
+              "t": "client + danh từ",
+              "w": [
+                "software",
+                "application",
+                "computer",
+                "machine"
+              ]
+            }
           ]
         }
       ],

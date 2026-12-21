@@ -76,6 +76,18 @@
               "en": "The room has a classic design.",
               "vi": "Căn phòng có thiết kế cổ điển."
             }
+          ],
+          "col": [
+            {
+              "t": "classic + danh từ",
+              "w": [
+                "design",
+                "style",
+                "look",
+                "suit",
+                "white shirt"
+              ]
+            }
           ]
         }
       ]
@@ -119,6 +131,10 @@
               "en": "He is a professor of Classics.",
               "vi": "Ông ấy là giáo sư Cổ điển học."
             }
+          ],
+          "pat": [
+            "study Classics",
+            "a degree in Classics"
           ]
         }
       ]

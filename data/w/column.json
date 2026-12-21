@@ -23,6 +23,30 @@
               "en": "Add up the numbers in each column.",
               "vi": "Cộng các số ở mỗi cột."
             }
+          ],
+          "pat": [
+            "in the left/right column",
+            "a column of figures"
+          ],
+          "col": [
+            {
+              "t": "Động từ + column",
+              "w": [
+                "add",
+                "delete",
+                "insert",
+                "sort"
+              ]
+            },
+            {
+              "t": "Tính từ + column",
+              "w": [
+                "first",
+                "left-hand",
+                "right-hand",
+                "next"
+              ]
+            }
           ]
         },
         {
@@ -40,6 +64,22 @@
               "en": "the sports column",
               "vi": "chuyên mục thể thao"
             }
+          ],
+          "pat": [
+            "write a column for sth",
+            "a column on/about sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + column",
+              "w": [
+                "weekly",
+                "regular",
+                "advice",
+                "gossip",
+                "sports"
+              ]
+            }
           ]
         },
         {
@@ -56,6 +96,18 @@
             {
               "en": "a marble column",
               "vi": "cột đá cẩm thạch"
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + column",
+              "w": [
+                "stone",
+                "marble",
+                "Greek",
+                "tall",
+                "massive"
+              ]
             }
           ]
         },

@@ -69,6 +69,32 @@
               "en": "Leave a comment below and tell us what you think.",
               "vi": "Hãy để lại bình luận bên dưới cho chúng tôi biết bạn nghĩ gì."
             }
+          ],
+          "pat": [
+            "in the comments",
+            "the comments section"
+          ],
+          "col": [
+            {
+              "t": "Động từ + comment",
+              "w": [
+                "post",
+                "leave",
+                "delete",
+                "read",
+                "like",
+                "reply to"
+              ]
+            },
+            {
+              "t": "Tính từ + comment",
+              "w": [
+                "nasty",
+                "top",
+                "negative",
+                "hateful"
+              ]
+            }
           ]
         },
         {
@@ -85,6 +111,20 @@
             {
               "en": "The empty streets were a comment on the state of the economy.",
               "vi": "Những con phố vắng tanh phản ánh tình trạng nền kinh tế."
+            }
+          ],
+          "pat": [
+            "a sad/sorry comment on sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + comment",
+              "w": [
+                "sad",
+                "sorry",
+                "damning",
+                "telling"
+              ]
             }
           ]
         }

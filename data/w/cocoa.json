@@ -26,6 +26,18 @@
               "en": "The price of cocoa has risen sharply this year.",
               "vi": "Giá ca cao đã tăng mạnh trong năm nay."
             }
+          ],
+          "col": [
+            {
+              "t": "cocoa + danh từ",
+              "w": [
+                "beans",
+                "butter",
+                "farmer",
+                "plantation",
+                "production"
+              ]
+            }
           ]
         },
         {
@@ -42,6 +54,27 @@
             {
               "en": "Would you like some cocoa?",
               "vi": "Bạn có muốn uống chút ca cao không?"
+            }
+          ],
+          "pat": [
+            "a cup/mug of cocoa"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cocoa",
+              "w": [
+                "hot",
+                "warm",
+                "creamy"
+              ]
+            },
+            {
+              "t": "Động từ + cocoa",
+              "w": [
+                "make",
+                "drink",
+                "sip"
+              ]
             }
           ]
         }

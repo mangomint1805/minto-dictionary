@@ -153,6 +153,30 @@
               "en": "He learned to code when he was twelve.",
               "vi": "Cậu ấy học lập trình từ năm mười hai tuổi."
             }
+          ],
+          "pat": [
+            "code sth (in sth)",
+            "learn to code"
+          ],
+          "col": [
+            {
+              "t": "code + danh từ",
+              "w": [
+                "a website",
+                "an app",
+                "a game",
+                "a program"
+              ]
+            },
+            {
+              "t": "code in + danh từ",
+              "w": [
+                "Python",
+                "Java",
+                "JavaScript",
+                "C++"
+              ]
+            }
           ]
         },
         {
@@ -166,6 +190,10 @@
               "en": "The files are colour-coded.",
               "vi": "Các tập hồ sơ được đánh mã bằng màu."
             }
+          ],
+          "pat": [
+            "code sth as sth",
+            "be colour-coded"
           ]
         }
       ]

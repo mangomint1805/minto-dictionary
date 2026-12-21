@@ -64,6 +64,20 @@
               "en": "There was a long queue at check-in.",
               "vi": "Có một hàng dài ở quầy làm thủ tục."
             }
+          ],
+          "pat": [
+            "at check-in"
+          ],
+          "col": [
+            {
+              "t": "Động từ + check-in",
+              "w": [
+                "go to",
+                "queue at",
+                "wait at",
+                "arrive at"
+              ]
+            }
           ]
         },
         {
@@ -80,6 +94,29 @@
             {
               "en": "Let's schedule a quick check-in on Friday.",
               "vi": "Hãy hẹn một buổi cập nhật nhanh vào thứ Sáu nhé."
+            }
+          ],
+          "pat": [
+            "check-in with sb"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + check-in",
+              "w": [
+                "quick",
+                "weekly",
+                "daily",
+                "regular"
+              ]
+            },
+            {
+              "t": "Động từ + check-in",
+              "w": [
+                "have",
+                "schedule",
+                "do",
+                "set up"
+              ]
             }
           ]
         }

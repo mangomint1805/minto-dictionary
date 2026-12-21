@@ -54,6 +54,20 @@
               "en": "She wiped the kitchen counter.",
               "vi": "Cô ấy lau mặt bếp."
             }
+          ],
+          "pat": [
+            "on the counter"
+          ],
+          "col": [
+            {
+              "t": "Động từ + on the counter",
+              "w": [
+                "put",
+                "leave",
+                "wipe",
+                "clean"
+              ]
+            }
           ]
         },
         {
@@ -67,6 +81,16 @@
               "en": "Move your counter forward three spaces.",
               "vi": "Đi quân của bạn lên ba ô."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + counter",
+              "w": [
+                "move",
+                "place",
+                "put"
+              ]
+            }
           ]
         },
         {
@@ -79,6 +103,17 @@
             {
               "en": "The website has a visitor counter.",
               "vi": "Trang web có bộ đếm lượt truy cập."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + counter",
+              "w": [
+                "calorie",
+                "word",
+                "step",
+                "Geiger"
+              ]
             }
           ]
         }
