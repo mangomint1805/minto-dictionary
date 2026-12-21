@@ -51,6 +51,19 @@
               "en": "Inspector Lee is in charge of the case.",
               "vi": "Thanh tra Lee phụ trách vụ án."
             }
+          ],
+          "pat": [
+            "Inspector + surname"
+          ],
+          "col": [
+            {
+              "t": "danh từ + inspector",
+              "w": [
+                "police",
+                "chief",
+                "detective"
+              ]
+            }
           ]
         }
       ]

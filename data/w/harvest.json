@@ -23,6 +23,28 @@
               "en": "Harvest time in this region is usually in October.",
               "vi": "Mùa thu hoạch ở vùng này thường vào tháng Mười."
             }
+          ],
+          "pat": [
+            "at harvest time"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + harvest",
+              "w": [
+                "rice",
+                "grape",
+                "wheat",
+                "autumn"
+              ]
+            },
+            {
+              "t": "Động từ + harvest",
+              "w": [
+                "bring in",
+                "gather in",
+                "help with"
+              ]
+            }
           ]
         },
         {
@@ -82,6 +104,18 @@
               "en": "They harvest tea leaves in early spring.",
               "vi": "Họ thu hoạch lá trà vào đầu xuân."
             }
+          ],
+          "col": [
+            {
+              "t": "harvest + danh từ",
+              "w": [
+                "crops",
+                "rice",
+                "wheat",
+                "grapes",
+                "fruit"
+              ]
+            }
           ]
         },
         {
@@ -97,6 +131,17 @@
             {
               "en": "Some apps harvest personal data from users' phones.",
               "vi": "Một số ứng dụng thu thập dữ liệu cá nhân từ điện thoại người dùng."
+            }
+          ],
+          "col": [
+            {
+              "t": "harvest + danh từ",
+              "w": [
+                "energy",
+                "rainwater",
+                "data",
+                "information"
+              ]
             }
           ]
         }

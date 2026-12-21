@@ -23,6 +23,19 @@
               "en": "Do you believe in heaven and hell?",
               "vi": "Bạn có tin vào thiên đường và địa ngục không?"
             }
+          ],
+          "pat": [
+            "go to hell"
+          ],
+          "col": [
+            {
+              "t": "Động từ + hell",
+              "w": [
+                "go to",
+                "burn in",
+                "believe in"
+              ]
+            }
           ]
         },
         {
@@ -83,6 +96,10 @@
               "en": "Oh hell, I've lost my keys again!",
               "vi": "Chết tiệt, tôi lại mất chìa khóa rồi!"
             }
+          ],
+          "pat": [
+            "What the hell…?",
+            "Oh hell!"
           ],
           "tag": "vulgar"
         }

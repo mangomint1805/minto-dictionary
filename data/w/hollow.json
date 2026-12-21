@@ -26,6 +26,18 @@
               "en": "Chocolate eggs are usually hollow.",
               "vi": "Trứng sô-cô-la thường rỗng ruột."
             }
+          ],
+          "col": [
+            {
+              "t": "hollow + danh từ",
+              "w": [
+                "tree",
+                "log",
+                "tube",
+                "ball",
+                "space"
+              ]
+            }
           ]
         },
         {
@@ -63,6 +75,20 @@
               "en": "After weeks of illness, he had hollow cheeks.",
               "vi": "Sau nhiều tuần ốm, má anh ấy hóp lại."
             }
+          ],
+          "pat": [
+            "hollow-eyed",
+            "hollow-cheeked"
+          ],
+          "col": [
+            {
+              "t": "hollow + danh từ",
+              "w": [
+                "eyes",
+                "cheeks",
+                "face"
+              ]
+            }
           ]
         }
       ]
@@ -84,6 +110,20 @@
             {
               "en": "The village lies in a hollow between two hills.",
               "vi": "Ngôi làng nằm trong một thung lũng nhỏ giữa hai ngọn đồi."
+            }
+          ],
+          "pat": [
+            "in a hollow"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + hollow",
+              "w": [
+                "small",
+                "deep",
+                "shallow",
+                "grassy"
+              ]
             }
           ]
         }
