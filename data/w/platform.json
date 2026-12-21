@@ -23,6 +23,30 @@
               "en": "We waited on the platform for twenty minutes.",
               "vi": "Chúng tôi đợi trên sân ga hai mươi phút."
             }
+          ],
+          "pat": [
+            "on platform 3",
+            "the train on/from platform 2"
+          ],
+          "col": [
+            {
+              "t": "Động từ + platform",
+              "w": [
+                "stand on",
+                "wait on",
+                "arrive at",
+                "leave from"
+              ]
+            },
+            {
+              "t": "Tính từ + platform",
+              "w": [
+                "crowded",
+                "empty",
+                "same",
+                "wrong"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +63,28 @@
             {
               "en": "The band played on a small platform.",
               "vi": "Ban nhạc chơi trên một sân khấu nhỏ."
+            }
+          ],
+          "pat": [
+            "on the platform"
+          ],
+          "col": [
+            {
+              "t": "Động từ + platform",
+              "w": [
+                "step onto",
+                "climb onto",
+                "stand on",
+                "speak from"
+              ]
+            },
+            {
+              "t": "Tính từ + platform",
+              "w": [
+                "raised",
+                "wooden",
+                "viewing"
+              ]
             }
           ]
         },
@@ -109,6 +155,24 @@
             {
               "en": "The party's platform includes free healthcare.",
               "vi": "Cương lĩnh của đảng bao gồm y tế miễn phí."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + platform",
+              "w": [
+                "political",
+                "election",
+                "party"
+              ]
+            },
+            {
+              "t": "Động từ + platform",
+              "w": [
+                "run on",
+                "adopt",
+                "campaign on"
+              ]
             }
           ]
         }

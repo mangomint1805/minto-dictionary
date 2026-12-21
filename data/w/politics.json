@@ -60,6 +60,21 @@
               "en": "a degree in politics",
               "vi": "bằng cử nhân chính trị học"
             }
+          ],
+          "pat": [
+            "study/read politics",
+            "a degree in politics"
+          ],
+          "col": [
+            {
+              "t": "politics + danh từ",
+              "w": [
+                "student",
+                "degree",
+                "lecturer",
+                "course"
+              ]
+            }
           ]
         },
         {
@@ -76,6 +91,21 @@
             {
               "en": "Her politics are quite left-wing.",
               "vi": "Quan điểm chính trị của cô ấy khá cánh tả."
+            }
+          ],
+          "pat": [
+            "sb's politics"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + politics",
+              "w": [
+                "left-wing",
+                "right-wing",
+                "conservative",
+                "radical",
+                "liberal"
+              ]
             }
           ]
         },

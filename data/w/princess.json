@@ -23,6 +23,20 @@
               "en": "My little sister wants to dress up as a princess for her party.",
               "vi": "Em gái tôi muốn hóa trang thành công chúa cho bữa tiệc."
             }
+          ],
+          "pat": [
+            "Princess + name"
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + princess",
+              "w": [
+                "young",
+                "royal",
+                "fairy-tale",
+                "Disney"
+              ]
+            }
           ]
         },
         {
@@ -40,6 +54,10 @@
               "en": "After the wedding, she became a princess.",
               "vi": "Sau đám cưới, cô ấy trở thành vương phi."
             }
+          ],
+          "pat": [
+            "Princess + name (Princess Diana)",
+            "the Princess of Wales"
           ]
         }
       ]

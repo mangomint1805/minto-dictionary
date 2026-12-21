@@ -45,6 +45,25 @@
               "en": "He wore a small flag pin on his jacket.",
               "vi": "Anh ấy cài một chiếc ghim hình lá cờ trên áo khoác."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + pin",
+              "w": [
+                "lapel",
+                "badge",
+                "flag",
+                "enamel"
+              ]
+            },
+            {
+              "t": "Động từ + pin",
+              "w": [
+                "wear",
+                "collect",
+                "trade"
+              ]
+            }
           ]
         },
         {
@@ -58,6 +77,26 @@
               "en": "Enter your PIN and press OK.",
               "vi": "Nhập mã PIN rồi bấm OK."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + PIN",
+              "w": [
+                "enter",
+                "type in",
+                "change",
+                "forget",
+                "reset"
+              ]
+            },
+            {
+              "t": "PIN + danh từ",
+              "w": [
+                "number",
+                "code",
+                "pad"
+              ]
+            }
           ]
         },
         {
@@ -70,6 +109,24 @@
             {
               "en": "He has a metal pin in his leg.",
               "vi": "Chân anh ấy có đinh nẹp kim loại."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + pin",
+              "w": [
+                "metal",
+                "steel",
+                "surgical"
+              ]
+            },
+            {
+              "t": "Động từ + pin",
+              "w": [
+                "insert",
+                "put in",
+                "remove"
+              ]
             }
           ]
         }
@@ -134,6 +191,22 @@
             {
               "en": "I've pinned the class rules at the top of the group chat.",
               "vi": "Tôi đã ghim nội quy lớp lên đầu nhóm chat."
+            }
+          ],
+          "pat": [
+            "pin sth to the top (of sth)"
+          ],
+          "col": [
+            {
+              "t": "pin + danh từ",
+              "w": [
+                "a message",
+                "a post",
+                "a comment",
+                "a tweet",
+                "an app",
+                "a tab"
+              ]
             }
           ]
         },

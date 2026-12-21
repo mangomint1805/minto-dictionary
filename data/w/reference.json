@@ -116,6 +116,27 @@
               "en": "The article has no references.",
               "vi": "Bài báo không có nguồn trích dẫn."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + reference",
+              "w": [
+                "full",
+                "complete",
+                "useful",
+                "academic"
+              ]
+            },
+            {
+              "t": "reference + danh từ",
+              "w": [
+                "list",
+                "book",
+                "section",
+                "material",
+                "library"
+              ]
+            }
           ]
         },
         {
@@ -132,6 +153,29 @@
             {
               "en": "What's your booking reference?",
               "vi": "Mã đặt chỗ của bạn là gì?"
+            }
+          ],
+          "pat": [
+            "reference (number) for sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + reference",
+              "w": [
+                "quote",
+                "give",
+                "include",
+                "check",
+                "enter"
+              ]
+            },
+            {
+              "t": "reference + danh từ",
+              "w": [
+                "number",
+                "code",
+                "letter"
+              ]
             }
           ]
         }

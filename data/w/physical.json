@@ -50,6 +50,19 @@
               "en": "The store sells both physical books and e-books.",
               "vi": "Cửa hàng bán cả sách giấy lẫn sách điện tử."
             }
+          ],
+          "col": [
+            {
+              "t": "physical + danh từ",
+              "w": [
+                "evidence",
+                "object",
+                "world",
+                "form",
+                "store",
+                "copy"
+              ]
+            }
           ]
         },
         {
@@ -67,6 +80,18 @@
               "en": "It's a physical impossibility.",
               "vi": "Điều đó là bất khả thi về mặt vật lý."
             }
+          ],
+          "col": [
+            {
+              "t": "physical + danh từ",
+              "w": [
+                "laws",
+                "science",
+                "properties",
+                "features",
+                "geography"
+              ]
+            }
           ]
         },
         {
@@ -82,6 +107,17 @@
             {
               "en": "He doesn't like physical contact.",
               "vi": "Anh ấy không thích đụng chạm cơ thể."
+            }
+          ],
+          "col": [
+            {
+              "t": "physical + danh từ",
+              "w": [
+                "contact",
+                "game",
+                "player",
+                "violence"
+              ]
             }
           ]
         }
@@ -101,6 +137,25 @@
             {
               "en": "All new players must have a physical.",
               "vi": "Tất cả cầu thủ mới phải khám sức khoẻ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + physical",
+              "w": [
+                "have",
+                "get",
+                "pass",
+                "need"
+              ]
+            },
+            {
+              "t": "Tính từ + physical",
+              "w": [
+                "annual",
+                "yearly",
+                "routine"
+              ]
             }
           ]
         }

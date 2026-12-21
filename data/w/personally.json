@@ -21,6 +21,10 @@
               "en": "I personally think it's a bad idea.",
               "vi": "Riêng tôi nghĩ đó là ý tồi."
             }
+          ],
+          "pat": [
+            "Personally, I think/feel…",
+            "personally speaking"
           ]
         },
         {
@@ -37,6 +41,22 @@
               "en": "I don't know him personally.",
               "vi": "Tôi không quen biết anh ấy trực tiếp."
             }
+          ],
+          "pat": [
+            "know sb personally"
+          ],
+          "col": [
+            {
+              "t": "personally + động từ",
+              "w": [
+                "know",
+                "meet",
+                "thank",
+                "deliver",
+                "check",
+                "handle"
+              ]
+            }
           ]
         },
         {
@@ -52,6 +72,21 @@
             {
               "en": "She was personally involved in the project.",
               "vi": "Cô ấy trực tiếp tham gia dự án."
+            }
+          ],
+          "pat": [
+            "hold sb personally responsible (for sth)",
+            "take sth personally"
+          ],
+          "col": [
+            {
+              "t": "personally + tính từ",
+              "w": [
+                "responsible",
+                "liable",
+                "involved",
+                "accountable"
+              ]
             }
           ]
         }

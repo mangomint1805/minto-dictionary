@@ -82,6 +82,20 @@
               "en": "Print the document in portrait format.",
               "vi": "In tài liệu theo khổ dọc."
             }
+          ],
+          "pat": [
+            "in portrait (mode)"
+          ],
+          "col": [
+            {
+              "t": "portrait + danh từ",
+              "w": [
+                "mode",
+                "orientation",
+                "format",
+                "view"
+              ]
+            }
           ]
         }
       ]

@@ -78,6 +78,17 @@
               "en": "The disease is still in its primary stage.",
               "vi": "Căn bệnh vẫn đang ở giai đoạn đầu."
             }
+          ],
+          "col": [
+            {
+              "t": "primary + danh từ",
+              "w": [
+                "stage",
+                "colour (Anh-Anh)",
+                "source",
+                "care"
+              ]
+            }
           ]
         }
       ]
@@ -100,6 +111,26 @@
             {
               "en": "The primaries begin in January.",
               "vi": "Các cuộc bầu cử sơ bộ bắt đầu vào tháng Một."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + primary",
+              "w": [
+                "presidential",
+                "Democratic",
+                "Republican",
+                "state"
+              ]
+            },
+            {
+              "t": "Động từ + primary",
+              "w": [
+                "win",
+                "lose",
+                "hold",
+                "run in"
+              ]
             }
           ]
         }

@@ -15,12 +15,31 @@
           "def": "a word such as 'she', 'it', 'them' or 'mine' that is used instead of a noun or a noun phrase",
           "vi": "đại từ",
           "ex": [
-            { "en": "In the sentence 'Lan lost her bag', 'her' is a pronoun.", "vi": "Trong câu 'Lan lost her bag', 'her' là một đại từ." },
-            { "en": "Use a pronoun so that you don't repeat the same noun.", "vi": "Hãy dùng đại từ để khỏi lặp lại cùng một danh từ." },
-            { "en": "Many TOEIC questions test object pronouns like 'him' and 'them'.", "vi": "Nhiều câu hỏi TOEIC kiểm tra đại từ tân ngữ như 'him' và 'them'." }
+            {
+              "en": "In the sentence 'Lan lost her bag', 'her' is a pronoun.",
+              "vi": "Trong câu 'Lan lost her bag', 'her' là một đại từ."
+            },
+            {
+              "en": "Use a pronoun so that you don't repeat the same noun.",
+              "vi": "Hãy dùng đại từ để khỏi lặp lại cùng một danh từ."
+            },
+            {
+              "en": "Many TOEIC questions test object pronouns like 'him' and 'them'.",
+              "vi": "Nhiều câu hỏi TOEIC kiểm tra đại từ tân ngữ như 'him' và 'them'."
+            }
           ],
           "col": [
-            { "t": "Tính từ + pronoun", "w": ["personal", "subject", "object", "possessive", "reflexive", "relative"] }
+            {
+              "t": "Tính từ + pronoun",
+              "w": [
+                "personal",
+                "subject",
+                "object",
+                "possessive",
+                "reflexive",
+                "relative"
+              ]
+            }
           ]
         },
         {
@@ -30,14 +49,38 @@
           "def": "the words such as 'he', 'she' or 'they' that a person wants others to use when talking about them",
           "vi": "cách xưng hô (đại từ) mà một người muốn được dùng cho mình",
           "ex": [
-            { "en": "Some people write their pronouns in their email signature.", "vi": "Một số người ghi cách xưng hô của mình trong chữ ký email." },
-            { "en": "Sam's pronouns are they and them.", "vi": "Sam muốn được gọi bằng 'they' và 'them'." }
+            {
+              "en": "Some people write their pronouns in their email signature.",
+              "vi": "Một số người ghi cách xưng hô của mình trong chữ ký email."
+            },
+            {
+              "en": "Sam's pronouns are they and them.",
+              "vi": "Sam muốn được gọi bằng 'they' và 'them'."
+            }
+          ],
+          "pat": [
+            "What are your pronouns?",
+            "sb's pronouns are she/her (he/him, they/them)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + pronouns",
+              "w": [
+                "use",
+                "respect",
+                "share",
+                "ask about"
+              ]
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["pronominal (adj)", "noun (n)"],
+  "fam": [
+    "pronominal (adj)",
+    "noun (n)"
+  ],
   "syn": [],
   "opp": [],
   "note": "Đừng nhầm với pronounce (phát âm). Tiếng Việt có nhiều cách xưng hô (anh, chị, em, cô…), còn tiếng Anh chỉ có I/you/he/she/it/we/they — và phải đổi dạng theo vị trí: he (chủ ngữ) → him (tân ngữ) → his (sở hữu) → himself (phản thân)."

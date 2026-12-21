@@ -120,6 +120,17 @@
               "en": "Is the answer a positive or a negative number?",
               "vi": "Đáp án là số dương hay số âm?"
             }
+          ],
+          "col": [
+            {
+              "t": "positive + danh từ",
+              "w": [
+                "number",
+                "value",
+                "integer",
+                "charge"
+              ]
+            }
           ]
         }
       ]

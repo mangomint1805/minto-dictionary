@@ -27,6 +27,21 @@
               "en": "What's the postcode for your office?",
               "vi": "Mã bưu chính của văn phòng bạn là gì?"
             }
+          ],
+          "pat": [
+            "What's your postcode?"
+          ],
+          "col": [
+            {
+              "t": "Động từ + postcode",
+              "w": [
+                "enter",
+                "type in",
+                "write",
+                "check",
+                "know"
+              ]
+            }
           ]
         }
       ]

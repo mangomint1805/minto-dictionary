@@ -23,6 +23,19 @@
               "en": "We have two playtimes a day, one in the morning and one after lunch.",
               "vi": "Mỗi ngày bọn mình có hai giờ ra chơi, một buổi sáng và một sau bữa trưa."
             }
+          ],
+          "pat": [
+            "at playtime"
+          ],
+          "col": [
+            {
+              "t": "Từ + playtime",
+              "w": [
+                "morning",
+                "afternoon",
+                "lunchtime"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +52,20 @@
             {
               "en": "The puppy gets lots of playtime in the park.",
               "vi": "Chú cún được chơi thỏa thích ở công viên."
+            }
+          ],
+          "pat": [
+            "it's playtime (for sb)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + playtime",
+              "w": [
+                "have",
+                "enjoy",
+                "need",
+                "get"
+              ]
             }
           ]
         }

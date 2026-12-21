@@ -48,6 +48,26 @@
               "en": "He wrote a rap about his hometown.",
               "vi": "Anh ấy viết một bài rap về quê hương mình."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + rap",
+              "w": [
+                "write",
+                "perform",
+                "record",
+                "drop"
+              ]
+            },
+            {
+              "t": "Tính từ + rap",
+              "w": [
+                "short",
+                "fast",
+                "catchy",
+                "freestyle"
+              ]
+            }
           ]
         },
         {
@@ -100,6 +120,21 @@
             {
               "en": "She rapped a verse in English and a verse in Vietnamese.",
               "vi": "Cô ấy rap một đoạn bằng tiếng Anh và một đoạn bằng tiếng Việt."
+            }
+          ],
+          "pat": [
+            "rap about sth",
+            "rap along (to sth)"
+          ],
+          "col": [
+            {
+              "t": "rap + trạng từ",
+              "w": [
+                "fast",
+                "quickly",
+                "fluently",
+                "freestyle"
+              ]
             }
           ]
         },

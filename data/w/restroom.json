@@ -27,6 +27,31 @@
               "en": "Customers can use the restroom for free.",
               "vi": "Khách hàng được dùng nhà vệ sinh miễn phí."
             }
+          ],
+          "pat": [
+            "use the restroom",
+            "go to the restroom"
+          ],
+          "col": [
+            {
+              "t": "Động từ + restroom",
+              "w": [
+                "use",
+                "need",
+                "go to",
+                "find",
+                "clean"
+              ]
+            },
+            {
+              "t": "restroom + danh từ",
+              "w": [
+                "door",
+                "break",
+                "sign",
+                "facilities"
+              ]
+            }
           ]
         }
       ]
