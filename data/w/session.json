@@ -81,6 +81,24 @@
               "en": "Each session is limited to 30 minutes.",
               "vi": "Mỗi phiên giới hạn 30 phút."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + session",
+              "w": [
+                "start",
+                "end",
+                "close"
+              ]
+            },
+            {
+              "t": "session + động từ",
+              "w": [
+                "expire",
+                "time out",
+                "end"
+              ]
+            }
           ]
         },
         {
@@ -97,6 +115,17 @@
             {
               "en": "School is in session from September to June.",
               "vi": "Trường học từ tháng Chín đến tháng Sáu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + session",
+              "w": [
+                "summer",
+                "fall",
+                "spring",
+                "winter"
+              ]
             }
           ]
         }

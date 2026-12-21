@@ -86,6 +86,26 @@
               "en": "She has a free spirit.",
               "vi": "Cô ấy có tâm hồn phóng khoáng."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + spirit",
+              "w": [
+                "human",
+                "free",
+                "kind",
+                "gentle"
+              ]
+            },
+            {
+              "t": "Động từ + spirit",
+              "w": [
+                "lift",
+                "break",
+                "crush",
+                "feed"
+              ]
+            }
           ]
         },
         {
@@ -102,6 +122,25 @@
             {
               "en": "People leave offerings for the spirits of their ancestors.",
               "vi": "Người ta để đồ cúng cho linh hồn tổ tiên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + spirit",
+              "w": [
+                "evil",
+                "good",
+                "ancestral",
+                "holy"
+              ]
+            },
+            {
+              "t": "Động từ + spirit",
+              "w": [
+                "believe in",
+                "see",
+                "call up"
+              ]
             }
           ]
         },
@@ -120,6 +159,28 @@
               "en": "The horse has a lot of spirit.",
               "vi": "Con ngựa rất hăng."
             }
+          ],
+          "pat": [
+            "with spirit"
+          ],
+          "col": [
+            {
+              "t": "Động từ + spirit",
+              "w": [
+                "show",
+                "lack",
+                "fight with",
+                "play with"
+              ]
+            },
+            {
+              "t": "Tính từ + spirit",
+              "w": [
+                "fighting",
+                "competitive",
+                "great"
+              ]
+            }
           ]
         },
         {
@@ -136,6 +197,24 @@
             {
               "en": "Spirits are taxed heavily here.",
               "vi": "Rượu mạnh ở đây bị đánh thuế cao."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + spirits",
+              "w": [
+                "drink",
+                "sell",
+                "buy"
+              ]
+            },
+            {
+              "t": "Tính từ + spirits",
+              "w": [
+                "strong",
+                "cheap",
+                "imported"
+              ]
             }
           ]
         }

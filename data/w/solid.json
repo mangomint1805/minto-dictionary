@@ -48,6 +48,21 @@
               "en": "The table is solid wood.",
               "vi": "Cái bàn làm bằng gỗ đặc."
             }
+          ],
+          "pat": [
+            "solid gold/silver/wood"
+          ],
+          "col": [
+            {
+              "t": "solid + danh từ",
+              "w": [
+                "gold",
+                "silver",
+                "wood",
+                "rock",
+                "oak"
+              ]
+            }
           ]
         },
         {
@@ -63,6 +78,26 @@
             {
               "en": "The house is built on solid foundations.",
               "vi": "Ngôi nhà được xây trên nền móng vững chắc."
+            }
+          ],
+          "col": [
+            {
+              "t": "solid + danh từ",
+              "w": [
+                "building",
+                "wall",
+                "table",
+                "structure",
+                "foundation"
+              ]
+            },
+            {
+              "t": "Trạng từ + solid",
+              "w": [
+                "very",
+                "really",
+                "quite"
+              ]
             }
           ]
         },
@@ -108,6 +143,21 @@
               "en": "It rained for three days solid.",
               "vi": "Trời mưa liền ba ngày."
             }
+          ],
+          "pat": [
+            "for (two/three…) solid hours/days/weeks",
+            "(two/three…) hours/days solid"
+          ],
+          "col": [
+            {
+              "t": "solid + danh từ",
+              "w": [
+                "hour",
+                "week",
+                "month",
+                "day"
+              ]
+            }
           ]
         }
       ]
@@ -130,6 +180,24 @@
             {
               "en": "The doctor said I can't eat solids for a few days.",
               "vi": "Bác sĩ dặn tôi không được ăn đồ đặc trong vài ngày."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + solid",
+              "w": [
+                "become",
+                "turn into",
+                "form"
+              ]
+            },
+            {
+              "t": "Tính từ + solid",
+              "w": [
+                "white",
+                "hard",
+                "crystalline"
+              ]
             }
           ]
         }

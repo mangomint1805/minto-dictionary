@@ -21,6 +21,11 @@
               "en": "Sadly, he died last year.",
               "vi": "Buồn thay, ông ấy đã mất năm ngoái."
             }
+          ],
+          "pat": [
+            "Sadly, …",
+            "…, sadly.",
+            "sadly not"
           ]
         },
         {
@@ -36,6 +41,18 @@
             {
               "en": "The dog looked sadly at its empty bowl.",
               "vi": "Con chó nhìn cái bát trống một cách buồn rầu."
+            }
+          ],
+          "col": [
+            {
+              "t": "động từ + sadly",
+              "w": [
+                "smile",
+                "shake your head",
+                "say",
+                "look",
+                "sigh"
+              ]
             }
           ]
         },

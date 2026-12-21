@@ -52,6 +52,21 @@
               "en": "The nurse rolled the bed into the room.",
               "vi": "Y tá đẩy chiếc giường vào phòng."
             }
+          ],
+          "pat": [
+            "roll sth into/out of somewhere"
+          ],
+          "col": [
+            {
+              "t": "roll + trạng từ/giới từ",
+              "w": [
+                "along",
+                "forward",
+                "back",
+                "slowly",
+                "into"
+              ]
+            }
           ]
         },
         {
@@ -90,6 +105,20 @@
               "en": "The road surface was rolled flat.",
               "vi": "Mặt đường được lu phẳng."
             }
+          ],
+          "pat": [
+            "roll sth out",
+            "roll sth flat"
+          ],
+          "col": [
+            {
+              "t": "roll (out) + danh từ",
+              "w": [
+                "dough",
+                "pastry",
+                "clay"
+              ]
+            }
           ]
         },
         {
@@ -106,6 +135,37 @@
             {
               "en": "Don't roll your eyes at me!",
               "vi": "Đừng có lườm tôi như thế!"
+            }
+          ],
+          "pat": [
+            "roll your eyes (at sb/sth)"
+          ]
+        },
+        {
+          "gw": "DICE",
+          "lv": "B2",
+          "gram": "[I or T]",
+          "def": "to throw a dice so that it turns over and shows a number",
+          "vi": "tung, đổ (xúc xắc)",
+          "ex": [
+            {
+              "en": "It is your turn to roll the dice.",
+              "vi": "Đến lượt bạn tung xúc xắc rồi."
+            },
+            {
+              "en": "I need to roll a six to win the game.",
+              "vi": "Mình cần đổ được mặt sáu để thắng ván này."
+            }
+          ],
+          "col": [
+            {
+              "t": "roll + danh từ",
+              "w": [
+                "the dice",
+                "a six",
+                "a double",
+                "a number"
+              ]
             }
           ]
         }
@@ -156,6 +216,18 @@
               "en": "Would you like a bread roll with your soup?",
               "vi": "Bạn có muốn ăn bánh mì nhỏ với súp không?"
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + roll",
+              "w": [
+                "bread",
+                "cheese",
+                "ham",
+                "bacon",
+                "warm"
+              ]
+            }
           ]
         },
         {
@@ -193,6 +265,10 @@
               "en": "His name is on the electoral roll.",
               "vi": "Tên anh ấy có trong danh sách cử tri."
             }
+          ],
+          "pat": [
+            "call/take the roll",
+            "be on the roll"
           ]
         }
       ],

@@ -44,6 +44,21 @@
               "en": "Select 'Save As' from the menu.",
               "vi": "Chọn 'Save As' từ menu."
             }
+          ],
+          "pat": [
+            "select sth from sth"
+          ],
+          "col": [
+            {
+              "t": "select + danh từ",
+              "w": [
+                "an option",
+                "a file",
+                "text",
+                "an item",
+                "an icon"
+              ]
+            }
           ]
         }
       ]
@@ -61,6 +76,20 @@
             {
               "en": "The course is open to a select group of students.",
               "vi": "Khóa học dành cho một nhóm học sinh được tuyển chọn."
+            }
+          ],
+          "pat": [
+            "a select few"
+          ],
+          "col": [
+            {
+              "t": "select + danh từ",
+              "w": [
+                "group",
+                "few",
+                "club",
+                "audience"
+              ]
             }
           ]
         }

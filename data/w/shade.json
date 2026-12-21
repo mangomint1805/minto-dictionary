@@ -129,6 +129,16 @@
               "en": "Don't forget your shades!",
               "vi": "Đừng quên kính râm nhé!"
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + shades",
+              "w": [
+                "wear",
+                "put on",
+                "take off"
+              ]
+            }
           ]
         },
         {
@@ -205,6 +215,9 @@
               "en": "Shade the correct answer on the sheet.",
               "vi": "Tô đậm đáp án đúng trên phiếu."
             }
+          ],
+          "pat": [
+            "shade sth (in)"
           ]
         }
       ]

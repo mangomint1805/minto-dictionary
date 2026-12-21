@@ -88,6 +88,18 @@
               "en": "The car has a smooth ride.",
               "vi": "Chiếc xe chạy rất êm."
             }
+          ],
+          "col": [
+            {
+              "t": "smooth + danh từ",
+              "w": [
+                "movement",
+                "ride",
+                "flight",
+                "landing",
+                "motion"
+              ]
+            }
           ]
         },
         {
@@ -100,6 +112,29 @@
             {
               "en": "Stir the sauce until it is smooth.",
               "vi": "Khuấy nước sốt cho đến khi mịn."
+            }
+          ],
+          "pat": [
+            "stir/mix/beat until smooth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + smooth",
+              "w": [
+                "stir until",
+                "beat until",
+                "blend until",
+                "mix until"
+              ]
+            },
+            {
+              "t": "smooth + danh từ",
+              "w": [
+                "paste",
+                "sauce",
+                "mixture",
+                "batter"
+              ]
             }
           ]
         },
@@ -135,6 +170,18 @@
             {
               "en": "This coffee has a smooth, rich flavour.",
               "vi": "Cà phê này có vị êm và đậm đà."
+            }
+          ],
+          "col": [
+            {
+              "t": "smooth + danh từ",
+              "w": [
+                "taste",
+                "flavour",
+                "wine",
+                "coffee",
+                "whisky"
+              ]
             }
           ]
         }

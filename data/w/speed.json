@@ -64,6 +64,29 @@
               "en": "The train gathered speed.",
               "vi": "Đoàn tàu tăng tốc."
             }
+          ],
+          "pat": [
+            "with speed",
+            "at speed"
+          ],
+          "col": [
+            {
+              "t": "Động từ + speed",
+              "w": [
+                "pick up",
+                "gain",
+                "need",
+                "have"
+              ]
+            },
+            {
+              "t": "speed + of",
+              "w": [
+                "light",
+                "sound",
+                "movement"
+              ]
+            }
           ]
         }
       ],
@@ -106,6 +129,25 @@
             {
               "en": "He was stopped by the police for speeding.",
               "vi": "Anh ấy bị cảnh sát dừng vì chạy quá tốc độ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + speeding",
+              "w": [
+                "be caught",
+                "be fined for",
+                "be stopped for"
+              ]
+            },
+            {
+              "t": "speeding + danh từ",
+              "w": [
+                "ticket",
+                "fine",
+                "driver",
+                "car"
+              ]
             }
           ]
         }

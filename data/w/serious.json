@@ -69,6 +69,25 @@
               "en": "Why do you look so serious?",
               "vi": "Sao trông bạn nghiêm trọng thế?"
             }
+          ],
+          "col": [
+            {
+              "t": "serious + danh từ",
+              "w": [
+                "face",
+                "expression",
+                "look",
+                "voice"
+              ]
+            },
+            {
+              "t": "Động từ + serious",
+              "w": [
+                "look",
+                "sound",
+                "become"
+              ]
+            }
           ]
         },
         {
@@ -85,6 +104,18 @@
               "en": "Buying a house is a serious decision.",
               "vi": "Mua nhà là một quyết định quan trọng."
             }
+          ],
+          "col": [
+            {
+              "t": "serious + danh từ",
+              "w": [
+                "thought",
+                "consideration",
+                "question",
+                "matter",
+                "discussion"
+              ]
+            }
           ]
         },
         {
@@ -96,6 +127,20 @@
             {
               "en": "They're in a serious relationship.",
               "vi": "Họ đang hẹn hò nghiêm túc."
+            }
+          ],
+          "pat": [
+            "be serious about sb"
+          ],
+          "col": [
+            {
+              "t": "serious + danh từ",
+              "w": [
+                "relationship",
+                "boyfriend",
+                "girlfriend",
+                "commitment"
+              ]
             }
           ]
         }

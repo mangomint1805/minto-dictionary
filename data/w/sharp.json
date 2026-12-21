@@ -82,6 +82,16 @@
               "en": "She felt a sharp pain in her chest.",
               "vi": "Cô ấy thấy nhói ở ngực."
             }
+          ],
+          "col": [
+            {
+              "t": "sharp + danh từ",
+              "w": [
+                "pain",
+                "twinge",
+                "stab of pain"
+              ]
+            }
           ]
         },
         {
@@ -187,6 +197,20 @@
               "en": "Make a sharp left at the lights.",
               "vi": "Rẽ gấp sang trái ở đèn giao thông."
             }
+          ],
+          "pat": [
+            "make a sharp left/right"
+          ],
+          "col": [
+            {
+              "t": "sharp + danh từ",
+              "w": [
+                "turn",
+                "bend",
+                "corner",
+                "curve"
+              ]
+            }
           ]
         },
         {
@@ -202,6 +226,17 @@
             {
               "en": "She's a sharp dresser.",
               "vi": "Cô ấy ăn mặc rất sành điệu."
+            }
+          ],
+          "col": [
+            {
+              "t": "sharp + danh từ",
+              "w": [
+                "suit",
+                "dresser",
+                "outfit",
+                "look"
+              ]
             }
           ]
         },
@@ -219,6 +254,17 @@
               "en": "The apples are a bit sharp.",
               "vi": "Táo hơi chua."
             }
+          ],
+          "col": [
+            {
+              "t": "sharp + danh từ",
+              "w": [
+                "taste",
+                "flavour",
+                "cheese",
+                "smell"
+              ]
+            }
           ]
         },
         {
@@ -234,6 +280,16 @@
             {
               "en": "Her top note was a little sharp.",
               "vi": "Nốt cao của cô ấy hơi bị chênh lên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Nốt nhạc + sharp",
+              "w": [
+                "C",
+                "F",
+                "G"
+              ]
             }
           ]
         }
@@ -256,6 +312,9 @@
               "en": "Be there at six sharp.",
               "vi": "Có mặt đúng 6 giờ nhé."
             }
+          ],
+          "pat": [
+            "at + giờ + sharp"
           ]
         },
         {
@@ -272,6 +331,9 @@
               "en": "The road bends sharp left.",
               "vi": "Con đường cua gấp sang trái."
             }
+          ],
+          "pat": [
+            "turn sharp left/right"
           ]
         }
       ]

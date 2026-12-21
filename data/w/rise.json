@@ -55,6 +55,17 @@
               "en": "The water level is rising.",
               "vi": "Mực nước đang dâng."
             }
+          ],
+          "col": [
+            {
+              "t": "rise + trạng từ/giới từ",
+              "w": [
+                "slowly",
+                "high",
+                "into the air",
+                "from the ground"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +79,10 @@
               "en": "The sun rises in the east.",
               "vi": "Mặt trời mọc ở đằng đông."
             }
+          ],
+          "pat": [
+            "the sun/moon rises",
+            "rise in the east"
           ]
         },
         {
@@ -85,6 +100,11 @@
               "en": "She rises early every morning.",
               "vi": "Sáng nào bà ấy cũng dậy sớm."
             }
+          ],
+          "pat": [
+            "rise from your chair/seat",
+            "rise to your feet",
+            "rise early"
           ]
         },
         {
@@ -181,6 +201,21 @@
               "en": "I got a pay rise this year.",
               "vi": "Năm nay tôi được tăng lương."
             }
+          ],
+          "pat": [
+            "a pay rise",
+            "a rise of £…"
+          ],
+          "col": [
+            {
+              "t": "Động từ + rise",
+              "w": [
+                "get",
+                "ask for",
+                "give sb",
+                "offer sb"
+              ]
+            }
           ]
         },
         {
@@ -197,6 +232,21 @@
             {
               "en": "his rise to power",
               "vi": "việc ông ta lên nắm quyền"
+            }
+          ],
+          "pat": [
+            "the rise of sb/sth",
+            "rise to power/fame"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + rise",
+              "w": [
+                "rapid",
+                "sudden",
+                "steady",
+                "meteoric"
+              ]
             }
           ]
         }
