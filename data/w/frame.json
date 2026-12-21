@@ -51,6 +51,18 @@
               "en": "The house has a wooden frame.",
               "vi": "Ngôi nhà có khung bằng gỗ."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + frame",
+              "w": [
+                "steel",
+                "wooden",
+                "metal",
+                "bed",
+                "bike"
+              ]
+            }
           ]
         },
         {
@@ -67,6 +79,18 @@
             {
               "en": "She wears glasses with thick black frames.",
               "vi": "Cô ấy đeo kính gọng đen dày."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + frames",
+              "w": [
+                "thin",
+                "thick",
+                "black",
+                "metal",
+                "plastic"
+              ]
             }
           ]
         },
@@ -85,6 +109,17 @@
               "en": "Her small frame shook with cold.",
               "vi": "Thân hình nhỏ bé của cô ấy run lên vì lạnh."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + frame",
+              "w": [
+                "small",
+                "slight",
+                "large",
+                "slim"
+              ]
+            }
           ]
         },
         {
@@ -102,6 +137,9 @@
               "en": "Look at this frame carefully.",
               "vi": "Hãy nhìn kỹ khung hình này."
             }
+          ],
+          "pat": [
+            "frames per second"
           ]
         }
       ],
@@ -139,6 +177,20 @@
               "en": "Her certificate is framed on the wall.",
               "vi": "Giấy chứng nhận của cô ấy được đóng khung treo tường."
             }
+          ],
+          "pat": [
+            "have sth framed"
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "a picture",
+                "a photo",
+                "a painting",
+                "a certificate"
+              ]
+            }
           ]
         },
         {
@@ -155,6 +207,21 @@
             {
               "en": "The rules were framed to protect children.",
               "vi": "Các quy định được soạn ra để bảo vệ trẻ em."
+            }
+          ],
+          "pat": [
+            "frame sth as sth",
+            "frame sth in terms of sth"
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "a question",
+                "an answer",
+                "an argument",
+                "a policy"
+              ]
             }
           ]
         },
@@ -173,6 +240,10 @@
               "en": "Someone framed her for the theft.",
               "vi": "Có người đổ tội trộm cho cô ấy."
             }
+          ],
+          "pat": [
+            "frame sb for sth",
+            "be framed for murder"
           ]
         }
       ]

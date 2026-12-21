@@ -25,6 +25,11 @@
               "en": "'Will you pass?' 'Hopefully!'",
               "vi": "“Cậu có đỗ không?” “Hy vọng thế!”"
             }
+          ],
+          "pat": [
+            "Hopefully, + clause",
+            "Hopefully so.",
+            "Hopefully not."
           ]
         },
         {
@@ -36,6 +41,17 @@
             {
               "en": "The dog looked hopefully at my sandwich.",
               "vi": "Con chó nhìn chiếc bánh mì của tôi đầy hy vọng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + hopefully",
+              "w": [
+                "look",
+                "ask",
+                "smile",
+                "wait"
+              ]
             }
           ]
         }

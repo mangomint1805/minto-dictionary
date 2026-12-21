@@ -74,6 +74,17 @@
               "en": "The machine has a safety guard.",
               "vi": "Máy có tấm che an toàn."
             }
+          ],
+          "col": [
+            {
+              "t": "danh từ + guard",
+              "w": [
+                "shin",
+                "mouth",
+                "fire",
+                "chain"
+              ]
+            }
           ]
         },
         {
@@ -154,6 +165,19 @@
               "en": "Police guarded the suspect in hospital.",
               "vi": "Cảnh sát canh giữ nghi phạm ở bệnh viện."
             }
+          ],
+          "pat": [
+            "be guarded by sb"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + guard",
+              "w": [
+                "closely",
+                "heavily",
+                "carefully"
+              ]
+            }
           ]
         },
         {
@@ -170,6 +194,24 @@
             {
               "en": "It's a closely guarded secret.",
               "vi": "Đó là một bí mật được giữ kín."
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + guard",
+              "w": [
+                "closely",
+                "jealously",
+                "carefully"
+              ]
+            },
+            {
+              "t": "guard + danh từ",
+              "w": [
+                "secret",
+                "privacy",
+                "reputation"
+              ]
             }
           ]
         }

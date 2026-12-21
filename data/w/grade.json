@@ -77,6 +77,18 @@
               "en": "She's on a higher salary grade.",
               "vi": "Cô ấy ở bậc lương cao hơn."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + grade",
+              "w": [
+                "high",
+                "low",
+                "top",
+                "senior",
+                "junior"
+              ]
+            }
           ]
         }
       ],
@@ -104,6 +116,22 @@
               "en": "The teacher is grading our essays.",
               "vi": "Cô giáo đang chấm bài luận của chúng tôi."
             }
+          ],
+          "pat": [
+            "grade sth",
+            "be graded A/B/C…"
+          ],
+          "col": [
+            {
+              "t": "grade + danh từ",
+              "w": [
+                "essays",
+                "papers",
+                "exams",
+                "homework",
+                "tests"
+              ]
+            }
           ]
         },
         {
@@ -117,6 +145,10 @@
               "en": "The eggs are graded by size.",
               "vi": "Trứng được phân loại theo kích cỡ."
             }
+          ],
+          "pat": [
+            "grade sth by/according to sth",
+            "be graded by size/quality"
           ]
         }
       ]

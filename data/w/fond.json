@@ -64,6 +64,18 @@
               "en": "We said a fond farewell to our teacher.",
               "vi": "Chúng tôi chia tay thầy giáo trong lưu luyến."
             }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "memories",
+                "farewell",
+                "smile",
+                "look",
+                "wishes"
+              ]
+            }
           ]
         },
         {
@@ -77,6 +89,10 @@
               "en": "He had a fond hope that the problem would go away by itself.",
               "vi": "Anh ấy hy vọng một cách ngây thơ rằng vấn đề sẽ tự biến mất."
             }
+          ],
+          "pat": [
+            "in the fond hope that…",
+            "a fond belief that…"
           ]
         }
       ]

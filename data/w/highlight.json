@@ -38,6 +38,24 @@
               "en": "She's had blonde highlights put in her hair.",
               "vi": "Cô ấy nhuộm vài lọn highlight vàng."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + highlights",
+              "w": [
+                "have",
+                "get",
+                "put in"
+              ]
+            },
+            {
+              "t": "Tính từ + highlights",
+              "w": [
+                "blonde",
+                "golden",
+                "subtle"
+              ]
+            }
           ]
         }
       ]
@@ -88,6 +106,20 @@
             {
               "en": "Highlight the text and press Delete.",
               "vi": "Bôi đen đoạn chữ rồi nhấn Delete."
+            }
+          ],
+          "pat": [
+            "highlight sth in yellow/green"
+          ],
+          "col": [
+            {
+              "t": "highlight + danh từ",
+              "w": [
+                "text",
+                "words",
+                "key points",
+                "a sentence"
+              ]
             }
           ]
         }

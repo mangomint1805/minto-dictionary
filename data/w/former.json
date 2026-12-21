@@ -22,6 +22,19 @@
               "en": "The former president gave a speech.",
               "vi": "Cựu tổng thống đã có bài phát biểu."
             }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "president",
+                "boss",
+                "student",
+                "colleague",
+                "employee",
+                "wife/husband"
+              ]
+            }
           ]
         },
         {
@@ -35,6 +48,11 @@
               "en": "The old town has lost much of its former beauty.",
               "vi": "Phố cổ đã mất đi nhiều vẻ đẹp xưa kia."
             }
+          ],
+          "pat": [
+            "sb's/sth's former self",
+            "in former times",
+            "restore sth to its former glory"
           ]
         }
       ]
@@ -57,6 +75,9 @@
               "en": "Both Lan and Mai applied, but only the former got the job.",
               "vi": "Cả Lan và Mai đều nộp đơn nhưng chỉ Lan được nhận."
             }
+          ],
+          "pat": [
+            "the former … the latter …"
           ]
         }
       ]

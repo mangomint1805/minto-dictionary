@@ -22,6 +22,18 @@
               "en": "a giant panda",
               "vi": "gấu trúc lớn"
             }
+          ],
+          "col": [
+            {
+              "t": "giant + danh từ",
+              "w": [
+                "screen",
+                "wave",
+                "panda",
+                "step",
+                "company"
+              ]
+            }
           ]
         }
       ]
@@ -45,6 +57,17 @@
               "en": "a story about a friendly giant",
               "vi": "câu chuyện về một người khổng lồ thân thiện"
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + giant",
+              "w": [
+                "friendly",
+                "gentle",
+                "huge",
+                "evil"
+              ]
+            }
           ]
         },
         {
@@ -62,6 +85,18 @@
               "en": "oil giants",
               "vi": "các tập đoàn dầu mỏ lớn"
             }
+          ],
+          "col": [
+            {
+              "t": "danh từ + giant",
+              "w": [
+                "tech",
+                "oil",
+                "retail",
+                "software",
+                "media"
+              ]
+            }
           ]
         },
         {
@@ -78,6 +113,20 @@
             {
               "en": "a literary giant",
               "vi": "một tượng đài văn học"
+            }
+          ],
+          "pat": [
+            "a giant of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + giant",
+              "w": [
+                "literary",
+                "musical",
+                "political",
+                "intellectual"
+              ]
             }
           ]
         }

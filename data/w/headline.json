@@ -51,6 +51,21 @@
               "en": "The merger has been in the headlines all week.",
               "vi": "Vụ sáp nhập đã là tin nổi bật suốt cả tuần."
             }
+          ],
+          "pat": [
+            "hit/make the headlines",
+            "grab the headlines"
+          ],
+          "col": [
+            {
+              "t": "Động từ + the headlines",
+              "w": [
+                "hit",
+                "make",
+                "grab",
+                "dominate"
+              ]
+            }
           ]
         }
       ],
@@ -78,6 +93,17 @@
               "en": "A famous rock band will headline the festival.",
               "vi": "Một ban nhạc rock nổi tiếng sẽ là nghệ sĩ chính của lễ hội."
             }
+          ],
+          "col": [
+            {
+              "t": "headline + danh từ",
+              "w": [
+                "a festival",
+                "a concert",
+                "a show",
+                "a tour"
+              ]
+            }
           ]
         },
         {
@@ -91,6 +117,9 @@
               "en": "The article was headlined 'A New Start for the City'.",
               "vi": "Bài báo được đặt tít 'Khởi đầu mới cho thành phố'."
             }
+          ],
+          "pat": [
+            "be headlined \"…\""
           ]
         }
       ]

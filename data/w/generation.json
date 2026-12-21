@@ -48,6 +48,17 @@
               "en": "A generation ago, few people had cars.",
               "vi": "Một thế hệ trước, ít ai có ô tô."
             }
+          ],
+          "col": [
+            {
+              "t": "Cụm hay gặp",
+              "w": [
+                "a generation ago",
+                "for generations",
+                "within a generation",
+                "for future generations"
+              ]
+            }
           ]
         },
         {
@@ -61,6 +72,21 @@
               "en": "the next generation of smartphones",
               "vi": "thế hệ điện thoại thông minh tiếp theo"
             }
+          ],
+          "pat": [
+            "the next generation of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + generation",
+              "w": [
+                "next",
+                "new",
+                "latest",
+                "first",
+                "previous"
+              ]
+            }
           ]
         },
         {
@@ -73,6 +99,21 @@
             {
               "en": "the generation of electricity",
               "vi": "việc sản xuất điện"
+            }
+          ],
+          "pat": [
+            "the generation of sth"
+          ],
+          "col": [
+            {
+              "t": "danh từ + generation",
+              "w": [
+                "power",
+                "electricity",
+                "energy",
+                "income",
+                "job"
+              ]
             }
           ]
         }

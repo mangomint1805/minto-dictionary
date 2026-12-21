@@ -23,6 +23,22 @@
               "en": "The lake froze last winter.",
               "vi": "Mùa đông năm ngoái mặt hồ đóng băng."
             }
+          ],
+          "pat": [
+            "freeze solid",
+            "freeze over"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + freeze",
+              "w": [
+                "water",
+                "the lake",
+                "the river",
+                "the pipes",
+                "the ground"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +55,18 @@
             {
               "en": "frozen vegetables",
               "vi": "rau đông lạnh"
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "meat",
+                "food",
+                "bread",
+                "leftovers",
+                "fruit"
+              ]
             }
           ]
         },
@@ -57,6 +85,10 @@
               "en": "We froze waiting for the bus.",
               "vi": "Chúng tôi lạnh cóng khi chờ xe buýt."
             }
+          ],
+          "pat": [
+            "freeze to death",
+            "be freezing (cold)"
           ]
         },
         {
@@ -73,6 +105,17 @@
             {
               "en": "Freeze! Police!",
               "vi": "Đứng yên! Cảnh sát đây!"
+            }
+          ],
+          "col": [
+            {
+              "t": "X + giới từ/cụm",
+              "w": [
+                "in fear",
+                "in horror",
+                "in terror",
+                "on the spot"
+              ]
             }
           ]
         },
@@ -91,6 +134,21 @@
               "en": "The screen froze during the video call.",
               "vi": "Màn hình bị đơ trong cuộc gọi video."
             }
+          ],
+          "pat": [
+            "keep freezing"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + freeze",
+              "w": [
+                "computer",
+                "screen",
+                "phone",
+                "app",
+                "game"
+              ]
+            }
           ]
         },
         {
@@ -107,6 +165,19 @@
             {
               "en": "The bank froze his account.",
               "vi": "Ngân hàng phong tỏa tài khoản của anh ta."
+            }
+          ],
+          "col": [
+            {
+              "t": "X + danh từ",
+              "w": [
+                "prices",
+                "wages",
+                "pay",
+                "assets",
+                "an account",
+                "funding"
+              ]
             }
           ]
         }
@@ -157,6 +228,17 @@
             {
               "en": "a sudden freeze",
               "vi": "đợt băng giá bất ngờ"
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + freeze",
+              "w": [
+                "big",
+                "sudden",
+                "hard",
+                "long"
+              ]
             }
           ]
         }

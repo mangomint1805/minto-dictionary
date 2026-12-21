@@ -67,6 +67,24 @@
               "en": "She received many honors for her research.",
               "vi": "Bà ấy nhận nhiều danh hiệu cho công trình nghiên cứu."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + honor",
+              "w": [
+                "receive",
+                "win",
+                "be awarded"
+              ]
+            },
+            {
+              "t": "Tính từ + honor",
+              "w": [
+                "highest",
+                "top",
+                "great"
+              ]
+            }
           ]
         },
         {
@@ -80,6 +98,10 @@
               "en": "He graduated with honors.",
               "vi": "Anh ấy tốt nghiệp loại giỏi."
             }
+          ],
+          "pat": [
+            "graduate with honors",
+            "an honors degree"
           ]
         }
       ],
@@ -123,6 +145,18 @@
             {
               "en": "The company honored the contract.",
               "vi": "Công ty đã thực hiện đúng hợp đồng."
+            }
+          ],
+          "col": [
+            {
+              "t": "honor + danh từ",
+              "w": [
+                "a promise",
+                "an agreement",
+                "a deal",
+                "a commitment",
+                "a contract"
+              ]
             }
           ]
         }

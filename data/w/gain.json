@@ -98,6 +98,9 @@
               "en": "My watch gains two minutes a day.",
               "vi": "Đồng hồ của tôi mỗi ngày chạy nhanh hai phút."
             }
+          ],
+          "pat": [
+            "gain (X minutes) a day"
           ]
         }
       ],
@@ -134,6 +137,29 @@
             {
               "en": "a gain of 10% in sales",
               "vi": "doanh số tăng 10%"
+            }
+          ],
+          "pat": [
+            "a gain in sth",
+            "a gain of X"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + gain",
+              "w": [
+                "weight",
+                "muscle",
+                "price"
+              ]
+            },
+            {
+              "t": "Tính từ + gain",
+              "w": [
+                "significant",
+                "small",
+                "large",
+                "steady"
+              ]
             }
           ]
         },

@@ -51,6 +51,10 @@
               "en": "Her folks live in the countryside.",
               "vi": "Gia đình cô ấy sống ở quê."
             }
+          ],
+          "pat": [
+            "my/your folks",
+            "visit the folks"
           ]
         },
         {
@@ -68,6 +72,10 @@
               "en": "Hi folks, welcome to the show.",
               "vi": "Chào cả nhà, chào mừng đến với chương trình."
             }
+          ],
+          "pat": [
+            "Hi/Thanks, folks!",
+            "That's all, folks."
           ]
         },
         {
@@ -84,6 +92,18 @@
             {
               "en": "He plays folk and blues on his guitar.",
               "vi": "Anh ấy chơi nhạc folk và blues bằng đàn guitar."
+            }
+          ],
+          "col": [
+            {
+              "t": "folk + danh từ",
+              "w": [
+                "music",
+                "song",
+                "singer",
+                "band",
+                "festival"
+              ]
             }
           ]
         }

@@ -23,6 +23,16 @@
               "en": "My grandfather worked as a grocer for forty years.",
               "vi": "Ông tôi làm nghề bán tạp hóa suốt bốn mươi năm."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + grocer",
+              "w": [
+                "local",
+                "corner",
+                "family"
+              ]
+            }
           ]
         },
         {
@@ -40,6 +50,10 @@
               "en": "There's a small grocer's on the corner.",
               "vi": "Có một tiệm tạp hóa nhỏ ở góc đường."
             }
+          ],
+          "pat": [
+            "at the grocer's",
+            "go to the grocer's"
           ]
         }
       ]
