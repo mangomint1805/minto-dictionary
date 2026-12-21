@@ -1,0 +1,47 @@
+{
+  "w": "sine",
+  "uk": "/saɪn/",
+  "us": "/saɪn/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "viết tắt: sin; số nhiều: sines",
+      "senses": [
+        {
+          "gw": "IN MATHS",
+          "gram": "[C]",
+          "def": "in a right-angled triangle, the length of the side opposite an angle divided by the length of the longest side",
+          "vi": "sin (hàm số lượng giác)",
+          "ex": [
+            {
+              "en": "The sine of 30 degrees is 0.5.",
+              "vi": "Sin 30 độ bằng 0,5."
+            },
+            {
+              "en": "Use sine and cosine to find the missing side.",
+              "vi": "Dùng sin và cos để tìm cạnh còn thiếu."
+            }
+          ],
+          "col": [
+            {
+              "t": "sine + danh từ",
+              "w": [
+                "wave",
+                "curve",
+                "function",
+                "rule"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cosine (n)",
+    "tangent (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Đọc /saɪn/ giống sign, KHÔNG đọc \"xin\". Viết tắt trong công thức là sin. Cụm sine wave = sóng hình sin (vật lý, âm thanh)."
+}

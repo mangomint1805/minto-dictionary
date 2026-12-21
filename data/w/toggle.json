@@ -1,0 +1,84 @@
+{
+  "w": "toggle",
+  "uk": "/ˈtɒɡ.əl/",
+  "us": "/ˈtɑː.ɡəl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: toggles",
+      "senses": [
+        {
+          "gw": "SWITCH",
+          "gram": "[C]",
+          "def": "a switch or button on a screen or device that you use to change between two states, for example on and off",
+          "vi": "nút bật/tắt, công tắc chuyển đổi",
+          "ex": [
+            {
+              "en": "Tap the toggle to turn on dark mode.",
+              "vi": "Chạm vào nút gạt để bật chế độ tối."
+            },
+            {
+              "en": "There's a toggle for notifications in the settings.",
+              "vi": "Trong phần cài đặt có nút bật/tắt thông báo."
+            }
+          ],
+          "col": [
+            {
+              "t": "toggle + danh từ",
+              "w": [
+                "switch",
+                "button",
+                "key"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FASTENER",
+          "gram": "[C]",
+          "def": "a small piece of wood or plastic shaped like a short bar, used instead of a button on a coat",
+          "vi": "khuy hình que (trên áo khoác)",
+          "ex": [
+            {
+              "en": "His duffel coat has wooden toggles instead of buttons.",
+              "vi": "Áo khoác duffel của anh ấy có khuy que gỗ thay cho cúc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "toggled, toggled, toggling",
+      "senses": [
+        {
+          "gw": "SWITCH",
+          "gram": "[I or T]",
+          "def": "to change between two states or settings, often by pressing one key or button",
+          "vi": "bật/tắt; chuyển qua lại (giữa hai chế độ)",
+          "ex": [
+            {
+              "en": "Press F11 to toggle full-screen mode.",
+              "vi": "Nhấn F11 để bật/tắt chế độ toàn màn hình."
+            },
+            {
+              "en": "You can toggle between the two windows with Alt+Tab.",
+              "vi": "Bạn có thể chuyển qua lại giữa hai cửa sổ bằng Alt+Tab."
+            }
+          ],
+          "pat": [
+            "toggle sth on/off",
+            "toggle between A and B"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "switch",
+    "flip"
+  ],
+  "opp": [],
+  "note": "Rất hay gặp trong giao diện máy tính, điện thoại: toggle on/off = gạt bật/tắt. toggle between A and B = chuyển qua lại giữa A và B."
+}

@@ -1,0 +1,59 @@
+{
+  "w": "lambda",
+  "uk": "/ˈlæm.də/",
+  "us": "/ˈlæm.də/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: lambdas",
+      "senses": [
+        {
+          "gw": "GREEK LETTER",
+          "gram": "[C]",
+          "def": "the eleventh letter of the Greek alphabet (Λ, λ)",
+          "vi": "lam-đa (chữ cái thứ mười một trong bảng chữ cái Hy Lạp)",
+          "ex": [
+            {
+              "en": "In physics, lambda (λ) is often used for wavelength.",
+              "vi": "Trong vật lý, lam-đa (λ) thường được dùng để chỉ bước sóng."
+            },
+            {
+              "en": "Lambda comes after kappa in the Greek alphabet.",
+              "vi": "Lam-đa đứng sau kappa trong bảng chữ cái Hy Lạp."
+            }
+          ]
+        },
+        {
+          "gw": "IN PROGRAMMING",
+          "gram": "[C]",
+          "def": "(computing) a small function without a name that you can write inside other code",
+          "vi": "(lập trình) hàm lambda, hàm ẩn danh",
+          "ex": [
+            {
+              "en": "You can sort the list with a lambda in Python.",
+              "vi": "Bạn có thể sắp xếp danh sách bằng một hàm lambda trong Python."
+            },
+            {
+              "en": "This lambda takes two numbers and returns their sum.",
+              "vi": "Hàm lambda này nhận hai số và trả về tổng của chúng."
+            }
+          ],
+          "col": [
+            {
+              "t": "lambda + danh từ",
+              "w": [
+                "function",
+                "expression",
+                "calculus"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "Đọc /ˈlæm.də/ (\"lém-đơ\"), chữ b câm. Hay gặp trong toán, vật lý (bước sóng) và lập trình."
+}

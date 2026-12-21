@@ -1,0 +1,75 @@
+{
+  "w": "mech",
+  "uk": "/mek/",
+  "us": "/mek/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mechs",
+      "senses": [
+        {
+          "gw": "ROBOT",
+          "gram": "[C]",
+          "def": "(in games, films and science fiction) a very large robot that a person sits inside and controls",
+          "vi": "rô-bốt khổng lồ có người lái (mecha, trong game, phim, truyện khoa học viễn tưởng)",
+          "ex": [
+            {
+              "en": "In the game, you can pilot a giant mech and fight monsters.",
+              "vi": "Trong game, bạn có thể lái một con rô-bốt khổng lồ và đánh quái vật."
+            },
+            {
+              "en": "The mech's armour can block most attacks.",
+              "vi": "Lớp giáp của con rô-bốt chặn được hầu hết các đòn tấn công."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + mech",
+              "w": [
+                "giant",
+                "huge",
+                "battle"
+              ]
+            },
+            {
+              "t": "Động từ + mech",
+              "w": [
+                "pilot",
+                "control",
+                "build"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MECHANIC",
+          "gram": "(tiếng lóng)",
+          "def": "(informal) short for mechanic; a person whose job is repairing cars or machines",
+          "vi": "(nói tắt) thợ máy, thợ sửa xe",
+          "ex": [
+            {
+              "en": "I took the car to the mech down the road.",
+              "vi": "Mình mang xe đến tiệm thợ máy cuối đường."
+            },
+            {
+              "en": "He works as a mech at a bus company.",
+              "vi": "Anh ấy làm thợ máy ở một công ty xe buýt."
+            }
+          ],
+          "tag": "slang"
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mechanic (n)",
+    "mechanical (adj)",
+    "mechanism (n)"
+  ],
+  "syn": [
+    "robot",
+    "mecha"
+  ],
+  "opp": [],
+  "note": "mech chủ yếu gặp trong game, anime và phim khoa học viễn tưởng (Pacific Rim, Gundam). Nghĩa \"thợ máy\" là cách nói tắt thân mật, không dùng trong bài thi hay email công việc; viết đầy đủ mechanic. Ngoài ra mech còn là cách gọi tắt bàn phím cơ (mechanical keyboard) trên mạng."
+}

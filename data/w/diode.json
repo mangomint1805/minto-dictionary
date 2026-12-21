@@ -1,0 +1,51 @@
+{
+  "w": "diode",
+  "uk": "/ˈdaɪ.əʊd/",
+  "us": "/ˈdaɪ.oʊd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: diodes",
+      "senses": [
+        {
+          "gw": "ELECTRONIC PART",
+          "gram": "[C]",
+          "def": "an electronic part that allows electric current to flow in only one direction",
+          "vi": "đi-ốt (linh kiện điện tử cho dòng điện chạy một chiều)",
+          "ex": [
+            {
+              "en": "A diode protects the circuit if the battery is put in the wrong way.",
+              "vi": "Đi-ốt bảo vệ mạch điện nếu lắp ngược pin."
+            },
+            {
+              "en": "The board has two resistors and a diode.",
+              "vi": "Bo mạch có hai điện trở và một đi-ốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + diode",
+              "w": [
+                "light-emitting",
+                "laser",
+                "silicon"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "light-emitting diode",
+          "def": "a diode that gives out light when electricity passes through it (LED)",
+          "vi": "đi-ốt phát quang, đèn LED",
+          "ex": "Most new lamps use light-emitting diodes."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "LED là viết tắt của light-emitting diode. Đọc /ˈdaɪ.əʊd/ (\"đai-âud\")."
+}

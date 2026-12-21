@@ -1,0 +1,63 @@
+{
+  "w": "runtime",
+  "uk": "/ˈrʌn.taɪm/",
+  "us": "/ˈrʌn.taɪm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "cũng viết: run time, run-time",
+      "senses": [
+        {
+          "gw": "COMPUTER PROGRAM",
+          "gram": "[U]",
+          "def": "the time when a computer program is running, or the software that a program needs in order to run",
+          "vi": "(tin học) thời gian chạy; môi trường chạy chương trình",
+          "ex": [
+            {
+              "en": "The error only appears at runtime.",
+              "vi": "Lỗi này chỉ xuất hiện lúc chương trình chạy."
+            },
+            {
+              "en": "You need to install the Java runtime first.",
+              "vi": "Bạn cần cài môi trường chạy Java trước."
+            }
+          ],
+          "col": [
+            {
+              "t": "runtime + danh từ",
+              "w": [
+                "error",
+                "environment",
+                "library"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "LENGTH OF FILM",
+          "gram": "[C]",
+          "def": "the length of time that a film, video, etc. lasts",
+          "vi": "thời lượng (phim, video)",
+          "ex": [
+            {
+              "en": "The film has a runtime of two hours and forty minutes.",
+              "vi": "Bộ phim dài hai tiếng bốn mươi phút."
+            },
+            {
+              "en": "Each episode's runtime is about 24 minutes.",
+              "vi": "Mỗi tập phim dài khoảng 24 phút."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "running time",
+    "duration",
+    "length"
+  ],
+  "opp": [],
+  "note": "Trong tin học còn gặp runtime error (lỗi khi chạy). Nói về thời lượng phim, Anh-Anh hay dùng running time."
+}
