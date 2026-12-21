@@ -1,0 +1,48 @@
+{
+  "w": "device driver",
+  "uk": "/dɪˈvaɪs ˌdraɪ.vər/",
+  "us": "/dɪˈvaɪs ˌdraɪ.vɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: device drivers",
+      "senses": [
+        {
+          "gw": "SOFTWARE",
+          "gram": "[C]",
+          "def": "a program that lets a computer work with a piece of equipment such as a printer or keyboard",
+          "vi": "trình điều khiển thiết bị, driver",
+          "ex": [
+            {
+              "en": "The printer won't work until you install the device driver.",
+              "vi": "Máy in sẽ không chạy cho đến khi bạn cài trình điều khiển."
+            },
+            {
+              "en": "Old device drivers can make a computer slow or unstable.",
+              "vi": "Trình điều khiển cũ có thể làm máy tính chậm hoặc chạy không ổn định."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + device driver",
+              "w": [
+                "install",
+                "update",
+                "download",
+                "remove"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "device (n)",
+    "driver (n)"
+  ],
+  "syn": [
+    "driver"
+  ],
+  "opp": []
+}

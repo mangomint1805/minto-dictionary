@@ -1,0 +1,59 @@
+{
+  "w": "file format",
+  "uk": "/ˈfaɪl ˌfɔː.mæt/",
+  "us": "/ˈfaɪl ˌfɔːr.mæt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: file formats",
+      "senses": [
+        {
+          "gw": "COMPUTER FILE",
+          "gram": "[C]",
+          "def": "the way the data in a computer file is organized, which decides which programs can open it",
+          "vi": "định dạng tệp",
+          "ex": [
+            {
+              "en": "Please send your CV as a PDF; we can't open other file formats.",
+              "vi": "Vui lòng gửi CV dạng PDF; chúng tôi không mở được các định dạng tệp khác."
+            },
+            {
+              "en": "MP3 is still the most common file format for music.",
+              "vi": "MP3 vẫn là định dạng tệp phổ biến nhất cho nhạc."
+            }
+          ],
+          "pat": [
+            "in a … file format"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + file format",
+              "w": [
+                "common",
+                "standard",
+                "compatible",
+                "different"
+              ]
+            },
+            {
+              "t": "Động từ + file format",
+              "w": [
+                "support",
+                "convert",
+                "save in"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "file (n)",
+    "format (n, v)"
+  ],
+  "syn": [
+    "format"
+  ],
+  "opp": []
+}

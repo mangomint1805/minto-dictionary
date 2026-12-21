@@ -1,0 +1,49 @@
+{
+  "w": "security update",
+  "uk": "/sɪˈkjʊə.rə.ti ˌʌp.deɪt/",
+  "us": "/səˈkjʊr.ə.t̬i ˌʌp.deɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: security updates",
+      "senses": [
+        {
+          "gw": "SOFTWARE",
+          "gram": "[C]",
+          "def": "a small change to software that fixes weaknesses which attackers could use",
+          "vi": "bản cập nhật bảo mật",
+          "ex": [
+            {
+              "en": "Install the latest security update as soon as possible.",
+              "vi": "Hãy cài bản cập nhật bảo mật mới nhất càng sớm càng tốt."
+            },
+            {
+              "en": "Old phones no longer get security updates.",
+              "vi": "Điện thoại đời cũ không còn nhận bản cập nhật bảo mật."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + security update",
+              "w": [
+                "install",
+                "release",
+                "download",
+                "receive"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "security (n)",
+    "update (n, v)"
+  ],
+  "syn": [
+    "security patch",
+    "software update"
+  ],
+  "opp": []
+}

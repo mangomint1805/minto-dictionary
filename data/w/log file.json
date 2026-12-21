@@ -1,0 +1,35 @@
+{
+  "w": "log file",
+  "uk": "/ˈlɒɡ ˌfaɪl/",
+  "us": "/ˈlɑːɡ ˌfaɪl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: log files",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "gram": "[C]",
+          "def": "a computer file that automatically records what happens in a program or system, often used to find problems",
+          "vi": "tệp nhật ký (log)",
+          "ex": [
+            {
+              "en": "The engineer checked the log file to see why the server stopped.",
+              "vi": "Kỹ sư kiểm tra tệp nhật ký để xem vì sao máy chủ ngừng chạy."
+            },
+            {
+              "en": "Every login attempt is saved in a log file.",
+              "vi": "Mỗi lần thử đăng nhập đều được lưu vào tệp nhật ký."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "log (n, v)",
+    "file (n)"
+  ],
+  "syn": [],
+  "opp": []
+}

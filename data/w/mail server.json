@@ -1,0 +1,37 @@
+{
+  "w": "mail server",
+  "uk": "/ˈmeɪl ˌsɜː.vər/",
+  "us": "/ˈmeɪl ˌsɝː.vɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mail servers",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "gram": "[C]",
+          "def": "a computer that receives, stores and sends emails for a company or service",
+          "vi": "máy chủ thư (email)",
+          "ex": [
+            {
+              "en": "The mail server is down, so no emails can be sent this morning.",
+              "vi": "Máy chủ thư bị sập nên sáng nay không gửi được email nào."
+            },
+            {
+              "en": "Our company runs its own mail server.",
+              "vi": "Công ty chúng tôi có máy chủ email riêng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mail (n, v)",
+    "server (n)"
+  ],
+  "syn": [
+    "email server"
+  ],
+  "opp": []
+}
