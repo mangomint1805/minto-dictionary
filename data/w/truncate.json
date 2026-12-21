@@ -1,0 +1,66 @@
+{
+  "w": "truncate",
+  "uk": "/trʌŋˈkeɪt/",
+  "us": "/ˈtrʌŋ.keɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "truncated, truncated, truncating",
+      "senses": [
+        {
+          "gw": "MAKE SHORTER",
+          "gram": "[T usually passive]",
+          "def": "to make something shorter, especially by cutting off the end",
+          "vi": "cắt bớt, rút ngắn, cắt cụt",
+          "ex": [
+            {
+              "en": "The interview was truncated because of time limits.",
+              "vi": "Cuộc phỏng vấn bị rút ngắn vì giới hạn thời gian."
+            },
+            {
+              "en": "Long file names may be truncated on older systems.",
+              "vi": "Tên tệp dài có thể bị cắt bớt trên các hệ thống cũ."
+            }
+          ],
+          "col": [
+            {
+              "t": "truncate + danh từ",
+              "w": [
+                "text",
+                "name",
+                "number",
+                "season"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NUMBERS",
+          "gram": "[T]",
+          "def": "(mathematics, computing) to shorten a number by removing the digits after a certain point, without rounding it",
+          "vi": "cắt bỏ phần thập phân (không làm tròn)",
+          "ex": [
+            {
+              "en": "If you truncate 3.789 to one decimal place, you get 3.7.",
+              "vi": "Nếu cắt 3,789 lấy một chữ số thập phân, bạn được 3,7."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "truncated (adj)",
+    "truncation (n)"
+  ],
+  "syn": [
+    "shorten",
+    "cut",
+    "abbreviate"
+  ],
+  "opp": [
+    "lengthen",
+    "extend"
+  ],
+  "note": "Phân biệt truncate (cắt bỏ, không làm tròn: 3,78 → 3,7) với round (làm tròn: 3,78 → 3,8). Trọng âm: Anh-Anh trʌŋ-KEIT, Anh-Mỹ thường TRʌŋ-keit."
+}

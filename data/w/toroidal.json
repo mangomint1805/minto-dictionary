@@ -1,0 +1,44 @@
+{
+  "w": "toroidal",
+  "uk": "/təˈrɔɪ.dəl/",
+  "us": "/təˈrɔɪ.dəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "RING SHAPE",
+          "def": "(technical) shaped like a ring or a doughnut",
+          "vi": "(kỹ thuật) có hình vòng xuyến, hình bánh donut",
+          "ex": [
+            {
+              "en": "The transformer has a toroidal core.",
+              "vi": "Máy biến áp có lõi hình xuyến."
+            },
+            {
+              "en": "Scientists use a toroidal chamber to hold the hot plasma.",
+              "vi": "Các nhà khoa học dùng buồng hình xuyến để giữ plasma nóng."
+            }
+          ],
+          "col": [
+            {
+              "t": "toroidal + danh từ",
+              "w": [
+                "transformer",
+                "core",
+                "shape",
+                "field"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "torus (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ kỹ thuật (điện tử, vật lý). Hay gặp: toroidal transformer = biến áp xuyến (trong ampli, loa)."
+}

@@ -1,0 +1,75 @@
+{
+  "w": "repro",
+  "uk": "/ˈriː.prəʊ/",
+  "us": "/ˈriː.proʊ/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: reproduction (nghĩa phần mềm: reproduce/reproduction); cách đọc: thành từ /ˈriː.prəʊ/; số nhiều: repros",
+      "senses": [
+        {
+          "gw": "COPY",
+          "gram": "[C]",
+          "def": "a copy of something old, especially furniture or a work of art",
+          "vi": "đồ phục chế, bản sao (đồ cổ, tranh…)",
+          "ex": [
+            {
+              "en": "That chair isn't an antique; it's a repro.",
+              "vi": "Cái ghế đó không phải đồ cổ đâu, nó là đồ phục chế."
+            },
+            {
+              "en": "The shop sells cheap repros of famous paintings.",
+              "vi": "Cửa hàng bán bản sao giá rẻ của những bức tranh nổi tiếng."
+            }
+          ]
+        },
+        {
+          "gw": "IN SOFTWARE",
+          "gram": "[C]",
+          "def": "a way of making a problem happen again so that it can be studied and fixed",
+          "vi": "cách tái hiện lỗi (phần mềm)",
+          "ex": [
+            {
+              "en": "Can you add the repro steps to the bug report?",
+              "vi": "Bạn thêm các bước tái hiện lỗi vào báo cáo lỗi được không?"
+            },
+            {
+              "en": "I don't have a reliable repro for this crash yet.",
+              "vi": "Tôi chưa tìm ra cách tái hiện chắc chắn lỗi treo máy này."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COPIED",
+          "gram": "only before noun",
+          "def": "made to look like something old or famous",
+          "vi": "phục chế, làm giả kiểu cũ",
+          "ex": [
+            {
+              "en": "We bought some repro Victorian lamps.",
+              "vi": "Chúng tôi mua vài cái đèn phục chế kiểu thời Victoria."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reproduction (n)",
+    "reproduce (v)"
+  ],
+  "syn": [
+    "replica",
+    "copy"
+  ],
+  "opp": [
+    "original"
+  ],
+  "note": "Repro là dạng rút gọn thân mật của reproduction. Gặp trong buôn bán đồ cổ, nội thất (repro furniture) và trong giới lập trình (repro steps = các bước tái hiện lỗi). Văn viết trang trọng nên dùng reproduction hoặc replica."
+}

@@ -1,0 +1,46 @@
+{
+  "w": "discriminant",
+  "uk": "/dɪˈskrɪm.ɪ.nənt/",
+  "us": "/dɪˈskrɪm.ə.nənt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: discriminants",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "(mathematics) the expression b² − 4ac, which shows how many solutions a quadratic equation has",
+          "vi": "biệt thức (Δ = b² − 4ac, trong phương trình bậc hai)",
+          "ex": [
+            {
+              "en": "If the discriminant is negative, the equation has no real roots.",
+              "vi": "Nếu biệt thức âm thì phương trình vô nghiệm thực."
+            },
+            {
+              "en": "First, calculate the discriminant.",
+              "vi": "Đầu tiên, tính biệt thức (delta)."
+            }
+          ]
+        },
+        {
+          "gw": "FEATURE",
+          "gram": "[C]",
+          "def": "(technical) a feature that helps you tell things apart",
+          "vi": "yếu tố phân biệt, đặc điểm để phân loại",
+          "ex": [
+            {
+              "en": "Age was the strongest discriminant between the two groups.",
+              "vi": "Tuổi tác là yếu tố phân biệt rõ nhất giữa hai nhóm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "discriminate (v)",
+    "discrimination (n)"
+  ],
+  "note": "Học sinh Việt quen gọi là 'delta' khi giải phương trình bậc hai; tiếng Anh chuẩn là discriminant. Không liên quan nghĩa 'phân biệt đối xử' của discrimination."
+}

@@ -1,0 +1,61 @@
+{
+  "w": "unpaired",
+  "uk": "/ʌnˈpeəd/",
+  "us": "/ʌnˈperd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WITHOUT A PAIR",
+          "def": "not part of a pair or not put together with another one",
+          "vi": "không thành cặp, lẻ, chưa ghép cặp",
+          "ex": [
+            {
+              "en": "I found an unpaired sock under the bed.",
+              "vi": "Tôi tìm thấy một chiếc tất lẻ dưới gầm giường."
+            },
+            {
+              "en": "The device is unpaired, so connect it to your phone again.",
+              "vi": "Thiết bị chưa được ghép nối, nên hãy kết nối lại với điện thoại."
+            }
+          ]
+        },
+        {
+          "gw": "IN SCIENCE",
+          "def": "(specialized) not joined with a matching part, e.g. an electron or a bone in the body",
+          "vi": "độc thân, không ghép đôi (electron, xương…)",
+          "ex": [
+            {
+              "en": "An atom with an unpaired electron is very reactive.",
+              "vi": "Nguyên tử có electron độc thân rất dễ phản ứng."
+            },
+            {
+              "en": "The nose is an unpaired part of the face.",
+              "vi": "Mũi là bộ phận không có đôi trên khuôn mặt."
+            }
+          ],
+          "col": [
+            {
+              "t": "unpaired + danh từ",
+              "w": [
+                "electron",
+                "sample",
+                "bone"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pair (n, v)",
+    "paired (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "paired"
+  ],
+  "note": "Với thiết bị Bluetooth, \"unpaired\" = chưa ghép nối (đối lập với paired). Electron độc thân trong hoá học = unpaired electron."
+}

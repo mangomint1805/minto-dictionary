@@ -1,0 +1,62 @@
+{
+  "w": "octet",
+  "uk": "/ɒkˈtet/",
+  "us": "/ɑːkˈtet/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: octets",
+      "senses": [
+        {
+          "gw": "EIGHT MUSICIANS",
+          "gram": "[C]",
+          "def": "a group of eight singers or musicians, or a piece of music written for eight",
+          "vi": "nhóm tám người (hát, chơi nhạc); bản nhạc cho tám bè",
+          "ex": [
+            {
+              "en": "A jazz octet played at the opening night.",
+              "vi": "Một nhóm nhạc jazz tám người biểu diễn trong đêm khai mạc."
+            },
+            {
+              "en": "Mendelssohn wrote his famous Octet when he was sixteen.",
+              "vi": "Mendelssohn viết bản Octet nổi tiếng khi mới mười sáu tuổi."
+            }
+          ]
+        },
+        {
+          "gw": "EIGHT BITS",
+          "gram": "[C]",
+          "def": "(computing) a group of eight bits; one byte",
+          "vi": "octet, nhóm 8 bit (= 1 byte)",
+          "ex": [
+            {
+              "en": "Each part of an IPv4 address is one octet.",
+              "vi": "Mỗi phần của địa chỉ IPv4 là một octet."
+            }
+          ]
+        },
+        {
+          "gw": "IN CHEMISTRY",
+          "gram": "[C]",
+          "def": "a set of eight electrons in the outer shell of an atom",
+          "vi": "bát tử (8 electron ở lớp ngoài cùng)",
+          "ex": [
+            {
+              "en": "Atoms tend to gain or lose electrons to complete an octet.",
+              "vi": "Nguyên tử có xu hướng nhận hoặc nhường electron để đủ tám electron lớp ngoài."
+            }
+          ],
+          "pat": [
+            "the octet rule"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "eight"
+  ],
+  "opp": [],
+  "note": "Cùng họ với quartet (4), quintet (5), sextet (6). Trong hoá học có \"octet rule\" = quy tắc bát tử."
+}
