@@ -1,0 +1,67 @@
+{
+  "w": "entropy",
+  "uk": "/ˈen.trə.pi/",
+  "us": "/ˈen.trə.pi/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PHYSICS",
+          "gram": "[U]",
+          "def": "(technical) a measure of how much disorder there is in a system; in physics, the amount of energy that cannot be used to do work",
+          "vi": "entropy (đại lượng đo mức độ hỗn loạn của một hệ, trong vật lý nhiệt)",
+          "ex": [
+            {
+              "en": "According to physics, the entropy of a closed system always increases.",
+              "vi": "Theo vật lý, entropy của một hệ kín luôn tăng."
+            },
+            {
+              "en": "Ice melting is an example of entropy increasing.",
+              "vi": "Băng tan là một ví dụ về entropy tăng lên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + entropy",
+              "w": [
+                "increase",
+                "decrease",
+                "measure",
+                "reduce"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DISORDER",
+          "gram": "[U]",
+          "def": "(formal) a gradual fall into disorder or decline",
+          "vi": "sự suy thoái dần, sự rối loạn dần",
+          "ex": [
+            {
+              "en": "Without regular care, the old house slowly fell into entropy.",
+              "vi": "Không được chăm sóc thường xuyên, căn nhà cũ dần xuống cấp."
+            },
+            {
+              "en": "The team was a picture of entropy by the end of the season.",
+              "vi": "Đến cuối mùa, đội bóng rơi vào cảnh rệu rã."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "entropic (adj)"
+  ],
+  "syn": [
+    "disorder",
+    "chaos",
+    "decline"
+  ],
+  "opp": [
+    "order"
+  ],
+  "note": "Gốc là thuật ngữ vật lý/tin học (entropy thông tin). Nghĩa \"suy thoái, rối loạn dần\" là cách dùng văn chương, hay gặp trong báo chí, sách."
+}

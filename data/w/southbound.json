@@ -1,0 +1,67 @@
+{
+  "w": "southbound",
+  "uk": "/ˈsaʊθ.baʊnd/",
+  "us": "/ˈsaʊθ.baʊnd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "def": "going or leading towards the south",
+          "vi": "đi về hướng nam, (làn đường, chuyến tàu) chiều đi về phía nam",
+          "ex": [
+            {
+              "en": "The southbound train leaves from platform 2.",
+              "vi": "Tàu đi hướng nam khởi hành từ sân ga số 2."
+            },
+            {
+              "en": "There is heavy traffic on the southbound lanes.",
+              "vi": "Các làn đường hướng nam đang kẹt xe."
+            }
+          ],
+          "col": [
+            {
+              "t": "southbound + danh từ",
+              "w": [
+                "train",
+                "lane",
+                "traffic",
+                "carriageway (Anh-Anh)",
+                "flight"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "def": "towards the south",
+          "vi": "về phía nam",
+          "ex": [
+            {
+              "en": "We drove southbound for three hours.",
+              "vi": "Chúng tôi lái xe về phía nam ba tiếng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "northbound (adj)",
+    "eastbound (adj)",
+    "westbound (adj)",
+    "inbound (adj)",
+    "outbound (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "northbound"
+  ],
+  "note": "Hay gặp trong thông báo giao thông, nhà ga, TOEIC Part 4 (traffic report): \"an accident on the southbound side of Highway 9\". Tương tự: northbound, eastbound, westbound."
+}
