@@ -1,0 +1,49 @@
+{
+  "w": "capacitive",
+  "uk": "/kəˈpæs.ɪ.tɪv/",
+  "us": "/kəˈpæs.ə.t̬ɪv/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ELECTRICAL",
+          "gram": "only before noun",
+          "def": "(specialized) working by storing electrical charge or by sensing changes in it, especially when a finger touches a screen",
+          "vi": "(kỹ thuật) điện dung, cảm ứng điện dung",
+          "ex": [
+            {
+              "en": "Most smartphones have a capacitive touchscreen.",
+              "vi": "Hầu hết điện thoại thông minh có màn hình cảm ứng điện dung."
+            },
+            {
+              "en": "Capacitive screens don't work well if you wear normal gloves.",
+              "vi": "Màn hình điện dung không nhạy nếu bạn đeo găng tay thường."
+            }
+          ],
+          "col": [
+            {
+              "t": "capacitive + danh từ",
+              "w": [
+                "touchscreen",
+                "screen",
+                "sensor",
+                "button",
+                "stylus"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "capacitor (n)",
+    "capacitance (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "resistive"
+  ],
+  "note": "Gặp chủ yếu khi đọc thông số điện thoại, máy tính bảng: capacitive (điện dung, chạm nhẹ) khác resistive (điện trở, phải ấn mạnh)."
+}

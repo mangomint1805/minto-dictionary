@@ -1,0 +1,55 @@
+{
+  "w": "effector",
+  "uk": "/ɪˈfek.tər/",
+  "us": "/ɪˈfek.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: effectors",
+      "senses": [
+        {
+          "gw": "BIOLOGY",
+          "gram": "[C]",
+          "def": "(biology) a cell, organ or muscle that reacts to a signal from the nerves",
+          "vi": "cơ quan đáp ứng, cơ quan thực hiện (sinh học)",
+          "ex": [
+            {
+              "en": "Muscles and glands are effectors in the nervous system.",
+              "vi": "Cơ và tuyến là các cơ quan đáp ứng trong hệ thần kinh."
+            },
+            {
+              "en": "The signal travels from the brain to the effector.",
+              "vi": "Tín hiệu đi từ não đến cơ quan đáp ứng."
+            }
+          ]
+        },
+        {
+          "gw": "ROBOT",
+          "gram": "[C]",
+          "def": "(technical) the part at the end of a robot arm that does the work, such as a gripper",
+          "vi": "bộ phận chấp hành, đầu công tác (của tay robot)",
+          "ex": [
+            {
+              "en": "The robot's end effector can pick up small parts.",
+              "vi": "Đầu công tác của robot có thể gắp các linh kiện nhỏ."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + effector",
+              "w": [
+                "end"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "effect (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ chuyên ngành sinh học và kỹ thuật robot (end effector). Trong sinh học: receptor (thụ thể nhận kích thích) → effector (cơ quan phản ứng)."
+}

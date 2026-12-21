@@ -1,0 +1,48 @@
+{
+  "w": "raster",
+  "uk": "/ˈræs.tər/",
+  "us": "/ˈræs.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rasters",
+      "senses": [
+        {
+          "gw": "IMAGE",
+          "gram": "[C]",
+          "def": "(computing) a way of making an image on a screen from a grid of tiny dots (pixels)",
+          "vi": "ảnh raster, ảnh điểm (tạo từ lưới điểm ảnh)",
+          "ex": [
+            {
+              "en": "A raster image becomes blurry when you make it much bigger.",
+              "vi": "Ảnh raster sẽ bị mờ khi phóng to nhiều."
+            },
+            {
+              "en": "JPEG and PNG are raster formats.",
+              "vi": "JPEG và PNG là các định dạng ảnh raster."
+            }
+          ],
+          "col": [
+            {
+              "t": "raster + danh từ",
+              "w": [
+                "image",
+                "graphics",
+                "format",
+                "file"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rasterize (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "vector"
+  ],
+  "note": "Trong thiết kế đồ họa: raster (ảnh điểm, phóng to bị vỡ) đối lập với vector (phóng to vẫn nét). Photoshop chủ yếu làm ảnh raster, Illustrator làm vector."
+}

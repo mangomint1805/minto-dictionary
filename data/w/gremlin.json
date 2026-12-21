@@ -1,0 +1,56 @@
+{
+  "w": "gremlin",
+  "uk": "/ˈɡrem.lɪn/",
+  "us": "/ˈɡrem.lɪn/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: gremlins",
+      "senses": [
+        {
+          "gw": "MACHINE PROBLEM",
+          "gram": "[C usually plural]",
+          "def": "(informal, humorous) an imaginary small creature blamed for problems in machines, or the problem itself",
+          "vi": "lỗi vặt bí ẩn (của máy móc); \"ma\" phá máy",
+          "ex": [
+            {
+              "en": "There's a gremlin in the system; the printer keeps stopping.",
+              "vi": "Hệ thống có lỗi gì đó; máy in cứ dừng hoài."
+            },
+            {
+              "en": "Technical gremlins delayed the launch.",
+              "vi": "Lỗi kỹ thuật lặt vặt làm chậm buổi ra mắt."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + gremlin",
+              "w": [
+                "technical",
+                "computer",
+                "electrical"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CREATURE",
+          "gram": "[C]",
+          "def": "a small, ugly imaginary creature that causes trouble",
+          "vi": "yêu tinh nhỏ phá phách",
+          "ex": [
+            {
+              "en": "In the story, gremlins hide inside the plane.",
+              "vi": "Trong truyện, lũ yêu tinh trốn trong máy bay."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "syn": [
+    "glitch",
+    "bug"
+  ],
+  "note": "Dùng thân mật, hài hước khi máy móc trục trặc không rõ lý do: \"gremlins in the system\"."
+}

@@ -1,0 +1,46 @@
+{
+  "w": "combinatorial",
+  "uk": "/ˌkɒm.bɪ.nəˈtɔː.ri.əl/",
+  "us": "/kəmˌbaɪ.nəˈtɔːr.i.əl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMBINING",
+          "gram": "only before noun",
+          "def": "(technical) about the different ways that things can be combined or arranged, especially in mathematics",
+          "vi": "(thuộc) tổ hợp",
+          "ex": [
+            {
+              "en": "Combinatorial maths studies how many ways you can arrange objects.",
+              "vi": "Toán tổ hợp nghiên cứu có bao nhiêu cách sắp xếp đồ vật."
+            },
+            {
+              "en": "The number of possible passwords grows very fast; it is a combinatorial problem.",
+              "vi": "Số mật khẩu có thể có tăng rất nhanh; đó là một bài toán tổ hợp."
+            }
+          ],
+          "col": [
+            {
+              "t": "combinatorial + danh từ",
+              "w": [
+                "mathematics",
+                "problem",
+                "explosion",
+                "optimization (Anh-Mỹ) / optimisation",
+                "chemistry"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "combine (v)",
+    "combination (n)",
+    "combinatorics (n)"
+  ],
+  "note": "Gặp chủ yếu trong toán học, tin học, hoá học. \"combinatorial explosion\" = số khả năng tăng bùng nổ."
+}

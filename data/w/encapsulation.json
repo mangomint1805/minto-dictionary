@@ -1,0 +1,58 @@
+{
+  "w": "encapsulation",
+  "uk": "/ɪnˌkæp.sjəˈleɪ.ʃən/",
+  "us": "/ɪnˌkæp.səˈleɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SUMMARY",
+          "gram": "[C or U]",
+          "def": "the act of showing or expressing the most important facts or ideas of something in a short way",
+          "vi": "sự tóm lược, sự gói gọn",
+          "ex": [
+            {
+              "en": "The film is a perfect encapsulation of 1990s youth culture.",
+              "vi": "Bộ phim gói gọn một cách hoàn hảo văn hoá giới trẻ thập niên 1990."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[U]",
+          "def": "(specialized) in programming, keeping the data and the code that uses it together and hiding details from other parts of the program",
+          "vi": "tính đóng gói (trong lập trình hướng đối tượng)",
+          "ex": [
+            {
+              "en": "Encapsulation is one of the main ideas of object-oriented programming.",
+              "vi": "Tính đóng gói là một trong những nguyên lý chính của lập trình hướng đối tượng."
+            }
+          ]
+        },
+        {
+          "gw": "COVERING",
+          "gram": "[U]",
+          "def": "(specialized) the process of covering something completely, for example in a capsule",
+          "vi": "sự bao bọc, sự đóng nang",
+          "ex": [
+            {
+              "en": "The encapsulation of the medicine protects it from stomach acid.",
+              "vi": "Việc đóng nang thuốc giúp bảo vệ nó khỏi axit dạ dày."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "encapsulate (v)",
+    "capsule (n)"
+  ],
+  "syn": [
+    "summary",
+    "summation"
+  ],
+  "opp": [],
+  "note": "Danh từ của encapsulate. Dân IT gặp nhiều nghĩa \"tính đóng gói\" (OOP: encapsulation, inheritance, polymorphism, abstraction)."
+}

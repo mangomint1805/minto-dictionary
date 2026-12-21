@@ -1,0 +1,83 @@
+{
+  "w": "bevel",
+  "uk": "/ˈbev.əl/",
+  "us": "/ˈbev.əl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bevels",
+      "senses": [
+        {
+          "gw": "SLOPING EDGE",
+          "gram": "[C]",
+          "def": "a sloping edge on a piece of wood, glass, metal, etc., that is not at 90 degrees to the surface",
+          "vi": "cạnh vát, mép vát, góc vát",
+          "ex": [
+            {
+              "en": "The mirror has a bevel around the edge.",
+              "vi": "Gương có mép vát quanh viền."
+            },
+            {
+              "en": "Cut a 45-degree bevel on the end of the board.",
+              "vi": "Cắt vát một góc 45 độ ở đầu tấm ván."
+            }
+          ]
+        },
+        {
+          "gw": "TOOL",
+          "gram": "[C]",
+          "def": "a tool used to measure or mark angles on wood or stone",
+          "vi": "thước đo góc vát, thước góc (của thợ mộc)",
+          "ex": [
+            {
+              "en": "The carpenter checked the angle with a bevel.",
+              "vi": "Người thợ mộc kiểm tra góc bằng thước góc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bevelled, bevelled, bevelling (Anh-Anh); beveled, beveled, beveling (Anh-Mỹ)",
+      "senses": [
+        {
+          "gw": "CUT AN EDGE",
+          "gram": "[T]",
+          "def": "to make a sloping edge on something",
+          "vi": "vát cạnh, mài vát",
+          "ex": [
+            {
+              "en": "The edges of the glass have been bevelled.",
+              "vi": "Các cạnh kính đã được mài vát."
+            },
+            {
+              "en": "Bevel the corners so they are not sharp.",
+              "vi": "Vát các góc để chúng không bị sắc."
+            }
+          ],
+          "col": [
+            {
+              "t": "bevelled + danh từ",
+              "w": [
+                "edge",
+                "glass",
+                "mirror",
+                "corner"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bevelled / beveled (adj)"
+  ],
+  "syn": [
+    "slant",
+    "chamfer"
+  ],
+  "opp": [],
+  "note": "Từ kỹ thuật dùng trong nghề mộc, kính, cơ khí, thiết kế 3D (Bevel modifier). Anh-Anh gấp đôi l: bevelled; Anh-Mỹ một l: beveled."
+}

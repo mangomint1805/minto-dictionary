@@ -1,0 +1,62 @@
+{
+  "w": "timestamp",
+  "uk": "/ˈtaɪm.stæmp/",
+  "us": "/ˈtaɪm.stæmp/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "RECORD OF TIME",
+          "gram": "[C]",
+          "def": "a record of the date and time when something happened, for example when a file was saved or a message was sent",
+          "vi": "dấu thời gian, mốc ngày giờ",
+          "ex": [
+            {
+              "en": "Every message has a timestamp showing when it was sent.",
+              "vi": "Mỗi tin nhắn đều có dấu thời gian cho biết lúc được gửi."
+            },
+            {
+              "en": "Check the timestamp on the photo to see when it was taken.",
+              "vi": "Xem dấu thời gian trên bức ảnh để biết nó được chụp lúc nào."
+            }
+          ]
+        },
+        {
+          "gw": "POINT IN A VIDEO",
+          "gram": "[C]",
+          "def": "a particular point in a video, shown as minutes and seconds",
+          "vi": "mốc thời gian (trong video)",
+          "ex": [
+            {
+              "en": "Someone posted timestamps for each song in the comments.",
+              "vi": "Có người đăng mốc thời gian cho từng bài hát trong phần bình luận."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "timestamped, timestamped, timestamping",
+      "senses": [
+        {
+          "gw": "ADD TIME",
+          "gram": "[T]",
+          "def": "to mark something with the date and time",
+          "vi": "đóng dấu thời gian, ghi mốc thời gian",
+          "ex": [
+            {
+              "en": "The system timestamps every transaction.",
+              "vi": "Hệ thống ghi mốc thời gian cho mọi giao dịch."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "Viết liền timestamp (đôi khi thấy time stamp hoặc time-stamp). Hay gặp trong tin học, mạng xã hội và YouTube."
+}

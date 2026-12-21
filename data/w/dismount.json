@@ -1,0 +1,78 @@
+{
+  "w": "dismount",
+  "uk": "/dɪˈsmaʊnt/",
+  "us": "/dɪˈsmaʊnt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "dismounted, dismounted, dismounting",
+      "senses": [
+        {
+          "gw": "GET OFF",
+          "gram": "[I or T]",
+          "def": "to get off a horse, bicycle or motorbike",
+          "vi": "xuống (ngựa, xe đạp, xe máy)",
+          "ex": [
+            {
+              "en": "Please dismount and walk your bike across the bridge.",
+              "vi": "Vui lòng xuống xe và dắt xe đạp qua cầu."
+            },
+            {
+              "en": "The rider dismounted and tied his horse to a tree.",
+              "vi": "Người kỵ sĩ xuống ngựa và buộc ngựa vào gốc cây."
+            }
+          ],
+          "pat": [
+            "dismount from sth"
+          ]
+        },
+        {
+          "gw": "REMOVE",
+          "gram": "[T]",
+          "def": "to remove something from its support or position; (computing) to disconnect a drive so that a computer stops using it",
+          "vi": "tháo ra; (máy tính) gỡ/ngắt ổ đĩa",
+          "ex": [
+            {
+              "en": "Always dismount the USB drive before you unplug it.",
+              "vi": "Luôn gỡ ổ USB trước khi rút ra."
+            },
+            {
+              "en": "They dismounted the old guns from the ship.",
+              "vi": "Họ tháo những khẩu pháo cũ khỏi con tàu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: dismounts",
+      "senses": [
+        {
+          "gw": "IN GYMNASTICS",
+          "gram": "[C]",
+          "def": "the final move in which a gymnast jumps off a piece of equipment",
+          "vi": "động tác tiếp đất kết thúc (thể dục dụng cụ)",
+          "ex": [
+            {
+              "en": "She finished her routine with a perfect dismount.",
+              "vi": "Cô ấy kết thúc bài thi bằng một cú tiếp đất hoàn hảo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mount (v)"
+  ],
+  "syn": [
+    "get off",
+    "alight"
+  ],
+  "opp": [
+    "mount",
+    "get on"
+  ],
+  "note": "Văn nói thường dùng get off (get off the bike). Dismount trang trọng hơn, hay gặp trên biển báo: \"Cyclists dismount\" = người đi xe đạp xuống dắt xe."
+}

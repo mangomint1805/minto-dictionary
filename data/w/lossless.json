@@ -1,0 +1,44 @@
+{
+  "w": "lossless",
+  "uk": "/ˈlɒs.ləs/",
+  "us": "/ˈlɑːs.ləs/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NO DATA LOST",
+          "def": "used to describe a way of making a computer file smaller without losing any of the original information or quality",
+          "vi": "nén không mất dữ liệu, lossless (giữ nguyên chất lượng)",
+          "ex": [
+            {
+              "en": "The streaming service now offers lossless audio.",
+              "vi": "Dịch vụ nghe nhạc giờ đã có âm thanh lossless."
+            },
+            {
+              "en": "FLAC is a lossless format, so it sounds exactly like the original.",
+              "vi": "FLAC là định dạng không mất dữ liệu nên nghe giống hệt bản gốc."
+            }
+          ],
+          "col": [
+            {
+              "t": "lossless + danh từ",
+              "w": [
+                "audio",
+                "compression",
+                "format",
+                "quality"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "lossy"
+  ],
+  "note": "Đối lập: lossy (nén có mất dữ liệu, như MP3, JPEG). Hay gặp khi nói về nhạc (lossless audio, hi-res) và ảnh (PNG là lossless)."
+}

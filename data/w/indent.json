@@ -1,0 +1,85 @@
+{
+  "w": "indent",
+  "uk": "/ɪnˈdent/",
+  "us": "/ɪnˈdent/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "indented, indented, indenting",
+      "senses": [
+        {
+          "gw": "TEXT",
+          "gram": "[I or T]",
+          "def": "to start a line of writing further in from the edge than the other lines",
+          "vi": "thụt lề, thụt đầu dòng",
+          "ex": [
+            {
+              "en": "Indent the first line of each paragraph.",
+              "vi": "Hãy thụt lề dòng đầu của mỗi đoạn."
+            },
+            {
+              "en": "In Python, you must indent code inside a loop.",
+              "vi": "Trong Python, bạn phải thụt lề đoạn code bên trong vòng lặp."
+            }
+          ],
+          "lv": "B2"
+        },
+        {
+          "gw": "ORDER",
+          "gram": "[I]",
+          "def": "(UK, formal) to make an official order for goods",
+          "vi": "đặt hàng chính thức",
+          "ex": [
+            {
+              "en": "The department indented for new computers.",
+              "vi": "Phòng ban đã gửi yêu cầu đặt mua máy tính mới."
+            }
+          ],
+          "pat": [
+            "indent for sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "uk": "/ˈɪn.dent/",
+      "us": "/ˈɪn.dent/",
+      "forms": "số nhiều: indents",
+      "senses": [
+        {
+          "gw": "SPACE",
+          "gram": "[C]",
+          "def": "a space at the beginning of a line of writing",
+          "vi": "chỗ thụt lề",
+          "ex": [
+            {
+              "en": "Use a small indent at the start of each paragraph.",
+              "vi": "Dùng một khoảng thụt lề nhỏ ở đầu mỗi đoạn."
+            }
+          ]
+        },
+        {
+          "gw": "ORDER",
+          "gram": "[C]",
+          "def": "(UK, formal) an official order for goods",
+          "vi": "đơn đặt hàng chính thức",
+          "ex": [
+            {
+              "en": "We placed an indent for office supplies.",
+              "vi": "Chúng tôi đã gửi đơn đặt văn phòng phẩm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "indentation (n)",
+    "indented (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trọng âm: động từ in-DENT, danh từ thường IN-dent. Hay gặp khi soạn thảo văn bản (Word: Increase Indent = tăng thụt lề)."
+}

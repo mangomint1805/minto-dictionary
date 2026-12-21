@@ -1,0 +1,35 @@
+{
+  "w": "histogram",
+  "uk": "/ˈhɪs.tə.ɡræm/",
+  "us": "/ˈhɪs.tə.ɡræm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: histograms",
+      "senses": [
+        {
+          "gw": "CHART",
+          "gram": "[C]",
+          "def": "a chart made of bars of different heights that shows how often different values happen in a set of data",
+          "vi": "biểu đồ tần suất, biểu đồ histogram",
+          "ex": [
+            {
+              "en": "The histogram shows the age of the students in the survey.",
+              "vi": "Biểu đồ tần suất cho thấy độ tuổi của học sinh trong cuộc khảo sát."
+            },
+            {
+              "en": "Most photo apps can show a histogram of the image's brightness.",
+              "vi": "Phần lớn ứng dụng ảnh có thể hiện biểu đồ histogram độ sáng của bức ảnh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "bar chart"
+  ],
+  "opp": [],
+  "note": "Khác bar chart: histogram dùng cho dữ liệu liên tục chia khoảng (tuổi, chiều cao) nên các cột sát nhau; bar chart so sánh các nhóm riêng nên cột thường cách nhau."
+}
