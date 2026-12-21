@@ -1,0 +1,46 @@
+{
+  "w": "bytecode",
+  "uk": "/ˈbaɪt.kəʊd/",
+  "us": "/ˈbaɪt.koʊd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTER CODE",
+          "gram": "[U]",
+          "def": "a form of computer code that a virtual machine runs, made from a program before it becomes machine code",
+          "vi": "mã byte (dạng mã trung gian, chạy trên máy ảo như Java, Python)",
+          "ex": [
+            {
+              "en": "Java programs are compiled into bytecode.",
+              "vi": "Chương trình Java được biên dịch thành mã byte."
+            },
+            {
+              "en": "The virtual machine reads the bytecode line by line.",
+              "vi": "Máy ảo đọc mã byte từng dòng một."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bytecode",
+              "w": [
+                "compile into",
+                "generate",
+                "run",
+                "execute"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "byte (n)",
+    "code (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ lập trình; cũng viết byte code (hai chữ)."
+}

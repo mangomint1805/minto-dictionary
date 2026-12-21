@@ -1,0 +1,56 @@
+{
+  "w": "disaggregate",
+  "uk": "/ˌdɪsˈæɡ.rɪ.ɡeɪt/",
+  "us": "/ˌdɪsˈæɡ.rə.ɡeɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "disaggregated, disaggregated, disaggregating",
+      "senses": [
+        {
+          "gw": "SEPARATE DATA",
+          "gram": "[T]",
+          "def": "(formal) to separate data or a total into smaller parts so you can study each part",
+          "vi": "tách nhỏ, phân tách (số liệu) theo nhóm",
+          "ex": [
+            {
+              "en": "The data were disaggregated by age and gender.",
+              "vi": "Số liệu được phân tách theo độ tuổi và giới tính."
+            },
+            {
+              "en": "We need to disaggregate the sales figures by region.",
+              "vi": "Chúng ta cần tách số liệu doanh số theo từng khu vực."
+            }
+          ],
+          "pat": [
+            "disaggregate sth by sth"
+          ],
+          "col": [
+            {
+              "t": "disaggregate + danh từ",
+              "w": [
+                "data",
+                "figures",
+                "results",
+                "statistics"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "disaggregation (n)",
+    "aggregate (v, n)"
+  ],
+  "syn": [
+    "break down",
+    "separate"
+  ],
+  "opp": [
+    "aggregate",
+    "combine"
+  ],
+  "note": "Hay gặp trong báo cáo, nghiên cứu: disaggregated data = số liệu đã tách theo nhóm. Văn nói dùng break down: break down the figures by region."
+}

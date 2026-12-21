@@ -1,0 +1,60 @@
+{
+  "w": "sigmoid",
+  "uk": "/ˈsɪɡ.mɔɪd/",
+  "us": "/ˈsɪɡ.mɔɪd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SHAPE",
+          "def": "(specialized) curved like the letter S",
+          "vi": "hình chữ S",
+          "ex": [
+            {
+              "en": "The graph shows a sigmoid curve: slow growth, then fast, then slow again.",
+              "vi": "Đồ thị cho thấy một đường cong chữ S: tăng chậm, rồi nhanh, rồi lại chậm."
+            },
+            {
+              "en": "Doctors examined the sigmoid colon.",
+              "vi": "Các bác sĩ kiểm tra đoạn đại tràng sigma."
+            }
+          ],
+          "col": [
+            {
+              "t": "sigmoid + danh từ",
+              "w": [
+                "curve",
+                "function",
+                "colon"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MATHS/AI",
+          "gram": "[C]",
+          "def": "(also sigmoid function) a mathematical function whose graph is an S shape, used a lot in statistics and machine learning",
+          "vi": "hàm sigmoid",
+          "ex": [
+            {
+              "en": "The last layer of the neural network uses a sigmoid.",
+              "vi": "Lớp cuối của mạng nơ-ron dùng hàm sigmoid."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sigma (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Gặp trong y khoa (sigmoid colon = đại tràng sigma) và trí tuệ nhân tạo/toán (sigmoid function). Đọc SIG-moyd."
+}

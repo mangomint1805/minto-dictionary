@@ -1,0 +1,59 @@
+{
+  "w": "containerize",
+  "uk": "/kənˈteɪ.nə.raɪz/",
+  "us": "/kənˈteɪ.nɚ.aɪz/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "containerized, containerized, containerizing; Anh-Anh cũng viết containerise",
+      "senses": [
+        {
+          "gw": "SHIP GOODS",
+          "gram": "[T]",
+          "def": "to pack goods into large metal containers so that they can be moved by ship, train or truck",
+          "vi": "đóng hàng vào công-te-nơ",
+          "ex": [
+            {
+              "en": "Most of the factory's exports are containerized.",
+              "vi": "Phần lớn hàng xuất khẩu của nhà máy được đóng công-te-nơ."
+            },
+            {
+              "en": "The port can now handle containerized cargo.",
+              "vi": "Cảng giờ có thể xử lý hàng đóng công-te-nơ."
+            }
+          ],
+          "col": [
+            {
+              "t": "containerized + danh từ",
+              "w": [
+                "cargo",
+                "goods",
+                "freight",
+                "shipping"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[T]",
+          "def": "to put a piece of software and everything it needs into a container so that it runs the same on any computer",
+          "vi": "đóng gói ứng dụng vào container (như Docker)",
+          "ex": [
+            {
+              "en": "We containerized the app so it runs on any server.",
+              "vi": "Chúng tôi đóng gói ứng dụng vào container để chạy được trên mọi máy chủ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "container (n)",
+    "containerization (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Dạng tính từ containerized (đã đóng công-te-nơ / đã đóng gói container) rất hay gặp trong logistics và IT. Anh-Anh viết -ise: containerise, containerised."
+}

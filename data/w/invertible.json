@@ -1,0 +1,47 @@
+{
+  "w": "invertible",
+  "uk": "/ɪnˈvɜː.tə.bəl/",
+  "us": "/ɪnˈvɝː.t̬ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(specialized) able to be reversed, especially (in mathematics) having an inverse",
+          "vi": "khả nghịch (toán học); có thể đảo ngược",
+          "ex": [
+            {
+              "en": "A matrix is invertible if its determinant is not zero.",
+              "vi": "Một ma trận khả nghịch nếu định thức của nó khác 0."
+            },
+            {
+              "en": "Is this function invertible?",
+              "vi": "Hàm số này có khả nghịch không?"
+            }
+          ],
+          "col": [
+            {
+              "t": "invertible + danh từ",
+              "w": [
+                "matrix",
+                "function",
+                "map"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "invert (v)",
+    "inverse (n, adj)",
+    "inversion (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "non-invertible",
+    "singular"
+  ]
+}

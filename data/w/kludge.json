@@ -1,0 +1,43 @@
+{
+  "w": "kludge",
+  "uk": "/klʌdʒ/",
+  "us": "/kluːdʒ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: kludges; cũng viết: kluge",
+      "senses": [
+        {
+          "gw": "QUICK FIX",
+          "gram": "[C]",
+          "def": "(informal) a quick, clumsy solution to a problem, especially in computer programs, that works but is not well made",
+          "vi": "giải pháp chắp vá, cách sửa tạm bợ (nhất là trong lập trình)",
+          "ex": [
+            { "en": "The code is full of kludges that nobody understands.", "vi": "Đoạn code đầy những chỗ sửa chắp vá mà không ai hiểu." },
+            { "en": "It's a kludge, but it will work until the next update.", "vi": "Đây là cách sửa tạm, nhưng sẽ chạy được tới bản cập nhật sau." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "kludged, kludged, kludging",
+      "senses": [
+        {
+          "gw": "FIX BADLY",
+          "gram": "[T]",
+          "def": "(informal) to fix or build something quickly in a clumsy way",
+          "vi": "sửa tạm, chắp vá cho chạy được",
+          "ex": [
+            { "en": "We kludged together a solution the night before the launch.", "vi": "Chúng tôi chắp vá tạm một giải pháp vào đêm trước ngày ra mắt." }
+          ],
+          "pat": ["kludge sth together"]
+        }
+      ]
+    }
+  ],
+  "fam": ["kludgy (adj)"],
+  "syn": ["hack", "workaround", "quick fix"],
+  "opp": [],
+  "note": "Từ thân mật trong giới lập trình, kỹ thuật. Có hai cách viết: kludge (hay đọc /klʌdʒ/) và kluge (hay đọc /kluːdʒ/)."
+}

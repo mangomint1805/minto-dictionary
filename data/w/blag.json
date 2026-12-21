@@ -1,0 +1,39 @@
+{
+  "w": "blag",
+  "uk": "/blæɡ/",
+  "us": "/blæɡ/",
+  "tag": "slang",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "blagged, blagged, blagging",
+      "senses": [
+        {
+          "gw": "GET BY TALKING",
+          "gram": "[T]",
+          "def": "(UK, informal) to get something, often for free, by clever talk or by not telling the whole truth",
+          "vi": "xin xỏ, nói khéo (hoặc chém gió) để kiếm được cái gì, thường là miễn phí",
+          "ex": [
+            { "en": "He blagged two free tickets to the concert.", "vi": "Cậu ta nói khéo xin được hai vé xem hòa nhạc miễn phí." },
+            { "en": "She managed to blag her way into the VIP area.", "vi": "Cô ấy chém gió thế nào mà lọt được vào khu VIP." }
+          ],
+          "pat": ["blag sth", "blag your way into/through sth"]
+        },
+        {
+          "gw": "PRETEND TO KNOW",
+          "gram": "[I or T]",
+          "def": "(UK, informal) to pretend you know about something when you do not",
+          "vi": "giả vờ biết, chém gió cho qua",
+          "ex": [
+            { "en": "I didn't read the book, so I just blagged it in the seminar.", "vi": "Tôi chưa đọc cuốn sách nên trong buổi thảo luận cứ chém gió cho qua." }
+          ],
+          "pat": ["blag it"]
+        }
+      ]
+    }
+  ],
+  "fam": ["blagger (n)"],
+  "syn": ["wangle", "bluff", "talk your way into"],
+  "opp": [],
+  "note": "Tiếng lóng Anh-Anh, dùng giữa bạn bè, nói chuyện thân mật. Người Mỹ ít dùng. Không dùng trong email công việc hay bài thi; nói chuẩn: manage to get sth (by persuading), bluff."
+}

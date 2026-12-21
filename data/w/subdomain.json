@@ -1,0 +1,57 @@
+{
+  "w": "subdomain",
+  "uk": "/ˈsʌb.dəʊ.meɪn/",
+  "us": "/ˈsʌb.doʊ.meɪn/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subdomains",
+      "senses": [
+        {
+          "gw": "INTERNET",
+          "gram": "[C]",
+          "def": "a part of a larger internet domain, written before the main domain name",
+          "vi": "tên miền phụ, tên miền con",
+          "ex": [
+            {
+              "en": "Our blog is on a subdomain: blog.example.com.",
+              "vi": "Blog của chúng tôi nằm trên một tên miền phụ: blog.example.com."
+            },
+            {
+              "en": "You can create a free subdomain for your test site.",
+              "vi": "Bạn có thể tạo một tên miền con miễn phí cho trang thử nghiệm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + subdomain",
+              "w": [
+                "create",
+                "set up",
+                "host sth on",
+                "point"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PART OF A FIELD",
+          "gram": "[C]",
+          "def": "a smaller area within a larger area of knowledge or activity",
+          "vi": "lĩnh vực con, phân ngành",
+          "ex": [
+            {
+              "en": "Phonetics is a subdomain of linguistics.",
+              "vi": "Ngữ âm học là một phân ngành của ngôn ngữ học."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "domain (n)"
+  ],
+  "syn": [],
+  "opp": []
+}

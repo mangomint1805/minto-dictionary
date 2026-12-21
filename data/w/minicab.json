@@ -1,0 +1,31 @@
+{
+  "w": "minicab",
+  "uk": "/ˈmɪn.i.kæb/",
+  "us": "/ˈmɪn.i.kæb/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: minicabs",
+      "senses": [
+        {
+          "gw": "TAXI",
+          "gram": "[C]",
+          "def": "(UK) a taxi that you must book by phone or app and cannot stop in the street",
+          "vi": "xe taxi gọi trước (ở Anh, phải đặt qua điện thoại hoặc ứng dụng, không vẫy dọc đường được)",
+          "ex": [
+            { "en": "We booked a minicab to the airport.", "vi": "Chúng tôi đặt một chiếc taxi gọi trước ra sân bay." },
+            { "en": "Minicabs are usually cheaper than black cabs in London.", "vi": "Ở London, taxi gọi trước thường rẻ hơn taxi đen." }
+          ],
+          "col": [
+            { "t": "Động từ + minicab", "w": ["book", "call", "order", "take"] },
+            { "t": "minicab + danh từ", "w": ["driver", "firm", "office", "fare"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["cab (n)", "taxi (n)"],
+  "syn": ["cab", "taxi"],
+  "opp": [],
+  "note": "Từ dùng ở Anh. Ở London, black cab (taxi đen) có thể vẫy trên đường, còn minicab thì phải đặt trước. Người Mỹ chỉ nói taxi/cab."
+}

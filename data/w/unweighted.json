@@ -1,0 +1,56 @@
+{
+  "w": "unweighted",
+  "uk": "/ʌnˈweɪ.tɪd/",
+  "us": "/ʌnˈweɪ.t̬ɪd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN STATISTICS",
+          "def": "(of numbers, scores or averages) not changed to give some parts more importance than others",
+          "vi": "không có trọng số, không gia quyền",
+          "ex": [
+            {
+              "en": "The table shows the unweighted average of all the scores.",
+              "vi": "Bảng cho thấy điểm trung bình không trọng số của tất cả các điểm."
+            },
+            {
+              "en": "Unweighted GPA ignores whether classes are advanced.",
+              "vi": "GPA không trọng số bỏ qua việc môn học có phải lớp nâng cao hay không."
+            }
+          ],
+          "col": [
+            {
+              "t": "unweighted + danh từ",
+              "w": [
+                "average",
+                "mean",
+                "GPA",
+                "data",
+                "sample"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NO WEIGHT",
+          "def": "not carrying or having extra weight added",
+          "vi": "không mang tạ, không có vật nặng",
+          "ex": [
+            {
+              "en": "Start the exercise unweighted before adding dumbbells.",
+              "vi": "Hãy tập động tác không tạ trước rồi mới thêm tạ đơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "weighted"
+  ],
+  "note": "Hay gặp trong thống kê và hồ sơ du học Mỹ: unweighted GPA (thang 4.0) và weighted GPA (cộng thêm điểm cho lớp nâng cao)."
+}

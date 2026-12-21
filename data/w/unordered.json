@@ -1,0 +1,48 @@
+{
+  "w": "unordered",
+  "uk": "/ʌnˈɔː.dəd/",
+  "us": "/ʌnˈɔːr.dɚd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NO ORDER",
+          "def": "not arranged in any particular order",
+          "vi": "không theo thứ tự",
+          "ex": [
+            {
+              "en": "Use an unordered list for items that have no ranking.",
+              "vi": "Dùng danh sách không thứ tự cho những mục không cần xếp hạng."
+            },
+            {
+              "en": "The data is stored in an unordered set.",
+              "vi": "Dữ liệu được lưu trong một tập hợp không có thứ tự."
+            }
+          ],
+          "col": [
+            {
+              "t": "unordered + danh từ",
+              "w": [
+                "list",
+                "set",
+                "collection",
+                "pairs"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "order (n, v)",
+    "ordered (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "ordered",
+    "sorted"
+  ],
+  "note": "Hay gặp trong tin học (HTML <ul> = unordered list, danh sách gạch đầu dòng)."
+}

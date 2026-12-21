@@ -1,0 +1,44 @@
+{
+  "w": "rootkit",
+  "uk": "/ˈruːt.kɪt/",
+  "us": "/ˈruːt.kɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rootkits",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a type of harmful software that secretly gives someone control of a computer and hides itself from the user",
+          "vi": "rootkit (phần mềm độc hại ẩn mình, chiếm quyền máy tính)",
+          "ex": [
+            {
+              "en": "The antivirus program found a rootkit on my laptop.",
+              "vi": "Phần mềm diệt virus tìm thấy một rootkit trên laptop của tôi."
+            },
+            {
+              "en": "Rootkits are hard to detect because they hide from the system.",
+              "vi": "Rootkit khó phát hiện vì chúng ẩn khỏi hệ thống."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + rootkit",
+              "w": [
+                "detect",
+                "install",
+                "remove"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "malware"
+  ],
+  "opp": []
+}
