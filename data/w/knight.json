@@ -20,6 +20,17 @@
               "en": "Children love stories about brave knights.",
               "vi": "Trẻ em thích những câu chuyện về các hiệp sĩ dũng cảm."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + knight",
+              "w": [
+                "brave",
+                "noble",
+                "medieval",
+                "loyal"
+              ]
+            }
           ]
         },
         {
@@ -32,6 +43,9 @@
               "en": "He was made a knight for his services to music.",
               "vi": "Ông được phong tước hiệp sĩ vì những cống hiến cho âm nhạc."
             }
+          ],
+          "pat": [
+            "be made a knight"
           ]
         },
         {
@@ -43,6 +57,17 @@
             {
               "en": "She moved her knight forward.",
               "vi": "Cô ấy đi quân mã lên."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + knight",
+              "w": [
+                "move",
+                "lose",
+                "take",
+                "sacrifice"
+              ]
             }
           ]
         }
@@ -70,6 +95,10 @@
               "en": "The actor was knighted by the King.",
               "vi": "Nam diễn viên được Nhà vua phong tước hiệp sĩ."
             }
+          ],
+          "pat": [
+            "be knighted (for sth)",
+            "be knighted by sb"
           ]
         }
       ]

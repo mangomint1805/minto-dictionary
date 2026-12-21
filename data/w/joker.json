@@ -21,6 +21,17 @@
               "en": "Don't believe him, he's a real joker.",
               "vi": "Đừng tin anh ta, anh ta hay đùa lắm."
             }
+          ],
+          "col": [
+            {
+              "t": "Từ đứng trước + joker",
+              "w": [
+                "practical",
+                "real",
+                "class",
+                "big"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +47,16 @@
             {
               "en": "Take the jokers out before you deal the cards.",
               "vi": "Rút các lá Joker ra trước khi chia bài."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + joker",
+              "w": [
+                "play",
+                "use",
+                "draw"
+              ]
             }
           ]
         },
@@ -53,6 +74,9 @@
               "en": "Which joker took my pen?",
               "vi": "Đứa nào lấy bút của tôi thế?"
             }
+          ],
+          "pat": [
+            "some joker (who …)"
           ]
         }
       ],

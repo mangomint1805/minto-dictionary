@@ -61,6 +61,17 @@
               "en": "Never point a loaded gun at anyone.",
               "vi": "Đừng bao giờ chĩa súng đã nạp đạn vào ai."
             }
+          ],
+          "col": [
+            {
+              "t": "loaded + danh từ",
+              "w": [
+                "gun",
+                "pistol",
+                "rifle",
+                "weapon"
+              ]
+            }
           ]
         },
         {
@@ -73,6 +84,9 @@
               "en": "His family is loaded – they own three hotels.",
               "vi": "Nhà anh ấy giàu sụ – họ sở hữu ba khách sạn."
             }
+          ],
+          "pat": [
+            "be loaded"
           ]
         },
         {

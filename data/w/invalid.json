@@ -49,6 +49,19 @@
               "en": "Please check the code – it seems to be invalid.",
               "vi": "Vui lòng kiểm tra lại mã – có vẻ mã không hợp lệ."
             }
+          ],
+          "col": [
+            {
+              "t": "invalid + danh từ",
+              "w": [
+                "password",
+                "email address",
+                "input",
+                "file",
+                "date",
+                "format"
+              ]
+            }
           ]
         },
         {
@@ -63,6 +76,17 @@
             {
               "en": "The results were invalid because the test was badly designed.",
               "vi": "Kết quả không có giá trị vì bài kiểm tra được thiết kế kém."
+            }
+          ],
+          "col": [
+            {
+              "t": "invalid + danh từ",
+              "w": [
+                "argument",
+                "conclusion",
+                "assumption",
+                "comparison"
+              ]
             }
           ]
         }

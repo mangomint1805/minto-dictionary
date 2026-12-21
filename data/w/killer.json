@@ -54,6 +54,17 @@
               "en": "Smoking is a silent killer.",
               "vi": "Hút thuốc là kẻ giết người thầm lặng."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + killer",
+              "w": [
+                "biggest",
+                "number one",
+                "major",
+                "silent"
+              ]
+            }
           ]
         },
         {
@@ -70,6 +81,9 @@
               "en": "The final exam was a real killer.",
               "vi": "Bài thi cuối kỳ đúng là khó khủng khiếp."
             }
+          ],
+          "pat": [
+            "be a (real) killer"
           ]
         }
       ],

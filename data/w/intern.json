@@ -53,6 +53,17 @@
               "en": "He worked as an intern at a large hospital in Boston.",
               "vi": "Anh ấy làm bác sĩ thực tập ở một bệnh viện lớn tại Boston."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + intern",
+              "w": [
+                "medical",
+                "surgical",
+                "first-year",
+                "hospital"
+              ]
+            }
           ]
         }
       ]
@@ -100,6 +111,10 @@
               "en": "The sailors were interned in a camp near the coast.",
               "vi": "Các thủy thủ bị giam trong một trại gần bờ biển."
             }
+          ],
+          "pat": [
+            "intern sb",
+            "be interned in/at sth"
           ]
         }
       ],
