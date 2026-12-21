@@ -1,0 +1,30 @@
+{
+  "w": "azimuth",
+  "uk": "/ˈæz.ɪ.məθ/",
+  "us": "/ˈæz.ə.məθ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: azimuths",
+      "senses": [
+        {
+          "gw": "DIRECTION",
+          "gram": "[C]",
+          "def": "(technical) a direction measured as an angle in degrees clockwise from north",
+          "vi": "góc phương vị (đo theo độ, tính từ hướng bắc theo chiều kim đồng hồ)",
+          "ex": [
+            { "en": "The ship changed course to an azimuth of 90 degrees.", "vi": "Con tàu đổi hướng sang góc phương vị 90 độ." },
+            { "en": "Hikers use a compass to find the azimuth to the peak.", "vi": "Người leo núi dùng la bàn để xác định góc phương vị tới đỉnh." }
+          ],
+          "col": [
+            { "t": "azimuth + danh từ", "w": ["angle", "reading", "bearing"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["azimuthal (adj)"],
+  "syn": ["bearing"],
+  "opp": [],
+  "note": "Từ kỹ thuật trong thiên văn, hàng hải, trắc địa, quân sự. Nói thường: bearing hoặc direction."
+}

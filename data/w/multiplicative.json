@@ -1,0 +1,73 @@
+{
+  "w": "multiplicative",
+  "uk": "/ˌmʌl.tɪˈplɪk.ə.tɪv/",
+  "us": "/ˌmʌl.təˈplɪk.ə.t̬ɪv/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN MATHS",
+          "def": "connected with multiplication",
+          "vi": "(thuộc) phép nhân",
+          "ex": [
+            {
+              "en": "The multiplicative inverse of 4 is 1/4.",
+              "vi": "Nghịch đảo của 4 theo phép nhân là 1/4."
+            },
+            {
+              "en": "Students learn multiplicative reasoning in primary school.",
+              "vi": "Học sinh học tư duy về phép nhân ở tiểu học."
+            }
+          ],
+          "col": [
+            {
+              "t": "multiplicative + danh từ",
+              "w": [
+                "inverse",
+                "identity",
+                "property",
+                "factor"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "INCREASING TOGETHER",
+          "def": "having an effect that multiplies, so that the total is much bigger than each part added together",
+          "vi": "có tác dụng nhân lên, cộng hưởng",
+          "ex": [
+            {
+              "en": "Smoking and drinking have a multiplicative effect on health risks.",
+              "vi": "Hút thuốc và uống rượu có tác dụng nhân lên đối với rủi ro sức khoẻ."
+            },
+            {
+              "en": "The risks are multiplicative, not additive.",
+              "vi": "Các rủi ro này nhân lên chứ không chỉ cộng dồn."
+            }
+          ],
+          "col": [
+            {
+              "t": "multiplicative + danh từ",
+              "w": [
+                "effect",
+                "model",
+                "impact"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "multiply (v)",
+    "multiplication (n)",
+    "multiple (adj, n)"
+  ],
+  "syn": [],
+  "opp": [
+    "additive"
+  ],
+  "note": "Từ học thuật, gặp trong toán, thống kê, kinh tế. Trái nghĩa với additive (cộng dồn)."
+}

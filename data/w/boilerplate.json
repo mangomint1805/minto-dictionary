@@ -1,0 +1,78 @@
+{
+  "w": "boilerplate",
+  "uk": "/ˈbɔɪ.lə.pleɪt/",
+  "us": "/ˈbɔɪ.lɚ.pleɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "STANDARD TEXT",
+          "gram": "[U]",
+          "def": "standard words or text that are used again and again in documents such as contracts with few changes",
+          "vi": "văn bản mẫu, điều khoản soạn sẵn (dùng lặp lại)",
+          "ex": [
+            {
+              "en": "Most of the contract is just legal boilerplate.",
+              "vi": "Phần lớn hợp đồng chỉ là điều khoản pháp lý soạn sẵn."
+            },
+            {
+              "en": "The press release ended with the usual company boilerplate.",
+              "vi": "Thông cáo báo chí kết thúc bằng đoạn giới thiệu công ty quen thuộc."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + boilerplate",
+              "w": [
+                "legal",
+                "standard",
+                "corporate"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[U]",
+          "def": "sections of code that must be included in many places with little or no change",
+          "vi": "mã khuôn mẫu (đoạn code lặp lại gần như y nguyên)",
+          "ex": [
+            {
+              "en": "This framework removes a lot of boilerplate.",
+              "vi": "Framework này bỏ được rất nhiều code khuôn mẫu."
+            }
+          ],
+          "col": [
+            {
+              "t": "boilerplate + danh từ",
+              "w": [
+                "code",
+                "template"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UNORIGINAL WRITING",
+          "gram": "[U]",
+          "def": "writing or ideas that are very ordinary and not original",
+          "vi": "lời lẽ rập khuôn, sáo rỗng",
+          "ex": [
+            {
+              "en": "His speech was full of political boilerplate.",
+              "vi": "Bài phát biểu của ông ta đầy những lời lẽ chính trị rập khuôn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "template",
+    "standard text"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong hợp đồng, thông cáo báo chí (TOEIC) và lập trình (boilerplate code)."
+}

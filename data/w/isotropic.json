@@ -1,0 +1,51 @@
+{
+  "w": "isotropic",
+  "uk": "/ˌaɪ.səʊˈtrɒp.ɪk/",
+  "us": "/ˌaɪ.səˈtrɑː.pɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SAME IN ALL DIRECTIONS",
+          "def": "(technical) having the same physical properties in every direction",
+          "vi": "đẳng hướng (có tính chất giống nhau theo mọi hướng)",
+          "ex": [
+            {
+              "en": "Glass is an isotropic material, but wood is not.",
+              "vi": "Thuỷ tinh là vật liệu đẳng hướng, còn gỗ thì không."
+            },
+            {
+              "en": "The model assumes that the light source is isotropic.",
+              "vi": "Mô hình giả định nguồn sáng là đẳng hướng."
+            },
+            {
+              "en": "Isotropic scaling keeps the shape the same in every direction.",
+              "vi": "Phép co giãn đẳng hướng giữ nguyên hình dạng theo mọi hướng."
+            }
+          ],
+          "col": [
+            {
+              "t": "isotropic + danh từ",
+              "w": [
+                "material",
+                "medium",
+                "radiation",
+                "scaling",
+                "antenna"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "isotropy (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "anisotropic"
+  ],
+  "note": "Thuật ngữ vật lý, vật liệu, đồ hoạ máy tính. Trái nghĩa: anisotropic (bất đẳng hướng), quen thuộc trong cài đặt game \"anisotropic filtering\"."
+}

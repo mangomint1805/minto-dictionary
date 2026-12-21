@@ -1,0 +1,64 @@
+{
+  "w": "accusative",
+  "uk": "/əˈkjuː.zə.tɪv/",
+  "us": "/əˈkjuː.zə.t̬ɪv/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "gram": "[S]",
+          "def": "the form of a noun, pronoun or adjective in some languages that shows it is the direct object of a verb",
+          "vi": "đối cách, cách tân ngữ (ngữ pháp)",
+          "ex": [
+            {
+              "en": "In German, 'den' is the accusative of 'der'.",
+              "vi": "Trong tiếng Đức, 'den' là đối cách của 'der'."
+            },
+            {
+              "en": "Latin nouns change their ending in the accusative.",
+              "vi": "Danh từ tiếng Latinh đổi đuôi ở đối cách."
+            }
+          ],
+          "pat": [
+            "the accusative",
+            "in the accusative"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "def": "in or relating to the accusative",
+          "vi": "(thuộc) đối cách",
+          "ex": [
+            {
+              "en": "'Him' and 'them' work like accusative pronouns in English.",
+              "vi": "'Him' và 'them' hoạt động như đại từ đối cách trong tiếng Anh."
+            }
+          ],
+          "col": [
+            {
+              "t": "accusative + danh từ",
+              "w": [
+                "case",
+                "form",
+                "pronoun"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "nominative"
+  ],
+  "note": "Thuật ngữ ngữ pháp, gặp khi học tiếng Đức, Nga, Latinh. Tiếng Anh thường gọi là object case (me, him, her, us, them). Không liên quan nghĩa với accuse (buộc tội)."
+}

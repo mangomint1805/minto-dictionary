@@ -1,0 +1,44 @@
+{
+  "w": "ternary",
+  "uk": "/ˈtɜː.nər.i/",
+  "us": "/ˈtɝː.nɚ.i/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "THREE PARTS",
+          "def": "(technical) made of three parts, or using three as a base",
+          "vi": "gồm ba phần, tam phân; (máy tính) ba ngôi",
+          "ex": [
+            {
+              "en": "A ternary system uses the digits 0, 1 and 2.",
+              "vi": "Hệ tam phân dùng các chữ số 0, 1 và 2."
+            },
+            {
+              "en": "In programming, a ternary operator has three parts.",
+              "vi": "Trong lập trình, toán tử ba ngôi có ba phần."
+            }
+          ],
+          "col": [
+            {
+              "t": "ternary + danh từ",
+              "w": [
+                "operator",
+                "system",
+                "form",
+                "compound"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "binary (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Gặp nhiều trong lập trình: ternary operator (condition ? a : b) = toán tử ba ngôi. So sánh: binary = nhị phân (hai)."
+}

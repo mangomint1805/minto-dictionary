@@ -1,0 +1,68 @@
+{
+  "w": "airmail",
+  "uk": "/ˈeə.meɪl/",
+  "us": "/ˈer.meɪl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "POST",
+          "gram": "[U]",
+          "def": "the system of sending letters and parcels to other countries by plane",
+          "vi": "thư máy bay, đường hàng không (gửi bưu phẩm)",
+          "ex": [
+            {
+              "en": "I sent the parcel to my sister in Canada by airmail.",
+              "vi": "Tôi gửi bưu kiện cho em gái ở Canada bằng đường hàng không."
+            },
+            {
+              "en": "Airmail is faster but more expensive than surface mail.",
+              "vi": "Gửi máy bay nhanh hơn nhưng đắt hơn gửi đường bộ/biển."
+            }
+          ],
+          "pat": [
+            "by airmail",
+            "send sth (by) airmail"
+          ],
+          "col": [
+            {
+              "t": "airmail + danh từ",
+              "w": [
+                "letter",
+                "stamp",
+                "envelope",
+                "service"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "airmailed, airmailed, airmailing",
+      "senses": [
+        {
+          "gw": "SEND",
+          "gram": "[T]",
+          "def": "to send something by airmail",
+          "vi": "gửi (thư, hàng) bằng đường hàng không",
+          "ex": [
+            {
+              "en": "We will airmail the documents to you tomorrow.",
+              "vi": "Chúng tôi sẽ gửi máy bay tài liệu cho bạn vào ngày mai."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "surface mail",
+    "sea mail"
+  ],
+  "note": "Thường nói by airmail (không có mạo từ). Hay gặp trong bài nghe TOEIC ở bưu điện: send it by airmail or by express?"
+}

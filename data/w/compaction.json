@@ -1,0 +1,38 @@
+{
+  "w": "compaction",
+  "uk": "/kəmˈpæk.ʃən/",
+  "us": "/kəmˈpæk.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PRESSING TOGETHER",
+          "gram": "[U]",
+          "def": "the process of pressing something, such as soil or rubbish, so that it becomes harder and takes up less space",
+          "vi": "sự nén, sự đầm chặt (đất, rác…)",
+          "ex": [
+            { "en": "Heavy machines cause soil compaction on farms.", "vi": "Máy móc nặng gây nén chặt đất ở nông trại." },
+            { "en": "Compaction reduces the volume of waste sent to landfill.", "vi": "Việc nén làm giảm khối lượng rác đưa ra bãi chôn lấp." }
+          ],
+          "col": [
+            { "t": "danh từ + compaction", "w": ["soil", "waste", "ground"] }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[U]",
+          "def": "(computing) the process of making data take up less space",
+          "vi": "sự nén/thu gọn dữ liệu",
+          "ex": [
+            { "en": "Database compaction frees up disk space.", "vi": "Việc thu gọn cơ sở dữ liệu giải phóng dung lượng ổ đĩa." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["compact (v, adj)", "compactor (n)"],
+  "syn": ["compression"],
+  "opp": ["expansion", "loosening"],
+  "note": "Danh từ của động từ compact /kəmˈpækt/ (nén chặt). Hay gặp trong xây dựng, nông nghiệp, xử lý rác."
+}

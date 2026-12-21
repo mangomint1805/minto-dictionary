@@ -1,0 +1,49 @@
+{
+  "w": "logarithm",
+  "uk": "/ˈlɒɡ.ə.rɪ.ðəm/",
+  "us": "/ˈlɑː.ɡə.rɪ.ðəm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: logarithms",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "the number of times a fixed number must be multiplied by itself to get another number (for example, the logarithm of 100 to base 10 is 2)",
+          "vi": "lôgarit",
+          "ex": [
+            {
+              "en": "The logarithm of 1,000 to base 10 is 3.",
+              "vi": "Lôgarit cơ số 10 của 1.000 là 3."
+            },
+            {
+              "en": "We learned how to use logarithms in Year 12.",
+              "vi": "Chúng tôi học cách dùng lôgarit ở lớp 12."
+            }
+          ],
+          "pat": [
+            "the logarithm of x (to base y)"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + logarithm",
+              "w": [
+                "natural",
+                "common",
+                "base-10"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "logarithmic (adj)",
+    "log (n, viết tắt)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thường gọi tắt là log (log 100 = 2). Đọc /ˈlɒɡ.ə.rɪ.ðəm/, \"th\" là /ð/. natural logarithm = lôgarit tự nhiên (ln)."
+}

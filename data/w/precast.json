@@ -1,0 +1,28 @@
+{
+  "w": "precast",
+  "uk": "/ˌpriːˈkɑːst/",
+  "us": "/ˌpriːˈkæst/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CONCRETE",
+          "def": "(of concrete) made into blocks or shapes in a factory before being brought to a building site",
+          "vi": "đúc sẵn (bê tông)",
+          "ex": [
+            { "en": "The bridge was built from precast concrete sections.", "vi": "Cây cầu được xây từ các đốt bê tông đúc sẵn." },
+            { "en": "Precast panels make construction much faster.", "vi": "Các tấm đúc sẵn giúp thi công nhanh hơn nhiều." }
+          ],
+          "col": [
+            { "t": "precast + danh từ", "w": ["concrete", "panel", "slab", "beam", "unit"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["cast (v)"],
+  "syn": ["prefabricated"],
+  "opp": ["cast-in-place", "in-situ"],
+  "note": "Thuật ngữ xây dựng. Tiền tố pre- = trước. Đối lập: cast-in-place / in-situ concrete (bê tông đổ tại chỗ)."
+}

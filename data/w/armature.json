@@ -1,0 +1,75 @@
+{
+  "w": "armature",
+  "uk": "/ˈɑː.mə.tʃər/",
+  "us": "/ˈɑːr.mə.tʃɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: armatures",
+      "senses": [
+        {
+          "gw": "FOR A SCULPTURE",
+          "gram": "[C]",
+          "def": "a frame, often of wire or metal, that an artist builds a sculpture or model around",
+          "vi": "khung xương, cốt (bên trong tượng, mô hình)",
+          "ex": [
+            {
+              "en": "She bent the wire into an armature before adding the clay.",
+              "vi": "Cô ấy uốn dây thép thành khung xương trước khi đắp đất sét."
+            },
+            {
+              "en": "Stop-motion puppets have a metal armature so they can be posed.",
+              "vi": "Con rối hoạt hình tĩnh vật có khung kim loại bên trong để tạo dáng được."
+            },
+            {
+              "en": "In 3D software, an armature controls how a character moves.",
+              "vi": "Trong phần mềm 3D, bộ khung xương (armature) điều khiển cách nhân vật cử động."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + armature",
+              "w": [
+                "wire",
+                "metal",
+                "steel"
+              ]
+            },
+            {
+              "t": "Động từ + armature",
+              "w": [
+                "build",
+                "make",
+                "bend"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN A MOTOR",
+          "gram": "[C]",
+          "def": "the part of an electric motor or generator that turns and has wire wound around it",
+          "vi": "phần ứng, rô-to (của động cơ điện, máy phát)",
+          "ex": [
+            {
+              "en": "The armature spins inside a magnetic field.",
+              "vi": "Phần ứng quay bên trong một từ trường."
+            },
+            {
+              "en": "The mechanic replaced the burnt armature.",
+              "vi": "Thợ máy đã thay phần ứng bị cháy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "frame",
+    "framework",
+    "skeleton"
+  ],
+  "opp": [],
+  "note": "Đọc /ˈɑː.mə.tʃər/, trọng âm ở âm đầu. Trong nghề điêu khắc, làm mô hình và dựng hình 3D (như Blender), armature là bộ khung bên trong; trong điện học là phần ứng của mô-tơ."
+}

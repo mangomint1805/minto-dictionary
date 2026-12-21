@@ -1,0 +1,31 @@
+{
+  "w": "botnet",
+  "uk": "/ˈbɒt.net/",
+  "us": "/ˈbɑːt.net/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: botnets",
+      "senses": [
+        {
+          "gw": "INFECTED COMPUTERS",
+          "gram": "[C]",
+          "def": "a group of computers that have been secretly infected with harmful software and are controlled by criminals, for example to send spam or attack websites",
+          "vi": "mạng máy tính ma (botnet): nhóm máy bị nhiễm mã độc và bị kẻ xấu điều khiển",
+          "ex": [
+            { "en": "The attack was launched from a botnet of thousands of computers.", "vi": "Cuộc tấn công được tung ra từ một mạng botnet gồm hàng nghìn máy tính." },
+            { "en": "Police shut down a botnet that sent millions of spam emails.", "vi": "Cảnh sát triệt phá một mạng botnet đã gửi hàng triệu email rác." }
+          ],
+          "col": [
+            { "t": "Động từ + botnet", "w": ["control", "build", "shut down", "take down"] },
+            { "t": "botnet + danh từ", "w": ["attack", "operator", "infection"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["bot (n)", "network (n)"],
+  "syn": ["zombie network"],
+  "opp": [],
+  "note": "Ghép từ robot + network. Hay gặp trong tin tức an ninh mạng (DDoS attack, malware)."
+}

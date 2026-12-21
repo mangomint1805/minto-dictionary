@@ -1,0 +1,45 @@
+{
+  "w": "tinfoil",
+  "uk": "/ˈtɪn.fɔɪl/",
+  "us": "/ˈtɪn.fɔɪl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "THIN METAL SHEET",
+          "gram": "[U]",
+          "def": "very thin metal sheet used for wrapping and cooking food",
+          "vi": "giấy bạc (bọc thức ăn), giấy nhôm",
+          "ex": [
+            { "en": "Wrap the fish in tinfoil and bake it for 20 minutes.", "vi": "Gói cá trong giấy bạc rồi nướng 20 phút." },
+            { "en": "Cover the leftovers with tinfoil and put them in the fridge.", "vi": "Phủ giấy bạc lên đồ ăn thừa rồi cho vào tủ lạnh." }
+          ],
+          "pat": ["wrap sth in tinfoil"],
+          "col": [
+            { "t": "Động từ + tinfoil", "w": ["wrap in", "cover with", "line with"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CONSPIRACY",
+          "gram": "only before noun (thân mật)",
+          "def": "(informal, humorous) used to describe someone who believes strange conspiracy theories",
+          "vi": "(kiểu) mê thuyết âm mưu, hoang tưởng",
+          "ex": [
+            { "en": "The forum is full of tinfoil hat theories.", "vi": "Diễn đàn đó toàn những thuyết âm mưu hoang đường." }
+          ],
+          "pat": ["tinfoil hat"]
+        }
+      ]
+    }
+  ],
+  "fam": ["tin (n)", "foil (n)"],
+  "syn": ["aluminium foil (Anh-Anh)", "aluminum foil (Anh-Mỹ)", "foil"],
+  "opp": [],
+  "note": "Ngày nay giấy bạc thật ra làm bằng nhôm, nên còn gọi aluminium foil (Anh-Anh) / aluminum foil (Anh-Mỹ), hoặc chỉ foil. \"Tinfoil hat\" (mũ giấy bạc) là cách nói đùa chỉ người tin thuyết âm mưu."
+}

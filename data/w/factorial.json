@@ -1,0 +1,39 @@
+{
+  "w": "factorial",
+  "uk": "/fækˈtɔː.ri.əl/",
+  "us": "/fækˈtɔːr.i.əl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: factorials",
+      "senses": [
+        {
+          "gw": "MATHEMATICS",
+          "gram": "[C]",
+          "def": "(mathematics) the number you get by multiplying a whole number by all the smaller whole numbers down to 1, written n!",
+          "vi": "giai thừa (toán học)",
+          "ex": [
+            {
+              "en": "The factorial of 5 (5!) is 120.",
+              "vi": "Giai thừa của 5 (5!) là 120."
+            },
+            {
+              "en": "Write a program that calculates the factorial of a number.",
+              "vi": "Viết chương trình tính giai thừa của một số."
+            }
+          ],
+          "pat": [
+            "the factorial of n",
+            "n factorial"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "factor (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Ký hiệu n! đọc là \"n factorial\" (5! = five factorial). Nhấn âm hai: fac-TOR-i-al."
+}

@@ -1,0 +1,47 @@
+{
+  "w": "quantization",
+  "uk": "/ˌkwɒn.taɪˈzeɪ.ʃən/",
+  "us": "/ˌkwɑːn.t̬əˈzeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "IN PHYSICS",
+          "gram": "[U]",
+          "def": "the idea that energy and some other quantities exist only in fixed separate amounts",
+          "vi": "sự lượng tử hoá",
+          "ex": [
+            {
+              "en": "The quantization of energy is a basic idea of quantum physics.",
+              "vi": "Sự lượng tử hoá năng lượng là ý tưởng cơ bản của vật lý lượng tử."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[U]",
+          "def": "the process of changing a smooth signal or large numbers into a smaller set of fixed values, to save space",
+          "vi": "sự lượng tử hoá (làm tròn tín hiệu/số về một số mức cố định để giảm dung lượng)",
+          "ex": [
+            {
+              "en": "Quantization makes the AI model smaller so it can run on a phone.",
+              "vi": "Lượng tử hoá làm mô hình AI nhỏ lại để chạy được trên điện thoại."
+            },
+            {
+              "en": "Audio quantization can add a little noise to the sound.",
+              "vi": "Lượng tử hoá âm thanh có thể thêm chút nhiễu vào tiếng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "quantize (v)",
+    "quantum (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Anh-Anh cũng viết quantisation. Hay gặp trong vật lý, xử lý âm thanh/ảnh và AI (model quantization)."
+}

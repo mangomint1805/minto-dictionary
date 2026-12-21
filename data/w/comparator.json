@@ -1,0 +1,72 @@
+{
+  "w": "comparator",
+  "uk": "/kəmˈpær.ə.tər/",
+  "us": "/kəmˈper.ə.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: comparators",
+      "senses": [
+        {
+          "gw": "FOR COMPARING",
+          "gram": "[C]",
+          "def": "(formal) something that is used as a standard to compare other things with",
+          "vi": "đối chứng, chuẩn so sánh, nhóm so sánh",
+          "ex": [
+            {
+              "en": "The new drug was tested against a placebo comparator.",
+              "vi": "Thuốc mới được thử nghiệm so với nhóm đối chứng dùng giả dược."
+            },
+            {
+              "en": "Last year's sales figures are the obvious comparator.",
+              "vi": "Doanh số năm ngoái là chuẩn so sánh hiển nhiên."
+            },
+            {
+              "en": "We need a suitable comparator to judge the results.",
+              "vi": "Chúng ta cần một chuẩn so sánh phù hợp để đánh giá kết quả."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + comparator",
+              "w": [
+                "suitable",
+                "appropriate",
+                "placebo",
+                "active"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEVICE",
+          "gram": "[C]",
+          "def": "(technical) an electronic device or a piece of code that compares two values and shows which is bigger",
+          "vi": "bộ so sánh (điện tử, lập trình)",
+          "ex": [
+            {
+              "en": "The circuit uses a comparator to check the voltage.",
+              "vi": "Mạch điện dùng bộ so sánh để kiểm tra điện áp."
+            },
+            {
+              "en": "In Java, you can sort a list with a custom comparator.",
+              "vi": "Trong Java, bạn có thể sắp xếp danh sách bằng một comparator tự viết."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "compare (v)",
+    "comparison (n)",
+    "comparative (adj)"
+  ],
+  "syn": [
+    "benchmark",
+    "standard",
+    "control"
+  ],
+  "opp": [],
+  "note": "Từ chuyên môn trong y học (thử nghiệm lâm sàng), kinh tế, điện tử và lập trình. Trọng âm ở âm thứ hai: com-PAR-a-tor."
+}

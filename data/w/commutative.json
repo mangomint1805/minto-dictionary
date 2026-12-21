@@ -1,0 +1,46 @@
+{
+  "w": "commutative",
+  "uk": "/kəˈmjuː.tə.tɪv/",
+  "us": "/ˈkɑː.mjə.teɪ.t̬ɪv/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(maths) giving the same result whatever order the numbers are in (for example, 2 + 3 = 3 + 2)",
+          "vi": "giao hoán (tính chất giao hoán)",
+          "ex": [
+            {
+              "en": "Addition and multiplication are commutative, but subtraction is not.",
+              "vi": "Phép cộng và phép nhân có tính giao hoán, còn phép trừ thì không."
+            },
+            {
+              "en": "The commutative property says that a × b = b × a.",
+              "vi": "Tính chất giao hoán nói rằng a × b = b × a."
+            }
+          ],
+          "col": [
+            {
+              "t": "commutative + danh từ",
+              "w": [
+                "property",
+                "law",
+                "operation"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "commute (v)",
+    "commutativity (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "non-commutative"
+  ],
+  "note": "Thuật ngữ toán: commutative property/law = tính chất giao hoán; associative = kết hợp; distributive = phân phối. Không liên quan đến nghĩa \"đi làm\" thường gặp của commute."
+}

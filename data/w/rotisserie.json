@@ -1,0 +1,54 @@
+{
+  "w": "rotisserie",
+  "uk": "/rəʊˈtɪs.ər.i/",
+  "us": "/roʊˈtɪs.ɚ.i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rotisseries",
+      "senses": [
+        {
+          "gw": "COOKING DEVICE",
+          "gram": "[C]",
+          "def": "a piece of equipment for cooking meat by turning it slowly on a long metal stick over heat",
+          "vi": "lò quay, xiên quay (nướng thịt)",
+          "ex": [
+            { "en": "The chickens were turning slowly on the rotisserie.", "vi": "Những con gà đang quay chầm chậm trên xiên nướng." },
+            { "en": "My new oven has a rotisserie function.", "vi": "Lò nướng mới của tôi có chức năng quay." }
+          ]
+        },
+        {
+          "gw": "RESTAURANT",
+          "gram": "[C]",
+          "def": "a shop or restaurant that sells meat cooked in this way",
+          "vi": "tiệm/quán bán thịt quay",
+          "ex": [
+            { "en": "We bought dinner at the rotisserie on the corner.", "vi": "Chúng tôi mua bữa tối ở tiệm gà quay đầu góc phố." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COOKED THIS WAY",
+          "gram": "only before noun",
+          "def": "cooked on a rotisserie",
+          "vi": "quay (nướng bằng xiên quay)",
+          "ex": [
+            { "en": "I picked up a rotisserie chicken from the supermarket.", "vi": "Tôi mua một con gà quay ở siêu thị." },
+            { "en": "The menu includes rotisserie pork with salad.", "vi": "Thực đơn có thịt heo quay kèm salad." }
+          ],
+          "col": [
+            { "t": "rotisserie + danh từ", "w": ["chicken", "pork", "lamb", "duck"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["roast (v)"],
+  "syn": ["spit"],
+  "opp": [],
+  "note": "Gốc tiếng Pháp, đọc /rəʊˈtɪs.ər.i/ (\"rô-TÍT-sơ-ri\"). Cụm hay gặp nhất: rotisserie chicken (gà quay bán sẵn ở siêu thị)."
+}

@@ -1,0 +1,85 @@
+{
+  "w": "iterate",
+  "uk": "/ˈɪt.ər.eɪt/",
+  "us": "/ˈɪt̬.ə.reɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "iterated, iterated, iterating",
+      "senses": [
+        {
+          "gw": "IMPROVE BY REPEATING",
+          "gram": "[I or T]",
+          "def": "to repeat a process many times, making small changes each time to improve the result",
+          "vi": "lặp đi lặp lại để cải tiến dần (thử – sửa – thử lại)",
+          "ex": [
+            {
+              "en": "Our team builds a simple version first and then iterates quickly.",
+              "vi": "Nhóm chúng tôi làm bản đơn giản trước rồi liên tục cải tiến nhanh."
+            },
+            {
+              "en": "We iterated on the design until users were happy.",
+              "vi": "Chúng tôi sửa đi sửa lại thiết kế đến khi người dùng hài lòng."
+            }
+          ],
+          "pat": [
+            "iterate on sth"
+          ],
+          "col": [
+            {
+              "t": "iterate + trạng từ",
+              "w": [
+                "quickly",
+                "rapidly",
+                "constantly"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[I or T]",
+          "def": "(in computing) to go through each item in a list or set, or to repeat a set of instructions",
+          "vi": "duyệt qua (từng phần tử), lặp (vòng lặp)",
+          "ex": [
+            {
+              "en": "The loop iterates over every item in the array.",
+              "vi": "Vòng lặp duyệt qua từng phần tử trong mảng."
+            },
+            {
+              "en": "The program iterates until the value is correct.",
+              "vi": "Chương trình lặp cho đến khi giá trị đúng."
+            }
+          ],
+          "pat": [
+            "iterate over/through sth"
+          ]
+        },
+        {
+          "gw": "SAY AGAIN",
+          "gram": "[T]",
+          "def": "(formal) to say or do something again",
+          "vi": "nhắc lại, lặp lại",
+          "ex": [
+            {
+              "en": "Let me iterate the main points of the plan.",
+              "vi": "Để tôi nhắc lại các ý chính của kế hoạch."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "iteration (n)",
+    "iterative (adj)",
+    "reiterate (v)"
+  ],
+  "syn": [
+    "repeat",
+    "refine",
+    "loop"
+  ],
+  "opp": [],
+  "note": "Rất hay gặp trong công nghệ, khởi nghiệp, thiết kế sản phẩm (iterate on a product). Nghĩa \"nhắc lại\" thì người ta dùng reiterate nhiều hơn."
+}

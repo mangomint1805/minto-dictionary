@@ -1,0 +1,38 @@
+{
+  "w": "discursive",
+  "uk": "/dɪˈskɜː.sɪv/",
+  "us": "/dɪˈskɝː.sɪv/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WANDERING",
+          "def": "talking or writing about many different things, often without a clear order or point",
+          "vi": "lan man, dông dài, đi từ chuyện này sang chuyện khác",
+          "ex": [
+            { "en": "His speech was long and discursive.", "vi": "Bài phát biểu của ông ấy dài và lan man." },
+            { "en": "The book is written in a relaxed, discursive style.", "vi": "Cuốn sách được viết theo lối thong thả, tản mạn." }
+          ],
+          "col": [
+            { "t": "discursive + danh từ", "w": ["style", "essay", "account", "conversation"] }
+          ]
+        },
+        {
+          "gw": "DISCUSSION ESSAY",
+          "def": "(of writing) discussing an idea or argument, giving different points of view",
+          "vi": "(bài viết) nghị luận, bàn luận",
+          "ex": [
+            { "en": "Students must write a discursive essay on social media.", "vi": "Học sinh phải viết một bài luận nghị luận về mạng xã hội." },
+            { "en": "A discursive essay looks at both sides of an issue.", "vi": "Bài luận nghị luận xem xét cả hai mặt của một vấn đề." }
+          ],
+          "pat": ["a discursive essay"]
+        }
+      ]
+    }
+  ],
+  "fam": ["discourse (n)", "discursively (adv)"],
+  "syn": ["rambling", "wandering", "digressive"],
+  "opp": ["concise", "focused"],
+  "note": "Nghĩa 2 hay gặp trong môn tiếng Anh (discursive essay ≈ bài luận nghị luận, giống IELTS Writing Task 2 dạng discuss both views)."
+}
