@@ -1,0 +1,29 @@
+{
+  "w": "conduction",
+  "uk": "/kənˈdʌk.ʃən/",
+  "us": "/kənˈdʌk.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "HEAT OR ELECTRICITY",
+          "gram": "[U]",
+          "def": "the process by which heat or electricity passes through a material",
+          "vi": "sự dẫn (nhiệt, điện), sự truyền dẫn",
+          "ex": [
+            { "en": "Metal pans heat food by conduction.", "vi": "Chảo kim loại làm nóng thức ăn bằng cách dẫn nhiệt." },
+            { "en": "Copper is used in wires because of its good conduction of electricity.", "vi": "Đồng được dùng làm dây điện vì dẫn điện tốt." }
+          ],
+          "col": [
+            { "t": "danh từ + conduction", "w": ["heat", "thermal", "electrical", "nerve", "bone"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["conduct (v)", "conductor (n)", "conductive (adj)", "conductivity (n)"],
+  "syn": ["transmission"],
+  "opp": ["insulation"],
+  "note": "Ba cách truyền nhiệt trong vật lý: conduction (dẫn nhiệt), convection (đối lưu), radiation (bức xạ) — hay gặp trong bài đọc khoa học."
+}

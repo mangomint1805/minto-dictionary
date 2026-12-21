@@ -1,0 +1,68 @@
+{
+  "w": "scalar",
+  "uk": "/ˈskeɪ.lər/",
+  "us": "/ˈskeɪ.lɚ/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS/PHYSICS",
+          "def": "having size or amount but no direction",
+          "vi": "vô hướng",
+          "ex": [
+            {
+              "en": "Temperature is a scalar quantity.",
+              "vi": "Nhiệt độ là một đại lượng vô hướng."
+            },
+            {
+              "en": "Speed is scalar, but velocity is a vector.",
+              "vi": "Tốc độ là đại lượng vô hướng, còn vận tốc là véc-tơ."
+            }
+          ],
+          "col": [
+            {
+              "t": "scalar + danh từ",
+              "w": [
+                "quantity",
+                "product",
+                "field",
+                "value"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: scalars",
+      "senses": [
+        {
+          "gw": "MATHS/PHYSICS",
+          "gram": "[C]",
+          "def": "a quantity that has size but no direction, such as mass or temperature",
+          "vi": "đại lượng vô hướng, số vô hướng",
+          "ex": [
+            {
+              "en": "Multiply the vector by a scalar.",
+              "vi": "Nhân véc-tơ với một số vô hướng."
+            },
+            {
+              "en": "Mass and time are scalars.",
+              "vi": "Khối lượng và thời gian là các đại lượng vô hướng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "scale (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "vector"
+  ],
+  "note": "Từ toán, lý. Đối lập với vector (véc-tơ, có hướng). Scalar product = tích vô hướng (dot product)."
+}

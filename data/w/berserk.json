@@ -1,0 +1,40 @@
+{
+  "w": "berserk",
+  "uk": "/bəˈzɜːk/",
+  "us": "/bɚˈzɝːk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WILD",
+          "gram": "not before noun",
+          "def": "(informal) very angry, excited or out of control, often in a violent way",
+          "vi": "điên cuồng, nổi khùng, mất kiểm soát",
+          "ex": [
+            { "en": "The dog went berserk when it saw the cat.", "vi": "Con chó lồng lên như điên khi thấy con mèo." },
+            { "en": "My dad will go berserk if he finds out.", "vi": "Bố mình mà biết là nổi khùng lên cho xem." },
+            { "en": "The fans went berserk when their team scored.", "vi": "Cổ động viên phát cuồng khi đội nhà ghi bàn." }
+          ],
+          "pat": ["go berserk"],
+          "col": [
+            { "t": "Động từ + berserk", "w": ["go", "run"] }
+          ]
+        },
+        {
+          "gw": "MACHINE",
+          "gram": "not before noun",
+          "def": "(informal) (of a machine or system) working in a wrong and uncontrolled way",
+          "vi": "(máy móc) chạy loạn, hỏng loạn xạ",
+          "ex": [
+            { "en": "My phone went berserk and kept calling random people.", "vi": "Điện thoại mình chạy loạn, cứ tự gọi lung tung." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["berserker (n)"],
+  "syn": ["crazy", "wild", "mad", "frenzied"],
+  "opp": ["calm"],
+  "note": "Gần như luôn dùng trong cụm go berserk (nổi điên, phát cuồng). Gốc từ chiến binh Viking 'berserker' đánh nhau điên cuồng. Trong game, 'berserk' hay là trạng thái cuồng nộ tăng sát thương."
+}

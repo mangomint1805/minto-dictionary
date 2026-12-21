@@ -1,0 +1,36 @@
+{
+  "w": "somatic",
+  "uk": "/səˈmæt.ɪk/",
+  "us": "/soʊˈmæt̬.ɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BODY",
+          "def": "(specialized) connected with the body, not the mind",
+          "vi": "(chuyên ngành) (thuộc) cơ thể, thể chất (không phải tinh thần)",
+          "ex": [
+            { "en": "Stress can cause somatic symptoms such as headaches.", "vi": "Căng thẳng có thể gây ra các triệu chứng thể chất như đau đầu." },
+            { "en": "Somatic therapy focuses on how emotions are felt in the body.", "vi": "Liệu pháp thân thể tập trung vào cách cảm xúc được cảm nhận trong cơ thể." }
+          ],
+          "col": [
+            { "t": "somatic + danh từ", "w": ["symptoms", "cells", "mutation", "therapy", "nervous system"] }
+          ]
+        },
+        {
+          "gw": "BIOLOGY",
+          "def": "(biology) connected with the cells of the body other than sex cells",
+          "vi": "(sinh học) (thuộc) tế bào sinh dưỡng, tế bào soma",
+          "ex": [
+            { "en": "Somatic mutations are not passed on to children.", "vi": "Đột biến ở tế bào sinh dưỡng không di truyền sang con cái." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["psychosomatic (adj)", "somatically (adv)"],
+  "syn": ["bodily", "physical", "corporeal"],
+  "opp": ["psychological", "mental"],
+  "note": "Từ chuyên ngành y, sinh học, tâm lý học. Hay gặp trong psychosomatic (bệnh tâm thể: do tâm lý gây ra triệu chứng cơ thể)."
+}

@@ -1,0 +1,31 @@
+{
+  "w": "necrosis",
+  "uk": "/nekˈrəʊ.sɪs/",
+  "us": "/nekˈroʊ.sɪs/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: necroses",
+      "senses": [
+        {
+          "gw": "DEAD TISSUE",
+          "gram": "[U]",
+          "def": "(medical) the death of cells or tissue in a part of the body, caused by disease, injury or a lack of blood",
+          "vi": "(y học) sự hoại tử",
+          "ex": [
+            { "en": "The snake bite caused necrosis of the skin around the wound.", "vi": "Vết rắn cắn gây hoại tử da quanh vết thương." },
+            { "en": "Without enough blood, the tissue can suffer necrosis.", "vi": "Không đủ máu nuôi, mô có thể bị hoại tử." }
+          ],
+          "col": [
+            { "t": "Tính từ/danh từ + necrosis", "w": ["tissue", "bone", "skin", "avascular", "liver"] },
+            { "t": "Động từ + necrosis", "w": ["cause", "lead to", "prevent", "suffer"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["necrotic (adj)", "necrotizing (adj)"],
+  "syn": ["gangrene (gần nghĩa)", "tissue death"],
+  "opp": [],
+  "note": "Từ y khoa. Phân biệt: necrosis là chết tế bào/mô do tổn thương; apoptosis là tế bào tự chết theo chương trình (bình thường). Nhấn âm thứ hai: nec-RO-sis."
+}

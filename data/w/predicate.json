@@ -1,0 +1,96 @@
+{
+  "w": "predicate",
+  "uk": "/ˈpred.ɪ.kət/",
+  "us": "/ˈpred.ɪ.kət/",
+  "lv": "B2",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: predicates",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "gram": "[C]",
+          "def": "(grammar) the part of a sentence that says something about the subject, usually the verb and the words after it",
+          "vi": "vị ngữ",
+          "ex": [
+            {
+              "en": "In 'Lan sings beautifully', 'sings beautifully' is the predicate.",
+              "vi": "Trong câu \"Lan sings beautifully\", \"sings beautifully\" là vị ngữ."
+            },
+            {
+              "en": "Every complete sentence needs a subject and a predicate.",
+              "vi": "Mọi câu hoàn chỉnh đều cần chủ ngữ và vị ngữ."
+            }
+          ]
+        },
+        {
+          "gw": "LOGIC",
+          "gram": "[C]",
+          "def": "(logic, computing) a statement or function that is either true or false",
+          "vi": "vị từ, mệnh đề điều kiện (trong logic, lập trình)",
+          "ex": [
+            {
+              "en": "The filter keeps only the items for which the predicate returns true.",
+              "vi": "Bộ lọc chỉ giữ lại các phần tử mà điều kiện trả về đúng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "uk": "/ˈpred.ɪ.keɪt/",
+      "us": "/ˈpred.ɪ.keɪt/",
+      "forms": "predicated, predicated, predicating",
+      "senses": [
+        {
+          "gw": "BASE ON",
+          "gram": "[T] (thường dùng ở bị động)",
+          "def": "(formal) to base an idea, plan, belief, etc. on a particular fact or condition",
+          "vi": "dựa trên, đặt nền tảng trên",
+          "ex": [
+            {
+              "en": "The plan is predicated on the economy continuing to grow.",
+              "vi": "Kế hoạch dựa trên giả định kinh tế tiếp tục tăng trưởng."
+            },
+            {
+              "en": "Their argument was predicated on false information.",
+              "vi": "Lập luận của họ được xây dựng dựa trên thông tin sai."
+            }
+          ],
+          "pat": [
+            "be predicated on/upon sth"
+          ],
+          "lv": "B2"
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "def": "(grammar) = predicative; coming after a verb such as 'be'",
+          "vi": "(thuộc) vị ngữ, đứng sau động từ to be",
+          "ex": [
+            {
+              "en": "In 'The child is asleep', 'asleep' is used in predicate position.",
+              "vi": "Trong \"The child is asleep\", \"asleep\" đứng ở vị trí vị ngữ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "predicative (adj)",
+    "predication (n)"
+  ],
+  "syn": [
+    "be based on (v)",
+    "rest on (v)"
+  ],
+  "opp": [],
+  "note": "Danh từ đọc /ˈpred.ɪ.kət/ (\"pré-đi-cớt\"), động từ đọc /ˈpred.ɪ.keɪt/ (\"pré-đi-kêit\"). Động từ gần như luôn ở bị động: be predicated on sth = dựa trên."
+}

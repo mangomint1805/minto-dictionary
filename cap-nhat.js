@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-21e1', date: '21/12/2026', title: 'Lấp từ hay gặp còn thiếu (đợt 4, phần 3)', items: [ 'Thêm 228 từ trong nhóm 20.000–50.000 từ phổ biến, như ephemeral, nefarious, untenable, tantamount, travesty, mishap, amiss, awry, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21d8', date: '21/12/2026', title: 'Lấp từ hay gặp còn thiếu (đợt 4, phần 2)', items: [ 'Thêm 245 từ trong nhóm 20.000–50.000 từ phổ biến, như juncture, foray, insurmountable, hubris, gibberish, posthumous, idiosyncratic, juxtaposition, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21d7', date: '21/12/2026', title: 'Lấp từ hay gặp còn thiếu (đợt 4)', items: [ 'Thêm 134 từ trong nhóm 20.000–30.000 từ phổ biến, như egregious, penchant, nascent, tenet, namesake, pesky, gait, credence, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21d6', date: '21/12/2026', title: 'Lấp từ hay gặp còn thiếu (đợt 3, phần 2)', items: [ 'Thêm 130 từ trong nhóm 20.000–30.000 từ phổ biến, như caveat, hitherto, fraught, vouch, salient, sentient, stampede, gauntlet, có phát âm Anh–Mỹ. Gõ lasagna, quarterfinal, speciality, acknowledgment cũng ra trang từ.' ] },

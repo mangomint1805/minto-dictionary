@@ -1,0 +1,68 @@
+{
+  "w": "dielectric",
+  "uk": "/ˌdaɪ.ɪˈlek.trɪk/",
+  "us": "/ˌdaɪ.əˈlek.trɪk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PHYSICS",
+          "gram": "[C or U]",
+          "def": "(specialized) a substance that does not let electricity flow through it but can store electric charge",
+          "vi": "chất điện môi",
+          "ex": [
+            {
+              "en": "Air and glass can both act as a dielectric.",
+              "vi": "Không khí và thủy tinh đều có thể đóng vai trò chất điện môi."
+            },
+            {
+              "en": "The capacitor uses a thin plastic film as a dielectric.",
+              "vi": "Tụ điện dùng một lớp màng nhựa mỏng làm chất điện môi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PHYSICS",
+          "def": "(specialized) not letting electricity flow through, but able to store electric charge",
+          "vi": "(thuộc) điện môi, cách điện",
+          "ex": [
+            {
+              "en": "The dielectric constant of water is very high.",
+              "vi": "Hằng số điện môi của nước rất cao."
+            },
+            {
+              "en": "Workers wear dielectric gloves near live wires.",
+              "vi": "Công nhân đeo găng cách điện khi làm gần dây có điện."
+            }
+          ],
+          "col": [
+            {
+              "t": "dielectric + danh từ",
+              "w": [
+                "constant",
+                "material",
+                "strength",
+                "layer"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "insulator",
+    "insulating"
+  ],
+  "opp": [
+    "conductor"
+  ],
+  "note": "Thuật ngữ vật lý, điện tử. Gần nghĩa insulator (chất cách điện) nhưng dielectric nhấn mạnh khả năng tích điện trong điện trường (dùng trong tụ điện)."
+}

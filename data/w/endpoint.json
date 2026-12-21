@@ -1,0 +1,88 @@
+{
+  "w": "endpoint",
+  "uk": "/ˈend.pɔɪnt/",
+  "us": "/ˈend.pɔɪnt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: endpoints",
+      "senses": [
+        {
+          "gw": "END",
+          "gram": "[C]",
+          "def": "the point at which something finishes or is complete",
+          "vi": "điểm cuối, điểm kết thúc",
+          "ex": [
+            {
+              "en": "The museum is the endpoint of the tour.",
+              "vi": "Bảo tàng là điểm cuối của chuyến tham quan."
+            },
+            {
+              "en": "Retirement is not an endpoint but a new beginning.",
+              "vi": "Nghỉ hưu không phải là điểm kết thúc mà là khởi đầu mới."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a device connected to a network, or the address where a computer program sends requests to get data",
+          "vi": "thiết bị đầu cuối (laptop, điện thoại… trong mạng); endpoint (địa chỉ API)",
+          "ex": [
+            {
+              "en": "Every endpoint on the network needs security software.",
+              "vi": "Mỗi thiết bị đầu cuối trong mạng đều cần phần mềm bảo mật."
+            },
+            {
+              "en": "The app sends a request to the /users endpoint.",
+              "vi": "Ứng dụng gửi yêu cầu tới endpoint /users."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + endpoint",
+              "w": [
+                "API",
+                "network",
+                "secure"
+              ]
+            },
+            {
+              "t": "endpoint + danh từ",
+              "w": [
+                "security",
+                "device",
+                "protection"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN RESEARCH",
+          "gram": "[C]",
+          "def": "(medical) the result that scientists measure to see if a treatment works",
+          "vi": "tiêu chí đánh giá (trong thử nghiệm lâm sàng)",
+          "ex": [
+            {
+              "en": "The main endpoint of the trial was survival after five years.",
+              "vi": "Tiêu chí chính của thử nghiệm là tỷ lệ sống sau năm năm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "end (n, v)"
+  ],
+  "syn": [
+    "end",
+    "finish",
+    "conclusion"
+  ],
+  "opp": [
+    "starting point",
+    "beginning"
+  ],
+  "note": "Có thể viết end point (hai chữ) hoặc endpoint. Trong lập trình, dân IT Việt thường giữ nguyên \"endpoint\"."
+}

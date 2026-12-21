@@ -1,0 +1,101 @@
+{
+  "w": "checkmate",
+  "uk": "/ˈtʃek.meɪt/",
+  "us": "/ˈtʃek.meɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "IN CHESS",
+          "gram": "[U]",
+          "def": "the position in chess when the king cannot escape and the player loses the game",
+          "vi": "nước chiếu hết (cờ vua)",
+          "ex": [
+            {
+              "en": "She won the game with checkmate in twenty moves.",
+              "vi": "Cô ấy thắng ván cờ bằng nước chiếu hết sau hai mươi nước."
+            },
+            {
+              "en": "He didn't see the checkmate coming.",
+              "vi": "Anh ta không thấy nước chiếu hết sắp tới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + checkmate",
+              "w": [
+                "deliver",
+                "force",
+                "avoid",
+                "see"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DEFEAT",
+          "gram": "[U]",
+          "def": "a situation in which someone is completely defeated",
+          "vi": "thế bị dồn vào đường cùng, thất bại hoàn toàn",
+          "ex": [
+            {
+              "en": "The new evidence was checkmate for the defence.",
+              "vi": "Bằng chứng mới là đòn kết liễu đối với bên bào chữa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "exclamation",
+      "senses": [
+        {
+          "gw": "IN CHESS",
+          "def": "said when you make the move that wins a game of chess",
+          "vi": "Chiếu hết!",
+          "ex": [
+            {
+              "en": "\"Checkmate!\" my little brother shouted proudly.",
+              "vi": "\"Chiếu hết!\" em trai tôi hét lên đầy tự hào."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "checkmated, checkmated, checkmating",
+      "senses": [
+        {
+          "gw": "DEFEAT",
+          "gram": "[T]",
+          "def": "to win a game of chess by checkmate; to defeat someone completely",
+          "vi": "chiếu hết; đánh bại hoàn toàn",
+          "ex": [
+            {
+              "en": "The champion checkmated his opponent in under an hour.",
+              "vi": "Nhà vô địch chiếu hết đối thủ trong chưa tới một giờ."
+            },
+            {
+              "en": "The opposition was checkmated by the new law.",
+              "vi": "Phe đối lập bị đánh bại hoàn toàn bởi đạo luật mới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "check (n)",
+    "mate (n)"
+  ],
+  "syn": [
+    "defeat",
+    "mate"
+  ],
+  "opp": [
+    "stalemate"
+  ],
+  "note": "Trong cờ vua: check = chiếu (vua còn chạy được), checkmate = chiếu hết (thua), stalemate = hoà do hết nước đi. Nói ngắn: mate."
+}

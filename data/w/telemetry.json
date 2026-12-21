@@ -1,0 +1,58 @@
+{
+  "w": "telemetry",
+  "uk": "/təˈlem.ə.tri/",
+  "us": "/təˈlem.ə.tri/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DATA",
+          "gram": "[U]",
+          "def": "the process of measuring things in a distant place and sending the information automatically by radio or the internet",
+          "vi": "phép đo từ xa; dữ liệu đo từ xa (gửi tự động)",
+          "ex": [
+            {
+              "en": "Engineers read the telemetry from the spacecraft every hour.",
+              "vi": "Các kỹ sư đọc dữ liệu đo từ xa của tàu vũ trụ mỗi giờ."
+            },
+            {
+              "en": "The app collects telemetry about crashes to improve the software.",
+              "vi": "Ứng dụng thu thập dữ liệu sự cố để cải thiện phần mềm."
+            },
+            {
+              "en": "Formula One teams use telemetry to check the car during a race.",
+              "vi": "Các đội đua F1 dùng thiết bị đo từ xa để kiểm tra xe trong lúc đua."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + telemetry",
+              "w": [
+                "collect",
+                "send",
+                "receive",
+                "disable",
+                "turn off"
+              ]
+            },
+            {
+              "t": "telemetry + danh từ",
+              "w": [
+                "data",
+                "system",
+                "signal"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "telemetric (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trong phần mềm, telemetry là dữ liệu sử dụng/sự cố mà chương trình tự gửi về cho nhà sản xuất; nhiều người tắt (turn off telemetry) vì lý do riêng tư."
+}

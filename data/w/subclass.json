@@ -1,0 +1,101 @@
+{
+  "w": "subclass",
+  "uk": "/ˈsʌb.klɑːs/",
+  "us": "/ˈsʌb.klæs/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subclasses",
+      "senses": [
+        {
+          "gw": "GROUP",
+          "gram": "[C]",
+          "def": "a smaller group inside a larger group or class, used especially in biology and science",
+          "vi": "phân lớp, nhóm nhỏ (trong một lớp lớn hơn)",
+          "ex": [
+            {
+              "en": "Birds of prey form a subclass of birds in some systems.",
+              "vi": "Trong một số cách phân loại, chim săn mồi là một phân lớp của lớp chim."
+            },
+            {
+              "en": "Each subclass has its own special features.",
+              "vi": "Mỗi phân lớp có đặc điểm riêng."
+            }
+          ],
+          "pat": [
+            "a subclass of sth"
+          ]
+        },
+        {
+          "gw": "IN PROGRAMMING",
+          "gram": "[C]",
+          "def": "in computer programming, a class that takes its features from another, more general class",
+          "vi": "lớp con (trong lập trình hướng đối tượng)",
+          "ex": [
+            {
+              "en": "Dog is a subclass of Animal in this example.",
+              "vi": "Trong ví dụ này, Dog là lớp con của Animal."
+            },
+            {
+              "en": "The subclass can change some methods of the parent class.",
+              "vi": "Lớp con có thể thay đổi một số phương thức của lớp cha."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + subclass",
+              "w": [
+                "create",
+                "define",
+                "extend"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN GAMES",
+          "gram": "[C]",
+          "def": "in role-playing games, a special type inside a character class",
+          "vi": "nhánh nghề, phân lớp nhân vật (trong game nhập vai)",
+          "ex": [
+            {
+              "en": "At level 3, you choose a subclass for your wizard.",
+              "vi": "Đến cấp 3, bạn chọn nhánh nghề cho pháp sư của mình."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "subclassed, subclassed, subclassing",
+      "senses": [
+        {
+          "gw": "CREATE",
+          "gram": "[T]",
+          "def": "to create a new class in a computer program that is based on an existing one",
+          "vi": "tạo lớp con (từ một lớp có sẵn)",
+          "ex": [
+            {
+              "en": "You need to subclass the main window to add new buttons.",
+              "vi": "Bạn cần tạo lớp con từ cửa sổ chính để thêm nút mới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "class (n)",
+    "superclass (n)"
+  ],
+  "syn": [
+    "subcategory",
+    "subgroup",
+    "subtype"
+  ],
+  "opp": [
+    "superclass"
+  ],
+  "note": "Trong lập trình: subclass (lớp con) ↔ superclass/parent class (lớp cha). Trọng âm ở âm đầu: SUB-class."
+}

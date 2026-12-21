@@ -1,0 +1,66 @@
+{
+  "w": "constructor",
+  "uk": "/kənˈstrʌk.tər/",
+  "us": "/kənˈstrʌk.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: constructors",
+      "senses": [
+        {
+          "gw": "BUILDER",
+          "gram": "[C]",
+          "def": "a person or company that builds things, especially racing cars or large structures",
+          "vi": "người/công ty chế tạo, nhà xây dựng; đội đua (F1)",
+          "ex": [
+            {
+              "en": "Ferrari won the constructors' championship that year.",
+              "vi": "Ferrari giành chức vô địch dành cho đội đua năm đó."
+            },
+            {
+              "en": "The bridge was built by a Japanese constructor.",
+              "vi": "Cây cầu do một nhà thầu Nhật Bản xây dựng."
+            }
+          ],
+          "col": [
+            {
+              "t": "constructor + danh từ",
+              "w": [
+                "championship",
+                "title",
+                "points"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PROGRAMMING",
+          "gram": "[C]",
+          "def": "(specialized) in computer programming, a special function that creates a new object and sets its first values",
+          "vi": "hàm khởi tạo (constructor, trong lập trình hướng đối tượng)",
+          "ex": [
+            {
+              "en": "The constructor sets the default name and age.",
+              "vi": "Hàm khởi tạo đặt tên và tuổi mặc định."
+            },
+            {
+              "en": "Every class in Java can have more than one constructor.",
+              "vi": "Mỗi lớp trong Java có thể có nhiều hàm khởi tạo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "construct (v)",
+    "construction (n)",
+    "constructive (adj)"
+  ],
+  "syn": [
+    "builder",
+    "manufacturer"
+  ],
+  "opp": [],
+  "note": "Trong xây dựng, từ thông dụng hơn là builder hoặc contractor (nhà thầu); constructor hay gặp ở F1 (Constructors' Championship) và lập trình."
+}

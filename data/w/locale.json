@@ -1,0 +1,71 @@
+{
+  "w": "locale",
+  "uk": "/ləʊˈkɑːl/",
+  "us": "/loʊˈkæl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: locales",
+      "senses": [
+        {
+          "gw": "PLACE",
+          "gram": "[C]",
+          "def": "(formal) the place where something happens or where a story is set",
+          "vi": "địa điểm, nơi xảy ra; bối cảnh",
+          "ex": [
+            {
+              "en": "The island was a perfect locale for the film.",
+              "vi": "Hòn đảo là bối cảnh hoàn hảo cho bộ phim."
+            },
+            {
+              "en": "The hotel moved to a more central locale.",
+              "vi": "Khách sạn chuyển đến một địa điểm trung tâm hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + locale",
+              "w": [
+                "exotic",
+                "perfect",
+                "remote",
+                "rural"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a set of settings on a computer for a particular language and region, such as date and number format",
+          "vi": "thiết lập vùng / ngôn ngữ (trên máy tính)",
+          "ex": [
+            {
+              "en": "Change the locale to Vietnamese to see dates in the right format.",
+              "vi": "Đổi thiết lập vùng sang tiếng Việt để ngày tháng hiển thị đúng định dạng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + locale",
+              "w": [
+                "set",
+                "change",
+                "detect"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "location",
+    "setting",
+    "venue",
+    "site"
+  ],
+  "opp": [],
+  "note": "Cách đọc dễ sai: nhấn âm thứ hai lo-CALE, không đọc như local /ˈləʊ.kəl/. Đừng nhầm locale (danh từ: địa điểm) với local (tính từ: địa phương)."
+}

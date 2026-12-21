@@ -1,0 +1,79 @@
+{
+  "w": "synchronous",
+  "uk": "/ˈsɪŋ.krə.nəs/",
+  "us": "/ˈsɪŋ.krə.nəs/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "AT SAME TIME",
+          "def": "happening or existing at exactly the same time or moving at the same speed",
+          "vi": "đồng thời, đồng bộ",
+          "ex": [
+            {
+              "en": "The dancers made synchronous movements.",
+              "vi": "Các vũ công chuyển động đồng bộ."
+            },
+            {
+              "en": "The two events were almost synchronous.",
+              "vi": "Hai sự kiện gần như xảy ra đồng thời."
+            }
+          ]
+        },
+        {
+          "gw": "LEARNING ONLINE",
+          "def": "(of teaching, communication, etc.) happening live, with everyone taking part at the same time",
+          "vi": "trực tuyến cùng lúc, học/trao đổi trực tiếp theo thời gian thực",
+          "ex": [
+            {
+              "en": "The course has synchronous classes on Zoom every Tuesday.",
+              "vi": "Khoá học có các buổi học trực tuyến cùng lúc trên Zoom mỗi thứ Ba."
+            },
+            {
+              "en": "Synchronous meetings are hard when the team works in different time zones.",
+              "vi": "Họp trực tiếp cùng lúc rất khó khi nhóm làm ở nhiều múi giờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "synchronous + danh từ",
+              "w": [
+                "learning",
+                "classes",
+                "communication",
+                "sessions"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "def": "(computing) (of a process) where each step must finish before the next one starts",
+          "vi": "đồng bộ (tiến trình chạy tuần tự, chờ xong mới chạy tiếp)",
+          "ex": [
+            {
+              "en": "A synchronous call blocks the program until it gets a reply.",
+              "vi": "Lệnh gọi đồng bộ khiến chương trình dừng chờ tới khi nhận được phản hồi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "synchronize (v)",
+    "synchronization (n)",
+    "synchronously (adv)",
+    "synchrony (n)"
+  ],
+  "syn": [
+    "simultaneous",
+    "concurrent",
+    "in sync"
+  ],
+  "opp": [
+    "asynchronous"
+  ],
+  "note": "Đọc /ˈsɪŋ.krə.nəs/: \"ch\" đọc là /k/ (\"xinh-crờ-nợt\"). Học trực tuyến: synchronous = học trực tiếp cùng lúc, asynchronous = tự học theo bài ghi sẵn, không cùng lúc."
+}

@@ -1,0 +1,52 @@
+{
+  "w": "frisk",
+  "uk": "/frɪsk/",
+  "us": "/frɪsk/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "frisked, frisked, frisking",
+      "senses": [
+        {
+          "gw": "SEARCH",
+          "gram": "[T]",
+          "def": "to search someone for hidden weapons, drugs, etc. by moving your hands over their clothes",
+          "vi": "khám người, lục soát người (bằng tay, qua quần áo)",
+          "ex": [
+            { "en": "The police frisked him but found nothing.", "vi": "Cảnh sát khám người anh ta nhưng không thấy gì." },
+            { "en": "Everyone was frisked at the entrance to the stadium.", "vi": "Mọi người đều bị khám người ở cổng sân vận động." }
+          ],
+          "pat": ["frisk sb for sth"]
+        },
+        {
+          "gw": "PLAY",
+          "gram": "[I]",
+          "def": "(of animals or children) to run and jump around in a happy, playful way",
+          "vi": "nô đùa, nhảy nhót tung tăng",
+          "ex": [
+            { "en": "The lambs were frisking in the field.", "vi": "Lũ cừu non nhảy nhót tung tăng trên cánh đồng." }
+          ],
+          "pat": ["frisk about/around"]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SEARCH",
+          "gram": "[C usually singular]",
+          "def": "a search of someone's body for hidden weapons, drugs, etc.",
+          "vi": "sự khám người",
+          "ex": [
+            { "en": "Security gave each guest a quick frisk.", "vi": "Bảo vệ khám người nhanh từng vị khách." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["frisky (adj)"],
+  "syn": ["search", "pat down", "check"],
+  "opp": [],
+  "note": "Nghĩa 'khám người' hay gặp trong phim hình sự, tin tức an ninh sân bay. Tính từ frisky = tinh nghịch, hiếu động (cũng có nghĩa thân mật là 'hứng tình')."
+}

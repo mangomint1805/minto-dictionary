@@ -1,0 +1,45 @@
+{
+  "w": "phonetic",
+  "uk": "/fəˈnet.ɪk/",
+  "us": "/foʊˈnet̬.ɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SYMBOLS",
+          "def": "using special symbols to show how words are pronounced",
+          "vi": "(thuộc) phiên âm, ngữ âm",
+          "ex": [
+            { "en": "Each word in the dictionary has a phonetic transcription.", "vi": "Mỗi từ trong từ điển đều có phần phiên âm." },
+            { "en": "Learn the phonetic symbols so you can read IPA.", "vi": "Hãy học các ký hiệu phiên âm để đọc được IPA." }
+          ],
+          "col": [
+            { "t": "phonetic + danh từ", "w": ["symbol", "alphabet", "transcription", "spelling"] }
+          ]
+        },
+        {
+          "gw": "SOUNDS",
+          "def": "connected with the sounds of human speech",
+          "vi": "(thuộc) âm thanh lời nói, ngữ âm học",
+          "ex": [
+            { "en": "The two words have a similar phonetic structure.", "vi": "Hai từ này có cấu trúc ngữ âm giống nhau." }
+          ]
+        },
+        {
+          "gw": "SPELLING",
+          "def": "(of a language or spelling) where each letter or group of letters always shows the same sound",
+          "vi": "(chữ viết) đọc sao viết vậy",
+          "ex": [
+            { "en": "Vietnamese spelling is much more phonetic than English spelling.", "vi": "Chữ tiếng Việt đọc sao viết vậy hơn chữ tiếng Anh nhiều." },
+            { "en": "Spanish is a fairly phonetic language.", "vi": "Tiếng Tây Ban Nha là ngôn ngữ khá là đọc sao viết vậy." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["phonetics (n)", "phonetically (adv)", "phonetician (n)", "phoneme (n)"],
+  "syn": ["phonological"],
+  "opp": [],
+  "note": "phonetics (có s) là danh từ: ngành ngữ âm học. Bảng phiên âm quốc tế gọi là IPA (International Phonetic Alphabet). Chữ ph đọc là /f/."
+}

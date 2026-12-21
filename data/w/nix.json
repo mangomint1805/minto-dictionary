@@ -1,0 +1,68 @@
+{
+  "w": "nix",
+  "uk": "/nɪks/",
+  "us": "/nɪks/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "nixed, nixed, nixing",
+      "senses": [
+        {
+          "gw": "REJECT",
+          "gram": "[T]",
+          "def": "(informal, mainly US) to refuse to accept or allow a plan or idea; to stop something",
+          "vi": "bác bỏ, gạt bỏ, dẹp (kế hoạch, ý tưởng)",
+          "ex": [
+            {
+              "en": "The boss nixed our plan to work from home on Fridays.",
+              "vi": "Sếp gạt bỏ kế hoạch làm việc ở nhà vào thứ Sáu của bọn tôi."
+            },
+            {
+              "en": "The city council nixed the new stadium.",
+              "vi": "Hội đồng thành phố đã bác dự án sân vận động mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "nix + danh từ",
+              "w": [
+                "plan",
+                "idea",
+                "deal",
+                "proposal"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NOTHING",
+          "gram": "[U]",
+          "def": "(old-fashioned, informal) nothing",
+          "vi": "không gì cả, con số không",
+          "ex": [
+            {
+              "en": "He worked all week and got nix for it.",
+              "vi": "Anh ta làm cả tuần mà chẳng được gì."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "veto",
+    "reject",
+    "scrap",
+    "kill"
+  ],
+  "opp": [
+    "approve"
+  ],
+  "note": "Từ thân mật, chủ yếu Anh-Mỹ, hay gặp trong tít báo Mỹ (\"Mayor nixes plan\"). Không dùng trong bài viết trang trọng; thay bằng reject, cancel."
+}

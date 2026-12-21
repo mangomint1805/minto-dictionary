@@ -1,0 +1,37 @@
+{
+  "w": "deterministic",
+  "uk": "/dɪˌtɜː.mɪˈnɪs.tɪk/",
+  "us": "/dɪˌtɝː.məˈnɪs.tɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "PHILOSOPHY",
+          "def": "(formal) based on the belief that everything that happens is caused by things that happened before, so people cannot really choose freely",
+          "vi": "(triết học) mang tính tất định, theo thuyết tất định",
+          "ex": [
+            { "en": "He takes a deterministic view of human behaviour.", "vi": "Ông có quan điểm tất định về hành vi con người." },
+            { "en": "Some critics say the theory is too deterministic.", "vi": "Một số nhà phê bình cho rằng lý thuyết này quá tất định." }
+          ],
+          "col": [
+            { "t": "deterministic + danh từ", "w": ["view", "theory", "approach", "model"] }
+          ]
+        },
+        {
+          "gw": "SCIENCE AND COMPUTING",
+          "def": "(technical) always giving the same result from the same starting conditions, with no randomness",
+          "vi": "(kỹ thuật) tất định, có tính xác định (cùng đầu vào luôn cho cùng kết quả)",
+          "ex": [
+            { "en": "A deterministic algorithm always produces the same output for the same input.", "vi": "Thuật toán tất định luôn cho cùng một đầu ra với cùng một đầu vào." },
+            { "en": "The model is deterministic, not random.", "vi": "Mô hình này mang tính tất định, không ngẫu nhiên." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["determinism (n)", "determine (v)", "deterministically (adv)"],
+  "syn": ["predetermined"],
+  "opp": ["random", "probabilistic", "stochastic"],
+  "note": "Hay gặp trong bài đọc triết học, xã hội học và tin học. Nhấn âm thứ tư: de-ter-mi-NIS-tic. Trái nghĩa trong khoa học: probabilistic/stochastic (xác suất, ngẫu nhiên)."
+}

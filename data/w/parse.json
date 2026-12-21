@@ -1,0 +1,83 @@
+{
+  "w": "parse",
+  "uk": "/pɑːz/",
+  "us": "/pɑːrs/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "parsed, parsed, parsing",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "gram": "[T]",
+          "def": "to divide a sentence into parts and describe the grammar of each word or part",
+          "vi": "phân tích ngữ pháp (câu)",
+          "ex": [
+            {
+              "en": "The students had to parse each sentence in the exercise.",
+              "vi": "Học sinh phải phân tích ngữ pháp từng câu trong bài tập."
+            },
+            {
+              "en": "Try parsing the sentence to find the main verb.",
+              "vi": "Hãy thử phân tích câu để tìm động từ chính."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[T]",
+          "def": "(computing) to analyse data or code so that a computer can understand and use it",
+          "vi": "phân tích cú pháp, đọc/chuyển dữ liệu (lập trình)",
+          "ex": [
+            {
+              "en": "The program parses the JSON file and shows the results.",
+              "vi": "Chương trình đọc phân tích tệp JSON và hiển thị kết quả."
+            },
+            {
+              "en": "The browser could not parse the date.",
+              "vi": "Trình duyệt không đọc được định dạng ngày."
+            }
+          ],
+          "col": [
+            {
+              "t": "parse + danh từ",
+              "w": [
+                "data",
+                "a file",
+                "input",
+                "text"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UNDERSTAND",
+          "gram": "[T]",
+          "def": "to examine and understand the meaning of something, especially something difficult",
+          "vi": "phân tích kỹ, đọc hiểu (điều khó, phức tạp)",
+          "ex": [
+            {
+              "en": "Analysts are still parsing the president's speech.",
+              "vi": "Giới phân tích vẫn đang mổ xẻ bài phát biểu của tổng thống."
+            },
+            {
+              "en": "It took me a while to parse what she meant.",
+              "vi": "Tôi mất một lúc mới hiểu ý cô ấy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "parser (n)",
+    "parsing (n)"
+  ],
+  "syn": [
+    "analyse",
+    "break down",
+    "interpret"
+  ],
+  "opp": [],
+  "note": "Anh-Anh đọc /pɑːz/ (âm cuối /z/), Anh-Mỹ /pɑːrs/ (âm cuối /s/). Rất hay gặp trong lập trình: parse error = lỗi cú pháp, JSON.parse()."
+}

@@ -1,0 +1,124 @@
+{
+  "w": "ping",
+  "uk": "/pɪŋ/",
+  "us": "/pɪŋ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pings",
+      "senses": [
+        {
+          "gw": "SOUND",
+          "gram": "[C]",
+          "def": "a short, high ringing sound",
+          "vi": "tiếng \"ting\", tiếng kêu leng keng ngắn",
+          "ex": [
+            {
+              "en": "The microwave gave a ping when the food was ready.",
+              "vi": "Lò vi sóng kêu \"ting\" khi đồ ăn chín."
+            },
+            {
+              "en": "I heard the ping of a new message on my phone.",
+              "vi": "Tôi nghe tiếng \"ting\" báo tin nhắn mới trên điện thoại."
+            }
+          ]
+        },
+        {
+          "gw": "MESSAGE",
+          "gram": "[C]",
+          "def": "(informal) a short message or notification",
+          "vi": "tin nhắn ngắn, thông báo",
+          "ex": [
+            {
+              "en": "Send me a ping when you're ready.",
+              "vi": "Sẵn sàng thì nhắn tôi một tiếng nhé."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C or U]",
+          "def": "a test signal sent to a computer to check that it is connected, or the time it takes to come back",
+          "vi": "ping (tín hiệu kiểm tra kết nối; độ trễ mạng)",
+          "ex": [
+            {
+              "en": "My ping is too high to play online games.",
+              "vi": "Ping của tôi cao quá, không chơi game online được."
+            },
+            {
+              "en": "The server isn't answering pings.",
+              "vi": "Máy chủ không phản hồi lệnh ping."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + ping",
+              "w": [
+                "high",
+                "low",
+                "stable"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "pinged, pinged, pinging",
+      "senses": [
+        {
+          "gw": "MAKE A SOUND",
+          "gram": "[I]",
+          "def": "to make a short, high ringing sound",
+          "vi": "kêu \"ting\"",
+          "ex": [
+            {
+              "en": "My phone keeps pinging with new emails.",
+              "vi": "Điện thoại tôi cứ kêu ting liên tục vì email mới."
+            }
+          ]
+        },
+        {
+          "gw": "CONTACT",
+          "gram": "[T]",
+          "def": "(informal) to send someone a short message",
+          "vi": "nhắn, ping (ai đó)",
+          "ex": [
+            {
+              "en": "I'll ping you the link after the meeting.",
+              "vi": "Họp xong tôi sẽ nhắn link cho bạn."
+            },
+            {
+              "en": "Can you ping Lan and ask if she's free?",
+              "vi": "Bạn nhắn Lan hỏi xem cô ấy rảnh không?"
+            }
+          ],
+          "pat": [
+            "ping sb",
+            "ping sb sth"
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[T]",
+          "def": "to send a test signal to a computer to check if it is connected",
+          "vi": "ping (gửi tín hiệu kiểm tra máy tính, máy chủ)",
+          "ex": [
+            {
+              "en": "Try pinging the router to see if it responds.",
+              "vi": "Thử ping bộ định tuyến xem nó có phản hồi không."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "message",
+    "ding"
+  ],
+  "opp": [],
+  "note": "Nghĩa nhắn tin (ping me) rất phổ biến nơi công sở, trên Slack/Teams, nhưng vẫn là cách nói thân mật; email trang trọng nên dùng contact/let me know. Trong game, \"ping\" = độ trễ mạng (ms): ping thấp là tốt. Anh-Anh còn có ping = động cơ xe kêu lốc cốc (Anh-Mỹ: knock)."
+}

@@ -1,0 +1,66 @@
+{
+  "w": "quadratic",
+  "uk": "/kwɒdˈræt.ɪk/",
+  "us": "/kwɑːˈdræt̬.ɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(mathematics) involving a number or quantity that is squared (multiplied by itself), but not raised to a higher power",
+          "vi": "bậc hai",
+          "ex": [
+            {
+              "en": "Solve the quadratic equation x² − 5x + 6 = 0.",
+              "vi": "Giải phương trình bậc hai x² − 5x + 6 = 0."
+            },
+            {
+              "en": "The graph of a quadratic function is a parabola.",
+              "vi": "Đồ thị của hàm số bậc hai là một parabol."
+            }
+          ],
+          "col": [
+            {
+              "t": "quadratic + danh từ",
+              "w": [
+                "equation",
+                "function",
+                "formula",
+                "expression"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: quadratics",
+      "senses": [
+        {
+          "gw": "EQUATION",
+          "gram": "[C]",
+          "def": "(mathematics) a quadratic equation",
+          "vi": "phương trình bậc hai",
+          "ex": [
+            {
+              "en": "We learned how to solve quadratics in Year 10.",
+              "vi": "Chúng tôi học giải phương trình bậc hai ở lớp 10."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "square (n, v)",
+    "quadrant (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "linear",
+    "cubic"
+  ],
+  "note": "Hay gặp: quadratic equation (phương trình bậc hai), quadratic formula (công thức nghiệm). So sánh: linear (bậc nhất), cubic (bậc ba)."
+}

@@ -1,0 +1,64 @@
+{
+  "w": "amortization",
+  "uk": "/əˌmɔː.taɪˈzeɪ.ʃən/",
+  "us": "/ˌæm.ɚ.t̬əˈzeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DEBT",
+          "gram": "[C or U]",
+          "def": "the process of paying back a debt, such as a loan for a house, in regular amounts over a period of time",
+          "vi": "sự trả dần (nợ) theo kỳ, khấu trừ dần",
+          "ex": [
+            {
+              "en": "The loan has a 30-year amortization period.",
+              "vi": "Khoản vay có thời hạn trả dần 30 năm."
+            },
+            {
+              "en": "An amortization schedule shows how much of each payment goes to interest.",
+              "vi": "Bảng trả nợ theo kỳ cho thấy mỗi khoản trả bao nhiêu là tiền lãi."
+            }
+          ],
+          "col": [
+            {
+              "t": "amortization + danh từ",
+              "w": [
+                "schedule",
+                "period",
+                "table"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ACCOUNTING",
+          "gram": "[U]",
+          "def": "(accounting) the process of gradually reducing the value of an intangible asset, such as a patent, in a company's accounts",
+          "vi": "sự khấu hao (tài sản vô hình)",
+          "ex": [
+            {
+              "en": "Profits fell because of the amortization of goodwill.",
+              "vi": "Lợi nhuận giảm do khấu hao lợi thế thương mại."
+            },
+            {
+              "en": "EBITDA means earnings before interest, taxes, depreciation and amortization.",
+              "vi": "EBITDA là lợi nhuận trước lãi vay, thuế, khấu hao tài sản hữu hình và vô hình."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "amortize (v)",
+    "amortized (adj)"
+  ],
+  "syn": [
+    "repayment",
+    "depreciation"
+  ],
+  "opp": [],
+  "note": "Anh-Anh viết amortisation. Trong kế toán: depreciation = khấu hao tài sản hữu hình (máy móc), amortization = khấu hao tài sản vô hình (bằng sáng chế, phần mềm). Hay gặp trong tài chính, TOEIC phần ngân hàng."
+}

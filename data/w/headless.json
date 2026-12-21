@@ -1,0 +1,75 @@
+{
+  "w": "headless",
+  "uk": "/ˈhed.ləs/",
+  "us": "/ˈhed.ləs/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NO HEAD",
+          "def": "without a head",
+          "vi": "không đầu, mất đầu",
+          "ex": [
+            {
+              "en": "The legend tells of a headless horseman who rides at night.",
+              "vi": "Truyền thuyết kể về một kỵ sĩ không đầu cưỡi ngựa trong đêm."
+            },
+            {
+              "en": "Police found a headless statue in the garden.",
+              "vi": "Cảnh sát tìm thấy một bức tượng bị mất đầu trong vườn."
+            }
+          ]
+        },
+        {
+          "gw": "NO LEADER",
+          "def": "without a leader or someone in control",
+          "vi": "không có người đứng đầu, rắn mất đầu",
+          "ex": [
+            {
+              "en": "After the CEO quit, the company was left headless for months.",
+              "vi": "Sau khi CEO nghỉ, công ty không có người lãnh đạo suốt nhiều tháng."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "def": "(of a computer or program) working without a screen or a user interface",
+          "vi": "(máy tính, phần mềm) chạy không giao diện / không màn hình",
+          "ex": [
+            {
+              "en": "We run tests in a headless browser on the server.",
+              "vi": "Chúng tôi chạy kiểm thử bằng trình duyệt không giao diện trên máy chủ."
+            }
+          ],
+          "col": [
+            {
+              "t": "headless + danh từ",
+              "w": [
+                "browser",
+                "server",
+                "mode",
+                "CMS"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "run around like a headless chicken",
+          "def": "to act in a hurried, confused way without achieving much",
+          "vi": "cuống cuồng chạy như gà mắc tóc",
+          "ex": "Stop running around like a headless chicken and make a plan."
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "decapitated",
+    "leaderless"
+  ],
+  "opp": [],
+  "note": "Thành ngữ Anh-Anh: like a headless chicken; Anh-Mỹ hay nói: like a chicken with its head cut off."
+}

@@ -1,0 +1,77 @@
+{
+  "w": "identifier",
+  "uk": "/aɪˈden.tɪ.faɪ.ər/",
+  "us": "/aɪˈden.t̬ə.faɪ.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: identifiers",
+      "senses": [
+        {
+          "gw": "NAME / NUMBER",
+          "gram": "[C]",
+          "def": "a name, number, code, etc. that shows exactly who or what someone or something is",
+          "vi": "mã định danh, ký hiệu nhận dạng",
+          "ex": [
+            {
+              "en": "Each product has a unique identifier.",
+              "vi": "Mỗi sản phẩm có một mã định danh riêng."
+            },
+            {
+              "en": "Your student number is your identifier in the system.",
+              "vi": "Mã số sinh viên là mã định danh của bạn trong hệ thống."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + identifier",
+              "w": [
+                "unique",
+                "personal",
+                "digital"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a name given to a variable, function, file, etc. in a program",
+          "vi": "định danh (tên biến, hàm… trong lập trình)",
+          "ex": [
+            {
+              "en": "Identifiers cannot start with a number in most languages.",
+              "vi": "Trong hầu hết ngôn ngữ lập trình, tên định danh không được bắt đầu bằng chữ số."
+            }
+          ]
+        },
+        {
+          "gw": "FEATURE",
+          "gram": "[C]",
+          "def": "a feature that helps you recognize someone or something",
+          "vi": "đặc điểm nhận dạng",
+          "ex": [
+            {
+              "en": "The red roof is the main identifier of the building.",
+              "vi": "Mái đỏ là đặc điểm nhận dạng chính của toà nhà."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "identify (v)",
+    "identification (n)",
+    "identity (n)",
+    "identifiable (adj)"
+  ],
+  "syn": [
+    "ID",
+    "code",
+    "label",
+    "tag"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong công nghệ, dữ liệu (unique identifier, UID). Phân biệt: identity = danh tính; identification = giấy tờ tuỳ thân/sự nhận dạng; identifier = cái dùng để nhận dạng."
+}
