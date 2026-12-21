@@ -27,6 +27,25 @@
               "en": "Catfish can live in muddy water.",
               "vi": "Cá trê có thể sống ở vùng nước đục."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + catfish",
+              "w": [
+                "catch",
+                "farm",
+                "fry",
+                "grill"
+              ]
+            },
+            {
+              "t": "catfish + danh từ",
+              "w": [
+                "farm",
+                "fillet",
+                "soup"
+              ]
+            }
           ]
         },
         {
@@ -43,6 +62,19 @@
             {
               "en": "Be careful: a catfish will often refuse to video call.",
               "vi": "Cẩn thận: kẻ giả danh thường không chịu gọi video."
+            }
+          ],
+          "pat": [
+            "be a catfish"
+          ],
+          "col": [
+            {
+              "t": "Động từ + catfish",
+              "w": [
+                "expose",
+                "spot",
+                "be fooled by"
+              ]
             }
           ],
           "tag": "slang"
@@ -68,6 +100,10 @@
               "en": "Never send money to someone you've only met online — you could be getting catfished.",
               "vi": "Đừng bao giờ chuyển tiền cho người chỉ quen trên mạng, có thể bạn đang bị lừa."
             }
+          ],
+          "pat": [
+            "catfish sb",
+            "be catfished (by sb)"
           ],
           "tag": "slang"
         }

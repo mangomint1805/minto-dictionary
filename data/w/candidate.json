@@ -68,6 +68,24 @@
               "en": "Over 900,000 candidates took the exam.",
               "vi": "Hơn 900.000 thí sinh đã dự thi."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + candidate",
+              "w": [
+                "exam",
+                "IELTS",
+                "test"
+              ]
+            },
+            {
+              "t": "Tính từ + candidate",
+              "w": [
+                "successful",
+                "strong",
+                "weak"
+              ]
+            }
           ]
         },
         {
@@ -84,6 +102,21 @@
             {
               "en": "He's a good candidate for the team.",
               "vi": "Anh ấy là lựa chọn tốt cho đội."
+            }
+          ],
+          "pat": [
+            "a candidate for sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + candidate",
+              "w": [
+                "obvious",
+                "likely",
+                "strong",
+                "ideal",
+                "prime"
+              ]
             }
           ]
         }

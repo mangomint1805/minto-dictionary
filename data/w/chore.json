@@ -15,13 +15,38 @@
           "def": "a job that you have to do regularly, especially at home, such as cleaning or washing",
           "vi": "việc nhà, việc vặt hằng ngày",
           "ex": [
-            { "en": "We share the household chores equally.", "vi": "Chúng tôi chia đều việc nhà cho nhau." },
-            { "en": "The kids have to do their chores before they can play.", "vi": "Bọn trẻ phải làm xong việc nhà rồi mới được chơi." },
-            { "en": "I usually do the chores on Sunday morning.", "vi": "Tôi thường làm việc nhà vào sáng Chủ nhật." }
+            {
+              "en": "We share the household chores equally.",
+              "vi": "Chúng tôi chia đều việc nhà cho nhau."
+            },
+            {
+              "en": "The kids have to do their chores before they can play.",
+              "vi": "Bọn trẻ phải làm xong việc nhà rồi mới được chơi."
+            },
+            {
+              "en": "I usually do the chores on Sunday morning.",
+              "vi": "Tôi thường làm việc nhà vào sáng Chủ nhật."
+            }
           ],
           "col": [
-            { "t": "Động từ + chore", "w": ["do", "share", "help with", "finish"] },
-            { "t": "Tính từ/danh từ + chore", "w": ["household", "domestic", "daily", "everyday"] }
+            {
+              "t": "Động từ + chore",
+              "w": [
+                "do",
+                "share",
+                "help with",
+                "finish"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + chore",
+              "w": [
+                "household",
+                "domestic",
+                "daily",
+                "everyday"
+              ]
+            }
           ]
         },
         {
@@ -31,15 +56,39 @@
           "def": "a boring or unpleasant task",
           "vi": "việc nhàm chán, việc phiền phức",
           "ex": [
-            { "en": "Filling in these forms is such a chore.", "vi": "Điền mấy cái mẫu đơn này thật là cực hình." },
-            { "en": "For him, exercise is a chore, not a pleasure.", "vi": "Với anh ấy, tập thể dục là việc bắt buộc chứ chẳng vui gì." }
+            {
+              "en": "Filling in these forms is such a chore.",
+              "vi": "Điền mấy cái mẫu đơn này thật là cực hình."
+            },
+            {
+              "en": "For him, exercise is a chore, not a pleasure.",
+              "vi": "Với anh ấy, tập thể dục là việc bắt buộc chứ chẳng vui gì."
+            }
+          ],
+          "pat": [
+            "be a chore to do sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + chore",
+              "w": [
+                "boring",
+                "tedious",
+                "real",
+                "necessary"
+              ]
+            }
           ]
         }
       ]
     }
   ],
   "fam": [],
-  "syn": ["task", "job", "housework"],
+  "syn": [
+    "task",
+    "job",
+    "housework"
+  ],
   "opp": [],
   "note": "Dùng \"do the chores\" (KHÔNG nói \"make the chores\"). \"chore\" đếm được (chores), còn \"housework\" không đếm được: do the housework."
 }

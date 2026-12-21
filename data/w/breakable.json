@@ -25,6 +25,18 @@
               "en": "Are there any breakable objects in this box?",
               "vi": "Trong hộp này có đồ gì dễ vỡ không?"
             }
+          ],
+          "col": [
+            {
+              "t": "breakable + danh từ",
+              "w": [
+                "items",
+                "objects",
+                "things",
+                "goods",
+                "toys"
+              ]
+            }
           ]
         }
       ]
@@ -47,6 +59,20 @@
             {
               "en": "The removal company will wrap your breakables for you.",
               "vi": "Công ty chuyển nhà sẽ bọc đồ dễ vỡ giúp bạn."
+            }
+          ],
+          "pat": [
+            "pack/wrap the breakables"
+          ],
+          "col": [
+            {
+              "t": "Động từ + breakables",
+              "w": [
+                "pack",
+                "wrap",
+                "move",
+                "put away"
+              ]
             }
           ]
         }

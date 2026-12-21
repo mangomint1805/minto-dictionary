@@ -60,6 +60,17 @@
               "en": "War can destroy years of progress and civilization.",
               "vi": "Chiến tranh có thể phá hủy bao năm tiến bộ và văn minh."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + civilization",
+              "w": [
+                "modern",
+                "human",
+                "Western",
+                "advanced"
+              ]
+            }
           ]
         },
         {
@@ -72,6 +83,19 @@
             {
               "en": "After a week of camping, we were happy to get back to civilization.",
               "vi": "Sau một tuần cắm trại, chúng tôi vui mừng được trở về chốn văn minh."
+            }
+          ],
+          "pat": [
+            "back to civilization"
+          ],
+          "col": [
+            {
+              "t": "Động từ + civilization",
+              "w": [
+                "return to",
+                "get back to",
+                "be far from"
+              ]
             }
           ]
         }

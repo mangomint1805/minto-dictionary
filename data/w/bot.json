@@ -56,6 +56,17 @@
               "en": "My little brother built a small bot for the science fair.",
               "vi": "Em trai tôi chế một con robot nhỏ cho hội chợ khoa học."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + bot",
+              "w": [
+                "cleaning",
+                "little",
+                "delivery",
+                "talking"
+              ]
+            }
           ]
         },
         {
@@ -72,6 +83,20 @@
             {
               "en": "Practise against bots before you play online.",
               "vi": "Hãy luyện tập với máy trước khi chơi trực tuyến."
+            }
+          ],
+          "pat": [
+            "play against bots"
+          ],
+          "col": [
+            {
+              "t": "Động từ + bot",
+              "w": [
+                "play against",
+                "add",
+                "kill",
+                "beat"
+              ]
             }
           ]
         }

@@ -23,6 +23,25 @@
               "en": "Higher interest rates are bad news for borrowers.",
               "vi": "Lãi suất cao hơn là tin xấu với người đi vay."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + borrower",
+              "w": [
+                "first-time",
+                "high-risk",
+                "private",
+                "small"
+              ]
+            },
+            {
+              "t": "borrower + động từ",
+              "w": [
+                "repay",
+                "default",
+                "pay back"
+              ]
+            }
           ]
         },
         {
@@ -35,6 +54,23 @@
             {
               "en": "Library borrowers can keep books for three weeks.",
               "vi": "Bạn đọc mượn sách được giữ sách ba tuần."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + borrower",
+              "w": [
+                "library",
+                "book"
+              ]
+            },
+            {
+              "t": "Động từ + borrower",
+              "w": [
+                "lend to",
+                "remind",
+                "charge"
+              ]
             }
           ]
         }

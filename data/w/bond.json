@@ -91,6 +91,20 @@
               "en": "Chemical bonds hold atoms together.",
               "vi": "Liên kết hóa học giữ các nguyên tử lại với nhau."
             }
+          ],
+          "pat": [
+            "a bond between A and B"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + bond",
+              "w": [
+                "chemical",
+                "strong",
+                "weak",
+                "double"
+              ]
+            }
           ]
         }
       ]
@@ -133,6 +147,20 @@
             {
               "en": "The two materials bond well.",
               "vi": "Hai vật liệu kết dính tốt với nhau."
+            }
+          ],
+          "pat": [
+            "bond A to/with B",
+            "bond together"
+          ],
+          "col": [
+            {
+              "t": "bond + trạng từ",
+              "w": [
+                "firmly",
+                "well",
+                "together"
+              ]
             }
           ]
         }
