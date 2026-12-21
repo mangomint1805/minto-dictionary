@@ -1,0 +1,63 @@
+{
+  "w": "topology",
+  "uk": "/təˈpɒl.ə.dʒi/",
+  "us": "/təˈpɑː.lə.dʒi/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: topologies",
+      "senses": [
+        {
+          "gw": "IN MATHS",
+          "gram": "[U]",
+          "def": "the area of mathematics that studies the properties of shapes that stay the same when they are stretched or bent",
+          "vi": "tô-pô học",
+          "ex": [
+            {
+              "en": "In topology, a coffee cup and a doughnut are the same shape.",
+              "vi": "Trong tô-pô học, cái cốc cà phê và cái bánh vòng có cùng hình dạng."
+            },
+            {
+              "en": "She is doing a PhD in topology.",
+              "vi": "Cô ấy đang làm tiến sĩ ngành tô-pô học."
+            }
+          ]
+        },
+        {
+          "gw": "ARRANGEMENT",
+          "gram": "[C or U]",
+          "def": "the way the parts of a network or system are arranged and connected",
+          "vi": "cấu trúc liên kết, sơ đồ kết nối (mạng máy tính)",
+          "ex": [
+            {
+              "en": "A star topology connects every computer to one central switch.",
+              "vi": "Cấu trúc hình sao nối mọi máy tính vào một bộ chuyển mạch trung tâm."
+            },
+            {
+              "en": "The engineer drew the network topology on the whiteboard.",
+              "vi": "Kỹ sư vẽ sơ đồ kết nối mạng lên bảng."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ/tính từ + topology",
+              "w": [
+                "network",
+                "star",
+                "bus",
+                "ring",
+                "mesh"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "topological (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trong tin học (môn mạng máy tính) hay gặp network topology với các kiểu star, bus, ring, mesh. Đừng nhầm với topography (địa hình). Nhấn âm 2: tơ-PO-lơ-ji."
+}

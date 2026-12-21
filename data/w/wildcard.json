@@ -1,0 +1,75 @@
+{
+  "w": "wildcard",
+  "uk": "/ˈwaɪld.kɑːd/",
+  "us": "/ˈwaɪld.kɑːrd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: wildcards",
+      "senses": [
+        {
+          "gw": "IN SPORT",
+          "gram": "[C]",
+          "def": "a player or team allowed to take part in a competition without qualifying in the usual way",
+          "vi": "suất đặc cách, vé vớt (trong thi đấu)",
+          "ex": [
+            {
+              "en": "She entered the tournament as a wildcard and won it.",
+              "vi": "Cô ấy vào giải nhờ suất đặc cách và đã vô địch."
+            },
+            {
+              "en": "The team got a wildcard place in the play-offs.",
+              "vi": "Đội bóng nhận vé vớt vào vòng loại trực tiếp."
+            }
+          ],
+          "col": [
+            {
+              "t": "wildcard + danh từ",
+              "w": [
+                "entry",
+                "place",
+                "spot",
+                "round"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UNKNOWN FACTOR",
+          "gram": "[C]",
+          "def": "a person or thing whose effect is difficult to predict",
+          "vi": "ẩn số, yếu tố khó đoán",
+          "ex": [
+            {
+              "en": "The new candidate is the wildcard in this election.",
+              "vi": "Ứng viên mới là ẩn số trong cuộc bầu cử này."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a symbol such as * or ? that can stand for any character when you search",
+          "vi": "ký tự đại diện (như * hoặc ?)",
+          "ex": [
+            {
+              "en": "Use the * wildcard to find all files ending in .txt.",
+              "vi": "Dùng ký tự đại diện * để tìm mọi tệp đuôi .txt."
+            }
+          ],
+          "pat": [
+            "wildcard character",
+            "wildcard search"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "unknown quantity",
+    "joker"
+  ],
+  "opp": [],
+  "note": "Viết được wildcard hoặc wild card (hai chữ). Trong game bài, \"wild card\" là lá bài có thể thay cho bất kỳ lá nào."
+}

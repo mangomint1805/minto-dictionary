@@ -1,0 +1,84 @@
+{
+  "w": "unsigned",
+  "uk": "/ʌnˈsaɪnd/",
+  "us": "/ʌnˈsaɪnd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NO SIGNATURE",
+          "def": "without a signature",
+          "vi": "chưa ký, không ký tên",
+          "ex": [
+            {
+              "en": "The contract is still unsigned.",
+              "vi": "Hợp đồng vẫn chưa được ký."
+            },
+            {
+              "en": "The police received an unsigned letter.",
+              "vi": "Cảnh sát nhận được một lá thư nặc danh không ký tên."
+            }
+          ],
+          "col": [
+            {
+              "t": "unsigned + danh từ",
+              "w": [
+                "letter",
+                "contract",
+                "agreement",
+                "note"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NO CONTRACT",
+          "def": "(of a musician or player) not having a contract with a record company or team",
+          "vi": "chưa ký hợp đồng (ca sĩ, ban nhạc, cầu thủ)",
+          "ex": [
+            {
+              "en": "The festival gives unsigned bands a chance to play.",
+              "vi": "Lễ hội cho các ban nhạc chưa có hợp đồng cơ hội biểu diễn."
+            },
+            {
+              "en": "He is an unsigned free agent.",
+              "vi": "Anh ấy là cầu thủ tự do chưa ký hợp đồng."
+            }
+          ],
+          "col": [
+            {
+              "t": "unsigned + danh từ",
+              "w": [
+                "band",
+                "artist",
+                "player",
+                "talent"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "def": "(technical) (of a number) without a plus or minus sign, so it cannot be negative",
+          "vi": "không dấu (số nguyên không âm trong lập trình)",
+          "ex": [
+            {
+              "en": "An unsigned integer cannot store negative numbers.",
+              "vi": "Số nguyên không dấu không lưu được số âm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sign (v)",
+    "signature (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "signed"
+  ],
+  "note": "Đọc ân-XAIND (g câm). Trong lập trình, unsigned int = số nguyên không dấu."
+}

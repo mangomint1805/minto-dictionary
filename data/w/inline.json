@@ -1,0 +1,75 @@
+{
+  "w": "inline",
+  "uk": "/ˈɪn.laɪn/",
+  "us": "/ˈɪn.laɪn/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN A LINE",
+          "gram": "only before noun",
+          "def": "having parts arranged in a straight line, one behind the other",
+          "vi": "xếp thẳng hàng (bánh xe, xi-lanh…)",
+          "ex": [
+            {
+              "en": "She goes inline skating in the park every Sunday.",
+              "vi": "Chủ nhật nào cô ấy cũng đi trượt patin (bánh thẳng hàng) ở công viên."
+            },
+            {
+              "en": "The car has an inline four-cylinder engine.",
+              "vi": "Chiếc xe có động cơ bốn xi-lanh thẳng hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "inline + danh từ",
+              "w": [
+                "skates",
+                "skating",
+                "engine"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "def": "included directly inside a document, text or line of code, not in a separate place",
+          "vi": "nội dòng, chèn trực tiếp (trong văn bản, code)",
+          "ex": [
+            {
+              "en": "You can add inline comments to explain the code.",
+              "vi": "Bạn có thể thêm chú thích ngay trong dòng để giải thích code."
+            },
+            {
+              "en": "The email shows the images inline instead of as attachments.",
+              "vi": "Email hiển thị ảnh ngay trong nội dung chứ không phải tệp đính kèm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "def": "directly inside a document or line, not separately",
+          "vi": "ngay trong dòng, trực tiếp trong nội dung",
+          "ex": [
+            {
+              "en": "Please reply inline so I can see your answers next to my questions.",
+              "vi": "Vui lòng trả lời xen vào ngay trong thư để tôi thấy câu trả lời cạnh từng câu hỏi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "in-line"
+  ],
+  "opp": [],
+  "note": "Inline skates = giày patin có bánh xếp thẳng một hàng (khác roller skates bánh xếp 2×2). Cũng viết in-line. Đừng nhầm với online (trực tuyến) hay in line (xếp hàng: wait in line)."
+}

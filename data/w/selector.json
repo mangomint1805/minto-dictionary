@@ -1,0 +1,75 @@
+{
+  "w": "selector",
+  "uk": "/sɪˈlek.tər/",
+  "us": "/səˈlek.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: selectors",
+      "senses": [
+        {
+          "gw": "DEVICE/CONTROL",
+          "gram": "[C]",
+          "def": "a part of a machine or a control that you use to choose a setting",
+          "vi": "nút chọn, bộ chọn (chế độ, kênh…)",
+          "ex": [
+            {
+              "en": "Turn the temperature selector to 'cold'.",
+              "vi": "Vặn nút chọn nhiệt độ sang chế độ 'lạnh'."
+            },
+            {
+              "en": "Use the gear selector to put the car in reverse.",
+              "vi": "Dùng cần số để cài số lùi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + selector",
+              "w": [
+                "gear",
+                "channel",
+                "temperature",
+                "mode"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "(UK) a person who chooses the members of a sports team",
+          "vi": "người tuyển chọn (đội tuyển thể thao)",
+          "ex": [
+            {
+              "en": "The selectors left him out of the national team.",
+              "vi": "Ban tuyển chọn đã gạt anh ấy khỏi đội tuyển quốc gia."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a pattern that chooses which parts of a web page a style rule applies to",
+          "vi": "bộ chọn (CSS selector)",
+          "ex": [
+            {
+              "en": "This CSS selector targets all the buttons on the page.",
+              "vi": "Bộ chọn CSS này áp dụng cho mọi nút trên trang."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "select (v)",
+    "selection (n)",
+    "selective (adj)"
+  ],
+  "syn": [
+    "switch",
+    "dial",
+    "picker"
+  ],
+  "opp": []
+}

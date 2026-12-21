@@ -1,0 +1,68 @@
+{
+  "w": "symmetric",
+  "uk": "/sɪˈmet.rɪk/",
+  "us": "/sɪˈmet.rɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SAME ON BOTH SIDES",
+          "def": "having two halves that are exactly the same in shape and size; symmetrical",
+          "vi": "đối xứng, cân đối",
+          "ex": [
+            {
+              "en": "A butterfly's wings are symmetric.",
+              "vi": "Cánh bướm đối xứng nhau."
+            },
+            {
+              "en": "The building has a simple, symmetric design.",
+              "vi": "Tòa nhà có thiết kế đơn giản, cân đối."
+            }
+          ]
+        },
+        {
+          "gw": "IN MATHS AND COMPUTING",
+          "def": "(technical) having a relationship or structure that stays the same when the two parts are switched, or using the same key for two processes",
+          "vi": "đối xứng (toán, tin học)",
+          "ex": [
+            {
+              "en": "Symmetric encryption uses the same key to lock and unlock data.",
+              "vi": "Mã hóa đối xứng dùng cùng một khóa để mã hóa và giải mã dữ liệu."
+            },
+            {
+              "en": "A symmetric matrix is equal to its transpose.",
+              "vi": "Ma trận đối xứng bằng với ma trận chuyển vị của nó."
+            }
+          ],
+          "col": [
+            {
+              "t": "symmetric + danh từ",
+              "w": [
+                "encryption",
+                "key",
+                "matrix",
+                "relation",
+                "distribution"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "symmetry (n)",
+    "symmetrical (adj)",
+    "asymmetric (adj)"
+  ],
+  "syn": [
+    "symmetrical",
+    "balanced"
+  ],
+  "opp": [
+    "asymmetric",
+    "asymmetrical"
+  ],
+  "note": "Symmetric và symmetrical cùng nghĩa \"đối xứng\". Văn thường hay dùng symmetrical hơn; symmetric gặp nhiều trong toán, khoa học, máy tính (symmetric encryption, symmetric matrix). Nhấn âm 2: xi-MÉT-rích."
+}

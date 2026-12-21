@@ -1,0 +1,57 @@
+{
+  "w": "diff",
+  "uk": "/dɪf/",
+  "us": "/dɪf/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: difference; cách đọc: thành từ /dɪf/",
+      "senses": [
+        {
+          "gw": "DIFFERENCE",
+          "gram": "[C or U]",
+          "def": "(informal) short for difference",
+          "vi": "sự khác nhau (cách nói tắt)",
+          "ex": [
+            {
+              "en": "What's the diff? They both cost the same.",
+              "vi": "Khác gì nhau đâu? Hai cái giá như nhau mà."
+            },
+            {
+              "en": "Same diff – just pick one.",
+              "vi": "Như nhau cả thôi – chọn đại một cái đi."
+            }
+          ],
+          "pat": [
+            "What's the diff?",
+            "same diff"
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "a file or list that shows the differences between two versions of a file or code",
+          "vi": "bản so sánh khác biệt (giữa hai phiên bản file/code)",
+          "ex": [
+            {
+              "en": "Send me the diff so I can review your changes.",
+              "vi": "Gửi mình bản diff để mình xem lại các thay đổi của bạn."
+            },
+            {
+              "en": "The diff shows that only two lines were changed.",
+              "vi": "Bản diff cho thấy chỉ có hai dòng bị sửa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "difference (n)",
+    "different (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "diff là cách nói tắt thân mật của difference, đọc như một từ /dɪf/. \"What's the diff?\" và \"same diff\" chỉ dùng khi nói chuyện hoặc nhắn tin với bạn bè, KHÔNG dùng trong bài thi hay email công việc. Trong lập trình, diff là thuật ngữ chuẩn (git diff) chỉ phần khác nhau giữa hai phiên bản."
+}

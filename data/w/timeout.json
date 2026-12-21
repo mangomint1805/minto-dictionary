@@ -1,0 +1,97 @@
+{
+  "w": "timeout",
+  "uk": "/ˈtaɪm.aʊt/",
+  "us": "/ˈtaɪm.aʊt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: timeouts",
+      "senses": [
+        {
+          "gw": "IN SPORT",
+          "gram": "[C]",
+          "def": "a short break during a game when a team stops play to rest or plan",
+          "vi": "hội ý, thời gian tạm dừng (trong thi đấu)",
+          "ex": [
+            {
+              "en": "The coach called a timeout with ten seconds left.",
+              "vi": "Huấn luyện viên xin hội ý khi còn mười giây."
+            },
+            {
+              "en": "Each team has two timeouts in each half.",
+              "vi": "Mỗi đội có hai lần hội ý mỗi hiệp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + timeout",
+              "w": [
+                "call",
+                "take",
+                "use"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SHORT BREAK",
+          "gram": "[C or U]",
+          "def": "a short period of rest from an activity",
+          "vi": "thời gian nghỉ ngắn, tạm nghỉ",
+          "ex": [
+            {
+              "en": "I need a timeout from work for a few days.",
+              "vi": "Tôi cần tạm nghỉ làm vài ngày."
+            },
+            {
+              "en": "Let's take a timeout and talk calmly.",
+              "vi": "Mình tạm dừng một chút rồi nói chuyện bình tĩnh nhé."
+            }
+          ]
+        },
+        {
+          "gw": "CHILD PUNISHMENT",
+          "gram": "[C or U]",
+          "def": "a way of punishing a child by making them stay quietly alone for a short time",
+          "vi": "phạt ngồi riêng một lúc (cách phạt trẻ con)",
+          "ex": [
+            {
+              "en": "If you hit your sister again, you'll go in timeout.",
+              "vi": "Nếu con đánh em nữa thì sẽ bị phạt ngồi riêng đấy."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C or U]",
+          "def": "the stopping of a process because it took longer than the time allowed",
+          "vi": "hết thời gian chờ (máy tính, mạng)",
+          "ex": [
+            {
+              "en": "The page failed to load because of a connection timeout.",
+              "vi": "Trang không tải được vì kết nối bị hết thời gian chờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "timeout + danh từ",
+              "w": [
+                "error",
+                "period",
+                "setting"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "break",
+    "pause",
+    "rest"
+  ],
+  "opp": [],
+  "note": "Viết được timeout, time-out hoặc time out (danh từ). Động từ thì tách: The request timed out (máy) = hết thời gian chờ. Lưu ý \"take time out\" (dành thời gian nghỉ) cũng rất hay gặp."
+}

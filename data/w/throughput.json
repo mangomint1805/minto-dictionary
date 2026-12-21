@@ -1,0 +1,58 @@
+{
+  "w": "throughput",
+  "uk": "/ˈθruː.pʊt/",
+  "us": "/ˈθruː.pʊt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "AMOUNT DONE",
+          "gram": "[C or U]",
+          "def": "the amount of work, products, data, etc. that a system, machine or organization can deal with in a period of time",
+          "vi": "năng suất xử lý, lưu lượng (hàng hoá, dữ liệu…)",
+          "ex": [
+            {
+              "en": "The new machines doubled the factory's throughput.",
+              "vi": "Máy móc mới giúp năng suất của nhà máy tăng gấp đôi."
+            },
+            {
+              "en": "The port handles a throughput of two million containers a year.",
+              "vi": "Cảng xử lý lưu lượng hai triệu công-te-nơ mỗi năm."
+            },
+            {
+              "en": "Network throughput drops when many users are online.",
+              "vi": "Lưu lượng mạng giảm khi có nhiều người dùng trực tuyến."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + throughput",
+              "w": [
+                "increase",
+                "improve",
+                "boost",
+                "measure"
+              ]
+            },
+            {
+              "t": "Tính từ/danh từ + throughput",
+              "w": [
+                "high",
+                "data",
+                "network"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "output",
+    "capacity"
+  ],
+  "opp": [],
+  "note": "Từ chuyên môn trong sản xuất, logistics và CNTT. Khác output (sản lượng làm ra): throughput nhấn vào lượng đi qua/được xử lý trong một khoảng thời gian."
+}
