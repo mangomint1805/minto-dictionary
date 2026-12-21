@@ -61,7 +61,9 @@ if (fs.existsSync(UF)) {
       if (!h) { const lem = part.split(' ').map(t => FORMS[t] || t).join(' '); h = head(lem); }
       if (h) { out.push(h); continue; }
       // cụm chưa có mục riêng: gắn vào các từ chính (bỏ từ bậc A1 cho khỏi nhiễu)
-      part.split(' ').forEach(t => { if (STOP.has(t)) return; const k = head(t); if (k && !/^A1/.test(LVL[k])) out.push(k); });
+      // nếu mọi từ chính đều bậc A1 thì vẫn gắn vào chúng (watch TV → watch, tv)
+      const ks = part.split(' ').filter(t => !STOP.has(t)).map(head).filter(Boolean), hard = ks.filter(k => !/^A1/.test(LVL[k]));
+      (hard.length ? hard : ks).forEach(k => out.push(k));
     }
     return [...new Set(out)];
   }
