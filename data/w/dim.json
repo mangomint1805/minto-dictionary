@@ -54,6 +54,17 @@
               "en": "We could see the dim shape of a ship in the fog.",
               "vi": "Chúng tôi thấy lờ mờ hình dáng con tàu trong sương."
             }
+          ],
+          "col": [
+            {
+              "t": "dim + danh từ",
+              "w": [
+                "memory",
+                "recollection",
+                "outline",
+                "shape"
+              ]
+            }
           ]
         },
         {
@@ -69,6 +80,17 @@
             {
               "en": "Hopes of finding more survivors are growing dim.",
               "vi": "Hy vọng tìm thêm người sống sót ngày càng mong manh."
+            }
+          ],
+          "col": [
+            {
+              "t": "dim + danh từ",
+              "w": [
+                "chance",
+                "hope",
+                "prospects",
+                "view"
+              ]
             }
           ]
         },
@@ -116,6 +138,24 @@
             {
               "en": "Nothing could dim her enthusiasm.",
               "vi": "Không gì có thể làm giảm sự nhiệt tình của cô ấy."
+            }
+          ],
+          "col": [
+            {
+              "t": "dim + danh từ",
+              "w": [
+                "the lights",
+                "the headlights",
+                "the screen"
+              ]
+            },
+            {
+              "t": "danh từ + dim",
+              "w": [
+                "the lights",
+                "hope",
+                "enthusiasm"
+              ]
             }
           ]
         }

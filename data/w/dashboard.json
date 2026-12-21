@@ -23,6 +23,19 @@
               "en": "He left his sunglasses on the dashboard.",
               "vi": "Anh ấy để quên kính râm trên táp-lô."
             }
+          ],
+          "pat": [
+            "on the dashboard"
+          ],
+          "col": [
+            {
+              "t": "dashboard + danh từ",
+              "w": [
+                "camera",
+                "light",
+                "display"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +52,26 @@
             {
               "en": "You can track your orders on the customer dashboard.",
               "vi": "Bạn có thể theo dõi đơn hàng trên trang quản lý của khách hàng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + dashboard",
+              "w": [
+                "check",
+                "create",
+                "build",
+                "open"
+              ]
+            },
+            {
+              "t": "Danh từ + dashboard",
+              "w": [
+                "sales",
+                "admin",
+                "user",
+                "project"
+              ]
             }
           ]
         }

@@ -83,6 +83,21 @@
               "en": "The teacher dismissed the class early.",
               "vi": "Cô giáo cho lớp về sớm."
             }
+          ],
+          "pat": [
+            "dismiss sb",
+            "be dismissed early"
+          ],
+          "col": [
+            {
+              "t": "dismiss + danh từ",
+              "w": [
+                "the class",
+                "the students",
+                "the staff",
+                "the jury"
+              ]
+            }
           ]
         },
         {
@@ -95,6 +110,21 @@
             {
               "en": "The case was dismissed for lack of evidence.",
               "vi": "Vụ án bị bác vì thiếu bằng chứng."
+            }
+          ],
+          "pat": [
+            "have a case dismissed"
+          ],
+          "col": [
+            {
+              "t": "dismiss + danh từ",
+              "w": [
+                "a case",
+                "a charge",
+                "a claim",
+                "an appeal",
+                "a lawsuit"
+              ]
             }
           ]
         }

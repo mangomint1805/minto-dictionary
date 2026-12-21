@@ -58,6 +58,16 @@
               "en": "Drivers should expect detours on Main Street this weekend.",
               "vi": "Tài xế nên lưu ý sẽ có đường tránh trên đường Main cuối tuần này."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + detour",
+              "w": [
+                "follow",
+                "take",
+                "set up"
+              ]
+            }
           ]
         }
       ]
@@ -81,6 +91,10 @@
               "en": "We detoured through the mountains to avoid the city traffic.",
               "vi": "Chúng tôi đi vòng qua núi để tránh kẹt xe trong thành phố."
             }
+          ],
+          "pat": [
+            "detour around/through sth",
+            "detour traffic"
           ]
         }
       ]

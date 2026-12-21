@@ -27,6 +27,17 @@
               "en": "The building is a tall glass cylinder.",
               "vi": "Tòa nhà là một khối trụ bằng kính cao vút."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + cylinder",
+              "w": [
+                "solid",
+                "hollow",
+                "metal",
+                "glass"
+              ]
+            }
           ]
         },
         {
@@ -71,6 +82,9 @@
               "en": "One of the cylinders was damaged.",
               "vi": "Một trong các xi-lanh đã bị hỏng."
             }
+          ],
+          "pat": [
+            "a four-cylinder/six-cylinder engine"
           ]
         }
       ],

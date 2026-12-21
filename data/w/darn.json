@@ -42,6 +42,9 @@
               "en": "The darn car won't start.",
               "vi": "Cái xe khỉ gió không chịu nổ máy."
             }
+          ],
+          "pat": [
+            "the/this darn + noun"
           ]
         }
       ]
@@ -63,6 +66,17 @@
               "en": "You know darn well what you did.",
               "vi": "Cậu thừa biết mình đã làm gì mà."
             }
+          ],
+          "col": [
+            {
+              "t": "darn + tính từ/trạng từ",
+              "w": [
+                "good",
+                "sure",
+                "well",
+                "hard"
+              ]
+            }
           ]
         }
       ]
@@ -81,6 +95,16 @@
             {
               "en": "My grandmother used to darn our socks.",
               "vi": "Bà tôi ngày xưa hay mạng tất cho chúng tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "darn + danh từ",
+              "w": [
+                "socks",
+                "a hole",
+                "a sweater"
+              ]
             }
           ]
         }

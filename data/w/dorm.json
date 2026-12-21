@@ -15,12 +15,29 @@
           "def": "(informal, especially US) a building at a college or university where students live",
           "vi": "ký túc xá",
           "ex": [
-            { "en": "In my first year, I lived in a dorm on campus.", "vi": "Năm nhất, tôi sống trong ký túc xá trong khuôn viên trường." },
-            { "en": "The dorm has a shared kitchen on every floor.", "vi": "Ký túc xá có bếp chung ở mỗi tầng." },
-            { "en": "My dorm room is small but cheap.", "vi": "Phòng ký túc xá của tôi nhỏ nhưng rẻ." }
+            {
+              "en": "In my first year, I lived in a dorm on campus.",
+              "vi": "Năm nhất, tôi sống trong ký túc xá trong khuôn viên trường."
+            },
+            {
+              "en": "The dorm has a shared kitchen on every floor.",
+              "vi": "Ký túc xá có bếp chung ở mỗi tầng."
+            },
+            {
+              "en": "My dorm room is small but cheap.",
+              "vi": "Phòng ký túc xá của tôi nhỏ nhưng rẻ."
+            }
           ],
           "col": [
-            { "t": "dorm + danh từ", "w": ["room", "life", "mate", "building"] }
+            {
+              "t": "dorm + danh từ",
+              "w": [
+                "room",
+                "life",
+                "mate",
+                "building"
+              ]
+            }
           ]
         },
         {
@@ -30,15 +47,38 @@
           "def": "(informal) a large room with several beds, for example in a hostel or boarding school",
           "vi": "phòng ngủ tập thể (ở nhà nghỉ, trường nội trú)",
           "ex": [
-            { "en": "A bed in a six-person dorm costs $10 a night.", "vi": "Một giường trong phòng tập thể sáu người giá 10 đô một đêm." },
-            { "en": "The hostel has private rooms and mixed dorms.", "vi": "Nhà nghỉ có phòng riêng và phòng tập thể nam nữ chung." }
+            {
+              "en": "A bed in a six-person dorm costs $10 a night.",
+              "vi": "Một giường trong phòng tập thể sáu người giá 10 đô một đêm."
+            },
+            {
+              "en": "The hostel has private rooms and mixed dorms.",
+              "vi": "Nhà nghỉ có phòng riêng và phòng tập thể nam nữ chung."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + dorm",
+              "w": [
+                "mixed",
+                "female-only",
+                "eight-bed",
+                "shared"
+              ]
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["dormitory (n)"],
-  "syn": ["dormitory", "hall of residence (Anh-Anh)", "residence hall (Anh-Mỹ)"],
+  "fam": [
+    "dormitory (n)"
+  ],
+  "syn": [
+    "dormitory",
+    "hall of residence (Anh-Anh)",
+    "residence hall (Anh-Mỹ)"
+  ],
   "opp": [],
   "note": "dorm là dạng nói tắt, thân mật của dormitory. Trong văn viết trang trọng (IELTS Writing), nên dùng dormitory hoặc student accommodation."
 }

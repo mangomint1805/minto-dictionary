@@ -23,6 +23,21 @@
               "en": "The army was defeated in battle.",
               "vi": "Đội quân bị đánh bại trong trận chiến."
             }
+          ],
+          "pat": [
+            "defeat sb by + score",
+            "be defeated by sb"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + defeat",
+              "w": [
+                "narrowly",
+                "easily",
+                "heavily",
+                "comfortably"
+              ]
+            }
           ]
         },
         {
@@ -35,6 +50,20 @@
             {
               "en": "The proposal was defeated in parliament.",
               "vi": "Đề xuất bị quốc hội bác bỏ."
+            }
+          ],
+          "pat": [
+            "be defeated"
+          ],
+          "col": [
+            {
+              "t": "defeat + danh từ",
+              "w": [
+                "bill",
+                "proposal",
+                "motion",
+                "plan"
+              ]
             }
           ]
         },
@@ -49,6 +78,10 @@
               "en": "This crossword has defeated me.",
               "vi": "Ô chữ này làm tôi bó tay."
             }
+          ],
+          "pat": [
+            "sth defeats sb",
+            "it defeats me why/how…"
           ]
         }
       ]
