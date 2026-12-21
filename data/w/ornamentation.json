@@ -2,7 +2,6 @@
   "w": "ornamentation",
   "uk": "/ˌɔː.nə.menˈteɪ.ʃən/",
   "us": "/ˌɔːr.nə.menˈteɪ.ʃən/",
-  "lv": "C2",
   "entries": [
     {
       "pos": "noun",
@@ -10,22 +9,43 @@
       "senses": [
         {
           "gw": "DECORATION",
-          "lv": "C2",
           "gram": "[U]",
           "def": "decoration that is added to something such as a building, piece of furniture or clothing to make it look more attractive",
           "vi": "sự trang trí, phần trang trí, hoa văn",
           "ex": [
-            { "en": "The modern building has clean lines and very little ornamentation.", "vi": "Tòa nhà hiện đại có đường nét gọn gàng và rất ít chi tiết trang trí." },
-            { "en": "The temple is famous for the rich ornamentation on its roof.", "vi": "Ngôi đền nổi tiếng với phần trang trí cầu kỳ trên mái." }
+            {
+              "en": "The modern building has clean lines and very little ornamentation.",
+              "vi": "Tòa nhà hiện đại có đường nét gọn gàng và rất ít chi tiết trang trí."
+            },
+            {
+              "en": "The temple is famous for the rich ornamentation on its roof.",
+              "vi": "Ngôi đền nổi tiếng với phần trang trí cầu kỳ trên mái."
+            }
           ],
           "col": [
-            { "t": "Tính từ + ornamentation", "w": ["elaborate", "rich", "simple", "little"] }
+            {
+              "t": "Tính từ + ornamentation",
+              "w": [
+                "elaborate",
+                "rich",
+                "simple",
+                "little"
+              ]
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["ornament (n, v)", "ornamental (adj)", "ornate (adj)"],
-  "syn": ["decoration", "embellishment", "adornment"],
+  "fam": [
+    "ornament (n, v)",
+    "ornamental (adj)",
+    "ornate (adj)"
+  ],
+  "syn": [
+    "decoration",
+    "embellishment",
+    "adornment"
+  ],
   "opp": []
 }

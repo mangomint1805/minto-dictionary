@@ -2,30 +2,54 @@
   "w": "outermost",
   "uk": "/ˈaʊ.tə.məʊst/",
   "us": "/ˈaʊ.t̬ɚ.moʊst/",
-  "lv": "C2",
   "entries": [
     {
       "pos": "adjective",
       "senses": [
         {
           "gw": "FURTHEST OUT",
-          "lv": "C2",
           "gram": "only before noun",
           "def": "furthest from the centre or furthest out",
           "vi": "ngoài cùng, xa trung tâm nhất",
           "ex": [
-            { "en": "Remove the outermost leaves of the cabbage before cooking.", "vi": "Bỏ những lá ngoài cùng của bắp cải trước khi nấu." },
-            { "en": "Neptune is the outermost planet in our solar system.", "vi": "Sao Hải Vương là hành tinh xa nhất trong hệ Mặt Trời của chúng ta." },
-            { "en": "The outermost islands are only reachable by boat.", "vi": "Những hòn đảo ngoài cùng chỉ có thể đến bằng thuyền." }
+            {
+              "en": "Remove the outermost leaves of the cabbage before cooking.",
+              "vi": "Bỏ những lá ngoài cùng của bắp cải trước khi nấu."
+            },
+            {
+              "en": "Neptune is the outermost planet in our solar system.",
+              "vi": "Sao Hải Vương là hành tinh xa nhất trong hệ Mặt Trời của chúng ta."
+            },
+            {
+              "en": "The outermost islands are only reachable by boat.",
+              "vi": "Những hòn đảo ngoài cùng chỉ có thể đến bằng thuyền."
+            }
           ],
           "col": [
-            { "t": "outermost + danh từ", "w": ["layer", "edge", "ring", "planet", "islands"] }
+            {
+              "t": "outermost + danh từ",
+              "w": [
+                "layer",
+                "edge",
+                "ring",
+                "planet",
+                "islands"
+              ]
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["outer (adj)", "out (adv)"],
-  "syn": ["outmost", "furthest"],
-  "opp": ["innermost"]
+  "fam": [
+    "outer (adj)",
+    "out (adv)"
+  ],
+  "syn": [
+    "outmost",
+    "furthest"
+  ],
+  "opp": [
+    "innermost"
+  ]
 }

@@ -2,7 +2,6 @@
   "w": "orientate",
   "uk": "/ˈɔː.ri.ən.teɪt/",
   "us": "/ˈɔːr.i.ən.teɪt/",
-  "lv": "C2",
   "entries": [
     {
       "pos": "verb",
@@ -10,33 +9,56 @@
       "senses": [
         {
           "gw": "AIM AT",
-          "lv": "C2",
           "gram": "[T usually passive]",
           "def": "(Anh-Anh) to make something suitable for a particular group of people or a particular purpose; to orient",
           "vi": "hướng (cái gì) vào, định hướng",
           "ex": [
-            { "en": "The magazine is orientated towards young professionals.", "vi": "Tạp chí này hướng đến những người trẻ đi làm." },
-            { "en": "Our training is orientated to the needs of small businesses.", "vi": "Chương trình đào tạo của chúng tôi được định hướng theo nhu cầu của doanh nghiệp nhỏ." }
+            {
+              "en": "The magazine is orientated towards young professionals.",
+              "vi": "Tạp chí này hướng đến những người trẻ đi làm."
+            },
+            {
+              "en": "Our training is orientated to the needs of small businesses.",
+              "vi": "Chương trình đào tạo của chúng tôi được định hướng theo nhu cầu của doanh nghiệp nhỏ."
+            }
           ],
-          "pat": ["be orientated to/towards sth"]
+          "pat": [
+            "be orientated to/towards sth"
+          ]
         },
         {
           "gw": "FIND POSITION",
-          "lv": "C2",
           "gram": "[T]",
           "def": "(Anh-Anh) to find out where you are, or to get used to a new place or situation",
           "vi": "định hướng, xác định vị trí; làm quen (với nơi mới)",
           "ex": [
-            { "en": "New students get a tour to help them orientate themselves.", "vi": "Sinh viên mới được dẫn đi tham quan để giúp họ làm quen với trường." },
-            { "en": "He stopped at the corner to orientate himself.", "vi": "Anh ấy dừng lại ở góc đường để định hướng." }
+            {
+              "en": "New students get a tour to help them orientate themselves.",
+              "vi": "Sinh viên mới được dẫn đi tham quan để giúp họ làm quen với trường."
+            },
+            {
+              "en": "He stopped at the corner to orientate himself.",
+              "vi": "Anh ấy dừng lại ở góc đường để định hướng."
+            }
           ],
-          "pat": ["orientate yourself"]
+          "pat": [
+            "orientate yourself"
+          ]
         }
       ]
     }
   ],
-  "fam": ["orient (v)", "orientation (n)", "oriented (adj)", "disorientated (adj)"],
-  "syn": ["orient", "direct", "adjust"],
+  "fam": [
+    "orient (v)",
+    "orientation (n)",
+    "oriented (adj)",
+    "disorientated (adj)"
+  ],
+  "syn": [
+    "orient",
+    "direct",
+    "adjust"
+  ],
   "opp": [],
   "note": "orientate (Anh-Anh) và orient (Anh-Mỹ và cả Anh-Anh) có cùng nghĩa. Tính từ cũng có hai dạng: orientated = oriented (customer-orientated = customer-oriented)."
 }

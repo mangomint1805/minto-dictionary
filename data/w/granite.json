@@ -2,7 +2,6 @@
   "w": "granite",
   "uk": "/ˈɡræn.ɪt/",
   "us": "/ˈɡræn.ɪt/",
-  "lv": "C2",
   "entries": [
     {
       "pos": "noun",
@@ -10,17 +9,34 @@
       "senses": [
         {
           "gw": "ROCK",
-          "lv": "C2",
           "gram": "[U]",
           "def": "a very hard grey, pink or black rock, often used for buildings and kitchen surfaces",
           "vi": "đá granite, đá hoa cương",
           "ex": [
-            { "en": "The kitchen has black granite worktops.", "vi": "Nhà bếp có mặt bàn bằng đá hoa cương đen." },
-            { "en": "The old bank building is made of granite.", "vi": "Tòa nhà ngân hàng cũ được xây bằng đá granite." },
-            { "en": "The mountains here are mostly granite.", "vi": "Núi ở đây phần lớn là đá granite." }
+            {
+              "en": "The kitchen has black granite worktops.",
+              "vi": "Nhà bếp có mặt bàn bằng đá hoa cương đen."
+            },
+            {
+              "en": "The old bank building is made of granite.",
+              "vi": "Tòa nhà ngân hàng cũ được xây bằng đá granite."
+            },
+            {
+              "en": "The mountains here are mostly granite.",
+              "vi": "Núi ở đây phần lớn là đá granite."
+            }
           ],
           "col": [
-            { "t": "granite + danh từ", "w": ["countertop", "worktop", "floor", "block", "statue"] }
+            {
+              "t": "granite + danh từ",
+              "w": [
+                "countertop",
+                "worktop",
+                "floor",
+                "block",
+                "statue"
+              ]
+            }
           ]
         }
       ]

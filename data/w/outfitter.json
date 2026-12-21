@@ -2,7 +2,6 @@
   "w": "outfitter",
   "uk": "/ˈaʊtˌfɪt.ər/",
   "us": "/ˈaʊtˌfɪt̬.ɚ/",
-  "lv": "C2",
   "entries": [
     {
       "pos": "noun",
@@ -10,33 +9,56 @@
       "senses": [
         {
           "gw": "EQUIPMENT SHOP",
-          "lv": "C2",
           "gram": "[C]",
           "def": "a shop or company that sells or rents equipment and clothes for a particular activity, especially outdoor activities such as camping or fishing",
           "vi": "cửa hàng/công ty bán hoặc cho thuê đồ dùng (dã ngoại, câu cá…)",
           "ex": [
-            { "en": "We rented our tents and boots from a local outfitter.", "vi": "Chúng tôi thuê lều và giày ở một cửa hàng đồ dã ngoại địa phương." },
-            { "en": "The outfitter also organizes guided fishing trips.", "vi": "Công ty bán đồ dã ngoại này còn tổ chức các chuyến câu cá có hướng dẫn viên." }
+            {
+              "en": "We rented our tents and boots from a local outfitter.",
+              "vi": "Chúng tôi thuê lều và giày ở một cửa hàng đồ dã ngoại địa phương."
+            },
+            {
+              "en": "The outfitter also organizes guided fishing trips.",
+              "vi": "Công ty bán đồ dã ngoại này còn tổ chức các chuyến câu cá có hướng dẫn viên."
+            }
           ],
           "col": [
-            { "t": "Danh từ + outfitter", "w": ["outdoor", "camping", "fishing", "adventure"] }
+            {
+              "t": "Danh từ + outfitter",
+              "w": [
+                "outdoor",
+                "camping",
+                "fishing",
+                "adventure"
+              ]
+            }
           ]
         },
         {
           "gw": "CLOTHES SHOP",
-          "lv": "C2",
           "gram": "[C]",
           "def": "(Anh-Anh, old-fashioned) a shop that sells men's clothes",
           "vi": "cửa hàng quần áo nam (cách nói cũ)",
           "ex": [
-            { "en": "My grandfather bought all his suits from the same gentlemen's outfitter.", "vi": "Ông tôi mua tất cả com-lê ở cùng một cửa hàng quần áo nam." },
-            { "en": "The old outfitter on the high street closed last year.", "vi": "Cửa hàng quần áo nam lâu đời trên phố chính đã đóng cửa năm ngoái." }
+            {
+              "en": "My grandfather bought all his suits from the same gentlemen's outfitter.",
+              "vi": "Ông tôi mua tất cả com-lê ở cùng một cửa hàng quần áo nam."
+            },
+            {
+              "en": "The old outfitter on the high street closed last year.",
+              "vi": "Cửa hàng quần áo nam lâu đời trên phố chính đã đóng cửa năm ngoái."
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["outfit (n, v)"],
-  "syn": ["supplier", "store"],
+  "fam": [
+    "outfit (n, v)"
+  ],
+  "syn": [
+    "supplier",
+    "store"
+  ],
   "opp": []
 }

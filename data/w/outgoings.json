@@ -2,7 +2,6 @@
   "w": "outgoings",
   "uk": "/ˈaʊtˌɡəʊ.ɪŋz/",
   "us": "/ˈaʊtˌɡoʊ.ɪŋz/",
-  "lv": "C1",
   "entries": [
     {
       "pos": "noun",
@@ -10,25 +9,60 @@
       "senses": [
         {
           "gw": "MONEY SPENT",
-          "lv": "C1",
           "gram": "[plural]",
           "def": "(Anh-Anh) the amounts of money that you must spend regularly, for example on rent, bills and food",
           "vi": "các khoản chi tiêu, khoản chi (đều đặn)",
           "ex": [
-            { "en": "Our monthly outgoings are higher than our income.", "vi": "Các khoản chi hằng tháng của chúng tôi cao hơn thu nhập." },
-            { "en": "Make a list of your outgoings to see where your money goes.", "vi": "Hãy lập danh sách các khoản chi để biết tiền của bạn đi đâu." },
-            { "en": "The business needs to cut its outgoings by 10%.", "vi": "Doanh nghiệp cần cắt giảm 10% chi phí." }
+            {
+              "en": "Our monthly outgoings are higher than our income.",
+              "vi": "Các khoản chi hằng tháng của chúng tôi cao hơn thu nhập."
+            },
+            {
+              "en": "Make a list of your outgoings to see where your money goes.",
+              "vi": "Hãy lập danh sách các khoản chi để biết tiền của bạn đi đâu."
+            },
+            {
+              "en": "The business needs to cut its outgoings by 10%.",
+              "vi": "Doanh nghiệp cần cắt giảm 10% chi phí."
+            }
           ],
           "col": [
-            { "t": "Tính từ + outgoings", "w": ["monthly", "regular", "household", "total"] },
-            { "t": "Động từ + outgoings", "w": ["reduce", "cut", "cover", "meet"] }
+            {
+              "t": "Tính từ + outgoings",
+              "w": [
+                "monthly",
+                "regular",
+                "household",
+                "total"
+              ]
+            },
+            {
+              "t": "Động từ + outgoings",
+              "w": [
+                "reduce",
+                "cut",
+                "cover",
+                "meet"
+              ]
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["outgoing (adj)", "go out (phrasal verb)"],
-  "syn": ["expenses", "expenditure", "costs", "spending"],
-  "opp": ["income", "earnings"],
+  "fam": [
+    "outgoing (adj)",
+    "go out (phrasal verb)"
+  ],
+  "syn": [
+    "expenses",
+    "expenditure",
+    "costs",
+    "spending"
+  ],
+  "opp": [
+    "income",
+    "earnings"
+  ],
   "note": "outgoings luôn ở số nhiều và dùng chủ yếu trong Anh-Anh; Anh-Mỹ thường nói expenses. Không nhầm với tính từ outgoing (hòa đồng, cởi mở)."
 }

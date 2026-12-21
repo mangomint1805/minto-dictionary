@@ -2,7 +2,7 @@
   "w": "outing",
   "uk": "/ˈaʊ.tɪŋ/",
   "us": "/ˈaʊ.t̬ɪŋ/",
-  "lv": "B2",
+  "lv": "C1",
   "entries": [
     {
       "pos": "noun",
@@ -10,37 +10,79 @@
       "senses": [
         {
           "gw": "TRIP",
-          "lv": "B2",
+          "lv": "C1",
           "gram": "[C]",
           "def": "a short trip that a group of people make for pleasure or to learn something, usually for one day or part of a day",
           "vi": "chuyến đi chơi, buổi dã ngoại, chuyến tham quan (ngắn)",
           "ex": [
-            { "en": "The company organizes a staff outing to the beach every summer.", "vi": "Mỗi mùa hè, công ty đều tổ chức chuyến đi chơi biển cho nhân viên." },
-            { "en": "The children went on a school outing to the science museum.", "vi": "Bọn trẻ đã đi tham quan bảo tàng khoa học cùng trường." },
-            { "en": "A trip to the cinema is a nice family outing.", "vi": "Đi xem phim là một buổi đi chơi gia đình thú vị." }
+            {
+              "en": "The company organizes a staff outing to the beach every summer.",
+              "vi": "Mỗi mùa hè, công ty đều tổ chức chuyến đi chơi biển cho nhân viên."
+            },
+            {
+              "en": "The children went on a school outing to the science museum.",
+              "vi": "Bọn trẻ đã đi tham quan bảo tàng khoa học cùng trường."
+            },
+            {
+              "en": "A trip to the cinema is a nice family outing.",
+              "vi": "Đi xem phim là một buổi đi chơi gia đình thú vị."
+            }
           ],
-          "pat": ["an outing to sth", "go on an outing"],
+          "pat": [
+            "an outing to sth",
+            "go on an outing"
+          ],
           "col": [
-            { "t": "Danh từ/Tính từ + outing", "w": ["school", "family", "company", "staff", "day"] },
-            { "t": "Động từ + outing", "w": ["go on", "organize", "plan", "enjoy"] }
+            {
+              "t": "Danh từ/Tính từ + outing",
+              "w": [
+                "school",
+                "family",
+                "company",
+                "staff",
+                "day"
+              ]
+            },
+            {
+              "t": "Động từ + outing",
+              "w": [
+                "go on",
+                "organize",
+                "plan",
+                "enjoy"
+              ]
+            }
           ]
         },
         {
           "gw": "IN COMPETITION",
-          "lv": "C2",
           "gram": "[C]",
           "def": "an occasion when a person or team takes part in a game, race or other event",
           "vi": "lần ra sân, lần thi đấu, lần xuất hiện",
           "ex": [
-            { "en": "The young player scored in his first outing for the national team.", "vi": "Cầu thủ trẻ đã ghi bàn trong lần đầu ra sân cho đội tuyển quốc gia." },
-            { "en": "This is the singer's second outing on a big festival stage.", "vi": "Đây là lần thứ hai ca sĩ này biểu diễn trên sân khấu lễ hội lớn." }
+            {
+              "en": "The young player scored in his first outing for the national team.",
+              "vi": "Cầu thủ trẻ đã ghi bàn trong lần đầu ra sân cho đội tuyển quốc gia."
+            },
+            {
+              "en": "This is the singer's second outing on a big festival stage.",
+              "vi": "Đây là lần thứ hai ca sĩ này biểu diễn trên sân khấu lễ hội lớn."
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["out (adv)", "go out (phrasal verb)"],
-  "syn": ["trip", "excursion", "day out", "jaunt"],
+  "fam": [
+    "out (adv)",
+    "go out (phrasal verb)"
+  ],
+  "syn": [
+    "trip",
+    "excursion",
+    "day out",
+    "jaunt"
+  ],
   "opp": [],
   "note": "outing là chuyến đi chơi NGẮN (thường trong ngày), không dùng cho kỳ du lịch dài ngày (trip, holiday, vacation)."
 }

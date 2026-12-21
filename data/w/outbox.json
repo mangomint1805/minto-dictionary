@@ -2,7 +2,6 @@
   "w": "outbox",
   "uk": "/ˈaʊt.bɒks/",
   "us": "/ˈaʊt.bɑːks/",
-  "lv": "B2",
   "entries": [
     {
       "pos": "noun",
@@ -10,31 +9,47 @@
       "senses": [
         {
           "gw": "EMAIL",
-          "lv": "B2",
           "gram": "[C]",
           "def": "the place on a computer or phone where emails are kept while they are waiting to be sent",
           "vi": "hộp thư đi (thư chờ gửi)",
           "ex": [
-            { "en": "My email is still in the outbox because the internet is down.", "vi": "Email của tôi vẫn nằm trong hộp thư đi vì mất mạng." },
-            { "en": "Check your outbox to make sure the report was sent.", "vi": "Hãy kiểm tra hộp thư đi để chắc chắn bản báo cáo đã được gửi." }
+            {
+              "en": "My email is still in the outbox because the internet is down.",
+              "vi": "Email của tôi vẫn nằm trong hộp thư đi vì mất mạng."
+            },
+            {
+              "en": "Check your outbox to make sure the report was sent.",
+              "vi": "Hãy kiểm tra hộp thư đi để chắc chắn bản báo cáo đã được gửi."
+            }
           ]
         },
         {
           "gw": "ON A DESK",
-          "lv": "C1",
           "gram": "[C]",
           "def": "(Anh-Mỹ) a container on a desk for letters and documents that have been dealt with and are ready to be sent or taken away",
           "vi": "khay đựng giấy tờ đã xử lý (chờ chuyển đi)",
           "ex": [
-            { "en": "Put the signed contracts in my outbox, please.", "vi": "Làm ơn để các hợp đồng đã ký vào khay giấy tờ đi của tôi." },
-            { "en": "Her outbox was full by the end of the day.", "vi": "Đến cuối ngày, khay giấy tờ đã xử lý của cô ấy đã đầy." }
+            {
+              "en": "Put the signed contracts in my outbox, please.",
+              "vi": "Làm ơn để các hợp đồng đã ký vào khay giấy tờ đi của tôi."
+            },
+            {
+              "en": "Her outbox was full by the end of the day.",
+              "vi": "Đến cuối ngày, khay giấy tờ đã xử lý của cô ấy đã đầy."
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["inbox (n)"],
-  "syn": ["out tray (Anh-Anh)"],
-  "opp": ["inbox"],
+  "fam": [
+    "inbox (n)"
+  ],
+  "syn": [
+    "out tray (Anh-Anh)"
+  ],
+  "opp": [
+    "inbox"
+  ],
   "note": "outbox chứa thư CHỜ gửi; thư đã gửi đi rồi nằm trong \"Sent\" (sent items/sent folder)."
 }

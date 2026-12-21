@@ -2,7 +2,6 @@
   "w": "orthodoxy",
   "uk": "/ˈɔː.θə.dɒk.si/",
   "us": "/ˈɔːr.θə.dɑːk.si/",
-  "lv": "C2",
   "entries": [
     {
       "pos": "noun",
@@ -10,34 +9,70 @@
       "senses": [
         {
           "gw": "ACCEPTED IDEAS",
-          "lv": "C2",
           "gram": "[C or U]",
           "def": "an idea or set of ideas that most people accept as correct, or the fact of following these ideas",
           "vi": "quan điểm chính thống, tư tưởng được thừa nhận",
           "ex": [
-            { "en": "The scientist challenged the orthodoxy of his time.", "vi": "Nhà khoa học đã thách thức quan điểm chính thống thời bấy giờ." },
-            { "en": "Working from home was once unusual, but now it is almost an orthodoxy.", "vi": "Làm việc tại nhà từng là điều lạ, nhưng nay gần như đã thành quan niệm phổ biến." }
+            {
+              "en": "The scientist challenged the orthodoxy of his time.",
+              "vi": "Nhà khoa học đã thách thức quan điểm chính thống thời bấy giờ."
+            },
+            {
+              "en": "Working from home was once unusual, but now it is almost an orthodoxy.",
+              "vi": "Làm việc tại nhà từng là điều lạ, nhưng nay gần như đã thành quan niệm phổ biến."
+            }
           ],
           "col": [
-            { "t": "Động từ + orthodoxy", "w": ["challenge", "question", "accept", "follow"] },
-            { "t": "Tính từ + orthodoxy", "w": ["economic", "political", "current", "prevailing"] }
+            {
+              "t": "Động từ + orthodoxy",
+              "w": [
+                "challenge",
+                "question",
+                "accept",
+                "follow"
+              ]
+            },
+            {
+              "t": "Tính từ + orthodoxy",
+              "w": [
+                "economic",
+                "political",
+                "current",
+                "prevailing"
+              ]
+            }
           ]
         },
         {
           "gw": "RELIGION",
-          "lv": "C2",
           "gram": "[U]",
           "def": "the traditional beliefs of a religion, or the fact of following them strictly",
           "vi": "tính chính thống (tôn giáo), giáo lý truyền thống",
           "ex": [
-            { "en": "The village is known for its religious orthodoxy.", "vi": "Ngôi làng nổi tiếng giữ đạo rất chính thống." },
-            { "en": "Some young members have moved away from strict orthodoxy.", "vi": "Một số thành viên trẻ đã dần xa rời giáo lý truyền thống khắt khe." }
+            {
+              "en": "The village is known for its religious orthodoxy.",
+              "vi": "Ngôi làng nổi tiếng giữ đạo rất chính thống."
+            },
+            {
+              "en": "Some young members have moved away from strict orthodoxy.",
+              "vi": "Một số thành viên trẻ đã dần xa rời giáo lý truyền thống khắt khe."
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["orthodox (adj)", "unorthodox (adj)"],
-  "syn": ["convention", "tradition", "doctrine"],
-  "opp": ["unorthodoxy", "heresy"]
+  "fam": [
+    "orthodox (adj)",
+    "unorthodox (adj)"
+  ],
+  "syn": [
+    "convention",
+    "tradition",
+    "doctrine"
+  ],
+  "opp": [
+    "unorthodoxy",
+    "heresy"
+  ]
 }

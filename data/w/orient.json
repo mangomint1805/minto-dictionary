@@ -2,7 +2,6 @@
   "w": "orient",
   "uk": "/ˈɔː.ri.ent/",
   "us": "/ˈɔːr.i.ent/",
-  "lv": "C1",
   "entries": [
     {
       "pos": "verb",
@@ -10,27 +9,42 @@
       "senses": [
         {
           "gw": "AIM AT",
-          "lv": "C1",
           "gram": "[T usually passive]",
           "def": "to design or direct something so that it is suitable for a particular group of people or a particular purpose",
           "vi": "hướng (cái gì) vào, định hướng (cho ai/mục đích gì)",
           "ex": [
-            { "en": "The course is oriented towards students who want to work abroad.", "vi": "Khóa học hướng đến những sinh viên muốn làm việc ở nước ngoài." },
-            { "en": "We need to orient our products to younger customers.", "vi": "Chúng ta cần định hướng sản phẩm của mình tới khách hàng trẻ hơn." }
+            {
+              "en": "The course is oriented towards students who want to work abroad.",
+              "vi": "Khóa học hướng đến những sinh viên muốn làm việc ở nước ngoài."
+            },
+            {
+              "en": "We need to orient our products to younger customers.",
+              "vi": "Chúng ta cần định hướng sản phẩm của mình tới khách hàng trẻ hơn."
+            }
           ],
-          "pat": ["orient sth to/towards sb/sth", "be oriented to/towards sth"]
+          "pat": [
+            "orient sth to/towards sb/sth",
+            "be oriented to/towards sth"
+          ]
         },
         {
           "gw": "FIND POSITION",
-          "lv": "C2",
           "gram": "[T]",
           "def": "to find out exactly where you are, or to get used to a new place or situation",
           "vi": "định hướng, xác định vị trí; làm quen (với nơi/hoàn cảnh mới)",
           "ex": [
-            { "en": "I looked at the map to orient myself.", "vi": "Tôi xem bản đồ để định hướng xem mình đang ở đâu." },
-            { "en": "It took me a few weeks to orient myself in my new job.", "vi": "Tôi mất vài tuần để làm quen với công việc mới." }
+            {
+              "en": "I looked at the map to orient myself.",
+              "vi": "Tôi xem bản đồ để định hướng xem mình đang ở đâu."
+            },
+            {
+              "en": "It took me a few weeks to orient myself in my new job.",
+              "vi": "Tôi mất vài tuần để làm quen với công việc mới."
+            }
           ],
-          "pat": ["orient yourself"]
+          "pat": [
+            "orient yourself"
+          ]
         }
       ]
     },
@@ -39,13 +53,18 @@
       "senses": [
         {
           "gw": "EAST ASIA",
-          "lv": "C2",
           "gram": "[S]",
           "def": "the Orient: an old-fashioned name for the countries of East Asia, now often thought to be offensive",
           "vi": "phương Đông (cách gọi cũ)",
           "ex": [
-            { "en": "The old book describes a journey to the Orient.", "vi": "Cuốn sách cũ kể về một chuyến đi đến phương Đông." },
-            { "en": "Many 19th-century painters were fascinated by the Orient.", "vi": "Nhiều họa sĩ thế kỷ 19 bị phương Đông cuốn hút." }
+            {
+              "en": "The old book describes a journey to the Orient.",
+              "vi": "Cuốn sách cũ kể về một chuyến đi đến phương Đông."
+            },
+            {
+              "en": "Many 19th-century painters were fascinated by the Orient.",
+              "vi": "Nhiều họa sĩ thế kỷ 19 bị phương Đông cuốn hút."
+            }
           ]
         }
       ],
@@ -53,8 +72,21 @@
       "us": "/ˈɔːr.i.ənt/"
     }
   ],
-  "fam": ["orientation (n)", "orientate (v, Anh-Anh)", "oriented (adj)", "oriental (adj)", "disorient (v)"],
-  "syn": ["direct", "aim", "adapt", "adjust"],
-  "opp": ["disorient"],
+  "fam": [
+    "orientation (n)",
+    "orientate (v, Anh-Anh)",
+    "oriented (adj)",
+    "oriental (adj)",
+    "disorient (v)"
+  ],
+  "syn": [
+    "direct",
+    "aim",
+    "adapt",
+    "adjust"
+  ],
+  "opp": [
+    "disorient"
+  ],
   "note": "Trong tiếng Anh-Anh hay dùng orientate với nghĩa giống hệt động từ orient. Danh từ \"the Orient\" và tính từ oriental nay bị coi là cũ, dễ gây khó chịu; nên nói East Asia, Asian."
 }

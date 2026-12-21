@@ -2,27 +2,41 @@
   "w": "orphaned",
   "uk": "/ˈɔː.fənd/",
   "us": "/ˈɔːr.fənd/",
-  "lv": "C1",
   "entries": [
     {
       "pos": "adjective",
       "senses": [
         {
           "gw": "WITHOUT PARENTS",
-          "lv": "C1",
           "def": "(of a child or young animal) whose parents have died",
           "vi": "mồ côi",
           "ex": [
-            { "en": "The charity helps orphaned children find a home.", "vi": "Tổ chức từ thiện giúp trẻ mồ côi tìm được mái ấm." },
-            { "en": "She was orphaned at the age of six and raised by her aunt.", "vi": "Cô ấy mồ côi từ năm sáu tuổi và được dì nuôi lớn." },
-            { "en": "The centre cares for orphaned baby elephants.", "vi": "Trung tâm chăm sóc những chú voi con mồ côi." }
+            {
+              "en": "The charity helps orphaned children find a home.",
+              "vi": "Tổ chức từ thiện giúp trẻ mồ côi tìm được mái ấm."
+            },
+            {
+              "en": "She was orphaned at the age of six and raised by her aunt.",
+              "vi": "Cô ấy mồ côi từ năm sáu tuổi và được dì nuôi lớn."
+            },
+            {
+              "en": "The centre cares for orphaned baby elephants.",
+              "vi": "Trung tâm chăm sóc những chú voi con mồ côi."
+            }
           ],
-          "pat": ["be orphaned (at the age of…)"]
+          "pat": [
+            "be orphaned (at the age of…)"
+          ]
         }
       ]
     }
   ],
-  "fam": ["orphan (n, v)", "orphanage (n)"],
-  "syn": ["parentless"],
+  "fam": [
+    "orphan (n, v)",
+    "orphanage (n)"
+  ],
+  "syn": [
+    "parentless"
+  ],
   "opp": []
 }

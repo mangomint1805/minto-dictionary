@@ -2,28 +2,47 @@
   "w": "oratorical",
   "uk": "/ˌɒr.əˈtɒr.ɪ.kəl/",
   "us": "/ˌɔːr.əˈtɔːr.ɪ.kəl/",
-  "lv": "C2",
   "entries": [
     {
       "pos": "adjective",
       "senses": [
         {
           "gw": "OF SPEECHES",
-          "lv": "C2",
           "def": "relating to the skill of making speeches, or in a style that is typical of a formal public speech",
           "vi": "(thuộc) hùng biện, diễn thuyết; (giọng) như đọc diễn văn",
           "ex": [
-            { "en": "He was famous for his oratorical skills.", "vi": "Ông nổi tiếng với tài hùng biện của mình." },
-            { "en": "She spoke in an oratorical style, even at small family dinners.", "vi": "Ngay cả trong những bữa cơm gia đình nhỏ, cô ấy cũng nói chuyện như đang đọc diễn văn." }
+            {
+              "en": "He was famous for his oratorical skills.",
+              "vi": "Ông nổi tiếng với tài hùng biện của mình."
+            },
+            {
+              "en": "She spoke in an oratorical style, even at small family dinners.",
+              "vi": "Ngay cả trong những bữa cơm gia đình nhỏ, cô ấy cũng nói chuyện như đang đọc diễn văn."
+            }
           ],
           "col": [
-            { "t": "oratorical + danh từ", "w": ["skill", "style", "talent", "contest"] }
+            {
+              "t": "oratorical + danh từ",
+              "w": [
+                "skill",
+                "style",
+                "talent",
+                "contest"
+              ]
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["orator (n)", "oratory (n)", "oration (n)"],
-  "syn": ["rhetorical", "eloquent"],
+  "fam": [
+    "orator (n)",
+    "oratory (n)",
+    "oration (n)"
+  ],
+  "syn": [
+    "rhetorical",
+    "eloquent"
+  ],
   "opp": []
 }
