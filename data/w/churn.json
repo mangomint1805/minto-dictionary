@@ -1,0 +1,143 @@
+{
+  "w": "churn",
+  "uk": "/tʃɜːn/",
+  "us": "/tʃɝːn/",
+  "lv": "C1",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "churned, churned, churning",
+      "senses": [
+        {
+          "gw": "MOVE ROUGHLY",
+          "gram": "[I or T]",
+          "def": "to move or make water, mud, etc. move around violently",
+          "vi": "khuấy động, sục lên",
+          "ex": [
+            {
+              "en": "The boat's engine churned the water.",
+              "vi": "Động cơ của con thuyền khuấy tung mặt nước."
+            },
+            {
+              "en": "The heavy trucks churned up the field into mud.",
+              "vi": "Những chiếc xe tải nặng cày nát cánh đồng thành bùn."
+            },
+            {
+              "en": "The sea churned during the storm.",
+              "vi": "Biển cuộn sóng dữ dội trong cơn bão."
+            }
+          ],
+          "pat": [
+            "churn sth up"
+          ],
+          "lv": "C1"
+        },
+        {
+          "gw": "STOMACH",
+          "gram": "[I]",
+          "def": "If your stomach churns, you feel sick because you are nervous or upset.",
+          "vi": "cồn cào, nôn nao (vì lo lắng)",
+          "ex": [
+            {
+              "en": "My stomach was churning before the interview.",
+              "vi": "Bụng tôi cồn cào trước buổi phỏng vấn."
+            },
+            {
+              "en": "Just thinking about the exam makes my stomach churn.",
+              "vi": "Chỉ nghĩ tới kỳ thi thôi là bụng tôi đã nôn nao."
+            }
+          ]
+        },
+        {
+          "gw": "BUTTER",
+          "gram": "[T]",
+          "def": "to mix milk or cream hard so that it becomes butter",
+          "vi": "đánh (sữa) làm bơ",
+          "ex": [
+            {
+              "en": "Farmers used to churn butter by hand.",
+              "vi": "Ngày xưa nông dân làm bơ bằng tay."
+            }
+          ]
+        },
+        {
+          "gw": "CUSTOMERS",
+          "gram": "[I or T]",
+          "def": "If customers churn, they stop using a company's product or service and move to another one.",
+          "vi": "(khách hàng) rời bỏ, chuyển sang nhà cung cấp khác",
+          "ex": [
+            {
+              "en": "Many users churn after the free trial ends.",
+              "vi": "Nhiều người dùng rời đi sau khi hết thời gian dùng thử miễn phí."
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "churn out",
+          "def": "to produce large amounts of something quickly, often without much care",
+          "vi": "sản xuất ồ ạt, làm ra hàng loạt",
+          "ex": "The factory churns out thousands of phones a day."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: churns",
+      "senses": [
+        {
+          "gw": "CUSTOMERS LEAVING",
+          "gram": "[U]",
+          "def": "the number or percentage of customers who stop using a company's product or service in a period of time",
+          "vi": "tỉ lệ khách hàng rời bỏ",
+          "ex": [
+            {
+              "en": "The company is trying to reduce customer churn.",
+              "vi": "Công ty đang cố giảm tỉ lệ khách hàng rời bỏ."
+            },
+            {
+              "en": "A high churn rate is a warning sign for any subscription business.",
+              "vi": "Tỉ lệ rời bỏ cao là dấu hiệu cảnh báo với bất kỳ doanh nghiệp bán gói thuê bao nào."
+            }
+          ],
+          "col": [
+            {
+              "t": "churn + danh từ",
+              "w": [
+                "rate"
+              ]
+            },
+            {
+              "t": "Tính từ + churn",
+              "w": [
+                "customer",
+                "high",
+                "low"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CONTAINER",
+          "gram": "[C]",
+          "def": "a container used for making butter, or a large metal container for carrying milk",
+          "vi": "thùng đánh bơ; thùng đựng sữa",
+          "ex": [
+            {
+              "en": "An old butter churn stood in the corner of the kitchen.",
+              "vi": "Một chiếc thùng đánh bơ cũ đặt ở góc bếp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "stir",
+    "agitate"
+  ],
+  "opp": [],
+  "note": "Trong bài TOEIC về kinh doanh, churn / churn rate là tỉ lệ khách hàng ngưng dùng dịch vụ (ngược với retention rate)."
+}

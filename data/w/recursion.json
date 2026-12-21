@@ -1,0 +1,48 @@
+{
+  "w": "recursion",
+  "uk": "/rɪˈkɜː.ʃən/",
+  "us": "/rɪˈkɝː.ʒən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "không đếm được",
+      "senses": [
+        {
+          "gw": "REPEATING PROCESS",
+          "gram": "[U]",
+          "def": "a way of solving a problem or describing something by using a rule or process that refers back to itself again and again",
+          "vi": "đệ quy",
+          "ex": [
+            {
+              "en": "The program uses recursion to search through every folder.",
+              "vi": "Chương trình dùng đệ quy để tìm qua mọi thư mục."
+            },
+            {
+              "en": "Recursion is a difficult idea for many beginner programmers.",
+              "vi": "Đệ quy là một khái niệm khó với nhiều người mới học lập trình."
+            }
+          ]
+        },
+        {
+          "gw": "IN LANGUAGE",
+          "gram": "[U]",
+          "def": "the ability to put one phrase or sentence inside another of the same kind",
+          "vi": "tính đệ quy (trong ngôn ngữ)",
+          "ex": [
+            {
+              "en": "\"The cat that the dog chased\" is a simple example of recursion.",
+              "vi": "\"The cat that the dog chased\" là một ví dụ đơn giản về tính đệ quy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "recursive (adj)",
+    "recursively (adv)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Đừng nhầm recursion (đệ quy) với recurrence (sự tái diễn) hay recession (suy thoái kinh tế)."
+}

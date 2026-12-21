@@ -1,0 +1,74 @@
+{
+  "w": "collate",
+  "uk": "/kəˈleɪt/",
+  "us": "/kəˈleɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "collated, collated, collating",
+      "senses": [
+        {
+          "gw": "COLLECT",
+          "gram": "[T]",
+          "def": "to collect information from different places and put it together so that it can be studied",
+          "vi": "thu thập và tổng hợp, đối chiếu (thông tin)",
+          "ex": [
+            {
+              "en": "The assistant will collate all the feedback from customers.",
+              "vi": "Trợ lý sẽ tổng hợp tất cả phản hồi từ khách hàng."
+            },
+            {
+              "en": "We are still collating the survey results.",
+              "vi": "Chúng tôi vẫn đang tổng hợp kết quả khảo sát."
+            },
+            {
+              "en": "Data was collated from twenty hospitals.",
+              "vi": "Dữ liệu được thu thập và tổng hợp từ hai mươi bệnh viện."
+            }
+          ],
+          "pat": [
+            "collate sth from sth"
+          ],
+          "col": [
+            {
+              "t": "collate + danh từ",
+              "w": [
+                "data",
+                "information",
+                "results",
+                "feedback",
+                "figures"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ARRANGE PAGES",
+          "gram": "[T]",
+          "def": "to put pages in the correct order",
+          "vi": "sắp xếp (trang giấy) theo thứ tự",
+          "ex": [
+            {
+              "en": "Please collate the copies before stapling them.",
+              "vi": "Vui lòng sắp các bản sao theo thứ tự trước khi bấm ghim."
+            },
+            {
+              "en": "The printer can collate and staple documents automatically.",
+              "vi": "Máy in có thể tự sắp thứ tự trang và bấm ghim tài liệu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "collation (n)"
+  ],
+  "syn": [
+    "compile",
+    "gather",
+    "assemble",
+    "put together"
+  ],
+  "opp": []
+}
