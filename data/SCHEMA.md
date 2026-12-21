@@ -45,7 +45,7 @@ nghĩa và ghi chú tiếng Việt viết cho học viên Việt Nam trình đ�
 
 Quy tắc
 - `w`: từ gốc, chữ thường. `uk`, `us`: IPA có dấu chấm tách âm tiết như mẫu.
-- `lv`: bậc CEFR thấp nhất của từ (A1–C2). Mỗi nghĩa có `lv` riêng.
+- `lv` (tuỳ chọn): bậc CEFR, CHỈ ghi khi có trong danh sách chuẩn `tools/cefr-ref.json` (Oxford 3000/5000, CEFR-J, Octanove C1–C2), KHÔNG đoán. Từ hoặc từ loại không có trong danh sách thì bỏ `lv` (web hiện "chưa xếp mức"). `lv` gốc = bậc thấp nhất trong danh sách. Nghĩa có `tag` lóng / thô tục / miệt thị không bao giờ ghi `lv`. Sửa hàng loạt: `python3 tools/sua_lv.py`.
 - `entries`: mỗi từ loại một mục (noun, verb, adjective, adverb, preposition, conjunction, pronoun, determiner, exclamation, phrasal verb, idiom = thành ngữ, phrase = cụm từ/cách nói).
 - `uk`, `us` trong một mục (tuỳ chọn): chỉ ghi khi loại từ này ĐỌC KHÁC phiên âm chung (record: danh từ /ˈrek.ɔːd/, động từ /rɪˈkɔːd/; use: danh từ /juːs/). Từ đồng hình cùng loại từ nhưng khác cách đọc (tear: nước mắt /tɪər/ ≠ chỗ rách /teər/) thì tách thành hai mục cùng `pos`, mỗi mục có `uk`/`us` riêng. Phiên âm chung ở đầu file là của mục đầu tiên.
 - `forms`: dạng biến đổi (động từ: "made, made, making"; tính từ: "bigger, biggest"; danh từ số nhiều bất quy tắc). Bỏ trống nếu không đặc biệt.

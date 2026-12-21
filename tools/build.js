@@ -5,7 +5,7 @@ const ONLY = process.env.ONLY ? new Set(fs.readFileSync(process.env.ONLY, 'utf8'
 for (const f of fs.readdirSync(D).filter(f => f.endsWith('.json') && (!ONLY || ONLY.has(f))).sort()) {
   const d = JSON.parse(fs.readFileSync(path.join(D, f), 'utf8'));
   const vi = d.entries.map(e => (e.senses.find(s => !VULG.includes(s.tag)) || e.senses[0]).vi).filter((v, i, a) => a.indexOf(v) === i).slice(0, 3).join('; ');
-  const row = [d.w, d.lv, d.entries.map(e => e.pos).join(', '), vi];
+  const row = [d.w, d.lv || '', d.entries.map(e => e.pos).join(', '), vi];
   // phần tử thứ 5: nhãn (vulgar, very-vulgar, slur, slang, abbr); "+slang,vulgar" = chỉ vài nghĩa có nhãn. Phần tử thứ 6: cách viết khi hiển thị (ASAP, e.g.)
   const st = [...new Set([].concat(...d.entries.map(e => e.senses.map(s => s.tag).filter(Boolean))))];
   const tag = d.tag || (st.length ? '+' + st.join(',') : '');

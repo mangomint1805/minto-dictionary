@@ -20,3 +20,5 @@ GitHub Pages: Settings → Pages → Branch `main`, folder `/ (root)`.
 
 ## Từ vựng theo bài học các lớp
 `python3 tools/lop/extract.py <summary-new> <summary-old>` đọc Bảng từ vựng trong các trang tóm tắt bài (lớp TOEIC Pre, TOEIC A, Pre giáo trình cũ) → `tools/lop/units.json`; `node tools/build.js` tạo `data/lop.js` (trang `?p=lop`, nhãn 📘 Lớp học ở trang từ). Bài tóm tắt thêm từ mới thì chạy lại 2 lệnh này.
+
+Bậc CEFR: chỉ ghi khi từ có trong danh sách chuẩn, không đoán. Nguồn (chỉ lấy từ + từ loại + bậc, `tools/cefr-ref.json`): Oxford 3000 và Oxford 5000 (Oxford University Press); CEFR-J Wordlist 1.5 và Octanove Vocabulary Profile C1/C2 (CC BY-SA 4.0, github.com/openlanguageprofiles/olp-en-cefrj). Từ không có trong các danh sách này hiện "chưa xếp mức".

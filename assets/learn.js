@@ -6,6 +6,7 @@ window.MD_LEARN = function (A) {
   var esc = A.esc, disp = A.disp, link = A.link, J = A.J, S = A.S, main = A.main, RICH = A.RICH, HAS = A.HAS;
   var DAY = 864e5, INT = [0, 1, 3, 7, 14, 30, 60, 120]; // số ngày chờ theo từng "hộp" nhớ
   var LVN = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
+  function lvb(L) { return L ? '<span class="lvl ' + esc(L) + '">' + esc(L) + '</span>' : '<span class="lvl na" title="Chưa xếp mức CEFR">–</span>'; }
   var POSV = A.POSV;
   function today() { return Math.floor((Date.now() + 7 * 3600e3) / DAY); } // ngày theo giờ Việt Nam
   function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -220,7 +221,7 @@ window.MD_LEARN = function (A) {
       var C = A.cards();
       document.getElementById('tl').innerHTML = u.words.map(function (w) {
         var r = HAS[w]; if (!r) return ''; var L = r[1] || '', as = u.as[w];
-        return '<li><a class="tw" href="' + link(w) + '">' + esc(disp(w)) + '</a><span class="lvl ' + esc(L) + '">' + esc(L) + '</span><em class="tpos">' + esc(r[2]) + '</em><span class="tm">' + esc(r[3]) + (as ? ' <i class="tas">· trong bài: ' + esc(as) + '</i>' : '') + '</span><button type="button" class="star' + (C[w] ? ' on' : '') + '" data-sv="' + esc(w) + '" aria-label="' + (C[w] ? 'Đã lưu ' : 'Lưu ') + esc(w) + '" aria-pressed="' + !!C[w] + '">' + (C[w] ? '★' : '☆') + '</button></li>';
+        return '<li><a class="tw" href="' + link(w) + '">' + esc(disp(w)) + '</a>' + lvb(L) + '<em class="tpos">' + esc(r[2]) + '</em><span class="tm">' + esc(r[3]) + (as ? ' <i class="tas">· trong bài: ' + esc(as) + '</i>' : '') + '</span><button type="button" class="star' + (C[w] ? ' on' : '') + '" data-sv="' + esc(w) + '" aria-label="' + (C[w] ? 'Đã lưu ' : 'Lưu ') + esc(w) + '" aria-pressed="' + !!C[w] + '">' + (C[w] ? '★' : '☆') + '</button></li>';
       }).join('');
       var left = u.words.filter(function (w) { return !C[w] && HAS[w]; }).length, b = document.getElementById('sva');
       b.disabled = !left; b.textContent = left ? '☆ Lưu ' + left + ' từ còn lại vào sổ từ' : '★ Đã lưu cả bài';
@@ -253,7 +254,7 @@ window.MD_LEARN = function (A) {
         var L = r[1] || '', okL = lv === 'all' || (lv === 'A' ? /^A/.test(L) : lv === 'C' ? /^C/.test(L) : L === lv);
         var txt = w + ' ' + r[3].toLowerCase(); if (!okL || q && txt.indexOf(q) < 0 && A.deaccent(txt).indexOf(dq) < 0) return '';
         n++;
-        return '<li><a class="tw" href="' + link(w) + '">' + esc(disp(w)) + '</a><span class="lvl ' + esc(L) + '">' + esc(L) + '</span><em class="tpos">' + esc(r[2]) + '</em><span class="tm">' + esc(r[3]) + '</span><button type="button" class="star' + (C[w] ? ' on' : '') + '" data-sv="' + esc(w) + '" aria-label="' + (C[w] ? 'Đã lưu ' : 'Lưu ') + esc(w) + '" aria-pressed="' + !!C[w] + '">' + (C[w] ? '★' : '☆') + '</button></li>';
+        return '<li><a class="tw" href="' + link(w) + '">' + esc(disp(w)) + '</a>' + lvb(L) + '<em class="tpos">' + esc(r[2]) + '</em><span class="tm">' + esc(r[3]) + '</span><button type="button" class="star' + (C[w] ? ' on' : '') + '" data-sv="' + esc(w) + '" aria-label="' + (C[w] ? 'Đã lưu ' : 'Lưu ') + esc(w) + '" aria-pressed="' + !!C[w] + '">' + (C[w] ? '★' : '☆') + '</button></li>';
       }).join('') || '<li class="muted">Không có từ nào khớp.</li>';
       var left = t.words.filter(function (w) { return !C[w] && HAS[w]; }).length, b = document.getElementById('sva');
       b.disabled = !left; b.textContent = left ? '☆ Lưu ' + left + ' từ còn lại vào sổ từ' : '★ Đã lưu cả chủ đề';
@@ -297,7 +298,7 @@ window.MD_LEARN = function (A) {
           if (g === 'w' && !x[2] || g === 's' && x[2] || g === 'msg' && !m || g === 'work' && m) return '';
           var txt = (w + ' ' + disp(w) + ' ' + x[1]).toLowerCase(); if (q && txt.indexOf(q) < 0 && A.deaccent(txt).indexOf(dq) < 0) return '';
           n++;
-          return '<li><a class="tw" href="' + link(w) + '">' + esc(disp(w)) + '</a><span class="lvl ' + esc(r[1]) + '">' + esc(r[1]) + '</span><em class="tpos">' + esc(r[2]) + '</em><span class="tm">' + esc(x[1]) + (x[2] ? '' : ' <i class="tas">· ' + (kind === 'abbr' ? 'cách viết tắt' : 'nghĩa lóng') + ' của từ thường</i>') + '</span><button type="button" class="star' + (C[w] ? ' on' : '') + '" data-sv="' + esc(w) + '" aria-label="' + (C[w] ? 'Đã lưu ' : 'Lưu ') + esc(w) + '" aria-pressed="' + !!C[w] + '">' + (C[w] ? '★' : '☆') + '</button></li>';
+          return '<li><a class="tw" href="' + link(w) + '">' + esc(disp(w)) + '</a>' + lvb(r[1]) + '<em class="tpos">' + esc(r[2]) + '</em><span class="tm">' + esc(x[1]) + (x[2] ? '' : ' <i class="tas">· ' + (kind === 'abbr' ? 'cách viết tắt' : 'nghĩa lóng') + ' của từ thường</i>') + '</span><button type="button" class="star' + (C[w] ? ' on' : '') + '" data-sv="' + esc(w) + '" aria-label="' + (C[w] ? 'Đã lưu ' : 'Lưu ') + esc(w) + '" aria-pressed="' + !!C[w] + '">' + (C[w] ? '★' : '☆') + '</button></li>';
         }).join('') || '<li class="muted">Không có từ nào khớp.</li>';
         document.getElementById('tn').textContent = n + ' từ';
       }
@@ -365,7 +366,7 @@ window.MD_LEARN = function (A) {
       var h = '<section class="hero sm"><p class="kick">Tra ngược Việt → Anh</p><h1>“' + esc(q) + '” tiếng Anh là gì?</h1>';
       if (!n) { main.innerHTML = h + '<p>Chưa tìm thấy từ nào có nghĩa này. Em thử gõ ngắn hơn, hoặc gõ có dấu (ví dụ: <a href="?vi=' + encodeURIComponent('hủy bỏ') + '">hủy bỏ</a>, <a href="?vi=' + encodeURIComponent('cuộc họp') + '">cuộc họp</a>).</p></section>'; return; }
       h += '<p>' + (R.words.length > 1 ? 'Có ' + R.words.length + ' từ hay gặp, xếp theo mức thông dụng. Đọc phần <b>dùng khi nào</b> và ví dụ để chọn từ cho đúng.' : 'Bấm vào từ để xem đủ nghĩa, ví dụ và cấu trúc.') + '</p></section>';
-      h += '<div id="vr">' + R.words.map(function (x, k) { return '<article class="vc" data-k="' + k + '"><header><a class="vw" href="' + link(x.r[0]) + '">' + esc(disp(x.r[0])) + '</a><span class="lvl ' + esc(x.r[1]) + '">' + esc(x.r[1]) + '</span><em>' + esc(x.r[2].split(', ')[x.ei] || x.r[2]) + '</em></header><p class="vm">' + esc(x.vi) + '</p><div class="vd muted">Đang tải ví dụ…</div></article>'; }).join('') + '</div>';
+      h += '<div id="vr">' + R.words.map(function (x, k) { return '<article class="vc" data-k="' + k + '"><header><a class="vw" href="' + link(x.r[0]) + '">' + esc(disp(x.r[0])) + '</a>' + lvb(x.r[1]) + '<em>' + esc(x.r[2].split(', ')[x.ei] || x.r[2]) + '</em></header><p class="vm">' + esc(x.vi) + '</p><div class="vd muted">Đang tải ví dụ…</div></article>'; }).join('') + '</div>';
       if (R.idioms.length) h += '<section class="sec"><h2>Cụm từ &amp; thành ngữ có nghĩa này</h2><div class="chips">' + R.idioms.map(function (x) { return '<a href="' + link(x.r[0]) + '"><b>' + esc(disp(x.r[0])) + '</b> <small class="muted">' + esc(x.vi) + '</small></a>'; }).join('') + '</div></section>';
       h += '<p class="muted" style="margin-top:22px">Mẹo: từ có bậc thấp hơn (A1, A2, B1) thường dùng hằng ngày; bậc C1–C2 trang trọng hoặc ít gặp hơn.</p>';
       main.innerHTML = h;

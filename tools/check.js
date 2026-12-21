@@ -12,7 +12,7 @@ for (const f of files) {
   ok(path.basename(f) === d.w + '.json', 'tên file khác w');
   Object.keys(d).forEach(k => ok(KEYS.includes(k), 'trường lạ ' + k));
   ok(/^\/.+\/$/.test(d.uk || '') && /^\/.+\/$/.test(d.us || ''), 'thiếu IPA uk/us dạng /…/');
-  ok(LV.test(d.lv), 'lv sai');
+  if (d.lv !== undefined) ok(LV.test(d.lv), 'lv sai');
   ok(Array.isArray(d.entries) && d.entries.length, 'entries trống');
   if (d.tag !== undefined) { ok(TAGS.includes(d.tag), 'tag lạ ' + d.tag); ok(d.note, 'mục có tag cần note tiếng Việt'); }
   if (d.show !== undefined) ok(typeof d.show === 'string' && d.show && d.show.toLowerCase().replace(/[.:\/]/g, '') === d.w.replace(/[.:\/]/g, ''), 'show phải là cách viết khác của w');
@@ -24,7 +24,7 @@ for (const f of files) {
     ok(Array.isArray(e.senses) && e.senses.length, e.pos + ': senses trống');
     (e.senses || []).forEach((s, j) => {
       const w = e.pos + ' nghĩa ' + (j + 1);
-      ok(s.gw && s.gw === s.gw.toUpperCase(), w + ': gw phải IN HOA'); ok(LV.test(s.lv), w + ': lv sai'); ok(s.def && s.vi, w + ': thiếu def/vi');
+      ok(s.gw && s.gw === s.gw.toUpperCase(), w + ': gw phải IN HOA'); if (s.lv !== undefined) ok(LV.test(s.lv), w + ': lv sai'); if (s.lv && ['slang', 'vulgar', 'very-vulgar', 'slur'].includes(s.tag)) E.push(w + ': nghĩa lóng/thô tục không ghi lv'); ok(s.def && s.vi, w + ': thiếu def/vi');
       ok(Array.isArray(s.ex) && s.ex.length >= 1 && s.ex.every(x => x.en && x.vi), w + ': ví dụ cần en + vi');
       if (s.col) ok(Array.isArray(s.col) && s.col.every(c => c.t && Array.isArray(c.w) && c.w.length), w + ': col sai dạng');
       if (s.pat) ok(Array.isArray(s.pat), w + ': pat phải là mảng');
