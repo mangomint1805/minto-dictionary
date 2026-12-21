@@ -67,6 +67,32 @@
               "en": "She gets unemployment benefit.",
               "vi": "Cô ấy nhận trợ cấp thất nghiệp."
             }
+          ],
+          "pat": [
+            "on benefit(s)",
+            "claim benefit"
+          ],
+          "col": [
+            {
+              "t": "Động từ + benefit",
+              "w": [
+                "claim",
+                "receive",
+                "get",
+                "be on",
+                "cut"
+              ]
+            },
+            {
+              "t": "Danh từ / tính từ + benefit",
+              "w": [
+                "unemployment",
+                "housing",
+                "child",
+                "disability",
+                "sickness"
+              ]
+            }
           ]
         },
         {
@@ -79,6 +105,27 @@
             {
               "en": "The job pays well and has good benefits.",
               "vi": "Công việc lương cao và có phúc lợi tốt."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + benefits",
+              "w": [
+                "employee",
+                "health",
+                "pension",
+                "fringe",
+                "attractive"
+              ]
+            },
+            {
+              "t": "Động từ + benefits",
+              "w": [
+                "offer",
+                "provide",
+                "receive",
+                "include"
+              ]
             }
           ]
         }

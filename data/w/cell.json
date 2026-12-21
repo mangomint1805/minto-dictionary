@@ -78,6 +78,25 @@
               "en": "a prison cell",
               "vi": "phòng giam"
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/tính từ + cell",
+              "w": [
+                "prison",
+                "police",
+                "jail",
+                "tiny"
+              ]
+            },
+            {
+              "t": "Động từ + cell",
+              "w": [
+                "lock sb in",
+                "put sb in",
+                "share"
+              ]
+            }
           ]
         },
         {
@@ -95,6 +114,18 @@
               "en": "Select all the empty cells.",
               "vi": "Chọn tất cả các ô trống."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + cell",
+              "w": [
+                "select",
+                "click on",
+                "copy",
+                "merge",
+                "highlight"
+              ]
+            }
           ]
         },
         {
@@ -111,6 +142,44 @@
             {
               "en": "fuel cell",
               "vi": "pin nhiên liệu"
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + cell",
+              "w": [
+                "solar",
+                "fuel",
+                "battery"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GROUP",
+          "lv": "C2",
+          "gram": "[C]",
+          "def": "a small group of people who belong to a larger organization and often work together in secret",
+          "vi": "nhóm nhỏ (hoạt động bí mật), tổ, chi bộ",
+          "ex": [
+            {
+              "en": "Police arrested members of a terrorist cell in the city.",
+              "vi": "Cảnh sát đã bắt giữ các thành viên của một nhóm khủng bố trong thành phố."
+            },
+            {
+              "en": "The group was organised in small cells so members did not know each other.",
+              "vi": "Tổ chức được chia thành các nhóm nhỏ để các thành viên không biết nhau."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + cell",
+              "w": [
+                "terrorist",
+                "secret",
+                "sleeper",
+                "local"
+              ]
             }
           ]
         }

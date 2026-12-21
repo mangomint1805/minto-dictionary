@@ -144,6 +144,17 @@
               "en": "I totally bombed my maths test.",
               "vi": "Tôi làm bài kiểm tra toán tệ hết chỗ nói."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + bomb",
+              "w": [
+                "film",
+                "show",
+                "exam",
+                "joke"
+              ]
+            }
           ]
         },
         {
@@ -157,6 +168,9 @@
               "en": "We bombed down the motorway to get there on time.",
               "vi": "Chúng tôi phóng như bay trên đường cao tốc để đến kịp giờ."
             }
+          ],
+          "pat": [
+            "bomb along/down/up sth"
           ]
         }
       ]

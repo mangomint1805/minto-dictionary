@@ -87,6 +87,26 @@
               "en": "The TV is fixed to the wall with a metal bracket.",
               "vi": "Chiếc TV được gắn lên tường bằng một giá đỡ kim loại."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + bracket",
+              "w": [
+                "wall",
+                "shelf",
+                "metal",
+                "TV"
+              ]
+            },
+            {
+              "t": "Động từ + bracket",
+              "w": [
+                "fix",
+                "fit",
+                "screw",
+                "attach"
+              ]
+            }
           ]
         }
       ]
@@ -105,6 +125,17 @@
             {
               "en": "The optional words are bracketed.",
               "vi": "Những từ không bắt buộc được đặt trong ngoặc."
+            }
+          ],
+          "col": [
+            {
+              "t": "bracket + danh từ",
+              "w": [
+                "words",
+                "numbers",
+                "figures",
+                "a phrase"
+              ]
             }
           ]
         },

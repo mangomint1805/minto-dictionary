@@ -21,6 +21,25 @@
               "en": "We painted the living room walls beige.",
               "vi": "Chúng tôi sơn tường phòng khách màu be."
             }
+          ],
+          "col": [
+            {
+              "t": "beige + danh từ",
+              "w": [
+                "carpet",
+                "walls",
+                "coat",
+                "trousers"
+              ]
+            },
+            {
+              "t": "Từ chỉ sắc độ + beige",
+              "w": [
+                "pale",
+                "light",
+                "dark"
+              ]
+            }
           ]
         }
       ]
@@ -43,6 +62,19 @@
             {
               "en": "The sofa comes in grey or beige.",
               "vi": "Ghế sofa có màu xám hoặc màu be."
+            }
+          ],
+          "pat": [
+            "in beige"
+          ],
+          "col": [
+            {
+              "t": "Động từ + (sth) + beige",
+              "w": [
+                "wear",
+                "paint sth",
+                "dress in"
+              ]
             }
           ]
         }

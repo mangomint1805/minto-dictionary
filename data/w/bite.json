@@ -48,6 +48,21 @@
               "en": "Does this spider bite?",
               "vi": "Con nhện này có cắn không?"
             }
+          ],
+          "pat": [
+            "get bitten (by sth)"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + bite",
+              "w": [
+                "mosquito",
+                "snake",
+                "dog",
+                "insect",
+                "spider"
+              ]
+            }
           ]
         },
         {
@@ -65,6 +80,20 @@
               "en": "The recession is starting to bite.",
               "vi": "Suy thoái bắt đầu gây ảnh hưởng."
             }
+          ],
+          "pat": [
+            "begin/start to bite"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + bite (bắt đầu gây hại)",
+              "w": [
+                "recession",
+                "cuts",
+                "sanctions",
+                "the cold"
+              ]
+            }
           ]
         },
         {
@@ -77,6 +106,16 @@
             {
               "en": "The fish aren't biting today.",
               "vi": "Hôm nay cá không cắn câu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + bite",
+              "w": [
+                "fish",
+                "trout",
+                "shark"
+              ]
             }
           ]
         }
@@ -160,6 +199,27 @@
             {
               "en": "a dog bite",
               "vi": "vết chó cắn"
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + bite",
+              "w": [
+                "mosquito",
+                "insect",
+                "dog",
+                "snake",
+                "spider"
+              ]
+            },
+            {
+              "t": "Động từ + bite",
+              "w": [
+                "treat",
+                "scratch",
+                "get",
+                "suffer"
+              ]
             }
           ]
         }

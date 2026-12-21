@@ -52,6 +52,26 @@
               "en": "We spent a calm weekend in the countryside.",
               "vi": "Chúng tôi có một cuối tuần yên bình ở quê."
             }
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + calm",
+              "w": [
+                "relatively",
+                "fairly",
+                "quite",
+                "unusually"
+              ]
+            },
+            {
+              "t": "calm + danh từ",
+              "w": [
+                "atmosphere",
+                "place",
+                "day",
+                "morning"
+              ]
+            }
           ]
         },
         {
@@ -63,6 +83,18 @@
             {
               "en": "The sea was calm, so we went swimming.",
               "vi": "Biển lặng nên chúng tôi đi bơi."
+            }
+          ],
+          "col": [
+            {
+              "t": "calm + danh từ",
+              "w": [
+                "sea",
+                "water",
+                "weather",
+                "day",
+                "night"
+              ]
             }
           ]
         }
@@ -86,6 +118,21 @@
             {
               "en": "A cup of tea will calm your nerves.",
               "vi": "Một tách trà sẽ giúp bạn bớt căng thẳng."
+            }
+          ],
+          "pat": [
+            "calm sb/sth down",
+            "calm yourself"
+          ],
+          "col": [
+            {
+              "t": "calm + danh từ",
+              "w": [
+                "nerves",
+                "fears",
+                "the situation",
+                "a baby"
+              ]
             }
           ]
         }
@@ -122,6 +169,30 @@
             {
               "en": "She answered with great calm.",
               "vi": "Cô ấy trả lời hết sức bình tĩnh."
+            }
+          ],
+          "pat": [
+            "the calm before the storm",
+            "a call/appeal for calm"
+          ],
+          "col": [
+            {
+              "t": "Động từ + calm",
+              "w": [
+                "keep",
+                "restore",
+                "bring",
+                "break"
+              ]
+            },
+            {
+              "t": "Tính từ + calm",
+              "w": [
+                "sudden",
+                "strange",
+                "relative",
+                "eerie"
+              ]
             }
           ]
         }

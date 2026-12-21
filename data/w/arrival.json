@@ -78,6 +78,20 @@
               "en": "I'll meet you in Arrivals.",
               "vi": "Tôi sẽ đón bạn ở sảnh đến."
             }
+          ],
+          "pat": [
+            "at/in Arrivals"
+          ],
+          "col": [
+            {
+              "t": "arrivals + danh từ",
+              "w": [
+                "hall",
+                "board",
+                "lounge",
+                "area"
+              ]
+            }
           ]
         }
       ],

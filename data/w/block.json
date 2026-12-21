@@ -57,6 +57,29 @@
               "en": "Let's walk around the block.",
               "vi": "Mình đi một vòng quanh khu nhà đi."
             }
+          ],
+          "pat": [
+            "around the block",
+            "two blocks away/from sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + block",
+              "w": [
+                "walk around",
+                "go around",
+                "live on"
+              ]
+            },
+            {
+              "t": "Số + blocks",
+              "w": [
+                "one",
+                "two",
+                "three",
+                "a few"
+              ]
+            }
           ]
         },
         {
@@ -94,6 +117,19 @@
               "en": "The police put a road block on the bridge.",
               "vi": "Cảnh sát dựng chốt chặn trên cầu."
             }
+          ],
+          "pat": [
+            "a block to sth"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + block",
+              "w": [
+                "road",
+                "writer's",
+                "mental"
+              ]
+            }
           ]
         },
         {
@@ -110,6 +146,28 @@
             {
               "en": "Study in blocks of 30 minutes.",
               "vi": "Hãy học theo từng khung 30 phút."
+            }
+          ],
+          "pat": [
+            "a block of sth"
+          ],
+          "col": [
+            {
+              "t": "block + danh từ",
+              "w": [
+                "of seats",
+                "of tickets",
+                "of shares",
+                "of time"
+              ]
+            },
+            {
+              "t": "Tính từ + block",
+              "w": [
+                "large",
+                "solid",
+                "voting"
+              ]
             }
           ]
         }
@@ -176,6 +234,21 @@
               "en": "He tried to block my promotion.",
               "vi": "Anh ta tìm cách cản việc tôi được thăng chức."
             }
+          ],
+          "pat": [
+            "block sb from doing sth"
+          ],
+          "col": [
+            {
+              "t": "block + danh từ",
+              "w": [
+                "a plan",
+                "a proposal",
+                "a deal",
+                "a bill",
+                "a move"
+              ]
+            }
           ]
         },
         {
@@ -192,6 +265,18 @@
             {
               "en": "Some websites are blocked at school.",
               "vi": "Một số trang web bị chặn ở trường."
+            }
+          ],
+          "col": [
+            {
+              "t": "block + danh từ",
+              "w": [
+                "a user",
+                "a number",
+                "a website",
+                "sb on social media",
+                "ads"
+              ]
             }
           ]
         }

@@ -108,6 +108,17 @@
               "en": "The railway has a branch line to the coast.",
               "vi": "Tuyến đường sắt có một nhánh ra biển."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + branch",
+              "w": [
+                "river",
+                "rail",
+                "road",
+                "side"
+              ]
+            }
           ]
         }
       ]
@@ -130,6 +141,22 @@
             {
               "en": "The river branches into three.",
               "vi": "Con sông chia thành ba nhánh."
+            }
+          ],
+          "pat": [
+            "branch off (from sth)",
+            "branch out (into sth)",
+            "branch into sth"
+          ],
+          "col": [
+            {
+              "t": "branch + trạng từ",
+              "w": [
+                "off",
+                "out",
+                "left",
+                "right"
+              ]
             }
           ]
         }

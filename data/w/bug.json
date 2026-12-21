@@ -22,6 +22,25 @@
               "en": "The kids collected bugs in the garden.",
               "vi": "Bọn trẻ bắt côn trùng trong vườn."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + bug",
+              "w": [
+                "tiny",
+                "little",
+                "creepy",
+                "harmless"
+              ]
+            },
+            {
+              "t": "bug + danh từ",
+              "w": [
+                "bite",
+                "spray",
+                "repellent"
+              ]
+            }
           ]
         },
         {
@@ -107,6 +126,17 @@
               "en": "Police found a bug in his phone.",
               "vi": "Cảnh sát tìm thấy thiết bị nghe lén trong điện thoại anh ta."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bug",
+              "w": [
+                "plant",
+                "hide",
+                "find",
+                "discover"
+              ]
+            }
           ]
         }
       ]
@@ -146,6 +176,10 @@
               "en": "They suspected that their office had been bugged.",
               "vi": "Họ nghi văn phòng đã bị đặt máy nghe lén."
             }
+          ],
+          "pat": [
+            "bug sb's phone/office/room",
+            "sth is bugged"
           ]
         }
       ]

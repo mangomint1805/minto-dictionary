@@ -51,6 +51,25 @@
               "en": "The carts are kept near the entrance.",
               "vi": "Xe đẩy được để gần lối vào."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + cart",
+              "w": [
+                "push",
+                "fill",
+                "load",
+                "empty"
+              ]
+            },
+            {
+              "t": "Danh từ + cart",
+              "w": [
+                "shopping",
+                "grocery",
+                "supermarket"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +87,28 @@
               "en": "A horse and cart came slowly down the road.",
               "vi": "Một chiếc xe ngựa chậm rãi đi xuống con đường."
             }
+          ],
+          "pat": [
+            "a horse and cart"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + cart",
+              "w": [
+                "horse",
+                "donkey",
+                "ox",
+                "wooden"
+              ]
+            },
+            {
+              "t": "Động từ + cart",
+              "w": [
+                "pull",
+                "drive",
+                "ride in"
+              ]
+            }
           ]
         },
         {
@@ -84,6 +125,17 @@
             {
               "en": "They drove around the golf course in a cart.",
               "vi": "Họ lái xe điện đi quanh sân gôn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + cart",
+              "w": [
+                "golf",
+                "food",
+                "drinks",
+                "luggage"
+              ]
             }
           ]
         }

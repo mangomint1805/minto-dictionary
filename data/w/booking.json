@@ -79,6 +79,17 @@
               "en": "Her agent handles all her bookings.",
               "vi": "Người đại diện lo toàn bộ lịch diễn của cô ấy."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + booking",
+              "w": [
+                "get",
+                "take",
+                "cancel",
+                "secure"
+              ]
+            }
           ]
         },
         {
@@ -95,6 +106,17 @@
             {
               "en": "Two bookings in one game mean you are sent off.",
               "vi": "Hai thẻ phạt trong một trận nghĩa là bị đuổi khỏi sân."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + booking",
+              "w": [
+                "get",
+                "pick up",
+                "receive",
+                "avoid"
+              ]
             }
           ]
         }
