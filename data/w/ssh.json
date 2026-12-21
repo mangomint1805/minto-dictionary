@@ -1,0 +1,68 @@
+{
+  "w": "ssh",
+  "uk": "/ʃː/",
+  "us": "/ʃː/",
+  "entries": [
+    {
+      "pos": "exclamation",
+      "senses": [
+        {
+          "gw": "BE QUIET",
+          "def": "used to tell someone to be quiet",
+          "vi": "suỵt!",
+          "ex": [
+            {
+              "en": "Ssh! The baby's sleeping.",
+              "vi": "Suỵt! Em bé đang ngủ."
+            },
+            {
+              "en": "Ssh, the film is starting.",
+              "vi": "Suỵt, phim bắt đầu rồi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "SSH: abbreviation for 'Secure Shell', a safe way to connect to and control another computer over a network",
+          "vi": "SSH (giao thức kết nối an toàn tới máy tính khác)",
+          "ex": [
+            {
+              "en": "You can log in to the server using SSH.",
+              "vi": "Bạn có thể đăng nhập vào máy chủ bằng SSH."
+            },
+            {
+              "en": "Add your SSH key to your GitHub account.",
+              "vi": "Thêm khoá SSH vào tài khoản GitHub của bạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "SSH + danh từ",
+              "w": [
+                "key",
+                "connection",
+                "client",
+                "access"
+              ]
+            }
+          ],
+          "tag": "abbr"
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "shh",
+    "hush",
+    "sh"
+  ],
+  "opp": [],
+  "note": "Thán từ ssh cũng viết shh hoặc sh, đọc như tiếng \"suỵt\" kéo dài /ʃː/. Viết hoa SSH là thuật ngữ tin học (Secure Shell), đọc từng chữ S-S-H /ˌes.esˈeɪtʃ/."
+}

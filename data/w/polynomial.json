@@ -1,0 +1,66 @@
+{
+  "w": "polynomial",
+  "uk": "/ˌpɒl.iˈnəʊ.mi.əl/",
+  "us": "/ˌpɑː.liˈnoʊ.mi.əl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: polynomials",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "(specialized) a mathematical expression made of numbers and letters added together, such as x² + 3x + 2",
+          "vi": "đa thức",
+          "ex": [
+            {
+              "en": "Factor the polynomial x² + 5x + 6.",
+              "vi": "Hãy phân tích đa thức x² + 5x + 6 thành nhân tử."
+            },
+            {
+              "en": "A polynomial of degree two is called a quadratic.",
+              "vi": "Đa thức bậc hai được gọi là quadratic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(specialized) relating to or made of polynomials",
+          "vi": "thuộc đa thức",
+          "ex": [
+            {
+              "en": "Solve the polynomial equation.",
+              "vi": "Giải phương trình đa thức."
+            },
+            {
+              "en": "The algorithm runs in polynomial time.",
+              "vi": "Thuật toán chạy trong thời gian đa thức."
+            }
+          ],
+          "col": [
+            {
+              "t": "polynomial + danh từ",
+              "w": [
+                "equation",
+                "function",
+                "time"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "monomial (n)",
+    "binomial (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ chuyên ngành toán, tin học. Đọc nhấn âm thứ ba: po-li-NÂU-mi-ầl."
+}

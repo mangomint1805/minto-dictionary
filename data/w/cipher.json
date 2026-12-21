@@ -1,0 +1,91 @@
+{
+  "w": "cipher",
+  "uk": "/ˈsaɪ.fər/",
+  "us": "/ˈsaɪ.fɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ciphers",
+      "senses": [
+        {
+          "gw": "CODE",
+          "gram": "[C or U]",
+          "def": "a secret way of writing that uses a system of changing letters or numbers",
+          "vi": "mật mã, hệ mã",
+          "ex": [
+            {
+              "en": "The message was written in cipher.",
+              "vi": "Bức thư được viết bằng mật mã."
+            },
+            {
+              "en": "It took experts years to break the cipher.",
+              "vi": "Các chuyên gia mất nhiều năm mới giải được mật mã."
+            }
+          ],
+          "col": [
+            {
+              "t": "động từ + cipher",
+              "w": [
+                "break",
+                "crack",
+                "use",
+                "solve"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UNIMPORTANT PERSON",
+          "gram": "[C]",
+          "def": "(disapproving) a person or thing that has no power or importance",
+          "vi": "người vô danh, kẻ chẳng có vai trò gì",
+          "ex": [
+            {
+              "en": "He was a mere cipher in the government.",
+              "vi": "Ông ta chỉ là một con số không trong chính phủ."
+            }
+          ]
+        },
+        {
+          "gw": "ZERO",
+          "gram": "[C]",
+          "def": "(old use) the number 0",
+          "vi": "số không (cách dùng cũ)",
+          "ex": [
+            {
+              "en": "Write a cipher in the last column.",
+              "vi": "Hãy ghi số không vào cột cuối."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "ciphered, ciphered, ciphering",
+      "senses": [
+        {
+          "gw": "CODE",
+          "gram": "[T]",
+          "def": "to put a message into a secret code",
+          "vi": "mã hoá",
+          "ex": [
+            {
+              "en": "The spies ciphered every report.",
+              "vi": "Các điệp viên mã hoá mọi bản báo cáo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decipher (v)",
+    "encipher (v)"
+  ],
+  "syn": [
+    "code"
+  ],
+  "opp": [],
+  "note": "Còn viết cypher (Anh-Anh). Động từ hay gặp hơn là decipher (giải mã, đọc được chữ khó đọc)."
+}

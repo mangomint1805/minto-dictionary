@@ -1,0 +1,62 @@
+{
+  "w": "schema",
+  "uk": "/ˈskiː.mə/",
+  "us": "/ˈskiː.mə/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: schemas hoặc schemata /ˈskiː.mə.tə/",
+      "senses": [
+        {
+          "gw": "PLAN",
+          "gram": "[C]",
+          "def": "(formal) a plan or model that shows the main parts of something and how they are organized",
+          "vi": "lược đồ, sơ đồ, khung",
+          "ex": [
+            {
+              "en": "The database schema shows how the tables are connected.",
+              "vi": "Lược đồ cơ sở dữ liệu cho thấy các bảng liên kết với nhau thế nào."
+            },
+            {
+              "en": "We need a clear schema for organizing the files.",
+              "vi": "Chúng ta cần một sơ đồ rõ ràng để sắp xếp các tệp."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + schema",
+              "w": [
+                "database",
+                "XML",
+                "JSON"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN PSYCHOLOGY",
+          "gram": "[C]",
+          "def": "(specialized) a set of ideas in your mind that helps you understand and organize information",
+          "vi": "sơ đồ nhận thức, lược đồ tư duy (tâm lý học)",
+          "ex": [
+            {
+              "en": "Children build new schemas as they learn about the world.",
+              "vi": "Trẻ em hình thành những lược đồ nhận thức mới khi tìm hiểu thế giới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "schematic (adj)",
+    "scheme (n)"
+  ],
+  "syn": [
+    "outline",
+    "framework",
+    "model"
+  ],
+  "opp": [],
+  "note": "Đọc /ˈskiː.mə/ \"SKI-mơ\", ch đọc /k/. Số nhiều schemas (thông dụng, nhất là trong tin học) hoặc schemata (học thuật)."
+}

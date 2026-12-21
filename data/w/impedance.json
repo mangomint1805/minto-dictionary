@@ -1,0 +1,52 @@
+{
+  "w": "impedance",
+  "uk": "/ɪmˈpiː.dəns/",
+  "us": "/ɪmˈpiː.dəns/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ELECTRICITY",
+          "gram": "[C or U]",
+          "def": "(specialized) a measure of how much a circuit or device resists the flow of an alternating electric current, measured in ohms",
+          "vi": "trở kháng (điện, âm thanh)",
+          "ex": [
+            {
+              "en": "These headphones have an impedance of 32 ohms.",
+              "vi": "Tai nghe này có trở kháng 32 ôm."
+            },
+            {
+              "en": "High-impedance headphones may need a separate amplifier.",
+              "vi": "Tai nghe trở kháng cao có thể cần một bộ khuếch đại riêng."
+            },
+            {
+              "en": "The engineer measured the impedance of the circuit.",
+              "vi": "Kỹ sư đo trở kháng của mạch điện."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + impedance",
+              "w": [
+                "high",
+                "low",
+                "input",
+                "output"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "impede (v)",
+    "impediment (n)"
+  ],
+  "syn": [
+    "resistance"
+  ],
+  "opp": [],
+  "note": "Từ chuyên ngành điện, âm thanh (hay gặp khi đọc thông số tai nghe, loa: impedance 32Ω). Khác resistance (điện trở, dùng cho dòng một chiều). Đọc nhấn âm thứ hai: im-PI-đần(s)."
+}

@@ -1,0 +1,49 @@
+{
+  "w": "stochastic",
+  "uk": "/stəˈkæs.tɪk/",
+  "us": "/stoʊˈkæs.tɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "RANDOM",
+          "def": "(specialized) involving chance or random events, so that results can be described only by probability",
+          "vi": "ngẫu nhiên (theo xác suất)",
+          "ex": [
+            {
+              "en": "The model uses a stochastic process to predict prices.",
+              "vi": "Mô hình dùng một quá trình ngẫu nhiên để dự đoán giá."
+            },
+            {
+              "en": "Stochastic gradient descent is common in machine learning.",
+              "vi": "Giảm độ dốc ngẫu nhiên (SGD) rất phổ biến trong học máy."
+            }
+          ],
+          "col": [
+            {
+              "t": "stochastic + danh từ",
+              "w": [
+                "process",
+                "model",
+                "variable",
+                "simulation"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "stochastically (adv)"
+  ],
+  "syn": [
+    "random",
+    "probabilistic"
+  ],
+  "opp": [
+    "deterministic"
+  ],
+  "note": "Từ chuyên ngành toán, thống kê, tin học, tài chính. Câu đùa nổi tiếng về AI: \"stochastic parrot\" (con vẹt ngẫu nhiên). Đọc stơ-KÉT-tic, ch đọc /k/."
+}

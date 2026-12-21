@@ -1,0 +1,93 @@
+{
+  "w": "blocker",
+  "uk": "/ˈblɒk.ər/",
+  "us": "/ˈblɑː.kɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: blockers",
+      "senses": [
+        {
+          "gw": "SOFTWARE",
+          "gram": "[C]",
+          "def": "a computer program that stops something, such as adverts or pop-ups, from appearing",
+          "vi": "trình chặn (quảng cáo, cửa sổ bật lên…)",
+          "ex": [
+            {
+              "en": "Please turn off your ad blocker to view this page.",
+              "vi": "Vui lòng tắt trình chặn quảng cáo để xem trang này."
+            },
+            {
+              "en": "My browser has a built-in pop-up blocker.",
+              "vi": "Trình duyệt của mình có sẵn bộ chặn cửa sổ bật lên."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + blocker",
+              "w": [
+                "ad",
+                "pop-up",
+                "spam",
+                "call"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEDICINE",
+          "gram": "[C]",
+          "def": "a drug that stops a particular process in the body",
+          "vi": "thuốc ức chế, thuốc chẹn",
+          "ex": [
+            {
+              "en": "The doctor prescribed beta blockers for his heart.",
+              "vi": "Bác sĩ kê thuốc chẹn beta cho bệnh tim của ông ấy."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + blocker",
+              "w": [
+                "beta",
+                "calcium channel",
+                "acid"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPORT",
+          "gram": "[C]",
+          "def": "a player whose job is to stop players from the other team",
+          "vi": "cầu thủ chặn, người chắn (bóng chuyền, bóng bầu dục…)",
+          "ex": [
+            {
+              "en": "She is the best blocker on the volleyball team.",
+              "vi": "Cô ấy là chủ công chắn bóng giỏi nhất đội bóng chuyền."
+            }
+          ]
+        },
+        {
+          "gw": "PROBLEM",
+          "gram": "[C]",
+          "def": "(informal, at work) a problem that stops a task or project from moving forward",
+          "vi": "vấn đề cản trở, điểm nghẽn (trong công việc)",
+          "ex": [
+            {
+              "en": "The missing approval is the main blocker for this release.",
+              "vi": "Việc chưa được duyệt là điểm nghẽn chính của đợt phát hành này."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "block (v, n)",
+    "blockage (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nghĩa \"điểm nghẽn\" hay gặp trong môi trường công nghệ, làm việc nhóm (Agile/Scrum): Any blockers? = Có gì đang cản trở không?"
+}

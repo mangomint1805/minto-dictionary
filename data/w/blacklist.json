@@ -1,0 +1,79 @@
+{
+  "w": "blacklist",
+  "uk": "/ˈblæk.lɪst/",
+  "us": "/ˈblæk.lɪst/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: blacklists",
+      "senses": [
+        {
+          "gw": "LIST",
+          "gram": "[C]",
+          "def": "a list of people, companies or things that are not trusted or not allowed to do something",
+          "vi": "danh sách đen",
+          "ex": [
+            {
+              "en": "The company was put on a government blacklist.",
+              "vi": "Công ty bị đưa vào danh sách đen của chính phủ."
+            },
+            {
+              "en": "Add this email address to your blacklist to stop spam.",
+              "vi": "Thêm địa chỉ email này vào danh sách chặn để ngừng nhận thư rác."
+            }
+          ],
+          "pat": [
+            "on a blacklist"
+          ],
+          "col": [
+            {
+              "t": "Động từ + blacklist",
+              "w": [
+                "put sb on",
+                "be on",
+                "add sb to",
+                "remove sb from"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "blacklisted, blacklisted, blacklisting",
+      "senses": [
+        {
+          "gw": "PUT ON A LIST",
+          "gram": "[T]",
+          "def": "to put someone or something on a list of people or things that are not trusted or not allowed",
+          "vi": "đưa vào danh sách đen, cấm cửa",
+          "ex": [
+            {
+              "en": "He was blacklisted for refusing to work on Sundays.",
+              "vi": "Anh ta bị đưa vào danh sách đen vì từ chối làm Chủ nhật."
+            },
+            {
+              "en": "Several websites were blacklisted by the school.",
+              "vi": "Nhiều trang web bị nhà trường chặn."
+            }
+          ],
+          "pat": [
+            "be blacklisted (by sb)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "ban",
+    "block list",
+    "bar"
+  ],
+  "opp": [
+    "whitelist",
+    "allowlist"
+  ],
+  "note": "Trong công nghệ ngày nay nhiều nơi dùng blocklist/denylist thay cho blacklist, và allowlist thay cho whitelist."
+}

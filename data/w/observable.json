@@ -1,0 +1,82 @@
+{
+  "w": "observable",
+  "uk": "/əbˈzɜː.və.bəl/",
+  "us": "/əbˈzɝː.və.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAN BE SEEN",
+          "def": "able to be seen or noticed",
+          "vi": "có thể quan sát được, thấy được",
+          "ex": [
+            {
+              "en": "There was no observable change in his behaviour.",
+              "vi": "Không thấy có thay đổi nào trong hành vi của anh ấy."
+            },
+            {
+              "en": "The planet is observable without a telescope.",
+              "vi": "Có thể quan sát hành tinh này mà không cần kính thiên văn."
+            },
+            {
+              "en": "The effects of the policy were clearly observable.",
+              "vi": "Tác động của chính sách thấy rõ."
+            }
+          ],
+          "col": [
+            {
+              "t": "observable + danh từ",
+              "w": [
+                "change",
+                "effect",
+                "difference",
+                "behaviour",
+                "universe"
+              ]
+            },
+            {
+              "t": "trạng từ + observable",
+              "w": [
+                "clearly",
+                "directly",
+                "easily"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: observables",
+      "senses": [
+        {
+          "gw": "IN SCIENCE",
+          "gram": "[C]",
+          "def": "(specialized) something that can be measured, especially in physics",
+          "vi": "đại lượng quan sát được (vật lý)",
+          "ex": [
+            {
+              "en": "Energy is an observable in quantum physics.",
+              "vi": "Năng lượng là một đại lượng quan sát được trong vật lý lượng tử."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "observe (v)",
+    "observation (n)",
+    "observer (n)",
+    "observably (adv)"
+  ],
+  "syn": [
+    "noticeable",
+    "visible",
+    "perceptible"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong bài đọc khoa học: the observable universe (vũ trụ quan sát được)."
+}
