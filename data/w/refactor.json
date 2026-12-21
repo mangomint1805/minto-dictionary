@@ -1,0 +1,39 @@
+{
+  "w": "refactor",
+  "uk": "/ˌriːˈfæk.tər/",
+  "us": "/ˌriːˈfæk.tɚ/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "refactored, refactored, refactoring",
+      "senses": [
+        {
+          "gw": "COMPUTER CODE",
+          "gram": "[I or T]",
+          "def": "to change the structure of computer code to make it cleaner and easier to work with, without changing what it does",
+          "vi": "tái cấu trúc mã (code)",
+          "ex": [
+            {
+              "en": "I spent the afternoon refactoring old code.",
+              "vi": "Tôi dành cả buổi chiều để tái cấu trúc code cũ."
+            },
+            {
+              "en": "We need to refactor this function before adding new features.",
+              "vi": "Chúng ta cần viết lại cấu trúc hàm này trước khi thêm tính năng mới."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "refactoring (n)",
+    "factor (n)"
+  ],
+  "syn": [
+    "restructure",
+    "rewrite"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ lập trình. Refactor không thay đổi chức năng, chỉ làm code gọn và dễ bảo trì hơn. Danh từ: refactoring."
+}

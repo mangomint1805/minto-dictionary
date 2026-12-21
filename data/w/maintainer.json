@@ -1,0 +1,59 @@
+{
+  "w": "maintainer",
+  "uk": "/meɪnˈteɪ.nər/",
+  "us": "/meɪnˈteɪ.nɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: maintainers",
+      "senses": [
+        {
+          "gw": "SOFTWARE",
+          "gram": "[C]",
+          "def": "a person who looks after a piece of software or a project, fixing problems and deciding what changes are made",
+          "vi": "người duy trì/bảo trì (phần mềm, dự án mã nguồn mở)",
+          "ex": [
+            {
+              "en": "The maintainer of the library fixed the bug within a day.",
+              "vi": "Người duy trì thư viện đã sửa lỗi trong vòng một ngày."
+            },
+            {
+              "en": "Open-source maintainers often work for free.",
+              "vi": "Những người duy trì phần mềm mã nguồn mở thường làm không công."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + maintainer",
+              "w": [
+                "project",
+                "package",
+                "core",
+                "open-source"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON WHO KEEPS STH",
+          "gram": "[C]",
+          "def": "a person or thing that keeps something in good condition or keeps it working",
+          "vi": "người bảo trì, người giữ gìn",
+          "ex": [
+            {
+              "en": "He is the maintainer of the village website.",
+              "vi": "Ông ấy là người lo duy trì trang web của làng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "maintain (v)",
+    "maintenance (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong lĩnh vực phần mềm (GitHub, mã nguồn mở). Chú ý danh từ chung của maintain là maintenance (không phải \"maintainance\")."
+}

@@ -1,0 +1,63 @@
+{
+  "w": "inductively",
+  "uk": "/ɪnˈdʌk.tɪv.li/",
+  "us": "/ɪnˈdʌk.tɪv.li/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "REASONING",
+          "def": "by using particular facts or examples to reach a general rule",
+          "vi": "theo phương pháp quy nạp",
+          "ex": [
+            {
+              "en": "The students worked out the grammar rule inductively from the examples.",
+              "vi": "Học sinh tự rút ra quy tắc ngữ pháp theo cách quy nạp từ các ví dụ."
+            },
+            {
+              "en": "Scientists often reason inductively from their observations.",
+              "vi": "Các nhà khoa học thường suy luận quy nạp từ những gì quan sát được."
+            }
+          ],
+          "col": [
+            {
+              "t": "động từ + inductively",
+              "w": [
+                "reason",
+                "teach",
+                "learn",
+                "argue"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ELECTRICITY",
+          "def": "(physics) by means of electrical or magnetic induction, without wires touching",
+          "vi": "bằng cảm ứng (điện từ), không dây",
+          "ex": [
+            {
+              "en": "The phone can be charged inductively on a charging pad.",
+              "vi": "Điện thoại có thể sạc không dây bằng cảm ứng trên đế sạc."
+            },
+            {
+              "en": "Power is transferred inductively between the two coils.",
+              "vi": "Năng lượng được truyền qua cảm ứng giữa hai cuộn dây."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "induction (n)",
+    "inductive (adj)",
+    "induce (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "deductively"
+  ],
+  "note": "Trong giảng dạy, \"teach grammar inductively\" = cho ví dụ trước, học viên tự rút ra quy tắc; \"deductively\" = dạy quy tắc trước rồi mới làm ví dụ."
+}

@@ -1,0 +1,49 @@
+{
+  "w": "overclock",
+  "uk": "/ˌəʊ.vəˈklɒk/",
+  "us": "/ˌoʊ.vɚˈklɑːk/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "overclocked, overclocked, overclocking",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "gram": "[T]",
+          "def": "to make a computer part, such as a CPU, run faster than the speed it was designed for",
+          "vi": "ép xung (CPU, card đồ họa…)",
+          "ex": [
+            {
+              "en": "He overclocked his CPU to get better game performance.",
+              "vi": "Anh ấy ép xung CPU để chơi game mượt hơn."
+            },
+            {
+              "en": "Overclocking can make your computer run hot.",
+              "vi": "Ép xung có thể làm máy tính nóng lên."
+            }
+          ],
+          "col": [
+            {
+              "t": "overclock + danh từ",
+              "w": [
+                "CPU",
+                "processor",
+                "graphics card",
+                "GPU"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "overclocking (n)",
+    "overclocker (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "underclock"
+  ],
+  "note": "Thuật ngữ công nghệ, dân chơi PC/game rất hay dùng. Ép xung tăng hiệu năng nhưng làm máy nóng và có thể giảm tuổi thọ linh kiện."
+}

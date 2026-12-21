@@ -1,0 +1,52 @@
+{
+  "w": "quantize",
+  "uk": "/ˈkwɒn.taɪz/",
+  "us": "/ˈkwɑːn.taɪz/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "quantized, quantized, quantizing",
+      "senses": [
+        {
+          "gw": "IN SCIENCE",
+          "gram": "[T]",
+          "def": "(physics) to limit something so that it can only have certain fixed values, not any value",
+          "vi": "lượng tử hóa",
+          "ex": [
+            {
+              "en": "In quantum physics, energy is quantized.",
+              "vi": "Trong vật lý lượng tử, năng lượng bị lượng tử hóa."
+            },
+            {
+              "en": "The electron's energy can only take quantized values.",
+              "vi": "Năng lượng của electron chỉ có thể nhận các giá trị lượng tử hóa."
+            }
+          ]
+        },
+        {
+          "gw": "IN MUSIC/DATA",
+          "gram": "[T]",
+          "def": "to change a signal or musical notes so that they fit exact fixed steps or beats",
+          "vi": "lượng tử hóa (tín hiệu số); căn chỉnh nốt nhạc cho đúng phách",
+          "ex": [
+            {
+              "en": "The producer quantized the drums so every hit is on the beat.",
+              "vi": "Nhà sản xuất căn chỉnh tiếng trống để mọi nhịp đều đúng phách."
+            },
+            {
+              "en": "The model was quantized to run on a phone.",
+              "vi": "Mô hình đã được lượng tử hóa để chạy trên điện thoại."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "quantization (n)",
+    "quantum (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Anh-Anh cũng viết quantise. Hay gặp trong vật lý, sản xuất nhạc và AI (\"quantized model\" = mô hình đã nén để nhẹ hơn)."
+}

@@ -1,0 +1,67 @@
+{
+  "w": "concatenation",
+  "uk": "/kənˌkæt.əˈneɪ.ʃən/",
+  "us": "/kənˌkæt̬.əˈneɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: concatenations",
+      "senses": [
+        {
+          "gw": "SERIES",
+          "gram": "[C]",
+          "def": "(formal) a series of events, ideas or things that are connected to each other",
+          "vi": "chuỗi, chuỗi liên tiếp (sự việc nối nhau)",
+          "ex": [
+            {
+              "en": "A concatenation of mistakes led to the accident.",
+              "vi": "Một chuỗi sai sót đã dẫn đến vụ tai nạn."
+            },
+            {
+              "en": "The story is a concatenation of strange coincidences.",
+              "vi": "Câu chuyện là một chuỗi những sự trùng hợp kỳ lạ."
+            }
+          ],
+          "pat": [
+            "a concatenation of sth"
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "(computing) the act of joining two or more strings of text or data end to end",
+          "vi": "phép nối (chuỗi ký tự, dữ liệu)",
+          "ex": [
+            {
+              "en": "String concatenation joins \"Hello\" and \"World\" into \"HelloWorld\".",
+              "vi": "Phép nối chuỗi ghép \"Hello\" và \"World\" thành \"HelloWorld\"."
+            },
+            {
+              "en": "Use the plus sign for concatenation in JavaScript.",
+              "vi": "Dùng dấu cộng để nối chuỗi trong JavaScript."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + concatenation",
+              "w": [
+                "string",
+                "file",
+                "text"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "concatenate (v)"
+  ],
+  "syn": [
+    "chain",
+    "series",
+    "sequence"
+  ],
+  "opp": []
+}

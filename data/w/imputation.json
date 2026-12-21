@@ -1,0 +1,68 @@
+{
+  "w": "imputation",
+  "uk": "/ˌɪm.pjuːˈteɪ.ʃən/",
+  "us": "/ˌɪm.pjəˈteɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: imputations",
+      "senses": [
+        {
+          "gw": "BLAME",
+          "gram": "[C or U]",
+          "def": "(formal) the act of saying that someone is responsible for something bad, often unfairly",
+          "vi": "sự quy tội, sự đổ lỗi, lời buộc tội",
+          "ex": [
+            {
+              "en": "He rejected any imputation of dishonesty.",
+              "vi": "Ông ấy bác bỏ mọi lời quy cho mình là thiếu trung thực."
+            },
+            {
+              "en": "The report contained imputations against the manager.",
+              "vi": "Bản báo cáo có những lời buộc tội nhắm vào người quản lý."
+            }
+          ],
+          "pat": [
+            "imputation of sth",
+            "imputation against sb"
+          ]
+        },
+        {
+          "gw": "IN STATISTICS",
+          "gram": "[U]",
+          "def": "the process of filling in missing values in data with estimated values",
+          "vi": "phép gán/ước lượng giá trị bị thiếu (trong thống kê, dữ liệu)",
+          "ex": [
+            {
+              "en": "We used imputation to deal with the missing survey answers.",
+              "vi": "Chúng tôi dùng phương pháp gán giá trị để xử lý các câu trả lời khảo sát bị thiếu."
+            },
+            {
+              "en": "Mean imputation replaces each gap with the average value.",
+              "vi": "Phương pháp gán trung bình thay mỗi ô trống bằng giá trị trung bình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + imputation",
+              "w": [
+                "mean",
+                "multiple",
+                "data"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "impute (v)"
+  ],
+  "syn": [
+    "accusation",
+    "attribution"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"gán giá trị thiếu\" rất hay gặp trong khoa học dữ liệu, thống kê."
+}

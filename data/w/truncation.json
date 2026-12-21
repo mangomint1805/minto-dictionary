@@ -1,0 +1,52 @@
+{
+  "w": "truncation",
+  "uk": "/trʌŋˈkeɪ.ʃən/",
+  "us": "/trʌŋˈkeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: truncations",
+      "senses": [
+        {
+          "gw": "MAKING SHORTER",
+          "gram": "[C or U]",
+          "def": "the act of making something shorter by cutting off part of it",
+          "vi": "sự cắt ngắn, sự rút gọn",
+          "ex": [
+            {
+              "en": "The truncation of the report left out important details.",
+              "vi": "Việc cắt ngắn bản báo cáo đã bỏ sót những chi tiết quan trọng."
+            },
+            {
+              "en": "Some file names were damaged by truncation.",
+              "vi": "Một số tên tệp bị hỏng do bị cắt bớt."
+            }
+          ]
+        },
+        {
+          "gw": "NUMBERS",
+          "gram": "[U]",
+          "def": "(mathematics, computing) the act of removing the digits after a certain point in a number, without rounding",
+          "vi": "sự cắt bỏ chữ số (không làm tròn)",
+          "ex": [
+            {
+              "en": "Truncation of 3.789 to one decimal place gives 3.7.",
+              "vi": "Cắt 3,789 lấy một chữ số thập phân sẽ ra 3,7."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "truncate (v)",
+    "truncated (adj)"
+  ],
+  "syn": [
+    "shortening",
+    "cutting"
+  ],
+  "opp": [
+    "extension"
+  ]
+}

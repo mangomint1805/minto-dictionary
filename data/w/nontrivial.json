@@ -1,0 +1,63 @@
+{
+  "w": "nontrivial",
+  "uk": "/ˌnɒnˈtrɪv.i.əl/",
+  "us": "/ˌnɑːnˈtrɪv.i.əl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT SMALL",
+          "def": "important, large or difficult enough that it should not be ignored",
+          "vi": "không nhỏ, không đơn giản, đáng kể",
+          "ex": [
+            {
+              "en": "Fixing this bug is a nontrivial task.",
+              "vi": "Sửa lỗi này không phải chuyện đơn giản."
+            },
+            {
+              "en": "The project needs a nontrivial amount of money.",
+              "vi": "Dự án cần một khoản tiền không nhỏ."
+            }
+          ],
+          "col": [
+            {
+              "t": "nontrivial + danh từ",
+              "w": [
+                "amount",
+                "task",
+                "problem",
+                "number",
+                "cost"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN MATHS",
+          "def": "(in mathematics) not the simplest or most obvious case, such as zero",
+          "vi": "không tầm thường (toán học)",
+          "ex": [
+            {
+              "en": "Find a nontrivial solution to the equation.",
+              "vi": "Tìm nghiệm không tầm thường của phương trình."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "trivial (adj)",
+    "triviality (n)"
+  ],
+  "syn": [
+    "significant",
+    "substantial",
+    "considerable"
+  ],
+  "opp": [
+    "trivial"
+  ],
+  "note": "Cũng viết non-trivial. Hay gặp trong văn khoa học, lập trình; văn thường dùng significant hoặc considerable."
+}

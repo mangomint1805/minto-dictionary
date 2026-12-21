@@ -1,0 +1,63 @@
+{
+  "w": "obfuscate",
+  "uk": "/ˈɒb.fʌs.keɪt/",
+  "us": "/ˈɑːb.fə.skeɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "obfuscated, obfuscated, obfuscating",
+      "senses": [
+        {
+          "gw": "MAKE UNCLEAR",
+          "gram": "[I or T]",
+          "def": "(formal) to make something less clear and harder to understand, often on purpose",
+          "vi": "làm rối, làm mù mờ, cố tình nói vòng vo cho khó hiểu",
+          "ex": [
+            {
+              "en": "The company tried to obfuscate the real cost of the plan.",
+              "vi": "Công ty cố tình làm mù mờ chi phí thực của kế hoạch."
+            },
+            {
+              "en": "Stop obfuscating and give me a straight answer.",
+              "vi": "Đừng nói vòng vo nữa, trả lời thẳng đi."
+            },
+            {
+              "en": "The code was obfuscated so that others could not copy it.",
+              "vi": "Mã nguồn đã bị làm rối để người khác không sao chép được."
+            }
+          ],
+          "pat": [
+            "obfuscate sth"
+          ],
+          "col": [
+            {
+              "t": "obfuscate + danh từ",
+              "w": [
+                "the issue",
+                "the truth",
+                "the facts",
+                "the meaning",
+                "the code"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "obfuscation (n)",
+    "obfuscatory (adj)"
+  ],
+  "syn": [
+    "obscure",
+    "confuse",
+    "muddy",
+    "cloud"
+  ],
+  "opp": [
+    "clarify",
+    "explain"
+  ],
+  "note": "Trang trọng. Trong lập trình: code obfuscation = làm rối mã để chống sao chép. Văn nói thường nói make sth confusing hoặc muddy the waters."
+}
