@@ -1,0 +1,81 @@
+{
+  "w": "ticker",
+  "uk": "/ˈtɪk.ər/",
+  "us": "/ˈtɪk.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tickers",
+      "senses": [
+        {
+          "gw": "NEWS LINE",
+          "gram": "[C]",
+          "def": "a line of text that moves across a screen showing the latest news or prices",
+          "vi": "dòng chữ chạy (tin tức, giá cổ phiếu)",
+          "ex": [
+            {
+              "en": "The news ticker at the bottom of the screen showed the latest scores.",
+              "vi": "Dòng chữ chạy cuối màn hình hiện tỉ số mới nhất."
+            },
+            {
+              "en": "I watched the stock prices on the ticker.",
+              "vi": "Tôi theo dõi giá cổ phiếu trên dòng chữ chạy."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + ticker",
+              "w": [
+                "news",
+                "stock",
+                "sports"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STOCK SYMBOL",
+          "gram": "[C]",
+          "def": "a short code of letters used to identify a company on a stock market",
+          "vi": "mã cổ phiếu",
+          "ex": [
+            {
+              "en": "Apple's ticker is AAPL.",
+              "vi": "Mã cổ phiếu của Apple là AAPL."
+            }
+          ],
+          "pat": [
+            "ticker symbol"
+          ]
+        },
+        {
+          "gw": "HEART",
+          "gram": "[C]",
+          "def": "(informal) the heart",
+          "vi": "quả tim",
+          "ex": [
+            {
+              "en": "Grandpa has a dodgy ticker.",
+              "vi": "Ông nội bị yếu tim."
+            }
+          ],
+          "tag": "slang"
+        }
+      ],
+      "phr": [
+        {
+          "p": "ticker-tape parade",
+          "def": "a celebration in a city where people throw small pieces of paper from buildings",
+          "vi": "diễu hành tung giấy vụn (chào mừng)",
+          "ex": "The team got a ticker-tape parade after winning the title."
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tick (v, n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nghĩa 'quả tim' là cách nói thân mật, đùa (gram: tiếng lóng), không dùng trong văn trang trọng."
+}

@@ -1,0 +1,60 @@
+{
+  "w": "trainable",
+  "uk": "/ˈtreɪ.nə.bəl/",
+  "us": "/ˈtreɪ.nə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAN LEARN",
+          "def": "able to be taught or trained to do something",
+          "vi": "có thể dạy được, có thể huấn luyện được",
+          "ex": [
+            {
+              "en": "Border collies are very smart and highly trainable.",
+              "vi": "Chó Border collie rất thông minh và rất dễ huấn luyện."
+            },
+            {
+              "en": "Most young staff are trainable if you give them time.",
+              "vi": "Hầu hết nhân viên trẻ đều có thể đào tạo được nếu bạn cho họ thời gian."
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + trainable",
+              "w": [
+                "highly",
+                "easily",
+                "very"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN AI",
+          "def": "(of a computer model) having parts that can be changed by training on data",
+          "vi": "có thể huấn luyện (trong học máy)",
+          "ex": [
+            {
+              "en": "The model has about seven billion trainable parameters.",
+              "vi": "Mô hình có khoảng bảy tỉ tham số có thể huấn luyện."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "train (v)",
+    "training (n)",
+    "trainer (n)",
+    "trainee (n)"
+  ],
+  "syn": [
+    "teachable"
+  ],
+  "opp": [
+    "untrainable"
+  ]
+}

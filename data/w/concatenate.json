@@ -1,0 +1,56 @@
+{
+  "w": "concatenate",
+  "uk": "/kənˈkæt.ən.eɪt/",
+  "us": "/kənˈkæt̬.ən.eɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "concatenated, concatenated, concatenating",
+      "senses": [
+        {
+          "gw": "JOIN",
+          "gram": "[T]",
+          "def": "(technical) to join things together one after another in a chain or series, especially pieces of text or data",
+          "vi": "nối (chuỗi), ghép nối liên tiếp",
+          "ex": [
+            {
+              "en": "This function concatenates two strings into one.",
+              "vi": "Hàm này nối hai chuỗi thành một."
+            },
+            {
+              "en": "We concatenated the video clips into a single file.",
+              "vi": "Chúng tôi ghép các đoạn video thành một tệp duy nhất."
+            }
+          ],
+          "pat": [
+            "concatenate A and B",
+            "concatenate A with B"
+          ],
+          "col": [
+            {
+              "t": "concatenate + danh từ",
+              "w": [
+                "strings",
+                "files",
+                "lists",
+                "values"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "concatenation (n)"
+  ],
+  "syn": [
+    "join",
+    "link",
+    "chain"
+  ],
+  "opp": [
+    "split"
+  ],
+  "note": "Hay gặp trong lập trình, Excel (hàm CONCATENATE). Văn thường nói join / put together."
+}

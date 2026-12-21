@@ -1,0 +1,63 @@
+{
+  "w": "decrement",
+  "uk": "/ˈdek.rɪ.mənt/",
+  "us": "/ˈdek.rə.mənt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: decrements",
+      "senses": [
+        {
+          "gw": "DECREASE",
+          "gram": "[C or U]",
+          "def": "(formal or technical) the amount by which something becomes smaller; a decrease",
+          "vi": "lượng giảm, sự giảm",
+          "ex": [
+            {
+              "en": "Each step produces a small decrement in pressure.",
+              "vi": "Mỗi bước tạo ra một lượng giảm nhỏ về áp suất."
+            },
+            {
+              "en": "The counter goes down in decrements of one.",
+              "vi": "Bộ đếm giảm mỗi lần một đơn vị."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "decremented, decremented, decrementing",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[T]",
+          "def": "to make the value of a number smaller, usually by one",
+          "vi": "giảm giá trị (thường đi 1 đơn vị, trong lập trình)",
+          "ex": [
+            {
+              "en": "The loop decrements the counter each time it runs.",
+              "vi": "Vòng lặp giảm biến đếm mỗi lần chạy."
+            },
+            {
+              "en": "Decrement i until it reaches zero.",
+              "vi": "Giảm i cho tới khi bằng 0."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decrease (n, v)",
+    "decremental (adj)"
+  ],
+  "syn": [
+    "decrease",
+    "reduction"
+  ],
+  "opp": [
+    "increment"
+  ],
+  "note": "Hay gặp trong lập trình (đối lập increment: tăng). Văn thường dùng decrease."
+}

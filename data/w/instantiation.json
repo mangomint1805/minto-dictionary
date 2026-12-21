@@ -1,0 +1,50 @@
+{
+  "w": "instantiation",
+  "uk": "/ɪnˌstæn.ʃiˈeɪ.ʃən/",
+  "us": "/ɪnˌstæn.ʃiˈeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: instantiations",
+      "senses": [
+        {
+          "gw": "IN PROGRAMMING",
+          "gram": "[U] or [C]",
+          "def": "the act of creating a real object from a class or template in a computer program",
+          "vi": "sự khởi tạo (đối tượng từ lớp trong lập trình)",
+          "ex": [
+            {
+              "en": "Instantiation of the class happens when you call its constructor.",
+              "vi": "Việc khởi tạo lớp diễn ra khi bạn gọi hàm tạo của nó."
+            },
+            {
+              "en": "Each instantiation uses a little more memory.",
+              "vi": "Mỗi lần khởi tạo lại tốn thêm một chút bộ nhớ."
+            }
+          ]
+        },
+        {
+          "gw": "EXAMPLE",
+          "gram": "[C]",
+          "def": "(formal) a real example of a general idea or quality",
+          "vi": "sự hiện thực hoá, ví dụ cụ thể (của một ý niệm)",
+          "ex": [
+            {
+              "en": "The new law is an instantiation of the government's policy.",
+              "vi": "Luật mới là sự hiện thực hoá chính sách của chính phủ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "instantiate (v)",
+    "instance (n)"
+  ],
+  "syn": [
+    "realization",
+    "embodiment"
+  ],
+  "opp": []
+}

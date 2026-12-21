@@ -1,0 +1,61 @@
+{
+  "w": "hackable",
+  "uk": "/ˈhæk.ə.bəl/",
+  "us": "/ˈhæk.ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT SECURE",
+          "def": "(of a computer system or device) easy for someone to get into without permission",
+          "vi": "dễ bị hack, dễ bị xâm nhập",
+          "ex": [
+            {
+              "en": "Many cheap smart cameras are easily hackable.",
+              "vi": "Nhiều camera thông minh giá rẻ rất dễ bị hack."
+            },
+            {
+              "en": "Experts warned that the voting machines were hackable.",
+              "vi": "Các chuyên gia cảnh báo máy bỏ phiếu có thể bị xâm nhập."
+            }
+          ],
+          "col": [
+            {
+              "t": "trạng từ + hackable",
+              "w": [
+                "easily",
+                "highly",
+                "potentially"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHANGEABLE",
+          "def": "(informal) easy for users to change or improve with their own software or ideas",
+          "vi": "dễ tuỳ biến, dễ \"độ\" lại",
+          "ex": [
+            {
+              "en": "The console is popular because it is so hackable.",
+              "vi": "Máy chơi game này được ưa chuộng vì rất dễ độ lại."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hack (v, n)",
+    "hacker (n)",
+    "unhackable (adj)"
+  ],
+  "syn": [
+    "vulnerable",
+    "insecure"
+  ],
+  "opp": [
+    "secure",
+    "unhackable"
+  ]
+}

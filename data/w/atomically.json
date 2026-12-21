@@ -1,0 +1,55 @@
+{
+  "w": "atomically",
+  "uk": "/əˈtɒm.ɪ.kli/",
+  "us": "/əˈtɑː.mɪ.kli/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "ATOMS",
+          "def": "in a way that is connected with atoms",
+          "vi": "về mặt nguyên tử, ở cấp độ nguyên tử",
+          "ex": [
+            {
+              "en": "The surface is atomically flat.",
+              "vi": "Bề mặt phẳng ở cấp độ nguyên tử."
+            },
+            {
+              "en": "Scientists can now build atomically thin materials like graphene.",
+              "vi": "Giờ đây các nhà khoa học có thể tạo vật liệu mỏng cỡ nguyên tử như graphene."
+            }
+          ],
+          "col": [
+            {
+              "t": "atomically + tính từ",
+              "w": [
+                "thin",
+                "flat",
+                "precise"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "def": "(computing) as one single action that cannot be interrupted or only partly completed",
+          "vi": "(tin học) một cách nguyên tử (thực hiện trọn vẹn một lần, không bị ngắt giữa chừng)",
+          "ex": [
+            {
+              "en": "The database updates both records atomically.",
+              "vi": "Cơ sở dữ liệu cập nhật cả hai bản ghi theo kiểu nguyên tử."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "atom (n)",
+    "atomic (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nghĩa tin học hay gặp trong lập trình, cơ sở dữ liệu: một thao tác atomic hoặc xong hết, hoặc không làm gì."
+}

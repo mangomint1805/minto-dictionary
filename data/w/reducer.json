@@ -1,0 +1,64 @@
+{
+  "w": "reducer",
+  "uk": "/rɪˈdʒuː.sər/",
+  "us": "/rɪˈduː.sɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: reducers",
+      "senses": [
+        {
+          "gw": "PIPE PART",
+          "gram": "[C]",
+          "def": "a pipe part that joins a wider pipe to a narrower one",
+          "vi": "đầu nối giảm, côn thu (ống nước)",
+          "ex": [
+            {
+              "en": "You'll need a reducer to connect the two pipes.",
+              "vi": "Bạn cần một đầu nối giảm để nối hai ống."
+            },
+            {
+              "en": "The plumber fitted a 50 mm to 32 mm reducer.",
+              "vi": "Thợ sửa ống nước lắp một côn thu từ 50 mm xuống 32 mm."
+            }
+          ]
+        },
+        {
+          "gw": "THING THAT REDUCES",
+          "gram": "[C]",
+          "def": "something that makes an amount, level or effect smaller",
+          "vi": "thứ làm giảm (chất/thiết bị giảm)",
+          "ex": [
+            {
+              "en": "Regular exercise is a great stress reducer.",
+              "vi": "Tập thể dục đều đặn là cách giảm căng thẳng tuyệt vời."
+            },
+            {
+              "en": "The engine is fitted with a noise reducer.",
+              "vi": "Động cơ được lắp bộ giảm tiếng ồn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + reducer",
+              "w": [
+                "stress",
+                "noise",
+                "speed",
+                "risk",
+                "pain"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reduce (v)",
+    "reduction (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trong kỹ thuật còn gặp gear reducer (hộp giảm tốc); trong lập trình, reducer là một hàm (React/Redux)."
+}

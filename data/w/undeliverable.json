@@ -1,0 +1,66 @@
+{
+  "w": "undeliverable",
+  "uk": "/ˌʌn.dɪˈlɪv.ər.ə.bəl/",
+  "us": "/ˌʌn.dɪˈlɪv.ɚ.ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MAIL",
+          "def": "that cannot be delivered to the person or address it was sent to",
+          "vi": "không gửi được, không thể chuyển phát (thư, hàng, email)",
+          "ex": [
+            {
+              "en": "The package was returned as undeliverable.",
+              "vi": "Gói hàng bị trả lại vì không thể giao."
+            },
+            {
+              "en": "I got an error saying the email was undeliverable.",
+              "vi": "Tôi nhận thông báo lỗi nói email không gửi được."
+            }
+          ],
+          "col": [
+            {
+              "t": "undeliverable + danh từ",
+              "w": [
+                "mail",
+                "email",
+                "package",
+                "address"
+              ]
+            },
+            {
+              "t": "Động từ + as undeliverable",
+              "w": [
+                "return",
+                "mark"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PROMISE",
+          "def": "(of a promise or plan) impossible to do or achieve",
+          "vi": "không thể thực hiện được (lời hứa, kế hoạch)",
+          "ex": [
+            {
+              "en": "Critics called the plan undeliverable.",
+              "vi": "Giới phê bình gọi kế hoạch đó là bất khả thi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deliver (v)",
+    "delivery (n)",
+    "deliverable (adj, n)"
+  ],
+  "syn": [],
+  "opp": [
+    "deliverable"
+  ],
+  "note": "Rất hay gặp trong thông báo lỗi email: \"Message undeliverable\" (thư không gửi được) và trong TOEIC phần thư tín, giao hàng."
+}

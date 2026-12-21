@@ -1,0 +1,59 @@
+{
+  "w": "parser",
+  "uk": "/ˈpɑː.zər/",
+  "us": "/ˈpɑːr.sɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: parsers",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a computer program that reads text or code and breaks it into parts so that it can be understood or used",
+          "vi": "trình phân tích cú pháp (tin học)",
+          "ex": [
+            {
+              "en": "The parser reads the file and turns it into data the app can use.",
+              "vi": "Trình phân tích đọc tệp và chuyển thành dữ liệu ứng dụng dùng được."
+            },
+            {
+              "en": "There's a bug in the JSON parser.",
+              "vi": "Có lỗi trong trình phân tích JSON."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + parser",
+              "w": [
+                "JSON",
+                "XML",
+                "HTML",
+                "command-line"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GRAMMAR",
+          "gram": "[C]",
+          "def": "a person or thing that analyses sentences into their grammatical parts",
+          "vi": "người/công cụ phân tích ngữ pháp câu",
+          "ex": [
+            {
+              "en": "Some text adventure games use a simple parser to understand typed commands.",
+              "vi": "Một số game phiêu lưu bằng chữ dùng bộ phân tích đơn giản để hiểu lệnh gõ vào."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "parse (v)",
+    "parsing (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong lập trình. Đọc Anh-Anh /ˈpɑː.zə/ (âm z), Anh-Mỹ thường /ˈpɑːr.sɚ/ (âm s)."
+}

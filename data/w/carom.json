@@ -1,0 +1,80 @@
+{
+  "w": "carom",
+  "uk": "/ˈkær.əm/",
+  "us": "/ˈker.əm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: caroms",
+      "senses": [
+        {
+          "gw": "BILLIARDS",
+          "gram": "[C]",
+          "def": "(US) a shot in billiards in which a ball hits two other balls one after the other",
+          "vi": "cú đánh carom (bi chạm liên tiếp hai bi khác)",
+          "ex": [
+            {
+              "en": "He won the game with a perfect carom.",
+              "vi": "Anh ấy thắng ván đấu bằng một cú carom hoàn hảo."
+            }
+          ]
+        },
+        {
+          "gw": "BILLIARDS GAME",
+          "gram": "[U]",
+          "def": "a type of billiards played on a table with no pockets",
+          "vi": "bi-a carom (bi-a không lỗ)",
+          "ex": [
+            {
+              "en": "Carom billiards is very popular in Vietnam.",
+              "vi": "Bi-a carom rất phổ biến ở Việt Nam."
+            }
+          ],
+          "col": [
+            {
+              "t": "carom + danh từ",
+              "w": [
+                "billiards",
+                "table",
+                "player"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "caromed, caromed, caroming",
+      "senses": [
+        {
+          "gw": "BOUNCE",
+          "gram": "[I]",
+          "def": "(US) to hit something and bounce off it at an angle",
+          "vi": "nảy bật ra, dội ra (sau khi va chạm)",
+          "ex": [
+            {
+              "en": "The ball caromed off the post and into the net.",
+              "vi": "Quả bóng dội cột rồi bay vào lưới."
+            },
+            {
+              "en": "The car caromed off a wall and stopped.",
+              "vi": "Chiếc xe đâm vào tường, bật ra rồi dừng lại."
+            }
+          ],
+          "pat": [
+            "carom off sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "rebound",
+    "bounce",
+    "cannon (UK)"
+  ],
+  "opp": [],
+  "note": "Bi-a carom (bi-a 3 băng, 1 băng) rất phổ biến ở Việt Nam. Động từ carom off chủ yếu là Anh-Mỹ, hay gặp trong bình luận thể thao; Anh-Anh dùng cannon off."
+}

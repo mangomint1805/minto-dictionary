@@ -1,0 +1,36 @@
+{
+  "w": "thermistor",
+  "uk": "/θɜːˈmɪs.tər/",
+  "us": "/θɝːˈmɪs.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: thermistors",
+      "senses": [
+        {
+          "gw": "ELECTRONICS",
+          "gram": "[C]",
+          "def": "an electronic part whose resistance changes a lot with temperature, used to measure or control heat",
+          "vi": "điện trở nhiệt (linh kiện đo/điều khiển nhiệt độ)",
+          "ex": [
+            {
+              "en": "The thermostat uses a thermistor to sense the room temperature.",
+              "vi": "Bộ điều nhiệt dùng điện trở nhiệt để cảm nhận nhiệt độ phòng."
+            },
+            {
+              "en": "A faulty thermistor can stop the fridge from cooling.",
+              "vi": "Điện trở nhiệt hỏng có thể khiến tủ lạnh không làm lạnh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "resistor (n)",
+    "thermometer (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Ghép từ thermal + resistor. Thuật ngữ điện tử, vật lý."
+}

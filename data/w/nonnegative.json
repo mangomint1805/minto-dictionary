@@ -1,0 +1,44 @@
+{
+  "w": "nonnegative",
+  "uk": "/ˌnɒnˈneɡ.ə.tɪv/",
+  "us": "/ˌnɑːnˈneɡ.ə.t̬ɪv/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN MATHS",
+          "def": "(mathematics) equal to zero or more than zero",
+          "vi": "(toán) không âm (lớn hơn hoặc bằng 0)",
+          "ex": [
+            {
+              "en": "The answer must be a nonnegative integer.",
+              "vi": "Đáp án phải là một số nguyên không âm."
+            },
+            {
+              "en": "Distance is always a nonnegative number.",
+              "vi": "Khoảng cách luôn là một số không âm."
+            }
+          ],
+          "col": [
+            {
+              "t": "nonnegative + danh từ",
+              "w": [
+                "integer",
+                "number",
+                "value",
+                "function"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "negative"
+  ],
+  "note": "Cũng viết non-negative. Khác positive: nonnegative bao gồm cả số 0, còn positive thì lớn hơn 0."
+}

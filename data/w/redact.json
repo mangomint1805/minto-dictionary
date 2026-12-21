@@ -1,0 +1,78 @@
+{
+  "w": "redact",
+  "uk": "/rɪˈdækt/",
+  "us": "/rɪˈdækt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "redacted, redacted, redacting",
+      "senses": [
+        {
+          "gw": "HIDE TEXT",
+          "gram": "[T]",
+          "def": "to hide or remove parts of a document, usually secret or private information, before other people see it",
+          "vi": "bôi đen, che, xoá bớt (thông tin mật trong tài liệu)",
+          "ex": [
+            {
+              "en": "The names of the witnesses were redacted from the report.",
+              "vi": "Tên các nhân chứng đã bị bôi đen trong bản báo cáo."
+            },
+            {
+              "en": "The government released a heavily redacted version of the file.",
+              "vi": "Chính phủ công bố một bản hồ sơ bị bôi đen rất nhiều."
+            },
+            {
+              "en": "Please redact all personal phone numbers before sharing the document.",
+              "vi": "Vui lòng che hết số điện thoại cá nhân trước khi chia sẻ tài liệu."
+            }
+          ],
+          "pat": [
+            "redact sth from sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + redacted",
+              "w": [
+                "heavily",
+                "partially",
+                "fully"
+              ]
+            },
+            {
+              "t": "redact + danh từ",
+              "w": [
+                "names",
+                "details",
+                "information",
+                "documents"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EDIT",
+          "gram": "[T]",
+          "def": "(formal) to prepare a piece of writing for publishing by editing it",
+          "vi": "biên tập, soạn lại (văn bản để xuất bản)",
+          "ex": [
+            {
+              "en": "The letters were redacted and published after her death.",
+              "vi": "Những lá thư được biên tập và xuất bản sau khi bà mất."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "redaction (n)",
+    "redacted (adj)"
+  ],
+  "syn": [
+    "censor",
+    "black out",
+    "edit"
+  ],
+  "opp": [],
+  "note": "Nghĩa hay gặp nhất hiện nay là \"bôi đen thông tin mật\" (tin tức, tài liệu pháp lý, văn bản chính phủ). Trong tiếng Pháp rédaction là biên tập, nên đừng hiểu nhầm redact = viết."
+}

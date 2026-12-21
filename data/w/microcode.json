@@ -1,0 +1,44 @@
+{
+  "w": "microcode",
+  "uk": "/ˈmaɪ.krəʊ.kəʊd/",
+  "us": "/ˈmaɪ.kroʊ.koʊd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PROCESSOR CODE",
+          "gram": "[U]",
+          "def": "a layer of very basic instructions inside a computer processor that controls how it carries out other instructions",
+          "vi": "vi mã (lớp lệnh cơ bản bên trong bộ vi xử lý)",
+          "ex": [
+            {
+              "en": "The security bug was fixed with a microcode update.",
+              "vi": "Lỗi bảo mật đã được vá bằng một bản cập nhật vi mã."
+            },
+            {
+              "en": "Intel released new microcode for its older CPUs.",
+              "vi": "Intel phát hành vi mã mới cho các CPU đời cũ."
+            }
+          ],
+          "col": [
+            {
+              "t": "microcode + danh từ",
+              "w": [
+                "update",
+                "patch"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "code (n)",
+    "firmware (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ máy tính, hay gặp trong tin cập nhật BIOS/CPU."
+}
