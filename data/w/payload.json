@@ -1,0 +1,66 @@
+{
+  "w": "payload",
+  "uk": "/ˈpeɪ.ləʊd/",
+  "us": "/ˈpeɪ.loʊd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "GOODS CARRIED",
+          "gram": "[C or U]",
+          "def": "the goods or passengers that a vehicle such as a truck or plane carries",
+          "vi": "tải trọng, trọng tải hàng hoá",
+          "ex": [
+            {
+              "en": "The truck has a payload of 3 tonnes.",
+              "vi": "Xe tải có tải trọng 3 tấn."
+            },
+            {
+              "en": "The plane's payload includes fuel and cargo.",
+              "vi": "Tải trọng của máy bay gồm nhiên liệu và hàng hoá."
+            }
+          ]
+        },
+        {
+          "gw": "ROCKET/WEAPON",
+          "gram": "[C or U]",
+          "def": "the equipment carried by a rocket, or the explosive part of a missile or bomb",
+          "vi": "khối hàng (vệ tinh, thiết bị trên tên lửa); đầu đạn",
+          "ex": [
+            {
+              "en": "The rocket carried a payload of two satellites.",
+              "vi": "Tên lửa mang theo hai vệ tinh."
+            },
+            {
+              "en": "The missile can carry a nuclear payload.",
+              "vi": "Tên lửa có thể mang đầu đạn hạt nhân."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "the main data sent in a message, or the harmful part of a computer virus",
+          "vi": "dữ liệu chính (của gói tin); phần mã độc (của virus)",
+          "ex": [
+            {
+              "en": "The API returns a JSON payload.",
+              "vi": "API trả về phần dữ liệu dạng JSON."
+            },
+            {
+              "en": "The virus delivered its payload after a week.",
+              "vi": "Virus kích hoạt phần mã độc sau một tuần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "load",
+    "cargo"
+  ],
+  "opp": []
+}

@@ -1,0 +1,72 @@
+{
+  "w": "emulate",
+  "uk": "/ˈem.jə.leɪt/",
+  "us": "/ˈem.jə.leɪt/",
+  "lv": "C2",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "emulated, emulated, emulating",
+      "senses": [
+        {
+          "gw": "COPY",
+          "gram": "[T]",
+          "def": "(formal) to try to be like someone or something you admire",
+          "vi": "noi gương, học theo, bắt chước (người giỏi)",
+          "ex": [
+            {
+              "en": "Young players try to emulate their heroes.",
+              "vi": "Các cầu thủ trẻ cố gắng noi gương thần tượng của mình."
+            },
+            {
+              "en": "Other cities want to emulate Singapore's success.",
+              "vi": "Các thành phố khác muốn học theo thành công của Singapore."
+            }
+          ],
+          "pat": [
+            "emulate sb/sth"
+          ],
+          "col": [
+            {
+              "t": "emulate + danh từ",
+              "w": [
+                "success",
+                "example",
+                "hero",
+                "model"
+              ]
+            }
+          ],
+          "lv": "C2"
+        },
+        {
+          "gw": "COMPUTER",
+          "gram": "[T]",
+          "def": "(computing) to make a computer or program behave like a different one",
+          "vi": "giả lập",
+          "ex": [
+            {
+              "en": "This software emulates an old game console.",
+              "vi": "Phần mềm này giả lập một máy chơi game đời cũ."
+            },
+            {
+              "en": "You can emulate Android on your laptop.",
+              "vi": "Bạn có thể giả lập Android trên laptop."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "emulation (n)",
+    "emulator (n)"
+  ],
+  "syn": [
+    "imitate",
+    "copy",
+    "follow"
+  ],
+  "opp": [],
+  "note": "Emulate mang nghĩa tích cực: bắt chước để giỏi bằng hoặc hơn; imitate/copy trung tính hơn. Emulator = trình giả lập (rất hay gặp với game thủ)."
+}

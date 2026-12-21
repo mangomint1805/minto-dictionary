@@ -1,0 +1,95 @@
+{
+  "w": "taint",
+  "uk": "/teɪnt/",
+  "us": "/teɪnt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "tainted, tainted, tainting",
+      "senses": [
+        {
+          "gw": "DAMAGE REPUTATION",
+          "gram": "[T]",
+          "def": "to damage the good opinion people have of someone or something",
+          "vi": "làm hoen ố, làm vấy bẩn (danh tiếng)",
+          "ex": [
+            {
+              "en": "The scandal tainted his political career.",
+              "vi": "Vụ bê bối làm hoen ố sự nghiệp chính trị của ông ta."
+            },
+            {
+              "en": "Her reputation was tainted by rumours.",
+              "vi": "Danh tiếng của cô bị vấy bẩn bởi tin đồn."
+            }
+          ],
+          "col": [
+            {
+              "t": "taint + danh từ",
+              "w": [
+                "reputation",
+                "image",
+                "career",
+                "result"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SPOIL",
+          "gram": "[T]",
+          "def": "to spoil food, water, etc. by adding something harmful",
+          "vi": "làm ô nhiễm, làm hỏng (thực phẩm, nước)",
+          "ex": [
+            {
+              "en": "The water was tainted with chemicals.",
+              "vi": "Nước bị nhiễm hoá chất."
+            },
+            {
+              "en": "Tainted meat can make you very ill.",
+              "vi": "Thịt bị nhiễm bẩn có thể khiến bạn ốm nặng."
+            }
+          ],
+          "pat": [
+            "be tainted with/by sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "BAD SIGN",
+          "gram": "[S]",
+          "def": "a sign or trace of something bad or dishonest",
+          "vi": "vết nhơ, dấu vết xấu",
+          "ex": [
+            {
+              "en": "No taint of corruption has ever touched her.",
+              "vi": "Chưa từng có vết nhơ tham nhũng nào dính đến bà ấy."
+            },
+            {
+              "en": "He could never escape the taint of the scandal.",
+              "vi": "Ông ta không bao giờ thoát khỏi vết nhơ của vụ bê bối."
+            }
+          ],
+          "pat": [
+            "the taint of sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tainted (adj)",
+    "untainted (adj)"
+  ],
+  "syn": [
+    "stain",
+    "contaminate",
+    "tarnish",
+    "pollute"
+  ],
+  "opp": [],
+  "note": "Hay dùng ở bị động: be tainted by/with. tainted money = tiền bẩn. Đừng nhầm với faint (ngất) hay paint."
+}
