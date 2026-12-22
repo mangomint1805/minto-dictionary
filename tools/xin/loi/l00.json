@@ -1,0 +1,1362 @@
+{
+ "a": [
+  {
+   "sai": "She is teacher at my school.",
+   "dung": "She is a teacher at my school.",
+   "vi": "Khi nói nghề nghiệp của một người, tiếng Anh cần có a/an trước tên nghề, dù tiếng Việt không có chữ \"một\"."
+  },
+  {
+   "sai": "He studies at an university in Hue.",
+   "dung": "He studies at a university in Hue.",
+   "vi": "Chọn a hay an theo âm đọc: university bắt đầu bằng âm /j/ nên dùng a."
+  }
+ ],
+ "about": [
+  {
+   "sai": "How about go to the beach this weekend?",
+   "dung": "How about going to the beach this weekend?",
+   "vi": "Sau How about, động từ phải thêm -ing."
+  },
+  {
+   "sai": "The meeting is about start.",
+   "dung": "The meeting is about to start.",
+   "vi": "\"Sắp làm gì\" là be about to + động từ, đừng quên to."
+  }
+ ],
+ "across": [
+  {
+   "sai": "She acrossed the street carefully.",
+   "dung": "She crossed the street carefully.",
+   "vi": "across không phải động từ; \"băng qua\" là cross, hoặc walk across."
+  }
+ ],
+ "action": [
+  {
+   "sai": "We must do action to save water.",
+   "dung": "We must take action to save water.",
+   "vi": "\"Hành động\" đi với động từ take: take action."
+  }
+ ],
+ "activity": [
+  {
+   "sai": "I enjoy outdoor actions like camping.",
+   "dung": "I enjoy outdoor activities like camping.",
+   "vi": "\"Hoạt động\" để tham gia, giải trí là activity, còn action là hành động, biện pháp."
+  }
+ ],
+ "add": [
+  {
+   "sai": "Please add me some sugar to my coffee.",
+   "dung": "Please add some sugar to my coffee.",
+   "vi": "Cấu trúc là add cái gì to cái gì, không chen thêm người vào sau add."
+  }
+ ],
+ "address": [
+  {
+   "sai": "We need to address to this problem quickly.",
+   "dung": "We need to address this problem quickly.",
+   "vi": "Động từ address (giải quyết) đi thẳng với vấn đề, không thêm to."
+  }
+ ],
+ "advice": [
+  {
+   "sai": "She gave me an advice about my CV.",
+   "dung": "She gave me some advice about my CV.",
+   "vi": "advice không đếm được nên không dùng an; nói some advice hoặc a piece of advice."
+  },
+  {
+   "sai": "Can you advice me on this course?",
+   "dung": "Can you advise me on this course?",
+   "vi": "advice là danh từ (lời khuyên), còn động từ \"khuyên\" viết là advise."
+  },
+  {
+   "sai": "Thank you for your advices.",
+   "dung": "Thank you for your advice.",
+   "vi": "advice không bao giờ thêm s, dù là nhiều lời khuyên."
+  }
+ ],
+ "afraid": [
+  {
+   "sai": "My sister is afraid with dogs.",
+   "dung": "My sister is afraid of dogs.",
+   "vi": "\"Sợ cái gì\" là afraid of, không dùng with."
+  },
+  {
+   "sai": "He comforted the afraid child.",
+   "dung": "He comforted the frightened child.",
+   "vi": "afraid không đứng trước danh từ; trước danh từ dùng frightened hoặc scared."
+  }
+ ],
+ "after": [
+  {
+   "sai": "I will call you after I will finish work.",
+   "dung": "I will call you after I finish work.",
+   "vi": "Sau after nói về tương lai dùng thì hiện tại, không dùng will."
+  },
+  {
+   "sai": "After finish the report, she went home.",
+   "dung": "After finishing the report, she went home.",
+   "vi": "after đi liền với động từ thì động từ thêm -ing."
+  }
+ ],
+ "afternoon": [
+  {
+   "sai": "We have a class on the afternoon.",
+   "dung": "We have a class in the afternoon.",
+   "vi": "Buổi trong ngày dùng in: in the afternoon; chỉ dùng on khi có thứ, như on Monday afternoon."
+  }
+ ],
+ "again": [
+  {
+   "sai": "Can you say again it, please?",
+   "dung": "Can you say it again, please?",
+   "vi": "again đứng sau tân ngữ, không chen vào giữa động từ và tân ngữ."
+  }
+ ],
+ "age": [
+  {
+   "sai": "He started work in the age of 18.",
+   "dung": "He started work at the age of 18.",
+   "vi": "\"Ở tuổi...\" là at the age of, không dùng in."
+  },
+  {
+   "sai": "My brother has 20 years old.",
+   "dung": "My brother is 20 years old.",
+   "vi": "Nói tuổi dùng động từ be, không dùng have."
+  }
+ ],
+ "ago": [
+  {
+   "sai": "I have met her two years ago.",
+   "dung": "I met her two years ago.",
+   "vi": "Có ago là chuyện đã xong trong quá khứ, nên dùng quá khứ đơn, không dùng have + V3."
+  },
+  {
+   "sai": "He left ago ten minutes.",
+   "dung": "He left ten minutes ago.",
+   "vi": "ago đứng sau khoảng thời gian, ngược với \"trước đây 10 phút\" trong tiếng Việt."
+  }
+ ],
+ "agree": [
+  {
+   "sai": "I am agree with you.",
+   "dung": "I agree with you.",
+   "vi": "agree đã là động từ, không thêm am/is/are phía trước."
+  },
+  {
+   "sai": "She agreed helping us.",
+   "dung": "She agreed to help us.",
+   "vi": "Đồng ý làm gì là agree to + động từ nguyên mẫu."
+  }
+ ],
+ "air": [
+  {
+   "sai": "Let's go outside for a fresh air.",
+   "dung": "Let's go outside for some fresh air.",
+   "vi": "air (không khí) không đếm được nên không dùng a."
+  }
+ ],
+ "airport": [
+  {
+   "sai": "I will pick up you at the airport.",
+   "dung": "I will pick you up at the airport.",
+   "vi": "Các từ như you, me, him phải đứng giữa pick và up."
+  }
+ ],
+ "all": [
+  {
+   "sai": "All of students passed the test.",
+   "dung": "All of the students passed the test.",
+   "vi": "Sau all of phải có the, my, these...; nếu không thì bỏ of: all students."
+  },
+  {
+   "sai": "All people is waiting outside.",
+   "dung": "All people are waiting outside.",
+   "vi": "all đi với danh từ số nhiều thì động từ cũng ở dạng số nhiều."
+  }
+ ],
+ "also": [
+  {
+   "sai": "I don't like coffee also.",
+   "dung": "I don't like coffee either.",
+   "vi": "Câu phủ định muốn nói \"cũng không\" thì dùng either ở cuối câu, không dùng also."
+  },
+  {
+   "sai": "She speaks also French.",
+   "dung": "She also speaks French.",
+   "vi": "also đứng trước động từ thường, không đứng giữa động từ và tân ngữ."
+  }
+ ],
+ "always": [
+  {
+   "sai": "He comes always late to class.",
+   "dung": "He always comes late to class.",
+   "vi": "always đứng trước động từ thường."
+  },
+  {
+   "sai": "She always is on time.",
+   "dung": "She is always on time.",
+   "vi": "Với động từ be thì always đứng sau am/is/are."
+  }
+ ],
+ "amazing": [
+  {
+   "sai": "I was amazing at her voice.",
+   "dung": "I was amazed at her voice.",
+   "vi": "Người cảm thấy kinh ngạc dùng amazed; amazing dùng cho thứ gây kinh ngạc."
+  }
+ ],
+ "an": [
+  {
+   "sai": "We waited for a hour.",
+   "dung": "We waited for an hour.",
+   "vi": "Chữ h trong hour không đọc, từ bắt đầu bằng nguyên âm nên dùng an."
+  }
+ ],
+ "and": [
+  {
+   "sai": "She opened the door and walk in.",
+   "dung": "She opened the door and walked in.",
+   "vi": "Hai động từ nối bằng and phải cùng thì, cùng dạng."
+  }
+ ],
+ "angry": [
+  {
+   "sai": "My boss is angry to me.",
+   "dung": "My boss is angry with me.",
+   "vi": "\"Giận ai\" là angry with hoặc angry at, không dùng to."
+  }
+ ],
+ "another": [
+  {
+   "sai": "I need another chairs for the guests.",
+   "dung": "I need other chairs for the guests.",
+   "vi": "another chỉ đi với danh từ số ít; danh từ số nhiều dùng other."
+  }
+ ],
+ "answer": [
+  {
+   "sai": "Please answer to my question.",
+   "dung": "Please answer my question.",
+   "vi": "Động từ answer đi thẳng với câu hỏi, không thêm to."
+  },
+  {
+   "sai": "What is the answer of question 5?",
+   "dung": "What is the answer to question 5?",
+   "vi": "Danh từ answer đi với to: the answer to the question."
+  }
+ ],
+ "any": [
+  {
+   "sai": "I don't have no money.",
+   "dung": "I don't have any money.",
+   "vi": "Đã có don't thì dùng any, không dùng thêm no vì thành hai lần phủ định."
+  }
+ ],
+ "anyone": [
+  {
+   "sai": "Do anyone know the password?",
+   "dung": "Does anyone know the password?",
+   "vi": "anyone tính là số ít nên đi với does, is, has."
+  }
+ ],
+ "anything": [
+  {
+   "sai": "I didn't say nothing.",
+   "dung": "I didn't say anything.",
+   "vi": "Đã có didn't thì dùng anything, không dùng nothing."
+  }
+ ],
+ "apartment": [
+  {
+   "sai": "She works in the sales apartment.",
+   "dung": "She works in the sales department.",
+   "vi": "\"Phòng ban\" trong công ty là department; apartment là căn hộ."
+  }
+ ],
+ "apple": [
+  {
+   "sai": "I eat a apple every morning.",
+   "dung": "I eat an apple every morning.",
+   "vi": "apple bắt đầu bằng nguyên âm nên dùng an."
+  }
+ ],
+ "april": [
+  {
+   "sai": "My course starts on April.",
+   "dung": "My course starts in April.",
+   "vi": "Tháng dùng in; chỉ dùng on khi có ngày cụ thể như on April 5."
+  }
+ ],
+ "arrive": [
+  {
+   "sai": "We arrived to the airport at noon.",
+   "dung": "We arrived at the airport at noon.",
+   "vi": "arrive không đi với to; dùng at với địa điểm như sân bay, nhà ga."
+  },
+  {
+   "sai": "They arrived at Vietnam last week.",
+   "dung": "They arrived in Vietnam last week.",
+   "vi": "Đến một nước hay thành phố thì dùng arrive in."
+  },
+  {
+   "sai": "What time did you arrive to home?",
+   "dung": "What time did you arrive home?",
+   "vi": "arrive home không cần giới từ nào ở giữa."
+  }
+ ],
+ "as": [
+  {
+   "sai": "My bag is as heavy than yours.",
+   "dung": "My bag is as heavy as yours.",
+   "vi": "So sánh bằng cần đủ hai chữ as: as + tính từ + as."
+  },
+  {
+   "sai": "She works like a nurse in this hospital.",
+   "dung": "She works as a nurse in this hospital.",
+   "vi": "Nói nghề nghiệp thật dùng as; like chỉ nghĩa là \"giống như\"."
+  }
+ ],
+ "ask": [
+  {
+   "sai": "I asked to the teacher a question.",
+   "dung": "I asked the teacher a question.",
+   "vi": "\"Hỏi ai\" là ask + người, không thêm to."
+  },
+  {
+   "sai": "He asked me where did I live.",
+   "dung": "He asked me where I lived.",
+   "vi": "Câu hỏi thuật lại không đảo did lên trước chủ ngữ."
+  },
+  {
+   "sai": "She asked some help.",
+   "dung": "She asked for some help.",
+   "vi": "\"Xin cái gì\" là ask for, đừng quên for."
+  }
+ ],
+ "at": [
+  {
+   "sai": "The class starts in 7 o'clock.",
+   "dung": "The class starts at 7 o'clock.",
+   "vi": "Giờ cụ thể dùng at."
+  },
+  {
+   "sai": "He is good at cook.",
+   "dung": "He is good at cooking.",
+   "vi": "Sau at mà là động từ thì phải thêm -ing."
+  }
+ ],
+ "august": [
+  {
+   "sai": "We got married on August.",
+   "dung": "We got married in August.",
+   "vi": "Tháng dùng in; chỉ dùng on khi có ngày cụ thể."
+  }
+ ],
+ "away": [
+  {
+   "sai": "My house is 5 km far from here.",
+   "dung": "My house is 5 km away from here.",
+   "vi": "Có con số khoảng cách thì dùng away, không dùng far."
+  }
+ ],
+ "baby": [
+  {
+   "sai": "My sister born a baby last month.",
+   "dung": "My sister had a baby last month.",
+   "vi": "\"Sinh con\" là have a baby; born chỉ dùng cho em bé: the baby was born."
+  }
+ ],
+ "back": [
+  {
+   "sai": "I will return back the book tomorrow.",
+   "dung": "I will return the book tomorrow.",
+   "vi": "return đã có nghĩa \"trả lại\" nên không thêm back."
+  }
+ ],
+ "bad": [
+  {
+   "sai": "This hotel is more bad than the last one.",
+   "dung": "This hotel is worse than the last one.",
+   "vi": "So sánh hơn của bad là worse, không dùng more bad."
+  }
+ ],
+ "be": [
+  {
+   "sai": "She very busy today.",
+   "dung": "She is very busy today.",
+   "vi": "Tính từ tiếng Anh cần be đứng trước, dù tiếng Việt chỉ nói \"cô ấy rất bận\"."
+  },
+  {
+   "sai": "I am go to work by bus.",
+   "dung": "I go to work by bus.",
+   "vi": "Đã có động từ thường go thì không thêm am trước nó."
+  },
+  {
+   "sai": "They was at home last night.",
+   "dung": "They were at home last night.",
+   "vi": "Quá khứ của be với you, we, they là were."
+  }
+ ],
+ "beautiful": [
+  {
+   "sai": "She sings beautiful.",
+   "dung": "She sings beautifully.",
+   "vi": "Bổ nghĩa cho động từ thì dùng beautifully; beautiful là tính từ."
+  }
+ ],
+ "because": [
+  {
+   "sai": "Because it rained, so we stayed home.",
+   "dung": "Because it rained, we stayed home.",
+   "vi": "Tiếng Việt nói \"vì... nên...\", nhưng tiếng Anh chỉ dùng because hoặc so, không dùng cả hai."
+  },
+  {
+   "sai": "We were late because the traffic jam.",
+   "dung": "We were late because of the traffic jam.",
+   "vi": "Trước danh từ dùng because of; because phải đi với cả câu có chủ ngữ và động từ."
+  }
+ ],
+ "become": [
+  {
+   "sai": "She has became very famous.",
+   "dung": "She has become very famous.",
+   "vi": "Dạng V3 của become vẫn là become; became chỉ là quá khứ đơn."
+  },
+  {
+   "sai": "He wants to become doctor.",
+   "dung": "He wants to become a doctor.",
+   "vi": "become đi với tên nghề số ít thì cần có a/an."
+  }
+ ],
+ "bed": [
+  {
+   "sai": "I usually go to the bed at 11.",
+   "dung": "I usually go to bed at 11.",
+   "vi": "\"Đi ngủ\" là go to bed, không có the."
+  }
+ ],
+ "bedroom": [
+  {
+   "sai": "We rented a two-bedrooms apartment.",
+   "dung": "We rented a two-bedroom apartment.",
+   "vi": "Cụm số + danh từ đứng trước danh từ khác thì không thêm s."
+  }
+ ],
+ "before": [
+  {
+   "sai": "Wash your hands before eat.",
+   "dung": "Wash your hands before eating.",
+   "vi": "before đi liền với động từ thì động từ thêm -ing."
+  },
+  {
+   "sai": "Call me before you will leave.",
+   "dung": "Call me before you leave.",
+   "vi": "Sau before nói về tương lai dùng thì hiện tại, không dùng will."
+  }
+ ],
+ "begin": [
+  {
+   "sai": "The film has already began.",
+   "dung": "The film has already begun.",
+   "vi": "Sau have/has phải dùng V3 là begun; began là quá khứ đơn."
+  }
+ ],
+ "beginning": [
+  {
+   "sai": "I was nervous in the beginning of the interview.",
+   "dung": "I was nervous at the beginning of the interview.",
+   "vi": "\"Vào lúc đầu của...\" là at the beginning of."
+  }
+ ],
+ "behind": [
+  {
+   "sai": "There is a park behind of my house.",
+   "dung": "There is a park behind my house.",
+   "vi": "behind đi thẳng với danh từ, không thêm of."
+  }
+ ],
+ "believe": [
+  {
+   "sai": "I am believing you.",
+   "dung": "I believe you.",
+   "vi": "believe chỉ suy nghĩ nên không dùng dạng đang -ing."
+  }
+ ],
+ "best": [
+  {
+   "sai": "She is best student in my class.",
+   "dung": "She is the best student in my class.",
+   "vi": "Trước best khi so sánh nhất cần có the."
+  },
+  {
+   "sai": "This is the most best café in town.",
+   "dung": "This is the best café in town.",
+   "vi": "best đã có nghĩa \"nhất\" nên không thêm most."
+  }
+ ],
+ "better": [
+  {
+   "sai": "My English is more better now.",
+   "dung": "My English is better now.",
+   "vi": "better đã là \"tốt hơn\", không thêm more; muốn nhấn mạnh thì dùng much better."
+  },
+  {
+   "sai": "You had better to see a doctor.",
+   "dung": "You had better see a doctor.",
+   "vi": "Sau had better là động từ nguyên mẫu không có to."
+  }
+ ],
+ "between": [
+  {
+   "sai": "The shop is between the bank with the post office.",
+   "dung": "The shop is between the bank and the post office.",
+   "vi": "\"Giữa A và B\" là between A and B."
+  }
+ ],
+ "bicycle": [
+  {
+   "sai": "He drives a bicycle to school.",
+   "dung": "He rides a bicycle to school.",
+   "vi": "Đi xe đạp dùng ride; drive dùng cho ô tô, xe tải."
+  }
+ ],
+ "bike": [
+  {
+   "sai": "I go to school by a bike.",
+   "dung": "I go to school by bike.",
+   "vi": "by + phương tiện thì không có a hay the."
+  }
+ ],
+ "birthday": [
+  {
+   "sai": "I got a new phone in my birthday.",
+   "dung": "I got a new phone on my birthday.",
+   "vi": "Sinh nhật là một ngày cụ thể nên dùng on."
+  }
+ ],
+ "black": [
+  {
+   "sai": "She has long hair black.",
+   "dung": "She has long black hair.",
+   "vi": "Tính từ màu sắc đứng trước danh từ, ngược với tiếng Việt."
+  }
+ ],
+ "blonde": [
+  {
+   "sai": "My aunt has yellow hair.",
+   "dung": "My aunt has blonde hair.",
+   "vi": "\"Tóc vàng\" là blonde hair, không dịch từng chữ thành yellow hair."
+  }
+ ],
+ "blue": [
+  {
+   "sai": "She bought a dress blue.",
+   "dung": "She bought a blue dress.",
+   "vi": "Màu sắc đứng trước danh từ, ngược với \"váy xanh\" trong tiếng Việt."
+  }
+ ],
+ "book": [
+  {
+   "sai": "I want to order a room for two nights.",
+   "dung": "I want to book a room for two nights.",
+   "vi": "\"Đặt phòng\" là book a room; order dùng khi gọi món hoặc đặt mua hàng."
+  }
+ ],
+ "bookstore": [
+  {
+   "sai": "I bought this novel at the library.",
+   "dung": "I bought this novel at the bookstore.",
+   "vi": "library là thư viện để mượn sách; chỗ bán sách là bookstore."
+  }
+ ],
+ "bored": [
+  {
+   "sai": "I am boring with my job.",
+   "dung": "I am bored with my job.",
+   "vi": "Người cảm thấy chán dùng bored; boring là thứ gây chán."
+  }
+ ],
+ "boring": [
+  {
+   "sai": "The film was so bored that I fell asleep.",
+   "dung": "The film was so boring that I fell asleep.",
+   "vi": "Thứ gây chán dùng boring; bored chỉ người cảm thấy chán."
+  }
+ ],
+ "born": [
+  {
+   "sai": "I born in Da Nang.",
+   "dung": "I was born in Da Nang.",
+   "vi": "\"Được sinh ra\" là be born, phải có was hoặc were."
+  },
+  {
+   "sai": "She was born on 1999.",
+   "dung": "She was born in 1999.",
+   "vi": "Năm dùng in; on chỉ dùng cho ngày cụ thể."
+  }
+ ],
+ "both": [
+  {
+   "sai": "Both my parents and my sister lives in Hue.",
+   "dung": "Both my parents and my sister live in Hue.",
+   "vi": "both A and B là số nhiều nên động từ không thêm s."
+  },
+  {
+   "sai": "She speaks both English or French.",
+   "dung": "She speaks both English and French.",
+   "vi": "both luôn đi cặp với and, không đi với or."
+  }
+ ],
+ "box": [
+  {
+   "sai": "He gave me a box chocolates.",
+   "dung": "He gave me a box of chocolates.",
+   "vi": "\"Một hộp gì đó\" cần có of: a box of."
+  }
+ ],
+ "bread": [
+  {
+   "sai": "I had two breads for breakfast.",
+   "dung": "I had two slices of bread for breakfast.",
+   "vi": "bread không đếm được; muốn đếm thì dùng slice (lát) hoặc loaf (ổ)."
+  }
+ ],
+ "break": [
+  {
+   "sai": "My laptop is break, so I can't work.",
+   "dung": "My laptop is broken, so I can't work.",
+   "vi": "\"Bị hỏng\" là tính từ broken; break là động từ nguyên mẫu, không đứng sau is."
+  },
+  {
+   "sai": "Let's make a break for ten minutes.",
+   "dung": "Let's take a break for ten minutes.",
+   "vi": "\"Nghỉ giải lao\" là take a break hoặc have a break, không dùng make."
+  }
+ ],
+ "breakfast": [
+  {
+   "sai": "I have the breakfast at 7 a.m.",
+   "dung": "I have breakfast at 7 a.m.",
+   "vi": "Tên bữa ăn nói chung không cần the hay a."
+  }
+ ],
+ "bring": [
+  {
+   "sai": "He bringed his son to the party.",
+   "dung": "He brought his son to the party.",
+   "vi": "Quá khứ của bring là brought, không thêm -ed."
+  }
+ ],
+ "brother": [
+  {
+   "sai": "I have two brother.",
+   "dung": "I have two brothers.",
+   "vi": "Có hai người trở lên thì danh từ phải thêm s, dù tiếng Việt không đổi."
+  }
+ ],
+ "build": [
+  {
+   "sai": "This bridge was build in 1990.",
+   "dung": "This bridge was built in 1990.",
+   "vi": "Câu \"được xây\" cần V3 là built, không dùng build."
+  }
+ ],
+ "bus": [
+  {
+   "sai": "I go to work by a bus.",
+   "dung": "I go to work by bus.",
+   "vi": "by + phương tiện thì không có a hay the."
+  }
+ ],
+ "busy": [
+  {
+   "sai": "She is busy to prepare dinner.",
+   "dung": "She is busy preparing dinner.",
+   "vi": "\"Bận làm gì\" là busy + động từ thêm -ing."
+  }
+ ],
+ "but": [
+  {
+   "sai": "Although he was tired, but he kept working.",
+   "dung": "Although he was tired, he kept working.",
+   "vi": "Tiếng Việt nói \"mặc dù... nhưng...\", còn tiếng Anh có although thì bỏ but."
+  }
+ ],
+ "butter": [
+  {
+   "sai": "Put a butter on the toast.",
+   "dung": "Put some butter on the toast.",
+   "vi": "butter không đếm được nên dùng some, không dùng a."
+  }
+ ],
+ "buy": [
+  {
+   "sai": "I buyed this shirt online.",
+   "dung": "I bought this shirt online.",
+   "vi": "Quá khứ của buy là bought."
+  },
+  {
+   "sai": "She bought to me a coffee.",
+   "dung": "She bought me a coffee.",
+   "vi": "\"Mua cho ai cái gì\" là buy + người + đồ, không có to."
+  }
+ ],
+ "by": [
+  {
+   "sai": "I will finish the report until Friday.",
+   "dung": "I will finish the report by Friday.",
+   "vi": "Hạn chót \"trước hoặc đúng thứ Sáu\" dùng by; until là kéo dài đến lúc đó."
+  },
+  {
+   "sai": "You can improve by practise every day.",
+   "dung": "You can improve by practising every day.",
+   "vi": "\"Bằng cách làm gì\" là by + động từ thêm -ing."
+  }
+ ],
+ "call": [
+  {
+   "sai": "I will call to you tonight.",
+   "dung": "I will call you tonight.",
+   "vi": "\"Gọi cho ai\" là call + người, không thêm to."
+  },
+  {
+   "sai": "This dish calls bun bo.",
+   "dung": "This dish is called bun bo.",
+   "vi": "\"Được gọi là\" phải có be: is called."
+  }
+ ],
+ "can": [
+  {
+   "sai": "She can speaks three languages.",
+   "dung": "She can speak three languages.",
+   "vi": "Sau can, động từ giữ nguyên, không thêm s."
+  },
+  {
+   "sai": "I will can help you tomorrow.",
+   "dung": "I will be able to help you tomorrow.",
+   "vi": "can không đứng sau will; nói tương lai dùng will be able to."
+  }
+ ],
+ "cannot": [
+  {
+   "sai": "I cannot to open this file.",
+   "dung": "I cannot open this file.",
+   "vi": "Sau cannot là động từ nguyên mẫu không có to."
+  }
+ ],
+ "capital": [
+  {
+   "sai": "Hanoi is the capital in Vietnam.",
+   "dung": "Hanoi is the capital of Vietnam.",
+   "vi": "\"Thủ đô của nước nào\" là the capital of."
+  }
+ ],
+ "car": [
+  {
+   "sai": "We went to Vung Tau by a car.",
+   "dung": "We went to Vung Tau by car.",
+   "vi": "by + phương tiện thì không có a hay the."
+  },
+  {
+   "sai": "He got on his car and drove away.",
+   "dung": "He got into his car and drove away.",
+   "vi": "Lên ô tô dùng get into; get on dùng cho xe buýt, tàu, máy bay."
+  }
+ ],
+ "card": [
+  {
+   "sai": "Can I pay by my card?",
+   "dung": "Can I pay with my card?",
+   "vi": "Có my, a hoặc the thì dùng with; by chỉ đi với card không: pay by card."
+  }
+ ],
+ "century": [
+  {
+   "sai": "The house was built in 19th century.",
+   "dung": "The house was built in the 19th century.",
+   "vi": "Trước thế kỷ phải có the."
+  }
+ ],
+ "change": [
+  {
+   "sai": "Sorry, I don't have any changes for the bus.",
+   "dung": "Sorry, I don't have any change for the bus.",
+   "vi": "change nghĩa là \"tiền lẻ\" không đếm được nên không thêm s."
+  }
+ ],
+ "cheap": [
+  {
+   "sai": "The price of this phone is cheap.",
+   "dung": "The price of this phone is low.",
+   "vi": "Giá thì low hoặc high; cheap dùng cho món đồ."
+  }
+ ],
+ "child": [
+  {
+   "sai": "They have three childs.",
+   "dung": "They have three children.",
+   "vi": "Số nhiều của child là children."
+  },
+  {
+   "sai": "There are many childrens in the park.",
+   "dung": "There are many children in the park.",
+   "vi": "children đã là số nhiều nên không thêm s."
+  }
+ ],
+ "choose": [
+  {
+   "sai": "I have chose the red one.",
+   "dung": "I have chosen the red one.",
+   "vi": "Sau have dùng V3 là chosen; chose là quá khứ đơn."
+  },
+  {
+   "sai": "You need to make a good choose.",
+   "dung": "You need to make a good choice.",
+   "vi": "\"Sự lựa chọn\" (danh từ) là choice; choose là động từ."
+  }
+ ],
+ "cinema": [
+  {
+   "sai": "Let's go to cinema tonight.",
+   "dung": "Let's go to the cinema tonight.",
+   "vi": "\"Đi xem phim ở rạp\" cần có the: go to the cinema."
+  }
+ ],
+ "class": [
+  {
+   "sai": "I am the tallest of my class.",
+   "dung": "I am the tallest in my class.",
+   "vi": "\"Nhất trong lớp\" dùng in với một nhóm hay nơi chốn, không dùng of."
+  }
+ ],
+ "clock": [
+  {
+   "sai": "He wears a gold clock on his wrist.",
+   "dung": "He wears a gold watch on his wrist.",
+   "vi": "Đồng hồ đeo tay là watch; clock là đồng hồ treo tường hoặc để bàn."
+  }
+ ],
+ "close": [
+  {
+   "sai": "My office is close the station.",
+   "dung": "My office is close to the station.",
+   "vi": "\"Gần chỗ nào\" là close to, đừng quên to."
+  },
+  {
+   "sai": "Please close the TV before you sleep.",
+   "dung": "Please turn off the TV before you sleep.",
+   "vi": "Tắt thiết bị điện là turn off; close dùng cho cửa, sách, mắt."
+  }
+ ],
+ "clothes": [
+  {
+   "sai": "I bought a new clothes yesterday.",
+   "dung": "I bought some new clothes yesterday.",
+   "vi": "clothes luôn là số nhiều nên không dùng a."
+  },
+  {
+   "sai": "Your clothes is on the bed.",
+   "dung": "Your clothes are on the bed.",
+   "vi": "clothes là số nhiều nên đi với are."
+  }
+ ],
+ "club": [
+  {
+   "sai": "I joined to the English club.",
+   "dung": "I joined the English club.",
+   "vi": "\"Tham gia câu lạc bộ\" là join a club, không thêm to."
+  }
+ ],
+ "cold": [
+  {
+   "sai": "I have cold, so I can't go to work.",
+   "dung": "I have a cold, so I can't go to work.",
+   "vi": "\"Bị cảm\" là have a cold, phải có a."
+  },
+  {
+   "sai": "Turn off the fan, I have very cold.",
+   "dung": "Turn off the fan, I am very cold.",
+   "vi": "\"Tôi thấy lạnh\" dùng be: I am cold."
+  }
+ ],
+ "colour": [
+  {
+   "sai": "What colour does your car have?",
+   "dung": "What colour is your car?",
+   "vi": "Hỏi màu dùng be, không dùng have."
+  }
+ ],
+ "come": [
+  {
+   "sai": "Please come to here at nine.",
+   "dung": "Please come here at nine.",
+   "vi": "Trước here và there không thêm to."
+  }
+ ],
+ "common": [
+  {
+   "sai": "My sister and I have many common.",
+   "dung": "My sister and I have a lot in common.",
+   "vi": "\"Có nhiều điểm chung\" là have a lot in common."
+  }
+ ],
+ "company": [
+  {
+   "sai": "She works for company in District 1.",
+   "dung": "She works for a company in District 1.",
+   "vi": "company đếm được, nói một công ty nào đó thì cần a."
+  }
+ ],
+ "compare": [
+  {
+   "sai": "Compare to last year, sales are higher.",
+   "dung": "Compared to last year, sales are higher.",
+   "vi": "\"So với\" ở đầu câu là compared to hoặc compared with, có -ed."
+  }
+ ],
+ "complete": [
+  {
+   "sai": "I completed to write my essay.",
+   "dung": "I completed my essay.",
+   "vi": "Sau complete là danh từ, không dùng to + động từ."
+  }
+ ],
+ "computer": [
+  {
+   "sai": "My brother plays computer all day.",
+   "dung": "My brother plays computer games all day.",
+   "vi": "\"Chơi máy tính\" phải nói rõ play computer games, hoặc use the computer."
+  }
+ ],
+ "concert": [
+  {
+   "sai": "We went to concert last night.",
+   "dung": "We went to a concert last night.",
+   "vi": "concert đếm được, đi xem một buổi thì cần a."
+  }
+ ],
+ "conversation": [
+  {
+   "sai": "I made a conversation with a tourist.",
+   "dung": "I had a conversation with a tourist.",
+   "vi": "\"Nói chuyện với ai\" là have a conversation, không dùng make."
+  }
+ ],
+ "cook": [
+  {
+   "sai": "My mother is a great cooker.",
+   "dung": "My mother is a great cook.",
+   "vi": "Người nấu ăn là cook; cooker là cái bếp."
+  }
+ ],
+ "cooking": [
+  {
+   "sai": "I am interested in cook.",
+   "dung": "I am interested in cooking.",
+   "vi": "Sau in cần danh từ, \"việc nấu ăn\" là cooking."
+  }
+ ],
+ "correct": [
+  {
+   "sai": "Please correct my broken bike.",
+   "dung": "Please fix my broken bike.",
+   "vi": "correct là sửa lỗi sai; sửa đồ hỏng dùng fix hoặc repair."
+  }
+ ],
+ "cost": [
+  {
+   "sai": "How much is this bag cost?",
+   "dung": "How much does this bag cost?",
+   "vi": "cost là động từ thường nên câu hỏi dùng does, không dùng is."
+  },
+  {
+   "sai": "The ticket costed me 50 dollars.",
+   "dung": "The ticket cost me 50 dollars.",
+   "vi": "Quá khứ của cost vẫn là cost."
+  }
+ ],
+ "could": [
+  {
+   "sai": "I could heard the music from my room.",
+   "dung": "I could hear the music from my room.",
+   "vi": "Sau could là động từ nguyên mẫu, không chia quá khứ nữa."
+  }
+ ],
+ "country": [
+  {
+   "sai": "Vietnam is a country beautiful.",
+   "dung": "Vietnam is a beautiful country.",
+   "vi": "Tính từ đứng trước danh từ, ngược với \"đất nước xinh đẹp\"."
+  },
+  {
+   "sai": "I have visited many country.",
+   "dung": "I have visited many countries.",
+   "vi": "Sau many cần số nhiều; country đổi y thành ies."
+  }
+ ],
+ "create": [
+  {
+   "sai": "I created two mistakes in the test.",
+   "dung": "I made two mistakes in the test.",
+   "vi": "\"Mắc lỗi\" luôn là make a mistake, không dùng create."
+  }
+ ],
+ "credit card": [
+  {
+   "sai": "Can I pay by a credit card?",
+   "dung": "Can I pay by credit card?",
+   "vi": "Sau by không dùng a: pay by credit card."
+  }
+ ],
+ "culture": [
+  {
+   "sai": "We learned about cultural of Japan.",
+   "dung": "We learned about the culture of Japan.",
+   "vi": "\"Nền văn hoá\" là danh từ culture; cultural là tính từ."
+  }
+ ],
+ "customer": [
+  {
+   "sai": "The plane was full of customers.",
+   "dung": "The plane was full of passengers.",
+   "vi": "Khách trên máy bay, tàu xe là passenger; customer là khách mua hàng."
+  }
+ ],
+ "cut": [
+  {
+   "sai": "I cutted my finger this morning.",
+   "dung": "I cut my finger this morning.",
+   "vi": "Quá khứ của cut vẫn là cut."
+  }
+ ],
+ "dance": [
+  {
+   "sai": "She is dancing follow the music.",
+   "dung": "She is dancing to the music.",
+   "vi": "\"Nhảy theo nhạc\" là dance to the music."
+  }
+ ],
+ "dancing": [
+  {
+   "sai": "We go to dancing every Saturday.",
+   "dung": "We go dancing every Saturday.",
+   "vi": "Đi làm hoạt động giải trí là go + V-ing, không có to."
+  }
+ ],
+ "dangerous": [
+  {
+   "sai": "Help! We are in dangerous!",
+   "dung": "Help! We are in danger!",
+   "vi": "\"Gặp nguy hiểm\" là in danger (danh từ); dangerous là tính từ."
+  },
+  {
+   "sai": "It is dangerous swim in this river.",
+   "dung": "It is dangerous to swim in this river.",
+   "vi": "Sau It is + tính từ cần to trước động từ."
+  }
+ ],
+ "date": [
+  {
+   "sai": "I have a date with my dentist at 3.",
+   "dung": "I have an appointment with my dentist at 3.",
+   "vi": "Hẹn khám hay hẹn công việc là appointment; date là hẹn hò."
+  }
+ ],
+ "day": [
+  {
+   "sai": "I practise English every days.",
+   "dung": "I practise English every day.",
+   "vi": "Sau every luôn là danh từ số ít."
+  }
+ ],
+ "decide": [
+  {
+   "sai": "I decided buying a new laptop.",
+   "dung": "I decided to buy a new laptop.",
+   "vi": "\"Quyết định làm gì\" là decide to + động từ nguyên mẫu."
+  }
+ ],
+ "describe": [
+  {
+   "sai": "Can you describe about your hometown?",
+   "dung": "Can you describe your hometown?",
+   "vi": "describe đi thẳng với thứ được tả, không thêm about."
+  },
+  {
+   "sai": "She described me the man.",
+   "dung": "She described the man to me.",
+   "vi": "\"Tả cho ai\" là describe cái gì to ai."
+  }
+ ],
+ "desk": [
+  {
+   "sai": "She is sitting in her desk.",
+   "dung": "She is sitting at her desk.",
+   "vi": "\"Ngồi ở bàn làm việc\" là at a desk."
+  }
+ ],
+ "detail": [
+  {
+   "sai": "He explained the plan in details.",
+   "dung": "He explained the plan in detail.",
+   "vi": "\"Một cách chi tiết\" là in detail, không có s."
+  }
+ ],
+ "dictionary": [
+  {
+   "sai": "Look up this word on the dictionary.",
+   "dung": "Look up this word in the dictionary.",
+   "vi": "Tra trong từ điển dùng in."
+  }
+ ],
+ "die": [
+  {
+   "sai": "My grandfather was died in 2010.",
+   "dung": "My grandfather died in 2010.",
+   "vi": "die là \"chết, mất\", không dùng was phía trước."
+  },
+  {
+   "sai": "His dog is die.",
+   "dung": "His dog is dead.",
+   "vi": "Sau be cần tính từ dead; die là động từ."
+  }
+ ],
+ "diet": [
+  {
+   "sai": "She doesn't eat cake because she is on diet.",
+   "dung": "She doesn't eat cake because she is on a diet.",
+   "vi": "\"Đang ăn kiêng\" là on a diet, phải có a."
+  }
+ ],
+ "difference": [
+  {
+   "sai": "What is the difference of these two plans?",
+   "dung": "What is the difference between these two plans?",
+   "vi": "\"Khác nhau giữa hai thứ\" là difference between."
+  },
+  {
+   "sai": "I can't see any different between them.",
+   "dung": "I can't see any difference between them.",
+   "vi": "\"Sự khác nhau\" là danh từ difference; different là tính từ."
+  }
+ ],
+ "different": [
+  {
+   "sai": "My job is different with yours.",
+   "dung": "My job is different from yours.",
+   "vi": "\"Khác với\" là different from, không dùng with."
+  }
+ ],
+ "difficult": [
+  {
+   "sai": "I am difficult to learn grammar.",
+   "dung": "It is difficult for me to learn grammar.",
+   "vi": "Việc học mới khó, không phải người khó, nên bắt đầu bằng It is difficult for me."
+  },
+  {
+   "sai": "I have difficult in sleeping.",
+   "dung": "I have difficulty in sleeping.",
+   "vi": "Sau have cần danh từ difficulty; difficult là tính từ."
+  }
+ ],
+ "dinner": [
+  {
+   "sai": "We had the dinner at a small restaurant.",
+   "dung": "We had dinner at a small restaurant.",
+   "vi": "Tên bữa ăn nói chung không cần the."
+  }
+ ],
+ "discuss": [
+  {
+   "sai": "We need to discuss about the budget.",
+   "dung": "We need to discuss the budget.",
+   "vi": "discuss đi thẳng với chủ đề, không thêm about dù tiếng Việt nói \"thảo luận về\"."
+  },
+  {
+   "sai": "Let's have a discuss after lunch.",
+   "dung": "Let's have a discussion after lunch.",
+   "vi": "\"Cuộc thảo luận\" là danh từ discussion; discuss là động từ."
+  }
+ ],
+ "do": [
+  {
+   "sai": "I did a mistake in my email.",
+   "dung": "I made a mistake in my email.",
+   "vi": "\"Mắc lỗi\" đi với make, không đi với do."
+  },
+  {
+   "sai": "What do your father do?",
+   "dung": "What does your father do?",
+   "vi": "Chủ ngữ là một người (he, she, your father) thì dùng does."
+  },
+  {
+   "sai": "She didn't went to school.",
+   "dung": "She didn't go to school.",
+   "vi": "Đã có didn't thì động từ chính trở về nguyên mẫu."
+  }
+ ],
+ "doctor": [
+  {
+   "sai": "You should go to doctor.",
+   "dung": "You should go to the doctor.",
+   "vi": "\"Đi khám bác sĩ\" là go to the doctor hoặc see a doctor."
+  }
+ ],
+ "dollar": [
+  {
+   "sai": "It costs fifty dollar.",
+   "dung": "It costs fifty dollars.",
+   "vi": "Từ hai đô trở lên dollar phải thêm s, dù tiếng Việt không đổi."
+  }
+ ],
+ "downstairs": [
+  {
+   "sai": "He went to downstairs to open the door.",
+   "dung": "He went downstairs to open the door.",
+   "vi": "downstairs không cần to phía trước."
+  }
+ ],
+ "dress": [
+  {
+   "sai": "She dressed a red coat.",
+   "dung": "She put on a red coat.",
+   "vi": "\"Mặc món đồ nào vào\" là put on; dress không đi thẳng với tên quần áo."
+  }
+ ],
+ "drink": [
+  {
+   "sai": "You should drink this medicine after meals.",
+   "dung": "You should take this medicine after meals.",
+   "vi": "\"Uống thuốc\" là take medicine, không dùng drink."
+  }
+ ],
+ "drive": [
+  {
+   "sai": "I drive my motorbike to work.",
+   "dung": "I ride my motorbike to work.",
+   "vi": "Đi xe máy, xe đạp dùng ride; drive dùng cho ô tô."
+  },
+  {
+   "sai": "He drove me to home.",
+   "dung": "He drove me home.",
+   "vi": "Trước home không thêm to."
+  }
+ ],
+ "driver": [
+  {
+   "sai": "My uncle is a drive taxi.",
+   "dung": "My uncle is a taxi driver.",
+   "vi": "\"Tài xế taxi\" là taxi driver, từ chỉ loại đứng trước, từ chỉ người đứng sau."
+  }
+ ],
+ "during": [
+  {
+   "sai": "I lived there during two years.",
+   "dung": "I lived there for two years.",
+   "vi": "Nói kéo dài bao lâu dùng for; during đi với tên sự kiện hay giai đoạn."
+  },
+  {
+   "sai": "He called me during I was cooking.",
+   "dung": "He called me while I was cooking.",
+   "vi": "Trước cả câu có chủ ngữ và động từ dùng while; during chỉ đi với danh từ."
+  }
+ ],
+ "each": [
+  {
+   "sai": "Each students has a locker.",
+   "dung": "Each student has a locker.",
+   "vi": "Sau each là danh từ số ít."
+  }
+ ],
+ "each other": [
+  {
+   "sai": "We talk each other every day.",
+   "dung": "We talk to each other every day.",
+   "vi": "talk cần to, nên phải nói talk to each other."
+  }
+ ],
+ "early": [
+  {
+   "sai": "I get up early than my sister.",
+   "dung": "I get up earlier than my sister.",
+   "vi": "Có than thì phải dùng dạng so sánh: early thành earlier."
+  }
+ ],
+ "easy": [
+  {
+   "sai": "This app is easy using.",
+   "dung": "This app is easy to use.",
+   "vi": "\"Dễ làm gì\" là easy to + động từ nguyên mẫu."
+  }
+ ],
+ "eat": [
+  {
+   "sai": "Have you eat lunch yet?",
+   "dung": "Have you eaten lunch yet?",
+   "vi": "Sau have dùng V3 là eaten."
+  }
+ ],
+ "eight": [
+  {
+   "sai": "She works eight hour a day.",
+   "dung": "She works eight hours a day.",
+   "vi": "Số từ hai trở lên thì danh từ phía sau thêm s."
+  }
+ ],
+ "else": [
+  {
+   "sai": "Do you want to buy else something?",
+   "dung": "Do you want to buy something else?",
+   "vi": "else đứng sau something, someone, what..., không đứng trước."
+  },
+  {
+   "sai": "This is someone's else umbrella.",
+   "dung": "This is someone else's umbrella.",
+   "vi": "Dấu 's đặt sau else, không đặt sau someone."
+  }
+ ],
+ "email": [
+  {
+   "sai": "I will email to you the file.",
+   "dung": "I will email you the file.",
+   "vi": "Động từ email đi thẳng với người nhận, không thêm to."
+  }
+ ],
+ "end": [
+  {
+   "sai": "I cried in the end of the film.",
+   "dung": "I cried at the end of the film.",
+   "vi": "\"Ở cuối của cái gì\" là at the end of; in the end nghĩa là \"rốt cuộc\"."
+  },
+  {
+   "sai": "We ended up to stay home.",
+   "dung": "We ended up staying home.",
+   "vi": "\"Rốt cuộc lại làm gì\" là end up + động từ thêm -ing."
+  }
+ ],
+ "enjoy": [
+  {
+   "sai": "I enjoy to read comics.",
+   "dung": "I enjoy reading comics.",
+   "vi": "Sau enjoy động từ thêm -ing, không dùng to."
+  },
+  {
+   "sai": "The party was great and I enjoyed very much.",
+   "dung": "The party was great and I enjoyed it very much.",
+   "vi": "enjoy luôn cần tân ngữ phía sau, như it hoặc myself."
+  }
+ ],
+ "enough": [
+  {
+   "sai": "He is not enough old to drive.",
+   "dung": "He is not old enough to drive.",
+   "vi": "enough đứng sau tính từ, ngược với \"đủ tuổi\" trong tiếng Việt."
+  },
+  {
+   "sai": "I don't have money enough to travel.",
+   "dung": "I don't have enough money to travel.",
+   "vi": "enough đứng trước danh từ."
+  }
+ ]
+}

@@ -250,6 +250,85 @@
     }).join('');
     return '<div class="forms" aria-label="Dạng biến đổi">' + h + '</div>';
   }
+  // đồng / trái nghĩa: mỗi từ một dòng kèm nghĩa tiếng Việt ngắn
+  function glossList(list) {
+    return '<ul class="syl">' + (list || []).map(function (x) {
+      var w = x.replace(/\s*\(.*\)\s*$/, '').trim().toLowerCase(), k = hw(w) || hw(w.split('/')[0].trim()), r = k && HAS[k];
+      var vi = r && !VULG[r[4]] ? String(r[3]).split(';')[0].trim() : '';
+      return '<li>' + (k ? '<a href="' + link(k) + '">' + esc(x) + '</a>' : '<b>' + esc(x) + '</b>') + (vi ? '<span>' + esc(vi) + '</span>' : '') + '</li>';
+    }).join('') + '</ul>';
+  }
+  /* ---------- phân biệt từ gần nghĩa + lỗi người Việt hay sai (data/xin/<chữ cái>.json) ---------- */
+  var XIN = {};
+  function shard(c) { return XIN[c] || (XIN[c] = fetch('data/xin/' + c + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { return {}; })); }
+  function xinOf(w) { return shard(/^[a-z]/.test(w) ? w.charAt(0) : '_').then(function (j) { return Object.prototype.hasOwnProperty.call(j, w) ? j[w] : {}; }); }
+  // tô đỏ chữ thừa / sai, tô xanh chữ đúng: so từng từ giữa hai câu
+  function diffHtml(a, b, cls) {
+    var x = a.split(/\s+/), y = b.split(/\s+/), k = function (t) { return t.toLowerCase().replace(/[.,!?;:"“”]/g, ''); }, n = x.length, m = y.length, L = [], i, j;
+    for (i = n; i >= 0; i--) { L[i] = []; for (j = m; j >= 0; j--) L[i][j] = i === n || j === m ? 0 : k(x[i]) === k(y[j]) ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]); }
+    var out = []; i = 0; j = 0;
+    while (i < n) { if (j < m && k(x[i]) === k(y[j])) { out.push(esc(x[i])); i++; j++; } else if (j >= m || L[i + 1][j] >= L[i][j + 1]) { out.push('<em class="' + cls + '">' + esc(x[i]) + '</em>'); i++; } else j++; }
+    return out.join(' ').replace(new RegExp('</em> <em class="' + cls + '">', 'g'), ' ');
+  }
+  function loiHtml(list) {
+    return '<section class="loi" id="loi"><h3>Người Việt hay sai</h3>' + list.map(function (m) {
+      return '<div class="li1"><p class="sai"><i aria-label="Sai">✗</i><span>' + diffHtml(m.sai, m.dung, 'bad') + '</span></p><p class="dung"><i aria-label="Đúng">✓</i><span>' + diffHtml(m.dung, m.sai, 'good') + '</span></p><p class="why">' + esc(m.vi) + '</p></div>';
+    }).join('') + '<p class="luyen"><a href="?p=loi">Luyện 10 câu đúng / sai →</a></p></section>';
+  }
+  function pbTitle(g) { return g.tu.map(function (t) { return disp(t.w); }).join(' / '); }
+  function pbHtml(groups, me) {
+    return groups.map(function (g, i) {
+      return '<section class="pb" id="pb' + i + '"><h3>Phân biệt ' + esc(pbTitle(g)) + '</h3><p class="chung">' + esc(g.chung) + '</p>' + g.tu.map(function (t) {
+        return '<div class="pbi' + (t.w === me ? ' me' : '') + '"><p class="pbw">' + (t.w === me ? '<b>' + esc(disp(t.w)) + '</b>' : '<a href="' + link(t.w) + '">' + esc(disp(t.w)) + '</a>') + '</p><p class="khi">' + esc(t.khi) + '</p><p class="pbx"><span class="en">' + esc(t.en) + '</span><span class="tr">' + esc(t.vi) + '</span></p></div>';
+      }).join('') + (g.meo ? '<p class="meo"><b>Mẹo:</b> ' + esc(g.meo) + '</p>' : '') + '</section>';
+    }).join('');
+  }
+  // chèn vào trang từ sau khi đã hiện mục từ (không chặn việc hiển thị)
+  function addXin(d) {
+    var art = main.querySelector('article'); if (!art || VULG[d.tag]) return;
+    xinOf(d.w).then(function (x) {
+      if (!art.isConnected || !(x.loi || x.pb)) return;
+      var box = document.createElement('div'); box.className = 'xin';
+      box.innerHTML = (x.pb ? pbHtml(x.pb, d.w) : '') + (x.loi ? loiHtml(x.loi) : '');
+      art.insertBefore(box, art.querySelector(':scope > .note, :scope > .side'));
+      var jump = '<p class="xjump">' + (x.pb || []).map(function (g, i) { return '<a href="#pb' + i + '" data-jump="pb' + i + '">⚖ ' + esc(pbTitle(g)) + '</a>'; }).join('') + (x.loi ? '<a href="#loi" data-jump="loi">✗ Lỗi hay sai</a>' : '') + '</p>';
+      art.querySelector('.head').insertAdjacentHTML('beforeend', jump);
+    });
+  }
+  /* ---------- trang luyện câu đúng / sai (?p=loi) ---------- */
+  function mix(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function loiQuiz() {
+    var mine = location.search;
+    document.title = 'Câu nào đúng? · Minto Dictionary'; if (inp) inp.value = '';
+    main.innerHTML = '<p class="muted" style="margin-top:24px">Đang tải…</p>';
+    fetch('data/xin/muc-luc.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (ml) {
+      return Promise.all(mix(ml.loi.slice()).slice(0, 4).map(shard));
+    }).then(function (all) {
+      if (location.search !== mine) return;
+      var pool = [];
+      all.forEach(function (j) { Object.keys(j).forEach(function (w) { if (j[w].loi && !bad(w)) pool.push([w, j[w].loi[Math.floor(Math.random() * j[w].loi.length)]]); }); });
+      var qs = mix(pool).slice(0, 10), i = 0, score = 0;
+      if (!qs.length) throw 0;
+      function show() {
+        if (i >= qs.length) {
+          main.innerHTML = '<section class="quiz2"><h1>Đúng ' + score + '/' + qs.length + '</h1><p>Xem lại các từ: ' + qs.map(function (q) { return '<a href="' + link(q[0]) + '">' + esc(disp(q[0])) + '</a>'; }).join(' · ') + '</p><p><button type="button" class="btn" id="again">Làm 10 câu khác</button> <a class="btn" href="./">Về trang chủ</a></p></section>';
+          document.getElementById('again').onclick = loiQuiz; return;
+        }
+        var w = qs[i][0], m = qs[i][1], opts = mix([[m.dung, 1], [m.sai, 0]]);
+        main.innerHTML = '<section class="quiz2"><p class="muted">Câu ' + (i + 1) + '/' + qs.length + ' · đúng ' + score + '</p><h1>Câu nào đúng?</h1>' + opts.map(function (o) { return '<button type="button" class="opt" data-ok="' + o[1] + '">' + esc(o[0]) + '</button>'; }).join('') + '<div id="fb" aria-live="polite"></div></section>';
+        [].forEach.call(main.querySelectorAll('.opt'), function (b) {
+          b.onclick = function () {
+            var ok = b.getAttribute('data-ok') === '1'; if (ok) score++;
+            [].forEach.call(main.querySelectorAll('.opt'), function (o) { o.disabled = true; var good = o.getAttribute('data-ok') === '1'; o.classList.add(good ? 'right' : 'wrong'); o.innerHTML = (good ? '✓ ' + diffHtml(m.dung, m.sai, 'good') : '✗ ' + diffHtml(m.sai, m.dung, 'bad')); });
+            document.getElementById('fb').innerHTML = '<p class="res"><b>' + (ok ? 'Đúng rồi!' : 'Chưa đúng.') + '</b> ' + esc(m.vi) + '</p><p><a href="' + link(w) + '">Xem từ ' + esc(disp(w)) + '</a></p><p><button type="button" class="btn" id="next">' + (i + 1 < qs.length ? 'Câu tiếp →' : 'Xem kết quả') + '</button></p>';
+            var nx = document.getElementById('next'); nx.onclick = function () { i++; show(); window.scrollTo(0, 0); }; nx.focus();
+          };
+        });
+      }
+      show();
+    }).catch(function () { if (location.search === mine) main.innerHTML = '<div class="basic"><p>Chưa tải được câu luyện. Thử tải lại trang nhé.</p></div>'; });
+  }
+
   function renderRich(d) {
     var saved = !!cards()[d.w], rv = VULG[d.tag] ? d.tag : '', slur = d.tag === 'slur', hideAll = rv && !showV();
     var stg = {}; d.entries.forEach(function (e) { e.senses.forEach(function (s) { if (VULG[s.tag]) stg[s.tag] = 1; }); });
@@ -274,8 +353,8 @@
     if (d.note) h += noteHtml(d.note, d.w);
     var side = '';
     if (d.fam && d.fam.length) side += '<div class="box"><h3>Họ từ</h3><div class="links">' + words(d.fam) + '</div></div>';
-    if (d.syn && d.syn.length) side += '<div class="box"><h3>Từ đồng nghĩa</h3><div class="links">' + words(d.syn) + '</div></div>';
-    if (d.opp && d.opp.length) side += '<div class="box"><h3>Từ trái nghĩa</h3><div class="links">' + words(d.opp) + '</div></div>';
+    if (d.syn && d.syn.length) side += '<div class="box"><h3>Từ đồng nghĩa</h3>' + glossList(d.syn) + '</div>';
+    if (d.opp && d.opp.length) side += '<div class="box"><h3>Từ trái nghĩa</h3>' + glossList(d.opp) + '</div>';
     if (side) h += '<div class="side">' + side + '</div>';
     main.innerHTML = h + (hideAll ? '</div>' : '') + '</article>';
     var sv = document.getElementById('sv'); if (sv) sv.onclick = function () { toggleCard(d, this); };
@@ -296,7 +375,7 @@
     w = norm(w); document.title = w + ' · Minto Dictionary'; if (inp) inp.value = w;
     main.innerHTML = '<p class="muted" style="margin-top:24px">Đang tải…</p>';
     var tryRich = function (x) { return fetch('data/w/' + encodeURIComponent(x) + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }); };
-    ((window.MD_FORMS || {})[w] && !HAS[w] ? (history.replaceState(null, '', link(MD_FORMS[w])), w = MD_FORMS[w], tryRich(w)) : HAS[w] ? tryRich(w) : Promise.reject()).then(function (d) { renderRich(d); remember(w); }, function () {
+    ((window.MD_FORMS || {})[w] && !HAS[w] ? (history.replaceState(null, '', link(MD_FORMS[w])), w = MD_FORMS[w], tryRich(w)) : HAS[w] ? tryRich(w) : Promise.reject()).then(function (d) { renderRich(d); addXin(d); remember(w); }, function () {
       return loadBasic().then(function () {
         var L = lemma(w);
         if (L !== w && HAS[L]) { history.replaceState(null, '', link(L)); return showWord(L); }
@@ -317,6 +396,7 @@
       var st = LR.stats(), qs = LR.quizState(), nT = (window.MD_TOEIC || []).length;
       h += '<section class="sec"><h2>Học từ mỗi ngày</h2><div class="learn">' +
         '<a class="lt" href="?p=quiz"><span class="li">⚡</span><b>Quiz hôm nay</b><small>' + (qs.done ? '✓ Đã làm: đúng ' + qs.score + '/' + qs.n : '5 câu · khoảng 1 phút') + (qs.streak ? ' · 🔥 ' + qs.streak + ' ngày' : '') + '</small></a>' +
+        '<a class="lt" href="?p=loi"><span class="li">✍️</span><b>Câu nào đúng?</b><small>10 câu về lỗi người Việt hay sai, như discuss about, borrow / lend</small></a>' +
         '<a class="lt" href="?p=so-tu"><span class="li">📒</span><b>Sổ từ &amp; flashcard</b><small>' + (st.total ? st.total + ' từ · ' + (st.due ? st.due + ' từ cần ôn' : 'hôm nay ôn xong') : 'Lưu từ để ôn đúng lúc sắp quên') + '</small></a>' +
         '<a class="lt" href="?p=toeic"><span class="li">🎯</span><b>Từ vựng TOEIC</b><small>' + nT + ' chủ đề: văn phòng, du lịch, tài chính…</small></a>' +
         ((window.MD_LOP || []).length ? '<a class="lt" href="?p=lop"><span class="li">📘</span><b>Từ vựng theo bài học</b><small>Lớp TOEIC Pre và TOEIC A, từng bài một</small></a>' : '') +
@@ -336,6 +416,7 @@
     LAST = location.search; document.onkeydown = null;
     var P = new URLSearchParams(location.search), w = P.get('w'), p = P.get('p'), v = P.get('vi');
     if (LR && v) return LR.vi(v);
+    if (p === 'loi') return loiQuiz();
     if (LR && p === 'so-tu') return LR.notebook();
     if (LR && p === 'on-tap') return LR.review(!!P.get('them'));
     if (LR && p === 'quiz') return LR.quiz();
