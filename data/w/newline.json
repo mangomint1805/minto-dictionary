@@ -1,0 +1,44 @@
+{
+  "w": "newline",
+  "uk": "/ˈnjuː.laɪn/",
+  "us": "/ˈnuː.laɪn/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: newlines",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a special character that makes text continue on the next line",
+          "vi": "(tin học) ký tự xuống dòng",
+          "ex": [
+            {
+              "en": "Add a newline at the end of the file.",
+              "vi": "Thêm một ký tự xuống dòng ở cuối tệp."
+            },
+            {
+              "en": "In many languages, \\n means newline.",
+              "vi": "Trong nhiều ngôn ngữ lập trình, \\n là ký tự xuống dòng."
+            }
+          ],
+          "col": [
+            {
+              "t": "newline + danh từ",
+              "w": [
+                "character"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "line break",
+    "line feed"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ lập trình. Phân biệt: new line (hai chữ) = dòng mới nói chung; newline (một chữ) = ký tự xuống dòng."
+}

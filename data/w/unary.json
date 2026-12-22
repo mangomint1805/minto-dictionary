@@ -1,0 +1,43 @@
+{
+  "w": "unary",
+  "uk": "/ˈjuː.nə.ri/",
+  "us": "/ˈjuː.nə.ri/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ONE PART",
+          "def": "(technical) having or using only one part; in maths and computing, acting on only one value",
+          "vi": "đơn nguyên, một ngôi (toán, lập trình)",
+          "ex": [
+            {
+              "en": "The minus sign in -5 is a unary operator.",
+              "vi": "Dấu trừ trong -5 là toán tử một ngôi."
+            },
+            {
+              "en": "A unary function takes only one input.",
+              "vi": "Hàm một ngôi chỉ nhận một đầu vào."
+            }
+          ],
+          "col": [
+            {
+              "t": "unary + danh từ",
+              "w": [
+                "operator",
+                "operation",
+                "function"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "binary"
+  ],
+  "note": "Thuật ngữ toán và tin học. Unary (một ngôi) ≠ binary (hai ngôi): a + b là phép toán hai ngôi."
+}

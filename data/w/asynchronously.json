@@ -1,0 +1,46 @@
+{
+  "w": "asynchronously",
+  "uk": "/eɪˈsɪŋ.krə.nəs.li/",
+  "us": "/eɪˈsɪŋ.krə.nəs.li/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "NOT AT SAME TIME",
+          "def": "in a way that does not happen at the same time, or does not need people to be present at the same time",
+          "vi": "không đồng thời, không cùng lúc (bất đồng bộ)",
+          "ex": [
+            {
+              "en": "Students can watch the lectures asynchronously.",
+              "vi": "Sinh viên có thể xem bài giảng vào bất cứ lúc nào, không cần học cùng giờ."
+            },
+            {
+              "en": "Our team works asynchronously across three time zones.",
+              "vi": "Nhóm chúng tôi làm việc lệch giờ qua ba múi giờ."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "def": "(of a computer process) running without waiting for another process to finish",
+          "vi": "(máy tính) bất đồng bộ",
+          "ex": [
+            {
+              "en": "The function loads the data asynchronously.",
+              "vi": "Hàm này tải dữ liệu bất đồng bộ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "asynchronous (adj)",
+    "synchronous (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "synchronously"
+  ]
+}

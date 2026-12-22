@@ -1,0 +1,44 @@
+{
+  "w": "asymptote",
+  "uk": "/ˈæs.ɪm.təʊt/",
+  "us": "/ˈæs.ɪm.toʊt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "a straight line that a curve gets closer and closer to but never touches",
+          "vi": "đường tiệm cận",
+          "ex": [
+            {
+              "en": "The graph has a vertical asymptote at x = 2.",
+              "vi": "Đồ thị có tiệm cận đứng tại x = 2."
+            },
+            {
+              "en": "Find the horizontal asymptote of the function.",
+              "vi": "Tìm tiệm cận ngang của hàm số."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + asymptote",
+              "w": [
+                "horizontal",
+                "vertical",
+                "oblique"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "asymptotic (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ toán (lớp 12 khảo sát hàm số). Chữ p không đọc rõ: /ˈæs.ɪm.təʊt/. Tiệm cận ngang = horizontal asymptote, tiệm cận đứng = vertical asymptote, tiệm cận xiên = oblique (slant) asymptote."
+}

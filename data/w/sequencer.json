@@ -1,0 +1,70 @@
+{
+  "w": "sequencer",
+  "uk": "/ˈsiː.kwən.sər/",
+  "us": "/ˈsiː.kwən.sɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sequencers",
+      "senses": [
+        {
+          "gw": "MUSIC",
+          "gram": "[C]",
+          "def": "an electronic device or a computer program that records and plays back music as a series of notes and sounds that you can change",
+          "vi": "bộ/phần mềm sắp xếp, lập trình nhạc (sequencer)",
+          "ex": [
+            {
+              "en": "He wrote the whole track on a sequencer.",
+              "vi": "Anh ấy làm cả bài nhạc trên phần mềm sequencer."
+            },
+            {
+              "en": "The step sequencer lets you build a drum beat quickly.",
+              "vi": "Bộ step sequencer giúp bạn dựng nhịp trống rất nhanh."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + sequencer",
+              "w": [
+                "step",
+                "drum",
+                "MIDI",
+                "software"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SCIENCE",
+          "gram": "[C]",
+          "def": "a machine that finds the order of the parts in DNA or a protein",
+          "vi": "máy giải trình tự (gen, ADN)",
+          "ex": [
+            {
+              "en": "The lab bought a new DNA sequencer.",
+              "vi": "Phòng thí nghiệm mua một máy giải trình tự ADN mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + sequencer",
+              "w": [
+                "DNA",
+                "gene",
+                "genome"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sequence (n, v)",
+    "sequencing (n)",
+    "sequential (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trong làm nhạc (DAW, FL Studio…) người Việt thường giữ nguyên từ \"sequencer\"."
+}

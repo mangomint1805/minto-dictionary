@@ -1,0 +1,33 @@
+{
+  "w": "nonempty",
+  "uk": "/ˌnɒnˈemp.ti/",
+  "us": "/ˌnɑːnˈemp.ti/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT EMPTY",
+          "def": "(mathematics, computing) containing at least one item",
+          "vi": "không rỗng (có ít nhất một phần tử)",
+          "ex": [
+            {
+              "en": "Let A be a nonempty set of numbers.",
+              "vi": "Gọi A là một tập hợp số khác rỗng."
+            },
+            {
+              "en": "The function returns true if the list is nonempty.",
+              "vi": "Hàm trả về true nếu danh sách không rỗng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "empty"
+  ],
+  "note": "Gặp chủ yếu trong toán và lập trình; cũng viết non-empty. Văn thường chỉ nói not empty."
+}

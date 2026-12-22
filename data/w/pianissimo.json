@@ -1,0 +1,70 @@
+{
+  "w": "pianissimo",
+  "uk": "/ˌpiː.əˈnɪs.ɪ.məʊ/",
+  "us": "/ˌpiː.əˈnɪs.ə.moʊ/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "VERY QUIET",
+          "def": "(music) played or sung very quietly",
+          "vi": "(âm nhạc) rất nhẹ, rất êm (ký hiệu pp)",
+          "ex": [
+            {
+              "en": "The last bars should be played pianissimo.",
+              "vi": "Mấy ô nhịp cuối phải chơi thật nhẹ."
+            },
+            {
+              "en": "The choir sang the final line pianissimo.",
+              "vi": "Dàn hợp xướng hát câu cuối thật khẽ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "VERY QUIET",
+          "def": "(music) very quiet",
+          "vi": "(âm nhạc) rất nhẹ",
+          "ex": [
+            {
+              "en": "The piece ends with a pianissimo passage.",
+              "vi": "Bản nhạc kết thúc bằng một đoạn rất nhẹ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pianissimos",
+      "senses": [
+        {
+          "gw": "QUIET PART",
+          "gram": "[C]",
+          "def": "a part of a piece of music played very quietly",
+          "vi": "đoạn nhạc chơi rất nhẹ",
+          "ex": [
+            {
+              "en": "The orchestra's pianissimos were beautiful.",
+              "vi": "Những đoạn rất nhẹ của dàn nhạc thật tuyệt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "piano (adv)",
+    "fortissimo (adv)"
+  ],
+  "syn": [],
+  "opp": [
+    "fortissimo"
+  ],
+  "note": "Từ gốc tiếng Ý. Thang âm lượng: pp (pianissimo) < p (piano) < mp < mf < f (forte) < ff (fortissimo)."
+}

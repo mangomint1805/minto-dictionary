@@ -1,0 +1,35 @@
+{
+  "w": "subsequence",
+  "uk": "/ˈsʌb.sɪ.kwəns/",
+  "us": "/ˈsʌb.sə.kwəns/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "a sequence that is part of a longer sequence, taken in the same order",
+          "vi": "dãy con",
+          "ex": [
+            {
+              "en": "Find the longest increasing subsequence of the list.",
+              "vi": "Tìm dãy con tăng dài nhất của danh sách."
+            },
+            {
+              "en": "Every bounded sequence has a convergent subsequence.",
+              "vi": "Mọi dãy bị chặn đều có một dãy con hội tụ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sequence (n)",
+    "subsequent (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ toán, tin học. Đừng nhầm với subsequent (adj) = tiếp sau."
+}
