@@ -21,6 +21,22 @@
               "en": "The bus goes to the airport via the city centre.",
               "vi": "Xe buýt đi đến sân bay qua trung tâm thành phố."
             }
+          ],
+          "pat": [
+            "travel/fly to A via B",
+            "go via sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + via",
+              "w": [
+                "fly",
+                "travel",
+                "go",
+                "come",
+                "return"
+              ]
+            }
           ]
         },
         {

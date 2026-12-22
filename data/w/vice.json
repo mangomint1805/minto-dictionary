@@ -23,6 +23,17 @@
               "en": "Greed is a terrible vice.",
               "vi": "Tham lam là một thói xấu tồi tệ."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + vice",
+              "w": [
+                "only",
+                "secret",
+                "little",
+                "worst"
+              ]
+            }
           ]
         },
         {
@@ -34,6 +45,17 @@
             {
               "en": "The police are trying to fight vice in the city.",
               "vi": "Cảnh sát đang cố gắng chống tệ nạn trong thành phố."
+            }
+          ],
+          "col": [
+            {
+              "t": "vice + danh từ",
+              "w": [
+                "squad",
+                "ring",
+                "den",
+                "laws"
+              ]
             }
           ]
         },
@@ -47,6 +69,10 @@
               "en": "Hold the wood in a vice while you cut it.",
               "vi": "Kẹp gỗ vào ê-tô khi cưa."
             }
+          ],
+          "pat": [
+            "hold sth in a vice",
+            "a grip like a vice"
           ]
         }
       ],

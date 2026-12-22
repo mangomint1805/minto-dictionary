@@ -50,6 +50,30 @@
               "en": "She started a thread about cheap places to eat.",
               "vi": "Cô ấy mở một chủ đề về các quán ăn rẻ."
             }
+          ],
+          "pat": [
+            "a thread about/on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + thread",
+              "w": [
+                "start",
+                "post in",
+                "read",
+                "reply to",
+                "follow"
+              ]
+            },
+            {
+              "t": "Danh từ + thread",
+              "w": [
+                "email",
+                "comment",
+                "discussion",
+                "forum"
+              ]
+            }
           ]
         },
         {
@@ -108,6 +132,51 @@
             {
               "en": "Can you thread this needle for me?",
               "vi": "Anh xâu kim giúp tôi được không?"
+            }
+          ],
+          "pat": [
+            "thread sth through sth",
+            "thread a needle"
+          ],
+          "col": [
+            {
+              "t": "thread + danh từ",
+              "w": [
+                "a needle",
+                "a cable",
+                "a rope",
+                "beads"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MOVE CAREFULLY",
+          "gram": "[I or T]",
+          "def": "to move carefully through a crowded place, going around people or things",
+          "vi": "len lỏi, luồn lách (qua đám đông, chỗ chật)",
+          "ex": [
+            {
+              "en": "She threaded her way through the busy market.",
+              "vi": "Cô ấy len lỏi qua khu chợ đông đúc."
+            },
+            {
+              "en": "The waiter threaded between the tables with a tray of drinks.",
+              "vi": "Người phục vụ luồn qua các bàn với một khay đồ uống."
+            }
+          ],
+          "pat": [
+            "thread your way through/between sth"
+          ],
+          "col": [
+            {
+              "t": "thread your way + giới từ",
+              "w": [
+                "through",
+                "between",
+                "past",
+                "along"
+              ]
             }
           ]
         }

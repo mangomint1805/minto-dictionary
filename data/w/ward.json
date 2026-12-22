@@ -50,6 +50,24 @@
               "en": "Each ward elects two councillors.",
               "vi": "Mỗi khu vực bầu ra hai ủy viên hội đồng."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + ward",
+              "w": [
+                "electoral",
+                "city",
+                "local"
+              ]
+            },
+            {
+              "t": "ward + danh từ",
+              "w": [
+                "councillor",
+                "boundary",
+                "office"
+              ]
+            }
           ]
         },
         {
@@ -62,6 +80,10 @@
               "en": "The boy became a ward of the court.",
               "vi": "Cậu bé trở thành người được tòa án giám hộ."
             }
+          ],
+          "pat": [
+            "a ward of the court",
+            "a ward of the state"
           ]
         }
       ]

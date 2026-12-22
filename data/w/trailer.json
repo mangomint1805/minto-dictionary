@@ -66,6 +66,26 @@
               "en": "The truck was pulling a heavy trailer full of wood.",
               "vi": "Chiếc xe tải đang kéo một rơ-moóc chở đầy gỗ."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + trailer",
+              "w": [
+                "pull",
+                "tow",
+                "hitch",
+                "unhitch"
+              ]
+            },
+            {
+              "t": "Danh từ + trailer",
+              "w": [
+                "boat",
+                "horse",
+                "camping",
+                "car"
+              ]
+            }
           ]
         },
         {
@@ -77,6 +97,19 @@
             {
               "en": "They lived in a trailer near the beach for two years.",
               "vi": "Họ sống trong một chiếc nhà di động gần bãi biển suốt hai năm."
+            }
+          ],
+          "pat": [
+            "live in a trailer"
+          ],
+          "col": [
+            {
+              "t": "trailer + danh từ",
+              "w": [
+                "park",
+                "home",
+                "court"
+              ]
             }
           ]
         }

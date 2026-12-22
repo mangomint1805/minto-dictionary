@@ -23,6 +23,27 @@
               "en": "The beach is beautiful but a bit touristy.",
               "vi": "Bãi biển đẹp nhưng hơi đông khách du lịch."
             }
+          ],
+          "col": [
+            {
+              "t": "touristy + danh từ",
+              "w": [
+                "area",
+                "town",
+                "place",
+                "restaurant",
+                "shop"
+              ]
+            },
+            {
+              "t": "Trạng từ + touristy",
+              "w": [
+                "very",
+                "too",
+                "a bit",
+                "quite"
+              ]
+            }
           ]
         }
       ]

@@ -43,6 +43,17 @@
               "en": "Smoke from the kitchen triggered the fire alarm.",
               "vi": "Khói từ bếp làm chuông báo cháy kêu."
             }
+          ],
+          "col": [
+            {
+              "t": "trigger + danh từ",
+              "w": [
+                "an alarm",
+                "a bomb",
+                "an explosion",
+                "a sensor"
+              ]
+            }
           ]
         }
       ]
@@ -61,6 +72,27 @@
             {
               "en": "He pulled the trigger.",
               "vi": "Anh ta bóp cò."
+            }
+          ],
+          "pat": [
+            "pull the trigger"
+          ],
+          "col": [
+            {
+              "t": "Động từ + trigger",
+              "w": [
+                "pull",
+                "squeeze",
+                "press"
+              ]
+            },
+            {
+              "t": "trigger + danh từ",
+              "w": [
+                "finger",
+                "guard",
+                "lock"
+              ]
             }
           ]
         },

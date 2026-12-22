@@ -19,6 +19,26 @@
               "en": "The old bridge was declared unstable and closed.",
               "vi": "Cây cầu cũ bị xác định là không an toàn và bị đóng lại."
             }
+          ],
+          "col": [
+            {
+              "t": "unstable + danh từ",
+              "w": [
+                "ground",
+                "structure",
+                "building",
+                "table",
+                "ladder"
+              ]
+            },
+            {
+              "t": "Trạng từ + unstable",
+              "w": [
+                "dangerously",
+                "very",
+                "slightly"
+              ]
+            }
           ]
         },
         {
@@ -73,6 +93,17 @@
           ],
           "pat": [
             "emotionally/mentally unstable"
+          ],
+          "col": [
+            {
+              "t": "Trạng từ + unstable",
+              "w": [
+                "mentally",
+                "emotionally",
+                "psychologically",
+                "dangerously"
+              ]
+            }
           ]
         }
       ]

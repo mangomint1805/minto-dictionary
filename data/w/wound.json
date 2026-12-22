@@ -65,6 +65,26 @@
               "en": "It took years for the old wounds to heal.",
               "vi": "Phải mất nhiều năm những vết thương cũ mới lành."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + wound",
+              "w": [
+                "deep",
+                "old",
+                "emotional",
+                "open"
+              ]
+            },
+            {
+              "t": "Động từ + wound",
+              "w": [
+                "heal",
+                "reopen",
+                "leave",
+                "cause"
+              ]
+            }
           ]
         }
       ],
@@ -133,6 +153,10 @@
               "en": "She felt wounded when nobody remembered her birthday.",
               "vi": "Cô ấy thấy tổn thương khi không ai nhớ sinh nhật mình."
             }
+          ],
+          "pat": [
+            "wound sb's pride/feelings",
+            "be deeply wounded by sth"
           ]
         }
       ]

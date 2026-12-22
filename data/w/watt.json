@@ -25,6 +25,21 @@
               "en": "The speaker has an output of 20 watts.",
               "vi": "Chiếc loa có công suất đầu ra 20 oát."
             }
+          ],
+          "pat": [
+            "a 60-watt bulb",
+            "… watts of power"
+          ],
+          "col": [
+            {
+              "t": "Số + watt + danh từ",
+              "w": [
+                "bulb",
+                "speaker",
+                "motor",
+                "amplifier"
+              ]
+            }
           ]
         }
       ]

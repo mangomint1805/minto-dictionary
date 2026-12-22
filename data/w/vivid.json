@@ -53,6 +53,18 @@
               "en": "The garden is full of vivid flowers in spring.",
               "vi": "Mùa xuân khu vườn đầy những bông hoa rực rỡ."
             }
+          ],
+          "col": [
+            {
+              "t": "vivid + danh từ",
+              "w": [
+                "colours",
+                "red",
+                "green",
+                "blue",
+                "shades"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +80,9 @@
               "en": "You must have a vivid imagination to write stories like that.",
               "vi": "Bạn hẳn phải có trí tưởng tượng phong phú mới viết được những truyện như vậy."
             }
+          ],
+          "pat": [
+            "have a vivid imagination"
           ]
         }
       ]

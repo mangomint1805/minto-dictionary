@@ -32,6 +32,25 @@
             "undress (yourself)",
             "undress sb",
             "get undressed"
+          ],
+          "col": [
+            {
+              "t": "undress + trạng từ",
+              "w": [
+                "quickly",
+                "slowly",
+                "fully",
+                "partly"
+              ]
+            },
+            {
+              "t": "Động từ + undress",
+              "w": [
+                "get",
+                "help sb",
+                "start to"
+              ]
+            }
           ]
         }
       ]
@@ -49,6 +68,10 @@
               "en": "The children ran around the garden in a state of undress.",
               "vi": "Bọn trẻ chạy quanh vườn trong tình trạng gần như không mặc gì."
             }
+          ],
+          "pat": [
+            "in a state of undress",
+            "in various states of undress"
           ]
         }
       ]

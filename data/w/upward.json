@@ -22,6 +22,18 @@
               "en": "She gave an upward glance at the sky.",
               "vi": "Cô ấy ngước nhìn lên bầu trời."
             }
+          ],
+          "col": [
+            {
+              "t": "upward + danh từ",
+              "w": [
+                "movement",
+                "direction",
+                "curve",
+                "slope",
+                "glance"
+              ]
+            }
           ]
         },
         {
@@ -70,6 +82,22 @@
               "en": "Turn the box so that the label faces upward.",
               "vi": "Xoay cái hộp sao cho nhãn hướng lên trên."
             }
+          ],
+          "pat": [
+            "look/point/move upward"
+          ],
+          "col": [
+            {
+              "t": "Động từ + upward",
+              "w": [
+                "look",
+                "move",
+                "point",
+                "rise",
+                "climb",
+                "float"
+              ]
+            }
           ]
         },
         {
@@ -84,6 +112,21 @@
             {
               "en": "Prices start at $50 and go upward.",
               "vi": "Giá từ 50 đô trở lên."
+            }
+          ],
+          "pat": [
+            "from … upward",
+            "… and upward"
+          ],
+          "col": [
+            {
+              "t": "Động từ + upward",
+              "w": [
+                "revise sth",
+                "adjust sth",
+                "rise",
+                "move"
+              ]
             }
           ]
         }
