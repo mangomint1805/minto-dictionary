@@ -251,10 +251,14 @@
     return '<div class="forms" aria-label="Dạng biến đổi">' + h + '</div>';
   }
   // đồng / trái nghĩa: mỗi từ một dòng kèm nghĩa tiếng Việt ngắn
-  function glossList(list) {
+  function glossList(list, pos) {
     return '<ul class="syl">' + (list || []).map(function (x) {
       var w = x.replace(/\s*\(.*\)\s*$/, '').trim().toLowerCase(), k = hw(w) || hw(w.split('/')[0].trim()), r = k && HAS[k];
-      var vi = r && !VULG[r[4]] ? String(r[3]).split(';')[0].trim() : '';
+      var vi = '';
+      if (r && !VULG[r[4]]) { // lấy nghĩa đúng loại từ; không chắc loại từ nào thì không chú thích
+        var P = String(r[2]).split(', '), V = String(r[3]).split('; '), at = P.indexOf(pos);
+        if (P.length === 1) vi = V[0]; else if (at >= 0 && P.length === V.length) vi = V[at];
+      }
       return '<li>' + (k ? '<a href="' + link(k) + '">' + esc(x) + '</a>' : '<b>' + esc(x) + '</b>') + (vi ? '<span>' + esc(vi) + '</span>' : '') + '</li>';
     }).join('') + '</ul>';
   }
@@ -353,8 +357,8 @@
     if (d.note) h += noteHtml(d.note, d.w);
     var side = '';
     if (d.fam && d.fam.length) side += '<div class="box"><h3>Họ từ</h3><div class="links">' + words(d.fam) + '</div></div>';
-    if (d.syn && d.syn.length) side += '<div class="box"><h3>Từ đồng nghĩa</h3>' + glossList(d.syn) + '</div>';
-    if (d.opp && d.opp.length) side += '<div class="box"><h3>Từ trái nghĩa</h3>' + glossList(d.opp) + '</div>';
+    if (d.syn && d.syn.length) side += '<div class="box"><h3>Từ đồng nghĩa</h3>' + glossList(d.syn, d.entries[0].pos) + '</div>';
+    if (d.opp && d.opp.length) side += '<div class="box"><h3>Từ trái nghĩa</h3>' + glossList(d.opp, d.entries[0].pos) + '</div>';
     if (side) h += '<div class="side">' + side + '</div>';
     main.innerHTML = h + (hideAll ? '</div>' : '') + '</article>';
     var sv = document.getElementById('sv'); if (sv) sv.onclick = function () { toggleCard(d, this); };
