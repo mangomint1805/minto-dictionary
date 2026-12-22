@@ -1,0 +1,74 @@
+{
+  "w": "superuser",
+  "uk": "/ˈsuː.pəˌjuː.zə/",
+  "us": "/ˈsuː.pɚˌjuː.zɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: superusers",
+      "senses": [
+        {
+          "gw": "COMPUTER ACCOUNT",
+          "gram": "[C]",
+          "def": "a user of a computer system who has special rights to change settings, install programs and control other users' accounts",
+          "vi": "siêu người dùng, tài khoản quản trị có toàn quyền (trong máy tính)",
+          "ex": [
+            {
+              "en": "You need to log in as a superuser to install this software.",
+              "vi": "Bạn cần đăng nhập bằng tài khoản quản trị để cài phần mềm này."
+            },
+            {
+              "en": "On Linux, the superuser is usually called 'root'.",
+              "vi": "Trên Linux, siêu người dùng thường được gọi là 'root'."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + superuser",
+              "w": [
+                "log in as",
+                "become",
+                "run sth as"
+              ]
+            },
+            {
+              "t": "superuser + danh từ",
+              "w": [
+                "access",
+                "rights",
+                "privileges",
+                "account"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "EXPERT USER",
+          "gram": "[C]",
+          "def": "a person who uses a product, app or website very often and knows it very well",
+          "vi": "người dùng cực rành, người dùng chuyên sâu",
+          "ex": [
+            {
+              "en": "Our superusers test new features before everyone else.",
+              "vi": "Những người dùng chuyên sâu của chúng tôi thử tính năng mới trước mọi người."
+            },
+            {
+              "en": "She is an Excel superuser and helps the whole office.",
+              "vi": "Cô ấy dùng Excel cực rành và giúp cả văn phòng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "user (n)"
+  ],
+  "syn": [
+    "administrator",
+    "root (máy tính)",
+    "power user"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong tin học. Còn viết super user hoặc super-user. Nghĩa 'người dùng rành' gần với power user."
+}

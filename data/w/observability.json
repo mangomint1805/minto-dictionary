@@ -1,0 +1,62 @@
+{
+  "w": "observability",
+  "uk": "/əbˌzɜː.vəˈbɪl.ə.ti/",
+  "us": "/əbˌzɝː.vəˈbɪl.ə.t̬i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CAN BE SEEN",
+          "gram": "[U]",
+          "def": "the fact of being possible to see or notice",
+          "vi": "tính có thể quan sát được",
+          "ex": [
+            {
+              "en": "The observability of the comet depends on the weather.",
+              "vi": "Khả năng quan sát được sao chổi phụ thuộc vào thời tiết."
+            },
+            {
+              "en": "Scientists discussed the observability of the effect.",
+              "vi": "Các nhà khoa học bàn về khả năng quan sát được hiệu ứng này."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[U]",
+          "def": "(computing) the ability to understand what is happening inside a software system by looking at the data it produces, such as logs and metrics",
+          "vi": "khả năng quan sát hệ thống (giám sát phần mềm qua log, số liệu)",
+          "ex": [
+            {
+              "en": "Good observability helps engineers find problems quickly.",
+              "vi": "Khả năng quan sát hệ thống tốt giúp kỹ sư tìm lỗi nhanh."
+            },
+            {
+              "en": "The company invested in observability tools.",
+              "vi": "Công ty đầu tư vào các công cụ giám sát hệ thống."
+            }
+          ],
+          "col": [
+            {
+              "t": "observability + danh từ",
+              "w": [
+                "tools",
+                "platform",
+                "data"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "observe (v)",
+    "observable (adj)",
+    "observation (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nghĩa IT (observability) rất hay gặp trong tin tuyển dụng, tài liệu kỹ thuật phần mềm."
+}

@@ -1,0 +1,57 @@
+{
+  "w": "subsample",
+  "uk": "/ˈsʌbˌsɑːm.pəl/",
+  "us": "/ˈsʌbˌsæm.pəl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subsamples",
+      "senses": [
+        {
+          "gw": "SMALLER GROUP",
+          "gram": "[C]",
+          "def": "a smaller group taken from a larger sample for testing or study",
+          "vi": "mẫu con, mẫu phụ (lấy từ một mẫu lớn hơn)",
+          "ex": [
+            {
+              "en": "We tested a subsample of 200 students from the survey.",
+              "vi": "Chúng tôi kiểm tra một mẫu con gồm 200 sinh viên từ cuộc khảo sát."
+            },
+            {
+              "en": "A subsample of the water was sent to the lab.",
+              "vi": "Một phần mẫu nước được gửi tới phòng thí nghiệm."
+            }
+          ],
+          "pat": [
+            "a subsample of sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "subsampled, subsampled, subsampling",
+      "senses": [
+        {
+          "gw": "TAKE SMALLER GROUP",
+          "gram": "[T]",
+          "def": "to take a smaller sample from a larger sample",
+          "vi": "lấy mẫu con",
+          "ex": [
+            {
+              "en": "The data were subsampled to make the analysis faster.",
+              "vi": "Dữ liệu được lấy mẫu con để phân tích nhanh hơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sample (n, v)",
+    "sampling (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ dùng trong nghiên cứu, thống kê, khoa học dữ liệu. Danh từ trọng âm đầu: SUB-sample."
+}

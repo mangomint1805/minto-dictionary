@@ -1,0 +1,50 @@
+{
+  "w": "probabilistically",
+  "uk": "/ˌprɒb.ə.bɪˈlɪs.tɪ.kəl.i/",
+  "us": "/ˌprɑː.bə.bɪˈlɪs.tɪ.kəl.i/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "BY CHANCE",
+          "def": "in a way that is based on probability (how likely something is) rather than on certainty",
+          "vi": "theo xác suất, dựa trên xác suất",
+          "ex": [
+            {
+              "en": "The model predicts the weather probabilistically, so it gives a 70% chance of rain.",
+              "vi": "Mô hình dự báo thời tiết theo xác suất, nên nó đưa ra khả năng mưa 70%."
+            },
+            {
+              "en": "Some algorithms choose the next word probabilistically.",
+              "vi": "Một số thuật toán chọn từ tiếp theo dựa trên xác suất."
+            }
+          ],
+          "col": [
+            {
+              "t": "động từ + probabilistically",
+              "w": [
+                "predict",
+                "model",
+                "choose",
+                "reason"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "probability (n)",
+    "probabilistic (adj)",
+    "probable (adj)"
+  ],
+  "syn": [
+    "statistically"
+  ],
+  "opp": [
+    "deterministically"
+  ],
+  "note": "Hay gặp trong bài đọc học thuật về thống kê, AI, khoa học dữ liệu. Nhấn âm vào -LIS-: pro-ba-bi-LIS-ti-cly."
+}

@@ -1,0 +1,57 @@
+{
+  "w": "delimiter",
+  "uk": "/dɪˈlɪm.ɪ.tə/",
+  "us": "/dɪˈlɪm.ɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: delimiters",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a character, such as a comma or space, used to show where one piece of data ends and the next begins",
+          "vi": "ký tự phân cách (dấu phẩy, dấu cách, tab… để tách các phần dữ liệu)",
+          "ex": [
+            {
+              "en": "In a CSV file, the comma is used as a delimiter.",
+              "vi": "Trong tệp CSV, dấu phẩy được dùng làm ký tự phân cách."
+            },
+            {
+              "en": "Choose a tab as the delimiter when you import the data.",
+              "vi": "Hãy chọn tab làm ký tự phân cách khi nhập dữ liệu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + delimiter",
+              "w": [
+                "field",
+                "line",
+                "custom"
+              ]
+            },
+            {
+              "t": "Động từ + delimiter",
+              "w": [
+                "use",
+                "choose",
+                "specify",
+                "set"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "delimit (v)",
+    "delimited (adj)"
+  ],
+  "syn": [
+    "separator"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ tin học, hay gặp khi làm Excel, CSV, lập trình. Gần nghĩa separator."
+}

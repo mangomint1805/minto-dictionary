@@ -1,0 +1,37 @@
+{
+  "w": "deterministically",
+  "uk": "/dɪˌtɜː.mɪˈnɪs.tɪ.kli/",
+  "us": "/dɪˌtɝː.məˈnɪs.tɪ.kli/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "FIXED RESULT",
+          "def": "in a way that always gives the same result from the same starting conditions, without chance",
+          "vi": "một cách tất định (cùng đầu vào luôn cho cùng kết quả, không ngẫu nhiên)",
+          "ex": [
+            {
+              "en": "The program runs deterministically, so you can repeat every test.",
+              "vi": "Chương trình chạy tất định nên bạn có thể lặp lại mọi bài kiểm tra."
+            },
+            {
+              "en": "The model does not behave deterministically; the answers change each time.",
+              "vi": "Mô hình không hoạt động tất định; mỗi lần trả lời một khác."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deterministic (adj)",
+    "determinism (n)",
+    "determine (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "randomly"
+  ],
+  "note": "Hay gặp trong tin học, AI, khoa học (đặc biệt khi nói về chương trình, thuật toán)."
+}

@@ -1,0 +1,53 @@
+{
+  "w": "quadric",
+  "uk": "/ˈkwɒd.rɪk/",
+  "us": "/ˈkwɑː.drɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(mathematics) involving the second power (squared terms) of a variable, but no higher power",
+          "vi": "(toán) bậc hai",
+          "ex": [
+            {
+              "en": "A sphere is an example of a quadric surface.",
+              "vi": "Mặt cầu là một ví dụ về mặt bậc hai."
+            },
+            {
+              "en": "The equation describes a quadric curve.",
+              "vi": "Phương trình mô tả một đường cong bậc hai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: quadrics",
+      "senses": [
+        {
+          "gw": "SURFACE",
+          "gram": "[C]",
+          "def": "(mathematics) a surface described by an equation of the second degree, for example a sphere or cone",
+          "vi": "mặt bậc hai",
+          "ex": [
+            {
+              "en": "Ellipsoids and paraboloids are both quadrics.",
+              "vi": "Elipxôit và parabolôit đều là các mặt bậc hai."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "quadratic (adj)"
+  ],
+  "syn": [
+    "quadratic"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ toán cao cấp. Trong toán phổ thông người ta dùng quadratic (quadratic equation = phương trình bậc hai)."
+}

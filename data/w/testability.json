@@ -1,0 +1,37 @@
+{
+  "w": "testability",
+  "uk": "/ˌtes.təˈbɪl.ə.ti/",
+  "us": "/ˌtes.təˈbɪl.ə.t̬i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CAN BE TESTED",
+          "gram": "[U]",
+          "def": "the fact of being possible to test or prove by experiments",
+          "vi": "tính kiểm chứng được, khả năng kiểm thử",
+          "ex": [
+            {
+              "en": "Testability is an important feature of a scientific theory.",
+              "vi": "Tính kiểm chứng được là đặc điểm quan trọng của một lý thuyết khoa học."
+            },
+            {
+              "en": "Good code design improves testability.",
+              "vi": "Thiết kế mã tốt giúp tăng khả năng kiểm thử."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "test (v, n)",
+    "testable (adj)"
+  ],
+  "syn": [
+    "verifiability"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong khoa học (giả thuyết phải kiểm chứng được) và phần mềm (kiểm thử)."
+}

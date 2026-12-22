@@ -1,0 +1,55 @@
+{
+  "w": "rescale",
+  "uk": "/ˌriːˈskeɪl/",
+  "us": "/ˌriːˈskeɪl/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "rescaled, rescaled, rescaling",
+      "senses": [
+        {
+          "gw": "CHANGE SIZE",
+          "gram": "[T]",
+          "def": "to change the size of something, such as a picture, a graph or a plan, while keeping the same shape or proportions",
+          "vi": "thay đổi tỉ lệ, chỉnh lại kích thước (ảnh, đồ thị…)",
+          "ex": [
+            {
+              "en": "You can rescale the image without losing quality.",
+              "vi": "Bạn có thể chỉnh lại kích thước ảnh mà không bị giảm chất lượng."
+            },
+            {
+              "en": "The data was rescaled so that all values were between 0 and 1.",
+              "vi": "Dữ liệu được chuẩn hoá lại tỉ lệ để mọi giá trị nằm trong khoảng 0 đến 1."
+            }
+          ],
+          "pat": [
+            "rescale sth to sth",
+            "rescale sth by a factor of…"
+          ]
+        },
+        {
+          "gw": "CHANGE PLAN",
+          "gram": "[T]",
+          "def": "to make a plan, project, etc. bigger or smaller than before",
+          "vi": "điều chỉnh lại quy mô (kế hoạch, dự án)",
+          "ex": [
+            {
+              "en": "The company rescaled the project after the budget was cut.",
+              "vi": "Công ty điều chỉnh lại quy mô dự án sau khi bị cắt ngân sách."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "scale (n, v)",
+    "rescaling (n)"
+  ],
+  "syn": [
+    "resize",
+    "scale"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong tin học, xử lý ảnh, thống kê. Trong phần mềm thường gặp dạng rescaling (việc chỉnh tỉ lệ)."
+}

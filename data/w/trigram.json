@@ -1,0 +1,52 @@
+{
+  "w": "trigram",
+  "uk": "/ˈtraɪ.ɡræm/",
+  "us": "/ˈtraɪ.ɡræm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: trigrams",
+      "senses": [
+        {
+          "gw": "THREE LINES",
+          "gram": "[C]",
+          "def": "one of the eight figures made of three lines, broken or unbroken, used in the Chinese book I Ching",
+          "vi": "quẻ đơn (một trong tám quẻ của Bát quái, gồm ba vạch liền hoặc đứt)",
+          "ex": [
+            {
+              "en": "Each hexagram in the I Ching is made of two trigrams.",
+              "vi": "Mỗi quẻ kép trong Kinh Dịch gồm hai quẻ đơn."
+            },
+            {
+              "en": "The flag of South Korea shows four trigrams.",
+              "vi": "Quốc kỳ Hàn Quốc có bốn quẻ đơn."
+            }
+          ]
+        },
+        {
+          "gw": "THREE ITEMS",
+          "gram": "[C]",
+          "def": "(computing, linguistics) a group of three letters, sounds or words that come one after another",
+          "vi": "bộ ba (ba chữ cái hoặc ba từ đi liền nhau, dùng trong xử lý ngôn ngữ)",
+          "ex": [
+            {
+              "en": "'The cat sat' is a word trigram.",
+              "vi": "\"The cat sat\" là một bộ ba từ."
+            },
+            {
+              "en": "The program counts trigrams to guess the language of a text.",
+              "vi": "Chương trình đếm các bộ ba chữ cái để đoán ngôn ngữ của văn bản."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bigram (n)",
+    "hexagram (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nghĩa 2 hay gặp trong tài liệu về AI, xử lý ngôn ngữ tự nhiên (n-gram: unigram, bigram, trigram)."
+}

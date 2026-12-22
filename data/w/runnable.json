@@ -1,0 +1,46 @@
+{
+  "w": "runnable",
+  "uk": "/ˈrʌn.ə.bəl/",
+  "us": "/ˈrʌn.ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTER PROGRAM",
+          "def": "(of a computer program or code) able to be run or started",
+          "vi": "chạy được (chương trình, mã)",
+          "ex": [
+            {
+              "en": "Make sure the script is runnable before you send it.",
+              "vi": "Đảm bảo đoạn script chạy được rồi hẵng gửi."
+            },
+            {
+              "en": "The download includes a runnable demo.",
+              "vi": "Bản tải về có kèm một bản demo chạy được."
+            }
+          ]
+        },
+        {
+          "gw": "SPORT",
+          "def": "(of a race, path, etc.) able to be run on",
+          "vi": "chạy được (đường, đường đua)",
+          "ex": [
+            {
+              "en": "After the storm, only part of the trail was runnable.",
+              "vi": "Sau cơn bão, chỉ một đoạn đường mòn còn chạy được."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "run (v)"
+  ],
+  "syn": [
+    "executable"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong lập trình: runnable code = mã chạy được. Trong Java, Runnable còn là tên một giao diện (interface)."
+}

@@ -1,0 +1,36 @@
+{
+  "w": "parallelize",
+  "uk": "/ˈpær.ə.lel.aɪz/",
+  "us": "/ˈper.ə.lel.aɪz/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "parallelized, parallelized, parallelizing",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[T]",
+          "def": "(computing) to change a task or program so that several parts of it can run at the same time",
+          "vi": "song song hoá (cho nhiều phần chạy cùng lúc)",
+          "ex": [
+            {
+              "en": "We parallelized the code so it runs on eight processors.",
+              "vi": "Chúng tôi song song hoá mã để nó chạy trên tám bộ xử lý."
+            },
+            {
+              "en": "Some tasks are easy to parallelize, others are not.",
+              "vi": "Có những tác vụ dễ song song hoá, có cái thì không."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "parallel (adj, n)",
+    "parallelization (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Anh-Anh còn viết parallelise. Thuật ngữ tin học."
+}
