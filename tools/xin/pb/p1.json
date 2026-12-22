@@ -367,7 +367,7 @@
    },
    {
     "w": "suppose",
-    "khi": "Cho là có lẽ đúng dựa trên điều mình biết, giọng không chắc lắm. Be supposed to do nghĩa là đáng lẽ phải làm.",
+    "khi": "Cho là có lẽ đúng dựa trên điều mình biết, giọng không chắc lắm. Be supposed to do lại là chuyện khác: phải làm hoặc được trông đợi là sẽ làm, theo quy định hay kế hoạch.",
     "en": "It's late, so I suppose he isn't coming.",
     "vi": "Trễ rồi, chắc là anh ấy không tới."
    }
@@ -450,72 +450,6 @@
    }
   ],
   "meo": "Nhận ra một sự thật là realize, nhận ra mặt hay giọng quen là recognize."
- },
- {
-  "chung": "Đều hay dịch là \"học\"",
-  "tu": [
-   {
-    "w": "study",
-    "khi": "Bỏ công học: đọc sách, ôn bài, theo học một ngành. Nói về quá trình.",
-    "en": "I studied all night for the exam.",
-    "vi": "Mình học cả đêm để thi."
-   },
-   {
-    "w": "learn",
-    "khi": "Học được, biết thêm kiến thức hay kỹ năng. Nhấn vào việc biết thêm: learn to do, learn how to do.",
-    "en": "She learned to swim in two weeks.",
-    "vi": "Cô ấy học bơi được trong hai tuần."
-   },
-   {
-    "w": "memorize",
-    "khi": "Học thuộc lòng để nhớ y nguyên.",
-    "en": "He memorized the whole speech.",
-    "vi": "Anh ấy học thuộc cả bài phát biểu."
-   }
-  ],
-  "meo": "Có thể study cả buổi mà không learn được gì."
- },
- {
-  "chung": "Đều dính tới \"nhớ, nhắc\"",
-  "tu": [
-   {
-    "w": "remember",
-    "khi": "Tự mình nhớ. Remember to do là nhớ để làm; remember doing là nhớ đã từng làm.",
-    "en": "Remember to lock the door.",
-    "vi": "Nhớ khóa cửa nhé."
-   },
-   {
-    "w": "remind",
-    "khi": "Nhắc ai, làm ai nhớ. Cần người ngay sau: remind somebody to do, remind somebody of.",
-    "en": "Please remind me to lock the door.",
-    "vi": "Nhắc mình khóa cửa nhé."
-   },
-   {
-    "w": "memorize",
-    "khi": "Cố học cho thuộc lòng, thường là số, từ vựng, bài văn.",
-    "en": "I memorized ten new words today.",
-    "vi": "Hôm nay mình học thuộc mười từ mới."
-   }
-  ],
-  "meo": "Remember là tự nhớ, remind là nhắc người khác."
- },
- {
-  "chung": "Đều hay dịch là \"quên, để quên\"",
-  "tu": [
-   {
-    "w": "forget",
-    "khi": "Quên, không nhớ. Khi nói rõ chỗ để quên thì tiếng Anh chuẩn thường không dùng forget.",
-    "en": "I forgot my umbrella.",
-    "vi": "Mình quên mang dù rồi."
-   },
-   {
-    "w": "leave",
-    "khi": "Để quên đồ ở một nơi cụ thể. Dùng khi có nêu địa điểm.",
-    "en": "I left my umbrella on the bus.",
-    "vi": "Mình để quên dù trên xe buýt."
-   }
-  ],
-  "meo": "Có nơi chốn đi kèm (on the bus, at home) thì chọn leave."
  },
  {
   "chung": "Đều hay dịch là \"nhìn, xem, thấy\"",
@@ -602,7 +536,7 @@
     "w": "observe",
     "khi": "Quan sát kỹ có mục đích để tìm hiểu; trang trọng, hay gặp trong khoa học, công việc.",
     "en": "The trainee observed the nurse all morning.",
-    "vi": "Thực tập sinh quan sát cô y tá suốt buổi sáng."
+    "vi": "Thực tập sinh quan sát y tá suốt buổi sáng."
    },
    {
     "w": "spot",
@@ -688,13 +622,13 @@
     "vi": "Mình cần tìm hiểu xem mấy giờ tàu chạy."
    },
    {
-    "w": "discover",
-    "khi": "Phát hiện ra điều mới hoặc trước đó chưa ai (hoặc mình chưa) biết.",
-    "en": "Scientists discovered a new planet.",
-    "vi": "Các nhà khoa học phát hiện một hành tinh mới."
+    "w": "search",
+    "khi": "Lục tìm kỹ. Search + nơi chốn, search for + thứ cần tìm.",
+    "en": "They searched the house for the key.",
+    "vi": "Họ lục khắp nhà để tìm chìa khóa."
    }
   ],
-  "meo": "Look for là quá trình, find là kết quả, find out là tìm ra thông tin."
+  "meo": "Look for là quá trình, find là kết quả, find out là tìm ra thông tin. Search đi với nơi chốn, search for đi với thứ cần tìm."
  },
  {
   "chung": "Đều hay dịch là \"cảnh báo, đe dọa\"",
@@ -1235,24 +1169,6 @@
     "vi": "Họ công bố người thắng cuộc vào thứ Sáu."
    }
   ]
- },
- {
-  "chung": "Đều hay dịch là \"bối rối, khó hiểu\"",
-  "tu": [
-   {
-    "w": "confused",
-    "khi": "Tả người cảm thấy rối, không hiểu.",
-    "en": "I'm confused about the schedule.",
-    "vi": "Mình bị rối về lịch này."
-   },
-   {
-    "w": "confusing",
-    "khi": "Tả thứ làm người ta rối.",
-    "en": "The schedule is confusing.",
-    "vi": "Cái lịch này khó hiểu quá."
-   }
-  ],
-  "meo": "Đuôi -ed là cảm giác của người, đuôi -ing là tính chất của thứ gây ra cảm giác."
  },
  {
   "chung": "Đều dính tới \"biết, ý thức được, quen thuộc\"",

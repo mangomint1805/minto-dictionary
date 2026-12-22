@@ -24,7 +24,7 @@
   {
    "sai": "I have ever been to Da Lat.",
    "dung": "I have been to Da Lat before.",
-   "vi": "\"Đã từng\" trong câu kể không dùng ever; chỉ cần have + V3, thêm before nếu muốn."
+   "vi": "\"Đã từng\" trong câu kể thông thường không dùng ever; chỉ cần have + V3, thêm before nếu muốn. ever hay dùng trong câu hỏi: Have you ever been...?"
   }
  ],
  "every": [
@@ -99,7 +99,7 @@
   {
    "sai": "The price of this bag is expensive.",
    "dung": "The price of this bag is high.",
-   "vi": "Giá thì high hoặc low; expensive dùng cho món đồ."
+   "vi": "Với price nên dùng high hoặc low, nhất là khi viết và đi thi; expensive dùng cho món đồ: This bag is expensive."
   }
  ],
  "explain": [
@@ -125,7 +125,7 @@
   {
    "sai": "We are facing with a big problem.",
    "dung": "We are facing a big problem.",
-   "vi": "\"Đối mặt với\" là face + vấn đề, không thêm with."
+   "vi": "\"Đối mặt với\" là face + vấn đề, không thêm with; with chỉ có trong be faced with."
   }
  ],
  "fall": [
@@ -156,8 +156,8 @@
  ],
  "farm": [
   {
-   "sai": "My grandparents work in the rice field and live in a farm.",
-   "dung": "My grandparents work in the rice field and live on a farm.",
+   "sai": "My grandparents live in a farm.",
+   "dung": "My grandparents live on a farm.",
    "vi": "\"Ở nông trại\" là on a farm."
   }
  ],
@@ -312,11 +312,6 @@
    "sai": "Please follow to the instructions.",
    "dung": "Please follow the instructions.",
    "vi": "follow đi thẳng với tân ngữ, không thêm to."
-  },
-  {
-   "sai": "Follow me, this film is boring.",
-   "dung": "In my opinion, this film is boring.",
-   "vi": "\"Theo tôi\" khi nêu ý kiến là in my opinion; follow me nghĩa là \"đi theo tôi\"."
   }
  ],
  "food": [
@@ -357,11 +352,6 @@
    "sai": "Don't forget locking the door tonight.",
    "dung": "Don't forget to lock the door tonight.",
    "vi": "\"Quên phải làm gì\" là forget to + động từ nguyên mẫu."
-  },
-  {
-   "sai": "I forgot my umbrella on the bus yesterday.",
-   "dung": "I left my umbrella on the bus yesterday.",
-   "vi": "\"Để quên ở đâu\" có nơi chốn thì dùng left, không dùng forgot."
   }
  ],
  "form": [
@@ -389,7 +379,7 @@
   {
    "sai": "I will see you in Friday.",
    "dung": "I will see you on Friday.",
-   "vi": "Ngày trong tuần luôn dùng on."
+   "vi": "Trước tên ngày trong tuần dùng on, không dùng in; nếu có next, last, this thì không cần giới từ."
   }
  ],
  "friend": [
@@ -520,9 +510,9 @@
  ],
  "good": [
   {
-   "sai": "She is very good in maths.",
-   "dung": "She is very good at maths.",
-   "vi": "\"Giỏi môn gì\" là good at."
+   "sai": "She is very good in cooking.",
+   "dung": "She is very good at cooking.",
+   "vi": "\"Giỏi việc gì\" là good at + danh từ hoặc V-ing."
   }
  ],
  "grandparent": [
@@ -780,9 +770,9 @@
  ],
  "hope": [
   {
-   "sai": "I hope to you have a great day.",
+   "sai": "I hope you to have a great day.",
    "dung": "I hope you have a great day.",
-   "vi": "Sau hope là cả câu thì không thêm to."
+   "vi": "Sau hope là cả một câu: I hope you have...; không dùng hope + người + to."
   }
  ],
  "hospital": [
@@ -839,7 +829,7 @@
   {
    "sai": "I and my friend went to the cinema.",
    "dung": "My friend and I went to the cinema.",
-   "vi": "Tiếng Việt nói \"tôi và bạn tôi\", còn tiếng Anh đặt I ở sau."
+   "vi": "Tiếng Việt nói \"tôi và bạn tôi\", còn tiếng Anh thường đặt người khác trước, I ở sau cho lịch sự và tự nhiên."
   }
  ],
  "ice cream": [
@@ -981,9 +971,9 @@
  ],
  "island": [
   {
-   "sai": "We spent a week in Con Dao island.",
-   "dung": "We spent a week on Con Dao island.",
-   "vi": "\"Ở trên đảo\" dùng on."
+   "sai": "We spent a week in Phu Quoc Island.",
+   "dung": "We spent a week on Phu Quoc Island.",
+   "vi": "Có chữ island thì dùng on: on the island, on Phu Quoc Island."
   }
  ],
  "it": [
@@ -1134,9 +1124,9 @@
  ],
  "leave": [
   {
-   "sai": "He left from the office at six.",
-   "dung": "He left the office at six.",
-   "vi": "\"Rời nơi nào\" là leave + nơi đó, không thêm from."
+   "sai": "She left from her job last month.",
+   "dung": "She left her job last month.",
+   "vi": "leave đi thẳng với nơi hoặc công việc mình rời bỏ, không thêm from."
   },
   {
    "sai": "She will leave to Japan tomorrow.",
@@ -1213,13 +1203,6 @@
    "sai": "I would like drink some tea.",
    "dung": "I would like to drink some tea.",
    "vi": "\"Muốn làm gì\" là would like to + động từ."
-  }
- ],
- "list": [
-  {
-   "sai": "Is my name in the list?",
-   "dung": "Is my name on the list?",
-   "vi": "\"Trong danh sách\" tiếng Anh nói on the list."
   }
  ],
  "listen": [
@@ -1441,7 +1424,7 @@
   {
    "sai": "Merry New Year!",
    "dung": "Happy New Year!",
-   "vi": "merry chỉ dùng với Christmas; năm mới và sinh nhật dùng happy."
+   "vi": "Trong lời chúc, merry đi với Christmas; năm mới và sinh nhật dùng happy."
   }
  ],
  "message": [
@@ -1486,13 +1469,6 @@
    "vi": "\"Mắc lỗi\" luôn là make a mistake, không dùng do."
   }
  ],
- "later": [
-  {
-   "sai": "See you after.",
-   "dung": "See you later.",
-   "vi": "\"Gặp lại sau\" là See you later, không dùng after một mình."
-  }
- ],
  "friendly": [
   {
    "sai": "He always talks friendly to me.",
@@ -1504,7 +1480,7 @@
   {
    "sai": "It was raining, however we went out.",
    "dung": "It was raining. However, we went out.",
-   "vi": "however không nối hai câu bằng dấu phẩy như but; hãy chấm câu trước however và đặt dấu phẩy sau nó."
+   "vi": "however không nối hai câu bằng dấu phẩy như but; hãy đặt dấu chấm hoặc chấm phẩy trước however và dấu phẩy sau nó."
   }
  ]
 }

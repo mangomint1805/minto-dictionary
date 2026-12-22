@@ -192,11 +192,6 @@
    "sai": "He comes always late to class.",
    "dung": "He always comes late to class.",
    "vi": "always đứng trước động từ thường."
-  },
-  {
-   "sai": "She always is on time.",
-   "dung": "She is always on time.",
-   "vi": "Với động từ be thì always đứng sau am/is/are."
   }
  ],
  "amazing": [
@@ -231,7 +226,7 @@
   {
    "sai": "I need another chairs for the guests.",
    "dung": "I need other chairs for the guests.",
-   "vi": "another chỉ đi với danh từ số ít; danh từ số nhiều dùng other."
+   "vi": "another đi với danh từ số ít; danh từ số nhiều dùng other, trừ khi có con số như another two chairs."
   }
  ],
  "answer": [
@@ -250,7 +245,7 @@
   {
    "sai": "I don't have no money.",
    "dung": "I don't have any money.",
-   "vi": "Đã có don't thì dùng any, không dùng thêm no vì thành hai lần phủ định."
+   "vi": "Trong tiếng Anh chuẩn, đã có don't thì dùng any, không dùng thêm no vì thành hai lần phủ định."
   }
  ],
  "anyone": [
@@ -264,7 +259,7 @@
   {
    "sai": "I didn't say nothing.",
    "dung": "I didn't say anything.",
-   "vi": "Đã có didn't thì dùng anything, không dùng nothing."
+   "vi": "Trong tiếng Anh chuẩn, đã có didn't thì dùng anything, không dùng nothing."
   }
  ],
  "apartment": [
@@ -371,7 +366,7 @@
   {
    "sai": "I will return back the book tomorrow.",
    "dung": "I will return the book tomorrow.",
-   "vi": "return đã có nghĩa \"trả lại\" nên không thêm back."
+   "vi": "return đã có nghĩa \"trả lại\" nên thêm back là thừa; hoặc nói give the book back."
   }
  ],
  "bad": [
@@ -464,9 +459,9 @@
  ],
  "beginning": [
   {
-   "sai": "I was nervous in the beginning of the interview.",
+   "sai": "I was nervous at beginning of the interview.",
    "dung": "I was nervous at the beginning of the interview.",
-   "vi": "\"Vào lúc đầu của...\" là at the beginning of."
+   "vi": "\"Vào lúc đầu của...\" là at the beginning of, đừng quên the."
   }
  ],
  "behind": [
@@ -789,7 +784,7 @@
   {
    "sai": "The price of this phone is cheap.",
    "dung": "The price of this phone is low.",
-   "vi": "Giá thì low hoặc high; cheap dùng cho món đồ."
+   "vi": "Với price nên dùng low hoặc high; cheap dùng cho món đồ. Văn nói đôi khi vẫn nghe cheap price, nhưng khi viết và đi thi nên dùng low."
   }
  ],
  "child": [
@@ -995,13 +990,6 @@
    "vi": "Sau many cần số nhiều; country đổi y thành ies."
   }
  ],
- "create": [
-  {
-   "sai": "I created two mistakes in the test.",
-   "dung": "I made two mistakes in the test.",
-   "vi": "\"Mắc lỗi\" luôn là make a mistake, không dùng create."
-  }
- ],
  "credit card": [
   {
    "sai": "Can I pay by a credit card?",
@@ -1067,7 +1055,7 @@
   {
    "sai": "I practise English every days.",
    "dung": "I practise English every day.",
-   "vi": "Sau every luôn là danh từ số ít."
+   "vi": "\"Mỗi ngày\" là every day, day không thêm s; chỉ có s khi kèm con số, như every two days."
   }
  ],
  "decide": [
@@ -1145,7 +1133,7 @@
   {
    "sai": "My job is different with yours.",
    "dung": "My job is different from yours.",
-   "vi": "\"Khác với\" là different from, không dùng with."
+   "vi": "\"Khác với\" là different from, không dùng with. Anh-Anh còn nói different to, Anh-Mỹ còn nói different than."
   }
  ],
  "difficult": [
@@ -1155,9 +1143,9 @@
    "vi": "Việc học mới khó, không phải người khó, nên bắt đầu bằng It is difficult for me."
   },
   {
-   "sai": "I have difficult in sleeping.",
-   "dung": "I have difficulty in sleeping.",
-   "vi": "Sau have cần danh từ difficulty; difficult là tính từ."
+   "sai": "I have difficult sleeping.",
+   "dung": "I have difficulty sleeping.",
+   "vi": "\"Gặp khó khăn khi làm gì\" là have difficulty + V-ing; difficult là tính từ nên không đứng sau have như vậy."
   }
  ],
  "dinner": [
@@ -1226,9 +1214,9 @@
  ],
  "drink": [
   {
-   "sai": "You should drink this medicine after meals.",
-   "dung": "You should take this medicine after meals.",
-   "vi": "\"Uống thuốc\" là take medicine, không dùng drink."
+   "sai": "You should drink these pills after meals.",
+   "dung": "You should take these pills after meals.",
+   "vi": "\"Uống thuốc\" là take pills, take medicine; drink dùng cho nước uống."
   }
  ],
  "drive": [
@@ -1245,7 +1233,7 @@
  ],
  "driver": [
   {
-   "sai": "My uncle is a drive taxi.",
+   "sai": "My uncle is a driver taxi.",
    "dung": "My uncle is a taxi driver.",
    "vi": "\"Tài xế taxi\" là taxi driver, từ chỉ loại đứng trước, từ chỉ người đứng sau."
   }
@@ -1344,7 +1332,7 @@
   {
    "sai": "The party was great and I enjoyed very much.",
    "dung": "The party was great and I enjoyed it very much.",
-   "vi": "enjoy luôn cần tân ngữ phía sau, như it hoặc myself."
+   "vi": "Trong câu kể, enjoy cần tân ngữ phía sau, như it hoặc myself."
   }
  ],
  "enough": [

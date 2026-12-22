@@ -163,9 +163,9 @@
  ],
  "source": [
   {
-   "sai": "Fish is a good source for protein.",
+   "sai": "Fish is a good source protein.",
    "dung": "Fish is a good source of protein.",
-   "vi": "Nguồn cung cấp cái gì là a source of."
+   "vi": "Nguồn cung cấp cái gì là a source of, không được bỏ of."
   }
  ],
  "spaghetti": [
@@ -629,9 +629,9 @@
  ],
  "toothbrush": [
   {
-   "sai": "I toothbrush my teeth twice a day.",
-   "dung": "I brush my teeth twice a day.",
-   "vi": "Động từ đánh răng là brush; toothbrush là cái bàn chải."
+   "sai": "I need to buy a new teethbrush.",
+   "dung": "I need to buy a new toothbrush.",
+   "vi": "Bàn chải đánh răng luôn là toothbrush, dùng tooth số ít dù để chải cả hàm răng."
   }
  ],
  "top": [
@@ -706,7 +706,7 @@
   {
    "sai": "He was fined for passing the red light.",
    "dung": "He was fined for running a red light.",
-   "vi": "Vượt đèn đỏ là run a red light, không dịch từng chữ là pass."
+   "vi": "Vượt đèn đỏ là run a red light, Anh-Anh còn nói jump a red light, không dịch từng chữ là pass."
   }
  ],
  "trainer": [
@@ -718,9 +718,9 @@
  ],
  "training": [
   {
-   "sai": "We have two trainings this week.",
-   "dung": "We have two training sessions this week.",
-   "vi": "training không đếm được; muốn đếm thì nói training sessions hoặc training courses."
+   "sai": "The train for new staff starts on Monday.",
+   "dung": "The training for new staff starts on Monday.",
+   "vi": "Việc đào tạo là danh từ training; train là động từ đào tạo, còn danh từ train là tàu hỏa."
   }
  ],
  "transport": [
@@ -962,13 +962,6 @@
    "vi": "Nổi tiếng vì điều gì là well-known for."
   }
  ],
- "wet": [
-  {
-   "sai": "My shoes got wetted in the rain.",
-   "dung": "My shoes got wet in the rain.",
-   "vi": "wet đã là tính từ, nên nói get wet."
-  }
- ],
  "while": [
   {
    "sai": "While the meeting, my phone rang.",
@@ -1024,13 +1017,6 @@
    "sai": "It is very wind today.",
    "dung": "It is very windy today.",
    "vi": "Sau is very cần tính từ windy; wind là danh từ."
-  }
- ],
- "winner": [
-  {
-   "sai": "The win person will get a new phone.",
-   "dung": "The winner will get a new phone.",
-   "vi": "Người thắng cuộc là winner, không ghép win với person."
   }
  ],
  "wish": [
@@ -1172,7 +1158,7 @@
   {
    "sai": "The school will find an accommodation for you.",
    "dung": "The school will find accommodation for you.",
-   "vi": "accommodation không đếm được nên không dùng an."
+   "vi": "accommodation không đếm được nên không dùng an; riêng Anh-Mỹ hay dùng số nhiều accommodations."
   }
  ],
  "account": [

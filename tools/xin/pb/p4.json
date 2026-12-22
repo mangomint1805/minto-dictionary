@@ -348,60 +348,6 @@
   ]
  },
  {
-  "chung": "Đều dịch là \"tăng\", \"nâng\"",
-  "tu": [
-   {
-    "w": "rise",
-    "khi": "Tự tăng, tự lên. Không có tân ngữ phía sau. Chia: rise, rose, risen.",
-    "en": "Prices rose last year.",
-    "vi": "Giá cả đã tăng hồi năm ngoái."
-   },
-   {
-    "w": "raise",
-    "khi": "Làm cho cái gì tăng hoặc nâng lên. Cần tân ngữ. Chia: raise, raised, raised.",
-    "en": "The store raised its prices last year.",
-    "vi": "Cửa hàng đã tăng giá hồi năm ngoái."
-   },
-   {
-    "w": "increase",
-    "khi": "Dùng được cả hai kiểu: tự tăng, hoặc làm cho tăng. Cũng là danh từ: an increase in sales.",
-    "en": "Sales increased after we increased the budget.",
-    "vi": "Doanh số tăng sau khi chúng tôi tăng ngân sách."
-   }
-  ],
-  "meo": "Raise cần tân ngữ (nâng cái gì), rise thì tự nó tăng."
- },
- {
-  "chung": "Đều dịch là \"giảm\"",
-  "tu": [
-   {
-    "w": "decrease",
-    "khi": "Tự giảm hoặc làm cho giảm đều được. Hay dùng với số liệu.",
-    "en": "Our costs decreased by 10%.",
-    "vi": "Chi phí của chúng tôi giảm 10%."
-   },
-   {
-    "w": "reduce",
-    "khi": "Làm cho cái gì ít đi, thường có tân ngữ.",
-    "en": "We need to reduce our costs.",
-    "vi": "Chúng ta cần cắt giảm chi phí."
-   },
-   {
-    "w": "decline",
-    "khi": "Tự giảm dần, thường theo hướng xấu. Khi có tân ngữ thì thường mang nghĩa \"từ chối\": decline an offer.",
-    "en": "Sales have declined since May.",
-    "vi": "Doanh số giảm dần từ tháng Năm."
-   },
-   {
-    "w": "drop",
-    "khi": "Giảm nhanh hoặc rõ rệt, giọng đời thường hơn.",
-    "en": "The temperature dropped to five degrees.",
-    "vi": "Nhiệt độ tụt xuống năm độ."
-   }
-  ],
-  "meo": "Reduce luôn hỏi \"giảm cái gì?\", nên phải có tân ngữ."
- },
- {
   "chung": "Đều dịch là \"chuyến đi\", \"đi lại\"",
   "tu": [
    {
@@ -882,67 +828,7 @@
   "meo": "Pay thì có for trước món hàng, buy thì không."
  },
  {
-  "chung": "Đều dịch là \"rẻ\", \"giá phải chăng\"",
-  "tu": [
-   {
-    "w": "cheap",
-    "khi": "Rẻ. Đôi khi có ý chất lượng kém.",
-    "en": "The chair was cheap and broke in a week.",
-    "vi": "Cái ghế rẻ tiền nên một tuần là gãy."
-   },
-   {
-    "w": "inexpensive",
-    "khi": "Không đắt, lịch sự hơn cheap và không có ý chê.",
-    "en": "We found a clean, inexpensive hotel.",
-    "vi": "Chúng tôi tìm được khách sạn sạch mà không đắt."
-   },
-   {
-    "w": "affordable",
-    "khi": "Vừa túi tiền, người ta đủ khả năng mua.",
-    "en": "The city needs more affordable housing.",
-    "vi": "Thành phố cần thêm nhà ở vừa túi tiền."
-   },
-   {
-    "w": "reasonable",
-    "khi": "Hợp lý. Nói về giá thì là đáng tiền, không quá cao.",
-    "en": "The food is good and the prices are reasonable.",
-    "vi": "Đồ ăn ngon mà giá hợp lý."
-   }
-  ],
-  "meo": "Với chữ price nên dùng low hoặc high, còn món hàng thì dùng cheap hoặc expensive."
- },
- {
-  "chung": "Đều dịch là \"đắt\", \"có giá trị\"",
-  "tu": [
-   {
-    "w": "expensive",
-    "khi": "Đắt tiền, giá cao.",
-    "en": "That watch is too expensive for me.",
-    "vi": "Cái đồng hồ đó đắt quá so với tôi."
-   },
-   {
-    "w": "valuable",
-    "khi": "Có giá trị: bán được nhiều tiền, hoặc rất có ích.",
-    "en": "She gave us valuable advice.",
-    "vi": "Cô ấy cho chúng tôi lời khuyên quý báu."
-   },
-   {
-    "w": "invaluable",
-    "khi": "Cực kỳ có ích, quý tới mức khó đo được. Nghĩa mạnh hơn valuable, không phải trái nghĩa.",
-    "en": "Your help was invaluable to the team.",
-    "vi": "Sự giúp đỡ của bạn vô cùng quý giá với cả nhóm."
-   },
-   {
-    "w": "worthless",
-    "khi": "Không có giá trị gì.",
-    "en": "The old tickets are now worthless.",
-    "vi": "Mấy tấm vé cũ giờ chẳng còn giá trị gì."
-   }
-  ],
-  "meo": "Invaluable không phải là \"vô giá trị\". Vô giá trị là worthless."
- },
- {
-  "chung": "Economic và economical: cùng gốc nhưng khác nghĩa",
+  "chung": "Economic, economical, economics: cùng gốc nhưng khác nghĩa",
   "tu": [
    {
     "w": "economic",
@@ -961,9 +847,15 @@
     "khi": "Thuộc về tiền bạc, tài chính của một người hoặc tổ chức.",
     "en": "The company is in financial trouble.",
     "vi": "Công ty đang gặp khó khăn về tài chính."
+   },
+   {
+    "w": "economics",
+    "khi": "Môn kinh tế học. Có s nhưng khi là môn học thì dùng động từ số ít.",
+    "en": "Economics is a difficult subject for me.",
+    "vi": "Với tôi, kinh tế học là môn khó."
    }
   ],
-  "meo": "Đuôi -ical ở đây nghĩa là tiết kiệm."
+  "meo": "Economic growth là tăng trưởng kinh tế, an economical car là xe ít hao xăng, economics là môn học."
  },
  {
   "chung": "Đều dịch là \"nghỉ việc\", \"cho nghỉ việc\"",
@@ -1061,7 +953,7 @@
     "w": "business",
     "khi": "Việc làm ăn nói chung (không đếm được), hoặc một cơ sở kinh doanh (đếm được).",
     "en": "They run a small business from home.",
-    "vi": "Họ mở một cơ sở kinh doanh nhỏ tại nhà."
+    "vi": "Họ điều hành một cơ sở kinh doanh nhỏ tại nhà."
    },
    {
     "w": "trade",
@@ -1188,7 +1080,7 @@
   "tu": [
    {
     "w": "postpone",
-    "khi": "Dời sang thời điểm sau, do mình quyết định: postpone something until...",
+    "khi": "Dời sang thời điểm sau, do người tổ chức chủ động quyết định: postpone something until...",
     "en": "The meeting was postponed until Monday.",
     "vi": "Cuộc họp được dời sang thứ Hai."
    },
@@ -1212,35 +1104,6 @@
    }
   ],
   "meo": "Cancel là bỏ hẳn, postpone là dời sang lúc khác."
- },
- {
-  "chung": "Đều dịch là \"đồng ý\", \"chấp nhận\", \"duyệt\"",
-  "tu": [
-   {
-    "w": "accept",
-    "khi": "Nhận, chấp nhận thứ được đưa ra: accept an offer.",
-    "en": "She accepted the job offer.",
-    "vi": "Cô ấy đã nhận lời mời làm việc."
-   },
-   {
-    "w": "agree",
-    "khi": "Đồng ý, cùng ý kiến: agree with somebody, agree to do something.",
-    "en": "I agree with you about the price.",
-    "vi": "Tôi đồng ý với bạn về giá."
-   },
-   {
-    "w": "approve",
-    "khi": "Duyệt, cho phép chính thức. Nghĩa \"tán thành\" thì dùng approve of.",
-    "en": "The manager approved my request.",
-    "vi": "Quản lý đã duyệt yêu cầu của tôi."
-   },
-   {
-    "w": "allow",
-    "khi": "Cho phép làm gì: allow somebody to do something.",
-    "en": "The company allows us to work from home.",
-    "vi": "Công ty cho phép chúng tôi làm việc tại nhà."
-   }
-  ]
  },
  {
   "chung": "Đều nói về việc thăng chức, đề cử, bổ nhiệm",
@@ -1400,30 +1263,6 @@
    }
   ],
   "meo": "Đi kèm sản phẩm khi mua thì là warranty hoặc guarantee."
- },
- {
-  "chung": "Ensure, insure và assure nhìn và nghe giống nhau",
-  "tu": [
-   {
-    "w": "ensure",
-    "khi": "Đảm bảo cho điều gì xảy ra: ensure that..., ensure something.",
-    "en": "Please ensure that all doors are locked.",
-    "vi": "Vui lòng đảm bảo mọi cửa đều được khóa."
-   },
-   {
-    "w": "insure",
-    "khi": "Mua hoặc bán bảo hiểm cho người, đồ vật.",
-    "en": "We insured the house against fire.",
-    "vi": "Chúng tôi mua bảo hiểm cháy cho căn nhà."
-   },
-   {
-    "w": "assure",
-    "khi": "Nói chắc với ai để họ yên tâm: assure somebody that...",
-    "en": "I assure you that the food is safe.",
-    "vi": "Tôi cam đoan với bạn là thức ăn an toàn."
-   }
-  ],
-  "meo": "Assure thì có người đứng sau: assure you, assure customers."
  },
  {
   "chung": "Đều dịch là \"đặt hàng\", \"yêu cầu\"",

@@ -52,7 +52,7 @@
   "tu": [
    {
     "w": "grab",
-    "khi": "Chụp lấy thật nhanh, hơi thô. Văn nói còn dùng cho việc mua đồ ăn nhanh.",
+    "khi": "Chụp lấy thật nhanh, có khi hơi mạnh tay. Văn nói còn dùng cho việc mua đồ ăn nhanh.",
     "en": "He grabbed his coat and ran out.",
     "vi": "Anh ấy vớ lấy áo khoác rồi chạy ra ngoài."
    },
@@ -76,13 +76,13 @@
   "tu": [
    {
     "w": "come",
-    "khi": "Đi về phía người nói hoặc người nghe. Đi với to trước nơi chốn.",
+    "khi": "Đi về phía người nói hoặc người nghe. Đi với to trước nơi chốn, trừ home, here, there: come home.",
     "en": "Come to my house tonight.",
     "vi": "Tối nay tới nhà mình đi."
    },
    {
     "w": "arrive",
-    "khi": "Đến nơi, kết thúc chuyến đi. Dùng at (nhà ga, văn phòng) hoặc in (thành phố, nước), không dùng to.",
+    "khi": "Đến nơi, kết thúc chuyến đi. Dùng at (nhà ga, văn phòng) hoặc in (thành phố, nước), không dùng to. Riêng home, here, there thì không cần giới từ: arrive home.",
     "en": "We arrived at the airport at six.",
     "vi": "Tụi mình đến sân bay lúc sáu giờ."
    },
@@ -142,36 +142,6 @@
    }
   ],
   "meo": "Return đã có nghĩa \"lại\" rồi nên đừng thêm back khi nói quay về."
- },
- {
-  "chung": "Đều dịch là \"chuyến đi\"",
-  "tu": [
-   {
-    "w": "travel",
-    "khi": "Việc đi lại nói chung, thường là động từ hoặc danh từ không đếm được.",
-    "en": "Business travel can be tiring.",
-    "vi": "Đi công tác có thể rất mệt."
-   },
-   {
-    "w": "trip",
-    "khi": "Một chuyến đi có đi có về, thường ngắn. Đếm được: a trip.",
-    "en": "We took a trip to Da Lat last week.",
-    "vi": "Tuần trước tụi mình đi Đà Lạt một chuyến."
-   },
-   {
-    "w": "journey",
-    "khi": "Quãng đường đi từ nơi này đến nơi khác, thường dài; chú ý vào lúc đang đi.",
-    "en": "The train journey takes thirty hours.",
-    "vi": "Đi tàu mất ba mươi tiếng."
-   },
-   {
-    "w": "tour",
-    "khi": "Chuyến đi tham quan nhiều chỗ, thường có lịch hoặc người hướng dẫn.",
-    "en": "We joined a tour of the old town.",
-    "vi": "Tụi mình tham gia một tour tham quan phố cổ."
-   }
-  ],
-  "meo": "Danh từ đếm được hay dùng nhất là trip. Muốn nói \"một chuyến đi\" thì đừng nói a travel."
  },
  {
   "chung": "Đều dịch là \"đi bộ\" hoặc \"bước\"",
@@ -310,7 +280,7 @@
    },
    {
     "w": "drop",
-    "khi": "Làm rơi cái gì khỏi tay, vô tình hoặc cố ý. Có tân ngữ.",
+    "khi": "Làm rơi cái gì khỏi tay, vô tình hoặc cố ý. Với nghĩa này thì có tân ngữ.",
     "en": "I dropped my phone in the sink.",
     "vi": "Mình làm rơi điện thoại vào bồn rửa."
    },
@@ -360,108 +330,6 @@
   "meo": "Sit là tự ngồi, seat là xếp chỗ cho người khác."
  },
  {
-  "chung": "Đều dịch là \"mượn, vay, cho mượn\"",
-  "tu": [
-   {
-    "w": "borrow",
-    "khi": "Mượn của người khác về dùng: borrow something from someone.",
-    "en": "Can I borrow your pen?",
-    "vi": "Cho mình mượn cây bút nha?"
-   },
-   {
-    "w": "lend",
-    "khi": "Cho người khác mượn: lend someone something.",
-    "en": "Can you lend me your pen?",
-    "vi": "Bạn cho mình mượn cây bút được không?"
-   },
-   {
-    "w": "loan",
-    "khi": "Khoản vay (danh từ); làm động từ thì nghĩa là cho vay, cho mượn.",
-    "en": "The bank approved her loan.",
-    "vi": "Ngân hàng đã duyệt khoản vay của cô ấy."
-   }
-  ],
-  "meo": "Borrow from, lend to: nhận về thì borrow, đưa ra thì lend."
- },
- {
-  "chung": "Đều dịch là \"thuê\"",
-  "tu": [
-   {
-    "w": "rent",
-    "khi": "Trả tiền thuê nhà, xe, đồ đạc để dùng một thời gian.",
-    "en": "They rent a small flat near the park.",
-    "vi": "Họ thuê một căn hộ nhỏ gần công viên."
-   },
-   {
-    "w": "hire",
-    "khi": "Thuê người làm việc. Tiếng Anh Anh còn dùng cho thuê xe, thuê đồ trong thời gian ngắn.",
-    "en": "We hired two new engineers.",
-    "vi": "Tụi mình đã tuyển hai kỹ sư mới."
-   },
-   {
-    "w": "lease",
-    "khi": "Thuê hoặc cho thuê dài hạn có hợp đồng, hay dùng cho văn phòng, xe, thiết bị.",
-    "en": "The company leases its office for five years.",
-    "vi": "Công ty thuê văn phòng với hợp đồng năm năm."
-   }
-  ],
-  "meo": "Người thì hire, nhà thì rent, hợp đồng dài thì lease."
- },
- {
-  "chung": "Đều dịch là \"trả\"",
-  "tu": [
-   {
-    "w": "pay",
-    "khi": "Trả tiền. Pay + người, số tiền hoặc hóa đơn; pay for + món hàng.",
-    "en": "I paid for the tickets online.",
-    "vi": "Mình trả tiền vé qua mạng."
-   },
-   {
-    "w": "repay",
-    "khi": "Trả lại tiền đã vay, hoặc đền đáp ai.",
-    "en": "He repaid the loan in two years.",
-    "vi": "Anh ấy trả hết khoản vay trong hai năm."
-   },
-   {
-    "w": "give back",
-    "khi": "Trả lại món đồ cho người đưa mình.",
-    "en": "Please give back my umbrella.",
-    "vi": "Trả lại cây dù cho mình đi."
-   },
-   {
-    "w": "refund",
-    "khi": "Hoàn tiền cho khách. Người trả lại tiền là bên bán.",
-    "en": "The store refunded my money.",
-    "vi": "Cửa hàng đã hoàn tiền cho mình."
-   }
-  ],
-  "meo": "Pay for là trả tiền cho món đồ; pay đi thẳng với người, số tiền hoặc hóa đơn."
- },
- {
-  "chung": "Đều dính tới \"kiếm được, thắng, giành được\"",
-  "tu": [
-   {
-    "w": "earn",
-    "khi": "Kiếm tiền nhờ làm việc, hoặc xứng đáng có được nhờ nỗ lực.",
-    "en": "She earns $800 a month.",
-    "vi": "Cô ấy kiếm 800 đô một tháng."
-   },
-   {
-    "w": "win",
-    "khi": "Thắng cuộc thi, trận đấu, giành giải. Sau win là giải hoặc trận, không phải đối thủ.",
-    "en": "Our team won the match.",
-    "vi": "Đội mình thắng trận đó."
-   },
-   {
-    "w": "gain",
-    "khi": "Có thêm được kinh nghiệm, kiến thức, cân nặng, lợi thế.",
-    "en": "You will gain useful experience here.",
-    "vi": "Bạn sẽ có thêm kinh nghiệm hữu ích ở đây."
-   }
-  ],
-  "meo": "Làm việc thì earn tiền, trúng thưởng thì win tiền."
- },
- {
   "chung": "Đều dịch là \"thắng\"",
   "tu": [
    {
@@ -472,7 +340,7 @@
    },
    {
     "w": "beat",
-    "khi": "Đánh bại đối thủ. Sau beat là người hoặc đội. Quá khứ vẫn là beat.",
+    "khi": "Đánh bại đối thủ. Sau beat là người hoặc đội. Quá khứ vẫn là beat, V3 là beaten.",
     "en": "Vietnam beat Thailand 2-0.",
     "vi": "Việt Nam thắng Thái Lan 2-0."
    },
@@ -507,61 +375,7 @@
     "vi": "Tụi mình dự kiến thứ Sáu hàng tới."
    }
   ],
-  "meo": "Có for thì là wait, không có for thì là await. Expect là chờ trong đầu."
- },
- {
-  "chung": "Đều dính tới \"mong, hy vọng\"",
-  "tu": [
-   {
-    "w": "hope",
-    "khi": "Mong điều có thể xảy ra thật.",
-    "en": "I hope you pass the test.",
-    "vi": "Mình mong bạn thi đậu."
-   },
-   {
-    "w": "wish",
-    "khi": "Ước điều trái với thực tế (động từ lùi thì), hoặc chúc ai điều gì.",
-    "en": "I wish I had more free time.",
-    "vi": "Ước gì mình có nhiều thời gian rảnh hơn."
-   },
-   {
-    "w": "expect",
-    "khi": "Tin là sẽ xảy ra vì có lý do, dù mình thích hay không.",
-    "en": "I expect it will rain, so take a coat.",
-    "vi": "Mình nghĩ trời sẽ mưa đó, mang áo khoác theo đi."
-   }
-  ],
-  "meo": "Chuyện khó thành hoặc trái thực tế thì dùng wish rồi lùi thì."
- },
- {
-  "chung": "Đều dịch là \"tìm\"",
-  "tu": [
-   {
-    "w": "look for",
-    "khi": "Đang đi tìm, chưa chắc thấy.",
-    "en": "I'm looking for my glasses.",
-    "vi": "Mình đang tìm cái kính."
-   },
-   {
-    "w": "find",
-    "khi": "Tìm thấy, là kết quả. Quá khứ: found.",
-    "en": "I found my glasses under the bed.",
-    "vi": "Mình tìm thấy kính dưới gầm giường."
-   },
-   {
-    "w": "find out",
-    "khi": "Biết được một thông tin, sự thật nhờ hỏi hoặc tìm hiểu.",
-    "en": "I found out that the shop was closed.",
-    "vi": "Mình mới biết là tiệm đóng cửa."
-   },
-   {
-    "w": "search",
-    "khi": "Lục tìm kỹ. Search + nơi chốn, search for + thứ cần tìm.",
-    "en": "They searched the house for the key.",
-    "vi": "Họ lục khắp nhà để tìm chìa khóa."
-   }
-  ],
-  "meo": "Look for là đang tìm, find là đã thấy."
+  "meo": "Khi có tân ngữ: wait for the bus, nhưng await your reply (không có for). Expect là nghĩ rằng điều đó sẽ đến, không phải đứng đợi."
  },
  {
   "chung": "Đều dịch là \"phát hiện, tìm ra\"",
@@ -711,7 +525,7 @@
     "vi": "Mình cần gọi một cuộc điện thoại."
    }
   ],
-  "meo": "Nghỉ, tắm, chụp ảnh, ghi chú thì đi với take."
+  "meo": "Nghỉ, tắm, chụp ảnh, ghi chú thì đi với take. Riêng nghỉ và tắm, người Anh hay nói have a break, have a shower."
  },
  {
   "chung": "Đều có thể dịch là \"nhờ, khiến, để ai làm gì\"",
@@ -744,30 +558,6 @@
   "meo": "Get và force cần to, have và let thì không: get him to call, nhưng have him call."
  },
  {
-  "chung": "Đều có thể dịch là \"cho, cho phép\"",
-  "tu": [
-   {
-    "w": "let",
-    "khi": "Cho phép, thân mật. Sau người là động từ không to. Hầu như không dùng ở bị động.",
-    "en": "She let me use her phone.",
-    "vi": "Cô ấy cho mình dùng điện thoại."
-   },
-   {
-    "w": "allow",
-    "khi": "Cho phép, trung tính: allow + người + to + động từ. Hay dùng bị động.",
-    "en": "Visitors are not allowed to smoke here.",
-    "vi": "Khách không được phép hút thuốc ở đây."
-   },
-   {
-    "w": "permit",
-    "khi": "Cho phép, trang trọng, hay gặp trong quy định: permit + người + to + động từ.",
-    "en": "The rules permit staff to work from home.",
-    "vi": "Quy định cho phép nhân viên làm việc tại nhà."
-   }
-  ],
-  "meo": "Allow có to, let thì không."
- },
- {
   "chung": "Đều có thể dịch là \"nhận, được\"",
   "tu": [
    {
@@ -798,108 +588,6 @@
   "meo": "Mở hộp thư thấy thư là receive, gật đầu đồng ý là accept."
  },
  {
-  "chung": "Đều có thể dịch là \"đồng ý, nhận lời\"",
-  "tu": [
-   {
-    "w": "accept",
-    "khi": "Nhận lời mời, lời đề nghị. Sau nó là danh từ, không phải to + động từ.",
-    "en": "He accepted our invitation.",
-    "vi": "Anh ấy nhận lời mời của tụi mình."
-   },
-   {
-    "w": "agree",
-    "khi": "Đồng ý: agree to do something, agree with someone.",
-    "en": "He agreed to help us.",
-    "vi": "Anh ấy đồng ý giúp tụi mình."
-   },
-   {
-    "w": "approve",
-    "khi": "Duyệt, phê chuẩn chính thức; approve of là thấy tốt, tán thành.",
-    "en": "The manager approved my request.",
-    "vi": "Quản lý đã duyệt yêu cầu của mình."
-   }
-  ],
-  "meo": "Thấy to + động từ thì dùng agree, thấy danh từ như offer, invitation thì dùng accept."
- },
- {
-  "chung": "Đều dịch là \"từ chối, phủ nhận\"",
-  "tu": [
-   {
-    "w": "refuse",
-    "khi": "Từ chối, không chịu làm: refuse to do something.",
-    "en": "He refused to sign the contract.",
-    "vi": "Anh ấy không chịu ký hợp đồng."
-   },
-   {
-    "w": "reject",
-    "khi": "Bác bỏ, loại vì không đạt hoặc không muốn: reject a plan, reject an application.",
-    "en": "The bank rejected his application.",
-    "vi": "Ngân hàng bác đơn của anh ấy."
-   },
-   {
-    "w": "deny",
-    "khi": "Phủ nhận, nói là không có: deny doing something. Còn có nghĩa không cho ai thứ gì.",
-    "en": "She denied taking the money.",
-    "vi": "Cô ấy chối là mình không lấy tiền."
-   },
-   {
-    "w": "decline",
-    "khi": "Từ chối lịch sự lời mời, lời đề nghị.",
-    "en": "I politely declined the invitation.",
-    "vi": "Mình lịch sự từ chối lời mời."
-   }
-  ],
-  "meo": "Refuse to do, deny doing."
- },
- {
-  "chung": "Đều có thể dịch là \"nhìn, xem, thấy\"",
-  "tu": [
-   {
-    "w": "look at",
-    "khi": "Chủ động hướng mắt về cái gì.",
-    "en": "Look at this picture.",
-    "vi": "Nhìn tấm hình này nè."
-   },
-   {
-    "w": "see",
-    "khi": "Thấy, hình ảnh tự lọt vào mắt. Còn dùng khi đi xem phim, xem kịch.",
-    "en": "I can see the sea from here.",
-    "vi": "Từ đây mình thấy được biển."
-   },
-   {
-    "w": "watch",
-    "khi": "Theo dõi cái đang chuyển động hoặc diễn ra một lúc.",
-    "en": "We watched the match on TV.",
-    "vi": "Tụi mình xem trận đấu trên tivi."
-   },
-   {
-    "w": "stare",
-    "khi": "Nhìn chằm chằm rất lâu, có khi bất lịch sự. Đi với at.",
-    "en": "Don't stare at people.",
-    "vi": "Đừng nhìn chằm chằm người ta."
-   }
-  ],
-  "meo": "Tivi, trận đấu thì watch; hình, người thì look at; tự lọt vào mắt thì see."
- },
- {
-  "chung": "Đều dịch là \"nghe\"",
-  "tu": [
-   {
-    "w": "hear",
-    "khi": "Nghe thấy, âm thanh tự lọt vào tai.",
-    "en": "Did you hear that noise?",
-    "vi": "Bạn có nghe tiếng động đó không?"
-   },
-   {
-    "w": "listen",
-    "khi": "Chủ động lắng nghe. Có tân ngữ thì thêm to.",
-    "en": "She listens to music at night.",
-    "vi": "Cô ấy nghe nhạc vào buổi tối."
-   }
-  ],
-  "meo": "Listen có to khi có tân ngữ, hear thì không."
- },
- {
   "chung": "Đều dịch là \"thức dậy\"",
   "tu": [
    {
@@ -928,7 +616,7 @@
   "tu": [
    {
     "w": "pick up",
-    "khi": "Lái xe tới đón ai; cũng là nhặt lên hoặc ghé lấy đồ.",
+    "khi": "Tới đón ai, thường bằng xe; cũng là nhặt lên hoặc ghé lấy đồ.",
     "en": "I'll pick you up at seven.",
     "vi": "Bảy giờ mình tới đón bạn."
    },
@@ -1000,30 +688,6 @@
    }
   ],
   "meo": "Stop doing là thôi không làm nữa; stop to do là dừng lại để làm việc khác."
- },
- {
-  "chung": "Đều dính tới \"hoãn, hủy, trễ\"",
-  "tu": [
-   {
-    "w": "postpone",
-    "khi": "Chủ động dời sang lúc khác trễ hơn.",
-    "en": "We postponed the meeting until Friday.",
-    "vi": "Tụi mình dời cuộc họp sang thứ Sáu."
-   },
-   {
-    "w": "delay",
-    "khi": "Làm trễ, chậm lại, hay gặp với chuyến bay, giao hàng.",
-    "en": "The flight was delayed by fog.",
-    "vi": "Chuyến bay bị trễ vì sương mù."
-   },
-   {
-    "w": "cancel",
-    "khi": "Hủy luôn, không làm nữa.",
-    "en": "The concert was cancelled, so we got our money back.",
-    "vi": "Buổi nhạc bị hủy nên tụi mình được trả tiền lại."
-   }
-  ],
-  "meo": "Postpone là mình chủ động dời, delay hay do sự cố."
  },
  {
   "chung": "Đều có thể dịch là \"sửa\"",
@@ -1110,90 +774,6 @@
   "meo": "Bỏ phiếu cho chức vụ là elect, còn lại đa số dùng choose được."
  },
  {
-  "chung": "Đều có thể dịch là \"đặt, để\"",
-  "tu": [
-   {
-    "w": "put",
-    "khi": "Để, đặt vật ở đâu đó. Phải có nơi chốn.",
-    "en": "Put the files on my desk.",
-    "vi": "Để hồ sơ lên bàn tôi."
-   },
-   {
-    "w": "book",
-    "khi": "Đặt trước chỗ, vé, phòng.",
-    "en": "I booked a hotel room online.",
-    "vi": "Mình đặt phòng khách sạn qua mạng."
-   },
-   {
-    "w": "order",
-    "khi": "Đặt mua hàng, gọi món.",
-    "en": "We ordered two pizzas.",
-    "vi": "Tụi mình gọi hai cái pizza."
-   },
-   {
-    "w": "reserve",
-    "khi": "Giữ chỗ trước, gần như book, hơi trang trọng; còn có nghĩa dành riêng cho ai.",
-    "en": "These seats are reserved for guests.",
-    "vi": "Mấy ghế này dành riêng cho khách."
-   }
-  ],
-  "meo": "Reserve và book mới là đặt chỗ, còn put là để đồ."
- },
- {
-  "chung": "Đều dịch là \"giao, gửi, chuyển\"",
-  "tu": [
-   {
-    "w": "send",
-    "khi": "Gửi đi. Quá khứ: sent.",
-    "en": "I sent the report this morning.",
-    "vi": "Mình gửi báo cáo sáng nay rồi."
-   },
-   {
-    "w": "deliver",
-    "khi": "Giao tới tận nơi.",
-    "en": "They deliver food to your door.",
-    "vi": "Họ giao đồ ăn tận cửa."
-   },
-   {
-    "w": "ship",
-    "khi": "Vận chuyển, gửi hàng đi, không chỉ bằng tàu.",
-    "en": "Your order was shipped yesterday.",
-    "vi": "Đơn hàng của bạn được gửi đi hôm qua."
-   },
-   {
-    "w": "transfer",
-    "khi": "Chuyển từ chỗ này sang chỗ khác: tiền, nhân viên, cuộc gọi.",
-    "en": "He was transferred to the Da Nang office.",
-    "vi": "Anh ấy được chuyển sang văn phòng Đà Nẵng."
-   }
-  ],
-  "meo": "Send là lúc gửi đi, deliver là lúc giao tới tay."
- },
- {
-  "chung": "Đều dịch là \"tham gia, dự\"",
-  "tu": [
-   {
-    "w": "join",
-    "khi": "Gia nhập nhóm, câu lạc bộ, công ty; nhập hội với ai. Không có giới từ phía sau.",
-    "en": "She joined our team in May.",
-    "vi": "Cô ấy vào đội mình hồi tháng Năm."
-   },
-   {
-    "w": "attend",
-    "khi": "Có mặt ở cuộc họp, lớp, sự kiện. Với nghĩa này không thêm to.",
-    "en": "All staff must attend the meeting.",
-    "vi": "Toàn bộ nhân viên phải dự cuộc họp."
-   },
-   {
-    "w": "participate",
-    "khi": "Tham gia hoạt động, có góp phần. Phải có in trước danh từ.",
-    "en": "Fifty people participated in the survey.",
-    "vi": "Năm mươi người đã tham gia khảo sát."
-   }
-  ],
-  "meo": "Attend a meeting, join a club, nhưng participate in a survey."
- },
- {
   "chung": "Đều dính tới \"dạy, học, luyện\"",
   "tu": [
    {
@@ -1215,7 +795,7 @@
     "vi": "Luyện nói mỗi ngày đi."
    }
   ],
-  "meo": "Study là ngồi học, learn là học được."
+  "meo": "Study là bỏ công học, learn là học được. Có thể study cả buổi mà không learn được gì."
  },
  {
   "chung": "Đều có thể dịch là \"nhớ\" hoặc \"nhắc\"",
@@ -1270,30 +850,6 @@
    }
   ],
   "meo": "Có nơi chốn đi kèm thì thường nói leave: I left it at home."
- },
- {
-  "chung": "Nhìn giống nhau: \"mất\", \"lỏng\", \"thua\"",
-  "tu": [
-   {
-    "w": "lose",
-    "khi": "Động từ: làm mất, thua. Quá khứ: lost.",
-    "en": "Don't lose your ticket.",
-    "vi": "Đừng làm mất vé nha."
-   },
-   {
-    "w": "loose",
-    "khi": "Tính từ: lỏng, rộng.",
-    "en": "This button is loose.",
-    "vi": "Cái nút này bị lỏng."
-   },
-   {
-    "w": "loss",
-    "khi": "Danh từ: sự mất mát, khoản lỗ.",
-    "en": "The company reported a loss this year.",
-    "vi": "Năm nay công ty báo lỗ."
-   }
-  ],
-  "meo": "Loose hai chữ o là lỏng, lose một chữ o là mất."
  },
  {
   "chung": "Đều dịch là \"ở\"",
@@ -1419,7 +975,7 @@
     "vi": "Tụi mình để dành 100 đô mỗi tháng."
    }
   ],
-  "meo": "Người thì spend, việc thì take, món đồ thì cost."
+  "meo": "Chủ ngữ là người thì spend, là món đồ thì cost. Nói một việc mất bao lâu thì dùng take: It takes two hours."
  },
  {
   "chung": "Đều có thể dịch là \"đẩy, kéo, ném\"",

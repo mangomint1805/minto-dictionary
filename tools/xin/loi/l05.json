@@ -67,11 +67,6 @@
  ],
  "fail": [
   {
-   "sai": "I failed in my driving test twice.",
-   "dung": "I failed my driving test twice.",
-   "vi": "Thi trượt là fail a test, không thêm in."
-  },
-  {
    "sai": "He failed finishing the report on time.",
    "dung": "He failed to finish the report on time.",
    "vi": "Không làm được việc gì là fail to + động từ nguyên mẫu."
@@ -109,7 +104,7 @@
   {
    "sai": "She fears of the dark.",
    "dung": "She fears the dark.",
-   "vi": "Động từ fear đi thẳng với danh từ, chỉ be afraid mới cần of."
+   "vi": "Động từ fear đi thẳng với danh từ, còn be afraid hoặc be scared mới cần of."
   },
   {
    "sai": "I have a fear about flying.",
@@ -396,16 +391,16 @@
  ],
  "ground": [
   {
-   "sai": "He fell on the ground of the kitchen.",
-   "dung": "He fell on the floor of the kitchen.",
-   "vi": "Sàn trong nhà là floor, ground là mặt đất ngoài trời."
+   "sai": "He dropped a glass on the kitchen ground.",
+   "dung": "He dropped a glass on the kitchen floor.",
+   "vi": "Sàn trong nhà là floor, còn ground thường là mặt đất ngoài trời."
   }
  ],
  "guest": [
   {
    "sai": "The shop gives free gifts to its guests when they buy shoes.",
    "dung": "The shop gives free gifts to its customers when they buy shoes.",
-   "vi": "Khách mua hàng là customer, guest là khách mời hoặc khách ở khách sạn."
+   "vi": "Khách mua hàng thường gọi là customer, guest là khách mời hoặc khách ở khách sạn."
   }
  ],
  "habit": [
@@ -455,8 +450,8 @@
  ],
  "heavy": [
   {
-   "sai": "There was a big rain last night.",
-   "dung": "There was heavy rain last night.",
+   "sai": "The rain was very big last night.",
+   "dung": "The rain was very heavy last night.",
    "vi": "Mưa to là heavy rain, không dịch chữ to thành big."
   }
  ],
@@ -567,7 +562,7 @@
   {
    "sai": "Their new house is very huge.",
    "dung": "Their new house is absolutely huge.",
-   "vi": "huge đã có nghĩa rất to nên không dùng very, muốn nhấn mạnh thì dùng absolutely."
+   "vi": "huge đã có nghĩa rất to nên thường không đi với very, muốn nhấn mạnh thì dùng absolutely."
   }
  ],
  "human": [
@@ -713,8 +708,8 @@
  ],
  "invent": [
   {
-   "sai": "Columbus invented America in 1492.",
-   "dung": "Columbus discovered America in 1492.",
+   "sai": "Scientists invented a new planet last year.",
+   "dung": "Scientists discovered a new planet last year.",
    "vi": "invent là tạo ra thứ mới, tìm ra thứ đã có sẵn là discover."
   }
  ],
@@ -978,11 +973,6 @@
  ],
  "likely": [
   {
-   "sai": "It is likely raining tonight.",
-   "dung": "It is likely to rain tonight.",
-   "vi": "Có khả năng xảy ra là be likely to + động từ nguyên mẫu."
-  },
-  {
    "sai": "He is likely come late.",
    "dung": "He is likely to come late.",
    "vi": "Sau be likely phải có to rồi mới đến động từ."
@@ -1062,14 +1052,14 @@
   {
    "sai": "I don't understand the lyric of this song.",
    "dung": "I don't understand the lyrics of this song.",
-   "vi": "Lời bài hát luôn dùng số nhiều lyrics."
+   "vi": "Lời của cả bài hát thường dùng số nhiều lyrics."
   }
  ],
  "mail": [
   {
-   "sai": "I received two mails from the bank this morning.",
-   "dung": "I received two emails from the bank this morning.",
-   "vi": "mail không đếm được, muốn đếm thì dùng emails hoặc letters."
+   "sai": "The postman brought two mails this morning.",
+   "dung": "The postman brought two letters this morning.",
+   "vi": "mail nghĩa là thư từ nói chung, không đếm được, muốn đếm từng lá thư thì dùng letters."
   }
  ],
  "major": [
@@ -1088,9 +1078,9 @@
  ],
  "manager": [
   {
-   "sai": "My brother is manager at a hotel.",
-   "dung": "My brother is a manager at a hotel.",
-   "vi": "Nói nghề của một người phải có a ở trước."
+   "sai": "My manage is very friendly.",
+   "dung": "My manager is very friendly.",
+   "vi": "manage là động từ quản lý, còn người quản lý là manager."
   }
  ],
  "manner": [
@@ -1116,7 +1106,7 @@
   {
    "sai": "The view was very marvellous.",
    "dung": "The view was absolutely marvellous.",
-   "vi": "marvellous đã rất mạnh nên không dùng very, hãy dùng absolutely."
+   "vi": "marvellous đã rất mạnh nên thường không đi với very, hãy dùng absolutely."
   }
  ],
  "mathematics": [
@@ -1147,7 +1137,7 @@
   {
    "sai": "She maybe at home now.",
    "dung": "She may be at home now.",
-   "vi": "Có thể là, có thể ở viết rời may be, còn maybe là trạng từ đứng đầu câu."
+   "vi": "Có thể là, có thể ở viết rời may be, còn maybe là trạng từ, thường đứng đầu câu."
   }
  ],
  "media": [
@@ -1159,9 +1149,9 @@
  ],
  "medicine": [
   {
-   "sai": "You should drink this medicine after meals.",
-   "dung": "You should take this medicine after meals.",
-   "vi": "Uống thuốc là take medicine, không dịch chữ uống thành drink."
+   "sai": "I have to drink medicine twice a day.",
+   "dung": "I have to take medicine twice a day.",
+   "vi": "Uống thuốc nói chung là take medicine, không dịch chữ uống thành drink."
   }
  ],
  "memory": [

@@ -107,7 +107,7 @@
   {
    "sai": "The teacher gave us many homework assignment.",
    "dung": "The teacher gave us many homework assignments.",
-   "vi": "assignment đếm được nên sau many phải thêm s; chỉ homework mới không đếm được."
+   "vi": "assignment đếm được nên sau many phải thêm s, còn homework thì không đếm được."
   }
  ],
  "assist": [
@@ -148,13 +148,6 @@
    "sai": "I have attach the report to this email.",
    "dung": "I have attached the report to this email.",
    "vi": "Sau have phải dùng attached. Đừng quên đuôi -ed vì khi nói âm này nghe rất nhẹ."
-  }
- ],
- "attitude": [
-  {
-   "sai": "He has a good attitude with customers.",
-   "dung": "He has a good attitude towards customers.",
-   "vi": "Thái độ đối với ai là attitude to hoặc towards ai, không dùng with."
   }
  ],
  "attract": [
@@ -222,16 +215,9 @@
  ],
  "bake": [
   {
-   "sai": "She baked some fish on the open fire.",
-   "dung": "She grilled some fish on the open fire.",
+   "sai": "We baked some meat on the barbecue.",
+   "dung": "We grilled some meat on the barbecue.",
    "vi": "Nướng trực tiếp trên lửa là grill; bake là nướng trong lò như bánh."
-  }
- ],
- "baker": [
-  {
-   "sai": "I bought this bread at the baker near my house.",
-   "dung": "I bought this bread at the bakery near my house.",
-   "vi": "baker là người làm bánh; tiệm bánh là bakery (hoặc the baker's)."
   }
  ],
  "bakery": [
@@ -454,9 +440,9 @@
  ],
  "broccoli": [
   {
-   "sai": "I bought two broccolis at the market.",
-   "dung": "I bought two heads of broccoli at the market.",
-   "vi": "broccoli không đếm được; muốn đếm thì nói heads of broccoli."
+   "sai": "I don't eat many broccolis.",
+   "dung": "I don't eat much broccoli.",
+   "vi": "broccoli không đếm được nên không thêm s và đi với much; muốn đếm cây thì nói a head of broccoli."
   }
  ],
  "builder": [
@@ -480,13 +466,6 @@
    "vi": "Chôn cất ở quê hay thành phố nào thì dùng in."
   }
  ],
- "calculator": [
-  {
-   "sai": "I use my calculator to send emails.",
-   "dung": "I use my computer to send emails.",
-   "vi": "calculator chỉ là máy tính bấm số; máy vi tính là computer."
-  }
- ],
  "calm": [
   {
    "sai": "Please keep calmly and leave the building.",
@@ -498,7 +477,7 @@
   {
    "sai": "They are campaigning for clean the river.",
    "dung": "They are campaigning to clean the river.",
-   "vi": "Vận động để làm gì là campaign to + động từ; sau for phải là danh từ."
+   "vi": "Vận động để làm gì là campaign to + động từ; sau for phải là danh từ hoặc V-ing."
   }
  ],
  "campsite": [
@@ -597,13 +576,6 @@
    "vi": "Tính tiền ai bao nhiêu là charge ai + số tiền; charge with nghĩa là buộc tội."
   }
  ],
- "chat show": [
-  {
-   "sai": "The singer appeared in a chat show last night.",
-   "dung": "The singer appeared on a chat show last night.",
-   "vi": "Xuất hiện trên chương trình truyền hình thì dùng on."
-  }
- ],
  "cheat": [
   {
    "sai": "He cheated with his girlfriend, so she left him.",
@@ -641,8 +613,8 @@
  ],
  "childhood": [
   {
-   "sai": "I lived in Hue in my childhood time.",
-   "dung": "I lived in Hue in my childhood.",
+   "sai": "I lived in Hue during my childhood time.",
+   "dung": "I lived in Hue during my childhood.",
    "vi": "childhood đã nghĩa là \"thời thơ ấu\", không thêm time."
   }
  ],
@@ -865,7 +837,7 @@
   {
    "sai": "The contents of this video is very useful.",
    "dung": "The content of this video is very useful.",
-   "vi": "Nội dung nói chung là content (số ít, đi với is); contents có s là những thứ bên trong hộp, túi."
+   "vi": "Nội dung nói chung là content (không đếm được, đi với is); contents có s thường là những thứ bên trong hộp, túi hoặc mục lục sách, và đi với are."
   }
  ],
  "continuously": [
@@ -954,7 +926,7 @@
   {
    "sai": "I experienced cultural shock when I moved to London.",
    "dung": "I experienced culture shock when I moved to London.",
-   "vi": "Sốc văn hóa là cụm cố định culture shock, không dùng cultural."
+   "vi": "Sốc văn hóa là cụm cố định culture shock, người bản xứ rất ít nói cultural shock."
   }
  ],
  "currency": [

@@ -87,7 +87,7 @@
     "vi": "Công việc rất khó. Dù vậy, họ vẫn làm xong."
    }
   ],
-  "meo": "Thấy dấu phẩy ngay sau chỗ trống ở đầu câu thì nghĩ tới however."
+  "meo": "Chỗ trống ở đầu câu mà có dấu phẩy ngay sau thì nghĩ tới however hoặc nevertheless, không chọn but."
  },
  {
   "chung": "Đều nói về thời gian, hay dịch là \"trong\", \"trong khi\"",
@@ -448,12 +448,12 @@
    },
    {
     "w": "such",
-    "khi": "Đứng trước cụm danh từ: such a + tính từ + danh từ số ít.",
+    "khi": "Đứng trước cụm danh từ: such a + tính từ + danh từ đếm được số ít. Danh từ số nhiều hoặc không đếm được thì bỏ a: such good films.",
     "en": "It was such a good film.",
     "vi": "Đó là một bộ phim thật hay."
    }
   ],
-  "meo": "Có danh từ đi kèm thì such, chỉ có tính từ hoặc trạng từ thì so."
+  "meo": "Tính từ + danh từ thì such (such a good film), chỉ có tính từ hoặc trạng từ thì so (so good). Ngoại lệ: many, much, few, little đi với so dù có danh từ: so many people."
  },
  {
   "chung": "Đều nói về so sánh \"như\", \"giống như\"",
@@ -766,12 +766,12 @@
    },
    {
     "w": "anymore",
-    "khi": "Đứng cuối câu, đi với câu phủ định. Thân mật hơn.",
+    "khi": "Đứng cuối câu, đi với câu phủ định, đôi khi câu hỏi. Thân mật hơn.",
     "en": "She doesn't work here anymore.",
     "vi": "Cô ấy không làm ở đây nữa."
    }
   ],
-  "meo": "No longer tự nó đã phủ định, còn anymore phải có not đi cùng."
+  "meo": "No longer tự nó đã phủ định nên không thêm not. Anymore thì câu phải có từ phủ định đi cùng: not ... anymore."
  },
  {
   "chung": "Phát âm gần như nhau nhưng viết liền hay viết rời thì khác loại từ",
