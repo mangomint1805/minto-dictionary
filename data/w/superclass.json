@@ -1,0 +1,54 @@
+{
+  "w": "superclass",
+  "uk": "/ˈsuː.pə.klɑːs/",
+  "us": "/ˈsuː.pɚ.klæs/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: superclasses",
+      "senses": [
+        {
+          "gw": "IN PROGRAMMING",
+          "gram": "[C]",
+          "def": "in object-oriented programming, a class that other classes are based on and take features from",
+          "vi": "lớp cha (trong lập trình hướng đối tượng)",
+          "ex": [
+            {
+              "en": "The Dog class inherits the eat() method from its superclass Animal.",
+              "vi": "Lớp Dog kế thừa phương thức eat() từ lớp cha Animal."
+            },
+            {
+              "en": "You can call the superclass constructor with super().",
+              "vi": "Bạn có thể gọi hàm khởi tạo của lớp cha bằng super()."
+            }
+          ]
+        },
+        {
+          "gw": "IN BIOLOGY",
+          "gram": "[C]",
+          "def": "a group of living things that is above a class and below a phylum",
+          "vi": "liên lớp (bậc phân loại sinh học)",
+          "ex": [
+            {
+              "en": "Fish with bony skeletons belong to one superclass.",
+              "vi": "Cá có bộ xương cứng thuộc về một liên lớp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "class (n)",
+    "subclass (n)"
+  ],
+  "syn": [
+    "parent class",
+    "base class"
+  ],
+  "opp": [
+    "subclass",
+    "child class"
+  ],
+  "note": "Hay gặp nhất trong lập trình (Java, Python): superclass = parent class = base class (lớp cha); subclass = child class (lớp con)."
+}

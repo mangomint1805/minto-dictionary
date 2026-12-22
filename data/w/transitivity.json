@@ -1,0 +1,47 @@
+{
+  "w": "transitivity",
+  "uk": "/ˌtræn.səˈtɪv.ə.ti/",
+  "us": "/ˌtræn.səˈtɪv.ə.t̬i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "GRAMMAR",
+          "gram": "[U]",
+          "def": "(grammar) whether a verb is transitive (needs an object) or intransitive (does not need an object)",
+          "vi": "tính chuyển tiếp (ngoại/nội động) của động từ",
+          "ex": [
+            {
+              "en": "Dictionaries show the transitivity of each verb with [T] or [I].",
+              "vi": "Từ điển ghi tính ngoại/nội động của mỗi động từ bằng [T] hoặc [I]."
+            },
+            {
+              "en": "Learners often make mistakes with the transitivity of verbs like 'discuss'.",
+              "vi": "Người học hay sai về tính ngoại động của những động từ như 'discuss'."
+            }
+          ]
+        },
+        {
+          "gw": "MATHS",
+          "gram": "[U]",
+          "def": "(mathematics) the quality of a relation in which, if A is related to B and B to C, then A is related to C",
+          "vi": "tính bắc cầu (toán học)",
+          "ex": [
+            {
+              "en": "Equality has the property of transitivity: if a = b and b = c, then a = c.",
+              "vi": "Đẳng thức có tính bắc cầu: nếu a = b và b = c thì a = c."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "transitive (adj)",
+    "intransitive (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Ngoại động từ (transitive, [T]) cần tân ngữ: discuss the problem (KHÔNG nói \"discuss about\"). Nội động từ (intransitive, [I]) không có tân ngữ: arrive, happen. Đây là lỗi người Việt rất hay mắc."
+}

@@ -1,0 +1,49 @@
+{
+  "w": "photolithography",
+  "uk": "/ˌfəʊ.təʊ.lɪˈθɒɡ.rə.fi/",
+  "us": "/ˌfoʊ.t̬oʊ.lɪˈθɑː.ɡrə.fi/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MAKING MICROCHIPS",
+          "gram": "[U]",
+          "def": "a process that uses light to print very small patterns onto a surface, used especially for making computer chips",
+          "vi": "quang khắc (kỹ thuật dùng ánh sáng in mạch lên chip)",
+          "ex": [
+            {
+              "en": "Modern computer chips are made using photolithography.",
+              "vi": "Chip máy tính hiện đại được sản xuất bằng kỹ thuật quang khắc."
+            },
+            {
+              "en": "Only a few companies build the machines needed for advanced photolithography.",
+              "vi": "Chỉ vài công ty chế tạo được máy móc cho quang khắc tiên tiến."
+            }
+          ]
+        },
+        {
+          "gw": "PRINTING",
+          "gram": "[U]",
+          "def": "a way of printing in which a photograph is used to make the printing plate",
+          "vi": "in ảnh bản đá, in quang bản",
+          "ex": [
+            {
+              "en": "The poster was printed by photolithography.",
+              "vi": "Tấm áp phích được in bằng phương pháp in quang bản."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lithography (n)",
+    "photolithographic (adj)"
+  ],
+  "syn": [
+    "optical lithography"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong tin công nghệ về chip bán dẫn (ASML, TSMC, EUV). Trọng âm: li-THO-gra-phy."
+}

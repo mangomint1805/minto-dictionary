@@ -1,0 +1,68 @@
+{
+  "w": "linker",
+  "uk": "/ˈlɪŋ.kər/",
+  "us": "/ˈlɪŋ.kɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: linkers",
+      "senses": [
+        {
+          "gw": "IN LANGUAGE",
+          "gram": "[C]",
+          "def": "a word or phrase that joins ideas, sentences or parts of a text, such as 'however' or 'because'",
+          "vi": "từ nối, từ liên kết",
+          "ex": [
+            {
+              "en": "Use linkers like 'however' and 'moreover' to make your essay flow.",
+              "vi": "Hãy dùng các từ nối như 'however' và 'moreover' để bài luận mạch lạc hơn."
+            },
+            {
+              "en": "'Although' is a linker that shows contrast.",
+              "vi": "'Although' là từ nối diễn tả sự tương phản."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + linker",
+              "w": [
+                "contrast",
+                "time",
+                "sequencing",
+                "cause-and-effect"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a computer program that joins separate pieces of compiled code into one program that can run",
+          "vi": "trình liên kết (lập trình)",
+          "ex": [
+            {
+              "en": "The linker reported an error about a missing function.",
+              "vi": "Trình liên kết báo lỗi thiếu một hàm."
+            },
+            {
+              "en": "After compiling, the linker creates the final executable file.",
+              "vi": "Sau khi biên dịch, trình liên kết tạo ra tệp chạy cuối cùng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "link (n, v)",
+    "linking (adj)",
+    "linkage (n)"
+  ],
+  "syn": [
+    "connector",
+    "linking word",
+    "transition"
+  ],
+  "opp": [],
+  "note": "Trong IELTS/TOEIC, \"linkers\" hay \"linking words\" là các từ nối như however, therefore, in addition. Đừng lạm dụng: mỗi câu một từ nối nghe rất máy móc."
+}

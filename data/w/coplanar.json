@@ -1,0 +1,46 @@
+{
+  "w": "coplanar",
+  "uk": "/kəʊˈpleɪ.nər/",
+  "us": "/koʊˈpleɪ.nɚ/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(mathematics) lying in the same flat surface (plane)",
+          "vi": "(toán học) đồng phẳng, cùng nằm trên một mặt phẳng",
+          "ex": [
+            {
+              "en": "Any three points are always coplanar.",
+              "vi": "Ba điểm bất kỳ luôn đồng phẳng."
+            },
+            {
+              "en": "Prove that the four points are coplanar.",
+              "vi": "Chứng minh rằng bốn điểm này đồng phẳng."
+            }
+          ],
+          "col": [
+            {
+              "t": "coplanar + danh từ",
+              "w": [
+                "points",
+                "lines",
+                "vectors",
+                "forces"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "plane (n)",
+    "planar (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "non-coplanar"
+  ]
+}

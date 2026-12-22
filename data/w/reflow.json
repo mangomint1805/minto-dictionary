@@ -1,0 +1,85 @@
+{
+  "w": "reflow",
+  "uk": "/ˌriːˈfləʊ/",
+  "us": "/ˌriːˈfloʊ/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "reflowed, reflowed, reflowing",
+      "senses": [
+        {
+          "gw": "TEXT",
+          "gram": "[I or T]",
+          "def": "(computing) to arrange text again so that it fits a different screen or page size",
+          "vi": "(tin học) dàn lại chữ cho vừa khổ màn hình/trang",
+          "ex": [
+            {
+              "en": "E-books reflow text when you change the font size.",
+              "vi": "Sách điện tử tự dàn lại chữ khi bạn đổi cỡ chữ."
+            },
+            {
+              "en": "The page reflows nicely on a phone screen.",
+              "vi": "Trang tự dàn lại đẹp trên màn hình điện thoại."
+            }
+          ]
+        },
+        {
+          "gw": "MELT AGAIN",
+          "gram": "[T]",
+          "def": "(technical) to melt solder again so that electronic parts are joined to a board",
+          "vi": "(kỹ thuật) nung chảy lại thiếc hàn (để gắn linh kiện)",
+          "ex": [
+            {
+              "en": "The technician reflowed the board to fix the loose chip.",
+              "vi": "Kỹ thuật viên hàn lại bo mạch để sửa con chip bị lỏng."
+            }
+          ]
+        },
+        {
+          "gw": "FLOW BACK",
+          "gram": "[I]",
+          "def": "to flow back again",
+          "vi": "chảy ngược lại, chảy trở lại",
+          "ex": [
+            {
+              "en": "The water reflowed into the river after the flood.",
+              "vi": "Nước chảy trở lại sông sau trận lũ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PROCESS",
+          "gram": "[U]",
+          "def": "the act or process of reflowing text or solder",
+          "vi": "sự dàn lại chữ; sự hàn chảy lại",
+          "ex": [
+            {
+              "en": "Reflow soldering is used in most electronics factories.",
+              "vi": "Hàn chảy lại được dùng ở hầu hết nhà máy điện tử."
+            }
+          ],
+          "col": [
+            {
+              "t": "reflow + danh từ",
+              "w": [
+                "soldering",
+                "oven",
+                "process"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "flow (n, v)"
+  ],
+  "syn": [],
+  "opp": []
+}
