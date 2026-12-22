@@ -1,0 +1,70 @@
+{
+  "w": "discriminator",
+  "uk": "/dɪˈskrɪm.ɪ.neɪ.tər/",
+  "us": "/dɪˈskrɪm.ə.neɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: discriminators",
+      "senses": [
+        {
+          "gw": "WHAT SHOWS A DIFFERENCE",
+          "gram": "[C]",
+          "def": "something that helps you see or measure the difference between things",
+          "vi": "yếu tố phân biệt, tiêu chí phân biệt",
+          "ex": [
+            {
+              "en": "Price is the main discriminator between the two products.",
+              "vi": "Giá là yếu tố phân biệt chính giữa hai sản phẩm."
+            },
+            {
+              "en": "This test is a good discriminator of reading ability.",
+              "vi": "Bài kiểm tra này phân loại tốt khả năng đọc."
+            }
+          ],
+          "pat": [
+            "a discriminator between A and B"
+          ]
+        },
+        {
+          "gw": "IN TECHNOLOGY",
+          "gram": "[C]",
+          "def": "(technical) a device or part of a computer system that separates or judges signals or data, e.g. in AI models",
+          "vi": "bộ phân biệt (điện tử); mạng phân biệt (trong AI)",
+          "ex": [
+            {
+              "en": "In a GAN, the discriminator tries to tell real images from fake ones.",
+              "vi": "Trong mạng GAN, bộ phân biệt cố gắng phân biệt ảnh thật với ảnh giả."
+            },
+            {
+              "en": "The radio uses a discriminator to decode the signal.",
+              "vi": "Máy thu dùng bộ phân biệt để giải mã tín hiệu."
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "a person who treats people unfairly because of their race, sex, age, etc.",
+          "vi": "người phân biệt đối xử",
+          "ex": [
+            {
+              "en": "The law punishes discriminators in the workplace.",
+              "vi": "Luật trừng phạt những người phân biệt đối xử ở nơi làm việc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "discriminate (v)",
+    "discrimination (n)",
+    "discriminatory (adj)"
+  ],
+  "syn": [
+    "differentiator"
+  ],
+  "opp": [],
+  "note": "Nghĩa hay gặp nhất hiện nay là trong AI (GAN: generator tạo ảnh, discriminator chấm thật/giả) và trong kiểm tra, đánh giá."
+}

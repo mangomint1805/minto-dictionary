@@ -1,0 +1,37 @@
+{
+  "w": "bijection",
+  "uk": "/baɪˈdʒek.ʃən/",
+  "us": "/baɪˈdʒek.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bijections",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "(mathematics) a function that matches every member of one set with exactly one member of another set, with none left over",
+          "vi": "(toán học) song ánh",
+          "ex": [
+            {
+              "en": "A bijection exists between the two sets, so they have the same size.",
+              "vi": "Có một song ánh giữa hai tập hợp nên chúng có cùng lực lượng."
+            },
+            {
+              "en": "Prove that this function is a bijection.",
+              "vi": "Chứng minh rằng hàm số này là một song ánh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bijective (adj)",
+    "injection (n)",
+    "surjection (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ toán: injection = đơn ánh, surjection = toàn ánh, bijection = song ánh (vừa đơn ánh vừa toàn ánh)."
+}

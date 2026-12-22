@@ -1,0 +1,62 @@
+{
+  "w": "balancer",
+  "uk": "/ˈbæl.ən.sər/",
+  "us": "/ˈbæl.ən.sɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: balancers",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "a person who is good at keeping their body steady, for example an acrobat",
+          "vi": "người giữ thăng bằng (diễn viên xiếc, nhào lộn)",
+          "ex": [
+            {
+              "en": "The balancer stood on one hand on top of a pole.",
+              "vi": "Diễn viên giữ thăng bằng đứng bằng một tay trên đỉnh cột."
+            },
+            {
+              "en": "She was a skilled balancer in the circus.",
+              "vi": "Cô ấy là một nghệ sĩ giữ thăng bằng tài giỏi trong đoàn xiếc."
+            }
+          ]
+        },
+        {
+          "gw": "DEVICE",
+          "gram": "[C]",
+          "def": "a device or system that keeps things equal or steady",
+          "vi": "bộ cân bằng, thiết bị giữ cân bằng",
+          "ex": [
+            {
+              "en": "A load balancer shares web traffic between several servers.",
+              "vi": "Bộ cân bằng tải chia lưu lượng truy cập cho nhiều máy chủ."
+            },
+            {
+              "en": "The wheel balancer checks if the tyres spin evenly.",
+              "vi": "Máy cân bằng bánh xe kiểm tra lốp có quay đều không."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + balancer",
+              "w": [
+                "load",
+                "wheel",
+                "battery"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "balance (n, v)",
+    "balanced (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trong công nghệ thông tin hay gặp load balancer (bộ cân bằng tải)."
+}

@@ -1,0 +1,55 @@
+{
+  "w": "fiducial",
+  "uk": "/fɪˈdjuː.ʃəl/",
+  "us": "/fɪˈduː.ʃəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "REFERENCE POINT",
+          "def": "(technical) used as a fixed point or line for measuring or comparing things",
+          "vi": "(kỹ thuật) dùng làm mốc chuẩn, điểm tham chiếu",
+          "ex": [
+            {
+              "en": "The camera uses fiducial markers to find its position.",
+              "vi": "Camera dùng các điểm mốc chuẩn để xác định vị trí."
+            },
+            {
+              "en": "Doctors placed small fiducial markers before the radiation treatment.",
+              "vi": "Bác sĩ đặt các điểm đánh dấu chuẩn nhỏ trước khi xạ trị."
+            }
+          ],
+          "col": [
+            {
+              "t": "fiducial + danh từ",
+              "w": [
+                "marker",
+                "mark",
+                "point",
+                "line"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TRUST",
+          "def": "(law) connected with trust, especially money or property held for someone else",
+          "vi": "(luật) thuộc ủy thác, tín thác",
+          "ex": [
+            {
+              "en": "The bank had a fiducial duty to its clients.",
+              "vi": "Ngân hàng có nghĩa vụ ủy thác đối với khách hàng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "fiduciary (adj, n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nghĩa luật và tài chính thường dùng fiduciary hơn (fiduciary duty). Fiducial marker hay gặp trong thực tế ảo, robot và y học."
+}

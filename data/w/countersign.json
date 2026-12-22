@@ -1,0 +1,77 @@
+{
+  "w": "countersign",
+  "uk": "/ˈkaʊn.tə.saɪn/",
+  "us": "/ˈkaʊn.t̬ɚ.saɪn/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "countersigned, countersigned, countersigning",
+      "senses": [
+        {
+          "gw": "SIGN AGAIN",
+          "gram": "[T]",
+          "def": "to sign a document that someone else has already signed, to show that it is correct or approved",
+          "vi": "ký xác nhận thêm, ký phê duyệt (vào giấy tờ người khác đã ký)",
+          "ex": [
+            {
+              "en": "The form must be countersigned by your manager.",
+              "vi": "Mẫu đơn phải có quản lý của bạn ký xác nhận."
+            },
+            {
+              "en": "A doctor countersigned the passport photo.",
+              "vi": "Một bác sĩ đã ký xác nhận vào ảnh hộ chiếu."
+            },
+            {
+              "en": "Please sign the cheque and ask the director to countersign it.",
+              "vi": "Hãy ký vào séc rồi nhờ giám đốc ký thêm."
+            }
+          ],
+          "pat": [
+            "be countersigned by sb"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: countersigns",
+      "senses": [
+        {
+          "gw": "SIGNATURE",
+          "gram": "[C]",
+          "def": "a second signature added to a document to confirm it",
+          "vi": "chữ ký xác nhận thêm",
+          "ex": [
+            {
+              "en": "The contract is not valid without a countersign from the bank.",
+              "vi": "Hợp đồng không có hiệu lực nếu thiếu chữ ký xác nhận của ngân hàng."
+            }
+          ]
+        },
+        {
+          "gw": "PASSWORD",
+          "gram": "[C]",
+          "def": "(old-fashioned) a secret word that a soldier must say to a guard to be allowed to pass",
+          "vi": "mật khẩu (canh gác trong quân đội)",
+          "ex": [
+            {
+              "en": "The sentry asked for the countersign.",
+              "vi": "Lính gác hỏi mật khẩu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sign (v)",
+    "signature (n)",
+    "countersignature (n)"
+  ],
+  "syn": [
+    "endorse",
+    "co-sign"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong giấy tờ, hợp đồng, TOEIC Part 7 (form must be countersigned by…). Khác co-sign (cùng ký, cùng chịu trách nhiệm, vd. đứng tên vay chung)."
+}

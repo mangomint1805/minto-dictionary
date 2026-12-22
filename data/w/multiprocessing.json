@@ -1,0 +1,38 @@
+{
+  "w": "multiprocessing",
+  "uk": "/ˌmʌl.tiˈprəʊ.ses.ɪŋ/",
+  "us": "/ˌmʌl.t̬iˈprɑː.ses.ɪŋ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "(computing) the use of two or more processors in one computer to do several tasks at the same time",
+          "vi": "đa xử lý (dùng nhiều bộ xử lý cùng lúc)",
+          "ex": [
+            {
+              "en": "The server supports multiprocessing for faster performance.",
+              "vi": "Máy chủ hỗ trợ đa xử lý để chạy nhanh hơn."
+            },
+            {
+              "en": "Python's multiprocessing module lets you use all CPU cores.",
+              "vi": "Module multiprocessing của Python cho phép dùng hết các nhân CPU."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "processor (n)",
+    "process (v)",
+    "multitasking (n)"
+  ],
+  "syn": [
+    "parallel processing"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ tin học. Phân biệt: multitasking = một máy (một CPU) chạy luân phiên nhiều việc; multiprocessing = dùng nhiều CPU/nhân cùng lúc."
+}

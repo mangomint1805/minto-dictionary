@@ -1,0 +1,36 @@
+{
+  "w": "decidable",
+  "uk": "/dɪˈsaɪ.də.bəl/",
+  "us": "/dɪˈsaɪ.də.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAN BE DECIDED",
+          "def": "(technical) able to be decided or proved, especially by a fixed method in mathematics or computing",
+          "vi": "có thể quyết định được, giải được (bằng thuật toán)",
+          "ex": [
+            {
+              "en": "Not every mathematical problem is decidable.",
+              "vi": "Không phải bài toán nào cũng có thể giải quyết bằng thuật toán."
+            },
+            {
+              "en": "The question is decidable in a finite number of steps.",
+              "vi": "Câu hỏi này có thể quyết định được sau một số hữu hạn bước."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decide (v)",
+    "decision (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "undecidable"
+  ],
+  "note": "Thuật ngữ toán học, khoa học máy tính. Hay gặp hơn ở dạng phủ định undecidable."
+}

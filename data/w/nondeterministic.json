@@ -1,0 +1,50 @@
+{
+  "w": "nondeterministic",
+  "uk": "/ˌnɒn.dɪˌtɜː.mɪˈnɪs.tɪk/",
+  "us": "/ˌnɑːn.dɪˌtɝː.mɪˈnɪs.tɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT PREDICTABLE",
+          "def": "(technical) not always giving the same result from the same starting point, so you cannot know the result in advance",
+          "vi": "không tất định, không xác định trước được (kết quả có thể khác nhau mỗi lần)",
+          "ex": [
+            {
+              "en": "The test is nondeterministic, so it sometimes passes and sometimes fails.",
+              "vi": "Bài kiểm thử không tất định nên lúc thì qua, lúc thì trượt."
+            },
+            {
+              "en": "AI models can give nondeterministic answers to the same question.",
+              "vi": "Mô hình AI có thể trả lời khác nhau cho cùng một câu hỏi."
+            }
+          ],
+          "col": [
+            {
+              "t": "nondeterministic + danh từ",
+              "w": [
+                "algorithm",
+                "behaviour",
+                "output",
+                "system"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "deterministic (adj)",
+    "determinism (n)"
+  ],
+  "syn": [
+    "unpredictable",
+    "random"
+  ],
+  "opp": [
+    "deterministic"
+  ],
+  "note": "Thuật ngữ tin học, toán. Cũng viết non-deterministic."
+}

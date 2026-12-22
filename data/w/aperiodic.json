@@ -1,0 +1,52 @@
+{
+  "w": "aperiodic",
+  "uk": "/ˌeɪ.pɪə.riˈɒd.ɪk/",
+  "us": "/ˌeɪ.pɪr.iˈɑː.dɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT REGULAR",
+          "def": "(technical) not happening at regular times or in a repeated pattern",
+          "vi": "không tuần hoàn, không theo chu kỳ",
+          "ex": [
+            {
+              "en": "The signal is aperiodic, so it is hard to predict.",
+              "vi": "Tín hiệu không tuần hoàn nên khó dự đoán."
+            },
+            {
+              "en": "Scientists studied aperiodic changes in the star's brightness.",
+              "vi": "Các nhà khoa học nghiên cứu những thay đổi không theo chu kỳ trong độ sáng của ngôi sao."
+            }
+          ],
+          "col": [
+            {
+              "t": "aperiodic + danh từ",
+              "w": [
+                "signal",
+                "pattern",
+                "motion",
+                "tiling"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "period (n)",
+    "periodic (adj)",
+    "periodically (adv)"
+  ],
+  "syn": [
+    "irregular",
+    "non-periodic"
+  ],
+  "opp": [
+    "periodic",
+    "regular"
+  ],
+  "note": "Tiền tố a- = \"không\" (như atypical). Thuật ngữ khoa học, kỹ thuật; văn thường dùng irregular."
+}

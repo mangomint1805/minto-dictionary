@@ -1,0 +1,54 @@
+{
+  "w": "mapper",
+  "uk": "/ˈmæp.ər/",
+  "us": "/ˈmæp.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mappers",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "a person who makes maps or collects information to make maps",
+          "vi": "người vẽ bản đồ, người lập bản đồ",
+          "ex": [
+            {
+              "en": "Volunteer mappers added every street in the village to the online map.",
+              "vi": "Những người lập bản đồ tình nguyện đã thêm mọi con đường trong làng vào bản đồ trực tuyến."
+            },
+            {
+              "en": "Early mappers of the coast made many mistakes.",
+              "vi": "Những người vẽ bản đồ bờ biển thời đầu mắc nhiều lỗi."
+            }
+          ]
+        },
+        {
+          "gw": "DEVICE OR PROGRAM",
+          "gram": "[C]",
+          "def": "a device or computer program that maps something, for example data or an area",
+          "vi": "thiết bị/chương trình lập bản đồ; (tin học) bộ ánh xạ",
+          "ex": [
+            {
+              "en": "The robot vacuum uses a laser mapper to learn the shape of the room.",
+              "vi": "Robot hút bụi dùng bộ quét laser để vẽ bản đồ hình dạng căn phòng."
+            },
+            {
+              "en": "The mapper converts each database row into an object.",
+              "vi": "Bộ ánh xạ chuyển mỗi dòng cơ sở dữ liệu thành một đối tượng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "map (n, v)",
+    "mapping (n)"
+  ],
+  "syn": [
+    "cartographer"
+  ],
+  "opp": [],
+  "note": "Nghĩa chuyên nghiệp \"người vẽ bản đồ\" thường dùng cartographer; mapper hay gặp với tình nguyện viên bản đồ trực tuyến và trong lập trình."
+}

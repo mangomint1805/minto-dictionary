@@ -1,0 +1,45 @@
+{
+  "w": "idempotent",
+  "uk": "/ˌaɪ.demˈpəʊ.tənt/",
+  "us": "/ˌaɪ.demˈpoʊ.t̬ənt/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SAME RESULT",
+          "def": "(technical) giving the same result if you do an operation once or many times",
+          "vi": "(toán, tin học) lũy đẳng; làm một lần hay nhiều lần kết quả vẫn như nhau",
+          "ex": [
+            {
+              "en": "Sending the same request twice is safe because the API call is idempotent.",
+              "vi": "Gửi cùng một yêu cầu hai lần vẫn an toàn vì lệnh gọi API này có tính lũy đẳng."
+            },
+            {
+              "en": "In maths, a matrix is idempotent if multiplying it by itself gives the same matrix.",
+              "vi": "Trong toán học, một ma trận là lũy đẳng nếu nhân nó với chính nó vẫn ra ma trận đó."
+            }
+          ],
+          "col": [
+            {
+              "t": "idempotent + danh từ",
+              "w": [
+                "operation",
+                "request",
+                "function",
+                "matrix"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "idempotence (n)",
+    "idempotency (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ toán và lập trình (hay gặp trong tài liệu về API, HTTP: GET, PUT là idempotent). Trọng âm rơi vào âm \"po\": /ˌaɪ.demˈpəʊ.tənt/."
+}

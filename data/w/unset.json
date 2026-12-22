@@ -1,0 +1,72 @@
+{
+  "w": "unset",
+  "uk": "/ʌnˈset/",
+  "us": "/ʌnˈset/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT HARD YET",
+          "def": "(of cement, jelly, etc.) still soft, not yet hard",
+          "vi": "chưa đông, chưa khô cứng",
+          "ex": [
+            {
+              "en": "Don't walk on the unset concrete.",
+              "vi": "Đừng đi lên bê tông chưa khô."
+            },
+            {
+              "en": "The jelly was still unset after an hour.",
+              "vi": "Thạch vẫn chưa đông sau một tiếng."
+            }
+          ]
+        },
+        {
+          "gw": "NO VALUE",
+          "def": "(computing) without a value; not chosen or turned on",
+          "vi": "chưa được thiết lập, chưa gán giá trị",
+          "ex": [
+            {
+              "en": "If the option is unset, the default is used.",
+              "vi": "Nếu tuỳ chọn chưa được thiết lập thì sẽ dùng giá trị mặc định."
+            },
+            {
+              "en": "The variable is still unset.",
+              "vi": "Biến này vẫn chưa được gán giá trị."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "unset, unset, unsetting",
+      "senses": [
+        {
+          "gw": "REMOVE A SETTING",
+          "gram": "[T]",
+          "def": "(computing) to remove the value of a setting or variable",
+          "vi": "bỏ thiết lập, xoá giá trị (của biến, tuỳ chọn)",
+          "ex": [
+            {
+              "en": "Unset the variable before you run the script again.",
+              "vi": "Xoá giá trị biến trước khi chạy lại đoạn mã."
+            },
+            {
+              "en": "You can unset this option in the settings menu.",
+              "vi": "Bạn có thể bỏ thiết lập tuỳ chọn này trong mục cài đặt."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "set (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "set"
+  ],
+  "note": "unset là động từ bất quy tắc giống set: unset – unset – unset. Nghĩa máy tính hay gặp khi lập trình."
+}

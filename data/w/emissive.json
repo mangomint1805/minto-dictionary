@@ -1,0 +1,46 @@
+{
+  "w": "emissive",
+  "uk": "/iˈmɪs.ɪv/",
+  "us": "/iˈmɪs.ɪv/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "GIVING OUT LIGHT",
+          "def": "(technical) giving out light, heat or other energy",
+          "vi": "(kỹ thuật) phát xạ, phát ra ánh sáng/nhiệt",
+          "ex": [
+            {
+              "en": "OLED screens use emissive pixels that make their own light.",
+              "vi": "Màn hình OLED dùng các điểm ảnh tự phát sáng."
+            },
+            {
+              "en": "Dark roofs are less emissive than special cool roofs.",
+              "vi": "Mái nhà tối màu phát xạ nhiệt kém hơn loại mái làm mát đặc biệt."
+            }
+          ],
+          "col": [
+            {
+              "t": "emissive + danh từ",
+              "w": [
+                "display",
+                "material",
+                "surface",
+                "layer"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "emit (v)",
+    "emission (n)",
+    "emissivity (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong công nghệ màn hình (OLED là emissive display), đồ hoạ 3D (emissive material = vật liệu tự phát sáng)."
+}

@@ -1,0 +1,48 @@
+{
+  "w": "subdirectory",
+  "uk": "/ˈsʌb.daɪˌrek.tər.i/",
+  "us": "/ˈsʌb.dəˌrek.tɚ.i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subdirectories",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a directory (= folder of files) that is inside another directory",
+          "vi": "thư mục con",
+          "ex": [
+            {
+              "en": "Save the images in a subdirectory called 'photos'.",
+              "vi": "Lưu ảnh vào thư mục con tên 'photos'."
+            },
+            {
+              "en": "The program searches all subdirectories for the file.",
+              "vi": "Chương trình tìm tệp trong mọi thư mục con."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + subdirectory",
+              "w": [
+                "create",
+                "open",
+                "delete",
+                "search"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "directory (n)"
+  ],
+  "syn": [
+    "subfolder"
+  ],
+  "opp": [],
+  "note": "Cách đọc phần directory: /daɪ-/ hoặc /də-/ đều được."
+}

@@ -1,0 +1,49 @@
+{
+  "w": "unmaintained",
+  "uk": "/ˌʌn.meɪnˈteɪnd/",
+  "us": "/ˌʌn.meɪnˈteɪnd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT LOOKED AFTER",
+          "def": "not kept in good condition or repaired; (of software) no longer updated or fixed",
+          "vi": "không được bảo trì, bỏ không chăm sóc; (phần mềm) không còn được cập nhật",
+          "ex": [
+            {
+              "en": "The road is unmaintained and full of holes.",
+              "vi": "Con đường không được bảo dưỡng và đầy ổ gà."
+            },
+            {
+              "en": "Using an unmaintained library can be a security risk.",
+              "vi": "Dùng một thư viện không còn được bảo trì có thể gây rủi ro bảo mật."
+            }
+          ],
+          "col": [
+            {
+              "t": "unmaintained + danh từ",
+              "w": [
+                "road",
+                "trail",
+                "software",
+                "project",
+                "code"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "maintain (v)",
+    "maintenance (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "maintained",
+    "well-kept"
+  ],
+  "note": "Hay gặp trong giới lập trình (an unmaintained package/repo) và biển báo đường mòn ở Mỹ (unmaintained road)."
+}

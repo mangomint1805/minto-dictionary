@@ -1,0 +1,47 @@
+{
+  "w": "unsent",
+  "uk": "/ʌnˈsent/",
+  "us": "/ʌnˈsent/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT SENT",
+          "def": "written but not yet sent or never sent",
+          "vi": "chưa gửi, không được gửi đi",
+          "ex": [
+            {
+              "en": "I found an unsent letter in his desk.",
+              "vi": "Tôi tìm thấy một lá thư chưa gửi trong bàn anh ấy."
+            },
+            {
+              "en": "Your unsent messages are saved in the Outbox.",
+              "vi": "Tin nhắn chưa gửi được lưu trong Hộp thư đi."
+            }
+          ],
+          "col": [
+            {
+              "t": "unsent + danh từ",
+              "w": [
+                "letter",
+                "message",
+                "email",
+                "draft"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "send (v)",
+    "sent (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "sent"
+  ],
+  "note": "Hay gặp trên ứng dụng email/điện thoại: unsent messages. Unsend (động từ) = thu hồi tin nhắn đã gửi."
+}

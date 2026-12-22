@@ -1,0 +1,36 @@
+{
+  "w": "spectrogram",
+  "uk": "/ˈspek.trə.ɡræm/",
+  "us": "/ˈspek.trə.ɡræm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: spectrograms",
+      "senses": [
+        {
+          "gw": "PICTURE OF SOUND",
+          "gram": "[C]",
+          "def": "a picture or graph that shows the different frequencies in a sound or light and how they change over time",
+          "vi": "phổ đồ, ảnh phổ (biểu đồ tần số của âm thanh/ánh sáng)",
+          "ex": [
+            {
+              "en": "The spectrogram shows the bird's song as a series of bright lines.",
+              "vi": "Phổ đồ cho thấy tiếng chim hót là một chuỗi vạch sáng."
+            },
+            {
+              "en": "Audio engineers use spectrograms to find unwanted noise.",
+              "vi": "Kỹ sư âm thanh dùng phổ đồ để tìm tiếng ồn không mong muốn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "spectrum (n)",
+    "spectrograph (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ kỹ thuật (âm học, ngôn ngữ học, xử lý âm thanh). Người chỉnh âm thanh, phân tích file nhạc lossless hay dùng spectrogram để kiểm tra chất lượng."
+}

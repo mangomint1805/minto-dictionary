@@ -1,0 +1,50 @@
+{
+  "w": "writable",
+  "uk": "/ˈraɪ.tə.bəl/",
+  "us": "/ˈraɪ.t̬ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "",
+          "def": "(of a disk, file, etc.) able to have data saved or changed on it",
+          "vi": "có thể ghi (dữ liệu), cho phép ghi",
+          "ex": [
+            {
+              "en": "Make sure the folder is writable before you save the file.",
+              "vi": "Hãy chắc thư mục cho phép ghi trước khi lưu tệp."
+            },
+            {
+              "en": "The program cannot open the file because it is not writable.",
+              "vi": "Chương trình không mở được tệp vì tệp không cho phép ghi."
+            }
+          ],
+          "col": [
+            {
+              "t": "writable + danh từ",
+              "w": [
+                "file",
+                "disk",
+                "folder",
+                "memory",
+                "CD"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "write (v)",
+    "rewritable (adj)",
+    "read-only (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "read-only"
+  ],
+  "note": "Hay gặp trong tin học (thông báo lỗi \"file is not writable\"). Cũng có cách viết writeable."
+}

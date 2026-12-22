@@ -1,0 +1,58 @@
+{
+  "w": "underflow",
+  "uk": "/ˈʌn.də.fləʊ/",
+  "us": "/ˈʌn.dɚ.floʊ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C or U]",
+          "def": "(computing) a problem that happens when a number is too small to be stored by a computer, or when you take an item from an empty stack",
+          "vi": "(tin học) tràn dưới; số quá nhỏ máy không biểu diễn được, hoặc lấy phần tử từ ngăn xếp rỗng",
+          "ex": [
+            {
+              "en": "The program crashed because of an integer underflow.",
+              "vi": "Chương trình bị lỗi do tràn dưới số nguyên."
+            },
+            {
+              "en": "Popping from an empty stack causes a stack underflow.",
+              "vi": "Lấy phần tử từ ngăn xếp rỗng gây ra lỗi tràn dưới ngăn xếp."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + underflow",
+              "w": [
+                "integer",
+                "arithmetic",
+                "stack",
+                "buffer"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "UNDER SURFACE",
+          "gram": "[C or U]",
+          "def": "a current of water that flows below the surface",
+          "vi": "dòng chảy ngầm (bên dưới mặt nước)",
+          "ex": [
+            {
+              "en": "The river has a strong underflow beneath the calm surface.",
+              "vi": "Dòng sông có dòng chảy ngầm mạnh bên dưới mặt nước êm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "undercurrent"
+  ],
+  "opp": [
+    "overflow"
+  ]
+}

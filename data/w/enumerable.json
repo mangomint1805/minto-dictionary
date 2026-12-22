@@ -1,0 +1,40 @@
+{
+  "w": "enumerable",
+  "uk": "/ɪˈnjuː.mər.ə.bəl/",
+  "us": "/ɪˈnuː.mɚ.ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAN BE COUNTED",
+          "def": "(formal or mathematics) able to be counted or listed one by one",
+          "vi": "đếm được, liệt kê được",
+          "ex": [
+            {
+              "en": "The set of whole numbers is enumerable.",
+              "vi": "Tập hợp các số nguyên là tập đếm được."
+            },
+            {
+              "en": "The risks are few and easily enumerable.",
+              "vi": "Các rủi ro ít và dễ liệt kê."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "enumerate (v)",
+    "enumeration (n)"
+  ],
+  "syn": [
+    "countable",
+    "listable"
+  ],
+  "opp": [
+    "innumerable",
+    "uncountable"
+  ],
+  "note": "Đừng nhầm với innumerable (vô số, không đếm xuể) — nghĩa gần như ngược lại. Trong lập trình cũng gặp \"enumerable\" (có thể duyệt qua từng phần tử)."
+}

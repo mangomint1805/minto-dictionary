@@ -1,0 +1,68 @@
+{
+  "w": "recompile",
+  "uk": "/ˌriː.kəmˈpaɪl/",
+  "us": "/ˌriː.kəmˈpaɪl/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "recompiled, recompiled, recompiling",
+      "senses": [
+        {
+          "gw": "COMPUTER CODE",
+          "gram": "[T]",
+          "def": "(computing) to change a computer program into machine code again, usually after changing it",
+          "vi": "biên dịch lại (chương trình máy tính)",
+          "ex": [
+            {
+              "en": "You need to recompile the code after fixing the bug.",
+              "vi": "Bạn cần biên dịch lại mã sau khi sửa lỗi."
+            },
+            {
+              "en": "The program was recompiled for the new system.",
+              "vi": "Chương trình đã được biên dịch lại cho hệ thống mới."
+            }
+          ],
+          "pat": [
+            "recompile sth (for sth)"
+          ],
+          "col": [
+            {
+              "t": "recompile + danh từ",
+              "w": [
+                "the code",
+                "the program",
+                "the kernel",
+                "the project"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COLLECT AGAIN",
+          "gram": "[T]",
+          "def": "to put information together again, for example to make a new list or book",
+          "vi": "biên soạn lại, tổng hợp lại",
+          "ex": [
+            {
+              "en": "The list was recompiled with the latest figures.",
+              "vi": "Danh sách được tổng hợp lại với số liệu mới nhất."
+            },
+            {
+              "en": "We had to recompile the report after errors were found.",
+              "vi": "Chúng tôi phải soạn lại báo cáo sau khi phát hiện lỗi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "compile (v)",
+    "compiler (n)",
+    "recompilation (n)"
+  ],
+  "syn": [
+    "rebuild"
+  ],
+  "opp": []
+}

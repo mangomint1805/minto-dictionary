@@ -1,0 +1,44 @@
+{
+  "w": "cryptographically",
+  "uk": "/ˌkrɪp.təˈɡræf.ɪ.kli/",
+  "us": "/ˌkrɪp.təˈɡræf.ɪ.kli/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "USING CODES",
+          "def": "by using cryptography (methods of turning information into secret code)",
+          "vi": "bằng mật mã học, về mặt mật mã",
+          "ex": [
+            {
+              "en": "Each message is cryptographically signed.",
+              "vi": "Mỗi tin nhắn được ký bằng chữ ký mật mã."
+            },
+            {
+              "en": "The system uses a cryptographically secure random number generator.",
+              "vi": "Hệ thống dùng bộ tạo số ngẫu nhiên an toàn về mặt mật mã."
+            }
+          ],
+          "col": [
+            {
+              "t": "cryptographically + tính từ/động từ",
+              "w": [
+                "secure",
+                "signed",
+                "protected",
+                "verified"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cryptography (n)",
+    "cryptographic (adj)"
+  ],
+  "syn": [],
+  "opp": []
+}

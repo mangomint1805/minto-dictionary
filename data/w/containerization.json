@@ -1,0 +1,48 @@
+{
+  "w": "containerization",
+  "uk": "/kənˌteɪ.nə.raɪˈzeɪ.ʃən/",
+  "us": "/kənˌteɪ.nɚ.əˈzeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SHIPPING",
+          "gram": "[U]",
+          "def": "the system of moving goods in large standard metal boxes that can go on ships, trains and trucks",
+          "vi": "việc vận chuyển hàng bằng công-te-nơ, container hoá",
+          "ex": [
+            {
+              "en": "Containerization made shipping goods across the world much cheaper.",
+              "vi": "Vận tải bằng container khiến việc chở hàng đi khắp thế giới rẻ hơn nhiều."
+            },
+            {
+              "en": "The port grew quickly after containerization.",
+              "vi": "Cảng phát triển nhanh sau khi áp dụng vận tải container."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "(computing) a way of putting software and everything it needs into a package so it can run on different computers",
+          "vi": "(tin học) công nghệ đóng gói ứng dụng vào container",
+          "ex": [
+            {
+              "en": "Containerization makes it easy to move apps between servers.",
+              "vi": "Công nghệ container giúp chuyển ứng dụng giữa các máy chủ dễ dàng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "container (n)",
+    "containerize (v)",
+    "containerized (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Anh-Anh cũng viết containerisation. Gặp trong TOEIC/kinh tế (logistics, xuất nhập khẩu) và trong IT (Docker)."
+}

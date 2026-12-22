@@ -1,0 +1,37 @@
+{
+  "w": "undecidable",
+  "uk": "/ˌʌn.dɪˈsaɪ.də.bəl/",
+  "us": "/ˌʌn.dɪˈsaɪ.də.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CANNOT BE DECIDED",
+          "def": "impossible to decide, settle or prove; in mathematics and computing, impossible to prove true or false using a given set of rules",
+          "vi": "không thể quyết định, không thể phân định; (toán, tin) không quyết định được",
+          "ex": [
+            {
+              "en": "The question of who was right may be undecidable.",
+              "vi": "Câu hỏi ai đúng có lẽ không thể phân định được."
+            },
+            {
+              "en": "Turing showed that the halting problem is undecidable.",
+              "vi": "Turing chứng minh rằng bài toán dừng là không quyết định được."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "decide (v)",
+    "decidable (adj)",
+    "undecided (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "decidable"
+  ],
+  "note": "Phân biệt: undecided = chưa quyết định (người); undecidable = không thể quyết định được (vấn đề, bài toán), hay gặp trong toán học, khoa học máy tính."
+}

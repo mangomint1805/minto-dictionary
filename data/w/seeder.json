@@ -1,0 +1,66 @@
+{
+  "w": "seeder",
+  "uk": "/ˈsiː.dər/",
+  "us": "/ˈsiː.dɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: seeders",
+      "senses": [
+        {
+          "gw": "MACHINE",
+          "gram": "[C]",
+          "def": "a machine or tool used for putting seeds into the ground",
+          "vi": "máy gieo hạt, dụng cụ gieo hạt",
+          "ex": [
+            {
+              "en": "The farmer bought a new seeder for the spring planting.",
+              "vi": "Người nông dân mua một chiếc máy gieo hạt mới cho vụ trồng mùa xuân."
+            },
+            {
+              "en": "A small hand seeder is useful for a home garden.",
+              "vi": "Một dụng cụ gieo hạt cầm tay nhỏ rất tiện cho vườn nhà."
+            }
+          ],
+          "col": [
+            {
+              "t": "Loại + seeder",
+              "w": [
+                "seed drill",
+                "hand",
+                "lawn",
+                "grass"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FILE SHARING",
+          "gram": "[C]",
+          "def": "a person or computer that shares a complete file with other users on a file-sharing network",
+          "vi": "người chia sẻ (seed) tệp trên mạng chia sẻ ngang hàng",
+          "ex": [
+            {
+              "en": "The download is slow because there are only two seeders.",
+              "vi": "Tải chậm vì chỉ có hai người đang seed."
+            },
+            {
+              "en": "Please stay online as a seeder after your download finishes.",
+              "vi": "Hãy để máy bật để tiếp tục chia sẻ sau khi bạn tải xong."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "seed (n, v)",
+    "seedling (n)"
+  ],
+  "syn": [
+    "planter",
+    "seed drill"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"người seed\" hay gặp ở trang chia sẻ file (torrent): seeders (người đã có đủ file và chia sẻ) đối lập với leechers (người chỉ tải về)."
+}

@@ -1,0 +1,74 @@
+{
+  "w": "specifier",
+  "uk": "/ˈspes.ɪ.faɪ.ər/",
+  "us": "/ˈspes.ə.faɪ.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: specifiers",
+      "senses": [
+        {
+          "gw": "IN GRAMMAR",
+          "gram": "[C]",
+          "def": "(grammar) a word or part of a phrase that makes the meaning of another word more exact, for example 'the' in 'the book'",
+          "vi": "từ hạn định, thành phần chỉ định (ngữ pháp)",
+          "ex": [
+            {
+              "en": "In 'that book', 'that' is a specifier.",
+              "vi": "Trong \"that book\", \"that\" là từ hạn định."
+            },
+            {
+              "en": "Determiners often act as specifiers in a noun phrase.",
+              "vi": "Từ hạn định thường đóng vai trò chỉ định trong cụm danh từ."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a symbol or word that tells a program what kind of data to use or how to show it",
+          "vi": "ký hiệu định dạng, từ khoá chỉ định (lập trình)",
+          "ex": [
+            {
+              "en": "In C, %d is a format specifier for whole numbers.",
+              "vi": "Trong C, %d là ký hiệu định dạng cho số nguyên."
+            },
+            {
+              "en": "'public' and 'private' are access specifiers.",
+              "vi": "\"public\" và \"private\" là từ khoá chỉ định quyền truy cập."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + specifier",
+              "w": [
+                "format",
+                "access",
+                "type"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "a person who decides exactly which products or materials should be used, for example in a building project",
+          "vi": "người chỉ định vật tư, người lên quy cách (trong xây dựng, mua hàng)",
+          "ex": [
+            {
+              "en": "Architects are important specifiers of building materials.",
+              "vi": "Kiến trúc sư là người quyết định quan trọng về vật liệu xây dựng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "specify (v)",
+    "specification (n)",
+    "specific (adj)"
+  ],
+  "syn": [],
+  "opp": []
+}

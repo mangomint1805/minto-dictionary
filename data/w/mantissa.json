@@ -1,0 +1,35 @@
+{
+  "w": "mantissa",
+  "uk": "/mænˈtɪs.ə/",
+  "us": "/mænˈtɪs.ə/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mantissas",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "(technical) the part of a logarithm after the decimal point, or the part of a floating-point number that contains its digits",
+          "vi": "phần định trị (phần thập phân của logarit; phần chữ số trong số dấu phẩy động)",
+          "ex": [
+            {
+              "en": "In 3.14 × 10², the mantissa is 3.14.",
+              "vi": "Trong 3,14 × 10², phần định trị là 3,14."
+            },
+            {
+              "en": "A float stores a sign, an exponent and a mantissa.",
+              "vi": "Số thực dấu phẩy động lưu dấu, số mũ và phần định trị."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "exponent"
+  ],
+  "note": "Thuật ngữ toán và tin học (học lập trình hay gặp khi nói về float/double)."
+}
