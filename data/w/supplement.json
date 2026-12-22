@@ -54,6 +54,18 @@
               "en": "The Sunday paper comes with a travel supplement.",
               "vi": "Tờ báo Chủ nhật có kèm một phụ trương du lịch."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + supplement",
+              "w": [
+                "Sunday",
+                "weekend",
+                "colour",
+                "travel",
+                "business"
+              ]
+            }
           ]
         },
         {
@@ -69,6 +81,20 @@
             {
               "en": "You can upgrade to first class for a small supplement.",
               "vi": "Bạn có thể nâng lên hạng nhất với một khoản phụ thu nhỏ."
+            }
+          ],
+          "pat": [
+            "a supplement of £10",
+            "pay a supplement (for sth)"
+          ],
+          "col": [
+            {
+              "t": "Từ + supplement",
+              "w": [
+                "single-room",
+                "weekend",
+                "fuel"
+              ]
             }
           ]
         }

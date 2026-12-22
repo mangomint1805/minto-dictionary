@@ -55,6 +55,18 @@
               "en": "The company changed its management setup last year.",
               "vi": "Công ty đã thay đổi cơ cấu quản lý vào năm ngoái."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + setup",
+              "w": [
+                "current",
+                "new",
+                "simple",
+                "whole",
+                "family"
+              ]
+            }
           ]
         },
         {
@@ -71,6 +83,9 @@
               "en": "The cheap offer turned out to be a setup.",
               "vi": "Lời mời chào giá rẻ hóa ra là một cái bẫy."
             }
+          ],
+          "pat": [
+            "it is/was a setup"
           ]
         }
       ]

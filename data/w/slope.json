@@ -42,7 +42,8 @@
               "t": "slope + of",
               "w": [
                 "the slope of a hill",
-                "the slope of a mountain"
+                "the slope of a mountain",
+                "the slope of a roof"
               ]
             }
           ]
@@ -67,7 +68,8 @@
               "t": "slope",
               "w": [
                 "ski slopes",
-                "nursery slopes (Anh-Anh)"
+                "nursery slopes (Anh-Anh)",
+                "beginner slopes"
               ]
             }
           ]
@@ -81,6 +83,23 @@
             {
               "en": "The roof has a slope of 30 degrees.",
               "vi": "Mái nhà có độ dốc 30 độ."
+            }
+          ],
+          "pat": [
+            "a slope of + number",
+            "on a slope"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + slope",
+              "w": [
+                "steep",
+                "gentle",
+                "slight",
+                "gradual",
+                "downward",
+                "upward"
+              ]
             }
           ]
         }

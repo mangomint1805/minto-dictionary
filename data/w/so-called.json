@@ -23,6 +23,22 @@
               "en": "The so-called expert gave us completely wrong advice.",
               "vi": "Cái ông tự xưng là chuyên gia ấy đã cho chúng tôi lời khuyên sai hoàn toàn."
             }
+          ],
+          "pat": [
+            "your so-called friends"
+          ],
+          "col": [
+            {
+              "t": "so-called + danh từ",
+              "w": [
+                "friend",
+                "expert",
+                "leader",
+                "hero",
+                "experts",
+                "evidence"
+              ]
+            }
           ]
         },
         {
@@ -38,6 +54,21 @@
             {
               "en": "The so-called 'smart cities' use data to manage traffic.",
               "vi": "Những cái gọi là \"thành phố thông minh\" dùng dữ liệu để quản lý giao thông."
+            }
+          ],
+          "pat": [
+            "the so-called + noun"
+          ],
+          "col": [
+            {
+              "t": "so-called + danh từ",
+              "w": [
+                "economy",
+                "generation",
+                "effect",
+                "problem",
+                "system"
+              ]
             }
           ]
         }

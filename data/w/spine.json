@@ -49,6 +49,10 @@
               "en": "Don't bend the book back or you'll break the spine.",
               "vi": "Đừng bẻ ngược cuốn sách kẻo gãy gáy."
             }
+          ],
+          "pat": [
+            "the spine of a book",
+            "on the spine"
           ]
         },
         {
@@ -61,6 +65,19 @@
               "en": "A cactus is covered in spines.",
               "vi": "Cây xương rồng được phủ đầy gai."
             }
+          ],
+          "pat": [
+            "be covered in/with spines"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + spine",
+              "w": [
+                "sharp",
+                "long",
+                "poisonous"
+              ]
+            }
           ]
         },
         {
@@ -72,6 +89,21 @@
             {
               "en": "Nobody had the spine to disagree with the boss.",
               "vi": "Không ai đủ bản lĩnh để phản đối sếp."
+            }
+          ],
+          "pat": [
+            "have the spine to do sth",
+            "show some spine"
+          ],
+          "col": [
+            {
+              "t": "Động từ + spine",
+              "w": [
+                "have",
+                "show",
+                "lack",
+                "grow"
+              ]
             }
           ]
         }

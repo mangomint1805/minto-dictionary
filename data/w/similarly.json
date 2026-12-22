@@ -21,6 +21,29 @@
               "en": "All the rooms are similarly furnished.",
               "vi": "Tất cả các phòng được bày biện tương tự."
             }
+          ],
+          "col": [
+            {
+              "t": "similarly + phân từ / tính từ",
+              "w": [
+                "dressed",
+                "furnished",
+                "priced",
+                "designed",
+                "shaped",
+                "sized"
+              ]
+            },
+            {
+              "t": "Động từ + similarly",
+              "w": [
+                "behave",
+                "act",
+                "react",
+                "think",
+                "dress"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +59,10 @@
               "en": "Similarly, students should check their work carefully.",
               "vi": "Tương tự, học sinh nên kiểm tra kỹ bài làm."
             }
+          ],
+          "pat": [
+            "Similarly, …",
+            "…, and similarly …"
           ]
         }
       ]

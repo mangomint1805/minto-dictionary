@@ -23,6 +23,25 @@
               "en": "A single spark from the machine started the fire.",
               "vi": "Chỉ một tia lửa từ chiếc máy đã gây ra đám cháy."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + sparks",
+              "w": [
+                "give off",
+                "send out",
+                "produce",
+                "make"
+              ]
+            },
+            {
+              "t": "sparks + động từ",
+              "w": [
+                "fly",
+                "shoot up",
+                "land"
+              ]
+            }
           ]
         },
         {
@@ -38,6 +57,17 @@
             {
               "en": "The spark plug in the engine needs replacing.",
               "vi": "Bugi trong động cơ cần được thay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + spark",
+              "w": [
+                "electric",
+                "electrical",
+                "tiny",
+                "bright"
+              ]
             }
           ]
         },
@@ -74,6 +104,10 @@
               "en": "A careless comment provided the spark for a big argument.",
               "vi": "Một lời nói vô ý đã châm ngòi cho cuộc cãi vã lớn."
             }
+          ],
+          "pat": [
+            "the spark for/of sth",
+            "the spark that started/lit sth"
           ]
         },
         {
@@ -89,6 +123,20 @@
             {
               "en": "The team played without any spark in the second half.",
               "vi": "Đội chơi thiếu hẳn sự hưng phấn trong hiệp hai."
+            }
+          ],
+          "pat": [
+            "the spark has gone (from sth)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + spark",
+              "w": [
+                "have",
+                "lose",
+                "lack",
+                "bring back"
+              ]
             }
           ]
         }

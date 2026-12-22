@@ -51,6 +51,17 @@
               "en": "Each desk has its own computer terminal.",
               "vi": "Mỗi bàn có một máy trạm riêng."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + terminal",
+              "w": [
+                "computer",
+                "payment",
+                "card",
+                "self-service"
+              ]
+            }
           ]
         }
       ]
@@ -98,6 +109,9 @@
               "en": "The company's problems look terminal.",
               "vi": "Các vấn đề của công ty có vẻ không thể cứu vãn."
             }
+          ],
+          "pat": [
+            "be in terminal decline"
           ]
         }
       ]

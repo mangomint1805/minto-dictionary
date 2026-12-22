@@ -23,6 +23,28 @@
               "en": "You can rent a snowboard and boots at the resort.",
               "vi": "Bạn có thể thuê ván trượt và giày ở khu nghỉ dưỡng."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + snowboard",
+              "w": [
+                "rent",
+                "hire",
+                "carry",
+                "ride",
+                "buy"
+              ]
+            },
+            {
+              "t": "snowboard + danh từ",
+              "w": [
+                "boots",
+                "lessons",
+                "instructor",
+                "park",
+                "jacket"
+              ]
+            }
           ]
         }
       ]
@@ -44,6 +66,29 @@
             {
               "en": "We snowboarded all morning.",
               "vi": "Chúng tôi trượt ván tuyết cả buổi sáng."
+            }
+          ],
+          "pat": [
+            "go snowboarding",
+            "learn to snowboard"
+          ],
+          "col": [
+            {
+              "t": "Động từ + to snowboard",
+              "w": [
+                "learn",
+                "teach sb",
+                "love",
+                "try"
+              ]
+            },
+            {
+              "t": "snowboard + giới từ",
+              "w": [
+                "down",
+                "in",
+                "on"
+              ]
             }
           ]
         }

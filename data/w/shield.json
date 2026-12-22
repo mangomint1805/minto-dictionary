@@ -53,6 +53,20 @@
               "en": "Ancient soldiers fought with swords and shields.",
               "vi": "Binh lính thời xưa chiến đấu bằng gươm và khiên."
             }
+          ],
+          "pat": [
+            "sword and shield"
+          ],
+          "col": [
+            {
+              "t": "Động từ + shield",
+              "w": [
+                "carry",
+                "hold",
+                "raise",
+                "lift"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +82,17 @@
             {
               "en": "The shield is given to the best team.",
               "vi": "Kỷ niệm chương được trao cho đội xuất sắc nhất."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + shield",
+              "w": [
+                "win",
+                "lift",
+                "be awarded",
+                "hold"
+              ]
             }
           ]
         }
