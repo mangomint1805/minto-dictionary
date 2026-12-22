@@ -345,3 +345,7 @@ em.bad{text-decoration:line-through;text-decoration-thickness:1.5px}
 .quiz2 .opt.wrong{border-color:#c0392b}
 html[data-skin=scifi] :is(.loi .dung i,em.good){color:#5fd3ff}
 html[data-skin=scifi] :is(.loi .sai i,em.bad){color:#ff7b8a}
+.np h1{margin:8px 0 6px;font-size:30px}
+.npi{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px;margin:8px 0}
+.npi:hover{border-color:var(--acc)}
+.npi small{display:block;color:var(--dim)}

@@ -291,13 +291,39 @@
   function addXin(d) {
     var art = main.querySelector('article'); if (!art || VULG[d.tag]) return;
     xinOf(d.w).then(function (x) {
-      if (!art.isConnected || !(x.loi || x.pb)) return;
+      if (!art.isConnected || !(x.loi || x.pb || x.np)) return;
       var box = document.createElement('div'); box.className = 'xin';
-      box.innerHTML = (x.pb ? pbHtml(x.pb, d.w) : '') + (x.loi ? loiHtml(x.loi) : '');
+      box.innerHTML = (x.pb ? pbHtml(x.pb, d.w) : '') + (x.loi ? loiHtml(x.loi) : '') + (x.np ? '<section class="loi" id="np"><h3>Ngữ pháp liên quan</h3>' + x.np.map(function (b) { return '<p class="li1"><a href="?p=ngu-phap&amp;b=' + esc(b[0]) + '">' + esc(b[1]) + ' →</a></p>'; }).join('') + '</section>' : '');
       art.insertBefore(box, art.querySelector(':scope > .note, :scope > .side'));
-      var jump = '<p class="xjump">' + (x.pb || []).map(function (g, i) { return '<a href="#pb' + i + '" data-jump="pb' + i + '">⚖ ' + esc(pbTitle(g)) + '</a>'; }).join('') + (x.loi ? '<a href="#loi" data-jump="loi">✗ Lỗi hay sai</a>' : '') + '</p>';
+      var jump = '<p class="xjump">' + (x.pb || []).map(function (g, i) { return '<a href="#pb' + i + '" data-jump="pb' + i + '">⚖ ' + esc(pbTitle(g)) + '</a>'; }).join('') + (x.loi ? '<a href="#loi" data-jump="loi">✗ Lỗi hay sai</a>' : '') + (x.np ? '<a href="#np" data-jump="np">📐 Ngữ pháp</a>' : '') + '</p>';
       art.querySelector('.head').insertAdjacentHTML('beforeend', jump);
     });
+  }
+  /* ---------- trang ngữ pháp (?p=ngu-phap, ?p=ngu-phap&b=<id>) ---------- */
+  var NP = null;
+  function nguPhap(id) {
+    var mine = location.search; if (inp) inp.value = '';
+    main.innerHTML = '<p class="muted" style="margin-top:24px">Đang tải…</p>';
+    (NP || (NP = fetch('data/xin/ngu-phap.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }))).then(function (all) {
+      if (location.search !== mine) return;
+      var b = all.filter(function (x) { return x.id === id; })[0], h;
+      if (b) {
+        document.title = b.ten + ' · Ngữ pháp · Minto Dictionary';
+        h = '<article class="np"><p><a href="?p=ngu-phap">← Tất cả bài ngữ pháp</a></p><h1>' + esc(b.ten) + '</h1><p class="muted">' + esc(b.tom) + '</p>' +
+          b.phan.map(function (p) { return '<section class="pb"><h3>' + esc(p.h) + '</h3><p>' + esc(p.p) + '</p>' + (p.ct ? '<div class="pat"><span>' + esc(p.ct) + '</span></div>' : '') + '<ul class="ex">' + p.ex.map(function (x) { return '<li><span class="en">' + esc(x.en) + '</span><span class="tr">' + esc(x.vi) + '</span></li>'; }).join('') + '</ul></section>'; }).join('') +
+          (b.loi.length ? loiHtml(b.loi) : '') +
+          (b.tu.length ? '<section class="sec"><h2>Từ liên quan</h2><div class="chips">' + b.tu.map(function (w) { return '<a href="' + link(w) + '">' + esc(disp(w)) + '</a>'; }).join('') + '</div></section>' : '') + '</article>';
+      } else {
+        document.title = 'Ngữ pháp · Minto Dictionary';
+        var order = ['Thì', 'Động từ', 'Câu', 'Danh từ và mạo từ', 'Tính từ và trạng từ', 'Giới từ và liên từ'];
+        all.forEach(function (x) { if (order.indexOf(x.nhom) < 0) order.push(x.nhom); });
+        h = '<article class="np"><h1>Ngữ pháp</h1><p class="muted">' + all.length + ' bài ngắn, mỗi bài đọc vài phút, có lỗi người Việt hay mắc.</p>' + order.map(function (n) {
+          var L = all.filter(function (x) { return x.nhom === n; });
+          return L.length ? '<section class="sec"><h2>' + esc(n) + '</h2>' + L.map(function (x) { return '<a class="npi" href="?p=ngu-phap&amp;b=' + esc(x.id) + '"><b>' + esc(x.ten) + '</b><small>' + esc(x.tom) + '</small></a>'; }).join('') + '</section>' : '';
+        }).join('') + '</article>';
+      }
+      main.innerHTML = h;
+    }).catch(function () { NP = null; if (location.search === mine) main.innerHTML = '<div class="basic"><p>Chưa tải được bài ngữ pháp. Thử tải lại trang nhé.</p></div>'; });
   }
   /* ---------- trang luyện câu đúng / sai (?p=loi) ---------- */
   function mix(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
@@ -401,6 +427,7 @@
       h += '<section class="sec"><h2>Học từ mỗi ngày</h2><div class="learn">' +
         '<a class="lt" href="?p=quiz"><span class="li">⚡</span><b>Quiz hôm nay</b><small>' + (qs.done ? '✓ Đã làm: đúng ' + qs.score + '/' + qs.n : '5 câu · khoảng 1 phút') + (qs.streak ? ' · 🔥 ' + qs.streak + ' ngày' : '') + '</small></a>' +
         '<a class="lt" href="?p=loi"><span class="li">✍️</span><b>Câu nào đúng?</b><small>10 câu về lỗi người Việt hay sai, như discuss about, borrow / lend</small></a>' +
+        '<a class="lt" href="?p=ngu-phap"><span class="li">📐</span><b>Ngữ pháp</b><small>Bài ngắn: thì, to V hay V-ing, mạo từ, giới từ…</small></a>' +
         '<a class="lt" href="?p=so-tu"><span class="li">📒</span><b>Sổ từ &amp; flashcard</b><small>' + (st.total ? st.total + ' từ · ' + (st.due ? st.due + ' từ cần ôn' : 'hôm nay ôn xong') : 'Lưu từ để ôn đúng lúc sắp quên') + '</small></a>' +
         '<a class="lt" href="?p=toeic"><span class="li">🎯</span><b>Từ vựng TOEIC</b><small>' + nT + ' chủ đề: văn phòng, du lịch, tài chính…</small></a>' +
         ((window.MD_LOP || []).length ? '<a class="lt" href="?p=lop"><span class="li">📘</span><b>Từ vựng theo bài học</b><small>Lớp TOEIC Pre và TOEIC A, từng bài một</small></a>' : '') +
@@ -421,6 +448,7 @@
     var P = new URLSearchParams(location.search), w = P.get('w'), p = P.get('p'), v = P.get('vi');
     if (LR && v) return LR.vi(v);
     if (p === 'loi') return loiQuiz();
+    if (p === 'ngu-phap') return nguPhap(P.get('b'));
     if (LR && p === 'so-tu') return LR.notebook();
     if (LR && p === 'on-tap') return LR.review(!!P.get('them'));
     if (LR && p === 'quiz') return LR.quiz();

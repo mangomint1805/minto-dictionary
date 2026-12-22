@@ -1,0 +1,1315 @@
+[
+ {
+  "id": "hien-tai-don-va-tiep-dien",
+  "ten": "Hiện tại đơn và hiện tại tiếp diễn",
+  "nhom": "Thì",
+  "tom": "Khi nào nói I work, khi nào nói I am working.",
+  "phan": [
+   {
+    "h": "Hiện tại đơn: thói quen, sự thật",
+    "p": "Dùng cho việc lặp đi lặp lại, sự thật chung hoặc tình trạng ổn định lâu dài. Với he, she, it và danh từ số ít, động từ thêm -s hoặc -es (riêng have thành has, be thành is). Hay gặp cùng always, usually, often, every day.",
+    "ct": "I / you / we / they + V; he / she / it + V-s/es",
+    "ex": [
+     {
+      "en": "She takes the bus to work every day.",
+      "vi": "Ngày nào cô ấy cũng đi xe buýt đi làm."
+     },
+     {
+      "en": "Water boils at 100 degrees Celsius at sea level.",
+      "vi": "Ở mực nước biển, nước sôi ở 100 độ C."
+     }
+    ]
+   },
+   {
+    "h": "Hiện tại tiếp diễn: đang xảy ra hoặc tạm thời",
+    "p": "Dùng cho việc đang diễn ra ngay lúc nói, hoặc việc chỉ kéo dài một thời gian ngắn quanh hiện tại. Hay gặp cùng now, right now, at the moment, this week.",
+    "ct": "am / is / are + V-ing",
+    "ex": [
+     {
+      "en": "Please be quiet. The baby is sleeping.",
+      "vi": "Làm ơn giữ yên lặng. Em bé đang ngủ."
+     },
+     {
+      "en": "I'm staying with my aunt this month.",
+      "vi": "Tháng này mình đang ở tạm nhà dì."
+     }
+    ]
+   },
+   {
+    "h": "Câu phủ định và câu hỏi",
+    "p": "Hiện tại đơn với động từ thường cần do hoặc does, và động từ chính trở về dạng gốc. Hiện tại tiếp diễn chỉ cần thêm not sau be, hoặc đưa be lên trước chủ ngữ.",
+    "ct": "do / does + not + V; am / is / are + not + V-ing",
+    "ex": [
+     {
+      "en": "He doesn't work on Sundays.",
+      "vi": "Anh ấy không làm việc vào Chủ nhật."
+     },
+     {
+      "en": "Are you waiting for someone?",
+      "vi": "Bạn đang đợi ai à?"
+     }
+    ]
+   },
+   {
+    "h": "Lịch trình cố định",
+    "p": "Giờ tàu xe, giờ học, giờ mở cửa thường dùng hiện tại đơn dù việc đó ở tương lai, vì giờ đã định sẵn.",
+    "ex": [
+     {
+      "en": "The train leaves at 7:15 tomorrow morning.",
+      "vi": "Tàu chạy lúc 7 giờ 15 sáng mai."
+     },
+     {
+      "en": "What time does the meeting start this afternoon?",
+      "vi": "Chiều nay mấy giờ cuộc họp bắt đầu?"
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "My brother work in a bank.",
+    "dung": "My brother works in a bank.",
+    "vi": "My brother là số ít nên động từ thêm -s."
+   },
+   {
+    "sai": "She doesn't likes coffee.",
+    "dung": "She doesn't like coffee.",
+    "vi": "Sau doesn't dùng động từ dạng gốc."
+   },
+   {
+    "sai": "Listen! Someone knocks at the door.",
+    "dung": "Listen! Someone is knocking at the door.",
+    "vi": "Việc đang xảy ra ngay lúc nói nên dùng tiếp diễn."
+   },
+   {
+    "sai": "I am usually get up at six.",
+    "dung": "I usually get up at six.",
+    "vi": "Không đặt am trước động từ thường ở hiện tại đơn."
+   }
+  ],
+  "tu": [
+   "do",
+   "be",
+   "always",
+   "usually",
+   "often",
+   "sometimes",
+   "never",
+   "now",
+   "currently",
+   "every",
+   "work",
+   "live"
+  ]
+ },
+ {
+  "id": "qua-khu-don-va-hien-tai-hoan-thanh",
+  "ten": "Quá khứ đơn và hiện tại hoàn thành",
+  "nhom": "Thì",
+  "tom": "Khi nào nói I saw, khi nào nói I have seen.",
+  "phan": [
+   {
+    "h": "Quá khứ đơn: xong rồi, có mốc thời gian",
+    "p": "Dùng khi việc đã kết thúc ở một thời điểm trong quá khứ. Mốc đó có thể nói ra (yesterday, last week, in 2020, two days ago) hoặc người nghe tự hiểu.",
+    "ct": "V-ed hoặc V2; didn't + V; Did + S + V?",
+    "ex": [
+     {
+      "en": "I bought this phone last year.",
+      "vi": "Mình mua cái điện thoại này năm ngoái."
+     },
+     {
+      "en": "Did you see the manager yesterday?",
+      "vi": "Hôm qua bạn có gặp quản lý không?"
+     }
+    ]
+   },
+   {
+    "h": "Hiện tại hoàn thành: còn dính tới bây giờ",
+    "p": "Dùng khi không nói rõ lúc nào, mà quan tâm tới kết quả hoặc trải nghiệm tính tới giờ. Hay gặp cùng ever, never, already, yet, just.",
+    "ct": "have / has + V3",
+    "ex": [
+     {
+      "en": "I've lost my keys, so I can't get in.",
+      "vi": "Mình làm mất chìa khóa rồi nên không vào nhà được."
+     },
+     {
+      "en": "Have you ever been to Da Nang?",
+      "vi": "Bạn đã bao giờ đến Đà Nẵng chưa?"
+     }
+    ]
+   },
+   {
+    "h": "Việc kéo dài tới hiện tại: for và since",
+    "p": "Việc bắt đầu trong quá khứ và vẫn còn thì dùng hiện tại hoàn thành. For đi với khoảng thời gian, since đi với mốc bắt đầu.",
+    "ct": "have / has + V3 + for (khoảng) / since (mốc)",
+    "ex": [
+     {
+      "en": "We have lived here for ten years.",
+      "vi": "Tụi mình sống ở đây được mười năm rồi."
+     },
+     {
+      "en": "She has worked here since 2021.",
+      "vi": "Cô ấy làm ở đây từ năm 2021."
+     }
+    ]
+   },
+   {
+    "h": "Hai câu khác nhau thế nào",
+    "p": "For cũng đi được với quá khứ đơn. Khi đó việc đã chấm dứt. Với just, already, yet, tiếng Anh Mỹ đôi khi dùng quá khứ đơn, nhưng trong bài thi hiện tại hoàn thành vẫn là lựa chọn quen thuộc.",
+    "ex": [
+     {
+      "en": "He worked here for five years.",
+      "vi": "Anh ấy từng làm ở đây năm năm. (Giờ nghỉ rồi.)"
+     },
+     {
+      "en": "He has worked here for five years.",
+      "vi": "Anh ấy làm ở đây được năm năm rồi. (Giờ vẫn làm.)"
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "I have met him yesterday.",
+    "dung": "I met him yesterday.",
+    "vi": "Có mốc đã qua là yesterday nên dùng quá khứ đơn."
+   },
+   {
+    "sai": "She has worked here since three years.",
+    "dung": "She has worked here for three years.",
+    "vi": "Three years là khoảng thời gian nên dùng for."
+   },
+   {
+    "sai": "I didn't went to work on Monday.",
+    "dung": "I didn't go to work on Monday.",
+    "vi": "Sau didn't dùng động từ dạng gốc."
+   },
+   {
+    "sai": "I know her since 2019.",
+    "dung": "I have known her since 2019.",
+    "vi": "Quen từ 2019 tới giờ nên dùng have + V3."
+   }
+  ],
+  "tu": [
+   "have",
+   "ago",
+   "yesterday",
+   "last",
+   "since",
+   "for",
+   "already",
+   "yet",
+   "just",
+   "ever",
+   "never",
+   "recently",
+   "lately"
+  ]
+ },
+ {
+  "id": "qua-khu-tiep-dien-va-qua-khu-hoan-thanh",
+  "ten": "Quá khứ tiếp diễn và quá khứ hoàn thành",
+  "nhom": "Thì",
+  "tom": "Kể chuyện quá khứ: việc nào đang diễn ra, việc nào xong trước.",
+  "phan": [
+   {
+    "h": "Quá khứ tiếp diễn: lúc đó đang làm",
+    "p": "Dùng cho việc đang diễn ra dở dang tại một thời điểm trong quá khứ.",
+    "ct": "was / were + V-ing",
+    "ex": [
+     {
+      "en": "At nine last night, I was doing my homework.",
+      "vi": "Chín giờ tối qua mình đang làm bài tập."
+     },
+     {
+      "en": "What were you doing when I called?",
+      "vi": "Lúc mình gọi bạn đang làm gì?"
+     }
+    ]
+   },
+   {
+    "h": "Đang làm thì có việc chen vào",
+    "p": "Việc dài đang diễn ra thường dùng quá khứ tiếp diễn. Việc ngắn chen vào dùng quá khứ đơn. Hai việc cùng diễn ra song song thì có thể dùng tiếp diễn cho cả hai.",
+    "ct": "thường gặp: while + was/were V-ing; when + quá khứ đơn",
+    "ex": [
+     {
+      "en": "I was cooking when the lights went out.",
+      "vi": "Mình đang nấu ăn thì cúp điện."
+     },
+     {
+      "en": "While she was talking, he was taking notes.",
+      "vi": "Trong lúc cô ấy nói, anh ấy ghi chép."
+     }
+    ]
+   },
+   {
+    "h": "Quá khứ hoàn thành: việc xảy ra trước",
+    "p": "Khi kể hai việc trong quá khứ mà muốn làm rõ việc nào xong trước, việc xảy ra trước dùng had + V3, việc sau dùng quá khứ đơn.",
+    "ct": "had + V3",
+    "ex": [
+     {
+      "en": "The train had left when we got to the station.",
+      "vi": "Khi tụi mình tới ga thì tàu đã chạy rồi."
+     },
+     {
+      "en": "I was hungry because I hadn't eaten breakfast.",
+      "vi": "Mình đói vì trước đó chưa ăn sáng."
+     }
+    ]
+   },
+   {
+    "h": "Khi nào không cần had",
+    "p": "Nếu kể các việc theo đúng thứ tự, hoặc đã có before, after làm rõ thứ tự, quá khứ đơn thường là đủ.",
+    "ex": [
+     {
+      "en": "She locked the door and went home.",
+      "vi": "Cô ấy khóa cửa rồi về nhà."
+     },
+     {
+      "en": "I called him before I left.",
+      "vi": "Mình gọi cho anh ấy trước khi đi."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "I was take a shower when you called.",
+    "dung": "I was taking a shower when you called.",
+    "vi": "Sau was cần V-ing."
+   },
+   {
+    "sai": "When I arrived, the meeting has already started.",
+    "dung": "When I arrived, the meeting had already started.",
+    "vi": "Mốc là lúc arrived trong quá khứ nên dùng had, không dùng has."
+   },
+   {
+    "sai": "They was waiting outside at noon.",
+    "dung": "They were waiting outside at noon.",
+    "vi": "They đi với were."
+   },
+   {
+    "sai": "He had forgot his password, so he couldn't log in.",
+    "dung": "He had forgotten his password, so he couldn't log in.",
+    "vi": "Sau had dùng V3: forget, forgot, forgotten."
+   }
+  ],
+  "tu": [
+   "while",
+   "when",
+   "before",
+   "after",
+   "already",
+   "be",
+   "by",
+   "until"
+  ]
+ },
+ {
+  "id": "will-be-going-to-tuong-lai",
+  "ten": "Will, be going to và hiện tại tiếp diễn cho tương lai",
+  "nhom": "Thì",
+  "tom": "Ba cách nói chuyện tương lai và cách chọn.",
+  "phan": [
+   {
+    "h": "Will: quyết định ngay lúc nói, hứa, đoán",
+    "p": "Dùng khi vừa mới quyết định, khi hứa, đề nghị giúp, hoặc nói điều mình nghĩ sẽ xảy ra. Hay đi sau I think, probably.",
+    "ct": "will + V",
+    "ex": [
+     {
+      "en": "The phone's ringing. I'll get it.",
+      "vi": "Điện thoại reo kìa. Để mình nghe cho."
+     },
+     {
+      "en": "I think prices will go up next year.",
+      "vi": "Mình nghĩ năm sau giá sẽ tăng."
+     }
+    ]
+   },
+   {
+    "h": "Be going to: dự định sẵn, dấu hiệu rõ",
+    "p": "Dùng khi đã định làm từ trước, hoặc khi thấy dấu hiệu trước mắt là việc sắp xảy ra.",
+    "ct": "am / is / are + going to + V",
+    "ex": [
+     {
+      "en": "I'm going to look for a new job this summer.",
+      "vi": "Hè này mình định tìm việc mới."
+     },
+     {
+      "en": "Look at those clouds. It's going to rain.",
+      "vi": "Nhìn mây kìa. Trời sắp mưa rồi."
+     }
+    ]
+   },
+   {
+    "h": "Hiện tại tiếp diễn: đã hẹn, đã sắp xếp",
+    "p": "Dùng cho kế hoạch cá nhân đã chốt, thường đã hẹn người khác hoặc đặt chỗ. Nên có từ chỉ thời gian tương lai để người nghe không hiểu là đang làm.",
+    "ct": "am / is / are + V-ing + thời gian tương lai",
+    "ex": [
+     {
+      "en": "I'm meeting a client at three tomorrow afternoon.",
+      "vi": "Ba giờ chiều mai mình có hẹn gặp khách."
+     },
+     {
+      "en": "They're flying to Seoul on Friday.",
+      "vi": "Thứ Sáu họ bay đi Seoul."
+     }
+    ]
+   },
+   {
+    "h": "Sau when, if, before, after, until",
+    "p": "Khi các từ này mở đầu phần chỉ thời gian hoặc điều kiện, thường dùng hiện tại, không dùng will, dù nói về tương lai. Will nằm ở phần còn lại của câu.",
+    "ct": "when / if + hiện tại, will + V",
+    "ex": [
+     {
+      "en": "I'll call you when I get home.",
+      "vi": "Về tới nhà mình sẽ gọi bạn."
+     },
+     {
+      "en": "If it rains, we'll stay in.",
+      "vi": "Nếu trời mưa, tụi mình sẽ ở nhà."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "I will to help you with the report.",
+    "dung": "I will help you with the report.",
+    "vi": "Sau will là động từ dạng gốc, không có to."
+   },
+   {
+    "sai": "She going to buy a car next month.",
+    "dung": "She is going to buy a car next month.",
+    "vi": "Thiếu be trước going to."
+   },
+   {
+    "sai": "I'll text you when I will arrive.",
+    "dung": "I'll text you when I arrive.",
+    "vi": "Sau when chỉ thời gian tương lai dùng hiện tại đơn."
+   },
+   {
+    "sai": "I'm go to visit my parents this weekend.",
+    "dung": "I'm going to visit my parents this weekend.",
+    "vi": "Cấu trúc là be going to + V."
+   }
+  ],
+  "tu": [
+   "will",
+   "going",
+   "tomorrow",
+   "next",
+   "soon",
+   "probably",
+   "plan",
+   "when",
+   "if",
+   "until",
+   "tonight",
+   "future"
+  ]
+ },
+ {
+  "id": "to-v-v-ing",
+  "ten": "To V hay V-ing?",
+  "nhom": "Động từ",
+  "tom": "Sau động từ này thì dùng to V hay V-ing.",
+  "phan": [
+   {
+    "h": "Động từ + to V",
+    "p": "Nhiều động từ nói về mong muốn, dự định, quyết định đi với to V.",
+    "ct": "want / decide / hope / plan / agree / promise + to V",
+    "ex": [
+     {
+      "en": "I want to learn Japanese.",
+      "vi": "Mình muốn học tiếng Nhật."
+     },
+     {
+      "en": "They decided to cancel the trip.",
+      "vi": "Họ quyết định hủy chuyến đi."
+     }
+    ]
+   },
+   {
+    "h": "Động từ + V-ing",
+    "p": "Một nhóm khác đi với V-ing. Nhóm này nên học thuộc.",
+    "ct": "enjoy / avoid / finish / mind / suggest / consider + V-ing",
+    "ex": [
+     {
+      "en": "I enjoy cooking for my friends.",
+      "vi": "Mình thích nấu ăn cho bạn bè."
+     },
+     {
+      "en": "Have you finished writing the email?",
+      "vi": "Bạn viết email xong chưa?"
+     }
+    ]
+   },
+   {
+    "h": "Sau giới từ dùng V-ing",
+    "p": "Sau in, on, at, of, for, about, without, before, after, nếu theo ngay sau là động từ thì dùng V-ing. Riêng before, after còn đi được với cả câu: before I left. Cẩn thận với look forward to: to ở đây là giới từ.",
+    "ct": "giới từ + V-ing",
+    "ex": [
+     {
+      "en": "She's good at explaining things.",
+      "vi": "Cô ấy giải thích giỏi."
+     },
+     {
+      "en": "I look forward to hearing from you.",
+      "vi": "Mình mong nhận được tin của bạn."
+     }
+    ]
+   },
+   {
+    "h": "Đi được cả hai, nghĩa gần như nhau",
+    "p": "Start, begin, continue, like, love, hate đi được với cả hai và nghĩa thường không khác nhiều.",
+    "ct": "start / like / love + to V hoặc V-ing",
+    "ex": [
+     {
+      "en": "It started to rain.",
+      "vi": "Trời bắt đầu mưa."
+     },
+     {
+      "en": "It started raining.",
+      "vi": "Trời bắt đầu mưa."
+     }
+    ]
+   },
+   {
+    "h": "Đi được cả hai, nghĩa khác nhau",
+    "p": "Remember to V là nhớ để làm, remember V-ing là nhớ đã làm. Stop to V là dừng việc đang làm để làm việc V đó, stop V-ing là thôi không làm nữa.",
+    "ex": [
+     {
+      "en": "Remember to lock the door.",
+      "vi": "Nhớ khóa cửa nhé."
+     },
+     {
+      "en": "I remember locking the door.",
+      "vi": "Mình nhớ là đã khóa cửa rồi."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "I enjoy to read.",
+    "dung": "I enjoy reading.",
+    "vi": "Enjoy đi với V-ing."
+   },
+   {
+    "sai": "She wants learning English.",
+    "dung": "She wants to learn English.",
+    "vi": "Want làm gì thì dùng to V."
+   },
+   {
+    "sai": "Thank you for help me.",
+    "dung": "Thank you for helping me.",
+    "vi": "Sau giới từ for dùng V-ing."
+   },
+   {
+    "sai": "We look forward to see you.",
+    "dung": "We look forward to seeing you.",
+    "vi": "To trong look forward to là giới từ nên theo sau là V-ing."
+   }
+  ],
+  "tu": [
+   "want",
+   "decide",
+   "hope",
+   "plan",
+   "agree",
+   "promise",
+   "refuse",
+   "enjoy",
+   "avoid",
+   "finish",
+   "mind",
+   "suggest",
+   "consider",
+   "start",
+   "begin",
+   "continue",
+   "like",
+   "love",
+   "hate",
+   "remember",
+   "forget",
+   "stop",
+   "try",
+   "regret",
+   "offer",
+   "expect",
+   "manage",
+   "practise"
+  ]
+ },
+ {
+  "id": "dong-tu-khiem-khuyet",
+  "ten": "Động từ khiếm khuyết: can, may, must, should...",
+  "nhom": "Động từ",
+  "tom": "Dùng can, could, may, might, must, should, have to cho đúng nghĩa.",
+  "phan": [
+   {
+    "h": "Quy tắc chung",
+    "p": "Can, could, may, might, must, should đi thẳng với động từ dạng gốc, không thêm -s, không cần do. Have to thì khác: chia như động từ thường.",
+    "ct": "can / could / may / might / must / should + V",
+    "ex": [
+     {
+      "en": "She can speak three languages.",
+      "vi": "Cô ấy nói được ba thứ tiếng."
+     },
+     {
+      "en": "Does he have to work tonight?",
+      "vi": "Tối nay anh ấy có phải làm không?"
+     }
+    ]
+   },
+   {
+    "h": "Khả năng và xin phép",
+    "p": "Can nói khả năng hiện tại. Could nói khả năng chung trong quá khứ, hoặc hỏi lịch sự hơn can. May dùng để xin phép hay cho phép một cách trang trọng.",
+    "ex": [
+     {
+      "en": "I could swim when I was five.",
+      "vi": "Hồi năm tuổi mình đã biết bơi."
+     },
+     {
+      "en": "Could you send me the file, please?",
+      "vi": "Bạn gửi file cho mình được không?"
+     }
+    ]
+   },
+   {
+    "h": "Đoán: có lẽ hoặc chắc chắn",
+    "p": "May, might, could nghĩa là có thể, chưa chắc. Must nghĩa là chắc hẳn, vì có lý do để tin. Đoán là chắc chắn không phải thì thường dùng can't.",
+    "ct": "may / might / could / must / can't + V",
+    "ex": [
+     {
+      "en": "Take an umbrella. It might rain.",
+      "vi": "Mang dù theo đi. Trời có thể mưa đó."
+     },
+     {
+      "en": "You've worked all day. You must be tired.",
+      "vi": "Bạn làm cả ngày rồi. Chắc bạn mệt lắm."
+     }
+    ]
+   },
+   {
+    "h": "Lời khuyên và bắt buộc",
+    "p": "Should là nên. Must và have to là phải. Must hay gặp trong quy định viết hoặc khi người nói thấy cần, have to phổ biến hơn trong lời nói hằng ngày. Quá khứ của phải là had to.",
+    "ct": "should / must / have to + V",
+    "ex": [
+     {
+      "en": "You should see a doctor.",
+      "vi": "Bạn nên đi khám bác sĩ."
+     },
+     {
+      "en": "I had to wait for an hour.",
+      "vi": "Mình đã phải đợi một tiếng."
+     }
+    ]
+   },
+   {
+    "h": "Mustn't khác don't have to",
+    "p": "Mustn't là không được làm. Don't have to là không cần làm, làm hay không cũng được.",
+    "ex": [
+     {
+      "en": "You mustn't park here.",
+      "vi": "Bạn không được đậu xe ở đây."
+     },
+     {
+      "en": "You don't have to pay. It's free.",
+      "vi": "Bạn không cần trả tiền. Miễn phí mà."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "He can plays the guitar.",
+    "dung": "He can play the guitar.",
+    "vi": "Sau can là động từ dạng gốc, không thêm -s."
+   },
+   {
+    "sai": "You should to rest more.",
+    "dung": "You should rest more.",
+    "vi": "Sau should không có to."
+   },
+   {
+    "sai": "I must leave early yesterday.",
+    "dung": "I had to leave early yesterday.",
+    "vi": "Nói phải làm gì trong quá khứ thì dùng had to."
+   },
+   {
+    "sai": "She have to finish it today.",
+    "dung": "She has to finish it today.",
+    "vi": "Have to chia theo chủ ngữ: she has to."
+   }
+  ],
+  "tu": [
+   "can",
+   "could",
+   "may",
+   "might",
+   "must",
+   "should",
+   "have",
+   "ought",
+   "need",
+   "able",
+   "cannot"
+  ]
+ },
+ {
+  "id": "cau-bi-dong",
+  "ten": "Câu bị động",
+  "nhom": "Câu",
+  "tom": "Cách nói cái gì đó được làm hoặc bị làm.",
+  "phan": [
+   {
+    "h": "Cách tạo câu bị động",
+    "p": "Dùng khi muốn nói về người hoặc vật nhận hành động. Đưa người hay vật đó lên đầu câu, sau đó là be + V3. Be chia theo thì và theo chủ ngữ mới.",
+    "ct": "S + be + V3 (+ by ...)",
+    "ex": [
+     {
+      "en": "The report was written by Lan.",
+      "vi": "Bản báo cáo do Lan viết."
+     },
+     {
+      "en": "These phones are made in Vietnam.",
+      "vi": "Mấy cái điện thoại này được sản xuất ở Việt Nam."
+     }
+    ]
+   },
+   {
+    "h": "Be đổi theo thì",
+    "p": "V3 giữ nguyên, chỉ phần be thay đổi.",
+    "ct": "is being V3; has been V3; will be V3; must be V3",
+    "ex": [
+     {
+      "en": "The room is being cleaned.",
+      "vi": "Phòng đang được dọn."
+     },
+     {
+      "en": "All fees must be paid in advance.",
+      "vi": "Mọi khoản phí phải được thanh toán trước."
+     }
+    ]
+   },
+   {
+    "h": "Khi nào bỏ by",
+    "p": "Bỏ by khi không biết ai làm, ai làm cũng rõ rồi, hoặc không quan trọng. Trong thực tế phần lớn câu bị động không có by.",
+    "ex": [
+     {
+      "en": "My bike was stolen last night.",
+      "vi": "Tối qua xe đạp của mình bị trộm."
+     },
+     {
+      "en": "The meeting has been cancelled.",
+      "vi": "Cuộc họp đã bị hủy."
+     }
+    ]
+   },
+   {
+    "h": "Động từ không có bị động",
+    "p": "Chỉ động từ có người hoặc vật nhận hành động mới đổi sang bị động được. Happen, arrive, die, appear không có dạng này, dù tiếng Việt có thể nói bị hay được.",
+    "ex": [
+     {
+      "en": "The accident happened at noon.",
+      "vi": "Tai nạn xảy ra lúc giữa trưa."
+     },
+     {
+      "en": "The package arrived yesterday.",
+      "vi": "Gói hàng tới hôm qua."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "The window broken by the storm last night.",
+    "dung": "The window was broken by the storm last night.",
+    "vi": "Thiếu be. Câu bị động cần be + V3."
+   },
+   {
+    "sai": "The accident was happened yesterday.",
+    "dung": "The accident happened yesterday.",
+    "vi": "Happen không dùng ở bị động."
+   },
+   {
+    "sai": "English is speak in many countries.",
+    "dung": "English is spoken in many countries.",
+    "vi": "Sau be trong câu bị động dùng V3."
+   },
+   {
+    "sai": "The files will sent tomorrow.",
+    "dung": "The files will be sent tomorrow.",
+    "vi": "Sau will cần be rồi mới tới V3."
+   }
+  ],
+  "tu": [
+   "be",
+   "by",
+   "passive",
+   "active",
+   "happen",
+   "make",
+   "build",
+   "write",
+   "steal",
+   "cancel",
+   "deliver",
+   "require"
+  ]
+ },
+ {
+  "id": "make-let-have-get-sb-do",
+  "ten": "Make, let, have, get + người + làm gì",
+  "nhom": "Động từ",
+  "tom": "Nói bắt, cho phép, nhờ hoặc thuyết phục ai làm gì.",
+  "phan": [
+   {
+    "h": "Make và let",
+    "p": "Make là bắt ai làm, hoặc khiến ai đó làm. Let là cho phép, để cho ai làm. Cả hai đi với động từ dạng gốc, không có to.",
+    "ct": "make / let + người + V",
+    "ex": [
+     {
+      "en": "My boss made me redo the report.",
+      "vi": "Sếp bắt mình làm lại báo cáo."
+     },
+     {
+      "en": "My parents let me stay out late.",
+      "vi": "Ba mẹ cho mình đi chơi khuya."
+     }
+    ]
+   },
+   {
+    "h": "Have và get",
+    "p": "Have là nhờ hoặc giao cho ai làm. Get là nhờ được, thuyết phục được ai làm. Have đi với động từ gốc, còn get đi với to V.",
+    "ct": "have + người + V; get + người + to V",
+    "ex": [
+     {
+      "en": "I'll have my assistant call you.",
+      "vi": "Tôi sẽ bảo trợ lý gọi cho bạn."
+     },
+     {
+      "en": "I got my brother to fix my laptop.",
+      "vi": "Mình nhờ được anh trai sửa laptop."
+     }
+    ]
+   },
+   {
+    "h": "Nhờ người khác làm cho mình",
+    "p": "Khi muốn nói vật gì được làm, không cần nói ai làm, dùng have hoặc get + vật + V3. Get thân mật hơn một chút.",
+    "ct": "have / get + vật + V3",
+    "ex": [
+     {
+      "en": "I had my hair cut yesterday.",
+      "vi": "Hôm qua mình đi cắt tóc."
+     },
+     {
+      "en": "We need to get the car repaired.",
+      "vi": "Tụi mình cần đem xe đi sửa."
+     }
+    ]
+   },
+   {
+    "h": "Help, allow và make ở bị động",
+    "p": "Help đi được với V hoặc to V. Allow cũng là cho phép nhưng cần to V. Khi make đổi sang bị động thì phải có to.",
+    "ct": "help + người + (to) V; allow + người + to V; be made to V",
+    "ex": [
+     {
+      "en": "She helped me find a flat.",
+      "vi": "Cô ấy giúp mình tìm căn hộ."
+     },
+     {
+      "en": "We were made to wait outside.",
+      "vi": "Tụi mình bị bắt đợi ở ngoài."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "The film made me to cry.",
+    "dung": "The film made me cry.",
+    "vi": "Make + người + động từ gốc, không có to."
+   },
+   {
+    "sai": "Let me to explain.",
+    "dung": "Let me explain.",
+    "vi": "Let + người + động từ gốc, không có to."
+   },
+   {
+    "sai": "I got him check the figures.",
+    "dung": "I got him to check the figures.",
+    "vi": "Get + người + to V."
+   },
+   {
+    "sai": "I had my car wash this morning.",
+    "dung": "I had my car washed this morning.",
+    "vi": "Xe được rửa nên dùng V3."
+   }
+  ],
+  "tu": [
+   "make",
+   "let",
+   "have",
+   "get",
+   "help",
+   "allow",
+   "force",
+   "permit",
+   "persuade",
+   "ask",
+   "cause"
+  ]
+ },
+ {
+  "id": "dong-tu-khong-tiep-dien",
+  "ten": "Động từ thường không dùng tiếp diễn",
+  "nhom": "Động từ",
+  "tom": "Vì sao nói I know mà không nói I am knowing.",
+  "phan": [
+   {
+    "h": "Động từ chỉ trạng thái là gì",
+    "p": "Có những động từ tả trạng thái, không phải hành động: biết, thích, cần, thuộc về. Chúng thường dùng thì đơn, kể cả khi nói về ngay bây giờ.",
+    "ex": [
+     {
+      "en": "I know the answer.",
+      "vi": "Mình biết câu trả lời."
+     },
+     {
+      "en": "I need some help right now.",
+      "vi": "Mình đang cần giúp ngay bây giờ."
+     }
+    ]
+   },
+   {
+    "h": "Các nhóm hay gặp",
+    "p": "Suy nghĩ: know, believe, understand, remember. Cảm xúc: like, love, hate, want, prefer. Sở hữu: have, own, belong. Khác: need, seem, cost, contain.",
+    "ex": [
+     {
+      "en": "This bag belongs to Mai.",
+      "vi": "Cái túi này của Mai."
+     },
+     {
+      "en": "The box contains twelve bottles.",
+      "vi": "Thùng này có mười hai chai."
+     }
+    ]
+   },
+   {
+    "h": "Có động từ dùng được cả hai",
+    "p": "Think, have, see, taste, smell có thêm nghĩa hành động. Với nghĩa đó, tiếp diễn là bình thường.",
+    "ct": "think = cho rằng (đơn); think = đang suy nghĩ (tiếp diễn)",
+    "ex": [
+     {
+      "en": "I think it's too expensive.",
+      "vi": "Mình thấy nó mắc quá."
+     },
+     {
+      "en": "I'm thinking about changing jobs.",
+      "vi": "Mình đang nghĩ tới chuyện đổi việc."
+     }
+    ]
+   },
+   {
+    "h": "Ngoại lệ khi nói chuyện",
+    "p": "Trong lời nói thân mật, đôi khi người bản xứ dùng tiếp diễn với love, want, hope để nhấn cảm giác lúc này hoặc nói nhẹ hơn. Trong bài thi và văn viết, bạn cứ dùng thì đơn cho chắc.",
+    "ex": [
+     {
+      "en": "I'm loving this weather.",
+      "vi": "Mình đang mê thời tiết này ghê."
+     },
+     {
+      "en": "I love this song.",
+      "vi": "Mình thích bài này lắm."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "I am knowing his name.",
+    "dung": "I know his name.",
+    "vi": "Know không dùng tiếp diễn."
+   },
+   {
+    "sai": "She is having a car.",
+    "dung": "She has a car.",
+    "vi": "Have nghĩa là có thì dùng thì đơn."
+   },
+   {
+    "sai": "This laptop is belonging to my sister.",
+    "dung": "This laptop belongs to my sister.",
+    "vi": "Belong không dùng tiếp diễn."
+   },
+   {
+    "sai": "I am needing a new phone.",
+    "dung": "I need a new phone.",
+    "vi": "Need dùng thì đơn, kể cả khi nói về lúc này."
+   }
+  ],
+  "tu": [
+   "know",
+   "believe",
+   "understand",
+   "remember",
+   "like",
+   "love",
+   "hate",
+   "want",
+   "prefer",
+   "have",
+   "own",
+   "belong",
+   "need",
+   "seem",
+   "cost",
+   "contain",
+   "think",
+   "see",
+   "taste",
+   "smell",
+   "mean"
+  ]
+ },
+ {
+  "id": "used-to-be-used-to-get-used-to",
+  "ten": "Used to, be used to và get used to",
+  "nhom": "Động từ",
+  "tom": "Phân biệt ngày xưa hay làm, đã quen và đang dần quen.",
+  "phan": [
+   {
+    "h": "Used to + V: ngày xưa hay, giờ hết rồi",
+    "p": "Nói thói quen hoặc tình trạng trong quá khứ mà nay không còn. Không dùng cho hiện tại. Thói quen hiện tại thì dùng usually.",
+    "ct": "used to + V",
+    "ex": [
+     {
+      "en": "I used to smoke, but I quit last year.",
+      "vi": "Hồi trước mình hút thuốc, năm ngoái bỏ rồi."
+     },
+     {
+      "en": "There used to be a cinema here.",
+      "vi": "Ngày xưa ở đây có rạp phim."
+     }
+    ]
+   },
+   {
+    "h": "Phủ định và câu hỏi",
+    "p": "Khi có did hoặc didn't, dạng chuẩn là use to, không có d. Thỉnh thoảng bạn vẫn gặp didn't used to, nhưng trong bài thi nên tránh.",
+    "ct": "didn't use to + V; Did + S + use to + V?",
+    "ex": [
+     {
+      "en": "I didn't use to like fish.",
+      "vi": "Hồi trước mình không thích cá."
+     },
+     {
+      "en": "Did you use to live in Hue?",
+      "vi": "Trước đây bạn sống ở Huế hả?"
+     }
+    ]
+   },
+   {
+    "h": "Be used to: đã quen",
+    "p": "Nói rằng việc gì không còn lạ hay khó với mình. To ở đây là giới từ, nên sau nó là danh từ hoặc V-ing.",
+    "ct": "be used to + danh từ / V-ing",
+    "ex": [
+     {
+      "en": "I'm used to getting up early.",
+      "vi": "Mình quen dậy sớm rồi."
+     },
+     {
+      "en": "She isn't used to spicy food.",
+      "vi": "Cô ấy không quen đồ cay."
+     }
+    ]
+   },
+   {
+    "h": "Get used to: dần quen",
+    "p": "Nói quá trình chuyển từ lạ sang quen. Theo sau cũng là danh từ hoặc V-ing.",
+    "ct": "get used to + danh từ / V-ing",
+    "ex": [
+     {
+      "en": "You'll get used to the noise.",
+      "vi": "Rồi bạn sẽ quen với tiếng ồn thôi."
+     },
+     {
+      "en": "He's getting used to working at night.",
+      "vi": "Anh ấy đang dần quen làm đêm."
+     }
+    ]
+   },
+   {
+    "h": "Đừng nhầm với be used to V",
+    "p": "Khi be used to đi với động từ gốc, nó thường là câu bị động của use: được dùng để làm gì.",
+    "ct": "vật + be used to + V",
+    "ex": [
+     {
+      "en": "This tool is used to open cans.",
+      "vi": "Dụng cụ này được dùng để mở lon."
+     },
+     {
+      "en": "The money was used to buy books.",
+      "vi": "Số tiền đó được dùng để mua sách."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "I used to playing football at school.",
+    "dung": "I used to play football at school.",
+    "vi": "Used to nói về ngày xưa đi với động từ gốc."
+   },
+   {
+    "sai": "I'm used to drive on the left.",
+    "dung": "I'm used to driving on the left.",
+    "vi": "Be used to nghĩa là đã quen thì đi với danh từ hoặc V-ing."
+   },
+   {
+    "sai": "I use to walk to school when I was a child.",
+    "dung": "I used to walk to school when I was a child.",
+    "vi": "Câu khẳng định nói về ngày xưa phải viết used to, có d."
+   }
+  ],
+  "tu": [
+   "use",
+   "used",
+   "usually",
+   "accustomed",
+   "habit",
+   "familiar"
+  ]
+ },
+ {
+  "id": "cum-dong-tu-tach-duoc",
+  "ten": "Cụm động từ tách được và không tách được",
+  "nhom": "Động từ",
+  "tom": "Khi nào nói turn it off, khi nào nói look after it.",
+  "phan": [
+   {
+    "h": "Loại tách được",
+    "p": "Với loại này, danh từ có thể đứng sau cả cụm hoặc đứng ở giữa. Hai cách nghĩa như nhau.",
+    "ct": "turn off the light = turn the light off",
+    "ex": [
+     {
+      "en": "Please turn off the light.",
+      "vi": "Làm ơn tắt đèn."
+     },
+     {
+      "en": "Please turn the light off.",
+      "vi": "Làm ơn tắt đèn."
+     }
+    ]
+   },
+   {
+    "h": "It, them, me phải đứng giữa",
+    "p": "Với loại tách được, các từ ngắn như it, them, him, her, me, us phải đứng giữa động từ và phần đi kèm.",
+    "ct": "động từ + it / them + off / up / on ...",
+    "ex": [
+     {
+      "en": "Your coat is on the floor. Pick it up.",
+      "vi": "Áo khoác của bạn nằm dưới sàn kìa. Nhặt nó lên đi."
+     },
+     {
+      "en": "I'll call you back in five minutes.",
+      "vi": "Năm phút nữa mình gọi lại cho bạn."
+     }
+    ]
+   },
+   {
+    "h": "Loại không tách được",
+    "p": "Với loại này, danh từ và cả it, them đều đứng sau cả cụm.",
+    "ct": "look after / look for / run into / get over + danh từ / it / them",
+    "ex": [
+     {
+      "en": "Who looks after the children?",
+      "vi": "Ai trông bọn trẻ?"
+     },
+     {
+      "en": "I lost my ring and I'm still looking for it.",
+      "vi": "Mình mất cái nhẫn và vẫn đang tìm nó."
+     }
+    ]
+   },
+   {
+    "h": "Cụm ba từ và cụm đứng một mình",
+    "p": "Phần lớn cụm ba từ như look forward to, run out of, put up with không tách. Một số cụm như wake up, break down có thể đứng một mình, không cần danh từ theo sau.",
+    "ex": [
+     {
+      "en": "We've run out of milk.",
+      "vi": "Nhà mình hết sữa rồi."
+     },
+     {
+      "en": "My car broke down on the way here.",
+      "vi": "Xe mình bị hư giữa đường tới đây."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "The TV is too loud. Turn off it.",
+    "dung": "The TV is too loud. Turn it off.",
+    "vi": "Turn off tách được nên it phải đứng giữa."
+   },
+   {
+    "sai": "Can you look my cat after?",
+    "dung": "Can you look after my cat?",
+    "vi": "Look after không tách được."
+   },
+   {
+    "sai": "Here's the form. Please fill in it.",
+    "dung": "Here's the form. Please fill it in.",
+    "vi": "Fill in tách được nên it phải đứng giữa."
+   }
+  ],
+  "tu": [
+   "turn",
+   "pick",
+   "put",
+   "look",
+   "take",
+   "call",
+   "fill",
+   "run",
+   "get",
+   "give",
+   "wake",
+   "break",
+   "throw",
+   "write",
+   "bring",
+   "try",
+   "set"
+  ]
+ },
+ {
+  "id": "dong-tu-hai-tan-ngu",
+  "ten": "Động từ + hai tân ngữ",
+  "nhom": "Động từ",
+  "tom": "Give me the book hay give the book to me, và khi nào dùng to, for.",
+  "phan": [
+   {
+    "h": "Người trước, vật sau",
+    "p": "Một số động từ như give, send, show, buy có thể đi liền với người nhận rồi tới vật. Kiểu này không cần to hay for.",
+    "ct": "V + người + vật",
+    "ex": [
+     {
+      "en": "She gave me a ticket.",
+      "vi": "Cô ấy cho mình một tấm vé."
+     },
+     {
+      "en": "I'll send you the details tonight.",
+      "vi": "Tối nay mình gửi bạn thông tin chi tiết."
+     }
+    ]
+   },
+   {
+    "h": "Vật trước, thêm to",
+    "p": "Khi đặt vật trước thì cần giới từ trước người. To dùng khi đồ hoặc thông tin được chuyển tới ai: give, send, show, lend, offer, teach, tell.",
+    "ct": "V + vật + to + người",
+    "ex": [
+     {
+      "en": "He lent his bike to a friend.",
+      "vi": "Anh ấy cho một người bạn mượn xe đạp."
+     },
+     {
+      "en": "Please send the invoice to our office.",
+      "vi": "Vui lòng gửi hóa đơn tới văn phòng chúng tôi."
+     }
+    ]
+   },
+   {
+    "h": "Vật trước, thêm for",
+    "p": "For dùng khi làm hoặc kiếm cái gì cho ai: buy, make, get, cook, find, book.",
+    "ct": "V + vật + for + người",
+    "ex": [
+     {
+      "en": "I bought a cake for my mum.",
+      "vi": "Mình mua bánh cho mẹ."
+     },
+     {
+      "en": "Can you book a table for us?",
+      "vi": "Bạn đặt bàn cho tụi mình được không?"
+     }
+    ]
+   },
+   {
+    "h": "Khi vật là it hoặc them",
+    "p": "Khi vật là it hoặc them, cách tự nhiên và an toàn nhất là đặt nó trước rồi thêm to hoặc for.",
+    "ct": "V + it / them + to / for + người",
+    "ex": [
+     {
+      "en": "Give it to me.",
+      "vi": "Đưa nó cho mình."
+     },
+     {
+      "en": "These shoes are nice. I'll buy them for you.",
+      "vi": "Đôi giày này đẹp. Mình sẽ mua cho bạn."
+     }
+    ]
+   },
+   {
+    "h": "Động từ không theo kiểu này",
+    "p": "Explain, describe, suggest, say cần to trước người, không đặt người ngay sau động từ. Nếu vật dài, có thể đặt to + người lên trước.",
+    "ct": "explain / describe / suggest / say + vật + to + người",
+    "ex": [
+     {
+      "en": "She explained the rules to us.",
+      "vi": "Cô ấy giải thích luật cho tụi mình."
+     },
+     {
+      "en": "He didn't say anything to me.",
+      "vi": "Anh ấy không nói gì với mình cả."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "Please explain me this word.",
+    "dung": "Please explain this word to me.",
+    "vi": "Explain không đi liền với người. Cần to trước người."
+   },
+   {
+    "sai": "He gave to me a present.",
+    "dung": "He gave me a present.",
+    "vi": "Người đứng ngay sau give thì không có to."
+   },
+   {
+    "sai": "I bought a gift to my sister.",
+    "dung": "I bought a gift for my sister.",
+    "vi": "Mua cho ai thì dùng for."
+   },
+   {
+    "sai": "She said me the truth.",
+    "dung": "She told me the truth.",
+    "vi": "Nói cho ai biết thì dùng tell + người."
+   }
+  ],
+  "tu": [
+   "give",
+   "send",
+   "show",
+   "lend",
+   "offer",
+   "teach",
+   "tell",
+   "buy",
+   "make",
+   "get",
+   "cook",
+   "find",
+   "book",
+   "bring",
+   "pass",
+   "explain",
+   "describe",
+   "suggest",
+   "say",
+   "pay"
+  ]
+ }
+]

@@ -1,0 +1,1263 @@
+[
+ {
+  "id": "danh-tu-dem-duoc",
+  "ten": "Danh từ đếm được và không đếm được",
+  "nhom": "Danh từ và mạo từ",
+  "tom": "Biết danh từ nào thêm được a/an và -s, danh từ nào thì không.",
+  "phan": [
+   {
+    "h": "Danh từ đếm được",
+    "p": "Là thứ đếm được từng cái: một cái, hai cái. Có dạng số ít và số nhiều. Khi ở số ít, nó thường cần một từ đứng trước như a, the, my, this, không đứng trơ một mình.",
+    "ct": "a / an / the / my + danh từ số ít; danh từ số nhiều có thể đứng một mình",
+    "ex": [
+     {
+      "en": "I have a meeting at nine.",
+      "vi": "Mình có một cuộc họp lúc chín giờ."
+     },
+     {
+      "en": "We need two new desks.",
+      "vi": "Chúng tôi cần hai cái bàn làm việc mới."
+     }
+    ]
+   },
+   {
+    "h": "Danh từ không đếm được",
+    "p": "Là thứ tiếng Anh coi như một khối, không tách từng cái. Thường không dùng a/an, không thêm -s, và động từ chia số ít. Nhiều từ tiếng Việt đếm được nhưng tiếng Anh thì không, nên học thuộc: information, advice, furniture, equipment, luggage, homework, news, research.",
+    "ct": "danh từ không đếm được + động từ số ít",
+    "ex": [
+     {
+      "en": "The information is on our website.",
+      "vi": "Thông tin có trên trang web của chúng tôi."
+     },
+     {
+      "en": "This equipment is very expensive.",
+      "vi": "Thiết bị này rất đắt."
+     }
+    ]
+   },
+   {
+    "h": "Muốn đếm thì làm sao?",
+    "p": "Thêm một cụm chỉ đơn vị ở trước. Khi có nhiều, chỉ thêm -s vào từ chỉ đơn vị.",
+    "ct": "a piece of / two pieces of + danh từ không đếm được",
+    "ex": [
+     {
+      "en": "Let me give you a piece of advice.",
+      "vi": "Để mình cho bạn một lời khuyên."
+     },
+     {
+      "en": "She bought two bottles of water.",
+      "vi": "Cô ấy mua hai chai nước."
+     }
+    ]
+   },
+   {
+    "h": "Một từ có cả hai cách dùng",
+    "p": "Có từ đếm được ở nghĩa này nhưng không đếm được ở nghĩa khác. Hãy nhìn nghĩa trong câu, đừng chỉ nhớ mặt từ.",
+    "ex": [
+     {
+      "en": "I don't have much experience in sales.",
+      "vi": "Mình không có nhiều kinh nghiệm bán hàng."
+     },
+     {
+      "en": "The trip was a wonderful experience.",
+      "vi": "Chuyến đi là một trải nghiệm tuyệt vời."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "She gave me some useful advices.",
+    "dung": "She gave me some useful advice.",
+    "vi": "advice không đếm được nên không thêm -s."
+   },
+   {
+    "sai": "I need an information about the course.",
+    "dung": "I need some information about the course.",
+    "vi": "information không đếm được nên không dùng an."
+   },
+   {
+    "sai": "We bought new furnitures for the office.",
+    "dung": "We bought new furniture for the office.",
+    "vi": "furniture không có dạng số nhiều."
+   },
+   {
+    "sai": "He works in bank.",
+    "dung": "He works in a bank.",
+    "vi": "bank đếm được, ở số ít cần có a hoặc the đứng trước."
+   }
+  ],
+  "tu": [
+   "information",
+   "advice",
+   "furniture",
+   "equipment",
+   "luggage",
+   "baggage",
+   "homework",
+   "news",
+   "research",
+   "knowledge",
+   "money",
+   "experience",
+   "piece",
+   "water",
+   "traffic",
+   "work",
+   "machinery",
+   "progress",
+   "feedback",
+   "staff",
+   "paper",
+   "time",
+   "bread"
+  ]
+ },
+ {
+  "id": "mao-tu-a-an-the",
+  "ten": "A, an, the hay không dùng gì?",
+  "nhom": "Danh từ và mạo từ",
+  "tom": "Chọn a, an, the hoặc để trống trước danh từ.",
+  "phan": [
+   {
+    "h": "A và an: một cái bất kỳ",
+    "p": "Dùng trước danh từ đếm được số ít, khi người nghe chưa biết là cái nào, hoặc khi nói nghề nghiệp. Chọn a hay an theo âm đầu của từ đứng ngay sau, không theo chữ viết: an hour (h câm), a university (đọc là /juː/).",
+    "ct": "a + âm phụ âm; an + âm nguyên âm",
+    "ex": [
+     {
+      "en": "My sister is an engineer.",
+      "vi": "Chị mình là kỹ sư."
+     },
+     {
+      "en": "The flight takes an hour.",
+      "vi": "Chuyến bay mất một tiếng."
+     }
+    ]
+   },
+   {
+    "h": "The: cả hai cùng biết là cái nào",
+    "p": "Dùng khi thứ đó đã được nhắc tới, chỉ có một trong hoàn cảnh đó, hoặc có phần phía sau nói rõ là cái nào. The đi được với danh từ số ít, số nhiều và không đếm được.",
+    "ct": "the + danh từ đã xác định",
+    "ex": [
+     {
+      "en": "I bought a shirt, but the shirt was too small.",
+      "vi": "Mình mua một cái áo, nhưng cái áo đó chật quá."
+     },
+     {
+      "en": "The report on your desk is mine.",
+      "vi": "Bản báo cáo trên bàn bạn là của mình."
+     }
+    ]
+   },
+   {
+    "h": "Không dùng mạo từ: nói chung chung",
+    "p": "Khi nói về cả loại nói chung, để trống trước danh từ số nhiều và danh từ không đếm được. Tên người, đa số tên nước và thành phố cũng thường không có the, nhưng có ngoại lệ như the United States, the Philippines.",
+    "ct": "không mạo từ + danh từ số nhiều / không đếm được",
+    "ex": [
+     {
+      "en": "Cats sleep a lot.",
+      "vi": "Mèo ngủ rất nhiều."
+     },
+     {
+      "en": "She lives in Vietnam.",
+      "vi": "Cô ấy sống ở Việt Nam."
+     }
+    ]
+   },
+   {
+    "h": "Vài cụm nên thuộc",
+    "p": "The thường đi với so sánh nhất, số thứ tự và nhạc cụ. Một số cụm quen thuộc thì để trống: go to work, go to bed, at home, by bus, have lunch.",
+    "ex": [
+     {
+      "en": "This is the cheapest hotel in the city.",
+      "vi": "Đây là khách sạn rẻ nhất thành phố."
+     },
+     {
+      "en": "I usually go to work by bus.",
+      "vi": "Mình thường đi làm bằng xe buýt."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "He is teacher.",
+    "dung": "He is a teacher.",
+    "vi": "Nói nghề nghiệp của một người thì cần a hoặc an."
+   },
+   {
+    "sai": "She waited for a hour.",
+    "dung": "She waited for an hour.",
+    "vi": "hour có h câm, bắt đầu bằng âm nguyên âm nên dùng an."
+   },
+   {
+    "sai": "I go to the work at eight every day.",
+    "dung": "I go to work at eight every day.",
+    "vi": "go to work là cụm cố định, không có the."
+   },
+   {
+    "sai": "The life is short.",
+    "dung": "Life is short.",
+    "vi": "Nói về cuộc sống nói chung thì không dùng the."
+   }
+  ],
+  "tu": [
+   "a",
+   "an",
+   "the",
+   "hour",
+   "university",
+   "only",
+   "same",
+   "first",
+   "engineer",
+   "sun",
+   "work",
+   "bed",
+   "home",
+   "lunch",
+   "breakfast",
+   "hospital",
+   "school",
+   "internet",
+   "life"
+  ]
+ },
+ {
+  "id": "so-nhieu-hoa-hop-chu-vi",
+  "ten": "Số nhiều và chia động từ theo chủ ngữ",
+  "nhom": "Danh từ và mạo từ",
+  "tom": "Viết đúng dạng số nhiều và biết khi nào động từ thêm -s, khi nào không.",
+  "phan": [
+   {
+    "h": "Cách viết số nhiều",
+    "p": "Đa số thêm -s. Từ tận cùng bằng s, x, ch, sh thường thêm -es. Phụ âm + y đổi thành -ies. Một số từ có dạng riêng phải học thuộc: man/men, woman/women, child/children, person/people, foot/feet.",
+    "ct": "report → reports; box → boxes; company → companies",
+    "ex": [
+     {
+      "en": "Two companies are interested in the plan.",
+      "vi": "Hai công ty quan tâm đến kế hoạch này."
+     },
+     {
+      "en": "The children are playing outside.",
+      "vi": "Bọn trẻ đang chơi ở ngoài."
+     }
+    ]
+   },
+   {
+    "h": "Chủ ngữ số ít hay số nhiều",
+    "p": "Ở hiện tại đơn, chủ ngữ số ít (he, she, it, một người, một vật) thì động từ thêm -s/-es. Chủ ngữ số nhiều và I, you thì động từ để nguyên. Nhớ ngược nhau: danh từ có s thì động từ thường không có s.",
+    "ct": "The manager works; The managers work",
+    "ex": [
+     {
+      "en": "The store opens at ten.",
+      "vi": "Cửa hàng mở cửa lúc mười giờ."
+     },
+     {
+      "en": "The stores open at ten.",
+      "vi": "Các cửa hàng mở cửa lúc mười giờ."
+     }
+    ]
+   },
+   {
+    "h": "Đừng để cụm ở giữa đánh lừa",
+    "p": "Tìm danh từ chính rồi mới chia. Cụm bắt đầu bằng of, in, for, with ở giữa thường không quyết định động từ. Riêng a lot of, some of, most of, all of thì nhìn danh từ sau of: most of the rooms are, most of the work is. Bẫy này rất hay gặp trong TOEIC Part 5.",
+    "ct": "danh từ chính + (of / in / with ...) + động từ theo danh từ chính",
+    "ex": [
+     {
+      "en": "The list of new products is ready.",
+      "vi": "Danh sách sản phẩm mới đã sẵn sàng."
+     },
+     {
+      "en": "The rooms on this floor are empty.",
+      "vi": "Các phòng ở tầng này đang trống."
+     }
+    ]
+   },
+   {
+    "h": "Mấy trường hợp hay nhầm",
+    "p": "Each, every, everyone, someone, nobody đi với động từ số ít. A number of (nhiều) đi với động từ số nhiều, còn the number of (số lượng) đi với động từ số ít. News nhìn như số nhiều nhưng là số ít; people và police thì đi với động từ số nhiều.",
+    "ct": "a number of + danh từ số nhiều + động từ số nhiều; the number of + danh từ số nhiều + động từ số ít",
+    "ex": [
+     {
+      "en": "Every employee has a key card.",
+      "vi": "Mỗi nhân viên đều có một thẻ từ."
+     },
+     {
+      "en": "The number of visitors is increasing.",
+      "vi": "Số lượng khách tham quan đang tăng."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "My brother work in a hotel.",
+    "dung": "My brother works in a hotel.",
+    "vi": "Chủ ngữ là một người nên động từ hiện tại đơn thêm -s."
+   },
+   {
+    "sai": "Everyone are ready.",
+    "dung": "Everyone is ready.",
+    "vi": "everyone nghĩa là mọi người nhưng chia động từ số ít."
+   },
+   {
+    "sai": "The price of these tickets are too high.",
+    "dung": "The price of these tickets is too high.",
+    "vi": "Danh từ chính là price (số ít), không phải tickets."
+   },
+   {
+    "sai": "There are three woman in my team.",
+    "dung": "There are three women in my team.",
+    "vi": "Số nhiều của woman là women."
+   }
+  ],
+  "tu": [
+   "every",
+   "each",
+   "everyone",
+   "everybody",
+   "someone",
+   "nobody",
+   "number",
+   "news",
+   "people",
+   "person",
+   "child",
+   "man",
+   "woman",
+   "foot",
+   "police",
+   "company",
+   "be",
+   "have",
+   "do",
+   "nothing",
+   "anyone"
+  ]
+ },
+ {
+  "id": "some-any-much-many",
+  "ten": "Some, any, much, many, a lot of, few, little",
+  "nhom": "Danh từ và mạo từ",
+  "tom": "Chọn đúng từ chỉ số lượng theo danh từ và theo loại câu.",
+  "phan": [
+   {
+    "h": "Some và any",
+    "p": "Cả hai đi với danh từ số nhiều và không đếm được. Some thường ở câu khẳng định, any thường ở câu phủ định và câu hỏi. Khi mời hoặc xin thứ gì, ta hay dùng some trong câu hỏi. Any trong câu khẳng định có nghĩa là bất kỳ, lúc đó đi được cả với danh từ số ít: any day.",
+    "ct": "some / any + danh từ số nhiều / không đếm được",
+    "ex": [
+     {
+      "en": "I have some questions, but I don't have any answers.",
+      "vi": "Mình có vài câu hỏi nhưng không có câu trả lời nào."
+     },
+     {
+      "en": "Would you like some coffee?",
+      "vi": "Bạn uống chút cà phê nhé?"
+     }
+    ]
+   },
+   {
+    "h": "Much, many và a lot of",
+    "p": "Many đi với danh từ đếm được số nhiều, much đi với danh từ không đếm được. A lot of dùng được cho cả hai. Trong câu khẳng định khi nói chuyện, a lot of tự nhiên hơn much.",
+    "ct": "many + số nhiều; much + không đếm được; a lot of + cả hai",
+    "ex": [
+     {
+      "en": "How many people are coming?",
+      "vi": "Có bao nhiêu người sẽ đến?"
+     },
+     {
+      "en": "We don't have much time.",
+      "vi": "Chúng ta không có nhiều thời gian."
+     }
+    ]
+   },
+   {
+    "h": "A few / few và a little / little",
+    "p": "Few đi với danh từ số nhiều, little đi với danh từ không đếm được. Có a thì nghĩa là có một ít, thường là đủ dùng. Không có a thì nghĩa là rất ít, gần như không có, nghe tiêu cực.",
+    "ct": "(a) few + số nhiều; (a) little + không đếm được",
+    "ex": [
+     {
+      "en": "I have a few friends here, so I'm not lonely.",
+      "vi": "Mình có vài người bạn ở đây nên không cô đơn."
+     },
+     {
+      "en": "There is little hope of finding it.",
+      "vi": "Gần như không còn hy vọng tìm ra nó."
+     }
+    ]
+   },
+   {
+    "h": "Mẹo làm bài",
+    "p": "Nhìn danh từ phía sau trước. Danh từ số nhiều thì loại much, little. Danh từ không đếm được thì loại many, few. Sau đó mới xét nghĩa. Lưu ý few và little còn có dạng so sánh: fewer + số nhiều, less + không đếm được.",
+    "ex": [
+     {
+      "en": "Fewer customers came this week.",
+      "vi": "Tuần này ít khách đến hơn."
+     },
+     {
+      "en": "This machine uses less energy.",
+      "vi": "Cái máy này dùng ít năng lượng hơn."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "I don't have some money.",
+    "dung": "I don't have any money.",
+    "vi": "Câu phủ định kiểu không có chút nào thì dùng any."
+   },
+   {
+    "sai": "How much employees work here?",
+    "dung": "How many employees work here?",
+    "vi": "employees là danh từ số nhiều nên dùng many."
+   },
+   {
+    "sai": "There is many traffic this morning.",
+    "dung": "There is a lot of traffic this morning.",
+    "vi": "traffic không đếm được nên không đi với many."
+   },
+   {
+    "sai": "Please add a few sugar.",
+    "dung": "Please add a little sugar.",
+    "vi": "sugar không đếm được nên dùng a little."
+   }
+  ],
+  "tu": [
+   "some",
+   "any",
+   "much",
+   "many",
+   "lot",
+   "few",
+   "little",
+   "less",
+   "plenty",
+   "several",
+   "enough",
+   "no",
+   "none",
+   "more",
+   "most",
+   "all"
+  ]
+ },
+ {
+  "id": "dai-tu-tinh-tu-so-huu",
+  "ten": "Đại từ và tính từ sở hữu",
+  "nhom": "Danh từ và mạo từ",
+  "tom": "Phân biệt I, me, my, mine, myself và chọn đúng theo vị trí trong câu.",
+  "phan": [
+   {
+    "h": "Làm chủ ngữ hay tân ngữ",
+    "p": "Đứng trước động từ, làm người thực hiện, thì dùng I, you, he, she, it, we, they. Đứng sau động từ hoặc sau giới từ (for, with, to...) thì dùng me, you, him, her, it, us, them.",
+    "ct": "I / he / she / we / they + động từ + me / him / her / us / them",
+    "ex": [
+     {
+      "en": "She called me yesterday.",
+      "vi": "Hôm qua cô ấy gọi cho mình."
+     },
+     {
+      "en": "This gift is for him.",
+      "vi": "Món quà này dành cho anh ấy."
+     }
+    ]
+   },
+   {
+    "h": "My hay mine",
+    "p": "My, your, his, her, its, our, their luôn cần danh từ phía sau. Mine, yours, his, hers, ours, theirs đứng một mình, thay cho cả cụm, sau nó không có danh từ nữa.",
+    "ct": "my + danh từ; mine = my + danh từ đã biết",
+    "ex": [
+     {
+      "en": "Their office is bigger than ours.",
+      "vi": "Văn phòng của họ lớn hơn của chúng tôi."
+     },
+     {
+      "en": "Is this your pen or mine?",
+      "vi": "Đây là bút của bạn hay của mình?"
+     }
+    ]
+   },
+   {
+    "h": "Myself, himself, themselves",
+    "p": "Dùng khi người làm và người nhận hành động là một, hoặc để nhấn mạnh tự mình làm. By + myself nghĩa là một mình hoặc tự làm không ai giúp.",
+    "ct": "chủ ngữ + động từ + myself / yourself / himself...",
+    "ex": [
+     {
+      "en": "He cut himself while cooking.",
+      "vi": "Anh ấy bị đứt tay khi nấu ăn."
+     },
+     {
+      "en": "I finished the report by myself.",
+      "vi": "Mình tự làm xong bản báo cáo."
+     }
+    ]
+   },
+   {
+    "h": "Mẹo TOEIC Part 5",
+    "p": "Nhìn ngay sau chỗ trống. Có danh từ thì thường chọn my, his, their. Có động từ đã chia thì chọn I, he, they. Chỗ trống ở sau động từ hoặc giới từ mà không có danh từ theo sau thì xét me, mine và myself theo nghĩa.",
+    "ex": [
+     {
+      "en": "Ms. Lee sent her résumé by email.",
+      "vi": "Cô Lee gửi hồ sơ xin việc của mình qua email."
+     },
+     {
+      "en": "The manager said he would call back.",
+      "vi": "Người quản lý nói ông ấy sẽ gọi lại."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "Me like this song.",
+    "dung": "I like this song.",
+    "vi": "Làm chủ ngữ thì dùng I, không dùng me."
+   },
+   {
+    "sai": "This bag is my.",
+    "dung": "This bag is mine.",
+    "vi": "Không có danh từ phía sau thì dùng mine."
+   },
+   {
+    "sai": "The company changed it's name.",
+    "dung": "The company changed its name.",
+    "vi": "its là của nó; it's là viết tắt của it is hoặc it has."
+   },
+   {
+    "sai": "She and me work together.",
+    "dung": "She and I work together.",
+    "vi": "Cả cụm làm chủ ngữ. Trong văn viết và bài thi dùng I."
+   }
+  ],
+  "tu": [
+   "i",
+   "me",
+   "my",
+   "mine",
+   "myself",
+   "he",
+   "him",
+   "his",
+   "himself",
+   "she",
+   "her",
+   "hers",
+   "herself",
+   "it",
+   "its",
+   "we",
+   "us",
+   "our",
+   "ours",
+   "they",
+   "them",
+   "their",
+   "theirs",
+   "themselves",
+   "you",
+   "your",
+   "yours",
+   "yourself",
+   "own"
+  ]
+ },
+ {
+  "id": "vi-tri-loai-tu",
+  "ten": "Vị trí của danh từ, động từ, tính từ, trạng từ",
+  "nhom": "Câu",
+  "tom": "Nhìn chỗ trống là đoán được cần loại từ nào, rất hay gặp trong TOEIC Part 5.",
+  "phan": [
+   {
+    "h": "Chỗ của danh từ",
+    "p": "Danh từ thường làm chủ ngữ, đứng sau động từ, sau giới từ, và ở cuối cụm có a, the, my, this. Đuôi hay gặp: -tion, -ment, -ness, -ity, -ance.",
+    "ct": "a / the / my + (tính từ) + danh từ",
+    "ex": [
+     {
+      "en": "The company made an important decision.",
+      "vi": "Công ty đã đưa ra một quyết định quan trọng."
+     },
+     {
+      "en": "Thank you for your payment.",
+      "vi": "Cảm ơn bạn đã thanh toán."
+     }
+    ]
+   },
+   {
+    "h": "Chỗ của tính từ",
+    "p": "Tính từ đứng trước danh từ, hoặc đứng sau be và các động từ như become, seem, look, feel, remain. Đuôi hay gặp: -ful, -ous, -ive, -able, -al.",
+    "ct": "tính từ + danh từ; be / become / seem / look + tính từ",
+    "ex": [
+     {
+      "en": "We offer reliable service.",
+      "vi": "Chúng tôi cung cấp dịch vụ đáng tin cậy."
+     },
+     {
+      "en": "The instructions seem clear.",
+      "vi": "Phần hướng dẫn có vẻ rõ ràng."
+     }
+    ]
+   },
+   {
+    "h": "Chỗ của trạng từ",
+    "p": "Trạng từ nói rõ thêm cho động từ, tính từ, trạng từ khác hoặc cả câu. Nhiều trạng từ có đuôi -ly. Nếu câu đã đủ ý mà vẫn còn một chỗ trống cạnh động từ hoặc trước tính từ, hãy nghĩ tới trạng từ.",
+    "ct": "have + trạng từ + V3; be + trạng từ + V3 / V-ing; trạng từ + tính từ",
+    "ex": [
+     {
+      "en": "Sales have recently increased.",
+      "vi": "Doanh số gần đây đã tăng."
+     },
+     {
+      "en": "The room was completely full.",
+      "vi": "Căn phòng kín chỗ hoàn toàn."
+     }
+    ]
+   },
+   {
+    "h": "Chỗ của động từ",
+    "p": "Mỗi mệnh đề cần một động từ đã chia. Nếu câu chưa có động từ nào, chỗ trống là động từ, và phải chia đúng theo chủ ngữ và thì. Sau can, will, must, should dùng động từ nguyên mẫu.",
+    "ct": "chủ ngữ + động từ đã chia; can / will / must + động từ nguyên mẫu",
+    "ex": [
+     {
+      "en": "The director approves all requests.",
+      "vi": "Giám đốc duyệt mọi yêu cầu."
+     },
+     {
+      "en": "Visitors must sign in at the front desk.",
+      "vi": "Khách phải ghi tên ở quầy lễ tân."
+     }
+    ]
+   },
+   {
+    "h": "Cẩn thận với đuôi từ",
+    "p": "Đuôi từ chỉ là gợi ý. Friendly, costly, timely có -ly nhưng là tính từ. Approval, proposal có -al nhưng là danh từ. Fast, hard vừa là tính từ vừa là trạng từ. Hardly là trạng từ nhưng nghĩa là hầu như không.",
+    "ex": [
+     {
+      "en": "The receptionist is friendly.",
+      "vi": "Nhân viên lễ tân rất thân thiện."
+     },
+     {
+      "en": "She works hard.",
+      "vi": "Cô ấy làm việc chăm chỉ."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "She speaks English very good.",
+    "dung": "She speaks English very well.",
+    "vi": "Nói rõ cho động từ speaks thì cần trạng từ well."
+   },
+   {
+    "sai": "We need your approve.",
+    "dung": "We need your approval.",
+    "vi": "Sau your cần danh từ approval."
+   },
+   {
+    "sai": "The food smells deliciously.",
+    "dung": "The food smells delicious.",
+    "vi": "smell ở nghĩa có mùi đi với tính từ."
+   },
+   {
+    "sai": "He drives careful.",
+    "dung": "He drives carefully.",
+    "vi": "Nói rõ cho động từ drives thì dùng trạng từ carefully."
+   }
+  ],
+  "tu": [
+   "decision",
+   "approval",
+   "approve",
+   "payment",
+   "reliable",
+   "recently",
+   "completely",
+   "careful",
+   "carefully",
+   "good",
+   "well",
+   "friendly",
+   "hard",
+   "hardly",
+   "fast",
+   "costly",
+   "timely",
+   "seem",
+   "become",
+   "remain",
+   "look",
+   "successful",
+   "successfully",
+   "success",
+   "increase",
+   "quickly"
+  ]
+ },
+ {
+  "id": "tinh-tu-ed-ing",
+  "ten": "Tính từ đuôi -ed và -ing",
+  "nhom": "Tính từ và trạng từ",
+  "tom": "Phân biệt bored với boring, interested với interesting.",
+  "phan": [
+   {
+    "h": "Đuôi -ed: cảm thấy thế nào",
+    "p": "Tả cảm xúc của ai đó khi bị điều gì tác động. Vì vậy chủ ngữ thường là người hoặc con vật.",
+    "ct": "người + be / feel + tính từ -ed",
+    "ex": [
+     {
+      "en": "I'm tired after work.",
+      "vi": "Mình mệt sau giờ làm."
+     },
+     {
+      "en": "The students were bored.",
+      "vi": "Học sinh thấy chán."
+     }
+    ]
+   },
+   {
+    "h": "Đuôi -ing: gây ra cảm xúc gì",
+    "p": "Tả thứ tạo ra cảm xúc đó. Thường là vật hoặc sự việc, nhưng người cũng được nếu người đó làm người khác thấy vậy.",
+    "ct": "vật / người gây cảm xúc + be + tính từ -ing",
+    "ex": [
+     {
+      "en": "The lesson was boring.",
+      "vi": "Bài học chán quá."
+     },
+     {
+      "en": "He is an interesting speaker.",
+      "vi": "Ông ấy là một diễn giả thú vị."
+     }
+    ]
+   },
+   {
+    "h": "Đi kèm giới từ nào",
+    "p": "Nhiều tính từ -ed có giới từ riêng, nên học cả cụm: interested in, bored with, excited about, satisfied with, disappointed with, surprised at hoặc by.",
+    "ct": "be interested in / satisfied with / excited about + danh từ / V-ing",
+    "ex": [
+     {
+      "en": "Are you interested in this position?",
+      "vi": "Bạn có quan tâm tới vị trí này không?"
+     },
+     {
+      "en": "Our customers are satisfied with the service.",
+      "vi": "Khách hàng hài lòng với dịch vụ của chúng tôi."
+     }
+    ]
+   },
+   {
+    "h": "Mẹo làm bài",
+    "p": "Hỏi: danh từ này cảm thấy hay là gây ra? Cảm thấy thì -ed, gây ra thì -ing. Có những tính từ không nói về cảm xúc: leading (hàng đầu), existing (hiện có), damaged (bị hỏng). Với chúng, -ing thường là đang làm hoặc tự làm, -ed thường là đã bị hoặc được làm.",
+    "ex": [
+     {
+      "en": "The results were surprising.",
+      "vi": "Kết quả thật bất ngờ."
+     },
+     {
+      "en": "Please return damaged items within a week.",
+      "vi": "Vui lòng trả lại hàng bị hỏng trong vòng một tuần."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "I am very boring because I have nothing to do.",
+    "dung": "I am very bored because I have nothing to do.",
+    "vi": "Mình cảm thấy chán thì dùng bored. I am boring nghĩa là mình là người nhạt nhẽo."
+   },
+   {
+    "sai": "The film was very excited.",
+    "dung": "The film was very exciting.",
+    "vi": "Phim gây ra cảm xúc nên dùng exciting."
+   },
+   {
+    "sai": "She is interesting in music.",
+    "dung": "She is interested in music.",
+    "vi": "Quan tâm, thích thú với cái gì là interested in."
+   },
+   {
+    "sai": "It was a tired day.",
+    "dung": "It was a tiring day.",
+    "vi": "Ngày làm mình mệt nên dùng tiring."
+   }
+  ],
+  "tu": [
+   "bored",
+   "boring",
+   "interested",
+   "interesting",
+   "excited",
+   "exciting",
+   "tired",
+   "tiring",
+   "surprised",
+   "surprising",
+   "confused",
+   "confusing",
+   "disappointed",
+   "disappointing",
+   "satisfied",
+   "satisfying",
+   "amazed",
+   "amazing",
+   "frightened",
+   "frightening",
+   "annoyed",
+   "annoying",
+   "relaxed",
+   "relaxing",
+   "shocked",
+   "shocking",
+   "damaged",
+   "leading",
+   "existing",
+   "embarrassing"
+  ]
+ },
+ {
+  "id": "so-sanh-hon-nhat",
+  "ten": "So sánh hơn và so sánh nhất",
+  "nhom": "Tính từ và trạng từ",
+  "tom": "Khi nào dùng -er, more, -est, most và các dạng bất quy tắc.",
+  "phan": [
+   {
+    "h": "So sánh hơn",
+    "p": "Dùng khi so hai bên. Từ ngắn (một âm tiết, và nhiều từ hai âm tiết tận cùng bằng y) thường thêm -er. Từ dài hơn thường dùng more. Sau đó là than nếu nói rõ so với ai, với cái gì.",
+    "ct": "tính từ ngắn + -er + than; more + tính từ dài + than",
+    "ex": [
+     {
+      "en": "This laptop is lighter than mine.",
+      "vi": "Cái laptop này nhẹ hơn cái của mình."
+     },
+     {
+      "en": "The new system is more efficient than the old one.",
+      "vi": "Hệ thống mới hiệu quả hơn hệ thống cũ."
+     }
+    ]
+   },
+   {
+    "h": "So sánh nhất",
+    "p": "Dùng khi so một với cả nhóm từ ba trở lên. Thường có the hoặc từ sở hữu như my ở trước. Phía sau hay có in + nơi chốn, of + nhóm.",
+    "ct": "the + tính từ ngắn + -est; the most + tính từ dài",
+    "ex": [
+     {
+      "en": "She is the youngest person in the office.",
+      "vi": "Cô ấy là người trẻ nhất văn phòng."
+     },
+     {
+      "en": "It was the most difficult question of all.",
+      "vi": "Đó là câu khó nhất trong tất cả."
+     }
+    ]
+   },
+   {
+    "h": "Các dạng bất quy tắc",
+    "p": "Mấy từ hay dùng nhất lại không theo quy tắc, phải học thuộc.",
+    "ct": "good / well → better → best; bad → worse → worst; far → farther / further → farthest / furthest",
+    "ex": [
+     {
+      "en": "Your idea is better than mine.",
+      "vi": "Ý của bạn hay hơn ý của mình."
+     },
+     {
+      "en": "That was the worst meal of the trip.",
+      "vi": "Đó là bữa ăn tệ nhất của chuyến đi."
+     }
+    ]
+   },
+   {
+    "h": "Nhấn mạnh và so sánh bằng",
+    "p": "Muốn nói hơn nhiều, thêm much, far, even hoặc a lot trước so sánh hơn, không dùng very. Muốn nói ngang nhau, dùng as ... as với tính từ hoặc trạng từ ở dạng thường.",
+    "ct": "much / far / even + so sánh hơn; as + tính từ / trạng từ + as",
+    "ex": [
+     {
+      "en": "The train is much faster than the bus.",
+      "vi": "Tàu nhanh hơn xe buýt nhiều."
+     },
+     {
+      "en": "My room is as big as yours.",
+      "vi": "Phòng mình to bằng phòng bạn."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "This phone is more cheaper than that one.",
+    "dung": "This phone is cheaper than that one.",
+    "vi": "Đã có -er thì không thêm more."
+   },
+   {
+    "sai": "He is taller that me.",
+    "dung": "He is taller than me.",
+    "vi": "Sau so sánh hơn là than, không phải that."
+   },
+   {
+    "sai": "Today is very hotter than yesterday.",
+    "dung": "Today is much hotter than yesterday.",
+    "vi": "Nhấn mạnh so sánh hơn dùng much, không dùng very."
+   },
+   {
+    "sai": "She is best student in my class.",
+    "dung": "She is the best student in my class.",
+    "vi": "So sánh nhất đứng trước danh từ cần the hoặc từ sở hữu."
+   }
+  ],
+  "tu": [
+   "good",
+   "well",
+   "bad",
+   "better",
+   "best",
+   "worse",
+   "worst",
+   "more",
+   "most",
+   "less",
+   "least",
+   "than",
+   "far",
+   "much",
+   "even",
+   "further",
+   "as",
+   "cheap",
+   "big",
+   "easy",
+   "happy",
+   "young",
+   "fast",
+   "efficient"
+  ]
+ },
+ {
+  "id": "trang-tu-tan-suat",
+  "ten": "Trạng từ tần suất và vị trí trạng từ",
+  "nhom": "Tính từ và trạng từ",
+  "tom": "Đặt always, usually, never và các trạng từ khác vào đúng chỗ trong câu.",
+  "phan": [
+   {
+    "h": "Từ luôn luôn đến không bao giờ",
+    "p": "Xếp từ nhiều đến ít: always, usually, often, sometimes, rarely, never. Rarely và never đã mang nghĩa phủ định nên không thêm not.",
+    "ct": "always > usually > often > sometimes > rarely > never",
+    "ex": [
+     {
+      "en": "I always lock the door.",
+      "vi": "Mình luôn khóa cửa."
+     },
+     {
+      "en": "He rarely eats meat.",
+      "vi": "Anh ấy hiếm khi ăn thịt."
+     }
+    ]
+   },
+   {
+    "h": "Đặt ở đâu",
+    "p": "Thường đứng trước động từ thường, nhưng đứng sau be. Khi có trợ động từ như can, will, have, do, nó thường đứng sau trợ động từ đầu tiên; có not thì thường đứng sau not: I don't usually drive. Usually, often, sometimes có thể đứng đầu câu.",
+    "ct": "trạng từ + động từ thường; be + trạng từ; can / will / have + trạng từ + động từ",
+    "ex": [
+     {
+      "en": "She is often late.",
+      "vi": "Cô ấy hay đi trễ."
+     },
+     {
+      "en": "I have never been to Japan.",
+      "vi": "Mình chưa từng đến Nhật."
+     }
+    ]
+   },
+   {
+    "h": "Cụm chỉ số lần",
+    "p": "Every day, once a week, twice a month thường ở cuối câu, đôi khi ở đầu câu. Không chen vào giữa chủ ngữ và động từ.",
+    "ct": "câu + every day / once a week",
+    "ex": [
+     {
+      "en": "We have a meeting once a week.",
+      "vi": "Chúng tôi họp mỗi tuần một lần."
+     },
+     {
+      "en": "I check my email every morning.",
+      "vi": "Sáng nào mình cũng kiểm tra email."
+     }
+    ]
+   },
+   {
+    "h": "Trạng từ chỉ cách thức, nơi chốn, thời gian",
+    "p": "Trạng từ chỉ cách làm thường đứng sau động từ và tân ngữ. Đừng chen nó vào giữa động từ và tân ngữ. Khi có nhiều phần ở cuối câu, thứ tự quen thuộc là cách thức, nơi chốn, thời gian.",
+    "ct": "động từ + tân ngữ + cách thức + nơi chốn + thời gian",
+    "ex": [
+     {
+      "en": "He speaks English fluently.",
+      "vi": "Anh ấy nói tiếng Anh trôi chảy."
+     },
+     {
+      "en": "They worked quietly in the library yesterday.",
+      "vi": "Hôm qua họ làm việc yên lặng trong thư viện."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "He goes always to work by bus.",
+    "dung": "He always goes to work by bus.",
+    "vi": "Trạng từ tần suất đứng trước động từ thường, không đứng ngay sau nó."
+   },
+   {
+    "sai": "I don't never drink coffee.",
+    "dung": "I never drink coffee.",
+    "vi": "never đã là phủ định, không thêm don't."
+   },
+   {
+    "sai": "She speaks very well English.",
+    "dung": "She speaks English very well.",
+    "vi": "Không chen trạng từ giữa động từ và tân ngữ."
+   },
+   {
+    "sai": "I every day go to the gym.",
+    "dung": "I go to the gym every day.",
+    "vi": "every day đứng cuối câu, hoặc đầu câu."
+   }
+  ],
+  "tu": [
+   "always",
+   "usually",
+   "often",
+   "sometimes",
+   "rarely",
+   "seldom",
+   "never",
+   "hardly",
+   "occasionally",
+   "frequently",
+   "once",
+   "twice",
+   "generally",
+   "normally",
+   "regularly",
+   "already",
+   "ever",
+   "fluently",
+   "quietly",
+   "just"
+  ]
+ },
+ {
+  "id": "too-enough-so-such",
+  "ten": "Too, enough, so và such",
+  "nhom": "Tính từ và trạng từ",
+  "tom": "Nói quá mức, đủ, và đến nỗi mà cho đúng cấu trúc.",
+  "phan": [
+   {
+    "h": "Too: quá mức cần thiết",
+    "p": "Too thường mang ý không tốt: quá nên không làm được hoặc gây rắc rối. Khác very, chỉ nghĩa là rất. Với danh từ dùng too much hoặc too many.",
+    "ct": "too + tính từ / trạng từ + (for ai) + to V; too many + số nhiều; too much + không đếm được",
+    "ex": [
+     {
+      "en": "This box is too heavy to carry.",
+      "vi": "Cái thùng này nặng quá, không bê nổi."
+     },
+     {
+      "en": "There are too many people here.",
+      "vi": "Ở đây đông người quá."
+     }
+    ]
+   },
+   {
+    "h": "Enough: đủ",
+    "p": "Enough đứng sau tính từ và trạng từ, nhưng đứng trước danh từ. Đây là chỗ hay sai nhất.",
+    "ct": "tính từ / trạng từ + enough + to V; enough + danh từ + to V",
+    "ex": [
+     {
+      "en": "He is old enough to drive.",
+      "vi": "Anh ấy đủ tuổi lái xe."
+     },
+     {
+      "en": "We have enough chairs for everyone.",
+      "vi": "Chúng ta có đủ ghế cho mọi người."
+     }
+    ]
+   },
+   {
+    "h": "So và such: đến mức, thật là",
+    "p": "So đi với tính từ hoặc trạng từ đứng một mình. Such đi với cụm có danh từ. Với many, much, few, little thì dùng so: so many people, so much work.",
+    "ct": "so + tính từ / trạng từ; such + (a / an) + tính từ + danh từ",
+    "ex": [
+     {
+      "en": "The coffee is so good!",
+      "vi": "Cà phê ngon quá!"
+     },
+     {
+      "en": "It was such a long day.",
+      "vi": "Đúng là một ngày dài."
+     }
+    ]
+   },
+   {
+    "h": "So ... that và such ... that",
+    "p": "Thêm that và một câu để nói kết quả: đến nỗi mà. Khi nói chuyện, that có thể bỏ.",
+    "ct": "so + tính từ + that + câu; such + (a / an) + tính từ + danh từ + that + câu",
+    "ex": [
+     {
+      "en": "It was so cold that we stayed inside.",
+      "vi": "Trời lạnh đến nỗi chúng tôi ở trong nhà."
+     },
+     {
+      "en": "It was such a good book that I read it twice.",
+      "vi": "Cuốn sách hay đến nỗi mình đọc hai lần."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "She isn't enough tall to reach the shelf.",
+    "dung": "She isn't tall enough to reach the shelf.",
+    "vi": "enough đứng sau tính từ."
+   },
+   {
+    "sai": "It was so a beautiful day.",
+    "dung": "It was such a beautiful day.",
+    "vi": "Có a và danh từ phía sau thì dùng such."
+   },
+   {
+    "sai": "I have too much emails to answer.",
+    "dung": "I have too many emails to answer.",
+    "vi": "emails là danh từ số nhiều nên dùng too many."
+   },
+   {
+    "sai": "The bag is too heavy that I can't lift it.",
+    "dung": "The bag is so heavy that I can't lift it.",
+    "vi": "Cấu trúc đến nỗi mà là so ... that. too thì đi với to V."
+   }
+  ],
+  "tu": [
+   "too",
+   "enough",
+   "so",
+   "such",
+   "very",
+   "that",
+   "much",
+   "many",
+   "quite",
+   "extremely"
+  ]
+ },
+ {
+  "id": "thu-tu-tinh-tu",
+  "ten": "Thứ tự tính từ trước danh từ",
+  "nhom": "Tính từ và trạng từ",
+  "tom": "Xếp nhiều tính từ trước một danh từ sao cho tự nhiên.",
+  "phan": [
+   {
+    "h": "Ý kiến trước, sự thật sau",
+    "p": "Tính từ nói cảm nhận riêng (lovely, nice, ugly) đứng trước. Tính từ nói đặc điểm ai cũng thấy được (big, new, red) đứng sau.",
+    "ct": "ý kiến + đặc điểm + danh từ",
+    "ex": [
+     {
+      "en": "She has a lovely small garden.",
+      "vi": "Cô ấy có một khu vườn nhỏ xinh xắn."
+     },
+     {
+      "en": "It's an ugly old building.",
+      "vi": "Đó là một tòa nhà cũ xấu xí."
+     }
+    ]
+   },
+   {
+    "h": "Thứ tự thường gặp",
+    "p": "Trong nhóm đặc điểm, thứ tự quen thuộc là: kích cỡ, tuổi, hình dáng, màu, nguồn gốc, chất liệu, mục đích. Đây là thói quen của người bản xứ, đôi khi thay đổi chút ít, nhất là tuổi và hình dáng.",
+    "ct": "ý kiến + kích cỡ + tuổi + hình dáng + màu + nguồn gốc + chất liệu + mục đích + danh từ",
+    "ex": [
+     {
+      "en": "He bought a big black leather bag.",
+      "vi": "Anh ấy mua một cái túi da màu đen to."
+     },
+     {
+      "en": "They live in a beautiful old Japanese house.",
+      "vi": "Họ sống trong một ngôi nhà Nhật cổ rất đẹp."
+     }
+    ]
+   },
+   {
+    "h": "Ít thôi cho dễ nghe",
+    "p": "Thực tế ta thường chỉ dùng hai hoặc ba tính từ. A, the, my và số đếm đứng trước mọi tính từ. Từ gắn chặt với danh từ như sleeping trong sleeping bag thì ở sát danh từ.",
+    "ct": "a / the / my + số đếm + tính từ + danh từ",
+    "ex": [
+     {
+      "en": "My two new colleagues are friendly.",
+      "vi": "Hai đồng nghiệp mới của mình rất thân thiện."
+     },
+     {
+      "en": "I need a warm sleeping bag.",
+      "vi": "Mình cần một cái túi ngủ ấm."
+     }
+    ]
+   },
+   {
+    "h": "Dấu phẩy và chữ and",
+    "p": "Tính từ khác nhóm đứng liền nhau thì không cần dấu phẩy. Hai màu thì nối bằng and. Khi các tính từ đứng sau be, đặt and trước từ cuối.",
+    "ex": [
+     {
+      "en": "She wore a black and white dress.",
+      "vi": "Cô ấy mặc một chiếc váy đen trắng."
+     },
+     {
+      "en": "The room was clean, quiet and bright.",
+      "vi": "Căn phòng sạch, yên tĩnh và sáng sủa."
+     }
+    ]
+   }
+  ],
+  "loi": [
+   {
+    "sai": "I want a car red.",
+    "dung": "I want a red car.",
+    "vi": "Tính từ thường đứng trước danh từ, ngược với tiếng Việt."
+   },
+   {
+    "sai": "She has a wooden small table.",
+    "dung": "She has a small wooden table.",
+    "vi": "Kích cỡ đứng trước chất liệu."
+   },
+   {
+    "sai": "We stayed in an old lovely hotel.",
+    "dung": "We stayed in a lovely old hotel.",
+    "vi": "Ý kiến (lovely) đứng trước tuổi (old)."
+   },
+   {
+    "sai": "He bought three news shirts.",
+    "dung": "He bought three new shirts.",
+    "vi": "Tính từ tiếng Anh không thêm -s dù danh từ là số nhiều."
+   }
+  ],
+  "tu": [
+   "beautiful",
+   "lovely",
+   "nice",
+   "ugly",
+   "big",
+   "small",
+   "large",
+   "old",
+   "new",
+   "young",
+   "round",
+   "square",
+   "red",
+   "black",
+   "white",
+   "wooden",
+   "leather",
+   "plastic",
+   "metal",
+   "japanese",
+   "cotton",
+   "long",
+   "little"
+  ]
+ }
+]

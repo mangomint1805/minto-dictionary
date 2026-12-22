@@ -26,8 +26,18 @@ for (const [f, d] of src('pb')) for (const g of d) {
   for (const t of g.tu) { const e = at(t.w), P = e.pb || (e.pb = []); if (P.length < 3) P.push(clean); }
 }
 const dir = path.join(R, 'data/xin'); fs.mkdirSync(dir, { recursive: true });
+// bài ngữ pháp: tools/xin/np/*.json → data/xin/ngu-phap.json; mỗi từ trong "tu" được gắn link tới bài (tối đa 3)
+const np = [], ids = new Set();
+for (const [f, d] of src('np')) for (const b of d) {
+  if (!(str(b.id) && /^[a-z0-9-]+$/.test(b.id) && str(b.ten) && str(b.nhom) && str(b.tom) && Array.isArray(b.phan) && b.phan.every(p => str(p.h) && str(p.p) && Array.isArray(p.ex) && p.ex.every(x => str(x.en) && str(x.vi))))) { err.push(f + ': bài sai dạng ' + b.id); continue; }
+  if (ids.has(b.id)) continue; ids.add(b.id);
+  b.loi = (b.loi || []).filter(m => str(m.sai) && str(m.dung) && str(m.vi)); b.tu = (b.tu || []).filter(has);
+  np.push(b);
+  for (const w of b.tu) { const e = at(w), L = e.np || (e.np = []); if (L.length < 3) L.push([b.id, b.ten]); }
+}
+fs.writeFileSync(path.join(dir, 'ngu-phap.json'), JSON.stringify(np));
 for (const c of Object.keys(out)) fs.writeFileSync(path.join(dir, c + '.json'), JSON.stringify(out[c]));
 // danh sách chữ cái có lỗi hay sai (trang luyện ?p=loi)
 fs.writeFileSync(path.join(dir, 'muc-luc.json'), JSON.stringify({ loi: Object.keys(out).filter(c => Object.values(out[c]).some(e => e.loi)).sort(), so: { tu: nw, cau: nl, nhom: ng } }));
 if (err.length) console.log(err.slice(0, 40).join('\n') + '\n' + err.length + ' chỗ bị bỏ qua');
-console.log('lỗi hay sai:', nl, 'câu /', nw, 'từ; phân biệt:', ng, 'nhóm');
+console.log('lỗi hay sai:', nl, 'câu /', nw, 'từ; phân biệt:', ng, 'nhóm; ngữ pháp:', np.length, 'bài');
