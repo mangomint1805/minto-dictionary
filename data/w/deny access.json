@@ -1,0 +1,46 @@
+{
+  "w": "deny access",
+  "uk": "/dɪˌnaɪ ˈæk.ses/",
+  "us": "/dɪˌnaɪ ˈæk.ses/",
+  "entries": [
+    {
+      "pos": "phrase",
+      "forms": "denied, denied, denying",
+      "senses": [
+        {
+          "gw": "NOT ALLOW",
+          "def": "to not allow someone to enter a place or use something",
+          "vi": "từ chối quyền truy cập, không cho vào",
+          "ex": [
+            {
+              "en": "Users who enter the wrong password three times will be denied access.",
+              "vi": "Người dùng nhập sai mật khẩu ba lần sẽ bị từ chối truy cập."
+            },
+            {
+              "en": "Journalists were denied access to the building.",
+              "vi": "Nhà báo không được phép vào toà nhà."
+            }
+          ],
+          "pat": [
+            "deny sb access to sth",
+            "be denied access (to sth)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "access (n, v)",
+    "accessible (adj)"
+  ],
+  "syn": [
+    "refuse entry",
+    "block access"
+  ],
+  "opp": [
+    "grant access",
+    "allow access",
+    "give access"
+  ],
+  "note": "Cấu trúc hai tân ngữ: deny sb access to sth. Dòng báo lỗi trên máy tính \"Access denied\" = Truy cập bị từ chối."
+}
