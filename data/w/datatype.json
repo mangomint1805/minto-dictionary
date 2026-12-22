@@ -1,0 +1,46 @@
+{
+  "w": "datatype",
+  "uk": "/ˈdeɪ.tə.taɪp/",
+  "us": "/ˈdeɪ.t̬ə.taɪp/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: datatypes",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "in computer programming, the kind of value a piece of data has, for example a number or text",
+          "vi": "kiểu dữ liệu (lập trình)",
+          "ex": [
+            {
+              "en": "The datatype of this column is integer.",
+              "vi": "Kiểu dữ liệu của cột này là số nguyên."
+            },
+            {
+              "en": "Python decides the datatype for you.",
+              "vi": "Python tự quyết định kiểu dữ liệu cho bạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + datatype",
+              "w": [
+                "primitive",
+                "built-in",
+                "numeric",
+                "custom"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "data type"
+  ],
+  "opp": [],
+  "note": "Cũng viết tách là data type (phổ biến hơn trong văn bản thường); viết liền hay gặp trong tài liệu lập trình."
+}

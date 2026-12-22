@@ -1,0 +1,51 @@
+{
+  "w": "indirection",
+  "uk": "/ˌɪn.daɪˈrek.ʃən/",
+  "us": "/ˌɪn.dəˈrek.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NOT DIRECT",
+          "gram": "[U]",
+          "def": "a way of speaking or acting that does not go straight to the point, sometimes to hide the truth",
+          "vi": "sự nói vòng vo, cách làm gián tiếp, quanh co",
+          "ex": [
+            {
+              "en": "The politician answered with a lot of indirection.",
+              "vi": "Chính trị gia trả lời rất vòng vo."
+            },
+            {
+              "en": "The novel tells its story through indirection and hints.",
+              "vi": "Cuốn tiểu thuyết kể chuyện một cách gián tiếp, qua những gợi ý."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "(computing) the use of a reference or pointer to reach a value instead of the value itself",
+          "vi": "sự tham chiếu gián tiếp (lập trình)",
+          "ex": [
+            {
+              "en": "Pointers add a level of indirection to the code.",
+              "vi": "Con trỏ thêm một tầng tham chiếu gián tiếp vào mã."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "indirect (adj)",
+    "indirectly (adv)"
+  ],
+  "syn": [
+    "evasion",
+    "vagueness"
+  ],
+  "opp": [
+    "directness"
+  ]
+}

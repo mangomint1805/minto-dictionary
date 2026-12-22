@@ -1,0 +1,66 @@
+{
+  "w": "unprivileged",
+  "uk": "/ʌnˈprɪv.əl.ɪdʒd/",
+  "us": "/ʌnˈprɪv.əl.ɪdʒd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "POOR",
+          "def": "not having the money, education or opportunities that most people have",
+          "vi": "thiệt thòi, nghèo khó, không có đặc quyền",
+          "ex": [
+            {
+              "en": "The charity helps unprivileged children go to school.",
+              "vi": "Tổ chức từ thiện giúp trẻ em thiệt thòi được đi học."
+            },
+            {
+              "en": "He grew up in an unprivileged part of the city.",
+              "vi": "Anh ấy lớn lên ở một khu nghèo của thành phố."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "def": "without special rights to change important settings or files on a computer system",
+          "vi": "(máy tính) không có quyền quản trị, quyền hạn thường",
+          "ex": [
+            {
+              "en": "Run the program as an unprivileged user for safety.",
+              "vi": "Hãy chạy chương trình bằng tài khoản người dùng thường cho an toàn."
+            },
+            {
+              "en": "An unprivileged account cannot install new software.",
+              "vi": "Tài khoản không có quyền quản trị thì không cài phần mềm mới được."
+            }
+          ],
+          "col": [
+            {
+              "t": "unprivileged + danh từ",
+              "w": [
+                "user",
+                "account",
+                "process",
+                "mode"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "privilege (n)",
+    "privileged (adj)",
+    "underprivileged (adj)"
+  ],
+  "syn": [
+    "underprivileged",
+    "disadvantaged"
+  ],
+  "opp": [
+    "privileged"
+  ],
+  "note": "Nghĩa xã hội (nghèo, thiệt thòi) thì underprivileged phổ biến hơn nhiều. unprivileged hay gặp nhất trong tin học: unprivileged user = người dùng không có quyền admin."
+}

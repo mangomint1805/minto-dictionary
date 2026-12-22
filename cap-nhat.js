@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-21h0', date: '21/12/2026', title: 'Thêm từ hiếm hơn (lượt 18)', items: [ 'Thêm khoảng 720 từ ít gặp hơn, như chunder, grok, chompers, leatherneck, pardner, motormouth, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21g7', date: '21/12/2026', title: 'Đủ 50.000 mục: thêm từ (lượt 17)', items: [ 'Thêm khoảng 270 từ ít gặp hơn, như nincompoop, poppycock, yokel, manky, gallivant, có phát âm Anh–Mỹ. Từ điển đã vượt 50.000 mục.' ] },
   { id: '2026-12-21g6', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ (lượt 16)', items: [ 'Thêm khoảng 680 từ ít gặp hơn, như schlep, keister, civvies, godawful, righto, fleabag, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21g5', date: '21/12/2026', title: 'Lên 50.000 mục: thêm từ (lượt 15)', items: [ 'Thêm khoảng 590 từ ít gặp hơn, như dreamboat, donnybrook, grotty, faff, carny, whodunit, có phát âm Anh–Mỹ.' ] },

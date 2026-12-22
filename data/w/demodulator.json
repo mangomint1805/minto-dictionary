@@ -1,0 +1,39 @@
+{
+  "w": "demodulator",
+  "uk": "/diːˈmɒd.jə.leɪ.tər/",
+  "us": "/diːˈmɑː.dʒə.leɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: demodulators",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "gram": "[C]",
+          "def": "a device that takes the information, such as sound or data, out of a radio or electronic signal",
+          "vi": "bộ giải điều chế",
+          "ex": [
+            {
+              "en": "The demodulator turns the radio signal back into sound.",
+              "vi": "Bộ giải điều chế biến tín hiệu vô tuyến trở lại thành âm thanh."
+            },
+            {
+              "en": "A modem contains both a modulator and a demodulator.",
+              "vi": "Một chiếc modem gồm cả bộ điều chế và bộ giải điều chế."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "demodulate (v)",
+    "demodulation (n)",
+    "modulator (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "modulator"
+  ],
+  "note": "Từ kỹ thuật điện tử. Thú vị: modem = MOdulator + DEModulator."
+}

@@ -1,0 +1,69 @@
+{
+  "w": "postfix",
+  "uk": "/ˈpəʊst.fɪks/",
+  "us": "/ˈpoʊst.fɪks/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: postfixes",
+      "senses": [
+        {
+          "gw": "END PART",
+          "gram": "[C]",
+          "def": "a letter, word or symbol added to the end of a word or name; a suffix",
+          "vi": "hậu tố, phần thêm vào cuối",
+          "ex": [
+            {
+              "en": "The file name has the postfix '_final'.",
+              "vi": "Tên file có phần đuôi '_final'."
+            },
+            {
+              "en": "In this code, a postfix shows the type of the number.",
+              "vi": "Trong đoạn mã này, hậu tố cho biết kiểu của số."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "def": "(computing, mathematics) written with the operator after the numbers, as in '3 4 +'; or placed after a value, as in i++",
+          "vi": "(tin học, toán) hậu tố, ký pháp hậu tố",
+          "ex": [
+            {
+              "en": "Postfix notation does not need brackets.",
+              "vi": "Ký pháp hậu tố không cần dấu ngoặc."
+            },
+            {
+              "en": "i++ is the postfix increment operator.",
+              "vi": "i++ là toán tử tăng hậu tố."
+            }
+          ],
+          "col": [
+            {
+              "t": "postfix + danh từ",
+              "w": [
+                "notation",
+                "expression",
+                "operator",
+                "increment"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "suffix"
+  ],
+  "opp": [
+    "prefix",
+    "infix"
+  ],
+  "note": "Trong ngôn ngữ học thường dùng suffix; postfix hay gặp trong lập trình (postfix notation, postfix operator)."
+}

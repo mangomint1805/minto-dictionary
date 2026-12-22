@@ -1,0 +1,44 @@
+{
+  "w": "callable",
+  "uk": "/ˈkɔː.lə.bəl/",
+  "us": "/ˈkɑː.lə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN FINANCE",
+          "def": "(of a bond or loan) that can be paid back early or asked to be paid back before the usual time",
+          "vi": "có thể mua lại trước hạn, có thể thu hồi trước hạn",
+          "ex": [
+            {
+              "en": "The company issued callable bonds.",
+              "vi": "Công ty phát hành trái phiếu có thể mua lại trước hạn."
+            },
+            {
+              "en": "The loan is callable at any time.",
+              "vi": "Khoản vay có thể bị đòi lại bất cứ lúc nào."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "def": "(of a function or program part) that can be called and run",
+          "vi": "có thể gọi (hàm, đoạn mã)",
+          "ex": [
+            {
+              "en": "The function is callable from other modules.",
+              "vi": "Hàm này có thể được gọi từ các module khác."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "call (v, n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ chuyên ngành tài chính và lập trình."
+}

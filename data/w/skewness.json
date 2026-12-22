@@ -1,0 +1,43 @@
+{
+  "w": "skewness",
+  "uk": "/ˈskjuː.nəs/",
+  "us": "/ˈskjuː.nəs/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "STATISTICS",
+          "gram": "[U]",
+          "def": "(statistics) the degree to which a set of data is not evenly spread on both sides of the average",
+          "vi": "độ lệch, độ xiên (của phân phối dữ liệu trong thống kê)",
+          "ex": [
+            {
+              "en": "The data show a positive skewness.",
+              "vi": "Dữ liệu cho thấy độ lệch dương."
+            },
+            {
+              "en": "We measured the skewness of the income distribution.",
+              "vi": "Chúng tôi đo độ lệch của phân phối thu nhập."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + skewness",
+              "w": [
+                "positive",
+                "negative"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "skew (v)",
+    "skewed (adj)"
+  ],
+  "syn": [],
+  "opp": []
+}

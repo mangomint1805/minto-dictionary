@@ -1,0 +1,67 @@
+{
+  "w": "unbind",
+  "uk": "/ʌnˈbaɪnd/",
+  "us": "/ʌnˈbaɪnd/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "unbound, unbound, unbinding",
+      "senses": [
+        {
+          "gw": "UNTIE",
+          "gram": "[T]",
+          "def": "to remove the ropes or cloth that are tied around someone or something",
+          "vi": "cởi trói, tháo dây buộc",
+          "ex": [
+            {
+              "en": "The guard unbound the prisoner's hands.",
+              "vi": "Người lính gác cởi trói tay cho tù nhân."
+            },
+            {
+              "en": "She unbound her long hair and let it fall.",
+              "vi": "Cô ấy tháo búi tóc dài để tóc xõa xuống."
+            }
+          ]
+        },
+        {
+          "gw": "FREE",
+          "gram": "[T]",
+          "def": "(literary) to set someone free from something that controls or limits them",
+          "vi": "giải thoát, giải phóng",
+          "ex": [
+            {
+              "en": "The story is about a hero who unbinds a cursed spirit.",
+              "vi": "Câu chuyện kể về một người anh hùng giải thoát một linh hồn bị nguyền."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[T]",
+          "def": "to remove a connection between a key, name or program and an action or resource",
+          "vi": "bỏ gán (phím tắt, liên kết) trong phần mềm",
+          "ex": [
+            {
+              "en": "You can unbind the key in the game settings.",
+              "vi": "Bạn có thể bỏ gán phím đó trong phần cài đặt của game."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bind (v)",
+    "unbound (adj)"
+  ],
+  "syn": [
+    "untie",
+    "release",
+    "free"
+  ],
+  "opp": [
+    "bind",
+    "tie"
+  ],
+  "note": "Động từ bất quy tắc giống bind: unbind – unbound – unbound. Trong game/máy tính hay gặp \"unbind a key\" (bỏ gán phím)."
+}

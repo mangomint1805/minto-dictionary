@@ -1,0 +1,47 @@
+{
+  "w": "spambot",
+  "uk": "/ˈspæm.bɒt/",
+  "us": "/ˈspæm.bɑːt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: spambots",
+      "senses": [
+        {
+          "gw": "COMPUTER PROGRAM",
+          "gram": "[C]",
+          "def": "a computer program that automatically sends spam (unwanted messages or advertisements) or collects email addresses to send spam to",
+          "vi": "bot gửi thư rác, chương trình tự động phát tán tin nhắn rác",
+          "ex": [
+            {
+              "en": "The comments section was full of links posted by spambots.",
+              "vi": "Phần bình luận đầy những đường link do bot rác đăng."
+            },
+            {
+              "en": "The website uses a CAPTCHA to block spambots.",
+              "vi": "Trang web dùng CAPTCHA để chặn bot gửi thư rác."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + spambots",
+              "w": [
+                "block",
+                "stop",
+                "fight",
+                "be targeted by"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "spam (n, v)",
+    "spammer (n)",
+    "bot (n)"
+  ],
+  "syn": [],
+  "opp": []
+}

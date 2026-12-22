@@ -1,0 +1,51 @@
+{
+  "w": "resample",
+  "uk": "/ˌriːˈsɑːm.pəl/",
+  "us": "/ˌriːˈsæm.pəl/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "resampled, resampled, resampling",
+      "senses": [
+        {
+          "gw": "DATA/SOUND",
+          "gram": "[T]",
+          "def": "to take a new sample from a group, or to change the number of samples in digital data, sound or an image",
+          "vi": "lấy mẫu lại; (máy tính) lấy mẫu lại, đổi độ phân giải/tần số mẫu",
+          "ex": [
+            {
+              "en": "The audio was resampled from 48 kHz to 44.1 kHz.",
+              "vi": "Đoạn âm thanh được lấy mẫu lại từ 48 kHz xuống 44,1 kHz."
+            },
+            {
+              "en": "If you resize a photo, the software resamples it.",
+              "vi": "Khi bạn đổi kích thước ảnh, phần mềm sẽ lấy mẫu lại nó."
+            }
+          ],
+          "pat": [
+            "resample sth to sth"
+          ]
+        },
+        {
+          "gw": "TEST AGAIN",
+          "gram": "[T]",
+          "def": "to test a new sample of water, soil, blood, etc.",
+          "vi": "lấy mẫu (nước, đất, máu…) để xét nghiệm lại",
+          "ex": [
+            {
+              "en": "The lab resampled the water after the first result looked wrong.",
+              "vi": "Phòng thí nghiệm lấy mẫu nước lại sau khi kết quả đầu có vẻ sai."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sample (n, v)",
+    "resampling (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Chủ yếu gặp trong thống kê, xử lý âm thanh/ảnh (resampling = việc lấy mẫu lại). Nhấn âm ở -sam-: /ˌriːˈsɑːm.pəl/."
+}

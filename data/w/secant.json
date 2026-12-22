@@ -1,0 +1,48 @@
+{
+  "w": "secant",
+  "uk": "/ˈsiː.kənt/",
+  "us": "/ˈsiː.kænt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: secants",
+      "senses": [
+        {
+          "gw": "LINE",
+          "gram": "[C]",
+          "def": "(maths) a straight line that cuts a curve at two or more points",
+          "vi": "(toán) cát tuyến",
+          "ex": [
+            {
+              "en": "Draw a secant through points A and B on the circle.",
+              "vi": "Vẽ một cát tuyến đi qua hai điểm A và B trên đường tròn."
+            },
+            {
+              "en": "A secant cuts the circle, but a tangent only touches it.",
+              "vi": "Cát tuyến cắt đường tròn, còn tiếp tuyến chỉ chạm vào nó."
+            }
+          ]
+        },
+        {
+          "gw": "TRIGONOMETRY",
+          "gram": "[C]",
+          "def": "(maths) in a right-angled triangle, the length of the longest side divided by the side next to an angle; 1 divided by the cosine",
+          "vi": "(toán) hàm sec (secant, bằng 1 chia cos)",
+          "ex": [
+            {
+              "en": "The secant of an angle is written 'sec'.",
+              "vi": "Secant của một góc được viết là 'sec'."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tangent (n)",
+    "cosine (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Toán học: secant = cát tuyến / hàm sec; tangent = tiếp tuyến / hàm tan."
+}

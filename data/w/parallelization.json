@@ -1,0 +1,45 @@
+{
+  "w": "parallelization",
+  "uk": "/ˌpær.ə.lel.aɪˈzeɪ.ʃən/",
+  "us": "/ˌper.ə.lel.əˈzeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "the process of dividing a job into parts so that a computer can do them at the same time",
+          "vi": "sự song song hóa (chia việc để máy tính xử lý đồng thời)",
+          "ex": [
+            {
+              "en": "Parallelization can make the program run much faster.",
+              "vi": "Song song hóa có thể làm chương trình chạy nhanh hơn nhiều."
+            },
+            {
+              "en": "Not every task is suitable for parallelization.",
+              "vi": "Không phải tác vụ nào cũng phù hợp để song song hóa."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + parallelization",
+              "w": [
+                "automatic",
+                "efficient",
+                "massive"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "parallelize (v)",
+    "parallel (adj, n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ tin học. Anh-Anh viết parallelisation."
+}

@@ -1,0 +1,69 @@
+{
+  "w": "allocator",
+  "uk": "/ˈæl.ə.keɪ.tər/",
+  "us": "/ˈæl.ə.keɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: allocators",
+      "senses": [
+        {
+          "gw": "PERSON OR SYSTEM",
+          "gram": "[C]",
+          "def": "a person, organization or system that decides how money, resources or tasks are shared out",
+          "vi": "người/bộ phận phân bổ (vốn, nguồn lực)",
+          "ex": [
+            {
+              "en": "Pension funds are major allocators of capital.",
+              "vi": "Các quỹ hưu trí là những bên phân bổ vốn lớn."
+            },
+            {
+              "en": "The manager acts as the allocator of tasks for the team.",
+              "vi": "Quản lý đóng vai trò phân chia công việc cho nhóm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + allocator",
+              "w": [
+                "asset",
+                "capital",
+                "resource"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a part of a program that gives memory or other resources to parts of a system",
+          "vi": "(tin học) bộ cấp phát (bộ nhớ)",
+          "ex": [
+            {
+              "en": "The memory allocator was rewritten to make the game faster.",
+              "vi": "Bộ cấp phát bộ nhớ được viết lại để game chạy nhanh hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + allocator",
+              "w": [
+                "memory",
+                "custom",
+                "default"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "allocate (v)",
+    "allocation (n)"
+  ],
+  "syn": [
+    "distributor"
+  ],
+  "opp": []
+}

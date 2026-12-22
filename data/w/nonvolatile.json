@@ -1,0 +1,60 @@
+{
+  "w": "nonvolatile",
+  "uk": "/ˌnɒnˈvɒl.ə.taɪl/",
+  "us": "/ˌnɑːnˈvɑː.lə.t̬əl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTER MEMORY",
+          "def": "(computing) keeping stored data even when the power is turned off",
+          "vi": "(bộ nhớ) không mất dữ liệu khi tắt nguồn",
+          "ex": [
+            {
+              "en": "Flash drives use nonvolatile memory.",
+              "vi": "Ổ USB dùng bộ nhớ không mất dữ liệu khi tắt nguồn."
+            },
+            {
+              "en": "SSDs are a type of nonvolatile storage.",
+              "vi": "SSD là một loại bộ lưu trữ không bay hơi."
+            }
+          ],
+          "col": [
+            {
+              "t": "nonvolatile + danh từ",
+              "w": [
+                "memory",
+                "storage",
+                "RAM"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CHEMISTRY",
+          "def": "(chemistry) not changing easily into a gas",
+          "vi": "không bay hơi, khó bay hơi",
+          "ex": [
+            {
+              "en": "Oil is a nonvolatile liquid at room temperature.",
+              "vi": "Dầu là chất lỏng khó bay hơi ở nhiệt độ phòng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "volatile (adj)",
+    "volatility (n)"
+  ],
+  "syn": [
+    "non-volatile",
+    "stable"
+  ],
+  "opp": [
+    "volatile"
+  ],
+  "note": "Còn viết non-volatile. Trong tin học: volatile memory (RAM, mất dữ liệu khi tắt máy) ≠ nonvolatile memory (ROM, flash, SSD)."
+}

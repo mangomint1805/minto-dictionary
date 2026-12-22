@@ -1,0 +1,33 @@
+{
+  "w": "opcode",
+  "uk": "/ˈɒp.kəʊd/",
+  "us": "/ˈɑːp.koʊd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: opcodes",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "the part of a computer instruction that tells the processor which operation to perform",
+          "vi": "mã lệnh (phần chỉ thao tác trong một lệnh máy)",
+          "ex": [
+            {
+              "en": "Each opcode in this processor is one byte long.",
+              "vi": "Mỗi mã lệnh của bộ xử lý này dài một byte."
+            },
+            {
+              "en": "The emulator reads the opcode and then runs the matching function.",
+              "vi": "Trình giả lập đọc mã lệnh rồi chạy hàm tương ứng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "Viết tắt của operation code; thuật ngữ lập trình hợp ngữ, giả lập máy."
+}
