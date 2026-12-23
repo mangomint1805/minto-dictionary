@@ -1,0 +1,51 @@
+{
+  "w": "audio file",
+  "uk": "/ˈɔː.di.əʊ ˌfaɪl/",
+  "us": "/ˈɑː.di.oʊ ˌfaɪl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: audio files",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a computer file that contains sound, such as music or a recording of speech",
+          "vi": "tệp âm thanh, file âm thanh",
+          "ex": [
+            {
+              "en": "You can download the audio files for each listening test.",
+              "vi": "Bạn có thể tải file âm thanh của từng bài nghe."
+            },
+            {
+              "en": "The audio file is too large to send by email.",
+              "vi": "Tệp âm thanh quá nặng để gửi qua email."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + audio file",
+              "w": [
+                "download",
+                "play",
+                "upload",
+                "save",
+                "convert"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "audio (n, adj)",
+    "file (n)"
+  ],
+  "syn": [
+    "sound file"
+  ],
+  "opp": [
+    "video file"
+  ]
+}
