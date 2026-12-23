@@ -1,0 +1,50 @@
+{
+  "w": "precipitant",
+  "uk": "/prɪˈsɪp.ɪ.tənt/",
+  "us": "/prɪˈsɪp.ə.tənt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: precipitants",
+      "senses": [
+        {
+          "gw": "CAUSE",
+          "gram": "[C]",
+          "def": "(formal) something that makes a bad event or condition start suddenly",
+          "vi": "yếu tố khởi phát, nguyên nhân trực tiếp (làm một chuyện xấu bùng lên)",
+          "ex": [
+            { "en": "Stress is a common precipitant of migraines.", "vi": "Căng thẳng là yếu tố hay khởi phát chứng đau nửa đầu." },
+            { "en": "The price rise was the precipitant of the protests.", "vi": "Việc tăng giá là nguyên nhân trực tiếp làm bùng lên các cuộc biểu tình." }
+          ],
+          "pat": ["a precipitant of/for sth"]
+        },
+        {
+          "gw": "IN CHEMISTRY",
+          "gram": "[C]",
+          "def": "a substance that is added to a liquid to make a solid separate from it",
+          "vi": "chất gây kết tủa",
+          "ex": [
+            { "en": "Add the precipitant slowly and watch the solid form.", "vi": "Cho chất gây kết tủa vào từ từ và quan sát chất rắn hình thành." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TOO QUICK",
+          "def": "(formal) done too quickly, without enough thought",
+          "vi": "vội vàng, hấp tấp",
+          "ex": [
+            { "en": "We should avoid any precipitant decisions.", "vi": "Chúng ta nên tránh mọi quyết định hấp tấp." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["precipitate (v, adj)", "precipitation (n)", "precipitous (adj)"],
+  "syn": ["trigger", "cause", "catalyst"],
+  "opp": [],
+  "note": "Từ trang trọng, hay gặp trong văn y khoa, tâm lý và hoá học. Nghĩa tính từ \"hấp tấp\" hiếm; văn thường dùng precipitate hoặc hasty. Đừng nhầm với precipitation (lượng mưa)."
+}

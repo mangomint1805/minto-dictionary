@@ -1,0 +1,38 @@
+{
+  "w": "rasterize",
+  "uk": "/ˈræs.tə.raɪz/",
+  "us": "/ˈræs.tə.raɪz/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "rasterized, rasterized, rasterizing",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[T]",
+          "def": "to change an image made of lines and shapes (a vector image) into an image made of small dots (pixels)",
+          "vi": "raster hoá, chuyển ảnh vector thành ảnh điểm ảnh (pixel)",
+          "ex": [
+            {
+              "en": "You need to rasterize the text layer before you can paint on it.",
+              "vi": "Bạn cần raster hoá lớp chữ trước khi có thể tô vẽ lên nó."
+            },
+            {
+              "en": "The logo looks blurry because it was rasterized at a low resolution.",
+              "vi": "Logo bị mờ vì đã được raster hoá ở độ phân giải thấp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "raster (n)",
+    "rasterization (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "vectorize"
+  ],
+  "note": "Thuật ngữ đồ hoạ máy tính, hay gặp trong Photoshop (Rasterize Layer), Illustrator. Anh-Anh cũng viết rasterise."
+}

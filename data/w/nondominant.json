@@ -1,0 +1,36 @@
+{
+  "w": "nondominant",
+  "uk": "/ˌnɒnˈdɒm.ɪ.nənt/",
+  "us": "/ˌnɑːnˈdɑː.mə.nənt/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "HAND OR SIDE",
+          "def": "used to describe the hand, foot, eye, etc. that you do not use most or that is weaker",
+          "vi": "không thuận (tay, chân, mắt không thuận)",
+          "ex": [
+            { "en": "Try writing your name with your nondominant hand.", "vi": "Thử viết tên mình bằng tay không thuận xem." },
+            { "en": "He practised kicking with his nondominant foot.", "vi": "Anh ấy tập sút bằng chân không thuận." }
+          ],
+          "col": [
+            { "t": "nondominant + danh từ", "w": ["hand", "arm", "foot", "eye", "side"] }
+          ]
+        },
+        {
+          "gw": "NOT POWERFUL",
+          "def": "not having the most power, control or influence in a group",
+          "vi": "không chiếm ưu thế, không thống trị",
+          "ex": [
+            { "en": "The study looks at nondominant groups in society.", "vi": "Nghiên cứu xem xét các nhóm không chiếm ưu thế trong xã hội." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["dominant (adj)", "dominate (v)", "dominance (n)"],
+  "syn": ["weaker", "subordinate"],
+  "opp": ["dominant"],
+  "note": "Còn viết non-dominant. Tay thuận là dominant hand; tay không thuận là nondominant hand (hoặc weaker hand). Trong sinh học di truyền, \"gen lặn\" là recessive, không dùng nondominant."
+}
