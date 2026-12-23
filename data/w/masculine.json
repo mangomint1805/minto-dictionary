@@ -19,6 +19,26 @@
               "en": "The room was decorated in a dark, masculine style.",
               "vi": "Căn phòng được trang trí theo phong cách tối màu, mạnh mẽ kiểu đàn ông."
             }
+          ],
+          "col": [
+            {
+              "t": "masculine + danh từ",
+              "w": [
+                "voice",
+                "features",
+                "look",
+                "image",
+                "identity"
+              ]
+            },
+            {
+              "t": "trạng từ + masculine",
+              "w": [
+                "very",
+                "traditionally",
+                "typically"
+              ]
+            }
           ]
         },
         {
@@ -33,6 +53,17 @@
             {
               "en": "German has masculine, feminine and neuter nouns.",
               "vi": "Tiếng Đức có danh từ giống đực, giống cái và giống trung."
+            }
+          ],
+          "col": [
+            {
+              "t": "masculine + danh từ",
+              "w": [
+                "noun",
+                "form",
+                "gender",
+                "ending"
+              ]
             }
           ]
         }

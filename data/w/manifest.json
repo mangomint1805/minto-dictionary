@@ -32,6 +32,36 @@
             "manifest itself (in/as sth)",
             "manifest as sth"
           ]
+        },
+        {
+          "gw": "MAKE HAPPEN",
+          "gram": "[I or T]",
+          "def": "to imagine and believe strongly that something you want will happen, in the hope that this will make it happen",
+          "vi": "\"hút\" điều mình muốn về bằng cách tin và tưởng tượng (theo trào lưu tâm linh, mạng xã hội)",
+          "ex": [
+            {
+              "en": "She's been manifesting a new job all year.",
+              "vi": "Cả năm nay cô ấy cứ \"manifest\" một công việc mới."
+            },
+            {
+              "en": "I wrote my goals down every morning to manifest them.",
+              "vi": "Sáng nào tôi cũng viết mục tiêu ra giấy để \"hút\" chúng về."
+            }
+          ],
+          "pat": [
+            "manifest sth (into your life)"
+          ],
+          "col": [
+            {
+              "t": "manifest + danh từ",
+              "w": [
+                "money",
+                "success",
+                "love",
+                "your dream job"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -50,6 +80,43 @@
             {
               "en": "The plan was a manifest failure.",
               "vi": "Kế hoạch rõ ràng là một thất bại."
+            }
+          ],
+          "pat": [
+            "be manifest in sth",
+            "it is manifest that…"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: manifests",
+      "senses": [
+        {
+          "gw": "LIST",
+          "gram": "[C]",
+          "def": "an official list of the people or goods carried on a ship, plane or train",
+          "vi": "bản kê khai hành khách / hàng hoá (trên tàu, máy bay)",
+          "ex": [
+            {
+              "en": "His name was not on the passenger manifest.",
+              "vi": "Tên anh ấy không có trong danh sách hành khách."
+            },
+            {
+              "en": "Customs officers checked the cargo manifest.",
+              "vi": "Nhân viên hải quan đã kiểm tra bản kê khai hàng hoá."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + manifest",
+              "w": [
+                "passenger",
+                "cargo",
+                "flight",
+                "shipping"
+              ]
             }
           ]
         }

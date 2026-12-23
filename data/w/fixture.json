@@ -54,6 +54,17 @@
               "en": "The fixture list for next season was published today.",
               "vi": "Lịch thi đấu mùa tới được công bố hôm nay."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/Danh từ + fixture",
+              "w": [
+                "home",
+                "away",
+                "league",
+                "cup"
+              ]
+            }
           ]
         },
         {
@@ -69,6 +80,19 @@
             {
               "en": "The festival is now a regular fixture in the city's calendar.",
               "vi": "Lễ hội giờ đã là sự kiện thường niên của thành phố."
+            }
+          ],
+          "pat": [
+            "a fixture in/at/on sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + fixture",
+              "w": [
+                "permanent",
+                "regular",
+                "familiar"
+              ]
             }
           ]
         }

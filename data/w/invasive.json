@@ -49,6 +49,25 @@
               "en": "Invasive tests carry a small risk of infection.",
               "vi": "Các xét nghiệm xâm lấn có một chút nguy cơ nhiễm trùng."
             }
+          ],
+          "col": [
+            {
+              "t": "invasive + danh từ",
+              "w": [
+                "surgery",
+                "procedure",
+                "treatment",
+                "test"
+              ]
+            },
+            {
+              "t": "trạng từ + invasive",
+              "w": [
+                "minimally",
+                "less",
+                "highly"
+              ]
+            }
           ]
         },
         {
@@ -63,6 +82,17 @@
             {
               "en": "Many users think the app's tracking is too invasive.",
               "vi": "Nhiều người dùng cho rằng việc theo dõi của ứng dụng là quá xâm phạm."
+            }
+          ],
+          "col": [
+            {
+              "t": "invasive + danh từ",
+              "w": [
+                "question",
+                "search",
+                "surveillance",
+                "checks"
+              ]
             }
           ]
         }

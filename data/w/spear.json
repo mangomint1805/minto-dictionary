@@ -21,6 +21,17 @@
               "en": "He threw the spear as far as he could.",
               "vi": "Anh ấy ném ngọn lao xa hết mức có thể."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + spear",
+              "w": [
+                "throw",
+                "hold",
+                "carry",
+                "hurl"
+              ]
+            }
           ]
         },
         {
@@ -55,6 +66,10 @@
               "en": "The fisherman speared a large fish in the shallow water.",
               "vi": "Người đánh cá đâm trúng một con cá lớn ở chỗ nước nông."
             }
+          ],
+          "pat": [
+            "spear sth (with sth)",
+            "spear sth on sth"
           ]
         }
       ]
