@@ -10,6 +10,7 @@
       "senses": [
         {
           "gw": "TEXTS",
+          "lv": "C2",
           "gram": "[C]",
           "def": "a large collection of written or spoken texts used to study language",
           "vi": "kho ngữ liệu (văn bản, lời nói dùng để nghiên cứu ngôn ngữ)",
@@ -23,7 +24,26 @@
               "vi": "Các nhà nghiên cứu xây dựng một kho ngữ liệu 10 triệu từ."
             }
           ],
-          "lv": "C2"
+          "col": [
+            {
+              "t": "Tính từ + corpus",
+              "w": [
+                "large",
+                "spoken",
+                "written",
+                "learner"
+              ]
+            },
+            {
+              "t": "Động từ + corpus",
+              "w": [
+                "build",
+                "compile",
+                "search",
+                "use"
+              ]
+            }
+          ]
         },
         {
           "gw": "WORKS",
@@ -35,6 +55,10 @@
               "en": "Shakespeare's corpus includes 39 plays.",
               "vi": "Toàn bộ tác phẩm của Shakespeare gồm 39 vở kịch."
             }
+          ],
+          "pat": [
+            "the corpus of sb's work",
+            "a corpus of literature/law"
           ]
         }
       ]

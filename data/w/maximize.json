@@ -55,6 +55,18 @@
               "en": "The hotel maximizes every corner of its small lobby.",
               "vi": "Khách sạn tận dụng mọi góc của sảnh nhỏ."
             }
+          ],
+          "col": [
+            {
+              "t": "maximize + danh từ",
+              "w": [
+                "potential",
+                "time",
+                "space",
+                "opportunities",
+                "resources"
+              ]
+            }
           ]
         },
         {
@@ -71,6 +83,9 @@
               "en": "Click the square button to maximize the browser.",
               "vi": "Bấm nút hình vuông để phóng to trình duyệt."
             }
+          ],
+          "pat": [
+            "maximize a window"
           ]
         }
       ]

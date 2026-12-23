@@ -21,6 +21,25 @@
               "en": "The fire flared when he added more wood.",
               "vi": "Lửa bùng lên khi anh ấy cho thêm củi."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + flare",
+              "w": [
+                "flames",
+                "fire",
+                "match",
+                "torch"
+              ]
+            },
+            {
+              "t": "flare + trạng từ",
+              "w": [
+                "up",
+                "briefly",
+                "brightly"
+              ]
+            }
           ]
         },
         {
@@ -72,6 +91,19 @@
               "en": "The horse flared its nostrils.",
               "vi": "Con ngựa phồng lỗ mũi."
             }
+          ],
+          "pat": [
+            "flare out"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + flare",
+              "w": [
+                "nostrils",
+                "skirt",
+                "trousers"
+              ]
+            }
           ]
         }
       ]
@@ -90,6 +122,25 @@
               "en": "The sailors fired a flare to show where they were.",
               "vi": "Các thủy thủ bắn pháo sáng để báo vị trí của họ."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + flare",
+              "w": [
+                "fire",
+                "send up",
+                "set off",
+                "light"
+              ]
+            },
+            {
+              "t": "Danh từ + flare",
+              "w": [
+                "distress",
+                "emergency",
+                "warning"
+              ]
+            }
           ]
         },
         {
@@ -102,6 +153,39 @@
               "en": "We saw the flare of a match in the dark.",
               "vi": "Chúng tôi thấy ánh que diêm lóe lên trong bóng tối."
             }
+          ],
+          "pat": [
+            "a flare of light/flame"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + flare",
+              "w": [
+                "sudden",
+                "bright",
+                "brief",
+                "solar"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SUDDEN FEELING",
+          "gram": "[C usually singular]",
+          "def": "a sudden strong feeling that starts quickly and may not last long",
+          "vi": "cơn (giận, hy vọng…) bùng lên bất chợt",
+          "ex": [
+            {
+              "en": "She felt a flare of anger when he laughed at her.",
+              "vi": "Cô ấy thấy cơn giận bùng lên khi anh ta cười nhạo cô."
+            },
+            {
+              "en": "There was a brief flare of hope in his eyes.",
+              "vi": "Trong mắt anh ấy lóe lên một tia hy vọng ngắn ngủi."
+            }
+          ],
+          "pat": [
+            "a flare of anger/hope/panic"
           ]
         }
       ],

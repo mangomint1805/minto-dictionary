@@ -20,6 +20,18 @@
               "en": "The baby chicks were small and fuzzy.",
               "vi": "Mấy chú gà con nhỏ xíu và lông tơ mềm mại."
             }
+          ],
+          "col": [
+            {
+              "t": "fuzzy + danh từ",
+              "w": [
+                "sweater",
+                "slippers",
+                "blanket",
+                "hair",
+                "socks"
+              ]
+            }
           ]
         },
         {
@@ -35,6 +47,17 @@
               "en": "The TV picture went fuzzy during the storm.",
               "vi": "Hình trên TV bị nhòe khi có bão."
             }
+          ],
+          "col": [
+            {
+              "t": "fuzzy + danh từ",
+              "w": [
+                "picture",
+                "image",
+                "photo",
+                "sound"
+              ]
+            }
           ]
         },
         {
@@ -49,6 +72,20 @@
             {
               "en": "The rules are still fuzzy, so ask the teacher.",
               "vi": "Quy định vẫn còn mơ hồ, nên hãy hỏi giáo viên."
+            }
+          ],
+          "pat": [
+            "be (a bit) fuzzy on/about sth"
+          ],
+          "col": [
+            {
+              "t": "fuzzy + danh từ",
+              "w": [
+                "memory",
+                "idea",
+                "thinking",
+                "details"
+              ]
             }
           ]
         }

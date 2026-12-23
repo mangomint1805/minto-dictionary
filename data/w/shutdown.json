@@ -52,6 +52,52 @@
               "en": "The update needs a full shutdown and restart.",
               "vi": "Bản cập nhật cần tắt hẳn máy rồi khởi động lại."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + shutdown",
+              "w": [
+                "proper",
+                "automatic",
+                "forced",
+                "emergency"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "GOVERNMENT",
+          "gram": "[C]",
+          "def": "(mainly US) a period when a government stops many of its services and workers are not paid, because the budget has not been agreed",
+          "vi": "tình trạng chính phủ đóng cửa (ngừng một số dịch vụ vì chưa thông qua ngân sách)",
+          "ex": [
+            {
+              "en": "Many national parks closed during the government shutdown.",
+              "vi": "Nhiều công viên quốc gia đóng cửa trong thời gian chính phủ đóng cửa."
+            },
+            {
+              "en": "Congress voted late at night to avoid a shutdown.",
+              "vi": "Quốc hội bỏ phiếu lúc khuya để tránh việc chính phủ đóng cửa."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + shutdown",
+              "w": [
+                "avoid",
+                "end",
+                "prevent",
+                "face"
+              ]
+            },
+            {
+              "t": "Danh từ/Tính từ + shutdown",
+              "w": [
+                "government",
+                "federal",
+                "partial"
+              ]
+            }
           ]
         }
       ]

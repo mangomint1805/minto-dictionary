@@ -12,10 +12,25 @@
           "def": "(UK) the symbol #, used for example on phones, keyboards and in social media hashtags",
           "vi": "dấu thăng (#)",
           "ex": [
-            { "en": "Enter your PIN and then press the hash key.", "vi": "Nhập mã PIN rồi nhấn phím thăng (#)." },
-            { "en": "Add a hash before the word to make it a hashtag.", "vi": "Thêm dấu # trước từ để biến nó thành hashtag." }
+            {
+              "en": "Enter your PIN and then press the hash key.",
+              "vi": "Nhập mã PIN rồi nhấn phím thăng (#)."
+            },
+            {
+              "en": "Add a hash before the word to make it a hashtag.",
+              "vi": "Thêm dấu # trước từ để biến nó thành hashtag."
+            }
           ],
-          "col": [{ "t": "hash + danh từ", "w": ["key", "sign", "symbol"] }]
+          "col": [
+            {
+              "t": "hash + danh từ",
+              "w": [
+                "key",
+                "sign",
+                "symbol"
+              ]
+            }
+          ]
         },
         {
           "gw": "FOOD",
@@ -23,8 +38,24 @@
           "def": "a dish made of small pieces of cooked meat and potatoes fried together",
           "vi": "món thịt băm xào khoai tây",
           "ex": [
-            { "en": "We had corned beef hash for breakfast.", "vi": "Bữa sáng chúng tôi ăn món bò muối băm xào khoai tây." },
-            { "en": "Hash browns are a popular breakfast food in the US.", "vi": "Bánh khoai tây chiên bào (hash browns) là món sáng phổ biến ở Mỹ." }
+            {
+              "en": "We had corned beef hash for breakfast.",
+              "vi": "Bữa sáng chúng tôi ăn món bò muối băm xào khoai tây."
+            },
+            {
+              "en": "Hash browns are a popular breakfast food in the US.",
+              "vi": "Bánh khoai tây chiên bào (hash browns) là món sáng phổ biến ở Mỹ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + hash",
+              "w": [
+                "corned beef",
+                "potato",
+                "breakfast"
+              ]
+            }
           ]
         },
         {
@@ -34,13 +65,24 @@
           "def": "(informal) short for hashish, an illegal drug made from the cannabis plant",
           "vi": "(viết tắt của hashish) nhựa cần sa",
           "ex": [
-            { "en": "He was arrested for selling hash.", "vi": "Anh ta bị bắt vì bán nhựa cần sa." },
-            { "en": "The police found a small amount of hash in the car.", "vi": "Cảnh sát tìm thấy một ít nhựa cần sa trong xe." }
+            {
+              "en": "He was arrested for selling hash.",
+              "vi": "Anh ta bị bắt vì bán nhựa cần sa."
+            },
+            {
+              "en": "The police found a small amount of hash in the car.",
+              "vi": "Cảnh sát tìm thấy một ít nhựa cần sa trong xe."
+            }
           ]
         }
       ],
       "phr": [
-        { "p": "make a hash of", "def": "(informal) to do something very badly", "vi": "làm hỏng bét, làm be bét", "ex": "I made a complete hash of the interview." }
+        {
+          "p": "make a hash of",
+          "def": "(informal) to do something very badly",
+          "vi": "làm hỏng bét, làm be bét",
+          "ex": "I made a complete hash of the interview."
+        }
       ]
     },
     {
@@ -53,18 +95,38 @@
           "def": "to cut food, especially meat, into small pieces",
           "vi": "băm nhỏ (thịt, khoai)",
           "ex": [
-            { "en": "Hash the potatoes and onions, then fry them.", "vi": "Băm nhỏ khoai tây và hành rồi đem chiên." },
-            { "en": "She hashed the leftover beef for dinner.", "vi": "Cô ấy băm thịt bò thừa để nấu bữa tối." }
+            {
+              "en": "Hash the potatoes and onions, then fry them.",
+              "vi": "Băm nhỏ khoai tây và hành rồi đem chiên."
+            },
+            {
+              "en": "She hashed the leftover beef for dinner.",
+              "vi": "Cô ấy băm thịt bò thừa để nấu bữa tối."
+            }
+          ],
+          "pat": [
+            "hash sth (up)"
           ]
         }
       ],
       "phr": [
-        { "p": "hash out", "def": "to discuss something in detail until you reach an agreement", "vi": "bàn bạc kỹ để đi đến thống nhất", "ex": "The two sides spent hours hashing out a deal." }
+        {
+          "p": "hash out",
+          "def": "to discuss something in detail until you reach an agreement",
+          "vi": "bàn bạc kỹ để đi đến thống nhất",
+          "ex": "The two sides spent hours hashing out a deal."
+        }
       ]
     }
   ],
-  "fam": ["hashtag (n)", "hashish (n)"],
-  "syn": ["mess", "mince"],
+  "fam": [
+    "hashtag (n)",
+    "hashish (n)"
+  ],
+  "syn": [
+    "mess",
+    "mince"
+  ],
   "opp": [],
   "note": "Dấu # ở Anh-Anh gọi là hash, ở Anh-Mỹ gọi là pound sign (press the pound key). Khi đọc hashtag, người ta đọc \"hashtag\": #travel → \"hashtag travel\". Nghĩa nhựa cần sa là tiếng lóng, chỉ gặp trong tin tức về ma tuý hoặc phim."
 }

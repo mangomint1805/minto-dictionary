@@ -23,6 +23,17 @@
               "en": "Let me take the helm for a while.",
               "vi": "Để tôi cầm lái một lúc."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + the helm",
+              "w": [
+                "take",
+                "hold",
+                "be at",
+                "turn"
+              ]
+            }
           ]
         },
         {
@@ -62,6 +73,42 @@
           "def": "to become the leader of an organization",
           "vi": "lên nắm quyền, tiếp quản vị trí lãnh đạo",
           "ex": "She will take over the helm when the founder retires."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "helmed, helmed, helming",
+      "senses": [
+        {
+          "gw": "LEAD",
+          "gram": "[T]",
+          "def": "to be in charge of an organization, a project or a film",
+          "vi": "lãnh đạo, điều hành; đạo diễn (một bộ phim)",
+          "ex": [
+            {
+              "en": "The film is helmed by a young director from Japan.",
+              "vi": "Bộ phim do một đạo diễn trẻ người Nhật đạo diễn."
+            },
+            {
+              "en": "She has helmed the company for over ten years.",
+              "vi": "Bà ấy đã điều hành công ty hơn mười năm."
+            }
+          ],
+          "pat": [
+            "be helmed by sb"
+          ],
+          "col": [
+            {
+              "t": "helm + danh từ",
+              "w": [
+                "company",
+                "film",
+                "project",
+                "team"
+              ]
+            }
+          ]
         }
       ]
     }
