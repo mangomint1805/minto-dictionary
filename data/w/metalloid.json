@@ -1,0 +1,53 @@
+{
+  "w": "metalloid",
+  "uk": "/ˈmet.əl.ɔɪd/",
+  "us": "/ˈmet̬.əl.ɔɪd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: metalloids",
+      "senses": [
+        {
+          "gw": "CHEMISTRY",
+          "gram": "[C]",
+          "def": "a chemical element, such as silicon, that has some features of a metal and some of a nonmetal",
+          "vi": "á kim",
+          "ex": [
+            {
+              "en": "Silicon and boron are metalloids.",
+              "vi": "Silic và bo là á kim."
+            },
+            {
+              "en": "Metalloids are used to make computer chips.",
+              "vi": "Á kim được dùng để làm chip máy tính."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CHEMISTRY",
+          "def": "having features of both metals and nonmetals",
+          "vi": "(thuộc) á kim",
+          "ex": [
+            {
+              "en": "Arsenic is a metalloid element.",
+              "vi": "Asen là một nguyên tố á kim."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "metal (n)",
+    "nonmetal (n)"
+  ],
+  "syn": [
+    "semimetal"
+  ],
+  "note": "Hay gặp trong môn Hoá, cùng với metal (kim loại) và nonmetal (phi kim)."
+}

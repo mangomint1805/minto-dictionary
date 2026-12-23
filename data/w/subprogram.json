@@ -1,0 +1,51 @@
+{
+  "w": "subprogram",
+  "uk": "/ˈsʌbˌprəʊ.ɡræm/",
+  "us": "/ˈsʌbˌproʊ.ɡræm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subprograms",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a small part of a computer program that does one particular job and can be used again",
+          "vi": "chương trình con",
+          "ex": [
+            {
+              "en": "The main program calls a subprogram to sort the data.",
+              "vi": "Chương trình chính gọi một chương trình con để sắp xếp dữ liệu."
+            },
+            {
+              "en": "Breaking the code into subprograms makes it easier to test.",
+              "vi": "Chia mã thành các chương trình con giúp kiểm thử dễ hơn."
+            }
+          ]
+        },
+        {
+          "gw": "PART OF A PLAN",
+          "gram": "[C]",
+          "def": "a smaller programme that is part of a larger one",
+          "vi": "chương trình nhánh, dự án con",
+          "ex": [
+            {
+              "en": "The research project has three subprograms.",
+              "vi": "Dự án nghiên cứu có ba chương trình nhánh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "program (n, v)"
+  ],
+  "syn": [
+    "subroutine",
+    "function",
+    "procedure"
+  ],
+  "opp": [],
+  "note": "Trong lập trình còn gọi là subroutine, function, procedure. Anh-Anh nghĩa thứ hai có thể viết subprogramme."
+}

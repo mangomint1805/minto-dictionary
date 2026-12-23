@@ -1,0 +1,63 @@
+{
+  "w": "trinomial",
+  "uk": "/traɪˈnəʊ.mi.əl/",
+  "us": "/traɪˈnoʊ.mi.əl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: trinomials",
+      "senses": [
+        {
+          "gw": "IN MATHS",
+          "gram": "[C]",
+          "def": "an expression in algebra that has three parts joined by + or -",
+          "vi": "tam thức",
+          "ex": [
+            {
+              "en": "x² + 5x + 6 is a trinomial.",
+              "vi": "x² + 5x + 6 là một tam thức."
+            },
+            {
+              "en": "Today we will learn how to factor a trinomial.",
+              "vi": "Hôm nay chúng ta học cách phân tích tam thức thành nhân tử."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + trinomial",
+              "w": [
+                "factor",
+                "solve",
+                "simplify"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN MATHS",
+          "def": "having three parts or terms",
+          "vi": "(thuộc) tam thức, có ba số hạng",
+          "ex": [
+            {
+              "en": "a trinomial expression",
+              "vi": "một biểu thức tam thức"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "binomial (n, adj)",
+    "monomial (n)",
+    "polynomial (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Toán: monomial (đơn thức), binomial (nhị thức), trinomial (tam thức), polynomial (đa thức)."
+}

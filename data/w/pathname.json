@@ -1,0 +1,48 @@
+{
+  "w": "pathname",
+  "uk": "/ˈpɑːθ.neɪm/",
+  "us": "/ˈpæθ.neɪm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: pathnames",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "the full name of a file on a computer, showing the folders you go through to find it",
+          "vi": "đường dẫn (tên đầy đủ của tệp kèm các thư mục chứa nó)",
+          "ex": [
+            {
+              "en": "Type the full pathname of the file you want to open.",
+              "vi": "Gõ đường dẫn đầy đủ của tệp bạn muốn mở."
+            },
+            {
+              "en": "The program crashed because the pathname was too long.",
+              "vi": "Chương trình bị lỗi vì đường dẫn quá dài."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + pathname",
+              "w": [
+                "full",
+                "absolute",
+                "relative",
+                "long"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "path (n)"
+  ],
+  "syn": [
+    "path",
+    "file path"
+  ],
+  "note": "Thuật ngữ tin học. Trong văn nói thường dùng path hoặc file path hơn: \"Copy the file path\"."
+}

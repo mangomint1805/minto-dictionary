@@ -1,0 +1,68 @@
+{
+  "w": "minify",
+  "uk": "/ˈmɪn.ɪ.faɪ/",
+  "us": "/ˈmɪn.ə.faɪ/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "minified, minified, minifying",
+      "senses": [
+        {
+          "gw": "MAKE CODE SMALLER",
+          "gram": "[T]",
+          "def": "(computing) to make a computer file, especially code, smaller by removing spaces, comments and other parts that are not needed",
+          "vi": "rút gọn mã (xoá khoảng trắng, chú thích… để file nhỏ hơn), minify",
+          "ex": [
+            {
+              "en": "We minify the JavaScript files to make the website load faster.",
+              "vi": "Chúng tôi minify các file JavaScript để web tải nhanh hơn."
+            },
+            {
+              "en": "This tool automatically minifies your CSS.",
+              "vi": "Công cụ này tự động rút gọn CSS của bạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "minify + danh từ",
+              "w": [
+                "code",
+                "JavaScript",
+                "CSS",
+                "HTML",
+                "files"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MAKE SMALLER",
+          "gram": "[T]",
+          "def": "(rare) to make something seem smaller or less important",
+          "vi": "làm nhỏ đi, làm giảm tầm quan trọng",
+          "ex": [
+            {
+              "en": "He tried to minify his mistakes in front of the boss.",
+              "vi": "Anh ta cố làm nhẹ lỗi của mình trước mặt sếp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "minified (adj)",
+    "minifier (n)",
+    "minification (n)"
+  ],
+  "syn": [
+    "compress",
+    "shrink",
+    "reduce"
+  ],
+  "opp": [
+    "beautify",
+    "magnify"
+  ],
+  "note": "Nghĩa lập trình là phổ biến nhất hiện nay (file .min.js). Nghĩa \"làm nhỏ đi\" rất hiếm, thường dùng minimize hoặc play down."
+}

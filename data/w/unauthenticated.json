@@ -1,0 +1,55 @@
+{
+  "w": "unauthenticated",
+  "uk": "/ˌʌn.ɔːˈθen.tɪ.keɪ.tɪd/",
+  "us": "/ˌʌn.ɑːˈθen.t̬ə.keɪ.t̬ɪd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT PROVED REAL",
+          "def": "not proved to be real or true",
+          "vi": "chưa được xác thực, chưa kiểm chứng",
+          "ex": [
+            {
+              "en": "The museum would not display the unauthenticated painting.",
+              "vi": "Bảo tàng không trưng bày bức tranh chưa được xác thực."
+            },
+            {
+              "en": "Police received an unauthenticated video.",
+              "vi": "Cảnh sát nhận được một đoạn video chưa được kiểm chứng."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "def": "(of a user or request) not checked by a system to confirm identity",
+          "vi": "(máy tính) chưa xác thực danh tính, chưa đăng nhập",
+          "ex": [
+            {
+              "en": "Unauthenticated users cannot see this page.",
+              "vi": "Người dùng chưa xác thực không xem được trang này."
+            },
+            {
+              "en": "The server rejected the unauthenticated request.",
+              "vi": "Máy chủ từ chối yêu cầu chưa xác thực."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "authenticate (v)",
+    "authentication (n)",
+    "authentic (adj)"
+  ],
+  "syn": [
+    "unverified",
+    "unconfirmed"
+  ],
+  "opp": [
+    "authenticated",
+    "verified"
+  ]
+}
