@@ -1,0 +1,52 @@
+{
+  "w": "referrer",
+  "uk": "/rɪˈfɜː.rər/",
+  "us": "/rɪˈfɝː.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: referrers",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "a person who sends someone to another person, company or service, for example a new customer or job applicant",
+          "vi": "người giới thiệu",
+          "ex": [
+            {
+              "en": "You get a $20 bonus as the referrer when your friend signs up.",
+              "vi": "Bạn được thưởng 20 đô với tư cách người giới thiệu khi bạn mình đăng ký."
+            },
+            {
+              "en": "Please write your referrer's name on the form.",
+              "vi": "Vui lòng ghi tên người giới thiệu bạn vào mẫu đơn."
+            }
+          ]
+        },
+        {
+          "gw": "INTERNET",
+          "gram": "[C]",
+          "def": "(computing) the web page that a visitor came from before reaching the current page",
+          "vi": "trang giới thiệu, nguồn truy cập (trang web dẫn người dùng đến)",
+          "ex": [
+            {
+              "en": "Google is our biggest referrer of traffic.",
+              "vi": "Google là nguồn đưa lượt truy cập đến nhiều nhất của chúng tôi."
+            },
+            {
+              "en": "The report shows the top referrers to your site.",
+              "vi": "Báo cáo cho thấy các trang dẫn truy cập nhiều nhất đến web của bạn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "refer (v)",
+    "referral (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nhớ gấp đôi r: referrer. Trong kỹ thuật HTTP, tên header bị viết sai thành “Referer” (một r) từ đầu và giữ luôn đến nay."
+}
