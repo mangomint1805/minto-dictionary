@@ -43,6 +43,10 @@
               "en": "The doctor gently probed the wound.",
               "vi": "Bác sĩ nhẹ nhàng thăm khám vết thương."
             }
+          ],
+          "pat": [
+            "probe sth (with sth)",
+            "probe for sth"
           ]
         }
       ]
@@ -87,6 +91,24 @@
               "en": "The space probe sent back photos of Mars.",
               "vi": "Tàu thăm dò vũ trụ đã gửi về ảnh chụp sao Hỏa."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + probe",
+              "w": [
+                "space",
+                "unmanned",
+                "robotic"
+              ]
+            },
+            {
+              "t": "Động từ + probe",
+              "w": [
+                "launch",
+                "send",
+                "land"
+              ]
+            }
           ]
         },
         {
@@ -98,6 +120,24 @@
             {
               "en": "The thermometer has a metal probe.",
               "vi": "Nhiệt kế có một đầu dò bằng kim loại."
+            }
+          ],
+          "col": [
+            {
+              "t": "Từ + probe",
+              "w": [
+                "temperature",
+                "ultrasound",
+                "dental"
+              ]
+            },
+            {
+              "t": "Động từ + probe",
+              "w": [
+                "insert",
+                "use",
+                "attach"
+              ]
             }
           ]
         }

@@ -52,6 +52,17 @@
               "en": "He works as a mechanic at the bus depot.",
               "vi": "Anh ấy làm thợ máy ở bãi xe buýt."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + depot",
+              "w": [
+                "bus",
+                "train",
+                "tram",
+                "maintenance"
+              ]
+            }
           ]
         },
         {
@@ -63,6 +74,16 @@
             {
               "en": "We waited for two hours at the bus depot.",
               "vi": "Chúng tôi đã chờ hai tiếng ở bến xe."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + depot",
+              "w": [
+                "bus",
+                "train",
+                "railroad"
+              ]
             }
           ]
         }

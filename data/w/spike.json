@@ -36,6 +36,17 @@
               "en": "The fence has metal spikes along the top.",
               "vi": "Trên đỉnh hàng rào có gai sắt."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + spike",
+              "w": [
+                "metal",
+                "sharp",
+                "iron",
+                "long"
+              ]
+            }
           ]
         },
         {
@@ -47,6 +58,16 @@
             {
               "en": "Sprinters wear spikes to grip the track.",
               "vi": "Vận động viên chạy nước rút đi giày đinh để bám đường chạy."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + spikes",
+              "w": [
+                "running",
+                "track",
+                "golf"
+              ]
             }
           ]
         }
@@ -70,6 +91,28 @@
               "en": "Demand spikes every summer.",
               "vi": "Nhu cầu tăng vọt vào mỗi mùa hè."
             }
+          ],
+          "pat": [
+            "sth spikes to (a level)"
+          ],
+          "col": [
+            {
+              "t": "spike + trạng từ",
+              "w": [
+                "sharply",
+                "suddenly",
+                "briefly"
+              ]
+            },
+            {
+              "t": "Danh từ + spike",
+              "w": [
+                "prices",
+                "temperatures",
+                "demand",
+                "sales"
+              ]
+            }
           ]
         },
         {
@@ -82,6 +125,10 @@
               "en": "Never leave your drink alone in case someone spikes it.",
               "vi": "Đừng bao giờ để đồ uống một mình, phòng khi có người lén bỏ thuốc vào."
             }
+          ],
+          "pat": [
+            "spike sth with sth",
+            "spike sb's drink"
           ]
         }
       ]

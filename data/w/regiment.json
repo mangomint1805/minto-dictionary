@@ -21,6 +21,26 @@
               "en": "The regiment was sent to the border.",
               "vi": "Trung đoàn được điều ra biên giới."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + regiment",
+              "w": [
+                "infantry",
+                "cavalry",
+                "artillery",
+                "parachute"
+              ]
+            },
+            {
+              "t": "Động từ + regiment",
+              "w": [
+                "command",
+                "join",
+                "serve in",
+                "lead"
+              ]
+            }
           ]
         },
         {
@@ -37,6 +57,9 @@
               "en": "She had a regiment of helpers for the party.",
               "vi": "Cô ấy có cả đội quân người giúp cho bữa tiệc."
             }
+          ],
+          "pat": [
+            "a regiment of sb/sth"
           ]
         }
       ]

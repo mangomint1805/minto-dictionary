@@ -23,6 +23,16 @@
               "en": "The country exports crude materials and imports finished goods.",
               "vi": "Nước này xuất khẩu nguyên liệu thô và nhập khẩu hàng thành phẩm."
             }
+          ],
+          "col": [
+            {
+              "t": "crude + danh từ",
+              "w": [
+                "oil",
+                "petroleum",
+                "steel"
+              ]
+            }
           ]
         },
         {
@@ -38,6 +48,26 @@
               "en": "This is only a crude estimate of the cost.",
               "vi": "Đây chỉ là con số ước tính sơ bộ về chi phí."
             }
+          ],
+          "col": [
+            {
+              "t": "crude + danh từ",
+              "w": [
+                "drawing",
+                "estimate",
+                "tool",
+                "method",
+                "weapon"
+              ]
+            },
+            {
+              "t": "Trạng từ + crude",
+              "w": [
+                "very",
+                "rather",
+                "fairly"
+              ]
+            }
           ]
         },
         {
@@ -52,6 +82,59 @@
             {
               "en": "There's no need to be so crude.",
               "vi": "Không cần phải thô lỗ thế đâu."
+            }
+          ],
+          "col": [
+            {
+              "t": "crude + danh từ",
+              "w": [
+                "joke",
+                "language",
+                "humour",
+                "remark",
+                "gesture"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "OIL",
+          "gram": "[U]",
+          "def": "oil in its natural state, before it has been made pure or turned into other products",
+          "vi": "dầu thô",
+          "ex": [
+            {
+              "en": "The price of crude rose sharply this week.",
+              "vi": "Giá dầu thô tăng mạnh trong tuần này."
+            },
+            {
+              "en": "The country sells most of its crude to buyers in Asia.",
+              "vi": "Nước này bán phần lớn dầu thô cho người mua ở châu Á."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + crude",
+              "w": [
+                "Brent",
+                "US",
+                "light",
+                "heavy"
+              ]
+            },
+            {
+              "t": "crude + danh từ",
+              "w": [
+                "prices",
+                "exports",
+                "output",
+                "supplies"
+              ]
             }
           ]
         }

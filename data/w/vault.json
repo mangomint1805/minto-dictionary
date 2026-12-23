@@ -25,6 +25,24 @@
               "en": "The museum stores its most valuable paintings in a vault.",
               "vi": "Bảo tàng cất những bức tranh giá trị nhất trong hầm bảo mật."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + vault",
+              "w": [
+                "bank",
+                "underground",
+                "steel"
+              ]
+            },
+            {
+              "t": "Động từ + vault",
+              "w": [
+                "open",
+                "lock",
+                "break into"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +54,16 @@
             {
               "en": "Members of the family are buried in a vault under the church.",
               "vi": "Các thành viên trong gia đình được chôn trong hầm mộ dưới nhà thờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + vault",
+              "w": [
+                "family",
+                "burial",
+                "underground"
+              ]
             }
           ]
         },
@@ -60,6 +88,16 @@
             {
               "en": "Her vault scored the highest points of the competition.",
               "vi": "Cú nhảy chống của cô ấy đạt điểm cao nhất cuộc thi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + vault",
+              "w": [
+                "do",
+                "perform",
+                "land"
+              ]
             }
           ]
         }
@@ -95,6 +133,36 @@
           "pat": [
             "vault over sth",
             "vault sth"
+          ]
+        },
+        {
+          "gw": "RISE QUICKLY",
+          "gram": "[I]",
+          "def": "to suddenly move to a much better or higher position",
+          "vi": "vọt lên, nhảy vọt (lên vị trí cao)",
+          "ex": [
+            {
+              "en": "The song vaulted to number one in its first week.",
+              "vi": "Bài hát vọt lên vị trí số một ngay tuần đầu."
+            },
+            {
+              "en": "The young player vaulted into the top ten after the tournament.",
+              "vi": "Tay vợt trẻ nhảy vọt vào tốp mười sau giải đấu."
+            }
+          ],
+          "pat": [
+            "vault to/into sth"
+          ],
+          "col": [
+            {
+              "t": "vault to/into + danh từ",
+              "w": [
+                "first place",
+                "the lead",
+                "fame",
+                "the top"
+              ]
+            }
           ]
         }
       ]
