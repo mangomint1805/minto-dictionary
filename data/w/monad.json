@@ -1,0 +1,50 @@
+{
+  "w": "monad",
+  "uk": "/ˈmɒn.æd/",
+  "us": "/ˈmoʊ.næd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "IN PHILOSOPHY",
+          "gram": "[C]",
+          "def": "a single, simple unit that cannot be divided, believed by some philosophers to be the basic part of everything",
+          "vi": "đơn tử",
+          "ex": [
+            {
+              "en": "Leibniz described the world as made of monads.",
+              "vi": "Leibniz mô tả thế giới được tạo nên từ các đơn tử."
+            },
+            {
+              "en": "In his theory, each monad reflects the whole universe.",
+              "vi": "Trong học thuyết của ông, mỗi đơn tử phản chiếu cả vũ trụ."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "in functional programming, a structure that lets you connect a series of steps together in a clean way",
+          "vi": "monad (khái niệm trong lập trình hàm)",
+          "ex": [
+            {
+              "en": "Haskell uses monads to handle input and output.",
+              "vi": "Haskell dùng monad để xử lý nhập và xuất."
+            },
+            {
+              "en": "It took me weeks to understand monads.",
+              "vi": "Tôi mất mấy tuần mới hiểu được monad."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "monadic (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ học thuật, ít gặp trong giao tiếp. Trong triết học dịch là \"đơn tử\" (Leibniz); dân lập trình thường giữ nguyên chữ \"monad\"."
+}

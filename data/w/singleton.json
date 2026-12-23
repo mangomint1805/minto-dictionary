@@ -1,0 +1,64 @@
+{
+  "w": "singleton",
+  "uk": "/ˈsɪŋ.ɡəl.tən/",
+  "us": "/ˈsɪŋ.ɡəl.tən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: singletons",
+      "senses": [
+        {
+          "gw": "SINGLE PERSON",
+          "gram": "[C]",
+          "def": "(informal) a person who is not married or in a romantic relationship",
+          "vi": "người độc thân",
+          "ex": [
+            {
+              "en": "The bar is popular with young singletons.",
+              "vi": "Quán bar này được giới trẻ độc thân ưa chuộng."
+            },
+            {
+              "en": "More and more singletons are living alone in big cities.",
+              "vi": "Ngày càng nhiều người độc thân sống một mình ở thành phố lớn."
+            }
+          ]
+        },
+        {
+          "gw": "ONE THING",
+          "gram": "[C]",
+          "def": "a single thing, not part of a pair or group; a baby born alone, not as a twin",
+          "vi": "vật đơn lẻ; đứa trẻ sinh một (không sinh đôi)",
+          "ex": [
+            {
+              "en": "Twins are often smaller at birth than singletons.",
+              "vi": "Trẻ sinh đôi thường nhẹ cân hơn trẻ sinh một."
+            },
+            {
+              "en": "In card games, a singleton is the only card of a suit in your hand.",
+              "vi": "Trong chơi bài, singleton là lá duy nhất của một chất trên tay bạn."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a set with only one item, or a design where a class can have only one object",
+          "vi": "(tin học) singleton, tập một phần tử; mẫu thiết kế chỉ có một đối tượng",
+          "ex": [
+            {
+              "en": "The logger is implemented as a singleton.",
+              "vi": "Bộ ghi log được viết theo mẫu singleton."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "single",
+    "bachelor"
+  ],
+  "opp": [],
+  "note": "Nghĩa \"người độc thân\" hay gặp ở báo chí Anh. Trong lập trình, \"singleton pattern\" là một mẫu thiết kế phổ biến."
+}

@@ -1,0 +1,53 @@
+{
+  "w": "kerning",
+  "uk": "/ˈkɜː.nɪŋ/",
+  "us": "/ˈkɝː.nɪŋ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SPACE BETWEEN LETTERS",
+          "gram": "[U]",
+          "def": "in printing and design, changing the space between particular pairs of letters so that text looks even and easy to read",
+          "vi": "kerning, căn chỉnh khoảng cách giữa từng cặp chữ cái (trong thiết kế chữ)",
+          "ex": [
+            {
+              "en": "Bad kerning made the logo hard to read.",
+              "vi": "Khoảng cách chữ căn kém khiến logo khó đọc."
+            },
+            {
+              "en": "Designers often adjust the kerning in headlines.",
+              "vi": "Nhà thiết kế thường chỉnh khoảng cách chữ ở tiêu đề."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + kerning",
+              "w": [
+                "bad",
+                "tight",
+                "loose",
+                "optical"
+              ]
+            },
+            {
+              "t": "Động từ + kerning",
+              "w": [
+                "adjust",
+                "fix",
+                "check"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "kern (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ thiết kế đồ hoạ (Photoshop, Illustrator, Figma). Khác với tracking (giãn đều khoảng cách cả đoạn) và leading (khoảng cách giữa các dòng)."
+}

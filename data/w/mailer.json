@@ -1,0 +1,79 @@
+{
+  "w": "mailer",
+  "uk": "/ˈmeɪ.lər/",
+  "us": "/ˈmeɪ.lɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mailers",
+      "senses": [
+        {
+          "gw": "ADVERTISING",
+          "gram": "[C]",
+          "def": "a letter, leaflet, etc. sent to many people by post to advertise something",
+          "vi": "thư/tờ rơi quảng cáo gửi qua bưu điện",
+          "ex": [
+            {
+              "en": "The shop sent out a mailer with discount coupons.",
+              "vi": "Cửa hàng gửi thư quảng cáo kèm phiếu giảm giá."
+            },
+            {
+              "en": "Election mailers filled our letterbox.",
+              "vi": "Thư vận động bầu cử chất đầy hộp thư nhà tôi."
+            }
+          ]
+        },
+        {
+          "gw": "PACKAGING",
+          "gram": "[C]",
+          "def": "an envelope or box used for sending things by post",
+          "vi": "phong bì, hộp đóng gói để gửi bưu phẩm",
+          "ex": [
+            {
+              "en": "Pack the book in a padded mailer.",
+              "vi": "Hãy bọc cuốn sách trong phong bì có lót đệm."
+            },
+            {
+              "en": "We ship small items in plastic mailers.",
+              "vi": "Chúng tôi gửi hàng nhỏ trong túi gói nhựa."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + mailer",
+              "w": [
+                "padded",
+                "bubble",
+                "poly",
+                "cardboard"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PROGRAM",
+          "gram": "[C]",
+          "def": "a computer program that sends or manages email",
+          "vi": "chương trình gửi thư điện tử",
+          "ex": [
+            {
+              "en": "The website uses a mailer to send password reset links.",
+              "vi": "Trang web dùng chương trình gửi thư để gửi liên kết đặt lại mật khẩu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mail (n, v)",
+    "mailing (n)"
+  ],
+  "syn": [
+    "leaflet",
+    "flyer",
+    "envelope"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong marketing và thương mại điện tử: bubble mailer (túi bóng khí gói hàng), direct mailer (thư quảng cáo trực tiếp)."
+}

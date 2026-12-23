@@ -1,0 +1,54 @@
+{
+  "w": "yaw",
+  "uk": "/jɔː/",
+  "us": "/jɑː/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "yawed, yawed, yawing",
+      "senses": [
+        {
+          "gw": "TURN",
+          "gram": "[I]",
+          "def": "(of a ship or aircraft) to turn to one side or move from side to side, away from the correct direction",
+          "vi": "(tàu, máy bay) lệch hướng, chao sang một bên",
+          "ex": [
+            {
+              "en": "The plane yawed violently in the strong wind.",
+              "vi": "Chiếc máy bay chao mạnh sang một bên trong gió lớn."
+            },
+            {
+              "en": "The boat was yawing from side to side in the storm.",
+              "vi": "Con thuyền lắc lệch qua lại trong cơn bão."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "MOVEMENT",
+          "gram": "[C or U]",
+          "def": "(specialized) a turning movement of a ship or aircraft to one side",
+          "vi": "độ lệch hướng (quay quanh trục đứng)",
+          "ex": [
+            {
+              "en": "The pilot corrected the yaw with the rudder.",
+              "vi": "Phi công chỉnh độ lệch hướng bằng bánh lái."
+            },
+            {
+              "en": "Drones use sensors to control pitch, roll and yaw.",
+              "vi": "Máy bay không người lái dùng cảm biến để điều khiển chúc ngóc, nghiêng và lệch hướng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ hàng không, hàng hải, drone, game mô phỏng bay: pitch (chúc/ngóc), roll (nghiêng cánh), yaw (quay đầu trái/phải). Đọc giống your (UK) – đừng nhầm với yawn (ngáp)."
+}

@@ -1,0 +1,76 @@
+{
+  "w": "mike",
+  "uk": "/maɪk/",
+  "us": "/maɪk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mikes",
+      "senses": [
+        {
+          "gw": "MICROPHONE",
+          "gram": "[C]",
+          "def": "(informal) a microphone",
+          "vi": "micro, mic",
+          "ex": [
+            {
+              "en": "Can everyone at the back hear me? Is this mike on?",
+              "vi": "Mọi người phía sau nghe rõ không? Cái micro này bật chưa?"
+            },
+            {
+              "en": "She grabbed the mike and started singing.",
+              "vi": "Cô ấy cầm micro lên và bắt đầu hát."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + mike",
+              "w": [
+                "hold",
+                "grab",
+                "pass",
+                "test"
+              ]
+            },
+            {
+              "t": "danh từ + mike",
+              "w": [
+                "open",
+                "wireless",
+                "boom"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "miked, miked, miking",
+      "senses": [
+        {
+          "gw": "ADD A MICROPHONE",
+          "gram": "[T]",
+          "def": "(informal) to put a microphone on someone or something",
+          "vi": "gắn micro (cho ai/cái gì)",
+          "ex": [
+            {
+              "en": "The actors were all miked for the show.",
+              "vi": "Các diễn viên đều được gắn micro cho buổi diễn."
+            }
+          ],
+          "pat": [
+            "mike sb up"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "mic",
+    "microphone"
+  ],
+  "opp": [],
+  "note": "mike và mic đều là cách nói ngắn của microphone, đọc giống nhau /maɪk/. Hiện nay dạng mic phổ biến hơn (nhất là trên máy tính, điện thoại); mike gặp nhiều trong văn cũ. Open mic = buổi biểu diễn ai cũng lên được."
+}

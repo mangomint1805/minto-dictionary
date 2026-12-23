@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-21p0', date: '21/12/2026', title: 'Thêm từ đơn còn thiếu (lượt 1)', items: [ 'Thêm các từ đơn người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21w1', date: '21/12/2026', title: 'Thêm từ ghép hay gặp (đợt 2)', items: [ 'Thêm các danh từ ghép và từ người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21w0', date: '21/12/2026', title: 'Thêm từ ghép hay gặp (đợt 1)', items: [ 'Thêm các danh từ ghép và từ người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-23tuc2', date: '23/12/2026', title: 'Thêm từ miệt thị để nhận biết, sửa ô gợi ý', items: [ 'Thêm khoảng 50 từ miệt thị và lăng mạ, như ching chong, chav, hick, để học viên nhận ra khi gặp. Mỗi từ ghi rõ vì sao xúc phạm và nên nói từ nào thay. Các từ này ẩn mặc định.', 'Thêm nghĩa xúc phạm cho hơn 20 từ quen thuộc, như cracker, redneck, frog, banana, kèm cảnh báo.', 'Gõ đúng một từ thô tục vào ô tìm thì từ đó vẫn hiện trong gợi ý, có nhãn cảnh báo và nghĩa được che.' ] },

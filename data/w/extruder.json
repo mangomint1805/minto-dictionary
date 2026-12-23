@@ -1,0 +1,62 @@
+{
+  "w": "extruder",
+  "uk": "/ɪkˈstruː.dər/",
+  "us": "/ɪkˈstruː.dɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: extruders",
+      "senses": [
+        {
+          "gw": "MACHINE",
+          "gram": "[C]",
+          "def": "a machine that pushes soft material such as plastic or metal through a shaped hole to make long pieces with the same shape",
+          "vi": "máy đùn, máy ép đùn (nhựa, kim loại…)",
+          "ex": [
+            {
+              "en": "The factory uses an extruder to make plastic pipes.",
+              "vi": "Nhà máy dùng máy đùn để làm ống nhựa."
+            },
+            {
+              "en": "Clean the extruder before you change the material.",
+              "vi": "Hãy vệ sinh máy đùn trước khi đổi vật liệu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + extruder",
+              "w": [
+                "plastic",
+                "pasta",
+                "metal"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN 3D PRINTER",
+          "gram": "[C]",
+          "def": "the part of a 3D printer that melts the plastic and pushes it out",
+          "vi": "đầu đùn (của máy in 3D)",
+          "ex": [
+            {
+              "en": "The extruder on my 3D printer keeps getting blocked.",
+              "vi": "Đầu đùn của máy in 3D của mình cứ bị tắc."
+            },
+            {
+              "en": "Heat the extruder to 200 degrees before printing.",
+              "vi": "Làm nóng đầu đùn lên 200 độ trước khi in."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "extrude (v)",
+    "extrusion (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong kỹ thuật sản xuất và in 3D. Trọng âm ở âm tiết thứ hai: ex-TRU-der."
+}
