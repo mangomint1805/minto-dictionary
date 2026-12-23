@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-21p6', date: '21/12/2026', title: 'Thêm từ đơn còn thiếu (lượt 7)', items: [ 'Thêm các từ đơn người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21p5', date: '21/12/2026', title: 'Thêm từ đơn còn thiếu (lượt 6)', items: [ 'Thêm các từ đơn người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21p4', date: '21/12/2026', title: 'Thêm từ đơn còn thiếu (lượt 5)', items: [ 'Thêm các từ đơn người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21p3', date: '21/12/2026', title: 'Thêm từ đơn còn thiếu (lượt 4)', items: [ 'Thêm các từ đơn người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },

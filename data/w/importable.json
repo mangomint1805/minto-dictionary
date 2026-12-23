@@ -1,0 +1,51 @@
+{
+  "w": "importable",
+  "uk": "/ɪmˈpɔː.tə.bəl/",
+  "us": "/ɪmˈpɔːr.t̬ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "def": "able to be brought into a computer program from another program or file",
+          "vi": "có thể nhập (dữ liệu, tệp) vào",
+          "ex": [
+            {
+              "en": "Contacts are importable from a CSV file.",
+              "vi": "Danh bạ có thể được nhập từ tệp CSV."
+            },
+            {
+              "en": "Is this format importable into Excel?",
+              "vi": "Định dạng này có nhập vào Excel được không?"
+            }
+          ]
+        },
+        {
+          "gw": "TRADE",
+          "def": "allowed or able to be brought into a country from abroad",
+          "vi": "có thể nhập khẩu, được phép nhập khẩu",
+          "ex": [
+            {
+              "en": "Some plants are not importable without a licence.",
+              "vi": "Một số loại cây không được nhập khẩu nếu không có giấy phép."
+            },
+            {
+              "en": "The list shows all importable goods.",
+              "vi": "Danh sách liệt kê tất cả hàng hoá được phép nhập khẩu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "import (v, n)",
+    "importer (n)",
+    "importation (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "exportable"
+  ]
+}

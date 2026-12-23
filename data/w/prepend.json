@@ -1,0 +1,40 @@
+{
+  "w": "prepend",
+  "uk": "/priːˈpend/",
+  "us": "/priːˈpend/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "prepended, prepended, prepending",
+      "senses": [
+        {
+          "gw": "ADD AT START",
+          "gram": "[T]",
+          "def": "(computing) to add something to the beginning of something else, for example text or data",
+          "vi": "thêm vào đầu (chuỗi, danh sách, dữ liệu)",
+          "ex": [
+            {
+              "en": "The program prepends the date to each file name.",
+              "vi": "Chương trình thêm ngày tháng vào đầu mỗi tên tệp."
+            },
+            {
+              "en": "Prepend a zero to numbers smaller than ten.",
+              "vi": "Thêm số 0 vào đầu các số nhỏ hơn mười."
+            }
+          ],
+          "pat": [
+            "prepend sth to sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "append (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "append"
+  ],
+  "note": "Thuật ngữ tin học, đối lập với append (thêm vào cuối). Đi với giới từ to: prepend A to B."
+}
