@@ -1,0 +1,79 @@
+{
+  "w": "stress test",
+  "uk": "/ˈstres ˌtest/",
+  "us": "/ˈstres ˌtest/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: stress tests",
+      "senses": [
+        {
+          "gw": "FINANCE",
+          "gram": "[C]",
+          "def": "a test to see whether a bank, company or system could survive very difficult conditions, for example an economic crisis",
+          "vi": "bài kiểm tra sức chịu đựng (ngân hàng, hệ thống)",
+          "ex": [
+            {
+              "en": "All the major banks passed the stress test.",
+              "vi": "Tất cả các ngân hàng lớn đều vượt qua bài kiểm tra sức chịu đựng."
+            },
+            {
+              "en": "We ran a stress test to see how many users the website could handle.",
+              "vi": "Chúng tôi chạy thử tải để xem trang web chịu được bao nhiêu người dùng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + stress test",
+              "w": [
+                "pass",
+                "fail",
+                "run",
+                "carry out"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MEDICAL",
+          "gram": "[C]",
+          "def": "a medical test that checks how well your heart works while you exercise",
+          "vi": "nghiệm pháp gắng sức (kiểm tra tim)",
+          "ex": [
+            {
+              "en": "The doctor asked him to do a stress test on a treadmill.",
+              "vi": "Bác sĩ yêu cầu ông ấy làm nghiệm pháp gắng sức trên máy chạy bộ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "stress-tested, stress-tested, stress-testing",
+      "senses": [
+        {
+          "gw": "TEST",
+          "gram": "[T]",
+          "def": "to test a bank, system or product under very difficult conditions",
+          "vi": "kiểm tra sức chịu tải",
+          "ex": [
+            {
+              "en": "Engineers stress-tested the bridge before it opened.",
+              "vi": "Các kỹ sư kiểm tra sức chịu tải của cây cầu trước khi thông xe."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "stress (n)",
+    "test (n, v)"
+  ],
+  "syn": [
+    "load test"
+  ],
+  "opp": [],
+  "note": "Động từ thường viết có gạch nối: stress-test."
+}
