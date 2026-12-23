@@ -1,0 +1,53 @@
+{
+  "w": "garbage collector",
+  "uk": "/ˈɡɑː.bɪdʒ kəˌlek.tər/",
+  "us": "/ˈɡɑːr.bɪdʒ kəˌlek.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: garbage collectors",
+      "senses": [
+        {
+          "gw": "WORKER",
+          "gram": "[C]",
+          "def": "(mainly US) a person whose job is to take away rubbish that people leave outside their homes",
+          "vi": "công nhân thu gom rác",
+          "ex": [
+            {
+              "en": "The garbage collectors come every Tuesday morning.",
+              "vi": "Công nhân thu gom rác đến vào mỗi sáng thứ Ba."
+            },
+            {
+              "en": "My uncle worked as a garbage collector for twenty years.",
+              "vi": "Chú tôi làm công nhân thu gom rác suốt hai mươi năm."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "a part of a computer program that automatically frees memory that is no longer being used",
+          "vi": "bộ thu gom rác (bộ nhớ)",
+          "ex": [
+            {
+              "en": "Java has a garbage collector, so you rarely free memory yourself.",
+              "vi": "Java có bộ thu gom rác nên bạn hiếm khi phải tự giải phóng bộ nhớ."
+            },
+            {
+              "en": "The garbage collector runs in the background.",
+              "vi": "Bộ thu gom rác chạy ngầm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "refuse collector",
+    "garbage man",
+    "dustman"
+  ],
+  "opp": [],
+  "note": "Anh-Anh hay nói refuse collector hoặc dustman; Anh-Mỹ nói garbage collector hoặc garbage man."
+}
