@@ -63,6 +63,18 @@
               "en": "Long online meetings can cause screen fatigue.",
               "vi": "Những cuộc họp trực tuyến dài có thể gây mỏi mệt vì nhìn màn hình."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + fatigue",
+              "w": [
+                "voter",
+                "compassion",
+                "decision",
+                "donor",
+                "Zoom"
+              ]
+            }
           ]
         },
         {
@@ -75,6 +87,9 @@
               "en": "The crash was caused by metal fatigue in the wing.",
               "vi": "Vụ tai nạn là do kim loại ở cánh máy bay bị mỏi."
             }
+          ],
+          "pat": [
+            "metal fatigue"
           ]
         }
       ]

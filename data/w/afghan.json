@@ -12,11 +12,26 @@
           "def": "from or relating to Afghanistan, its people or its culture",
           "vi": "(thuộc) Afghanistan",
           "ex": [
-            { "en": "We tried Afghan food for the first time.", "vi": "Lần đầu tiên chúng tôi ăn thử món Afghanistan." },
-            { "en": "The Afghan government signed the agreement.", "vi": "Chính phủ Afghanistan đã ký thỏa thuận." }
+            {
+              "en": "We tried Afghan food for the first time.",
+              "vi": "Lần đầu tiên chúng tôi ăn thử món Afghanistan."
+            },
+            {
+              "en": "The Afghan government signed the agreement.",
+              "vi": "Chính phủ Afghanistan đã ký thỏa thuận."
+            }
           ],
           "col": [
-            { "t": "Afghan + danh từ", "w": ["people", "government", "refugee", "border", "food"] }
+            {
+              "t": "Afghan + danh từ",
+              "w": [
+                "people",
+                "government",
+                "refugee",
+                "border",
+                "food"
+              ]
+            }
           ]
         }
       ]
@@ -31,7 +46,10 @@
           "def": "a person from Afghanistan",
           "vi": "người Afghanistan",
           "ex": [
-            { "en": "Many Afghans now live in Europe.", "vi": "Nhiều người Afghanistan hiện sống ở châu Âu." }
+            {
+              "en": "Many Afghans now live in Europe.",
+              "vi": "Nhiều người Afghanistan hiện sống ở châu Âu."
+            }
           ]
         },
         {
@@ -40,7 +58,10 @@
           "def": "an Afghan hound: a tall, thin dog with long, soft hair",
           "vi": "chó săn Afghan (lông dài, mượt)",
           "ex": [
-            { "en": "Her Afghan hound won first prize at the dog show.", "vi": "Con chó săn Afghan của cô ấy đoạt giải nhất cuộc thi chó." }
+            {
+              "en": "Her Afghan hound won first prize at the dog show.",
+              "vi": "Con chó săn Afghan của cô ấy đoạt giải nhất cuộc thi chó."
+            }
           ]
         },
         {
@@ -49,13 +70,29 @@
           "def": "(US, usually written 'afghan') a blanket made by knitting or crocheting wool in colourful squares or patterns",
           "vi": "chăn len đan/móc (thường nhiều ô màu)",
           "ex": [
-            { "en": "Grandma crocheted an afghan for my bed.", "vi": "Bà móc một chiếc chăn len cho giường mình." }
+            {
+              "en": "Grandma crocheted an afghan for my bed.",
+              "vi": "Bà móc một chiếc chăn len cho giường mình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + afghan",
+              "w": [
+                "knit",
+                "crochet",
+                "make"
+              ]
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["Afghanistan (n)", "Afghani (n)"],
+  "fam": [
+    "Afghanistan (n)",
+    "Afghani (n)"
+  ],
   "syn": [],
   "opp": [],
   "note": "Chỉ người, tiếng nói hay thứ gì thuộc Afghanistan thì luôn viết hoa: Afghan. Riêng nghĩa 'chăn len' (Anh-Mỹ) thường viết thường: an afghan. Lưu ý: 'Afghani' là tên đơn vị tiền tệ của Afghanistan; nhiều người dùng Afghani để chỉ người nhưng cách chuẩn là Afghan."

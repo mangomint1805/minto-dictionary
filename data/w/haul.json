@@ -40,6 +40,18 @@
               "en": "The company hauls freight across the country.",
               "vi": "Công ty vận chuyển hàng hóa khắp cả nước."
             }
+          ],
+          "col": [
+            {
+              "t": "haul + danh từ",
+              "w": [
+                "freight",
+                "goods",
+                "cargo",
+                "coal",
+                "timber"
+              ]
+            }
           ]
         }
       ]
@@ -62,6 +74,48 @@
               "en": "The fishermen came back with a good haul.",
               "vi": "Ngư dân trở về với một mẻ cá lớn."
             }
+          ],
+          "pat": [
+            "a haul of sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + haul",
+              "w": [
+                "big",
+                "huge",
+                "record",
+                "impressive"
+              ]
+            },
+            {
+              "t": "Danh từ + haul",
+              "w": [
+                "drug",
+                "medal",
+                "arms",
+                "cash"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "JOURNEY",
+          "gram": "[C usually singular]",
+          "def": "a journey, especially a long or tiring one, or the distance travelled",
+          "vi": "chặng đường, quãng đường (thường dài, mệt)",
+          "ex": [
+            {
+              "en": "It's a long haul from Hanoi to Ho Chi Minh City by bus.",
+              "vi": "Đi xe buýt từ Hà Nội vào TP.HCM là cả một chặng đường dài."
+            },
+            {
+              "en": "After the ten-hour haul, the driver needed a rest.",
+              "vi": "Sau chặng đường mười tiếng, tài xế cần nghỉ ngơi."
+            }
+          ],
+          "pat": [
+            "a long/short haul"
           ]
         }
       ],

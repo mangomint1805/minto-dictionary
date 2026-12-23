@@ -45,6 +45,19 @@
               "en": "To find the area, multiply the radius by itself and then by pi.",
               "vi": "Để tính diện tích, hãy nhân bán kính với chính nó rồi nhân với số pi."
             }
+          ],
+          "pat": [
+            "a radius of + số đo"
+          ],
+          "col": [
+            {
+              "t": "Động từ + radius",
+              "w": [
+                "measure",
+                "calculate",
+                "find"
+              ]
+            }
           ]
         }
       ]

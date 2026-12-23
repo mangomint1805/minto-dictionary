@@ -66,6 +66,10 @@
               "en": "Swimming helps you coordinate your arms and legs.",
               "vi": "Bơi giúp bạn phối hợp tay và chân."
             }
+          ],
+          "pat": [
+            "coordinate your movements",
+            "coordinate your arms and legs"
           ]
         },
         {
@@ -102,6 +106,26 @@
             {
               "en": "The pilot was given the coordinates of the airport.",
               "vi": "Phi công được cung cấp tọa độ của sân bay."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + coordinates",
+              "w": [
+                "give",
+                "enter",
+                "send",
+                "check"
+              ]
+            },
+            {
+              "t": "Danh từ/Tính từ + coordinates",
+              "w": [
+                "GPS",
+                "map",
+                "exact",
+                "geographical"
+              ]
             }
           ]
         }

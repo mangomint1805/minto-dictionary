@@ -13,8 +13,25 @@
           "def": "a person in old Japan who was trained to fight and to move secretly, and who was often used as a spy or killer",
           "vi": "ninja (chiến binh/sát thủ bí mật thời Nhật Bản xưa)",
           "ex": [
-            { "en": "The movie is about a ninja who protects a small village.", "vi": "Bộ phim kể về một ninja bảo vệ một ngôi làng nhỏ." },
-            { "en": "Ninjas usually wore dark clothes so no one could see them at night.", "vi": "Ninja thường mặc đồ tối màu để ban đêm không ai thấy." }
+            {
+              "en": "The movie is about a ninja who protects a small village.",
+              "vi": "Bộ phim kể về một ninja bảo vệ một ngôi làng nhỏ."
+            },
+            {
+              "en": "Ninjas usually wore dark clothes so no one could see them at night.",
+              "vi": "Ninja thường mặc đồ tối màu để ban đêm không ai thấy."
+            }
+          ],
+          "col": [
+            {
+              "t": "ninja + danh từ",
+              "w": [
+                "warrior",
+                "star",
+                "movie",
+                "skills"
+              ]
+            }
           ]
         },
         {
@@ -23,10 +40,18 @@
           "def": "(informal) a person who is extremely good at something",
           "vi": "cao thủ, chuyên gia (về một việc gì đó)",
           "ex": [
-            { "en": "She's an Excel ninja, so ask her for help.", "vi": "Cô ấy là cao thủ Excel, hỏi cô ấy đi." },
-            { "en": "The company is looking for a coding ninja.", "vi": "Công ty đang tìm một cao thủ lập trình." }
+            {
+              "en": "She's an Excel ninja, so ask her for help.",
+              "vi": "Cô ấy là cao thủ Excel, hỏi cô ấy đi."
+            },
+            {
+              "en": "The company is looking for a coding ninja.",
+              "vi": "Công ty đang tìm một cao thủ lập trình."
+            }
           ],
-          "pat": ["a/an + lĩnh vực + ninja"]
+          "pat": [
+            "a/an + lĩnh vực + ninja"
+          ]
         }
       ]
     },
@@ -39,14 +64,23 @@
           "def": "(informal) done very quietly, quickly or skilfully",
           "vi": "lén lút, nhanh nhẹn như ninja",
           "ex": [
-            { "en": "He used his ninja skills to sneak a cookie from the kitchen.", "vi": "Cậu ấy dùng 'kỹ năng ninja' lẻn lấy bánh quy trong bếp." }
+            {
+              "en": "He used his ninja skills to sneak a cookie from the kitchen.",
+              "vi": "Cậu ấy dùng 'kỹ năng ninja' lẻn lấy bánh quy trong bếp."
+            }
           ]
         }
       ]
     }
   ],
   "fam": [],
-  "syn": ["expert", "master", "pro"],
-  "opp": ["beginner"],
+  "syn": [
+    "expert",
+    "master",
+    "pro"
+  ],
+  "opp": [
+    "beginner"
+  ],
   "note": "Từ gốc tiếng Nhật. Nghĩa 'cao thủ' (Excel ninja, coding ninja) là cách nói thân mật, hay gặp trong tin tuyển dụng công nghệ, mạng xã hội; không dùng trong văn viết trang trọng (dùng expert). Đọc /ˈnɪn.dʒə/ (nin-giơ)."
 }

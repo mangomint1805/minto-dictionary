@@ -13,11 +13,26 @@
           "def": "(informal) a combination of two or more things, for example clothes, colours or ideas, that go together",
           "vi": "(thân mật) sự kết hợp, bộ đôi, bộ phối",
           "ex": [
-            { "en": "Black and gold is a classic colour combo.", "vi": "Đen và vàng là kiểu phối màu kinh điển." },
-            { "en": "Coffee and a croissant: my favourite breakfast combo.", "vi": "Cà phê với bánh sừng bò: combo bữa sáng yêu thích của mình." }
+            {
+              "en": "Black and gold is a classic colour combo.",
+              "vi": "Đen và vàng là kiểu phối màu kinh điển."
+            },
+            {
+              "en": "Coffee and a croissant: my favourite breakfast combo.",
+              "vi": "Cà phê với bánh sừng bò: combo bữa sáng yêu thích của mình."
+            }
           ],
           "col": [
-            { "t": "Tính từ / danh từ + combo", "w": ["colour (Anh-Anh) / color", "perfect", "classic", "winning", "deadly"] }
+            {
+              "t": "Tính từ / danh từ + combo",
+              "w": [
+                "colour (Anh-Anh) / color",
+                "perfect",
+                "classic",
+                "winning",
+                "deadly"
+              ]
+            }
           ]
         },
         {
@@ -26,11 +41,25 @@
           "def": "(mainly US) a set meal, for example a burger, fries and a drink, sold together at one price",
           "vi": "phần ăn combo (món chính + món phụ + nước, giá trọn gói)",
           "ex": [
-            { "en": "I'll have the chicken combo with a large Coke.", "vi": "Cho tôi phần combo gà với một ly Coca lớn." },
-            { "en": "The combo is cheaper than buying each item separately.", "vi": "Mua combo rẻ hơn mua từng món riêng." }
+            {
+              "en": "I'll have the chicken combo with a large Coke.",
+              "vi": "Cho tôi phần combo gà với một ly Coca lớn."
+            },
+            {
+              "en": "The combo is cheaper than buying each item separately.",
+              "vi": "Mua combo rẻ hơn mua từng món riêng."
+            }
           ],
           "col": [
-            { "t": "danh từ + combo", "w": ["burger", "chicken", "lunch", "meal"] }
+            {
+              "t": "danh từ + combo",
+              "w": [
+                "burger",
+                "chicken",
+                "lunch",
+                "meal"
+              ]
+            }
           ]
         },
         {
@@ -39,7 +68,22 @@
           "def": "a series of moves or attacks done quickly one after another in a video game",
           "vi": "(game) chuỗi đòn liên hoàn, combo",
           "ex": [
-            { "en": "He finished the boss with a ten-hit combo.", "vi": "Anh ấy hạ trùm bằng một combo mười đòn." }
+            {
+              "en": "He finished the boss with a ten-hit combo.",
+              "vi": "Anh ấy hạ trùm bằng một combo mười đòn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + combo",
+              "w": [
+                "do",
+                "pull off",
+                "land",
+                "chain",
+                "break"
+              ]
+            }
           ]
         },
         {
@@ -48,14 +92,25 @@
           "def": "a small group of musicians, especially one that plays jazz or dance music",
           "vi": "ban nhạc nhỏ (thường chơi jazz)",
           "ex": [
-            { "en": "A jazz combo played at the hotel bar every night.", "vi": "Một ban nhạc jazz nhỏ chơi ở quầy bar khách sạn mỗi tối." }
+            {
+              "en": "A jazz combo played at the hotel bar every night.",
+              "vi": "Một ban nhạc jazz nhỏ chơi ở quầy bar khách sạn mỗi tối."
+            }
           ]
         }
       ]
     }
   ],
-  "fam": ["combination (n)", "combine (v)"],
-  "syn": ["combination", "mix", "set meal", "meal deal (Anh-Anh)"],
+  "fam": [
+    "combination (n)",
+    "combine (v)"
+  ],
+  "syn": [
+    "combination",
+    "mix",
+    "set meal",
+    "meal deal (Anh-Anh)"
+  ],
   "opp": [],
   "note": "Combo là dạng nói tắt thân mật của combination. Người Việt dùng \"combo\" rất nhiều (combo du lịch, combo mỹ phẩm), nhưng trong tiếng Anh nghĩa phổ biến là phần ăn trọn gói, phối màu và chuỗi đòn trong game; \"gói sản phẩm\" trong văn bản tiếng Anh thường là bundle, package hoặc set. Anh-Anh hay gọi suất ăn trọn gói là \"meal deal\". Văn viết trang trọng nên dùng combination."
 }

@@ -21,6 +21,24 @@
               "en": "The band brought their own amps to the gig.",
               "vi": "Ban nhạc tự mang ampli đến buổi diễn."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + amp",
+              "w": [
+                "guitar",
+                "bass",
+                "headphone"
+              ]
+            },
+            {
+              "t": "Động từ + amp",
+              "w": [
+                "plug into",
+                "turn up",
+                "connect"
+              ]
+            }
           ]
         },
         {
@@ -37,6 +55,9 @@
               "en": "Check the fuse is rated at 13 amps.",
               "vi": "Hãy kiểm tra cầu chì có định mức 13 ampe không."
             }
+          ],
+          "pat": [
+            "a 13-amp plug/fuse"
           ]
         }
       ],

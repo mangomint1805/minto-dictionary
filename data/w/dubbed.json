@@ -23,6 +23,21 @@
               "en": "Is this cartoon dubbed or subtitled?",
               "vi": "Phim hoạt hình này lồng tiếng hay có phụ đề?"
             }
+          ],
+          "pat": [
+            "dubbed into English",
+            "be dubbed in English"
+          ],
+          "col": [
+            {
+              "t": "dubbed + danh từ",
+              "w": [
+                "version",
+                "film",
+                "anime",
+                "episode"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +54,10 @@
               "en": "A cold wave, dubbed 'the Beast from the East', hit the country.",
               "vi": "Một đợt rét, có biệt danh 'Quái vật từ phương Đông', ập vào đất nước."
             }
+          ],
+          "pat": [
+            "be dubbed sth (by sb)",
+            "what has been dubbed sth"
           ]
         }
       ]
