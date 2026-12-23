@@ -77,6 +77,24 @@
               "en": "Each squad has about ten soldiers.",
               "vi": "Mỗi tiểu đội có khoảng mười người lính."
             }
+          ],
+          "col": [
+            {
+              "t": "squad + danh từ",
+              "w": [
+                "leader",
+                "member",
+                "mate"
+              ]
+            },
+            {
+              "t": "Danh từ + squad",
+              "w": [
+                "firing",
+                "death",
+                "assault"
+              ]
+            }
           ]
         },
         {
@@ -93,6 +111,10 @@
               "en": "She's the funniest person in our squad.",
               "vi": "Cô ấy là người hài nhất hội tụi mình."
             }
+          ],
+          "pat": [
+            "my/the squad",
+            "squad goals"
           ],
           "tag": "slang"
         }

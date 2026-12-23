@@ -55,6 +55,20 @@
               "en": "The US Congress has two chambers.",
               "vi": "Quốc hội Mỹ có hai viện."
             }
+          ],
+          "pat": [
+            "the upper/lower chamber"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + chamber",
+              "w": [
+                "upper",
+                "lower",
+                "second",
+                "debating"
+              ]
+            }
           ]
         },
         {
@@ -70,6 +84,19 @@
             {
               "en": "The gun's chamber was empty.",
               "vi": "Ổ đạn của khẩu súng trống rỗng."
+            }
+          ],
+          "pat": [
+            "the chambers of the heart"
+          ],
+          "col": [
+            {
+              "t": "Danh từ + chamber",
+              "w": [
+                "combustion",
+                "burial",
+                "underground"
+              ]
             }
           ]
         },
@@ -87,6 +114,9 @@
               "en": "The chamber supports local firms.",
               "vi": "Phòng hỗ trợ các doanh nghiệp địa phương."
             }
+          ],
+          "pat": [
+            "chamber of commerce"
           ]
         }
       ]

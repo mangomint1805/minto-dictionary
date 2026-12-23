@@ -63,6 +63,36 @@
           ]
         },
         {
+          "gw": "HAND OVER",
+          "gram": "[T]",
+          "def": "to give control of something to another person or group, often because you are forced to",
+          "vi": "giao lại, nhường lại (quyền lực, quyền kiểm soát)",
+          "ex": [
+            {
+              "en": "The general finally yielded power to an elected government.",
+              "vi": "Vị tướng cuối cùng cũng giao lại quyền lực cho chính phủ dân cử."
+            },
+            {
+              "en": "Neither side was willing to yield any ground in the talks.",
+              "vi": "Không bên nào chịu nhượng bộ chút nào trong cuộc đàm phán."
+            }
+          ],
+          "pat": [
+            "yield sth to sb"
+          ],
+          "col": [
+            {
+              "t": "yield + danh từ",
+              "w": [
+                "power",
+                "control",
+                "ground",
+                "authority"
+              ]
+            }
+          ]
+        },
+        {
           "gw": "IN TRAFFIC",
           "gram": "[I]",
           "def": "(US) to let other vehicles go first",
@@ -87,6 +117,10 @@
               "en": "The door finally yielded and opened.",
               "vi": "Cánh cửa cuối cùng cũng bật ra."
             }
+          ],
+          "pat": [
+            "yield to pressure",
+            "yield under the weight of sth"
           ]
         }
       ]

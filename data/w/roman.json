@@ -12,12 +12,31 @@
           "def": "connected with ancient Rome or its empire",
           "vi": "thuộc La Mã cổ đại",
           "ex": [
-            { "en": "We visited the ruins of a Roman theatre.", "vi": "Chúng tôi tham quan tàn tích một nhà hát La Mã." },
-            { "en": "The Roman Empire lasted for hundreds of years.", "vi": "Đế chế La Mã tồn tại hàng trăm năm." },
-            { "en": "Roman roads were famous for being very straight.", "vi": "Đường La Mã nổi tiếng vì rất thẳng." }
+            {
+              "en": "We visited the ruins of a Roman theatre.",
+              "vi": "Chúng tôi tham quan tàn tích một nhà hát La Mã."
+            },
+            {
+              "en": "The Roman Empire lasted for hundreds of years.",
+              "vi": "Đế chế La Mã tồn tại hàng trăm năm."
+            },
+            {
+              "en": "Roman roads were famous for being very straight.",
+              "vi": "Đường La Mã nổi tiếng vì rất thẳng."
+            }
           ],
           "col": [
-            { "t": "Roman + danh từ", "w": ["Empire", "times", "soldier", "ruins", "law", "army"] }
+            {
+              "t": "Roman + danh từ",
+              "w": [
+                "Empire",
+                "times",
+                "soldier",
+                "ruins",
+                "law",
+                "army"
+              ]
+            }
           ]
         },
         {
@@ -25,7 +44,10 @@
           "def": "connected with the modern city of Rome",
           "vi": "thuộc thành phố Rome (Ý) ngày nay",
           "ex": [
-            { "en": "We spent a lovely Roman holiday last summer.", "vi": "Hè năm ngoái chúng tôi có kỳ nghỉ tuyệt vời ở Rome." }
+            {
+              "en": "We spent a lovely Roman holiday last summer.",
+              "vi": "Hè năm ngoái chúng tôi có kỳ nghỉ tuyệt vời ở Rome."
+            }
           ]
         },
         {
@@ -33,11 +55,24 @@
           "def": "used to describe the system of letters used for English and many other languages, or the numbers I, II, III, IV, etc.",
           "vi": "(chữ cái) La-tinh; (chữ số) La Mã",
           "ex": [
-            { "en": "The clock has Roman numerals instead of ordinary numbers.", "vi": "Đồng hồ dùng chữ số La Mã thay cho số thường." },
-            { "en": "Vietnamese is written in the Roman alphabet.", "vi": "Tiếng Việt được viết bằng bảng chữ cái La-tinh." }
+            {
+              "en": "The clock has Roman numerals instead of ordinary numbers.",
+              "vi": "Đồng hồ dùng chữ số La Mã thay cho số thường."
+            },
+            {
+              "en": "Vietnamese is written in the Roman alphabet.",
+              "vi": "Tiếng Việt được viết bằng bảng chữ cái La-tinh."
+            }
           ],
           "col": [
-            { "t": "Roman + danh từ", "w": ["numerals", "alphabet", "script"] }
+            {
+              "t": "Roman + danh từ",
+              "w": [
+                "numerals",
+                "alphabet",
+                "script"
+              ]
+            }
           ]
         },
         {
@@ -45,7 +80,14 @@
           "def": "(of printed letters) normal and upright, not sloping like italic letters; usually written roman with a small r",
           "vi": "(in ấn) kiểu chữ đứng, chữ thường (không nghiêng)",
           "ex": [
-            { "en": "Titles are in italics and the rest of the text is in roman type.", "vi": "Tên sách in nghiêng, phần còn lại in chữ đứng." }
+            {
+              "en": "Titles are in italics and the rest of the text is in roman type.",
+              "vi": "Tên sách in nghiêng, phần còn lại in chữ đứng."
+            }
+          ],
+          "pat": [
+            "in roman",
+            "roman type"
           ]
         }
       ]
@@ -60,20 +102,60 @@
           "def": "a citizen of ancient Rome or its empire; also a person from the modern city of Rome",
           "vi": "người La Mã; người dân thành Rome",
           "ex": [
-            { "en": "The Romans built walls, roads and baths across Europe.", "vi": "Người La Mã xây tường thành, đường sá và nhà tắm khắp châu Âu." },
-            { "en": "Romans love to eat dinner late in the evening.", "vi": "Người Rome thích ăn tối muộn." }
+            {
+              "en": "The Romans built walls, roads and baths across Europe.",
+              "vi": "Người La Mã xây tường thành, đường sá và nhà tắm khắp châu Âu."
+            },
+            {
+              "en": "Romans love to eat dinner late in the evening.",
+              "vi": "Người Rome thích ăn tối muộn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + Romans",
+              "w": [
+                "ancient",
+                "early",
+                "wealthy"
+              ]
+            }
           ]
         }
       ],
       "phr": [
-        { "p": "Roman Catholic", "def": "connected with the Christian Church whose leader is the Pope", "vi": "(thuộc) Công giáo La Mã", "ex": "She was raised Roman Catholic." },
-        { "p": "Roman numerals", "def": "the letters I, V, X, L, C, D and M used as numbers", "vi": "chữ số La Mã", "ex": "Write the year in Roman numerals." },
-        { "p": "Roman nose", "def": "a nose with a high, curved bridge", "vi": "mũi khoằm, mũi La Mã (sống mũi cao, cong)", "ex": "He has a strong Roman nose." }
+        {
+          "p": "Roman Catholic",
+          "def": "connected with the Christian Church whose leader is the Pope",
+          "vi": "(thuộc) Công giáo La Mã",
+          "ex": "She was raised Roman Catholic."
+        },
+        {
+          "p": "Roman numerals",
+          "def": "the letters I, V, X, L, C, D and M used as numbers",
+          "vi": "chữ số La Mã",
+          "ex": "Write the year in Roman numerals."
+        },
+        {
+          "p": "Roman nose",
+          "def": "a nose with a high, curved bridge",
+          "vi": "mũi khoằm, mũi La Mã (sống mũi cao, cong)",
+          "ex": "He has a strong Roman nose."
+        }
       ]
     }
   ],
-  "fam": ["Rome (n)", "romance (n)", "Romance languages (n)", "Romanize (v)"],
-  "syn": ["Latin"],
-  "opp": ["italic (in ấn)"],
+  "fam": [
+    "Rome (n)",
+    "romance (n)",
+    "Romance languages (n)",
+    "Romanize (v)"
+  ],
+  "syn": [
+    "Latin"
+  ],
+  "opp": [
+    "italic (in ấn)"
+  ],
   "note": "Thường viết hoa: Roman Empire, Roman numerals, Roman Catholic; riêng kiểu chữ in đứng thì viết thường \"roman type\". Đừng nhầm Roman (La Mã) với Romanian (người Romania) hay romance (lãng mạn). Đọc /ˈrəʊ.mən/ \"râu-mần\", không đọc \"rô-man\". Câu nói nổi tiếng: \"When in Rome, do as the Romans do\" = nhập gia tùy tục."
 }

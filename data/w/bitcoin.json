@@ -25,6 +25,27 @@
               "en": "Many people see bitcoin as a risky investment.",
               "vi": "Nhiều người coi bitcoin là một khoản đầu tư rủi ro."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bitcoin",
+              "w": [
+                "buy",
+                "sell",
+                "mine",
+                "accept",
+                "invest in"
+              ]
+            },
+            {
+              "t": "bitcoin + danh từ",
+              "w": [
+                "price",
+                "wallet",
+                "mining",
+                "network"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +57,21 @@
             {
               "en": "He bought two bitcoins several years ago.",
               "vi": "Anh ấy mua hai đồng bitcoin cách đây vài năm."
+            }
+          ],
+          "pat": [
+            "be worth X bitcoins"
+          ],
+          "col": [
+            {
+              "t": "Động từ + bitcoin",
+              "w": [
+                "buy",
+                "sell",
+                "own",
+                "send",
+                "transfer"
+              ]
             }
           ]
         }

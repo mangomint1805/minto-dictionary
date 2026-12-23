@@ -23,6 +23,17 @@
               "en": "The restaurant's offerings include several vegan dishes.",
               "vi": "Thực đơn của nhà hàng có nhiều món thuần chay."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + offering",
+              "w": [
+                "latest",
+                "new",
+                "recent",
+                "debut"
+              ]
+            }
           ]
         },
         {
@@ -38,6 +49,20 @@
             {
               "en": "an offering to the gods",
               "vi": "lễ vật dâng thần linh"
+            }
+          ],
+          "pat": [
+            "an offering to sb (a god/the gods)"
+          ],
+          "col": [
+            {
+              "t": "Động từ + an offering",
+              "w": [
+                "make",
+                "leave",
+                "bring",
+                "place"
+              ]
             }
           ]
         }

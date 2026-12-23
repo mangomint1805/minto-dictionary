@@ -21,6 +21,20 @@
               "en": "We booked the second sitting.",
               "vi": "Chúng tôi đặt lượt ăn thứ hai."
             }
+          ],
+          "pat": [
+            "in two/three sittings"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + sitting",
+              "w": [
+                "first",
+                "second",
+                "early",
+                "late"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +50,20 @@
             {
               "en": "The court will hold a special sitting.",
               "vi": "Tòa sẽ mở một phiên đặc biệt."
+            }
+          ],
+          "pat": [
+            "a sitting of parliament/the court"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + sitting",
+              "w": [
+                "special",
+                "emergency",
+                "public",
+                "late-night"
+              ]
             }
           ]
         },
@@ -76,6 +104,18 @@
             {
               "en": "It is rare for a sitting MP to lose.",
               "vi": "Hiếm khi một nghị sĩ đương nhiệm thất cử."
+            }
+          ],
+          "col": [
+            {
+              "t": "sitting + danh từ",
+              "w": [
+                "president",
+                "MP",
+                "judge",
+                "member",
+                "government"
+              ]
             }
           ]
         }

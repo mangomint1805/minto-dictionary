@@ -68,6 +68,25 @@
               "en": "Each franchise must follow the brand's service standards.",
               "vi": "Mỗi cửa hàng nhượng quyền phải tuân theo tiêu chuẩn dịch vụ của thương hiệu."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + franchise",
+              "w": [
+                "own",
+                "run",
+                "open",
+                "buy"
+              ]
+            },
+            {
+              "t": "Danh từ + franchise",
+              "w": [
+                "fast-food",
+                "restaurant",
+                "coffee shop"
+              ]
+            }
           ]
         },
         {
@@ -83,6 +102,17 @@
             {
               "en": "The basketball franchise moved to a new city.",
               "vi": "Đội bóng rổ chuyên nghiệp đã chuyển đến thành phố mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + franchise",
+              "w": [
+                "film",
+                "movie",
+                "game",
+                "superhero"
+              ]
             }
           ]
         }
@@ -106,6 +136,9 @@
               "en": "Most of the restaurants are franchised, not owned by the company.",
               "vi": "Hầu hết các nhà hàng là nhượng quyền, không do công ty sở hữu."
             }
+          ],
+          "pat": [
+            "franchise sth (to sb)"
           ]
         }
       ]

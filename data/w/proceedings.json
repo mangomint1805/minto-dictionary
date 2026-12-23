@@ -60,6 +60,18 @@
               "en": "A loud noise outside interrupted the proceedings.",
               "vi": "Một tiếng động lớn bên ngoài làm gián đoạn buổi lễ."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + proceedings",
+              "w": [
+                "watch",
+                "follow",
+                "open",
+                "interrupt",
+                "disrupt"
+              ]
+            }
           ]
         },
         {
@@ -75,6 +87,19 @@
             {
               "en": "The proceedings of the meeting are available online.",
               "vi": "Biên bản cuộc họp có trên mạng."
+            }
+          ],
+          "pat": [
+            "the proceedings of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + proceedings",
+              "w": [
+                "publish",
+                "edit",
+                "appear in"
+              ]
             }
           ]
         }

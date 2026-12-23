@@ -54,6 +54,17 @@
               "en": "The restaurant has a listing in the city guide.",
               "vi": "Nhà hàng này có tên trong cuốn cẩm nang thành phố."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + listings",
+              "w": [
+                "TV",
+                "cinema",
+                "job",
+                "property"
+              ]
+            }
           ]
         },
         {
@@ -65,6 +76,20 @@
             {
               "en": "The company is planning a listing on the Ho Chi Minh City Stock Exchange.",
               "vi": "Công ty đang lên kế hoạch niêm yết trên Sở Giao dịch Chứng khoán TP.HCM."
+            }
+          ],
+          "pat": [
+            "a listing on a stock exchange"
+          ],
+          "col": [
+            {
+              "t": "Động từ + listing",
+              "w": [
+                "plan",
+                "seek",
+                "apply for",
+                "complete"
+              ]
             }
           ]
         }
