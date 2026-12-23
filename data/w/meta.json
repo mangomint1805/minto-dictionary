@@ -24,6 +24,20 @@
               "en": "The comedian made a meta joke about how bad his jokes were.",
               "vi": "Danh hài pha một câu đùa tự giễu về chính những câu đùa dở của mình."
             }
+          ],
+          "pat": [
+            "get/go meta"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + meta",
+              "w": [
+                "very",
+                "quite",
+                "a bit",
+                "so"
+              ]
+            }
           ]
         }
       ]
@@ -44,6 +58,29 @@
             {
               "en": "Professional teams always follow the current meta.",
               "vi": "Các đội chuyên nghiệp luôn bám theo meta hiện tại."
+            }
+          ],
+          "pat": [
+            "in the meta",
+            "the current meta"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + meta",
+              "w": [
+                "current",
+                "new",
+                "competitive"
+              ]
+            },
+            {
+              "t": "Động từ + meta",
+              "w": [
+                "follow",
+                "change",
+                "break",
+                "shake up"
+              ]
             }
           ]
         }

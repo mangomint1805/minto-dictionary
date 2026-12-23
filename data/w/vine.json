@@ -21,6 +21,25 @@
               "en": "Grapes are picked from the vines in late summer.",
               "vi": "Nho được hái từ cây vào cuối mùa hè."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + vine",
+              "w": [
+                "grow",
+                "plant",
+                "prune",
+                "tend"
+              ]
+            },
+            {
+              "t": "vine + danh từ",
+              "w": [
+                "leaves",
+                "grower",
+                "growing"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +55,20 @@
             {
               "en": "A vine was growing up the side of the fence.",
               "vi": "Một dây leo đang mọc dọc theo hàng rào."
+            }
+          ],
+          "pat": [
+            "be covered in/with vines"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + vine",
+              "w": [
+                "thick",
+                "tangled",
+                "climbing",
+                "hanging"
+              ]
             }
           ]
         }

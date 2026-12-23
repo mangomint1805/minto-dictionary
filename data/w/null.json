@@ -19,6 +19,10 @@
               "en": "Any changes made without permission will be null.",
               "vi": "Mọi thay đổi thực hiện khi không có sự cho phép sẽ không có hiệu lực."
             }
+          ],
+          "pat": [
+            "null and void",
+            "declare/render sth null and void"
           ]
         },
         {
@@ -34,6 +38,17 @@
             {
               "en": "In maths, the null set has no members.",
               "vi": "Trong toán học, tập rỗng không có phần tử nào."
+            }
+          ],
+          "col": [
+            {
+              "t": "null + danh từ",
+              "w": [
+                "value",
+                "result",
+                "hypothesis",
+                "set"
+              ]
             }
           ]
         }

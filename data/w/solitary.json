@@ -25,6 +25,18 @@
               "en": "He lived a solitary life in the mountains.",
               "vi": "Ông ấy sống một cuộc đời đơn độc trên núi."
             }
+          ],
+          "col": [
+            {
+              "t": "solitary + danh từ",
+              "w": [
+                "life",
+                "walk",
+                "animal",
+                "existence",
+                "activity"
+              ]
+            }
           ]
         },
         {
@@ -41,6 +53,21 @@
               "en": "Not a solitary customer came into the shop all morning.",
               "vi": "Cả buổi sáng không có lấy một khách hàng nào vào cửa hàng."
             }
+          ],
+          "pat": [
+            "a/one solitary + noun",
+            "not a solitary + noun"
+          ],
+          "col": [
+            {
+              "t": "solitary + danh từ",
+              "w": [
+                "example",
+                "tree",
+                "house",
+                "light"
+              ]
+            }
           ]
         }
       ],
@@ -50,6 +77,33 @@
           "def": "a punishment in which a prisoner is kept alone in a cell",
           "vi": "biệt giam",
           "ex": "The prisoner spent two weeks in solitary confinement."
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PRISON",
+          "gram": "[U] (informal)",
+          "def": "short for solitary confinement: being kept alone in a prison room as a punishment",
+          "vi": "biệt giam",
+          "ex": [
+            {
+              "en": "He spent three months in solitary after the fight.",
+              "vi": "Sau vụ ẩu đả, anh ta bị biệt giam ba tháng."
+            },
+            {
+              "en": "The guards threatened to put her in solitary.",
+              "vi": "Cai ngục dọa sẽ biệt giam cô ấy."
+            }
+          ],
+          "pat": [
+            "be in solitary",
+            "put sb in solitary",
+            "spend time in solitary"
+          ],
+          "lv": "C2"
         }
       ]
     }

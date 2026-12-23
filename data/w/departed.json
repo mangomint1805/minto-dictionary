@@ -20,6 +20,17 @@
               "en": "We lit candles for our departed friends.",
               "vi": "Chúng tôi thắp nến cho những người bạn đã khuất."
             }
+          ],
+          "col": [
+            {
+              "t": "departed + danh từ",
+              "w": [
+                "father",
+                "friend",
+                "loved ones",
+                "souls"
+              ]
+            }
           ]
         },
         {
@@ -35,6 +46,16 @@
             {
               "en": "They talked about the departed glory of the old port town.",
               "vi": "Họ nói về thời huy hoàng đã qua của thị trấn cảng cũ."
+            }
+          ],
+          "col": [
+            {
+              "t": "departed + danh từ",
+              "w": [
+                "age",
+                "era",
+                "glory"
+              ]
             }
           ]
         }
@@ -57,6 +78,20 @@
             {
               "en": "Many people visit the graves of the departed at this time of year.",
               "vi": "Vào thời điểm này trong năm, nhiều người đi viếng mộ người đã khuất."
+            }
+          ],
+          "pat": [
+            "the departed"
+          ],
+          "col": [
+            {
+              "t": "Động từ + the departed",
+              "w": [
+                "pray for",
+                "mourn",
+                "remember",
+                "honour"
+              ]
             }
           ]
         }

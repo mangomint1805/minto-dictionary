@@ -21,6 +21,24 @@
               "en": "Put some grease on the hinges to stop them squeaking.",
               "vi": "Bôi chút dầu mỡ vào bản lề để nó hết kêu cót két."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + grease",
+              "w": [
+                "apply",
+                "wipe off",
+                "remove"
+              ]
+            },
+            {
+              "t": "Danh từ/tính từ + grease",
+              "w": [
+                "engine",
+                "axle",
+                "thick"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +54,16 @@
             {
               "en": "The chips were dripping with grease.",
               "vi": "Khoai tây chiên ướt đẫm dầu mỡ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/tính từ + grease",
+              "w": [
+                "bacon",
+                "cooking",
+                "excess"
+              ]
             }
           ]
         }
@@ -59,6 +87,10 @@
               "en": "The mechanic greased the wheels.",
               "vi": "Người thợ tra dầu mỡ cho bánh xe."
             }
+          ],
+          "pat": [
+            "grease sth (with butter/oil)",
+            "grease and flour a tin/pan"
           ]
         }
       ],

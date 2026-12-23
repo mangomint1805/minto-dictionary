@@ -58,6 +58,17 @@
               "en": "Bat Trang village is famous for its ceramics.",
               "vi": "Làng Bát Tràng nổi tiếng với đồ gốm."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + ceramics",
+              "w": [
+                "Chinese",
+                "ancient",
+                "modern",
+                "fine"
+              ]
+            }
           ]
         },
         {
@@ -74,6 +85,10 @@
               "en": "Ceramics is a popular evening class.",
               "vi": "Làm gốm là một lớp học buổi tối được nhiều người yêu thích."
             }
+          ],
+          "pat": [
+            "a ceramics class/course/studio",
+            "study/teach ceramics"
           ]
         }
       ]

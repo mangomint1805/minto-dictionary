@@ -69,6 +69,24 @@
               "en": "The gun used in the scene was only a prop.",
               "vi": "Khẩu súng dùng trong cảnh đó chỉ là đạo cụ."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + prop",
+              "w": [
+                "stage",
+                "theatre",
+                "film"
+              ]
+            },
+            {
+              "t": "Động từ + props",
+              "w": [
+                "make",
+                "use",
+                "design"
+              ]
+            }
           ]
         },
         {
@@ -85,7 +103,41 @@
               "en": "Coffee is my main prop on busy mornings.",
               "vi": "Cà phê là chỗ dựa chính của tôi vào những buổi sáng bận rộn."
             }
+          ],
+          "pat": [
+            "a prop for sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + prop",
+              "w": [
+                "metal",
+                "wooden",
+                "temporary"
+              ]
+            }
           ]
+        },
+        {
+          "gw": "RESPECT",
+          "gram": "[plural] (tiếng lóng)",
+          "def": "praise or respect that you give someone for something good they have done",
+          "vi": "lời khen, sự ghi nhận",
+          "ex": [
+            {
+              "en": "Props to you for finishing the marathon!",
+              "vi": "Phải khen bạn vì đã chạy hết cuộc marathon!"
+            },
+            {
+              "en": "The singer gave props to her band at the end of the show.",
+              "vi": "Cuối buổi diễn, nữ ca sĩ dành lời ghi nhận cho ban nhạc của mình."
+            }
+          ],
+          "pat": [
+            "props to sb (for sth)",
+            "give sb props (for sth)"
+          ],
+          "tag": "slang"
         }
       ]
     }

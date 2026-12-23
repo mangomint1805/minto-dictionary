@@ -21,6 +21,16 @@
               "en": "I heard the ping of a new message on my phone.",
               "vi": "Tôi nghe tiếng \"ting\" báo tin nhắn mới trên điện thoại."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + ping",
+              "w": [
+                "hear",
+                "give",
+                "make"
+              ]
+            }
           ]
         },
         {
@@ -33,6 +43,10 @@
               "en": "Send me a ping when you're ready.",
               "vi": "Sẵn sàng thì nhắn tôi một tiếng nhé."
             }
+          ],
+          "pat": [
+            "give sb a ping",
+            "send sb a ping"
           ]
         },
         {
@@ -77,6 +91,17 @@
               "en": "My phone keeps pinging with new emails.",
               "vi": "Điện thoại tôi cứ kêu ting liên tục vì email mới."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + ping",
+              "w": [
+                "phone",
+                "microwave",
+                "email",
+                "notification"
+              ]
+            }
           ]
         },
         {
@@ -108,6 +133,17 @@
             {
               "en": "Try pinging the router to see if it responds.",
               "vi": "Thử ping bộ định tuyến xem nó có phản hồi không."
+            }
+          ],
+          "col": [
+            {
+              "t": "ping + danh từ",
+              "w": [
+                "the server",
+                "the router",
+                "an IP address",
+                "a website"
+              ]
             }
           ]
         }

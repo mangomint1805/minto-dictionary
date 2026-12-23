@@ -21,6 +21,16 @@
               "en": "Pythons are not poisonous, but they are very strong.",
               "vi": "Trăn không có độc nhưng rất khỏe."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + python",
+              "w": [
+                "giant",
+                "huge",
+                "Burmese"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +46,29 @@
             {
               "en": "The program is written in Python.",
               "vi": "Chương trình này được viết bằng Python."
+            }
+          ],
+          "pat": [
+            "write sth in Python"
+          ],
+          "col": [
+            {
+              "t": "Động từ + Python",
+              "w": [
+                "learn",
+                "write",
+                "code in",
+                "use"
+              ]
+            },
+            {
+              "t": "Python + danh từ",
+              "w": [
+                "code",
+                "script",
+                "library",
+                "programmer"
+              ]
             }
           ]
         }
