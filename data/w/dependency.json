@@ -62,6 +62,17 @@
               "en": "The island is a British dependency.",
               "vi": "Hòn đảo là một lãnh thổ phụ thuộc của Anh."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + dependency",
+              "w": [
+                "British",
+                "former",
+                "overseas",
+                "Crown"
+              ]
+            }
           ]
         },
         {
@@ -73,6 +84,21 @@
             {
               "en": "Install all the dependencies before you run the app.",
               "vi": "Hãy cài tất cả thành phần phụ thuộc trước khi chạy ứng dụng."
+            }
+          ],
+          "pat": [
+            "a dependency on sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + dependency",
+              "w": [
+                "install",
+                "update",
+                "add",
+                "remove",
+                "manage"
+              ]
             }
           ]
         }

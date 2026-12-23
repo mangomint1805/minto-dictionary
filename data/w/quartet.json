@@ -43,6 +43,25 @@
               "en": "They are practising a Beethoven quartet.",
               "vi": "Họ đang tập một bản tứ tấu của Beethoven."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + quartet",
+              "w": [
+                "string",
+                "piano",
+                "clarinet"
+              ]
+            },
+            {
+              "t": "Động từ + quartet",
+              "w": [
+                "write",
+                "compose",
+                "play",
+                "perform"
+              ]
+            }
           ]
         },
         {
@@ -55,6 +74,9 @@
               "en": "A quartet of young actors leads the film.",
               "vi": "Bốn diễn viên trẻ đảm nhận vai chính trong phim."
             }
+          ],
+          "pat": [
+            "a quartet of sth"
           ]
         }
       ]

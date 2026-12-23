@@ -21,6 +21,25 @@
               "en": "Keep bleach away from children.",
               "vi": "Để thuốc tẩy xa tầm tay trẻ em."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + bleach",
+              "w": [
+                "use",
+                "add",
+                "dilute",
+                "spray"
+              ]
+            },
+            {
+              "t": "bleach + danh từ",
+              "w": [
+                "solution",
+                "bottle",
+                "stain"
+              ]
+            }
           ]
         }
       ]
@@ -42,6 +61,21 @@
             {
               "en": "The sun had bleached the curtains.",
               "vi": "Ánh nắng đã làm rèm cửa bạc màu."
+            }
+          ],
+          "pat": [
+            "bleach sth",
+            "be bleached by the sun"
+          ],
+          "col": [
+            {
+              "t": "bleach + danh từ",
+              "w": [
+                "hair",
+                "clothes",
+                "teeth",
+                "sheets"
+              ]
             }
           ]
         },
