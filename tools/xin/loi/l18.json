@@ -38,7 +38,7 @@
   {
    "sai": "Your answer to question 5 is uncorrect.",
    "dung": "Your answer to question 5 is incorrect.",
-   "vi": "Trái nghĩa của correct là incorrect, không có từ uncorrect."
+   "vi": "Trái nghĩa của correct là incorrect, không dùng un-."
   }
  ],
  "increasingly": [
@@ -102,9 +102,9 @@
  ],
  "inexperienced": [
   {
-   "sai": "The new driver is still unexperienced.",
+   "sai": "The new driver is still inexperience.",
    "dung": "The new driver is still inexperienced.",
-   "vi": "Thiếu kinh nghiệm là inexperienced, dùng in- chứ không dùng un-."
+   "vi": "Sau is cần tính từ inexperienced, còn inexperience là danh từ (sự thiếu kinh nghiệm)."
   }
  ],
  "infectious": [
@@ -142,9 +142,9 @@
  ],
  "infrastructure": [
   {
-   "sai": "The city needs better infrastructures.",
-   "dung": "The city needs better infrastructure.",
-   "vi": "infrastructure thường không đếm được, không thêm s khi nói chung về hạ tầng."
+   "sai": "The country needs to build many infrastructure.",
+   "dung": "The country needs to build a lot of infrastructure.",
+   "vi": "Infrastructure thường không đếm được nên không đi với many, hãy dùng a lot of hoặc more."
   }
  ],
  "inhabit": [
@@ -343,7 +343,7 @@
   {
    "sai": "The company made a large investment to new technology.",
    "dung": "The company made a large investment in new technology.",
-   "vi": "Đầu tư vào đâu là investment in, không dịch \"vào\" thành to hay into."
+   "vi": "Đầu tư vào đâu chuẩn là investment in, không dùng to."
   }
  ],
  "investor": [
@@ -455,11 +455,6 @@
   }
  ],
  "lately": [
-  {
-   "sai": "I didn't see him lately.",
-   "dung": "I haven't seen him lately.",
-   "vi": "lately (dạo này) thường đi với thì hiện tại hoàn thành, không dùng quá khứ đơn."
-  },
   {
    "sai": "She arrived lately and missed the opening speech.",
    "dung": "She arrived late and missed the opening speech.",

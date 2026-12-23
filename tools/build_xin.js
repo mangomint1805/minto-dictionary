@@ -26,6 +26,12 @@ for (const [f, d] of src('pb')) for (const g of d) {
   for (const t of g.tu) { const e = at(t.w), P = e.pb || (e.pb = []); if (P.length < 3) P.push(clean); }
 }
 const dir = path.join(R, 'data/xin'); fs.mkdirSync(dir, { recursive: true });
+// đồng / trái nghĩa bổ sung: tools/xin/so/*.json { "từ": { "syn": [...], "opp": [...] } } (web chỉ hiện khi mục từ chưa có)
+let ns = 0;
+for (const [f, d] of src('so')) for (const [w, v] of Object.entries(d)) {
+  if (!has(w)) { err.push(f + ': không có từ ' + w); continue; }
+  for (const k of ['syn', 'opp']) { const L = (v[k] || []).filter(x => str(x) && x.toLowerCase() !== w).slice(0, 4); if (L.length) { const e = at(w), so = e.so || (e.so = {}); if (!so[k]) { so[k] = L; ns++; } } }
+}
 // bài ngữ pháp: tools/xin/np/*.json → data/xin/ngu-phap.json; mỗi từ trong "tu" được gắn link tới bài (tối đa 3)
 const np = [], ids = new Set();
 for (const [f, d] of src('np')) for (const b of d) {
@@ -40,4 +46,4 @@ for (const c of Object.keys(out)) fs.writeFileSync(path.join(dir, c + '.json'), 
 // danh sách chữ cái có lỗi hay sai (trang luyện ?p=loi)
 fs.writeFileSync(path.join(dir, 'muc-luc.json'), JSON.stringify({ loi: Object.keys(out).filter(c => Object.values(out[c]).some(e => e.loi)).sort(), so: { tu: nw, cau: nl, nhom: ng } }));
 if (err.length) console.log(err.slice(0, 40).join('\n') + '\n' + err.length + ' chỗ bị bỏ qua');
-console.log('lỗi hay sai:', nl, 'câu /', nw, 'từ; phân biệt:', ng, 'nhóm; ngữ pháp:', np.length, 'bài');
+console.log('lỗi hay sai:', nl, 'câu /', nw, 'từ; phân biệt:', ng, 'nhóm; ngữ pháp:', np.length, 'bài; đồng/trái nghĩa thêm:', ns);

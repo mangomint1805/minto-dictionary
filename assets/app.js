@@ -287,11 +287,21 @@
       }).join('') + (g.meo ? '<p class="meo"><b>Mẹo:</b> ' + esc(g.meo) + '</p>' : '') + '</section>';
     }).join('');
   }
+  // đồng / trái nghĩa bổ sung cho mục từ chưa có
+  function addSo(art, d, so) {
+    var h = '';
+    [['syn', 'Từ đồng nghĩa'], ['opp', 'Từ trái nghĩa']].forEach(function (k) { if (so[k[0]] && !(d[k[0]] && d[k[0]].length)) h += '<div class="box"><h3>' + k[1] + '</h3>' + glossList(so[k[0]], d.entries[0].pos) + '</div>'; });
+    if (!h) return;
+    var side = art.querySelector(':scope > .side'); if (!side) { side = document.createElement('div'); side.className = 'side'; art.appendChild(side); }
+    side.insertAdjacentHTML('beforeend', h);
+  }
   // chèn vào trang từ sau khi đã hiện mục từ (không chặn việc hiển thị)
   function addXin(d) {
     var art = main.querySelector('article'); if (!art || VULG[d.tag]) return;
     xinOf(d.w).then(function (x) {
-      if (!art.isConnected || !(x.loi || x.pb || x.np)) return;
+      if (!art.isConnected) return;
+      if (x.so) addSo(art, d, x.so);
+      if (!(x.loi || x.pb || x.np)) return;
       var box = document.createElement('div'); box.className = 'xin';
       box.innerHTML = (x.pb ? pbHtml(x.pb, d.w) : '') + (x.loi ? loiHtml(x.loi) : '') + (x.np ? '<section class="loi" id="np"><h3>Ngữ pháp liên quan</h3>' + x.np.map(function (b) { return '<p class="li1"><a href="?p=ngu-phap&amp;b=' + esc(b[0]) + '">' + esc(b[1]) + ' →</a></p>'; }).join('') + '</section>' : '');
       art.insertBefore(box, art.querySelector(':scope > .note, :scope > .side'));

@@ -36,9 +36,9 @@
  ],
  "detrimental": [
   {
-   "sai": "Smoking is detrimental for your health.",
+   "sai": "Smoking is detrimental with your health.",
    "dung": "Smoking is detrimental to your health.",
-   "vi": "Có hại cho: detrimental to."
+   "vi": "Có hại cho: detrimental to, không dùng with."
   }
  ],
  "devise": [
@@ -155,16 +155,16 @@
  ],
  "donor": [
   {
-   "sai": "The hospital needs more blood donators.",
-   "dung": "The hospital needs more blood donors.",
-   "vi": "\"Người hiến máu\" là blood donor."
+   "sai": "He is a regular blood donate.",
+   "dung": "He is a regular blood donor.",
+   "vi": "\"Người hiến máu\" là blood donor, donate là động từ."
   }
  ],
  "drown": [
   {
-   "sai": "The boy almost was drown in the lake.",
-   "dung": "The boy almost drowned in the lake.",
-   "vi": "\"Bị đuối nước\" dùng drowned, drown là động từ có quy tắc."
+   "sai": "The boy drown in the lake last summer.",
+   "dung": "The boy drowned in the lake last summer.",
+   "vi": "Drown (chết đuối) là động từ có quy tắc, quá khứ là drowned."
   }
  ],
  "dual": [
@@ -615,8 +615,8 @@
  ],
  "handy": [
   {
-   "sai": "Keep a torch, it may come handy.",
-   "dung": "Keep a torch, it may come in handy.",
+   "sai": "Keep a torch in the car because it may come handy.",
+   "dung": "Keep a torch in the car because it may come in handy.",
    "vi": "\"Có lúc cần đến\" là come in handy, không bỏ in."
   }
  ],

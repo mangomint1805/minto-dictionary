@@ -24,7 +24,7 @@
   {
    "sai": "Can you peel this pencil for me?",
    "dung": "Can you sharpen this pencil for me?",
-   "vi": "peel chỉ dùng cho vỏ trái cây, rau củ. Gọt bút chì là sharpen."
+   "vi": "Peel là bóc, gọt lớp vỏ như vỏ trái cây, rau củ. Gọt bút chì là sharpen."
   }
  ],
  "penalty": [
@@ -69,9 +69,9 @@
  ],
  "perspective": [
   {
-   "sai": "In my perspective, online classes are useful.",
+   "sai": "According to my perspective, online classes are useful.",
    "dung": "From my perspective, online classes are useful.",
-   "vi": "\"Theo góc nhìn của tôi\" chuẩn là from my perspective, vì ta nhìn từ góc đó ra."
+   "vi": "\"Theo góc nhìn của tôi\" là from my perspective, không dịch \"theo\" thành according to."
   }
  ],
  "pessimist": [
@@ -104,9 +104,9 @@
  ],
  "phase": [
   {
-   "sai": "The project is at its first phase.",
-   "dung": "The project is in its first phase.",
-   "vi": "\"Ở giai đoạn đầu\" với phase thường dùng in, còn at hay đi với stage."
+   "sai": "The first face of the project is finished.",
+   "dung": "The first phase of the project is finished.",
+   "vi": "Giai đoạn là phase (đọc có âm z ở cuối), còn face là khuôn mặt."
   }
  ],
  "phenomenon": [
@@ -160,9 +160,9 @@
  ],
  "point of view": [
   {
-   "sai": "In my point of view, this plan is too expensive.",
+   "sai": "According to my point of view, this plan is too expensive.",
    "dung": "From my point of view, this plan is too expensive.",
-   "vi": "\"Theo quan điểm của tôi\" chuẩn là from my point of view. Muốn dùng in thì nói in my opinion."
+   "vi": "\"Theo quan điểm của tôi\" là from my point of view hoặc in my opinion. According to dùng để dẫn nguồn khác, không dùng cho ý kiến của chính mình."
   },
   {
    "sai": "They have different point of views.",
@@ -250,9 +250,9 @@
    "vi": "Khen ai vì điều gì: praise sb for sth."
   },
   {
-   "sai": "She received many praises from her boss.",
-   "dung": "She received a lot of praise from her boss.",
-   "vi": "praise là danh từ không đếm được, không nói many praises."
+   "sai": "She received a praise from her boss.",
+   "dung": "She received praise from her boss.",
+   "vi": "Praise nghĩa \"lời khen\" thường không đếm được nên không có a."
   }
  ],
  "precede": [
@@ -281,11 +281,6 @@
    "sai": "Working from home is preferable than working at the office.",
    "dung": "Working from home is preferable to working at the office.",
    "vi": "preferable đi với to, không đi với than."
-  },
-  {
-   "sai": "A window seat is more preferable.",
-   "dung": "A window seat is preferable.",
-   "vi": "preferable đã có nghĩa \"tốt hơn\" nên không thêm more."
   }
  ],
  "preference": [
@@ -403,9 +398,9 @@
  ],
  "probability": [
   {
-   "sai": "The probability for rain tomorrow is high.",
+   "sai": "The probable of rain tomorrow is high.",
    "dung": "The probability of rain tomorrow is high.",
-   "vi": "Khả năng xảy ra điều gì: the probability of, không dùng for."
+   "vi": "Sau the và trước of cần danh từ probability, còn probable là tính từ."
   }
  ],
  "probable": [
@@ -534,7 +529,7 @@
  ],
  "pursuit": [
   {
-   "sai": "They moved to the city in the pursuit for a better life.",
+   "sai": "They moved to the city in pursuit for a better life.",
    "dung": "They moved to the city in pursuit of a better life.",
    "vi": "\"Để theo đuổi, tìm kiếm\" là cụm in pursuit of, pursuit đi với of chứ không đi với for."
   }
@@ -714,7 +709,7 @@
  ],
  "registration": [
   {
-   "sai": "The registration of the workshop closes on Friday.",
+   "sai": "Registration of the workshop closes on Friday.",
    "dung": "Registration for the workshop closes on Friday.",
    "vi": "Đăng ký tham gia sự kiện, khóa học là registration for."
   }

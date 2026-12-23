@@ -425,8 +425,8 @@
  ],
  "harmless": [
   {
-   "sai": "Don't worry, this spider is harmful, it can't hurt you.",
-   "dung": "Don't worry, this spider is harmless, it can't hurt you.",
+   "sai": "Don't worry. This spider is harmful, so it can't hurt you.",
+   "dung": "Don't worry. This spider is harmless, so it can't hurt you.",
    "vi": "Vô hại là harmless, còn harmful là có hại."
   }
  ],
@@ -724,7 +724,7 @@
   {
    "sai": "It is unpolite to point at people.",
    "dung": "It is impolite to point at people.",
-   "vi": "Trái nghĩa của polite là impolite, không có từ unpolite."
+   "vi": "Trái nghĩa của polite là impolite, không dùng unpolite."
   }
  ],
  "impose": [
@@ -748,9 +748,9 @@
    "vi": "Người thấy ấn tượng dùng impressed, còn impressive tả thứ gây ấn tượng."
   },
   {
-   "sai": "We were impressed about the service.",
+   "sai": "We were impressed of the service.",
    "dung": "We were impressed with the service.",
-   "vi": "Ấn tượng với cái gì là impressed with hoặc by, không dùng about."
+   "vi": "Ấn tượng với cái gì là impressed with hoặc by, không dùng of."
   }
  ]
 }
