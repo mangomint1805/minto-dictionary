@@ -68,6 +68,23 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "OFFENSIVE WORD",
+          "gram": "[C]",
+          "def": "(slang) a very offensive word for a trans woman, suggesting that she is trying to trick people",
+          "vi": "từ miệt thị người chuyển giới nữ (ngụ ý họ 'lừa' người khác)",
+          "ex": [
+            {
+              "en": "Using 'trap' to describe a trans woman is transphobic and offensive.",
+              "vi": "Dùng 'trap' để chỉ người chuyển giới nữ là kỳ thị và xúc phạm."
+            },
+            {
+              "en": "Many people find this word hurtful, so say 'trans woman' instead.",
+              "vi": "Nhiều người thấy từ này gây tổn thương, vì vậy hãy nói 'trans woman'."
+            }
+          ],
+          "tag": "slur"
         }
       ],
       "phr": [
@@ -137,5 +154,6 @@
   "opp": [
     "free",
     "release"
-  ]
+  ],
+  "note": "Cẩn thận: trên mạng, danh từ \"trap\" còn bị dùng làm từ miệt thị người chuyển giới nữ; nói trung tính: trans woman."
 }

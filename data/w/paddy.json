@@ -52,6 +52,23 @@
               "vi": "Giá lúa đã giảm trong vụ này."
             }
           ]
+        },
+        {
+          "gw": "OFFENSIVE WORD",
+          "gram": "[C]",
+          "def": "(often Paddy) an offensive word for an Irish person",
+          "vi": "từ miệt thị người Ireland (thường viết Paddy)",
+          "ex": [
+            {
+              "en": "Calling an Irish person 'Paddy' as a joke about their nationality is offensive.",
+              "vi": "Gọi người Ireland là 'Paddy' để đùa về quốc tịch của họ là xúc phạm."
+            },
+            {
+              "en": "Many Irish people find this word insulting, so say 'Irish person' instead.",
+              "vi": "Nhiều người Ireland thấy từ này xúc phạm, vì vậy hãy nói 'Irish person'."
+            }
+          ],
+          "tag": "slur"
         }
       ],
       "phr": [
@@ -70,5 +87,5 @@
     "rice paddy"
   ],
   "opp": [],
-  "note": "Ruộng lúa: paddy field (Anh-Anh) / rice paddy. Phân biệt: paddy/rice plant (lúa), rice (gạo/cơm), paddy (thóc chưa xay)."
+  "note": "Ruộng lúa: paddy field (Anh-Anh) / rice paddy. Phân biệt: paddy/rice plant (lúa), rice (gạo/cơm), paddy (thóc chưa xay). Viết hoa \"Paddy\" khi chỉ người là từ miệt thị người Ireland; nói trung tính: Irish person (dù Paddy cũng là tên riêng bình thường, viết tắt của Patrick)."
 }

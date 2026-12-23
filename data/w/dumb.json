@@ -36,17 +36,6 @@
           ]
         },
         {
-          "gw": "UNABLE TO SPEAK",
-          "def": "(old-fashioned, may offend) permanently unable to speak",
-          "vi": "câm",
-          "ex": [
-            {
-              "en": "He was born deaf and dumb.",
-              "vi": "Ông ấy bị câm điếc bẩm sinh."
-            }
-          ]
-        },
-        {
           "gw": "SILENT",
           "def": "not able to speak for a short time because of shock or surprise",
           "vi": "câm lặng, chết lặng",
@@ -59,6 +48,22 @@
           "pat": [
             "be struck dumb"
           ]
+        },
+        {
+          "gw": "UNABLE TO SPEAK",
+          "def": "(old-fashioned) permanently unable to speak; this meaning is now offensive because 'dumb' also means 'stupid'",
+          "vi": "câm (từ cũ, nay bị coi là xúc phạm)",
+          "ex": [
+            {
+              "en": "The old phrase 'deaf and dumb' is now considered offensive.",
+              "vi": "Cụm từ cũ 'deaf and dumb' (câm điếc) ngày nay bị coi là xúc phạm."
+            },
+            {
+              "en": "Say 'non-speaking', 'unable to speak' or 'deaf' instead.",
+              "vi": "Hãy nói 'non-speaking', 'unable to speak' hoặc 'deaf'."
+            }
+          ],
+          "tag": "slur"
         }
       ],
       "phr": [
@@ -111,5 +116,5 @@
     "smart",
     "clever"
   ],
-  "note": "Chữ b trong dumb không đọc: /dʌm/. Nghĩa “câm” có thể gây xúc phạm – nên dùng unable to speak hoặc speech-impaired. Nghĩa “ngốc” mang tính khẩu ngữ, tránh dùng khi trang trọng."
+  "note": "Chữ b trong dumb không đọc: /dʌm/. Nghĩa “câm” có thể gây xúc phạm – nên dùng unable to speak hoặc speech-impaired. Nghĩa “ngốc” mang tính khẩu ngữ, tránh dùng khi trang trọng. Cụm \"deaf and dumb\" nay bị coi là xúc phạm; nói trung tính: deaf, non-speaking."
 }
