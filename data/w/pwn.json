@@ -1,0 +1,58 @@
+{
+  "w": "pwn",
+  "uk": "/pəʊn/",
+  "us": "/poʊn/",
+  "tag": "slang",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "pwned, pwned, pwning",
+      "senses": [
+        {
+          "gw": "DEFEAT",
+          "gram": "[T]",
+          "def": "to defeat someone completely, especially in an online game",
+          "vi": "hủy diệt, 'hành' (đối thủ)",
+          "ex": [
+            {
+              "en": "We got pwned by a team of twelve-year-olds.",
+              "vi": "Bọn mình bị một đội nhóc mười hai tuổi hành cho ra bã."
+            },
+            {
+              "en": "She pwned everyone in the final round.",
+              "vi": "Cô ấy hủy diệt tất cả ở vòng cuối."
+            }
+          ],
+          "pat": [
+            "get pwned"
+          ]
+        },
+        {
+          "gw": "HACK",
+          "gram": "[T]",
+          "def": "to take control of someone's computer, website or account by hacking it",
+          "vi": "hack chiếm quyền (máy tính, tài khoản)",
+          "ex": [
+            {
+              "en": "Hackers pwned the company's server and stole user data.",
+              "vi": "Tin tặc chiếm quyền máy chủ công ty và đánh cắp dữ liệu người dùng."
+            },
+            {
+              "en": "Check if your email has been pwned in a data leak.",
+              "vi": "Kiểm tra xem email của bạn có bị lộ trong vụ rò rỉ dữ liệu không."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pwnage (n)"
+  ],
+  "syn": [
+    "own",
+    "defeat"
+  ],
+  "opp": [],
+  "note": "Gốc là lỗi gõ sai của own (phím p nằm cạnh phím o), đọc là 'pôn'. Tiếng lóng game và giới hacker; danh từ pwnage. Mang ý khoe khoang, trêu chọc; KHÔNG dùng trong email công việc hay bài thi. Nói chuẩn: defeat easily; (máy tính) hack, compromise."
+}
