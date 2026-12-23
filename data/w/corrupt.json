@@ -51,6 +51,24 @@
               "en": "The file is corrupt and won't open.",
               "vi": "Tệp bị lỗi và không mở được."
             }
+          ],
+          "col": [
+            {
+              "t": "corrupt + danh từ",
+              "w": [
+                "file",
+                "data",
+                "disk",
+                "download"
+              ]
+            },
+            {
+              "t": "Động từ + corrupt",
+              "w": [
+                "become",
+                "get"
+              ]
+            }
           ]
         }
       ]
@@ -73,6 +91,27 @@
               "en": "Some parents worry that violent games will corrupt their children.",
               "vi": "Một số phụ huynh lo trò chơi bạo lực sẽ làm hư con họ."
             }
+          ],
+          "pat": [
+            "corrupt sb"
+          ],
+          "col": [
+            {
+              "t": "corrupt + danh từ",
+              "w": [
+                "officials",
+                "young people",
+                "the system",
+                "politics"
+              ]
+            },
+            {
+              "t": "Trạng từ + corrupt",
+              "w": [
+                "easily",
+                "slowly"
+              ]
+            }
           ]
         },
         {
@@ -84,6 +123,25 @@
             {
               "en": "A virus corrupted all the files on my laptop.",
               "vi": "Một con virus đã làm hỏng toàn bộ tệp trên laptop của tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "corrupt + danh từ",
+              "w": [
+                "data",
+                "files",
+                "memory",
+                "the system"
+              ]
+            },
+            {
+              "t": "Danh từ + corrupt",
+              "w": [
+                "a virus",
+                "a bug",
+                "a power cut"
+              ]
             }
           ]
         }

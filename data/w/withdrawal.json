@@ -32,7 +32,9 @@
             {
               "t": "Động từ + withdrawal",
               "w": [
-                "make"
+                "make",
+                "process",
+                "limit"
               ]
             },
             {
@@ -78,6 +80,20 @@
               "en": "The withdrawal of funding forced the project to stop.",
               "vi": "Việc rút tài trợ buộc dự án phải dừng lại."
             }
+          ],
+          "pat": [
+            "the withdrawal of sth"
+          ],
+          "col": [
+            {
+              "t": "withdrawal of + danh từ",
+              "w": [
+                "support",
+                "funding",
+                "an offer",
+                "a product"
+              ]
+            }
           ]
         },
         {
@@ -95,7 +111,38 @@
             {
               "t": "withdrawal + danh từ",
               "w": [
-                "symptoms"
+                "symptoms",
+                "effects",
+                "period"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FROM PEOPLE",
+          "gram": "[U]",
+          "def": "the state of becoming quiet and avoiding other people, often because you are unhappy",
+          "vi": "sự thu mình, sự khép kín",
+          "ex": [
+            {
+              "en": "Social withdrawal can be a sign of depression.",
+              "vi": "Thu mình, tránh giao tiếp có thể là dấu hiệu của trầm cảm."
+            },
+            {
+              "en": "Her parents were worried about her sudden withdrawal from her friends.",
+              "vi": "Bố mẹ cô lo lắng vì cô đột nhiên xa lánh bạn bè."
+            }
+          ],
+          "pat": [
+            "withdrawal from sb/sth"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + withdrawal",
+              "w": [
+                "social",
+                "emotional",
+                "sudden"
               ]
             }
           ]

@@ -44,6 +44,16 @@
               "en": "The fishermen threw the fish guts back into the sea.",
               "vi": "Ngư dân ném lòng cá trở lại biển."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + guts",
+              "w": [
+                "fish",
+                "chicken",
+                "animal"
+              ]
+            }
           ]
         },
         {
@@ -145,6 +155,9 @@
               "en": "The restaurant was gutted by fire last year.",
               "vi": "Nhà hàng bị lửa thiêu rụi toàn bộ bên trong vào năm ngoái."
             }
+          ],
+          "pat": [
+            "be gutted by fire"
           ]
         },
         {
@@ -156,6 +169,16 @@
             {
               "en": "Gut the fish and wash it in cold water.",
               "vi": "Mổ bụng cá rồi rửa bằng nước lạnh."
+            }
+          ],
+          "col": [
+            {
+              "t": "gut + danh từ",
+              "w": [
+                "fish",
+                "chicken",
+                "rabbit"
+              ]
             }
           ]
         }

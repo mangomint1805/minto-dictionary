@@ -52,6 +52,25 @@
               "en": "Your name is not on the class roster.",
               "vi": "Tên bạn không có trong danh sách lớp."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ / tính từ + roster",
+              "w": [
+                "team",
+                "player",
+                "full",
+                "active"
+              ]
+            },
+            {
+              "t": "Động từ + roster",
+              "w": [
+                "join",
+                "be added to",
+                "make"
+              ]
+            }
           ]
         }
       ]

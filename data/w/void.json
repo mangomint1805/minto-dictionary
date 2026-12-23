@@ -40,6 +40,20 @@
               "en": "The company's closure left a void in the local economy.",
               "vi": "Việc công ty đóng cửa để lại một khoảng trống trong nền kinh tế địa phương."
             }
+          ],
+          "pat": [
+            "into the void"
+          ],
+          "col": [
+            {
+              "t": "Động từ + into the void",
+              "w": [
+                "stare",
+                "fall",
+                "scream",
+                "shout"
+              ]
+            }
           ]
         }
       ]
@@ -59,6 +73,21 @@
             {
               "en": "Tickets are void if they are damaged.",
               "vi": "Vé bị hư hỏng sẽ không còn giá trị."
+            }
+          ],
+          "pat": [
+            "be declared void",
+            "render sth void",
+            "null and void"
+          ],
+          "col": [
+            {
+              "t": "Động từ + void",
+              "w": [
+                "declare",
+                "render",
+                "make"
+              ]
             }
           ]
         },
@@ -84,6 +113,40 @@
           "def": "having no legal force; not valid",
           "vi": "vô hiệu, không có giá trị pháp lý",
           "ex": "The agreement is now null and void."
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "voided, voided, voiding",
+      "senses": [
+        {
+          "gw": "MAKE INVALID",
+          "gram": "[T]",
+          "def": "to officially say that something such as a contract, cheque or result is no longer valid",
+          "vi": "làm mất hiệu lực, hủy bỏ",
+          "ex": [
+            {
+              "en": "Opening the back of the phone yourself will void the warranty.",
+              "vi": "Tự mở nắp lưng điện thoại sẽ làm mất hiệu lực bảo hành."
+            },
+            {
+              "en": "The bank voided the cheque because it was not signed.",
+              "vi": "Ngân hàng hủy tờ séc vì nó không có chữ ký."
+            }
+          ],
+          "col": [
+            {
+              "t": "void + danh từ",
+              "w": [
+                "a contract",
+                "a warranty",
+                "a cheque",
+                "a ticket",
+                "the result"
+              ]
+            }
+          ]
         }
       ]
     }

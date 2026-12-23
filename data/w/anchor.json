@@ -50,6 +50,17 @@
               "en": "The evening news anchor introduced the next report.",
               "vi": "Người dẫn bản tin buổi tối giới thiệu phóng sự tiếp theo."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ/Tính từ + anchor",
+              "w": [
+                "news",
+                "TV",
+                "evening",
+                "sports"
+              ]
+            }
           ]
         },
         {
@@ -62,6 +73,9 @@
               "en": "My family has always been my anchor in difficult times.",
               "vi": "Gia đình luôn là chỗ dựa của tôi những lúc khó khăn."
             }
+          ],
+          "pat": [
+            "be an anchor for sb"
           ]
         }
       ],
@@ -89,6 +103,10 @@
               "en": "We anchored in a quiet bay for the night.",
               "vi": "Chúng tôi neo thuyền ở một vịnh yên tĩnh qua đêm."
             }
+          ],
+          "pat": [
+            "anchor in/off/near + place",
+            "be anchored off sth"
           ]
         },
         {
@@ -115,6 +133,17 @@
             {
               "en": "He anchored the evening news for twenty years.",
               "vi": "Ông ấy dẫn bản tin buổi tối suốt hai mươi năm."
+            }
+          ],
+          "col": [
+            {
+              "t": "anchor + danh từ",
+              "w": [
+                "the news",
+                "the evening news",
+                "a show",
+                "a programme"
+              ]
             }
           ]
         }
