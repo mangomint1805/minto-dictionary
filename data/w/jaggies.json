@@ -1,0 +1,50 @@
+{
+  "w": "jaggies",
+  "uk": "/ˈdʒæɡ.iz/",
+  "us": "/ˈdʒæɡ.iz/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PIXEL EDGES",
+          "gram": "[plural]",
+          "def": "(informal) the rough, stair-like edges you can see on curved or sloping lines in a computer image",
+          "vi": "(thân mật, tin học) răng cưa: đường viền lởm chởm như bậc thang trên ảnh/đồ họa máy tính",
+          "ex": [
+            {
+              "en": "Turn on anti-aliasing to remove the jaggies in the game.",
+              "vi": "Bật khử răng cưa để xóa các đường lởm chởm trong game."
+            },
+            {
+              "en": "At low resolution, the text shows ugly jaggies.",
+              "vi": "Ở độ phân giải thấp, chữ bị răng cưa trông rất xấu."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + jaggies",
+              "w": [
+                "remove",
+                "reduce",
+                "smooth out",
+                "see",
+                "notice"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "jaggy (adj)",
+    "jagged (adj)"
+  ],
+  "syn": [
+    "aliasing",
+    "pixelation"
+  ],
+  "opp": [],
+  "note": "Từ thân mật của dân game, đồ họa. Thuật ngữ chuẩn là aliasing; tính năng khử răng cưa = anti-aliasing (AA). Luôn ở số nhiều."
+}

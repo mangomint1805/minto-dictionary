@@ -1,0 +1,75 @@
+{
+  "w": "bludge",
+  "uk": "/blʌdʒ/",
+  "us": "/blʌdʒ/",
+  "tag": "slang",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "bludged, bludged, bludging",
+      "senses": [
+        {
+          "gw": "AVOID WORK",
+          "gram": "[I]",
+          "def": "(Australian and New Zealand, informal) to avoid work or effort; to be lazy",
+          "vi": "lười biếng, trốn việc, ăn không ngồi rồi",
+          "ex": [
+            {
+              "en": "Stop bludging and help me carry these boxes.",
+              "vi": "Đừng trốn việc nữa, giúp tôi khiêng mấy cái thùng này đi."
+            },
+            {
+              "en": "He bludged for most of the term and then panicked before exams.",
+              "vi": "Cậu ấy lười suốt cả học kỳ rồi cuống lên trước kỳ thi."
+            }
+          ]
+        },
+        {
+          "gw": "GET FROM OTHERS",
+          "gram": "[T]",
+          "def": "(Australian and New Zealand, informal) to get something from someone without paying or giving anything back",
+          "vi": "xin xỏ, ăn bám, \"xin chùa\"",
+          "ex": [
+            {
+              "en": "Can I bludge a lift home?",
+              "vi": "Cho mình đi nhờ về nhà được không?"
+            }
+          ],
+          "pat": [
+            "bludge sth (off/from sb)",
+            "bludge on sb"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "EASY TASK",
+          "gram": "[S]",
+          "def": "(Australian and New Zealand, informal) a job or period that needs very little effort",
+          "vi": "việc nhàn, khoảng thời gian nhàn hạ",
+          "ex": [
+            {
+              "en": "This subject is a total bludge.",
+              "vi": "Môn này nhàn hết sức."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bludger (n)"
+  ],
+  "syn": [
+    "slack off",
+    "loaf",
+    "scrounge"
+  ],
+  "opp": [
+    "work hard"
+  ],
+  "note": "Tiếng lóng Úc và New Zealand, dùng thân mật với bạn bè. Bludger = kẻ lười, kẻ ăn bám (hơi chê bai). Không dùng trong email công việc hay bài thi; nói chuẩn: avoid work, be lazy, scrounge."
+}

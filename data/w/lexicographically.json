@@ -1,0 +1,37 @@
+{
+  "w": "lexicographically",
+  "uk": "/ˌlek.sɪ.kəˈɡræf.ɪ.kəl.i/",
+  "us": "/ˌlek.sə.kəˈɡræf.ɪ.kəl.i/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "IN DICTIONARY ORDER",
+          "def": "(technical) in the same order as words in a dictionary, comparing one letter or item at a time",
+          "vi": "theo thứ tự từ điển (so từng ký tự/phần tử lần lượt)",
+          "ex": [
+            {
+              "en": "The program sorts the names lexicographically.",
+              "vi": "Chương trình sắp xếp các tên theo thứ tự từ điển."
+            },
+            {
+              "en": "Compare the two strings lexicographically to see which comes first.",
+              "vi": "So sánh hai chuỗi theo thứ tự từ điển để xem chuỗi nào đứng trước."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lexicography (n)",
+    "lexicographer (n)",
+    "lexicographic (adj)"
+  ],
+  "syn": [
+    "alphabetically"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong lập trình và toán (sorted lexicographically). Khác alphabetically một chút: \"10\" đứng trước \"9\" vì so ký tự đầu '1' < '9'."
+}

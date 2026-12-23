@@ -1,0 +1,36 @@
+{
+  "w": "servomechanism",
+  "uk": "/ˈsɜː.vəʊˌmek.ə.nɪ.zəm/",
+  "us": "/ˈsɝː.voʊˌmek.ə.nɪ.zəm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: servomechanisms",
+      "senses": [
+        {
+          "gw": "CONTROL SYSTEM",
+          "gram": "[C]",
+          "def": "a system that automatically controls a machine by measuring its output and correcting it, for example to keep a part in the right position",
+          "vi": "cơ cấu secvô, cơ cấu tự động điều chỉnh (hệ điều khiển có phản hồi)",
+          "ex": [
+            {
+              "en": "The robot arm uses a servomechanism to move to the exact position.",
+              "vi": "Cánh tay robot dùng cơ cấu secvô để di chuyển đến đúng vị trí."
+            },
+            {
+              "en": "Power steering in cars is a type of servomechanism.",
+              "vi": "Trợ lực lái trên ô tô là một loại cơ cấu secvô."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "servo (n)",
+    "servomotor (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ kỹ thuật (điện, cơ khí, robot). Văn nói thường gọi tắt là servo."
+}

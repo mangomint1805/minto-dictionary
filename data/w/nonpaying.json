@@ -1,0 +1,59 @@
+{
+  "w": "nonpaying",
+  "uk": "/ˌnɒnˈpeɪ.ɪŋ/",
+  "us": "/ˌnɑːnˈpeɪ.ɪŋ/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT PAYING",
+          "gram": "only before noun",
+          "def": "not paying money for something, for example a service, rent or a ticket",
+          "vi": "không trả tiền, miễn phí (khách, người dùng…)",
+          "ex": [
+            {
+              "en": "The app shows ads to nonpaying users.",
+              "vi": "Ứng dụng hiển thị quảng cáo cho người dùng không trả phí."
+            },
+            {
+              "en": "Nonpaying guests must leave by 10 p.m.",
+              "vi": "Khách không trả tiền phải rời đi trước 10 giờ tối."
+            },
+            {
+              "en": "The landlord took the nonpaying tenant to court.",
+              "vi": "Chủ nhà kiện người thuê nhà không trả tiền ra tòa."
+            }
+          ],
+          "col": [
+            {
+              "t": "nonpaying + danh từ",
+              "w": [
+                "customer",
+                "user",
+                "guest",
+                "tenant",
+                "member",
+                "passenger"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pay (v)",
+    "paying (adj)",
+    "payment (n)"
+  ],
+  "syn": [
+    "non-paying",
+    "free"
+  ],
+  "opp": [
+    "paying",
+    "paid"
+  ],
+  "note": "Cũng viết non-paying. Hay gặp trong kinh doanh, ứng dụng (free users / nonpaying users vs paying customers)."
+}
