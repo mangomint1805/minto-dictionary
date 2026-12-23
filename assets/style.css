@@ -349,3 +349,4 @@ html[data-skin=scifi] :is(.loi .sai i,em.bad){color:#ff7b8a}
 .npi{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px;margin:8px 0}
 .npi:hover{border-color:var(--acc)}
 .npi small{display:block;color:var(--dim)}
+.sug .tagchip{margin-left:0;padding:0 7px;font-size:11px;flex:none;vertical-align:0}

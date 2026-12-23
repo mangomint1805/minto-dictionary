@@ -107,7 +107,11 @@
     var q = norm(inp.value); SEL = -1;
     if (!q) { sug.hidden = true; return; }
     var vn = /[^\x00-\x7f]/.test(q) || q.indexOf(' ') > 0 && !HAS[q], out = [], seen = {};
-    function add(w, info, full) { if (seen[w] || out.length >= 10 || bad(w)) return; seen[w] = 1; out.push([w, info, full]); }
+    var sv = showV();
+    function add(w, info, full) { if (seen[w] || out.length >= 10 || !sv && bad(w)) return; seen[w] = 1; out.push([w, info, full]); }
+    // gõ đúng một từ thô tục / miệt thị: vẫn hiện đầu danh sách (kèm nhãn), nhưng che nghĩa khi công tắc đang tắt
+    var ex = HAS[q] ? q : (window.MD_FORMS || {})[q];
+    if (ex && HAS[ex] && bad(ex)) { seen[ex] = 1; out.push([ex, sv ? HAS[ex][3] : 'Nghĩa đang ẩn, bấm để xem', 1]); }
     // chữ viết tắt lưu không dấu chấm (eg, ie, etc): gõ "e.g", "i.e." hay "etc." vẫn ra
     var qd = q.indexOf('.') >= 0 ? q.replace(/\./g, '') : q;
     if (qd !== q && qd && HAS[qd]) add(qd, HAS[qd][3], 1);
@@ -123,7 +127,7 @@
     if (vn && LR && /[^\x00-\x7f]/.test(q)) out.unshift([q, '', 0, 'vi']); else if (LR && out.length < 4 && q.length > 2 && !HAS[q]) out.push([q, '', 0, 'vi']);
     LIST = out;
     sug.innerHTML = out.map(function (o, i) { if (o[3] === 'vi') return '<li role="option" id="sg' + i + '" data-vi="' + esc(o[0]) + '" class="tovi"><b>🔁 Tìm từ tiếng Anh có nghĩa “' + esc(o[0]) + '”</b></li>'; return item(o, i); }).join('');
-    function item(o, i) { return '<li role="option" id="sg' + i + '" data-w="' + esc(o[0]) + '"><b>' + esc(disp(o[0])) + '</b>' + (o[2] ? '<span class="full" title="Có đủ nghĩa, ví dụ, cấu trúc và từ đi kèm">có ví dụ</span>' : '') + '<small>' + esc(o[1]) + '</small></li>'; }
+    function item(o, i) { var vt = bad(o[0]) && (TAGV[rtag(o[0])] || TAGV[rtag((window.MD_FORMS || {})[o[0]])]); return '<li role="option" id="sg' + i + '" data-w="' + esc(o[0]) + '"><b>' + esc(disp(o[0])) + '</b>' + (vt ? '<span class="tagchip v' + (/miệt/.test(vt) ? ' slur' : '') + '">' + esc(vt) + '</span>' : '') + (o[2] ? '<span class="full" title="Có đủ nghĩa, ví dụ, cấu trúc và từ đi kèm">có ví dụ</span>' : '') + '<small>' + esc(o[1]) + '</small></li>'; }
     sug.hidden = !out.length;
   }
   if (inp) {
