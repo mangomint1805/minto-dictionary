@@ -1,0 +1,67 @@
+{
+  "w": "unhandled",
+  "uk": "/ʌnˈhæn.dəld/",
+  "us": "/ʌnˈhæn.dəld/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT DEALT WITH",
+          "def": "not dealt with or managed",
+          "vi": "chưa được xử lý, chưa giải quyết",
+          "ex": [
+            {
+              "en": "There are still several unhandled complaints from customers.",
+              "vi": "Vẫn còn vài khiếu nại của khách hàng chưa được xử lý."
+            },
+            {
+              "en": "The program crashed because of an unhandled error.",
+              "vi": "Chương trình bị sập vì một lỗi chưa được xử lý."
+            }
+          ],
+          "col": [
+            {
+              "t": "unhandled + danh từ",
+              "w": [
+                "exception",
+                "error",
+                "request",
+                "case",
+                "complaint"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT TOUCHED",
+          "def": "not touched or held by people",
+          "vi": "chưa ai cầm/chạm vào",
+          "ex": [
+            {
+              "en": "The goods arrived unhandled in sealed boxes.",
+              "vi": "Hàng đến nơi trong thùng niêm phong, chưa ai đụng vào."
+            },
+            {
+              "en": "Coins kept unhandled stay in better condition.",
+              "vi": "Tiền xu không bị cầm nắm sẽ giữ được tình trạng tốt hơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "handle (v)",
+    "handling (n)"
+  ],
+  "syn": [
+    "unresolved",
+    "untouched"
+  ],
+  "opp": [
+    "handled",
+    "resolved"
+  ],
+  "note": "Trong lập trình rất hay gặp \"unhandled exception\" = ngoại lệ (lỗi) chưa được bắt/xử lý."
+}

@@ -1,0 +1,58 @@
+{
+  "w": "trustless",
+  "uk": "/ˈtrʌst.ləs/",
+  "us": "/ˈtrʌst.ləs/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NO TRUST NEEDED",
+          "def": "(technology) used to describe a system, especially a blockchain, in which people can make deals safely without needing to trust each other or a third party",
+          "vi": "(công nghệ) không cần tin cậy: hệ thống cho phép giao dịch an toàn mà không cần tin nhau hay qua bên trung gian",
+          "ex": [
+            {
+              "en": "Bitcoin was designed as a trustless payment system.",
+              "vi": "Bitcoin được thiết kế như một hệ thống thanh toán không cần bên trung gian tin cậy."
+            },
+            {
+              "en": "Smart contracts allow trustless exchanges between strangers.",
+              "vi": "Hợp đồng thông minh cho phép người lạ giao dịch với nhau mà không cần tin tưởng lẫn nhau."
+            }
+          ],
+          "col": [
+            {
+              "t": "trustless + danh từ",
+              "w": [
+                "system",
+                "network",
+                "transaction",
+                "exchange"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NOT TRUSTWORTHY",
+          "def": "(old use) not able to be trusted",
+          "vi": "(cổ) không đáng tin",
+          "ex": [
+            {
+              "en": "He was a trustless servant who stole from his master.",
+              "vi": "Hắn là một gã đầy tớ không đáng tin, ăn cắp của chủ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "trust (n, v)",
+    "trustworthy (adj)"
+  ],
+  "syn": [
+    "decentralized"
+  ],
+  "opp": [],
+  "note": "Ngày nay gần như chỉ gặp trong lĩnh vực tiền mã hoá, blockchain. Chú ý: trustless KHÔNG có nghĩa là \"không có lòng tin\" (đó là distrustful)."
+}

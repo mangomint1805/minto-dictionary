@@ -1,0 +1,51 @@
+{
+  "w": "tarball",
+  "uk": "/ˈtɑː.bɔːl/",
+  "us": "/ˈtɑːr.bɑːl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: tarballs",
+      "senses": [
+        {
+          "gw": "COMPUTER FILE",
+          "gram": "[C]",
+          "def": "(computing) a single file that contains many other files joined together, often made smaller, used especially on Linux",
+          "vi": "tệp nén .tar (gói nhiều tệp thành một, hay dùng trên Linux)",
+          "ex": [
+            {
+              "en": "Download the tarball and extract it into your home folder.",
+              "vi": "Tải tệp tarball về rồi giải nén vào thư mục home."
+            },
+            {
+              "en": "The source code is released as a tarball.",
+              "vi": "Mã nguồn được phát hành dưới dạng tệp tarball."
+            }
+          ]
+        },
+        {
+          "gw": "LUMP OF TAR",
+          "gram": "[C]",
+          "def": "a small lump of oil or tar found on a beach, often after oil pollution",
+          "vi": "cục dầu hắc ín (dạt vào bờ biển)",
+          "ex": [
+            {
+              "en": "Tarballs washed up on the beach after the oil spill.",
+              "vi": "Các cục dầu dạt vào bãi biển sau vụ tràn dầu."
+            },
+            {
+              "en": "Don't touch the tarballs on the sand.",
+              "vi": "Đừng chạm vào mấy cục dầu trên cát."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "tar (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nghĩa tin học: tệp đuôi .tar, .tar.gz, .tgz; lệnh tar -xzf file.tar.gz để giải nén."
+}

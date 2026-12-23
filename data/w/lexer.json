@@ -1,0 +1,56 @@
+{
+  "w": "lexer",
+  "uk": "/ˈlek.sər/",
+  "us": "/ˈlek.sɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: lexers",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a computer program that breaks code or text into small units (tokens) such as words, numbers and symbols, usually before a parser reads them",
+          "vi": "bộ phân tích từ vựng (chương trình tách mã nguồn/văn bản thành token)",
+          "ex": [
+            {
+              "en": "The lexer turns the source code into a list of tokens.",
+              "vi": "Bộ phân tích từ vựng biến mã nguồn thành một danh sách token."
+            },
+            {
+              "en": "We wrote a simple lexer and parser for our calculator language.",
+              "vi": "Chúng tôi viết một bộ phân tích từ vựng và bộ phân tích cú pháp đơn giản cho ngôn ngữ máy tính bỏ túi."
+            }
+          ],
+          "col": [
+            {
+              "t": "lexer + and + danh từ",
+              "w": [
+                "parser"
+              ]
+            },
+            {
+              "t": "Động từ + a lexer",
+              "w": [
+                "write",
+                "build",
+                "generate"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "lexical (adj)",
+    "lexing (n)",
+    "lex (v)"
+  ],
+  "syn": [
+    "tokenizer",
+    "scanner",
+    "lexical analyzer"
+  ],
+  "note": "Thuật ngữ lập trình (trình biên dịch). Trình tự: lexer (tách token) → parser (phân tích cú pháp). Đọc /ˈlek.sər/."
+}

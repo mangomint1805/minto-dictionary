@@ -1,0 +1,59 @@
+{
+  "w": "oversubscription",
+  "uk": "/ˌəʊ.və.səbˈskrɪp.ʃən/",
+  "us": "/ˌoʊ.vɚ.səbˈskrɪp.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "TOO MANY REQUESTS",
+          "gram": "[U]",
+          "def": "a situation in which more people want to buy shares, get places, etc. than there are available",
+          "vi": "tình trạng đăng ký vượt mức, cầu vượt cung (cổ phiếu, chỗ học…)",
+          "ex": [
+            {
+              "en": "The share offer saw heavy oversubscription on its first day.",
+              "vi": "Đợt chào bán cổ phiếu bị đăng ký vượt mức mạnh ngay ngày đầu."
+            },
+            {
+              "en": "Oversubscription means many children cannot get into their local school.",
+              "vi": "Tình trạng quá tải đăng ký khiến nhiều trẻ không vào được trường gần nhà."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + oversubscription",
+              "w": [
+                "heavy",
+                "massive",
+                "significant"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NETWORK",
+          "gram": "[U]",
+          "def": "(computing) selling more network capacity to users than can be used at the same time",
+          "vi": "bán vượt dung lượng (mạng), cấp phát vượt mức",
+          "ex": [
+            {
+              "en": "Oversubscription can slow down internet speeds at peak times.",
+              "vi": "Việc bán vượt dung lượng có thể làm mạng chậm vào giờ cao điểm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "oversubscribed (adj)",
+    "subscribe (v)",
+    "subscription (n)"
+  ],
+  "syn": [
+    "excess demand"
+  ],
+  "note": "Hay gặp trong tin tài chính (IPO \"được đăng ký mua vượt X lần\": oversubscribed X times) và tin giáo dục ở Anh (trường quá tải)."
+}
