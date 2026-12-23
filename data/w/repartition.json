@@ -1,0 +1,64 @@
+{
+  "w": "repartition",
+  "uk": "/ˌriː.pɑːˈtɪʃ.ən/",
+  "us": "/ˌriː.pɑːrˈtɪʃ.ən/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "repartitioned, repartitioned, repartitioning",
+      "senses": [
+        {
+          "gw": "COMPUTER DISK",
+          "gram": "[T]",
+          "def": "to divide a computer's hard disk into different sections again",
+          "vi": "phân vùng lại (ổ cứng)",
+          "ex": [
+            {
+              "en": "I had to repartition the drive to install Linux.",
+              "vi": "Tôi phải phân vùng lại ổ cứng để cài Linux."
+            },
+            {
+              "en": "Back up your files before you repartition the disk.",
+              "vi": "Hãy sao lưu dữ liệu trước khi phân vùng lại ổ đĩa."
+            }
+          ]
+        },
+        {
+          "gw": "DIVIDE AGAIN",
+          "gram": "[T]",
+          "def": "to divide land, a country, etc. into parts again",
+          "vi": "chia lại, phân chia lại (đất đai, lãnh thổ)",
+          "ex": [
+            {
+              "en": "The land was repartitioned after the war.",
+              "vi": "Vùng đất được chia lại sau chiến tranh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "DIVIDING AGAIN",
+          "gram": "[C or U]",
+          "def": "the act of dividing something into parts again",
+          "vi": "sự phân chia lại, sự phân vùng lại",
+          "ex": [
+            {
+              "en": "A repartition of the disk is needed.",
+              "vi": "Cần phân vùng lại ổ đĩa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "partition (n, v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp nhất trong tin học: partition = phân vùng ổ cứng."
+}

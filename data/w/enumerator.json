@@ -1,0 +1,60 @@
+{
+  "w": "enumerator",
+  "uk": "/ɪˈnjuː.mə.reɪ.tər/",
+  "us": "/ɪˈnuː.mə.reɪ.t̬ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: enumerators",
+      "senses": [
+        {
+          "gw": "CENSUS WORKER",
+          "gram": "[C]",
+          "def": "a person whose job is to count people or collect information from homes, especially for a census",
+          "vi": "người điều tra viên (thống kê dân số)",
+          "ex": [
+            {
+              "en": "An enumerator visited every house in the village.",
+              "vi": "Một điều tra viên đã đến từng nhà trong làng."
+            },
+            {
+              "en": "Census enumerators asked how many people lived in each home.",
+              "vi": "Các điều tra viên dân số hỏi mỗi nhà có bao nhiêu người."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + enumerator",
+              "w": [
+                "census",
+                "field",
+                "survey"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a list of named values, or a tool that goes through items one by one",
+          "vi": "kiểu liệt kê (enum); bộ duyệt (lập trình)",
+          "ex": [
+            {
+              "en": "The program uses an enumerator to loop through the list.",
+              "vi": "Chương trình dùng một bộ duyệt để lặp qua danh sách."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "enumerate (v)",
+    "enumeration (n)"
+  ],
+  "syn": [
+    "census taker",
+    "surveyor"
+  ],
+  "opp": []
+}

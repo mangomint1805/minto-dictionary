@@ -1,0 +1,52 @@
+{
+  "w": "vectorize",
+  "uk": "/ˈvek.tər.aɪz/",
+  "us": "/ˈvek.tə.raɪz/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "vectorized, vectorized, vectorizing",
+      "senses": [
+        {
+          "gw": "IMAGE",
+          "gram": "[T]",
+          "def": "(computing) to change a picture made of pixels into one made of lines and shapes, so it can be made bigger without becoming blurred",
+          "vi": "vector hóa (chuyển ảnh điểm sang ảnh vector)",
+          "ex": [
+            {
+              "en": "I vectorized the logo so it looks sharp at any size.",
+              "vi": "Mình vector hóa logo để phóng to cỡ nào cũng sắc nét."
+            },
+            {
+              "en": "You can vectorize a sketch in Illustrator.",
+              "vi": "Bạn có thể vector hóa bản phác thảo trong Illustrator."
+            }
+          ]
+        },
+        {
+          "gw": "DATA, CODE",
+          "gram": "[T]",
+          "def": "(computing) to change data into lists of numbers, or to write code so the computer does many calculations at once",
+          "vi": "vector hóa (dữ liệu, mã lệnh tính toán song song)",
+          "ex": [
+            {
+              "en": "The text is vectorized before the AI model reads it.",
+              "vi": "Văn bản được vector hóa trước khi mô hình AI đọc."
+            },
+            {
+              "en": "Vectorizing the loop made the program ten times faster.",
+              "vi": "Vector hóa vòng lặp làm chương trình nhanh gấp mười lần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "vector (n)",
+    "vectorization (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Anh-Anh cũng viết vectorise. Từ chuyên ngành thiết kế đồ họa và lập trình."
+}

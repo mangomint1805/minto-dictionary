@@ -1,0 +1,54 @@
+{
+  "w": "passkey",
+  "uk": "/ˈpɑːs.kiː/",
+  "us": "/ˈpæs.kiː/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: passkeys",
+      "senses": [
+        {
+          "gw": "KEY",
+          "gram": "[C]",
+          "def": "a key that opens several or all of the doors in a building",
+          "vi": "chìa khoá vạn năng (mở được nhiều/mọi cửa trong toà nhà)",
+          "ex": [
+            {
+              "en": "The hotel manager used a passkey to open the room.",
+              "vi": "Quản lý khách sạn dùng chìa khoá vạn năng để mở phòng."
+            },
+            {
+              "en": "Only security staff carry a passkey.",
+              "vi": "Chỉ nhân viên bảo vệ mới giữ chìa vạn năng."
+            }
+          ]
+        },
+        {
+          "gw": "DIGITAL LOGIN",
+          "gram": "[C]",
+          "def": "a way of signing in to a website or app using your phone or computer (for example a fingerprint) instead of a password",
+          "vi": "khoá truy cập (passkey): cách đăng nhập bằng vân tay, khuôn mặt… thay cho mật khẩu",
+          "ex": [
+            {
+              "en": "You can now sign in with a passkey instead of a password.",
+              "vi": "Giờ bạn có thể đăng nhập bằng passkey thay vì mật khẩu."
+            },
+            {
+              "en": "Passkeys are harder for hackers to steal.",
+              "vi": "Passkey khó bị tin tặc đánh cắp hơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "password (n)",
+    "passcode (n)"
+  ],
+  "syn": [
+    "master key",
+    "skeleton key"
+  ],
+  "opp": []
+}

@@ -1,0 +1,40 @@
+{
+  "w": "uncaught",
+  "uk": "/ʌnˈkɔːt/",
+  "us": "/ʌnˈkɑːt/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT CAUGHT",
+          "def": "not caught; still free or not found",
+          "vi": "chưa bị bắt; (lỗi) chưa bị phát hiện",
+          "ex": [
+            {
+              "en": "The thief remains uncaught.",
+              "vi": "Tên trộm vẫn chưa bị bắt."
+            },
+            {
+              "en": "An uncaught error crashed the program.",
+              "vi": "Một lỗi không được bắt đã làm chương trình bị treo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "catch (v)",
+    "caught (v)"
+  ],
+  "syn": [
+    "at large",
+    "free",
+    "undetected"
+  ],
+  "opp": [
+    "caught"
+  ],
+  "note": "Trong lập trình, uncaught exception = ngoại lệ không được xử lý (lỗi hay gặp khi code). Nói về tội phạm, at large phổ biến hơn: The killer is still at large."
+}

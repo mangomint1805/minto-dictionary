@@ -1,0 +1,54 @@
+{
+  "w": "monomial",
+  "uk": "/mɒˈnəʊ.mi.əl/",
+  "us": "/mɑːˈnoʊ.mi.əl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: monomials",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "an expression in algebra that has only one term, for example 3x or 5xy²",
+          "vi": "đơn thức",
+          "ex": [
+            {
+              "en": "3x² is a monomial, but 3x² + 2 is not.",
+              "vi": "3x² là đơn thức, còn 3x² + 2 thì không."
+            },
+            {
+              "en": "Multiply each monomial by the number outside the brackets.",
+              "vi": "Nhân từng đơn thức với số ngoài dấu ngoặc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "having only one term",
+          "vi": "(thuộc) đơn thức",
+          "ex": [
+            {
+              "en": "Factor out the monomial factor first.",
+              "vi": "Đặt nhân tử đơn thức ra ngoài trước."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "binomial (n, adj)",
+    "polynomial (n, adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "polynomial"
+  ],
+  "note": "Toán học: monomial = đơn thức, binomial = nhị thức, polynomial = đa thức."
+}

@@ -1,0 +1,45 @@
+{
+  "w": "loadable",
+  "uk": "/ˈləʊ.də.bəl/",
+  "us": "/ˈloʊ.də.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "def": "(computing) able to be loaded into a computer's memory and used",
+          "vi": "có thể nạp/tải vào (bộ nhớ máy tính)",
+          "ex": [
+            {
+              "en": "The game supports loadable mods.",
+              "vi": "Trò chơi hỗ trợ các bản mod có thể nạp thêm."
+            },
+            {
+              "en": "Linux uses loadable kernel modules for many drivers.",
+              "vi": "Linux dùng các mô-đun nhân có thể nạp cho nhiều trình điều khiển."
+            }
+          ],
+          "col": [
+            {
+              "t": "loadable + danh từ",
+              "w": [
+                "module",
+                "file",
+                "program",
+                "plugin"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "load (v, n)",
+    "loader (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ tin học. Hay gặp trong cụm loadable kernel module (LKM)."
+}

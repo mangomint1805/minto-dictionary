@@ -1,0 +1,50 @@
+{
+  "w": "optimizer",
+  "uk": "/ˈɒp.tɪ.maɪ.zər/",
+  "us": "/ˈɑːp.tə.maɪ.zɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: optimizers",
+      "senses": [
+        {
+          "gw": "SOFTWARE",
+          "gram": "[C]",
+          "def": "a program or tool that makes something work faster or better",
+          "vi": "bộ tối ưu, trình tối ưu hóa",
+          "ex": [
+            {
+              "en": "The code optimizer makes the program run faster.",
+              "vi": "Trình tối ưu mã giúp chương trình chạy nhanh hơn."
+            },
+            {
+              "en": "This image optimizer reduces file size without losing quality.",
+              "vi": "Công cụ tối ưu ảnh này giảm dung lượng mà không mất chất lượng."
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "a person who tries to get the best possible result from something",
+          "vi": "người tối ưu hóa",
+          "ex": [
+            {
+              "en": "He's a natural optimizer who always looks for a better way.",
+              "vi": "Anh ấy là kiểu người thích tối ưu, luôn tìm cách làm tốt hơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "optimize (v)",
+    "optimization (n)",
+    "optimal (adj)",
+    "optimum (adj, n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Anh-Anh viết optimiser. Hay gặp trong tin học và AI (search engine optimizer, query optimizer, Adam optimizer trong học máy)."
+}

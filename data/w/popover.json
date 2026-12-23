@@ -1,0 +1,51 @@
+{
+  "w": "popover",
+  "uk": "/ˈpɒp.əʊ.vər/",
+  "us": "/ˈpɑːp.oʊ.vɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: popovers",
+      "senses": [
+        {
+          "gw": "BREAD",
+          "gram": "[C]",
+          "def": "(mainly US) a light, hollow bread roll made from eggs, milk and flour, which rises a lot when baked",
+          "vi": "bánh popover (bánh nướng phồng rỗng ruột kiểu Mỹ)",
+          "ex": [
+            {
+              "en": "We had warm popovers with butter and jam for breakfast.",
+              "vi": "Bữa sáng chúng tôi ăn bánh popover nóng với bơ và mứt."
+            },
+            {
+              "en": "Popovers are similar to British Yorkshire puddings.",
+              "vi": "Bánh popover giống bánh Yorkshire pudding của Anh."
+            }
+          ]
+        },
+        {
+          "gw": "ON A SCREEN",
+          "gram": "[C]",
+          "def": "(computing) a small box with information or options that appears on a screen when you click or move over something",
+          "vi": "ô thông tin bật lên (trên giao diện web, ứng dụng)",
+          "ex": [
+            {
+              "en": "Click the icon to open a popover with more details.",
+              "vi": "Nhấn vào biểu tượng để mở ô thông tin bật lên có thêm chi tiết."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pop (v)",
+    "pop-up (n, adj)"
+  ],
+  "syn": [
+    "pop-up",
+    "tooltip"
+  ],
+  "opp": [],
+  "note": "Trong thiết kế giao diện, popover khác tooltip: tooltip chỉ hiện chữ khi rê chuột, popover thường to hơn và có thể có nút bấm."
+}

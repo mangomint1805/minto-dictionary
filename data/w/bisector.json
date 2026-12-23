@@ -1,0 +1,44 @@
+{
+  "w": "bisector",
+  "uk": "/baɪˈsek.tər/",
+  "us": "/ˈbaɪ.sek.tɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bisectors",
+      "senses": [
+        {
+          "gw": "LINE",
+          "gram": "[C]",
+          "def": "(mathematics) a line that divides an angle or a line into two equal parts",
+          "vi": "đường phân giác (góc); đường trung trực (đoạn thẳng)",
+          "ex": [
+            {
+              "en": "Draw the bisector of angle ABC.",
+              "vi": "Hãy vẽ đường phân giác của góc ABC."
+            },
+            {
+              "en": "The perpendicular bisector cuts the line at its midpoint.",
+              "vi": "Đường trung trực cắt đoạn thẳng tại trung điểm của nó."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + bisector",
+              "w": [
+                "angle",
+                "perpendicular"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bisect (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "angle bisector = đường phân giác; perpendicular bisector = đường trung trực."
+}
