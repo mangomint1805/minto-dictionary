@@ -1,0 +1,45 @@
+{
+  "w": "encipher",
+  "uk": "/ɪnˈsaɪ.fər/",
+  "us": "/ɪnˈsaɪ.fɚ/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "enciphered, enciphered, enciphering",
+      "senses": [
+        {
+          "gw": "CODE",
+          "gram": "[T]",
+          "def": "to change a message into a secret code so that other people cannot read it",
+          "vi": "mã hoá (thông điệp, văn bản)",
+          "ex": [
+            {
+              "en": "The spies enciphered every message before sending it.",
+              "vi": "Bọn gián điệp mã hoá mọi bức điện trước khi gửi đi."
+            },
+            {
+              "en": "The data is enciphered so hackers cannot read it.",
+              "vi": "Dữ liệu được mã hoá nên tin tặc không đọc được."
+            }
+          ],
+          "pat": [
+            "encipher sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cipher (n)",
+    "decipher (v)"
+  ],
+  "syn": [
+    "encode",
+    "encrypt"
+  ],
+  "opp": [
+    "decipher",
+    "decode"
+  ],
+  "note": "Encipher khá trang trọng, hay gặp trong sách lịch sử, chiến tranh, mật mã. Đời thường và trong công nghệ hay dùng encrypt (mã hoá dữ liệu) hoặc encode."
+}

@@ -1,0 +1,40 @@
+{
+  "w": "terabit",
+  "uk": "/ˈter.ə.bɪt/",
+  "us": "/ˈter.ə.bɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: terabits; viết tắt: Tb, Tbit",
+      "senses": [
+        {
+          "gw": "UNIT OF DATA",
+          "gram": "[C]",
+          "def": "a unit for measuring computer data, equal to about one trillion bits",
+          "vi": "terabit (đơn vị dữ liệu, khoảng một nghìn tỷ bit)",
+          "ex": [
+            {
+              "en": "The new cable can carry several terabits per second.",
+              "vi": "Tuyến cáp mới có thể truyền vài terabit mỗi giây."
+            },
+            {
+              "en": "Internet speeds are now measured in terabits for big networks.",
+              "vi": "Tốc độ mạng lớn giờ được tính bằng terabit."
+            }
+          ],
+          "pat": [
+            "terabits per second (Tbps)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "terabyte (n)",
+    "gigabit (n)",
+    "bit (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Đừng nhầm terabit (Tb, dùng cho tốc độ truyền) với terabyte (TB, dùng cho dung lượng lưu trữ). 1 byte = 8 bit."
+}

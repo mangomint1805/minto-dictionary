@@ -1,0 +1,33 @@
+{
+  "w": "rasterization",
+  "uk": "/ˌræs.tər.aɪˈzeɪ.ʃən/",
+  "us": "/ˌræs.tɚ.əˈzeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTER GRAPHICS",
+          "gram": "[U]",
+          "def": "the process of changing an image made of lines and shapes into a grid of pixels so it can be shown on a screen",
+          "vi": "quá trình raster hóa (chuyển ảnh vector thành điểm ảnh)",
+          "ex": [
+            {
+              "en": "Rasterization lets the graphics card draw 3D scenes very quickly.",
+              "vi": "Raster hóa giúp card đồ họa vẽ cảnh 3D rất nhanh."
+            },
+            {
+              "en": "Text can look blurry after rasterization at low resolution.",
+              "vi": "Chữ có thể bị mờ sau khi raster hóa ở độ phân giải thấp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "raster (n)",
+    "rasterize (v)"
+  ],
+  "note": "Thuật ngữ đồ họa máy tính (Photoshop, Illustrator, game). Anh-Anh có thể viết rasterisation. Trong Photoshop nút Rasterize Layer = chuyển lớp sang dạng điểm ảnh."
+}

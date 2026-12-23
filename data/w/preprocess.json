@@ -1,0 +1,48 @@
+{
+  "w": "preprocess",
+  "uk": "/ˌpriːˈprəʊ.ses/",
+  "us": "/ˌpriːˈprɑː.ses/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "preprocessed, preprocessed, preprocessing",
+      "senses": [
+        {
+          "gw": "PREPARE DATA",
+          "gram": "[T]",
+          "def": "to do some work on data, materials, etc. before the main process, so that they are ready to use",
+          "vi": "tiền xử lý (xử lý sơ bộ dữ liệu, nguyên liệu trước bước chính)",
+          "ex": [
+            {
+              "en": "We need to preprocess the images before training the model.",
+              "vi": "Chúng ta cần tiền xử lý ảnh trước khi huấn luyện mô hình."
+            },
+            {
+              "en": "The text was preprocessed to remove extra spaces.",
+              "vi": "Văn bản đã được tiền xử lý để bỏ khoảng trắng thừa."
+            }
+          ],
+          "col": [
+            {
+              "t": "preprocess + danh từ",
+              "w": [
+                "data",
+                "images",
+                "text",
+                "samples"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "process (v, n)",
+    "preprocessing (n)",
+    "preprocessor (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong tin học, AI, khoa học dữ liệu. Danh từ data preprocessing = tiền xử lý dữ liệu. Anh-Mỹ đọc /ˈprɑː.ses/, Anh-Anh /ˈprəʊ.ses/."
+}

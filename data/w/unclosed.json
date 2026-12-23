@@ -1,0 +1,51 @@
+{
+  "w": "unclosed",
+  "uk": "/ʌnˈkləʊzd/",
+  "us": "/ʌnˈkloʊzd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT SHUT",
+          "def": "not shut or not finished; left open",
+          "vi": "chưa đóng, để mở; chưa kết thúc",
+          "ex": [
+            {
+              "en": "There was an unclosed bracket in the code, so it would not run.",
+              "vi": "Có một dấu ngoặc chưa đóng trong đoạn mã nên nó không chạy."
+            },
+            {
+              "en": "The case remains unclosed after ten years.",
+              "vi": "Vụ án vẫn chưa khép lại sau mười năm."
+            }
+          ],
+          "col": [
+            {
+              "t": "unclosed + danh từ",
+              "w": [
+                "bracket",
+                "tag",
+                "door",
+                "case",
+                "file"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "close (v)",
+    "closed (adj)"
+  ],
+  "syn": [
+    "open",
+    "unfinished"
+  ],
+  "opp": [
+    "closed"
+  ],
+  "note": "Hay gặp trong lập trình (unclosed tag, unclosed bracket = thẻ/ngoặc chưa đóng). Trong đời thường người ta hay nói open hoặc not closed hơn."
+}

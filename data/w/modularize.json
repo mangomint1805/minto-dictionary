@@ -1,0 +1,48 @@
+{
+  "w": "modularize",
+  "uk": "/ˈmɒd.jə.lə.raɪz/",
+  "us": "/ˈmɑː.dʒə.lə.raɪz/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "modularized, modularized, modularizing",
+      "senses": [
+        {
+          "gw": "SPLIT INTO PARTS",
+          "gram": "[T]",
+          "def": "to divide something such as a system, program or course into separate parts that can be used or changed on their own",
+          "vi": "mô-đun hoá, chia thành các phần (mô-đun) độc lập",
+          "ex": [
+            {
+              "en": "We modularized the code so it is easier to test.",
+              "vi": "Chúng tôi mô-đun hoá mã nguồn để dễ kiểm thử hơn."
+            },
+            {
+              "en": "The university has modularized its degree courses.",
+              "vi": "Trường đại học đã chia các khoá học thành từng học phần."
+            }
+          ],
+          "col": [
+            {
+              "t": "modularize + danh từ",
+              "w": [
+                "code",
+                "system",
+                "design",
+                "course"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "module (n)",
+    "modular (adj)",
+    "modularization (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Anh-Anh viết modularise. Hay gặp trong lập trình và giáo dục (học phần = module)."
+}

@@ -1,0 +1,57 @@
+{
+  "w": "iterable",
+  "uk": "/ˈɪt.ər.ə.bəl/",
+  "us": "/ˈɪt̬.ɚ.ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "def": "(computing) able to be gone through one item at a time, for example in a loop",
+          "vi": "(tin học) có thể duyệt lần lượt từng phần tử (trong vòng lặp)",
+          "ex": [
+            {
+              "en": "Lists and strings are iterable in Python.",
+              "vi": "Trong Python, list và chuỗi đều duyệt được bằng vòng lặp."
+            },
+            {
+              "en": "The function accepts any iterable object.",
+              "vi": "Hàm này nhận bất kỳ đối tượng nào duyệt được."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: iterables",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) an object, such as a list, that you can go through one item at a time",
+          "vi": "(tin học) đối tượng duyệt được (iterable)",
+          "ex": [
+            {
+              "en": "Pass an iterable to the sum() function.",
+              "vi": "Truyền một iterable vào hàm sum()."
+            },
+            {
+              "en": "A dictionary is also an iterable.",
+              "vi": "Dictionary cũng là một iterable."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "iterate (v)",
+    "iteration (n)",
+    "iterator (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ lập trình (Python, JavaScript…). Dân IT Việt thường giữ nguyên chữ iterable. Phân biệt: iterable = thứ duyệt được; iterator = đối tượng thực hiện việc duyệt."
+}
