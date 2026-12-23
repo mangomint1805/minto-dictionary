@@ -54,6 +54,17 @@
               "en": "The forms arrived in a buff envelope.",
               "vi": "Các mẫu đơn được gửi đến trong một phong bì màu vàng da bò."
             }
+          ],
+          "col": [
+            {
+              "t": "buff + danh từ",
+              "w": [
+                "envelope",
+                "folder",
+                "paper",
+                "jacket"
+              ]
+            }
           ]
         },
         {
@@ -68,6 +79,20 @@
             {
               "en": "She looks buff in that photo.",
               "vi": "Trong bức ảnh đó trông cô ấy rất săn chắc."
+            }
+          ],
+          "pat": [
+            "get buff",
+            "look buff"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + buff",
+              "w": [
+                "really",
+                "pretty",
+                "super"
+              ]
             }
           ]
         }

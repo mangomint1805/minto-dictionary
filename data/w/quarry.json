@@ -50,6 +50,17 @@
               "en": "The fox lost sight of its quarry in the long grass.",
               "vi": "Con cáo mất dấu con mồi trong đám cỏ cao."
             }
+          ],
+          "col": [
+            {
+              "t": "Động từ + quarry",
+              "w": [
+                "chase",
+                "pursue",
+                "track",
+                "lose sight of"
+              ]
+            }
           ]
         }
       ]
@@ -67,6 +78,22 @@
             {
               "en": "Marble has been quarried in this area for centuries.",
               "vi": "Đá cẩm thạch đã được khai thác ở vùng này hàng thế kỷ."
+            }
+          ],
+          "pat": [
+            "quarry sth from sth",
+            "be quarried from sth"
+          ],
+          "col": [
+            {
+              "t": "quarry + danh từ",
+              "w": [
+                "stone",
+                "marble",
+                "granite",
+                "limestone",
+                "sand"
+              ]
             }
           ]
         }

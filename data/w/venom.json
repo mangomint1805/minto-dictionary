@@ -24,6 +24,25 @@
               "en": "Bee venom causes pain and swelling.",
               "vi": "Nọc ong gây đau và sưng."
             }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + venom",
+              "w": [
+                "snake",
+                "spider",
+                "bee",
+                "scorpion"
+              ]
+            },
+            {
+              "t": "Động từ + venom",
+              "w": [
+                "inject",
+                "produce",
+                "contain"
+              ]
+            }
           ]
         },
         {
@@ -39,6 +58,20 @@
             {
               "en": "The online comments were full of venom.",
               "vi": "Các bình luận trên mạng đầy những lời cay độc."
+            }
+          ],
+          "pat": [
+            "with venom",
+            "venom towards/against sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + venom",
+              "w": [
+                "spit",
+                "pour out",
+                "direct"
+              ]
             }
           ]
         }

@@ -11,16 +11,36 @@
           "def": "(formal) used before a date or number to show that it is not exact",
           "vi": "khoảng, vào khoảng, chừng (năm…)",
           "ex": [
-            { "en": "The temple was built circa 1100.", "vi": "Ngôi đền được xây vào khoảng năm 1100." },
-            { "en": "The painting dates from circa 1650.", "vi": "Bức tranh có niên đại khoảng năm 1650." },
-            { "en": "The town had a population of circa 5,000 people.", "vi": "Thị trấn có dân số khoảng 5.000 người." }
+            {
+              "en": "The temple was built circa 1100.",
+              "vi": "Ngôi đền được xây vào khoảng năm 1100."
+            },
+            {
+              "en": "The painting dates from circa 1650.",
+              "vi": "Bức tranh có niên đại khoảng năm 1650."
+            },
+            {
+              "en": "The town had a population of circa 5,000 people.",
+              "vi": "Thị trấn có dân số khoảng 5.000 người."
+            }
+          ],
+          "pat": [
+            "circa + year/number (circa 1850)",
+            "c. 1850 (short form)"
           ]
         }
       ]
     }
   ],
   "fam": [],
-  "syn": ["about", "around", "approximately", "roughly"],
-  "opp": ["exactly"],
+  "syn": [
+    "about",
+    "around",
+    "approximately",
+    "roughly"
+  ],
+  "opp": [
+    "exactly"
+  ],
   "note": "Gốc tiếng La-tinh, hay gặp trong sách lịch sử, bảo tàng, chú thích tranh. Thường viết tắt: c. hoặc ca. (c. 1850). Văn nói thường dùng about/around. Lưu ý: đọc \"sơ-kờ\" /ˈsɜː.kə/, chữ c đầu đọc là /s/."
 }

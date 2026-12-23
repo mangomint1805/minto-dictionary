@@ -19,6 +19,18 @@
               "en": "Hunters used poisoned arrows.",
               "vi": "Thợ săn dùng tên tẩm độc."
             }
+          ],
+          "col": [
+            {
+              "t": "poisoned + danh từ",
+              "w": [
+                "food",
+                "drink",
+                "water",
+                "arrow",
+                "apple"
+              ]
+            }
           ]
         },
         {
@@ -34,6 +46,19 @@
               "en": "Farmers cannot grow crops on the poisoned land.",
               "vi": "Nông dân không thể trồng trọt trên vùng đất bị nhiễm độc."
             }
+          ],
+          "pat": [
+            "be poisoned by sth"
+          ],
+          "col": [
+            {
+              "t": "trạng từ + poisoned",
+              "w": [
+                "badly",
+                "fatally",
+                "slowly"
+              ]
+            }
           ]
         },
         {
@@ -44,6 +69,16 @@
             {
               "en": "After the argument, the office had a poisoned atmosphere for weeks.",
               "vi": "Sau vụ cãi vã, văn phòng có bầu không khí nặng nề suốt mấy tuần."
+            }
+          ],
+          "col": [
+            {
+              "t": "poisoned + danh từ",
+              "w": [
+                "atmosphere",
+                "relationship",
+                "debate"
+              ]
             }
           ]
         }

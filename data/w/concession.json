@@ -62,6 +62,25 @@
               "en": "Tickets cost £12, or £8 with a concession.",
               "vi": "Vé giá 12 bảng, hoặc 8 bảng nếu được giảm giá."
             }
+          ],
+          "col": [
+            {
+              "t": "concession + danh từ",
+              "w": [
+                "ticket",
+                "fare",
+                "price",
+                "card"
+              ]
+            },
+            {
+              "t": "Động từ + concession",
+              "w": [
+                "get",
+                "offer",
+                "be entitled to"
+              ]
+            }
           ]
         },
         {
@@ -86,6 +105,33 @@
                 "stand",
                 "agreement",
                 "fee"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STAND",
+          "gram": "[C]",
+          "def": "(mainly US) a small business or stand that sells food, drinks or other things inside a larger place such as a cinema, stadium or park",
+          "vi": "quầy bán hàng (đồ ăn, nước uống… trong rạp phim, sân vận động, công viên)",
+          "ex": [
+            {
+              "en": "We bought popcorn at the concession stand before the film.",
+              "vi": "Chúng tôi mua bỏng ngô ở quầy bán đồ ăn trước khi xem phim."
+            },
+            {
+              "en": "The stadium has concessions on every level.",
+              "vi": "Sân vận động có quầy bán đồ ăn ở mọi tầng."
+            }
+          ],
+          "col": [
+            {
+              "t": "concession + danh từ",
+              "w": [
+                "stand",
+                "area",
+                "sales",
+                "prices"
               ]
             }
           ]
