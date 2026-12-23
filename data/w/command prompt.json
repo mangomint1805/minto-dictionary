@@ -1,0 +1,49 @@
+{
+  "w": "command prompt",
+  "uk": "/kəˈmɑːnd ˌprɒmpt/",
+  "us": "/kəˈmænd ˌprɑːmpt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: command prompts",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a symbol on a computer screen that shows the computer is ready for you to type an instruction; also a program in Windows for typing such instructions",
+          "vi": "dấu nhắc lệnh; cửa sổ dòng lệnh (Command Prompt)",
+          "ex": [
+            {
+              "en": "Open the command prompt and type 'ipconfig'.",
+              "vi": "Mở cửa sổ dòng lệnh rồi gõ 'ipconfig'."
+            },
+            {
+              "en": "Wait until you see the command prompt before typing.",
+              "vi": "Đợi đến khi thấy dấu nhắc lệnh rồi hãy gõ."
+            }
+          ],
+          "pat": [
+            "at the command prompt"
+          ],
+          "col": [
+            {
+              "t": "Động từ + command prompt",
+              "w": [
+                "open",
+                "run",
+                "type into"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "command line (n)",
+    "command (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trong Windows viết hoa thành tên chương trình: Command Prompt (cmd)."
+}
