@@ -1,0 +1,47 @@
+{
+  "w": "atomicity",
+  "uk": "/ˌæt.əˈmɪs.ə.ti/",
+  "us": "/ˌæt̬.əˈmɪs.ə.t̬i/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "IN CHEMISTRY",
+          "gram": "[U]",
+          "def": "the number of atoms in one molecule of an element",
+          "vi": "(hóa học) số nguyên tử trong một phân tử",
+          "ex": [
+            {
+              "en": "The atomicity of oxygen gas is two.",
+              "vi": "Phân tử khí oxy có hai nguyên tử."
+            },
+            {
+              "en": "Ozone has an atomicity of three.",
+              "vi": "Ozon có ba nguyên tử trong một phân tử."
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "gram": "[U]",
+          "def": "(computing) the quality of an operation that happens completely or not at all",
+          "vi": "(tin học) tính nguyên tử (thao tác hoặc làm trọn vẹn, hoặc không làm gì)",
+          "ex": [
+            {
+              "en": "Atomicity means a bank transfer cannot stop halfway.",
+              "vi": "Tính nguyên tử nghĩa là giao dịch chuyển khoản không thể dừng giữa chừng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "atom (n)",
+    "atomic (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Trong cơ sở dữ liệu, atomicity là chữ A trong ACID."
+}

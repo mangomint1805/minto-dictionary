@@ -1,0 +1,36 @@
+{
+  "w": "foobar",
+  "uk": "/ˈfuː.bɑː/",
+  "us": "/ˈfuː.bɑːr/",
+  "tag": "slang",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PLACEHOLDER NAME",
+          "gram": "[U]",
+          "def": "(computing, informal) a name used for something in an example, when the real name is not important",
+          "vi": "tên tạm, tên giả (dùng trong ví dụ lập trình)",
+          "ex": [
+            {
+              "en": "In the tutorial, the function is simply called foobar.",
+              "vi": "Trong bài hướng dẫn, hàm chỉ được đặt tên tạm là foobar."
+            },
+            {
+              "en": "Create a file named foobar.txt to test the script.",
+              "vi": "Tạo một file tên foobar.txt để thử đoạn script."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "foo (n)",
+    "bar (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ lóng của dân lập trình, chỉ là tên đặt tạm (giống \"abc\", \"xyz\" trong tiếng Việt); thường tách thành foo và bar cho hai biến. Gốc từ FUBAR (viết tắt quân đội, thô tục). Chỉ dùng trong tài liệu kỹ thuật, ví dụ code, không dùng trong văn viết thông thường hay bài thi."
+}

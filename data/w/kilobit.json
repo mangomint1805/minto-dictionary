@@ -1,0 +1,40 @@
+{
+  "w": "kilobit",
+  "uk": "/ˈkɪl.ə.bɪt/",
+  "us": "/ˈkɪl.ə.bɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: kilobits; viết tắt: kb, kbit",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a unit for measuring computer data, equal to 1,000 (or 1,024) bits",
+          "vi": "kilobit (đơn vị dữ liệu, bằng 1.000 hoặc 1.024 bit)",
+          "ex": [
+            {
+              "en": "Old modems sent data at 56 kilobits per second.",
+              "vi": "Modem đời cũ truyền dữ liệu với tốc độ 56 kilobit mỗi giây."
+            },
+            {
+              "en": "The file is only a few kilobits in size.",
+              "vi": "Tệp chỉ có dung lượng vài kilobit."
+            }
+          ],
+          "pat": [
+            "kilobits per second (kbps)"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bit (n)",
+    "kilobyte (n)",
+    "megabit (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Đừng nhầm kilobit (kb, chữ b thường) với kilobyte (KB, chữ B hoa): 1 byte = 8 bit. Tốc độ mạng thường tính bằng bit (kbps, Mbps), dung lượng tệp tính bằng byte."
+}

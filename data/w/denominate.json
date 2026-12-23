@@ -1,0 +1,65 @@
+{
+  "w": "denominate",
+  "uk": "/dɪˈnɒm.ɪ.neɪt/",
+  "us": "/dɪˈnɑː.mə.neɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "denominated, denominated, denominating",
+      "senses": [
+        {
+          "gw": "CURRENCY",
+          "gram": "[T, usually passive]",
+          "def": "to set the value of something, such as a loan or price, in a particular currency",
+          "vi": "định giá, tính (bằng một loại tiền tệ)",
+          "ex": [
+            {
+              "en": "The loan is denominated in US dollars.",
+              "vi": "Khoản vay được tính bằng đô la Mỹ."
+            },
+            {
+              "en": "Most oil contracts are denominated in dollars.",
+              "vi": "Phần lớn hợp đồng dầu mỏ được định giá bằng đô la."
+            }
+          ],
+          "pat": [
+            "be denominated in + currency"
+          ],
+          "col": [
+            {
+              "t": "denominated in + danh từ",
+              "w": [
+                "dollars",
+                "euros",
+                "local currency",
+                "foreign currency"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NAME",
+          "gram": "[T]",
+          "def": "(formal) to give something a particular name or describe it in a particular way",
+          "vi": "gọi là, đặt tên là (trang trọng)",
+          "ex": [
+            {
+              "en": "These areas were denominated 'special zones'.",
+              "vi": "Những khu vực này được gọi là \"đặc khu\"."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "denomination (n)",
+    "denominator (n)"
+  ],
+  "syn": [
+    "name",
+    "designate"
+  ],
+  "opp": [],
+  "note": "Nghĩa hay gặp nhất là trong kinh tế - tài chính: dollar-denominated debt = nợ tính bằng đô la. Thường dùng ở dạng bị động be denominated in."
+}

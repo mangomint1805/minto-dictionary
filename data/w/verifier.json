@@ -1,0 +1,50 @@
+{
+  "w": "verifier",
+  "uk": "/ˈver.ɪ.faɪ.ər/",
+  "us": "/ˈver.ə.faɪ.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: verifiers",
+      "senses": [
+        {
+          "gw": "PERSON OR TOOL",
+          "gram": "[C]",
+          "def": "a person, organization or piece of software that checks whether something is true, correct or genuine",
+          "vi": "người/đơn vị/công cụ xác minh, kiểm chứng",
+          "ex": [
+            {
+              "en": "An independent verifier checked the company's carbon report.",
+              "vi": "Một đơn vị xác minh độc lập đã kiểm tra báo cáo carbon của công ty."
+            },
+            {
+              "en": "Fact verifiers work hard during elections.",
+              "vi": "Những người kiểm chứng thông tin làm việc rất vất vả trong mùa bầu cử."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + verifier",
+              "w": [
+                "independent",
+                "third-party",
+                "automatic"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "verify (v)",
+    "verification (n)",
+    "verifiable (adj)"
+  ],
+  "syn": [
+    "checker",
+    "inspector",
+    "validator"
+  ],
+  "opp": []
+}

@@ -1,0 +1,53 @@
+{
+  "w": "sitemap",
+  "uk": "/ˈsaɪt.mæp/",
+  "us": "/ˈsaɪt.mæp/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: sitemaps",
+      "senses": [
+        {
+          "gw": "WEBSITE",
+          "gram": "[C]",
+          "def": "a page or file that lists all the pages of a website and how they are connected",
+          "vi": "sơ đồ trang web",
+          "ex": [
+            {
+              "en": "If you can't find a page, check the sitemap.",
+              "vi": "Nếu không tìm thấy trang, hãy xem sơ đồ trang web."
+            },
+            {
+              "en": "Submitting a sitemap helps search engines find your pages.",
+              "vi": "Gửi sơ đồ trang web giúp công cụ tìm kiếm tìm thấy các trang của bạn."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + sitemap",
+              "w": [
+                "create",
+                "submit",
+                "update",
+                "check"
+              ]
+            },
+            {
+              "t": "Tính từ + sitemap",
+              "w": [
+                "XML",
+                "HTML"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "site map"
+  ],
+  "opp": [],
+  "note": "Cũng viết tách: site map. Hay gặp khi làm web, SEO."
+}

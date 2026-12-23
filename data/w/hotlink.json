@@ -1,0 +1,60 @@
+{
+  "w": "hotlink",
+  "uk": "/ˈhɒt.lɪŋk/",
+  "us": "/ˈhɑːt.lɪŋk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WEB LINK",
+          "gram": "[C]",
+          "def": "a word or picture on a website or document that you click to go to another page",
+          "vi": "liên kết, đường link (bấm vào để chuyển trang)",
+          "ex": [
+            {
+              "en": "Click the hotlink to download the form.",
+              "vi": "Bấm vào đường link để tải biểu mẫu."
+            },
+            {
+              "en": "The email contained several hotlinks.",
+              "vi": "Email có chứa vài đường link."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "hotlinked, hotlinked, hotlinking",
+      "senses": [
+        {
+          "gw": "USE IMAGE",
+          "gram": "[T]",
+          "def": "to show a picture or file on your website by linking directly to where it is stored on another website",
+          "vi": "nhúng trực tiếp (ảnh, tệp) từ trang web khác",
+          "ex": [
+            {
+              "en": "Please don't hotlink our images.",
+              "vi": "Vui lòng không nhúng trực tiếp ảnh của chúng tôi."
+            },
+            {
+              "en": "The site blocks hotlinked videos.",
+              "vi": "Trang web chặn video bị nhúng trực tiếp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "link (n, v)",
+    "hyperlink (n)"
+  ],
+  "syn": [
+    "hyperlink",
+    "link"
+  ],
+  "opp": [],
+  "note": "Ngày nay thường chỉ nói link hoặc hyperlink. Hotlinking (nhúng ảnh của trang khác) thường bị coi là \"ăn cắp băng thông\"."
+}
