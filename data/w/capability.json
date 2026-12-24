@@ -52,6 +52,47 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "WEAPONS/TECHNOLOGY",
+          "gram": "[C or U]",
+          "def": "the weapons, machines or technology that a country, army or company has, which allow it to do something",
+          "vi": "năng lực (quân sự, kỹ thuật), tiềm lực",
+          "ex": [
+            {
+              "en": "The country is trying to develop nuclear capability.",
+              "vi": "Nước đó đang cố phát triển năng lực hạt nhân."
+            },
+            {
+              "en": "The new phone has video-editing capabilities.",
+              "vi": "Chiếc điện thoại mới có tính năng chỉnh sửa video."
+            },
+            {
+              "en": "The army wants to improve its defence capabilities.",
+              "vi": "Quân đội muốn nâng cao năng lực phòng thủ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + capability",
+              "w": [
+                "military",
+                "nuclear",
+                "defence",
+                "technical",
+                "technological"
+              ]
+            },
+            {
+              "t": "Động từ + capability",
+              "w": [
+                "develop",
+                "improve",
+                "have",
+                "lack"
+              ]
+            }
+          ]
         }
       ]
     }
