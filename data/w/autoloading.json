@@ -1,0 +1,65 @@
+{
+  "w": "autoloading",
+  "uk": "/ˌɔː.təʊˈləʊ.dɪŋ/",
+  "us": "/ˌɑː.t̬oʊˈloʊ.dɪŋ/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WEAPON",
+          "gram": "only before noun",
+          "def": "(of a gun) loading the next bullet automatically after each shot",
+          "vi": "tự nạp đạn, bán tự động (súng)",
+          "ex": [
+            {
+              "en": "The hunter carried an autoloading rifle.",
+              "vi": "Người thợ săn mang một khẩu súng trường tự nạp đạn."
+            },
+            {
+              "en": "Autoloading shotguns are popular for bird hunting.",
+              "vi": "Súng săn tự nạp đạn được ưa dùng khi săn chim."
+            }
+          ],
+          "col": [
+            {
+              "t": "autoloading + danh từ",
+              "w": [
+                "rifle",
+                "pistol",
+                "shotgun",
+                "weapon"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MACHINE",
+          "gram": "only before noun",
+          "def": "(of a machine or program) putting in material or data automatically",
+          "vi": "tự động nạp (máy móc, phần mềm)",
+          "ex": [
+            {
+              "en": "The printer has an autoloading paper tray.",
+              "vi": "Máy in có khay nạp giấy tự động."
+            },
+            {
+              "en": "This autoloading feature opens your last file on start.",
+              "vi": "Tính năng tự động tải này mở tệp gần nhất khi khởi động."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "autoloader (n)",
+    "load (v)"
+  ],
+  "syn": [
+    "semi-automatic",
+    "self-loading"
+  ],
+  "opp": [],
+  "note": "Về súng, autoloading gần nghĩa semi-automatic (bắn từng phát, tự lên đạn), KHÔNG phải automatic (bắn liên thanh)."
+}

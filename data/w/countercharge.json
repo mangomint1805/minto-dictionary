@@ -1,0 +1,80 @@
+{
+  "w": "countercharge",
+  "uk": "/ˈkaʊn.tə.tʃɑːdʒ/",
+  "us": "/ˈkaʊn.t̬ɚ.tʃɑːrdʒ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: countercharges",
+      "senses": [
+        {
+          "gw": "ACCUSATION",
+          "gram": "[C]",
+          "def": "an accusation made against someone who has accused you of something",
+          "vi": "lời buộc tội ngược lại, sự phản tố",
+          "ex": [
+            {
+              "en": "The minister answered the charges with a countercharge of corruption.",
+              "vi": "Ông bộ trưởng đáp lại các cáo buộc bằng lời tố ngược đối phương tham nhũng."
+            },
+            {
+              "en": "The debate turned into charges and countercharges.",
+              "vi": "Cuộc tranh luận biến thành màn tố qua tố lại."
+            }
+          ],
+          "col": [
+            {
+              "t": "Cụm thường gặp",
+              "w": [
+                "charges and countercharges"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ATTACK",
+          "gram": "[C]",
+          "def": "an attack made in return against an enemy who has attacked you",
+          "vi": "cuộc phản công",
+          "ex": [
+            {
+              "en": "The cavalry launched a countercharge.",
+              "vi": "Kỵ binh mở một đợt phản công."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "countercharged, countercharged, countercharging",
+      "senses": [
+        {
+          "gw": "ACCUSE BACK",
+          "gram": "[T]",
+          "def": "to accuse someone who has accused you",
+          "vi": "buộc tội ngược lại",
+          "ex": [
+            {
+              "en": "He countercharged that the police had lied.",
+              "vi": "Anh ta buộc tội ngược lại rằng cảnh sát đã nói dối."
+            }
+          ],
+          "pat": [
+            "countercharge that…"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "charge (n, v)",
+    "counterattack (n, v)"
+  ],
+  "syn": [
+    "counter-accusation",
+    "counterattack"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong báo chí chính trị: charges and countercharges (cáo buộc qua lại). Trong luật, \"đơn phản tố\" thường là counterclaim."
+}

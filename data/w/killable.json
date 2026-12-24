@@ -1,0 +1,49 @@
+{
+  "w": "killable",
+  "uk": "/ˈkɪl.ə.bəl/",
+  "us": "/ˈkɪl.ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAN BE KILLED",
+          "def": "able to be killed",
+          "vi": "có thể giết được, giết được",
+          "ex": [
+            {
+              "en": "In the game, every monster is killable if you have the right weapon.",
+              "vi": "Trong game, con quái nào cũng giết được nếu bạn có đúng vũ khí."
+            },
+            {
+              "en": "The virus is easily killable with heat.",
+              "vi": "Virus này dễ bị tiêu diệt bằng nhiệt."
+            }
+          ]
+        },
+        {
+          "gw": "PROCESS",
+          "def": "(computing) able to be stopped by the user or the system",
+          "vi": "(máy tính) có thể tắt/dừng được (tiến trình)",
+          "ex": [
+            {
+              "en": "This background process is not killable from the task manager.",
+              "vi": "Tiến trình nền này không thể tắt từ trình quản lý tác vụ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "kill (v)",
+    "killer (n)",
+    "unkillable (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "unkillable",
+    "immortal"
+  ],
+  "note": "Hay gặp trong game (boss killable = boss đánh hạ được) và tin học (kill a process = tắt tiến trình)."
+}

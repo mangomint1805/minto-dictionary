@@ -1,0 +1,62 @@
+{
+  "w": "asynchrony",
+  "uk": "/eɪˈsɪŋ.krə.ni/",
+  "us": "/eɪˈsɪŋ.krə.ni/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NOT AT SAME TIME",
+          "gram": "[U]",
+          "def": "the fact of things not happening or moving at the same time or speed",
+          "vi": "sự không đồng bộ, không cùng lúc",
+          "ex": [
+            {
+              "en": "There was an asynchrony between the sound and the picture.",
+              "vi": "Âm thanh và hình ảnh bị lệch, không đồng bộ."
+            },
+            {
+              "en": "Asynchrony in brain signals can cause problems with movement.",
+              "vi": "Tín hiệu não không đồng bộ có thể gây rối loạn vận động."
+            }
+          ],
+          "col": [
+            {
+              "t": "asynchrony + giới từ",
+              "w": [
+                "between",
+                "in"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "(in computing) a way of working where tasks do not have to wait for each other to finish",
+          "vi": "tính bất đồng bộ (trong lập trình)",
+          "ex": [
+            {
+              "en": "JavaScript handles asynchrony with promises.",
+              "vi": "JavaScript xử lý tính bất đồng bộ bằng promise."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "asynchronous (adj)",
+    "asynchronously (adv)",
+    "synchrony (n)"
+  ],
+  "syn": [
+    "lack of synchronization"
+  ],
+  "opp": [
+    "synchrony",
+    "synchronization"
+  ],
+  "note": "Đọc /eɪ/ ở đầu: ây-SING-crơ-ni. Trong học online, người ta hay nói asynchronous learning (học không cùng giờ) hơn là dùng danh từ này."
+}

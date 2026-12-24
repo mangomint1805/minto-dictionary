@@ -1,0 +1,48 @@
+{
+  "w": "cryptanalytic",
+  "uk": "/ˌkrɪpt.æn.əˈlɪt.ɪk/",
+  "us": "/ˌkrɪpt.æn.əˈlɪt̬.ɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CODE BREAKING",
+          "def": "relating to the study of secret codes and how to break them",
+          "vi": "thuộc về giải mã, phá mã",
+          "ex": [
+            {
+              "en": "Turing did important cryptanalytic work during the war.",
+              "vi": "Turing đã làm công việc phá mã quan trọng trong chiến tranh."
+            },
+            {
+              "en": "The bank tested its system against cryptanalytic attacks.",
+              "vi": "Ngân hàng kiểm tra hệ thống trước các cuộc tấn công phá mã."
+            }
+          ],
+          "col": [
+            {
+              "t": "cryptanalytic + danh từ",
+              "w": [
+                "attack",
+                "technique",
+                "work",
+                "method"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cryptanalysis (n)",
+    "cryptanalyst (n)",
+    "cryptography (n)"
+  ],
+  "syn": [
+    "code-breaking"
+  ],
+  "opp": [],
+  "note": "Phân biệt: cryptography (mật mã học, cách mã hoá) và cryptanalysis (phá mã). Cũng nói cryptanalytical."
+}

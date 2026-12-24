@@ -1,0 +1,41 @@
+{
+  "w": "apoapsis",
+  "uk": "/ˌæp.əʊˈæp.sɪs/",
+  "us": "/ˌæp.oʊˈæp.sɪs/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: apoapses",
+      "senses": [
+        {
+          "gw": "IN SPACE",
+          "gram": "[C]",
+          "def": "(technical) the point in the path of a moon, satellite or spacecraft where it is farthest from the object it is going around",
+          "vi": "viễn điểm (điểm xa nhất trên quỹ đạo của vật thể bay quanh một thiên thể)",
+          "ex": [
+            {
+              "en": "The spacecraft fired its engine at apoapsis to raise its orbit.",
+              "vi": "Tàu vũ trụ khởi động động cơ ở điểm xa nhất của quỹ đạo để nâng quỹ đạo lên."
+            },
+            {
+              "en": "The satellite's apoapsis is about 40,000 kilometres above Earth.",
+              "vi": "Điểm xa nhất trên quỹ đạo của vệ tinh cách Trái Đất khoảng 40.000 km."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "periapsis (n)",
+    "apogee (n)"
+  ],
+  "syn": [
+    "apogee (quanh Trái Đất)",
+    "aphelion (quanh Mặt Trời)"
+  ],
+  "opp": [
+    "periapsis"
+  ],
+  "note": "Thuật ngữ thiên văn, hay gặp trong tin tức vũ trụ và game mô phỏng không gian. Quanh Trái Đất thì dùng apogee, quanh Mặt Trời thì dùng aphelion."
+}

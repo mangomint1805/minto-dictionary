@@ -1,0 +1,67 @@
+{
+  "w": "unscalable",
+  "uk": "/ʌnˈskeɪ.lə.bəl/",
+  "us": "/ʌnˈskeɪ.lə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CANNOT CLIMB",
+          "def": "too high or too steep to climb over or up",
+          "vi": "không thể trèo qua, không thể leo lên",
+          "ex": [
+            {
+              "en": "The castle was protected by unscalable walls.",
+              "vi": "Lâu đài được bảo vệ bởi những bức tường không thể trèo qua."
+            },
+            {
+              "en": "The north face of the mountain looked unscalable.",
+              "vi": "Mặt bắc của ngọn núi trông như không thể leo lên."
+            }
+          ],
+          "col": [
+            {
+              "t": "unscalable + danh từ",
+              "w": [
+                "wall",
+                "cliff",
+                "fence",
+                "peak"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CANNOT GROW",
+          "def": "(computing, business) not able to grow or be made bigger easily to deal with more users, work, etc.",
+          "vi": "không mở rộng được (hệ thống, mô hình kinh doanh)",
+          "ex": [
+            {
+              "en": "The old system was unscalable and crashed when traffic grew.",
+              "vi": "Hệ thống cũ không mở rộng được và sập khi lượng truy cập tăng."
+            },
+            {
+              "en": "Investors thought the business model was unscalable.",
+              "vi": "Nhà đầu tư cho rằng mô hình kinh doanh này không thể mở rộng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "scale (v)",
+    "scalable (adj)",
+    "scalability (n)"
+  ],
+  "syn": [
+    "insurmountable",
+    "sheer"
+  ],
+  "opp": [
+    "scalable",
+    "climbable"
+  ],
+  "note": "Nghĩa 2 trong công nghệ cũng hay dùng not scalable. Cũng viết unscaleable (hiếm)."
+}

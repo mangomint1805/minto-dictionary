@@ -1,0 +1,53 @@
+{
+  "w": "covariation",
+  "uk": "/ˌkəʊ.veə.riˈeɪ.ʃən/",
+  "us": "/ˌkoʊ.ver.iˈeɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CHANGING TOGETHER",
+          "gram": "[C or U]",
+          "def": "(technical) the way two or more things change together, so that when one goes up or down, the other also changes",
+          "vi": "sự đồng biến thiên, sự biến thiên cùng nhau (hai đại lượng thay đổi theo nhau)",
+          "ex": [
+            {
+              "en": "The study found a strong covariation between income and health.",
+              "vi": "Nghiên cứu tìm thấy mối đồng biến thiên mạnh giữa thu nhập và sức khoẻ."
+            },
+            {
+              "en": "Covariation does not always mean that one thing causes the other.",
+              "vi": "Việc hai thứ thay đổi cùng nhau không phải lúc nào cũng có nghĩa cái này gây ra cái kia."
+            }
+          ],
+          "pat": [
+            "covariation between A and B",
+            "covariation of A with B"
+          ],
+          "col": [
+            {
+              "t": "Tính từ + covariation",
+              "w": [
+                "strong",
+                "positive",
+                "negative",
+                "significant"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "covary (v)",
+    "covariance (n)",
+    "variation (n)"
+  ],
+  "syn": [
+    "correlation"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ thống kê, tâm lý học. Gần nghĩa correlation (tương quan); covariance là con số đo mức độ đồng biến thiên."
+}

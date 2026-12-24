@@ -1,0 +1,48 @@
+{
+  "w": "arcsine",
+  "uk": "/ˈɑːk.saɪn/",
+  "us": "/ˈɑːrk.saɪn/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: arcsines",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "gram": "[C]",
+          "def": "(mathematics) the angle whose sine is a given number; written sin⁻¹ or arcsin",
+          "vi": "hàm arcsin, arcsin (góc có sin bằng một số cho trước)",
+          "ex": [
+            {
+              "en": "The arcsine of 0.5 is 30 degrees.",
+              "vi": "Arcsin của 0,5 là 30 độ."
+            },
+            {
+              "en": "Use the arcsine function on your calculator.",
+              "vi": "Hãy dùng hàm arcsin trên máy tính bỏ túi."
+            }
+          ],
+          "col": [
+            {
+              "t": "arcsine + danh từ",
+              "w": [
+                "function",
+                "transformation"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "sine (n)",
+    "arccosine (n)",
+    "arctangent (n)"
+  ],
+  "syn": [
+    "inverse sine"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ toán học, còn viết arc sine. Trên máy tính thường ký hiệu sin⁻¹ (KHÔNG phải 1/sin)."
+}

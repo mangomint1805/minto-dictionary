@@ -1,0 +1,63 @@
+{
+  "w": "unsynchronized",
+  "uk": "/ʌnˈsɪŋ.krə.naɪzd/",
+  "us": "/ʌnˈsɪŋ.krə.naɪzd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT AT SAME TIME",
+          "def": "not happening, moving or working at the same time or speed as something else",
+          "vi": "không đồng bộ, lệch nhau",
+          "ex": [
+            {
+              "en": "The video and audio are unsynchronized.",
+              "vi": "Hình và tiếng bị lệch, không đồng bộ."
+            },
+            {
+              "en": "Unsynchronized traffic lights cause long queues.",
+              "vi": "Đèn giao thông không đồng bộ gây kẹt xe dài."
+            }
+          ],
+          "col": [
+            {
+              "t": "unsynchronized + danh từ",
+              "w": [
+                "audio",
+                "clocks",
+                "movements",
+                "lights"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DATA",
+          "def": "(of files or devices) not updated to match each other",
+          "vi": "chưa đồng bộ (dữ liệu, thiết bị)",
+          "ex": [
+            {
+              "en": "You have unsynchronized changes on this laptop.",
+              "vi": "Bạn có thay đổi chưa đồng bộ trên máy tính này."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "synchronize (v)",
+    "synchronized (adj)",
+    "synchronization (n)"
+  ],
+  "syn": [
+    "out of sync",
+    "asynchronous"
+  ],
+  "opp": [
+    "synchronized",
+    "in sync"
+  ],
+  "note": "Anh-Anh viết unsynchronised. Văn nói hay nói out of sync: The sound is out of sync."
+}

@@ -1,0 +1,62 @@
+{
+  "w": "irreproducible",
+  "uk": "/ˌɪr.iː.prəˈdʒuː.sə.bəl/",
+  "us": "/ˌɪr.iː.prəˈduː.sə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SCIENCE",
+          "def": "(of a result or experiment) not able to be repeated with the same result",
+          "vi": "không thể lặp lại (kết quả thí nghiệm, nghiên cứu)",
+          "ex": [
+            {
+              "en": "Many of the study's results turned out to be irreproducible.",
+              "vi": "Nhiều kết quả của nghiên cứu hoá ra không lặp lại được."
+            },
+            {
+              "en": "An irreproducible bug is very hard for programmers to fix.",
+              "vi": "Một lỗi không tái hiện được thì lập trình viên rất khó sửa."
+            }
+          ],
+          "col": [
+            {
+              "t": "irreproducible + danh từ",
+              "w": [
+                "results",
+                "data",
+                "findings",
+                "bug"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CANNOT BE COPIED",
+          "def": "impossible to copy or create again",
+          "vi": "không thể sao chép, không thể làm lại",
+          "ex": [
+            {
+              "en": "The painter's style is irreproducible.",
+              "vi": "Phong cách của hoạ sĩ ấy không thể sao chép."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "reproduce (v)",
+    "reproducible (adj)",
+    "reproducibility (n)"
+  ],
+  "syn": [
+    "unrepeatable",
+    "non-reproducible"
+  ],
+  "opp": [
+    "reproducible"
+  ],
+  "note": "Gặp trong khoa học, IT (lỗi không tái hiện được). Tiền tố là ir- (không phải un-): irreproducible."
+}
