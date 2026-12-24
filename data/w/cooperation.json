@@ -48,6 +48,49 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "HELP",
+          "gram": "[U]",
+          "def": "the fact of being willing to help someone or to do what they ask",
+          "vi": "sự hợp tác, sự sẵn lòng giúp đỡ / làm theo yêu cầu",
+          "ex": [
+            {
+              "en": "The police asked for the public's cooperation in finding the missing girl.",
+              "vi": "Cảnh sát đề nghị người dân hợp tác tìm cô bé mất tích."
+            },
+            {
+              "en": "Passengers are kindly asked for their cooperation during the security check.",
+              "vi": "Xin quý hành khách vui lòng hợp tác trong lúc kiểm tra an ninh."
+            },
+            {
+              "en": "We couldn't have finished the move without our neighbours' cooperation.",
+              "vi": "Không có hàng xóm giúp đỡ thì chúng tôi đã không chuyển nhà xong được."
+            }
+          ],
+          "pat": [
+            "thank sb for their cooperation",
+            "ask for sb's cooperation"
+          ],
+          "col": [
+            {
+              "t": "Động từ + cooperation",
+              "w": [
+                "ask for",
+                "need",
+                "thank sb for",
+                "refuse"
+              ]
+            },
+            {
+              "t": "Tính từ + cooperation",
+              "w": [
+                "full",
+                "kind",
+                "close"
+              ]
+            }
+          ]
         }
       ]
     }

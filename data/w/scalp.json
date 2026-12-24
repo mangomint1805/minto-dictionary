@@ -40,9 +40,42 @@
           ]
         }
       ]
+    },
+    {
+      "pos": "verb",
+      "forms": "scalped, scalped, scalping",
+      "senses": [
+        {
+          "gw": "SELL TICKETS",
+          "gram": "[T]",
+          "def": "(US, informal) to buy tickets for a concert, game, etc. and sell them again for a much higher price, often illegally",
+          "vi": "(Anh-Mỹ) phe vé, bán vé chợ đen giá cao",
+          "ex": [
+            {
+              "en": "Some fans were caught scalping tickets outside the stadium.",
+              "vi": "Một số cổ động viên bị bắt quả tang phe vé bên ngoài sân vận động."
+            },
+            {
+              "en": "The concert sold out in minutes, and people started scalping seats online.",
+              "vi": "Buổi hòa nhạc bán hết vé trong vài phút, và người ta bắt đầu phe vé trên mạng."
+            }
+          ],
+          "col": [
+            {
+              "t": "scalp + danh từ",
+              "w": [
+                "tickets",
+                "seats"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
-  "fam": [],
+  "fam": [
+    "scalper (n)"
+  ],
   "syn": [],
   "opp": []
 }
