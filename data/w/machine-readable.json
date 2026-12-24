@@ -1,0 +1,50 @@
+{
+  "w": "machine-readable",
+  "uk": "/məˌʃiːnˈriː.də.bəl/",
+  "us": "/məˌʃiːnˈriː.də.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FOR COMPUTERS",
+          "def": "in a form that a computer can read and process directly",
+          "vi": "máy đọc được, máy xử lý được",
+          "ex": [
+            {
+              "en": "New passports have a machine-readable zone at the bottom of the photo page.",
+              "vi": "Hộ chiếu mới có vùng máy đọc được ở cuối trang ảnh."
+            },
+            {
+              "en": "The data is published in a machine-readable format such as CSV.",
+              "vi": "Dữ liệu được công bố ở định dạng máy đọc được như CSV."
+            }
+          ],
+          "col": [
+            {
+              "t": "machine-readable + danh từ",
+              "w": [
+                "format",
+                "data",
+                "passport",
+                "code",
+                "zone"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "machine (n)",
+    "readable (adj)"
+  ],
+  "syn": [
+    "computer-readable"
+  ],
+  "opp": [
+    "human-readable"
+  ],
+  "note": "Viết có gạch nối khi đứng trước danh từ: a machine-readable passport; sau động từ có thể viết rời: The data is machine readable."
+}
