@@ -1,0 +1,82 @@
+{
+  "w": "carrom",
+  "uk": "/ˈkær.əm/",
+  "us": "/ˈker.əm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "GAME",
+          "gram": "[U]",
+          "def": "a game from South Asia, played on a square wooden board, in which players hit small flat discs into holes in the corners using a larger disc",
+          "vi": "cờ carom (búng cờ trên bàn gỗ vuông, đưa quân vào lỗ ở góc)",
+          "ex": [
+            {
+              "en": "We used to play carrom with our grandparents every evening.",
+              "vi": "Hồi đó tối nào bọn mình cũng chơi carom với ông bà."
+            },
+            {
+              "en": "He flicked the striker and sent two pieces into the pocket.",
+              "vi": "Anh ấy búng quân đánh và đưa hai quân vào lỗ."
+            }
+          ],
+          "pat": [
+            "play carrom"
+          ],
+          "col": [
+            {
+              "t": "carrom + danh từ",
+              "w": [
+                "board",
+                "player",
+                "game",
+                "coins/men"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BOUNCE",
+          "gram": "[C]",
+          "def": "(also carom, mainly US) a shot or hit in which a ball bounces off something before hitting something else",
+          "vi": "cú bật nảy (bóng đập vào vật khác rồi dội đi)",
+          "ex": [
+            {
+              "en": "The goal came from a lucky carom off a defender's leg.",
+              "vi": "Bàn thắng đến từ một pha bóng may mắn dội chân hậu vệ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "carromed, carromed, carroming",
+      "senses": [
+        {
+          "gw": "BOUNCE",
+          "gram": "[I]",
+          "def": "(also carom, mainly US) to hit something and bounce off it at an angle",
+          "vi": "dội ra, bật ra (sau khi đập vào vật gì)",
+          "ex": [
+            {
+              "en": "The ball carromed off the post and into the net.",
+              "vi": "Bóng dội cột dọc rồi đi vào lưới."
+            }
+          ],
+          "pat": [
+            "carrom off sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "bounce",
+    "rebound"
+  ],
+  "opp": [],
+  "note": "Trò chơi phổ biến ở Ấn Độ, Sri Lanka, Pakistan (ở Việt Nam gọi là \"cờ carom\"). Nghĩa \"bật nảy\" (thể thao Mỹ) thường viết carom. Đừng nhầm với carom billiards (bi-a ba băng)."
+}

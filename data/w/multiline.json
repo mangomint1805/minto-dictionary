@@ -1,0 +1,73 @@
+{
+  "w": "multiline",
+  "uk": "/ˌmʌl.tiˈlaɪn/",
+  "us": "/ˌmʌl.tiˈlaɪn/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TEXT",
+          "gram": "only before noun",
+          "def": "(of text or a text box) taking up or allowing more than one line",
+          "vi": "nhiều dòng",
+          "ex": [
+            {
+              "en": "Use a multiline text box so users can write longer comments.",
+              "vi": "Dùng ô nhập nhiều dòng để người dùng viết bình luận dài hơn."
+            },
+            {
+              "en": "In Python you can write a multiline string with three quotation marks.",
+              "vi": "Trong Python bạn có thể viết chuỗi nhiều dòng bằng ba dấu nháy."
+            }
+          ],
+          "col": [
+            {
+              "t": "multiline + danh từ",
+              "w": [
+                "text",
+                "string",
+                "comment",
+                "text box",
+                "input"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PHONE",
+          "gram": "only before noun",
+          "def": "(of a phone system) able to handle several phone lines at the same time",
+          "vi": "nhiều đường dây (điện thoại)",
+          "ex": [
+            {
+              "en": "The office installed a multiline phone system for the reception desk.",
+              "vi": "Văn phòng lắp hệ thống điện thoại nhiều đường dây cho quầy lễ tân."
+            }
+          ]
+        },
+        {
+          "gw": "BUSINESS",
+          "gram": "only before noun",
+          "def": "(of a company) selling or offering many different kinds of products or insurance",
+          "vi": "kinh doanh nhiều dòng sản phẩm (đa ngành)",
+          "ex": [
+            {
+              "en": "It is a multiline insurer offering car, home and life cover.",
+              "vi": "Đây là công ty bảo hiểm đa ngành, bán cả bảo hiểm xe, nhà và nhân thọ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "line (n)",
+    "single-line (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "single-line"
+  ],
+  "note": "Cũng viết multi-line. Hay gặp trong lập trình và giao diện phần mềm (multiline comment = chú thích nhiều dòng)."
+}

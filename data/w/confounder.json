@@ -1,0 +1,63 @@
+{
+  "w": "confounder",
+  "uk": "/kənˈfaʊn.dər/",
+  "us": "/kənˈfaʊn.dɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: confounders",
+      "senses": [
+        {
+          "gw": "IN RESEARCH",
+          "gram": "[C]",
+          "def": "(in research and statistics) a factor that affects both the thing you are studying and its result, so it can make a link between them look stronger or weaker than it really is",
+          "vi": "biến gây nhiễu, yếu tố gây nhiễu (trong nghiên cứu, thống kê)",
+          "ex": [
+            {
+              "en": "Age is a common confounder in studies of diet and health.",
+              "vi": "Tuổi tác là một biến gây nhiễu thường gặp trong các nghiên cứu về chế độ ăn và sức khoẻ."
+            },
+            {
+              "en": "The researchers adjusted for possible confounders such as income and smoking.",
+              "vi": "Các nhà nghiên cứu đã hiệu chỉnh theo những yếu tố gây nhiễu có thể có như thu nhập và hút thuốc."
+            }
+          ],
+          "pat": [
+            "a confounder in sth",
+            "adjust/control for confounders"
+          ],
+          "col": [
+            {
+              "t": "Động từ + confounder",
+              "w": [
+                "adjust for",
+                "control for",
+                "account for",
+                "identify"
+              ]
+            },
+            {
+              "t": "Tính từ + confounder",
+              "w": [
+                "potential",
+                "possible",
+                "important",
+                "unmeasured"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "confound (v)",
+    "confounding (adj)"
+  ],
+  "syn": [
+    "confounding variable",
+    "confounding factor"
+  ],
+  "opp": [],
+  "note": "Thuật ngữ trong bài báo khoa học, thống kê, y học (hay gặp trong IELTS Reading về nghiên cứu). Cụm hay dùng: control for confounders (kiểm soát yếu tố gây nhiễu). Đừng nhầm với confound (v) = làm bối rối, làm ngạc nhiên."
+}

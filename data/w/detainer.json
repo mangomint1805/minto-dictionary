@@ -1,0 +1,91 @@
+{
+  "w": "detainer",
+  "uk": "/dɪˈteɪ.nər/",
+  "us": "/dɪˈteɪ.nɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: detainers",
+      "senses": [
+        {
+          "gw": "LEGAL ORDER",
+          "gram": "[C]",
+          "def": "(law, mainly US) an official request or order to keep a prisoner in custody, for example so that another authority can collect them",
+          "vi": "lệnh tạm giữ (yêu cầu tiếp tục giam giữ một người để cơ quan khác đến nhận)",
+          "ex": [
+            {
+              "en": "Immigration officials placed a detainer on him before his release.",
+              "vi": "Cơ quan di trú đã ra lệnh tạm giữ anh ta trước khi anh ta được thả."
+            },
+            {
+              "en": "The jail refused to honor the detainer.",
+              "vi": "Nhà tù từ chối thực hiện lệnh tạm giữ."
+            }
+          ],
+          "pat": [
+            "place/lodge a detainer on sb"
+          ],
+          "col": [
+            {
+              "t": "Động từ + detainer",
+              "w": [
+                "issue",
+                "place",
+                "lodge",
+                "honor (Anh-Mỹ) / honour"
+              ]
+            },
+            {
+              "t": "Danh từ + detainer",
+              "w": [
+                "immigration",
+                "ICE"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "a person or group that keeps someone as a prisoner",
+          "vi": "người giam giữ, bên giam giữ",
+          "ex": [
+            {
+              "en": "The hostages were finally freed by their detainers.",
+              "vi": "Các con tin cuối cùng đã được những kẻ giam giữ thả ra."
+            },
+            {
+              "en": "He described how his detainers treated him.",
+              "vi": "Anh ấy kể lại những người giam giữ đã đối xử với mình ra sao."
+            }
+          ]
+        },
+        {
+          "gw": "KEEPING PROPERTY",
+          "gram": "[U]",
+          "def": "(law) the act of keeping someone's property without the right to do so",
+          "vi": "sự chiếm giữ tài sản trái phép",
+          "ex": [
+            {
+              "en": "The landlord was sued for unlawful detainer of the tenant's goods.",
+              "vi": "Chủ nhà bị kiện vì chiếm giữ trái phép đồ đạc của người thuê."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "detain (v)",
+    "detention (n)",
+    "detainee (n)"
+  ],
+  "syn": [
+    "captor",
+    "jailer"
+  ],
+  "opp": [
+    "detainee"
+  ],
+  "note": "Đừng nhầm detainer (lệnh tạm giữ / người giam giữ) với detainee (người BỊ giam giữ). Nghĩa lệnh tạm giữ hay gặp trong tin tức về di trú ở Mỹ. Cụm luật Mỹ: unlawful detainer = vụ kiện đòi lại nhà khi người thuê không chịu dọn đi."
+}

@@ -1,0 +1,61 @@
+{
+  "w": "dischargeable",
+  "uk": "/dɪsˈtʃɑː.dʒə.bəl/",
+  "us": "/dɪsˈtʃɑːr.dʒə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "DEBT",
+          "def": "(law) (of a debt) able to be cancelled by a court when a person goes bankrupt",
+          "vi": "có thể được xoá (nợ, khi phá sản)",
+          "ex": [
+            {
+              "en": "Most credit card debt is dischargeable in bankruptcy.",
+              "vi": "Phần lớn nợ thẻ tín dụng có thể được xoá khi phá sản."
+            },
+            {
+              "en": "Student loans are usually not dischargeable.",
+              "vi": "Các khoản vay sinh viên thường không được xoá."
+            }
+          ],
+          "pat": [
+            "dischargeable in bankruptcy"
+          ]
+        },
+        {
+          "gw": "FROM HOSPITAL",
+          "def": "(of a patient) well enough to be allowed to leave hospital",
+          "vi": "đủ điều kiện xuất viện",
+          "ex": [
+            {
+              "en": "The doctors said she would be dischargeable by Friday.",
+              "vi": "Bác sĩ nói tới thứ Sáu cô ấy có thể xuất viện."
+            }
+          ]
+        },
+        {
+          "gw": "BATTERY",
+          "def": "(of a battery) able to release its stored electricity",
+          "vi": "có thể phóng điện (pin, ắc quy)",
+          "ex": [
+            {
+              "en": "The pack is fully dischargeable without damage.",
+              "vi": "Bộ pin có thể xả hết mà không bị hỏng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "discharge (v)",
+    "discharge (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "nondischargeable"
+  ],
+  "note": "Hay gặp nhất trong luật phá sản ở Mỹ: dischargeable debts (nợ được xoá) và nondischargeable debts (nợ không được xoá, như tiền cấp dưỡng, phần lớn nợ vay học phí)."
+}

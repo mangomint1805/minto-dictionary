@@ -1,0 +1,64 @@
+{
+  "w": "desaturation",
+  "uk": "/ˌdiː.sætʃ.əˈreɪ.ʃən/",
+  "us": "/ˌdiː.sætʃ.əˈreɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COLOUR",
+          "gram": "[U]",
+          "def": "the process of making colours less strong and closer to grey, especially in photos or films",
+          "vi": "sự làm nhạt màu, giảm độ bão hòa màu (ảnh, phim)",
+          "ex": [
+            {
+              "en": "The film uses heavy desaturation to create a cold, sad mood.",
+              "vi": "Bộ phim làm nhạt màu rất mạnh để tạo không khí lạnh lẽo, u buồn."
+            },
+            {
+              "en": "Too much desaturation makes the photo look almost black and white.",
+              "vi": "Giảm bão hòa quá tay khiến bức ảnh trông gần như đen trắng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + desaturation",
+              "w": [
+                "heavy",
+                "slight",
+                "partial"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "OXYGEN",
+          "gram": "[C or U]",
+          "def": "(medical) a fall in the amount of oxygen in the blood",
+          "vi": "(y học) sự giảm độ bão hòa oxy trong máu, tụt SpO2",
+          "ex": [
+            {
+              "en": "The patient had several episodes of oxygen desaturation during sleep.",
+              "vi": "Bệnh nhân có vài lần tụt oxy máu trong lúc ngủ."
+            }
+          ],
+          "pat": [
+            "oxygen desaturation"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "saturation (n)",
+    "saturate (v)",
+    "desaturate (v)",
+    "desaturated (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "saturation"
+  ],
+  "note": "Tiền tố de- = làm ngược lại / làm giảm. Trong app chỉnh ảnh, thanh \"Saturation\" kéo về bên trái chính là desaturate."
+}

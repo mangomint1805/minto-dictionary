@@ -1,0 +1,78 @@
+{
+  "w": "renderer",
+  "uk": "/ˈren.dər.ər/",
+  "us": "/ˈren.dɚ.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: renderers",
+      "senses": [
+        {
+          "gw": "SOFTWARE",
+          "gram": "[C]",
+          "def": "(computing) a program or part of a program that turns data, code or a 3D model into an image or page you can see",
+          "vi": "trình kết xuất, bộ render (phần mềm tạo hình ảnh/trang hiển thị)",
+          "ex": [
+            {
+              "en": "The game uses a new renderer for more realistic lighting.",
+              "vi": "Trò chơi dùng một bộ render mới để ánh sáng chân thực hơn."
+            },
+            {
+              "en": "You can switch the renderer in the settings if the image looks wrong.",
+              "vi": "Bạn có thể đổi trình kết xuất trong phần cài đặt nếu hình bị lỗi."
+            },
+            {
+              "en": "The browser's renderer builds the page from HTML and CSS.",
+              "vi": "Bộ kết xuất của trình duyệt dựng trang từ HTML và CSS."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ/danh từ + renderer",
+              "w": [
+                "3D",
+                "real-time",
+                "software",
+                "GPU",
+                "HTML"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ARTIST",
+          "gram": "[C]",
+          "def": "a person who makes drawings or images of a building or design before it is built",
+          "vi": "người vẽ phối cảnh, người dựng hình (kiến trúc, thiết kế)",
+          "ex": [
+            {
+              "en": "The architects hired a renderer to show clients the finished house.",
+              "vi": "Các kiến trúc sư thuê người vẽ phối cảnh để khách hàng thấy ngôi nhà khi hoàn thiện."
+            }
+          ]
+        },
+        {
+          "gw": "WALL WORKER",
+          "gram": "[C]",
+          "def": "(UK) a person whose job is covering outside walls with a layer of cement or plaster",
+          "vi": "thợ trát tường (lớp vữa ngoài)",
+          "ex": [
+            {
+              "en": "We need a renderer to fix the cracks on the front wall.",
+              "vi": "Chúng tôi cần thợ trát để sửa các vết nứt trên bức tường mặt tiền."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "render (v, n)",
+    "rendering (n)"
+  ],
+  "syn": [
+    "rendering engine"
+  ],
+  "opp": [],
+  "note": "Hay gặp nhất trong đồ hoạ, game, lập trình web. Đọc ba âm tiết REN-đờ-rờ, trọng âm ở đầu."
+}

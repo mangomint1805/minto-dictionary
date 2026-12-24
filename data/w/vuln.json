@@ -1,0 +1,60 @@
+{
+  "w": "vuln",
+  "uk": "/vʌln/",
+  "us": "/vʌln/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: vulnerability; cách đọc: thành từ /vʌln/",
+      "senses": [
+        {
+          "gw": "SECURITY WEAKNESS",
+          "gram": "[C]",
+          "def": "(informal, computing) short for vulnerability: a weakness in software or a computer system that attackers could use",
+          "vi": "lỗ hổng (bảo mật)",
+          "ex": [
+            {
+              "en": "The team found a critical vuln in the login page.",
+              "vi": "Nhóm phát hiện một lỗ hổng nghiêm trọng ở trang đăng nhập."
+            },
+            {
+              "en": "Patch this vuln before someone exploits it.",
+              "vi": "Vá lỗ hổng này trước khi có người khai thác nó."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + vuln",
+              "w": [
+                "critical",
+                "zero-day",
+                "known",
+                "remote"
+              ]
+            },
+            {
+              "t": "vuln + danh từ",
+              "w": [
+                "scan",
+                "scanner",
+                "report"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "vulnerability (n)",
+    "vulnerable (adj)"
+  ],
+  "syn": [
+    "vulnerability",
+    "security hole",
+    "bug"
+  ],
+  "opp": [],
+  "note": "Viết tắt thân mật của vulnerability, dùng trong giới IT, an ninh mạng (blog, chat, GitHub, báo cáo nội bộ). Đọc thành một âm /vʌln/ (\"vân\"). Trong văn bản trang trọng hay bài thi hãy viết đầy đủ: vulnerability."
+}

@@ -1,0 +1,67 @@
+{
+  "w": "auditable",
+  "uk": "/ˈɔː.dɪ.tə.bəl/",
+  "us": "/ˈɑː.dɪ.t̬ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "CAN BE CHECKED",
+          "def": "able to be officially checked, especially records or accounts, because the information is clear and complete",
+          "vi": "có thể kiểm toán, có thể kiểm tra/đối chiếu (sổ sách, hồ sơ rõ ràng, đầy đủ)",
+          "ex": [
+            {
+              "en": "All payments must leave an auditable trail.",
+              "vi": "Mọi khoản thanh toán phải để lại dấu vết có thể kiểm tra được."
+            },
+            {
+              "en": "The company keeps auditable records of every sale.",
+              "vi": "Công ty lưu hồ sơ có thể kiểm toán cho từng giao dịch bán."
+            },
+            {
+              "en": "The new system makes every change auditable.",
+              "vi": "Hệ thống mới giúp mọi thay đổi đều kiểm tra lại được."
+            }
+          ],
+          "col": [
+            {
+              "t": "auditable + danh từ",
+              "w": [
+                "records",
+                "accounts",
+                "trail",
+                "data",
+                "process",
+                "log"
+              ]
+            },
+            {
+              "t": "trạng từ + auditable",
+              "w": [
+                "fully",
+                "easily",
+                "independently"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "audit (n, v)",
+    "auditor (n)",
+    "auditing (n)"
+  ],
+  "syn": [
+    "verifiable",
+    "traceable",
+    "checkable"
+  ],
+  "opp": [
+    "unauditable",
+    "untraceable"
+  ],
+  "note": "Hay gặp trong tài liệu kế toán, công nghệ thông tin, quản lý chất lượng (audit trail = dấu vết kiểm tra). Phát âm: nhấn âm đầu AU-di-ta-ble."
+}

@@ -1,0 +1,66 @@
+{
+  "w": "hardwire",
+  "uk": "/ˌhɑːdˈwaɪər/",
+  "us": "/ˌhɑːrdˈwaɪr/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "hardwired, hardwired, hardwiring (cũng viết hard-wire)",
+      "senses": [
+        {
+          "gw": "CONNECT",
+          "gram": "[T]",
+          "def": "to connect a device directly to an electrical supply or another device with a wire, not with a plug or wireless signal",
+          "vi": "nối dây trực tiếp (thiết bị điện), đi dây cố định",
+          "ex": [
+            {
+              "en": "The electrician hardwired the smoke alarms into the house's power.",
+              "vi": "Thợ điện đã đi dây trực tiếp các chuông báo khói vào nguồn điện của nhà."
+            },
+            {
+              "en": "Gamers often hardwire their PC to the router for a faster connection.",
+              "vi": "Game thủ thường cắm dây trực tiếp máy tính vào router để mạng nhanh hơn."
+            }
+          ],
+          "pat": [
+            "hardwire sth into/to sth"
+          ]
+        },
+        {
+          "gw": "MAKE PERMANENT",
+          "gram": "[T, usually passive]",
+          "def": "to make a behaviour, idea or feature fixed so it is very hard to change",
+          "vi": "làm cho ăn sâu, cài cứng (khó thay đổi)",
+          "ex": [
+            {
+              "en": "Our fear of the dark may be hardwired into us by evolution.",
+              "vi": "Nỗi sợ bóng tối có thể đã ăn sâu vào chúng ta qua quá trình tiến hoá."
+            },
+            {
+              "en": "The settings are hardwired into the software, so users can't change them.",
+              "vi": "Các thiết lập được cài cứng trong phần mềm nên người dùng không đổi được."
+            }
+          ],
+          "pat": [
+            "be hardwired into sb/sth",
+            "be hardwired to do sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "hardwired (adj)",
+    "wire (n, v)",
+    "wiring (n)"
+  ],
+  "syn": [
+    "wire",
+    "build in",
+    "ingrain"
+  ],
+  "opp": [
+    "wireless"
+  ],
+  "note": "Nghĩa bóng hay dùng ở bị động: be hardwired to do sth = bẩm sinh đã như vậy (Humans are hardwired to seek food). Cũng viết hard-wire."
+}

@@ -1,0 +1,51 @@
+{
+  "w": "overvoltage",
+  "uk": "/ˌəʊ.vəˈvəʊl.tɪdʒ/",
+  "us": "/ˌoʊ.vɚˈvoʊl.t̬ɪdʒ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ELECTRICITY",
+          "gram": "[C or U]",
+          "def": "a voltage that is higher than a device or circuit is designed for, which can damage it",
+          "vi": "quá áp, điện áp vượt mức",
+          "ex": [
+            {
+              "en": "The power supply has overvoltage protection.",
+              "vi": "Bộ nguồn có chức năng bảo vệ quá áp."
+            },
+            {
+              "en": "A lightning strike caused an overvoltage that destroyed the router.",
+              "vi": "Sét đánh gây quá áp làm cháy luôn bộ phát wifi."
+            }
+          ],
+          "col": [
+            {
+              "t": "overvoltage + danh từ",
+              "w": [
+                "protection",
+                "protector",
+                "condition",
+                "fault"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "voltage (n)",
+    "undervoltage (n)"
+  ],
+  "syn": [
+    "power surge",
+    "surge"
+  ],
+  "opp": [
+    "undervoltage"
+  ],
+  "note": "Thuật ngữ điện, hay gặp trên hướng dẫn sử dụng thiết bị, sạc, ổn áp. Trong đời thường người ta hay nói power surge (tăng áp đột ngột)."
+}

@@ -1,0 +1,70 @@
+{
+  "w": "antiemetic",
+  "uk": "/ˌæn.ti.ɪˈmet.ɪk/",
+  "us": "/ˌæn.t̬i.ɪˈmet̬.ɪk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: antiemetics",
+      "senses": [
+        {
+          "gw": "MEDICINE",
+          "gram": "[C]",
+          "def": "a medicine that stops you from feeling sick or vomiting",
+          "vi": "thuốc chống nôn",
+          "ex": [
+            {
+              "en": "Patients often get an antiemetic before chemotherapy.",
+              "vi": "Bệnh nhân thường được cho thuốc chống nôn trước khi hóa trị."
+            },
+            {
+              "en": "The nurse gave her an antiemetic for her nausea.",
+              "vi": "Y tá cho cô ấy thuốc chống nôn vì cô bị buồn nôn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "STOPPING SICKNESS",
+          "def": "able to stop you from feeling sick or vomiting",
+          "vi": "chống nôn",
+          "ex": [
+            {
+              "en": "Ginger has mild antiemetic effects.",
+              "vi": "Gừng có tác dụng chống nôn nhẹ."
+            },
+            {
+              "en": "He was given antiemetic drugs after the operation.",
+              "vi": "Anh ấy được cho thuốc chống nôn sau ca mổ."
+            }
+          ],
+          "col": [
+            {
+              "t": "antiemetic + danh từ",
+              "w": [
+                "drug",
+                "medication",
+                "effect",
+                "properties"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "emetic (n, adj)",
+    "nausea (n)",
+    "vomit (v)"
+  ],
+  "syn": [
+    "anti-nausea"
+  ],
+  "opp": [],
+  "note": "Từ y khoa, cũng viết anti-emetic. Trong giao tiếp thường người ta nói anti-nausea medicine/pills. \"emetic\" = gây nôn, nên antiemetic = chống nôn."
+}

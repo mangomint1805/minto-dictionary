@@ -1,0 +1,78 @@
+{
+  "w": "multifactor",
+  "uk": "/ˌmʌl.tiˈfæk.tər/",
+  "us": "/ˌmʌl.tiˈfæk.tɚ/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "SECURITY",
+          "gram": "only before noun",
+          "def": "using two or more different ways to prove who you are, for example a password and a code sent to your phone",
+          "vi": "nhiều lớp, đa yếu tố (xác thực bằng từ hai cách trở lên)",
+          "ex": [
+            {
+              "en": "Please turn on multifactor authentication for your email account.",
+              "vi": "Vui lòng bật xác thực đa yếu tố cho tài khoản email của bạn."
+            },
+            {
+              "en": "Multifactor login makes it much harder for hackers to get in.",
+              "vi": "Đăng nhập nhiều lớp khiến tin tặc khó xâm nhập hơn nhiều."
+            }
+          ],
+          "col": [
+            {
+              "t": "multifactor + danh từ",
+              "w": [
+                "authentication",
+                "login",
+                "verification",
+                "security"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MANY CAUSES",
+          "gram": "only before noun",
+          "def": "involving or caused by several different factors",
+          "vi": "đa yếu tố, do nhiều yếu tố gây ra",
+          "ex": [
+            {
+              "en": "Heart disease is a multifactor problem.",
+              "vi": "Bệnh tim là vấn đề do nhiều yếu tố."
+            },
+            {
+              "en": "The study used a multifactor model to predict sales.",
+              "vi": "Nghiên cứu dùng mô hình đa yếu tố để dự đoán doanh số."
+            }
+          ],
+          "col": [
+            {
+              "t": "multifactor + danh từ",
+              "w": [
+                "model",
+                "analysis",
+                "approach",
+                "disease"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "factor (n)",
+    "multifactorial (adj)"
+  ],
+  "syn": [
+    "multifactorial",
+    "multi-step"
+  ],
+  "opp": [
+    "single-factor"
+  ],
+  "note": "Cũng viết multi-factor. \"multifactor authentication\" (viết tắt MFA) rất hay gặp trong email công việc, thông báo bảo mật; \"two-factor authentication\" (2FA) là một dạng của nó. Nghĩa \"do nhiều nguyên nhân\" trong y học hay dùng multifactorial."
+}

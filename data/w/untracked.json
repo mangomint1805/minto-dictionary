@@ -1,0 +1,76 @@
+{
+  "w": "untracked",
+  "uk": "/ʌnˈtrækt/",
+  "us": "/ʌnˈtrækt/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT RECORDED",
+          "def": "not followed, measured or recorded",
+          "vi": "không được theo dõi, không được ghi lại",
+          "ex": [
+            {
+              "en": "A lot of small spending goes untracked each month.",
+              "vi": "Nhiều khoản chi nhỏ không được ghi lại mỗi tháng."
+            },
+            {
+              "en": "Untracked parcels can be hard to find if they get lost.",
+              "vi": "Bưu kiện không có mã theo dõi có thể khó tìm nếu bị thất lạc."
+            }
+          ],
+          "pat": [
+            "go untracked"
+          ],
+          "col": [
+            {
+              "t": "untracked + danh từ",
+              "w": [
+                "spending",
+                "parcel",
+                "data",
+                "hours"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "IN COMPUTING",
+          "def": "(of a file) not yet being followed by a version control system such as Git",
+          "vi": "(tệp) chưa được theo dõi (trong Git)",
+          "ex": [
+            {
+              "en": "Git shows two untracked files in this folder.",
+              "vi": "Git báo có hai tệp chưa được theo dõi trong thư mục này."
+            },
+            {
+              "en": "Add the untracked files before you commit.",
+              "vi": "Hãy thêm các tệp chưa được theo dõi trước khi commit."
+            }
+          ]
+        },
+        {
+          "gw": "NO PATH",
+          "def": "(of land or snow) with no paths or marks made by people walking or skiing",
+          "vi": "(đất, tuyết) chưa có lối đi, chưa có dấu chân",
+          "ex": [
+            {
+              "en": "They skied down the untracked snow early in the morning.",
+              "vi": "Họ trượt xuống lớp tuyết chưa ai đi qua vào sáng sớm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "track (v, n)",
+    "tracking (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "tracked"
+  ],
+  "note": "Cấu trúc hay gặp: go untracked = không được ai theo dõi, ghi chép. Trong lập trình: untracked files = tệp Git chưa quản lý."
+}

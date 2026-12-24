@@ -1,0 +1,65 @@
+{
+  "w": "psychographic",
+  "uk": "/ˌsaɪ.kəʊˈɡræf.ɪk/",
+  "us": "/ˌsaɪ.koʊˈɡræf.ɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MARKETING",
+          "gram": "only before noun",
+          "def": "connected with people's attitudes, interests, values and lifestyles, used to divide customers into groups",
+          "vi": "(marketing) thuộc về tâm lý học hành vi khách hàng (thái độ, sở thích, giá trị, lối sống)",
+          "ex": [
+            {
+              "en": "Psychographic data helps us understand why people buy our product.",
+              "vi": "Dữ liệu tâm lý học hành vi giúp chúng tôi hiểu vì sao khách mua sản phẩm."
+            },
+            {
+              "en": "The ad targets customers based on psychographic profiles, not just age.",
+              "vi": "Quảng cáo nhắm khách hàng theo hồ sơ tâm lý – lối sống, không chỉ theo tuổi."
+            }
+          ],
+          "col": [
+            {
+              "t": "psychographic + danh từ",
+              "w": [
+                "data",
+                "profile",
+                "segmentation",
+                "research",
+                "factors"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "thường dùng số nhiều: psychographics",
+      "senses": [
+        {
+          "gw": "CUSTOMER DATA",
+          "gram": "[plural]",
+          "def": "information about customers' attitudes, interests, values and lifestyles",
+          "vi": "đặc điểm tâm lý – lối sống của khách hàng",
+          "ex": [
+            {
+              "en": "Demographics tell you who buys; psychographics tell you why.",
+              "vi": "Nhân khẩu học cho biết ai mua; đặc điểm tâm lý cho biết vì sao họ mua."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "demographic (adj, n)",
+    "psychology (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Hay đi cặp với demographic (nhân khẩu học: tuổi, giới tính, thu nhập). Psychographic là về \"bên trong\": sở thích, giá trị, lối sống. Gặp nhiều trong môn marketing."
+}

@@ -1,0 +1,99 @@
+{
+  "w": "undercount",
+  "uk": "/ˌʌn.dəˈkaʊnt/",
+  "us": "/ˌʌn.dɚˈkaʊnt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "undercounted, undercounted, undercounting",
+      "senses": [
+        {
+          "gw": "COUNT TOO FEW",
+          "gram": "[T]",
+          "def": "to count fewer people or things than there really are",
+          "vi": "đếm thiếu, thống kê thấp hơn thực tế",
+          "ex": [
+            {
+              "en": "The census may have undercounted homeless people.",
+              "vi": "Cuộc điều tra dân số có thể đã đếm thiếu người vô gia cư."
+            },
+            {
+              "en": "Official figures undercount the number of cases.",
+              "vi": "Số liệu chính thức thống kê thiếu số ca bệnh."
+            },
+            {
+              "en": "Deaths from heat are often undercounted.",
+              "vi": "Số ca tử vong do nắng nóng thường bị thống kê thấp hơn thực tế."
+            }
+          ],
+          "col": [
+            {
+              "t": "undercount + danh từ",
+              "w": [
+                "cases",
+                "deaths",
+                "population",
+                "voters",
+                "costs"
+              ]
+            },
+            {
+              "t": "trạng từ + undercount",
+              "w": [
+                "seriously",
+                "significantly",
+                "severely"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: undercounts",
+      "senses": [
+        {
+          "gw": "COUNT",
+          "gram": "[C]",
+          "def": "a count that is lower than the real number",
+          "vi": "sự đếm thiếu, con số thống kê thấp hơn thực tế",
+          "ex": [
+            {
+              "en": "Experts warned of a large undercount in rural areas.",
+              "vi": "Các chuyên gia cảnh báo có sự đếm thiếu lớn ở vùng nông thôn."
+            },
+            {
+              "en": "The census undercount cost the city millions in funding.",
+              "vi": "Việc điều tra dân số đếm thiếu khiến thành phố mất hàng triệu đô tiền ngân sách."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + undercount",
+              "w": [
+                "serious",
+                "significant",
+                "large",
+                "census"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "count (v, n)",
+    "overcount (v, n)"
+  ],
+  "syn": [
+    "underestimate",
+    "underreport"
+  ],
+  "opp": [
+    "overcount",
+    "overestimate"
+  ],
+  "note": "Phát âm: động từ thường nhấn âm cuối (un-der-COUNT), danh từ nhấn âm đầu (UN-der-count). Hay gặp trong tin tức về điều tra dân số, dịch bệnh."
+}
