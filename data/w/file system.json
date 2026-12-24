@@ -1,0 +1,46 @@
+{
+  "w": "file system",
+  "uk": "/ˈfaɪl ˌsɪs.təm/",
+  "us": "/ˈfaɪl ˌsɪs.təm/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: file systems",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "the way a computer or phone organizes and stores files on a disk or drive",
+          "vi": "hệ thống tệp, hệ thống quản lý tệp (máy tính)",
+          "ex": [
+            {
+              "en": "The external drive uses a different file system, so my laptop can't read it.",
+              "vi": "Ổ cứng ngoài dùng hệ thống tệp khác nên laptop của tôi không đọc được."
+            },
+            {
+              "en": "You may need to format the USB stick with a new file system.",
+              "vi": "Có thể bạn phải định dạng lại USB với một hệ thống tệp mới."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + file system",
+              "w": [
+                "format",
+                "access",
+                "mount",
+                "support"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "filesystem"
+  ],
+  "opp": [],
+  "note": "Cũng viết liền: filesystem. NTFS, FAT32, exFAT là tên các hệ thống tệp hay gặp."
+}

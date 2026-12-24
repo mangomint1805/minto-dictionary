@@ -1,0 +1,50 @@
+{
+  "w": "garbage collection",
+  "uk": "/ˈɡɑː.bɪdʒ kəˌlek.ʃən/",
+  "us": "/ˈɡɑːr.bɪdʒ kəˌlek.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "RUBBISH",
+          "gram": "[U]",
+          "def": "the regular collecting of rubbish from homes and streets by a city service",
+          "vi": "việc thu gom rác",
+          "ex": [
+            {
+              "en": "Garbage collection in our street is on Tuesdays and Fridays.",
+              "vi": "Ở phố tôi, rác được thu gom vào thứ Ba và thứ Sáu."
+            },
+            {
+              "en": "A workers' strike stopped garbage collection for two weeks.",
+              "vi": "Một cuộc đình công đã làm ngừng việc thu gom rác suốt hai tuần."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "a process in which a computer program automatically frees memory that it no longer uses",
+          "vi": "thu gom rác bộ nhớ (lập trình)",
+          "ex": [
+            {
+              "en": "Java handles garbage collection automatically.",
+              "vi": "Java tự động thực hiện việc thu gom rác bộ nhớ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "garbage collector (n)"
+  ],
+  "syn": [
+    "waste collection",
+    "refuse collection",
+    "rubbish collection"
+  ],
+  "opp": [],
+  "note": "Garbage là từ Anh-Mỹ; người Anh hay nói rubbish collection hoặc refuse collection."
+}
