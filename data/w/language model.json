@@ -1,0 +1,44 @@
+{
+  "w": "language model",
+  "uk": "/ˈlæŋ.ɡwɪdʒ ˌmɒd.əl/",
+  "us": "/ˈlæŋ.ɡwɪdʒ ˌmɑː.dəl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: language models",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a computer program that has learned from a very large amount of text and can predict, understand or produce language, for example in a chatbot",
+          "vi": "mô hình ngôn ngữ (trí tuệ nhân tạo)",
+          "ex": [
+            {
+              "en": "The chatbot runs on a language model trained on millions of web pages.",
+              "vi": "Chatbot này chạy bằng một mô hình ngôn ngữ được huấn luyện trên hàng triệu trang web."
+            },
+            {
+              "en": "Language models can write emails quickly, but they still make mistakes.",
+              "vi": "Mô hình ngôn ngữ viết email rất nhanh nhưng vẫn có thể sai."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + language model",
+              "w": [
+                "train",
+                "build",
+                "use",
+                "fine-tune"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "large language model (LLM) là loại mô hình ngôn ngữ rất lớn, dùng trong các chatbot AI hiện nay."
+}

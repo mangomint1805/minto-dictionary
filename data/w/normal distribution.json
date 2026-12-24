@@ -1,0 +1,46 @@
+{
+  "w": "normal distribution",
+  "uk": "/ˌnɔː.məl ˌdɪs.trɪˈbjuː.ʃən/",
+  "us": "/ˌnɔːr.məl ˌdɪs.trɪˈbjuː.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: normal distributions",
+      "senses": [
+        {
+          "gw": "STATISTICS",
+          "gram": "[C usually singular]",
+          "def": "a pattern in which most values in a set of data are close to the average, with fewer and fewer values further away on both sides, making a shape like a bell on a graph",
+          "vi": "phân phối chuẩn (thống kê)",
+          "ex": [
+            {
+              "en": "Students' heights usually follow a normal distribution.",
+              "vi": "Chiều cao của học sinh thường tuân theo phân phối chuẩn."
+            },
+            {
+              "en": "The test scores showed a normal distribution, with most students scoring around 600.",
+              "vi": "Điểm thi có phân phối chuẩn, phần lớn học sinh đạt khoảng 600 điểm."
+            }
+          ],
+          "pat": [
+            "follow/have a normal distribution"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "normal (adj)",
+    "distribute (v)",
+    "distribution (n)"
+  ],
+  "syn": [
+    "bell curve",
+    "Gaussian distribution",
+    "normal curve"
+  ],
+  "opp": [
+    "skewed distribution"
+  ],
+  "note": "Trên đồ thị có hình quả chuông nên còn gọi là bell curve."
+}

@@ -1,0 +1,51 @@
+{
+  "w": "last in, first out",
+  "uk": "/ˌlɑːst ˌɪn ˌfɜːst ˈaʊt/",
+  "us": "/ˌlæst ˌɪn ˌfɝːst ˈaʊt/",
+  "entries": [
+    {
+      "pos": "phrase",
+      "forms": "viết tắt: LIFO",
+      "senses": [
+        {
+          "gw": "JOBS",
+          "def": "a rule that when a company has to cut jobs, the people who joined most recently lose their jobs first",
+          "vi": "vào sau ra trước (người mới vào bị cắt giảm trước)",
+          "ex": [
+            {
+              "en": "The company followed a last in, first out policy, so the newest staff were let go.",
+              "vi": "Công ty áp dụng nguyên tắc vào sau ra trước nên nhân viên mới nhất bị cho nghỉ."
+            },
+            {
+              "en": "Under last in, first out, I'd lose my job because I only started in May.",
+              "vi": "Theo kiểu vào sau ra trước thì tôi sẽ mất việc vì tôi mới vào làm hồi tháng Năm."
+            }
+          ]
+        },
+        {
+          "gw": "STOCK OR DATA",
+          "def": "a way of dealing with goods or data in which the things added most recently are the first ones used or taken out",
+          "vi": "nhập sau xuất trước (LIFO)",
+          "ex": [
+            {
+              "en": "A stack in programming works on a last in, first out basis.",
+              "vi": "Ngăn xếp trong lập trình hoạt động theo nguyên tắc vào sau ra trước."
+            },
+            {
+              "en": "The warehouse uses last in, first out for goods that do not go bad.",
+              "vi": "Kho hàng áp dụng nhập sau xuất trước cho những mặt hàng không bị hỏng."
+            }
+          ],
+          "pat": [
+            "on a last in, first out basis"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "first in, first out"
+  ]
+}
