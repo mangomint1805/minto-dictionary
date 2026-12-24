@@ -1,0 +1,49 @@
+{
+  "w": "data dump",
+  "uk": "/ˈdeɪ.tə ˌdʌmp/",
+  "us": "/ˈdeɪ.t̬ə ˌdʌmp/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: data dumps",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a large amount of data copied or released from a computer system all at once",
+          "vi": "khối dữ liệu lớn bị trích xuất/tung ra (từ một hệ thống)",
+          "ex": [
+            {
+              "en": "Hackers released a huge data dump of customer emails online.",
+              "vi": "Tin tặc tung lên mạng một khối dữ liệu lớn gồm email khách hàng."
+            },
+            {
+              "en": "The engineer ran a data dump to find the error.",
+              "vi": "Kỹ sư xuất toàn bộ dữ liệu ra để tìm lỗi."
+            }
+          ]
+        },
+        {
+          "gw": "TOO MUCH INFORMATION",
+          "gram": "[C], informal",
+          "def": "a situation in which someone gives you far too much information at once",
+          "vi": "dội cả đống thông tin cùng lúc",
+          "ex": [
+            {
+              "en": "The first lecture was a data dump - I couldn't remember half of it.",
+              "vi": "Buổi học đầu như dội cả núi thông tin, tôi chẳng nhớ nổi một nửa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "data (n)",
+    "dump (v)"
+  ],
+  "syn": [
+    "data leak"
+  ],
+  "opp": []
+}

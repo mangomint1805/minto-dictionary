@@ -1,0 +1,36 @@
+{
+  "w": "case-sensitive",
+  "uk": "/ˈkeɪs ˌsen.sɪ.tɪv/",
+  "us": "/ˈkeɪs ˌsen.sə.t̬ɪv/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "def": "(of a password, search, etc.) treating capital letters and small letters as different",
+          "vi": "phân biệt chữ hoa chữ thường",
+          "ex": [
+            {
+              "en": "Passwords are case-sensitive, so check your Caps Lock key.",
+              "vi": "Mật khẩu phân biệt chữ hoa chữ thường, nên hãy kiểm tra phím Caps Lock."
+            },
+            {
+              "en": "The search is not case-sensitive: \"Paris\" and \"paris\" give the same results.",
+              "vi": "Ô tìm kiếm không phân biệt chữ hoa chữ thường: \"Paris\" và \"paris\" cho cùng kết quả."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "case (n)",
+    "sensitive (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "case-insensitive"
+  ],
+  "note": "\"case\" ở đây là kiểu chữ: upper case (chữ hoa), lower case (chữ thường). Sau động từ \"be\" cũng hay viết không có gạch nối: \"The password is case sensitive.\""
+}

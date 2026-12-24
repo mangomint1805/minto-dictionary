@@ -1,0 +1,56 @@
+{
+  "w": "force quit",
+  "uk": "/ˌfɔːs ˈkwɪt/",
+  "us": "/ˌfɔːrs ˈkwɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "force quit, force quit, force quitting",
+      "senses": [
+        {
+          "gw": "COMPUTER PROGRAM",
+          "gram": "[I or T]",
+          "def": "to make a computer program or phone app close when it has stopped working normally",
+          "vi": "buộc thoát (ứng dụng bị treo)",
+          "ex": [
+            {
+              "en": "My browser froze, so I had to force quit it.",
+              "vi": "Trình duyệt bị treo nên tôi phải buộc thoát nó."
+            },
+            {
+              "en": "If the app stops responding, force quit and open it again.",
+              "vi": "Nếu ứng dụng không phản hồi, hãy buộc thoát rồi mở lại."
+            }
+          ],
+          "pat": [
+            "force quit sth"
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: force quits",
+      "senses": [
+        {
+          "gw": "COMPUTER PROGRAM",
+          "gram": "[C]",
+          "def": "the action of making a program that has stopped working close",
+          "vi": "việc buộc thoát ứng dụng",
+          "ex": [
+            {
+              "en": "A force quit may lose any work you haven't saved.",
+              "vi": "Buộc thoát có thể làm mất phần việc chưa lưu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "syn": [
+    "shut down"
+  ],
+  "note": "Trên Mac là \"Force Quit\" (⌘ + Option + Esc); trên Windows thường nói \"end task\" trong Task Manager. Cũng viết force-quit.",
+  "fam": [],
+  "opp": []
+}

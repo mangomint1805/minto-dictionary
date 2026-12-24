@@ -1,0 +1,65 @@
+{
+  "w": "mail merge",
+  "uk": "/ˈmeɪl ˌmɜːdʒ/",
+  "us": "/ˈmeɪl ˌmɝːdʒ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: mail merges",
+      "senses": [
+        {
+          "gw": "OFFICE SOFTWARE",
+          "gram": "[C or U]",
+          "def": "a computer process that puts names, addresses and other details from a list into a standard letter or email, so that each copy is personal",
+          "vi": "trộn thư (tạo nhiều thư cá nhân hoá từ danh sách)",
+          "ex": [
+            {
+              "en": "We used mail merge to send invitations to 500 clients.",
+              "vi": "Chúng tôi dùng chức năng trộn thư để gửi thư mời cho 500 khách hàng."
+            },
+            {
+              "en": "The assistant set up a mail merge in Word.",
+              "vi": "Trợ lý đã thiết lập trộn thư trong Word."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + mail merge",
+              "w": [
+                "do",
+                "run",
+                "set up",
+                "use"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "mail merged, mail merged, mail merging",
+      "senses": [
+        {
+          "gw": "DO MERGE",
+          "gram": "[T]",
+          "def": "to create letters or emails using mail merge",
+          "vi": "trộn thư",
+          "ex": [
+            {
+              "en": "I'll mail merge the addresses onto the envelopes.",
+              "vi": "Tôi sẽ trộn thư để in địa chỉ lên phong bì."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "merge (v)",
+    "mail (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ văn phòng, gặp trong TOEIC (email, thư từ công ty)."
+}
