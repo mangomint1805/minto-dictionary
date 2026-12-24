@@ -1,0 +1,52 @@
+{
+  "w": "polygenic",
+  "uk": "/ˌpɒl.iˈdʒen.ɪk/",
+  "us": "/ˌpɑː.liˈdʒen.ɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "GENETICS",
+          "def": "(biology) controlled by many different genes, not just one",
+          "vi": "đa gen, do nhiều gen cùng quy định",
+          "ex": [
+            {
+              "en": "Height is a polygenic trait.",
+              "vi": "Chiều cao là một tính trạng đa gen."
+            },
+            {
+              "en": "Many common diseases, such as diabetes, are polygenic.",
+              "vi": "Nhiều bệnh phổ biến, như tiểu đường, là bệnh đa gen."
+            },
+            {
+              "en": "Scientists use polygenic scores to estimate disease risk.",
+              "vi": "Các nhà khoa học dùng điểm đa gen để ước tính nguy cơ mắc bệnh."
+            }
+          ],
+          "col": [
+            {
+              "t": "polygenic + danh từ",
+              "w": [
+                "trait",
+                "disease",
+                "inheritance",
+                "risk score"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gene (n)",
+    "genetic (adj)",
+    "monogenic (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "monogenic"
+  ],
+  "note": "Thuật ngữ sinh học di truyền. Tiền tố poly- = nhiều; mono- = một (monogenic disease: bệnh do một gen)."
+}

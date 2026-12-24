@@ -1,0 +1,90 @@
+{
+  "w": "bareboat",
+  "uk": "/ˈbeə.bəʊt/",
+  "us": "/ˈber.boʊt/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "WITHOUT CREW",
+          "gram": "only before noun",
+          "def": "used to describe hiring a boat without a captain or crew, so that you sail it yourself",
+          "vi": "(thuê thuyền) không kèm thuyền trưởng và thủy thủ, tự lái",
+          "ex": [
+            {
+              "en": "We booked a bareboat charter in Croatia for a week.",
+              "vi": "Chúng tôi thuê một chiếc thuyền tự lái ở Croatia trong một tuần."
+            },
+            {
+              "en": "You need a sailing licence for a bareboat holiday.",
+              "vi": "Bạn cần bằng lái thuyền buồm cho kỳ nghỉ thuê thuyền tự lái."
+            }
+          ],
+          "col": [
+            {
+              "t": "bareboat + danh từ",
+              "w": [
+                "charter",
+                "hire",
+                "holiday",
+                "yacht"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: bareboats",
+      "senses": [
+        {
+          "gw": "BOAT",
+          "gram": "[C]",
+          "def": "a boat that is hired without a captain or crew",
+          "vi": "thuyền cho thuê không kèm thủy thủ",
+          "ex": [
+            {
+              "en": "The company rents bareboats and crewed yachts.",
+              "vi": "Công ty cho thuê cả thuyền tự lái lẫn du thuyền có thủy thủ."
+            },
+            {
+              "en": "Most of the bareboats in the marina were already booked.",
+              "vi": "Hầu hết thuyền tự lái ở bến đã được đặt hết."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "bareboated, bareboated, bareboating",
+      "senses": [
+        {
+          "gw": "SAIL",
+          "gram": "[I]",
+          "def": "to hire a boat without a crew and sail it yourself",
+          "vi": "thuê thuyền và tự lái",
+          "ex": [
+            {
+              "en": "We bareboated around the Greek islands last summer.",
+              "vi": "Hè năm ngoái chúng tôi thuê thuyền tự lái đi quanh các đảo Hy Lạp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bareboater (n)"
+  ],
+  "syn": [
+    "self-skippered"
+  ],
+  "opp": [
+    "crewed",
+    "skippered"
+  ],
+  "note": "Thuật ngữ ngành du thuyền, hay gặp trong cụm bareboat charter (thuê thuyền trần, tự lái). Đối lập: crewed charter / skippered charter (có thuyền trưởng đi kèm)."
+}

@@ -1,0 +1,64 @@
+{
+  "w": "defrag",
+  "uk": "/ˌdiːˈfræɡ/",
+  "us": "/ˌdiːˈfræɡ/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "defragged, defragged, defragging",
+      "senses": [
+        {
+          "gw": "COMPUTER DISK",
+          "gram": "[T]",
+          "def": "(informal) short for defragment: to organize the data on a computer's hard disk so that parts of each file are stored together and the computer works faster",
+          "vi": "chống phân mảnh ổ đĩa",
+          "ex": [
+            {
+              "en": "My old PC got faster after I defragged the hard drive.",
+              "vi": "Máy tính cũ của tôi chạy nhanh hơn sau khi chống phân mảnh ổ cứng."
+            },
+            {
+              "en": "You don't need to defrag an SSD.",
+              "vi": "Bạn không cần chống phân mảnh ổ SSD."
+            }
+          ],
+          "col": [
+            {
+              "t": "defrag + danh từ",
+              "w": [
+                "the hard drive",
+                "the disk",
+                "your computer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PROCESS",
+          "gram": "[C usually singular]",
+          "def": "(informal) the process of defragmenting a disk",
+          "vi": "việc chống phân mảnh",
+          "ex": [
+            {
+              "en": "Run a defrag once a month.",
+              "vi": "Chạy chống phân mảnh mỗi tháng một lần."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "defragment (v)",
+    "defragmentation (n)",
+    "fragment (n, v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Dạng rút gọn thân mật của defragment, quen thuộc với dân dùng Windows. Chia động từ nhân đôi g: defragged, defragging."
+}

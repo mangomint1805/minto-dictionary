@@ -1,0 +1,58 @@
+{
+  "w": "pathfinding",
+  "uk": "/ˈpɑːθ.faɪn.dɪŋ/",
+  "us": "/ˈpæθ.faɪn.dɪŋ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "the way a computer program finds the best route between two points, for example in games or maps",
+          "vi": "(tin học) tìm đường, thuật toán tìm đường đi",
+          "ex": [
+            {
+              "en": "The game's pathfinding is so bad that soldiers keep walking into walls.",
+              "vi": "Thuật toán tìm đường của game tệ đến mức lính cứ đâm vào tường."
+            },
+            {
+              "en": "Map apps use pathfinding to suggest the fastest way home.",
+              "vi": "Ứng dụng bản đồ dùng thuật toán tìm đường để gợi ý lối về nhanh nhất."
+            }
+          ],
+          "col": [
+            {
+              "t": "pathfinding + danh từ",
+              "w": [
+                "algorithm",
+                "system",
+                "AI"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FINDING A WAY",
+          "gram": "[U]",
+          "def": "the activity of finding a way through an unknown area or a new situation",
+          "vi": "việc dò đường, mở đường, tìm hướng đi mới",
+          "ex": [
+            {
+              "en": "Early explorers relied on pathfinding skills and the stars.",
+              "vi": "Các nhà thám hiểm xưa dựa vào kỹ năng dò đường và các vì sao."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "pathfinder (n)",
+    "path (n)",
+    "find (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Rất hay gặp trong lập trình game (pathfinding của NPC, lính, quái…)."
+}

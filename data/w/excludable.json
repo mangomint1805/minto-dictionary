@@ -1,0 +1,61 @@
+{
+  "w": "excludable",
+  "uk": "/ɪkˈskluː.də.bəl/",
+  "us": "/ɪkˈskluː.də.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ECONOMICS",
+          "def": "(economics) (of a product or service) that people who do not pay for it can be stopped from using",
+          "vi": "(kinh tế) có tính loại trừ (có thể ngăn người không trả tiền sử dụng)",
+          "ex": [
+            {
+              "en": "Cinema tickets make a film excludable: no ticket, no seat.",
+              "vi": "Vé xem phim khiến bộ phim có tính loại trừ: không vé thì không có chỗ."
+            },
+            {
+              "en": "Street lighting is not excludable, so it is usually paid for by taxes.",
+              "vi": "Đèn đường không có tính loại trừ nên thường được chi trả bằng thuế."
+            }
+          ],
+          "col": [
+            {
+              "t": "excludable + danh từ",
+              "w": [
+                "good",
+                "goods",
+                "service"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "CAN BE LEFT OUT",
+          "def": "able to be left out or not counted",
+          "vi": "có thể bị loại ra, có thể không tính vào",
+          "ex": [
+            {
+              "en": "Some of this income is excludable from tax.",
+              "vi": "Một phần thu nhập này có thể không bị tính thuế."
+            }
+          ],
+          "pat": [
+            "excludable from sth"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "exclude (v)",
+    "exclusion (n)",
+    "exclusive (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "non-excludable"
+  ],
+  "note": "Thuật ngữ kinh tế học (IELTS/đại học): hàng hoá công cộng (public goods) là non-excludable và non-rival. Đừng nhầm với exclusive (độc quyền, riêng)."
+}

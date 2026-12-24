@@ -1,0 +1,31 @@
+{
+  "w": "airdate",
+  "uk": "/ˈeə.deɪt/",
+  "us": "/ˈer.deɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: airdates",
+      "senses": [
+        {
+          "gw": "BROADCAST DATE",
+          "gram": "[C]",
+          "def": "the date when a television or radio programme is broadcast for the first time",
+          "vi": "ngày lên sóng, ngày phát sóng",
+          "ex": [
+            { "en": "The network has not announced an airdate for the new season.", "vi": "Nhà đài chưa công bố ngày lên sóng của mùa mới." },
+            { "en": "The episode's original airdate was 15 March 2019.", "vi": "Tập phim lên sóng lần đầu vào ngày 15 tháng 3 năm 2019." }
+          ],
+          "col": [
+            { "t": "Tính từ + airdate", "w": ["original", "official", "new", "premiere"] },
+            { "t": "Động từ + airdate", "w": ["announce", "set", "confirm", "push back"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["air (v)", "airtime (n)"],
+  "syn": ["broadcast date", "release date", "premiere date"],
+  "opp": [],
+  "note": "Cũng viết air date (hai chữ). Gặp nhiều trong tin tức phim ảnh, anime, chương trình TV."
+}

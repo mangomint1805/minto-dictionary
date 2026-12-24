@@ -1,0 +1,34 @@
+{
+  "w": "steganography",
+  "uk": "/ˌsteɡ.əˈnɒɡ.rə.fi/",
+  "us": "/ˌsteɡ.əˈnɑː.ɡrə.fi/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "HIDDEN MESSAGES",
+          "gram": "[U]",
+          "def": "the practice of hiding a secret message inside something else, such as a picture, a sound file or a text",
+          "vi": "kỹ thuật giấu tin (giấu thông điệp trong ảnh, âm thanh, văn bản)",
+          "ex": [
+            {
+              "en": "The hackers used steganography to hide code inside an image.",
+              "vi": "Tin tặc dùng kỹ thuật giấu tin để giấu mã trong một bức ảnh."
+            },
+            {
+              "en": "Unlike encryption, steganography hides the fact that a message exists.",
+              "vi": "Khác với mã hoá, kỹ thuật giấu tin che giấu luôn việc có tồn tại thông điệp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "steganographic (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Phân biệt: cryptography/encryption (mã hoá: người khác thấy tin nhưng không đọc được) ≠ steganography (giấu tin: người khác không biết có tin)."
+}

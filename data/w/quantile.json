@@ -1,0 +1,49 @@
+{
+  "w": "quantile",
+  "uk": "/ˈkwɒn.taɪl/",
+  "us": "/ˈkwɑːn.taɪl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: quantiles",
+      "senses": [
+        {
+          "gw": "STATISTICS",
+          "gram": "[C]",
+          "def": "one of the values that divide a set of data, put in order, into groups of equal size; also one of these groups",
+          "vi": "phân vị (giá trị chia dãy số liệu đã sắp xếp thành các phần bằng nhau)",
+          "ex": [
+            {
+              "en": "The median is the 0.5 quantile of the data.",
+              "vi": "Trung vị là phân vị 0,5 của dữ liệu."
+            },
+            {
+              "en": "Households were divided into income quantiles.",
+              "vi": "Các hộ gia đình được chia theo nhóm phân vị thu nhập."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ + quantile",
+              "w": [
+                "income",
+                "upper",
+                "lower",
+                "sample"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "quartile (n)",
+    "quintile (n)",
+    "decile (n)",
+    "percentile (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ thống kê. Các loại phân vị cụ thể: quartile (tứ phân vị, 4 phần), quintile (5 phần), decile (10 phần), percentile (100 phần)."
+}

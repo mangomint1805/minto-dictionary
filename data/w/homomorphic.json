@@ -1,0 +1,62 @@
+{
+  "w": "homomorphic",
+  "uk": "/ˌhəʊ.məˈmɔː.fɪk/",
+  "us": "/ˌhoʊ.məˈmɔːr.fɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(mathematics) describing a mapping between two structures that keeps their operations the same",
+          "vi": "(toán học) đồng cấu",
+          "ex": [
+            {
+              "en": "The two groups are homomorphic.",
+              "vi": "Hai nhóm này đồng cấu với nhau."
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "gram": "only before noun",
+          "def": "(computing) describes encryption that lets a computer work on data while it is still secret",
+          "vi": "(tin học) đồng cấu (mã hóa cho phép xử lý dữ liệu khi vẫn đang được mã hóa)",
+          "ex": [
+            {
+              "en": "Homomorphic encryption lets the cloud process data without seeing it.",
+              "vi": "Mã hóa đồng cấu cho phép đám mây xử lý dữ liệu mà không nhìn thấy nó."
+            }
+          ],
+          "col": [
+            {
+              "t": "homomorphic + danh từ",
+              "w": [
+                "encryption",
+                "scheme"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SIMILAR FORM",
+          "def": "(biology) similar in form or structure",
+          "vi": "(sinh học) đồng hình, giống nhau về hình dạng",
+          "ex": [
+            {
+              "en": "The cells are homomorphic but have different functions.",
+              "vi": "Các tế bào giống nhau về hình dạng nhưng có chức năng khác nhau."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "homomorphism (n)",
+    "isomorphic (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "homo- = giống + morph = hình. Ngày nay gặp nhiều nhất trong \"homomorphic encryption\" (bảo mật, AI)."
+}

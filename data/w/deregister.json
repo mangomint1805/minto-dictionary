@@ -1,0 +1,74 @@
+{
+  "w": "deregister",
+  "uk": "/diːˈredʒ.ɪ.stər/",
+  "us": "/diːˈredʒ.ɪ.stɚ/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "deregistered, deregistered, deregistering",
+      "senses": [
+        {
+          "gw": "REMOVE FROM LIST",
+          "gram": "[T]",
+          "def": "to remove someone or something from an official list or record",
+          "vi": "xoá đăng ký, huỷ đăng ký (khỏi danh sách chính thức)",
+          "ex": [
+            {
+              "en": "The car was deregistered after the accident.",
+              "vi": "Chiếc xe đã bị xoá đăng ký sau vụ tai nạn."
+            },
+            {
+              "en": "The company was deregistered for not filing reports.",
+              "vi": "Công ty bị xoá tên vì không nộp báo cáo."
+            },
+            {
+              "en": "You can deregister your old phone from the account.",
+              "vi": "Bạn có thể huỷ đăng ký điện thoại cũ khỏi tài khoản."
+            }
+          ],
+          "pat": [
+            "deregister sth",
+            "be deregistered from sth"
+          ],
+          "col": [
+            {
+              "t": "deregister + danh từ",
+              "w": [
+                "a company",
+                "a vehicle",
+                "a device",
+                "a voter",
+                "a charity"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STOP BEING REGISTERED",
+          "gram": "[I]",
+          "def": "to officially stop being on a list, for example as a patient or student",
+          "vi": "rút tên, huỷ đăng ký (của chính mình)",
+          "ex": [
+            {
+              "en": "Students who leave early must deregister with the office.",
+              "vi": "Sinh viên nghỉ sớm phải làm thủ tục rút tên ở văn phòng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "register (v)",
+    "deregistration (n)",
+    "registration (n)"
+  ],
+  "syn": [
+    "unregister",
+    "remove"
+  ],
+  "opp": [
+    "register",
+    "enrol"
+  ]
+}

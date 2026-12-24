@@ -1,0 +1,47 @@
+{
+  "w": "pseudorandom",
+  "uk": "/ˌsjuː.dəʊˈræn.dəm/",
+  "us": "/ˌsuː.doʊˈræn.dəm/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "def": "(computing) seeming to be random but actually produced by a fixed mathematical process",
+          "vi": "(tin học) giả ngẫu nhiên",
+          "ex": [
+            {
+              "en": "Most computer games use pseudorandom numbers.",
+              "vi": "Hầu hết trò chơi máy tính dùng số giả ngẫu nhiên."
+            },
+            {
+              "en": "The program generates a pseudorandom sequence from a seed value.",
+              "vi": "Chương trình tạo ra một dãy giả ngẫu nhiên từ một giá trị hạt giống."
+            }
+          ],
+          "col": [
+            {
+              "t": "pseudorandom + danh từ",
+              "w": [
+                "number",
+                "number generator",
+                "sequence",
+                "function"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "random (adj)",
+    "pseudo- (prefix)"
+  ],
+  "syn": [],
+  "opp": [
+    "truly random"
+  ],
+  "note": "Thuật ngữ tin học, viết tắt PRNG = pseudorandom number generator (bộ sinh số giả ngẫu nhiên). Đọc 'pseudo' là /ˈsuː.doʊ/ – chữ p câm. Cũng viết pseudo-random."
+}
