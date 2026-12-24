@@ -37,6 +37,9 @@ def mp3(text, rg, out, is_ph):
 MF = os.path.join(ROOT, 'audio', 'ipa.json')
 # file mp3 nằm ở repo riêng: audio1 (uk) và audio2 (us). Đặt MD_AUDIO_UK / MD_AUDIO_US trỏ tới thư mục uk/, us/ của 2 repo đó.
 AD = {rg: os.environ.get('MD_AUDIO_' + rg.upper(), os.path.join(ROOT, 'audio', rg)) for rg in ('uk', 'us')}
+for rg in AD:
+    if not os.path.isdir(AD[rg]):
+        sys.exit('Chưa có thư mục phát âm %s (%s). Clone github.com/mangomint1805/audio1 (uk) và audio2 (us), rồi đặt MD_AUDIO_UK=<audio1>/uk MD_AUDIO_US=<audio2>/us. Đẩy 2 repo đó lên trước repo chính.' % (rg, AD[rg]))
 man = json.load(open(MF)) if os.path.exists(MF) else {}
 words = sorted(f[:-5] for f in os.listdir(os.path.join(ROOT, 'data/w')) if f.endswith('.json'))
 n = 0
