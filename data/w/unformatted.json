@@ -1,0 +1,66 @@
+{
+  "w": "unformatted",
+  "uk": "/ʌnˈfɔː.mæt.ɪd/",
+  "us": "/ʌnˈfɔːr.mæt̬.ɪd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TEXT",
+          "def": "(of text or data) without any special style, layout or structure",
+          "vi": "(văn bản, dữ liệu) không định dạng, thô (không có kiểu chữ, bố cục)",
+          "ex": [
+            {
+              "en": "Paste the text as unformatted text to remove the bold and colours.",
+              "vi": "Dán văn bản dưới dạng không định dạng để bỏ chữ đậm và màu."
+            },
+            {
+              "en": "The report arrived as one long unformatted page.",
+              "vi": "Bản báo cáo gửi đến chỉ là một trang dài chưa định dạng gì."
+            }
+          ],
+          "col": [
+            {
+              "t": "unformatted + danh từ",
+              "w": [
+                "text",
+                "data",
+                "file",
+                "document"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DISK",
+          "def": "(of a computer disk or memory card) not yet prepared so that data can be stored on it",
+          "vi": "(ổ đĩa, thẻ nhớ) chưa được format, chưa định dạng",
+          "ex": [
+            {
+              "en": "Windows cannot open an unformatted drive.",
+              "vi": "Windows không mở được ổ đĩa chưa định dạng."
+            },
+            {
+              "en": "The new SD card was unformatted.",
+              "vi": "Thẻ SD mới chưa được định dạng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "format (n, v)",
+    "formatted (adj)",
+    "formatting (n)"
+  ],
+  "syn": [
+    "plain",
+    "raw"
+  ],
+  "opp": [
+    "formatted"
+  ],
+  "note": "\"Format ổ đĩa\" trong tiếng Việt chính là format (v); ổ chưa format = unformatted drive."
+}

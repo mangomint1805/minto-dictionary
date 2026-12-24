@@ -1,0 +1,75 @@
+{
+  "w": "nonproprietary",
+  "uk": "/ˌnɒn.prəˈpraɪ.ə.tər.i/",
+  "us": "/ˌnɑːn.prəˈpraɪ.ə.ter.i/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT OWNED",
+          "def": "not owned or controlled by one company, so anyone can use or make it",
+          "vi": "không độc quyền, không thuộc sở hữu riêng (của một công ty)",
+          "ex": [
+            {
+              "en": "The software uses nonproprietary file formats, so you can open them anywhere.",
+              "vi": "Phần mềm dùng định dạng tệp không độc quyền nên bạn mở được ở bất cứ đâu."
+            },
+            {
+              "en": "The company switched to nonproprietary standards to cut costs.",
+              "vi": "Công ty chuyển sang các chuẩn mở để giảm chi phí."
+            }
+          ],
+          "col": [
+            {
+              "t": "nonproprietary + danh từ",
+              "w": [
+                "software",
+                "format",
+                "standard",
+                "technology"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "DRUG NAME",
+          "def": "used to describe the general scientific name of a medicine, not the name a company sells it under",
+          "vi": "(tên thuốc) gốc, tên chung (không phải tên thương mại)",
+          "ex": [
+            {
+              "en": "Paracetamol is the nonproprietary name; Panadol is a brand name.",
+              "vi": "Paracetamol là tên gốc; Panadol là tên thương mại."
+            },
+            {
+              "en": "Doctors are encouraged to prescribe drugs by their nonproprietary names.",
+              "vi": "Bác sĩ được khuyến khích kê đơn thuốc theo tên gốc."
+            }
+          ],
+          "col": [
+            {
+              "t": "nonproprietary + danh từ",
+              "w": [
+                "name",
+                "drug",
+                "medicine"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "proprietary (adj)",
+    "proprietor (n)"
+  ],
+  "syn": [
+    "generic",
+    "open"
+  ],
+  "opp": [
+    "proprietary"
+  ],
+  "note": "Cũng viết non-proprietary. Hay gặp trong \"International Nonproprietary Name (INN)\" = tên thuốc chung quốc tế."
+}

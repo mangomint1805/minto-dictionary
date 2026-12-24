@@ -1,0 +1,55 @@
+{
+  "w": "antialiasing",
+  "uk": "/ˌæn.tiˈeɪ.li.ə.sɪŋ/",
+  "us": "/ˌæn.t̬iˈeɪ.li.ə.sɪŋ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTER GRAPHICS",
+          "gram": "[U]",
+          "def": "a way of making the edges of lines and shapes on a screen look smooth instead of rough and stepped",
+          "vi": "khử răng cưa (đồ hoạ máy tính, game)",
+          "ex": [
+            {
+              "en": "Turn on antialiasing to make the edges in the game look smoother.",
+              "vi": "Bật khử răng cưa để các cạnh trong game trông mượt hơn."
+            },
+            {
+              "en": "Antialiasing can lower your frame rate on an older graphics card.",
+              "vi": "Khử răng cưa có thể làm giảm số khung hình trên card đồ hoạ đời cũ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + antialiasing",
+              "w": [
+                "turn on",
+                "enable",
+                "turn off",
+                "disable"
+              ]
+            },
+            {
+              "t": "Tính từ + antialiasing",
+              "w": [
+                "temporal",
+                "full-screen"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "alias (n)",
+    "aliasing (n)"
+  ],
+  "syn": [
+    "smoothing"
+  ],
+  "opp": [],
+  "note": "Cũng viết anti-aliasing (dạng có gạch nối hay gặp trong phần cài đặt game). Viết tắt AA (TAA, MSAA, FXAA là các kiểu khử răng cưa)."
+}

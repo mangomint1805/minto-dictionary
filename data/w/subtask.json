@@ -1,0 +1,49 @@
+{
+  "w": "subtask",
+  "uk": "/ˈsʌb.tɑːsk/",
+  "us": "/ˈsʌb.tæsk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subtasks",
+      "senses": [
+        {
+          "gw": "PART OF A TASK",
+          "gram": "[C]",
+          "def": "a smaller task that is one part of a bigger task",
+          "vi": "công việc con, nhiệm vụ nhỏ (một phần của việc lớn)",
+          "ex": [
+            {
+              "en": "Break the project into smaller subtasks and give each one a deadline.",
+              "vi": "Chia dự án thành các việc nhỏ và đặt hạn cho từng việc."
+            },
+            {
+              "en": "You can add subtasks to any card in the app.",
+              "vi": "Bạn có thể thêm việc con vào bất kỳ thẻ nào trong ứng dụng."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + subtask",
+              "w": [
+                "break sth into",
+                "add",
+                "assign",
+                "complete"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "task (n)"
+  ],
+  "syn": [
+    "step",
+    "subtopic"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong quản lý dự án và các app như Trello, Jira: break a task into subtasks = chia nhỏ công việc."
+}

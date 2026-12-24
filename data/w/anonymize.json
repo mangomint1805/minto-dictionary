@@ -1,0 +1,64 @@
+{
+  "w": "anonymize",
+  "uk": "/əˈnɒn.ɪ.maɪz/",
+  "us": "/əˈnɑː.nə.maɪz/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "anonymized, anonymized, anonymizing",
+      "senses": [
+        {
+          "gw": "HIDE IDENTITY",
+          "gram": "[T]",
+          "def": "to remove names and other details from information so that nobody can tell who it is about",
+          "vi": "ẩn danh hoá, xoá thông tin nhận dạng (khỏi dữ liệu)",
+          "ex": [
+            {
+              "en": "All survey responses will be anonymized before analysis.",
+              "vi": "Mọi câu trả lời khảo sát sẽ được ẩn danh hoá trước khi phân tích."
+            },
+            {
+              "en": "The hospital anonymizes patient data before sharing it with researchers.",
+              "vi": "Bệnh viện xoá thông tin nhận dạng của bệnh nhân trước khi chia sẻ dữ liệu với nhà nghiên cứu."
+            },
+            {
+              "en": "Names in the report have been anonymized.",
+              "vi": "Tên trong báo cáo đã được giấu đi."
+            }
+          ],
+          "col": [
+            {
+              "t": "anonymize + danh từ",
+              "w": [
+                "data",
+                "results",
+                "responses",
+                "records"
+              ]
+            },
+            {
+              "t": "trạng từ + anonymized",
+              "w": [
+                "fully",
+                "properly"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "anonymous (adj)",
+    "anonymity (n)",
+    "anonymously (adv)",
+    "anonymization (n)"
+  ],
+  "syn": [
+    "de-identify"
+  ],
+  "opp": [
+    "identify"
+  ],
+  "note": "Anh-Anh viết anonymise. Hay gặp khi nói về dữ liệu cá nhân, bảo mật, nghiên cứu. Đọc ə-NON-ə-maiz, trọng âm âm thứ hai như anonymous."
+}

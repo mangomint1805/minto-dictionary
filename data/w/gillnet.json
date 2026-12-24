@@ -1,0 +1,69 @@
+{
+  "w": "gillnet",
+  "uk": "/ˈɡɪl.net/",
+  "us": "/ˈɡɪl.net/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: gillnets",
+      "senses": [
+        {
+          "gw": "FISHING NET",
+          "gram": "[C]",
+          "def": "a large fishing net that hangs straight in the water so that fish get caught by their gills when they try to swim through it",
+          "vi": "lưới rê, lưới bén (lưới đánh cá thả thẳng trong nước, cá bị mắc mang)",
+          "ex": [
+            {
+              "en": "Dolphins and turtles often get trapped in gillnets.",
+              "vi": "Cá heo và rùa biển thường bị mắc vào lưới rê."
+            },
+            {
+              "en": "The government has banned gillnets in the bay.",
+              "vi": "Chính phủ đã cấm lưới rê trong vịnh."
+            },
+            {
+              "en": "Fishermen set their gillnets overnight.",
+              "vi": "Ngư dân thả lưới rê qua đêm."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + gillnet",
+              "w": [
+                "set",
+                "use",
+                "ban",
+                "haul in"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "gillnetted, gillnetted, gillnetting",
+      "senses": [
+        {
+          "gw": "CATCH FISH",
+          "gram": "[I or T]",
+          "def": "to catch fish using a gillnet",
+          "vi": "đánh bắt cá bằng lưới rê",
+          "ex": [
+            {
+              "en": "They gillnet for salmon in the river every summer.",
+              "vi": "Mỗi hè họ dùng lưới rê bắt cá hồi trên sông."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "gill (n)",
+    "gillnetter (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Cũng viết gill net (hai chữ). Hay xuất hiện trong bài về bảo tồn biển vì lưới rê làm chết nhiều cá heo, rùa (bycatch = cá/sinh vật bị bắt nhầm)."
+}
