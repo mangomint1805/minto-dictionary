@@ -1,0 +1,66 @@
+{
+  "w": "biquadratic",
+  "uk": "/ˌbaɪ.kwɒˈdræt.ɪk/",
+  "us": "/ˌbaɪ.kwɑːˈdræt̬.ɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MATHS",
+          "def": "(specialized) involving a number or quantity multiplied by itself four times (the fourth power)",
+          "vi": "(toán) bậc bốn; trùng phương",
+          "ex": [
+            {
+              "en": "Solve the biquadratic equation x⁴ − 5x² + 4 = 0.",
+              "vi": "Giải phương trình trùng phương x⁴ − 5x² + 4 = 0."
+            },
+            {
+              "en": "A biquadratic function can have up to four real roots.",
+              "vi": "Hàm bậc bốn có thể có tối đa bốn nghiệm thực."
+            }
+          ],
+          "col": [
+            {
+              "t": "biquadratic + danh từ",
+              "w": [
+                "equation",
+                "function",
+                "polynomial"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "EQUATION",
+          "gram": "[C]",
+          "def": "(specialized) an equation or expression of the fourth power",
+          "vi": "(toán) phương trình bậc bốn / trùng phương",
+          "ex": [
+            {
+              "en": "Students learned how to turn a biquadratic into a quadratic.",
+              "vi": "Học sinh học cách đưa phương trình trùng phương về phương trình bậc hai."
+            },
+            {
+              "en": "This biquadratic has no real solutions.",
+              "vi": "Phương trình trùng phương này vô nghiệm thực."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "quadratic (adj, n)"
+  ],
+  "syn": [
+    "quartic"
+  ],
+  "opp": [],
+  "note": "Trong toán Việt Nam, 'phương trình trùng phương' là dạng ax⁴ + bx² + c = 0, tiếng Anh gọi là biquadratic equation. Phương trình bậc bốn nói chung thường gọi là quartic equation."
+}

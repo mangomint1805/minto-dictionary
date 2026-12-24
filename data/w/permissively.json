@@ -1,0 +1,56 @@
+{
+  "w": "permissively",
+  "uk": "/pəˈmɪs.ɪv.li/",
+  "us": "/pɚˈmɪs.ɪv.li/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "ALLOWING TOO MUCH",
+          "def": "in a way that lets people do what they want, often too much",
+          "vi": "một cách dễ dãi, nuông chiều, cho phép thoải mái",
+          "ex": [
+            {
+              "en": "Some parents raise their children too permissively.",
+              "vi": "Một số cha mẹ nuôi con quá dễ dãi."
+            },
+            {
+              "en": "The law was interpreted permissively by local officials.",
+              "vi": "Quan chức địa phương diễn giải luật một cách thoáng."
+            }
+          ]
+        },
+        {
+          "gw": "SOFTWARE",
+          "def": "(technical) under rules that give users a lot of freedom, for example to copy or change software",
+          "vi": "(kỹ thuật) theo kiểu cấp phép thoáng (cho phép tự do dùng, sửa, chia sẻ)",
+          "ex": [
+            {
+              "en": "The code is permissively licensed, so you can reuse it.",
+              "vi": "Mã nguồn được cấp phép thoáng nên bạn có thể dùng lại."
+            },
+            {
+              "en": "Permissively licensed projects are popular with companies.",
+              "vi": "Các dự án cấp phép thoáng được nhiều công ty ưa chuộng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "permit (v)",
+    "permission (n)",
+    "permissive (adj)",
+    "permissiveness (n)"
+  ],
+  "syn": [
+    "leniently",
+    "indulgently"
+  ],
+  "opp": [
+    "strictly"
+  ],
+  "note": "Nghĩa phần mềm: permissive license (MIT, Apache, BSD) khác copyleft (GPL)."
+}
