@@ -1,0 +1,46 @@
+{
+  "w": "uplink",
+  "uk": "/ˈʌp.lɪŋk/",
+  "us": "/ˈʌp.lɪŋk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: uplinks",
+      "senses": [
+        {
+          "gw": "CONNECTION",
+          "gram": "[C or U]",
+          "def": "a connection that sends signals or data from the ground up to a satellite, or from a device up to a network",
+          "vi": "đường truyền lên (từ mặt đất lên vệ tinh, từ thiết bị lên mạng)",
+          "ex": [
+            { "en": "The TV station uses a satellite uplink for live news.", "vi": "Đài truyền hình dùng đường truyền lên vệ tinh để phát tin trực tiếp." },
+            { "en": "Uplink speeds are usually slower than download speeds.", "vi": "Tốc độ truyền lên thường chậm hơn tốc độ tải xuống." }
+          ],
+          "col": [
+            { "t": "Tính từ/Danh từ + uplink", "w": ["satellite", "live", "data"] },
+            { "t": "uplink + danh từ", "w": ["speed", "signal", "truck", "station"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "uplinked, uplinked, uplinking",
+      "senses": [
+        {
+          "gw": "SEND UP",
+          "gram": "[T]",
+          "def": "to send signals or data up to a satellite or a network",
+          "vi": "truyền (tín hiệu, dữ liệu) lên vệ tinh/mạng",
+          "ex": [
+            { "en": "The pictures were uplinked to the satellite in seconds.", "vi": "Hình ảnh được truyền lên vệ tinh chỉ trong vài giây." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["downlink (n, v)", "upload (v)"],
+  "syn": ["upload"],
+  "opp": ["downlink"],
+  "note": "Thuật ngữ viễn thông, truyền hình. Trong đời thường, khi nói về Internet người ta hay dùng upload (speed) hơn."
+}

@@ -1,0 +1,45 @@
+{
+  "w": "mayday",
+  "uk": "/ˈmeɪ.deɪ/",
+  "us": "/ˈmeɪ.deɪ/",
+  "entries": [
+    {
+      "pos": "exclamation",
+      "senses": [
+        {
+          "gw": "EMERGENCY CALL",
+          "def": "used on the radio by a ship or plane to say that it is in serious danger and needs help",
+          "vi": "cấp cứu! cứu với! (tín hiệu cầu cứu qua radio của tàu, máy bay)",
+          "ex": [
+            { "en": "\"Mayday, mayday, mayday! Engine failure!\" the pilot shouted.", "vi": "\"Mayday, mayday, mayday! Hỏng động cơ!\" phi công hét lên." },
+            { "en": "The captain called \"Mayday\" as the ship began to sink.", "vi": "Thuyền trưởng phát tín hiệu \"Mayday\" khi con tàu bắt đầu chìm." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: maydays",
+      "senses": [
+        {
+          "gw": "EMERGENCY CALL",
+          "gram": "[C]",
+          "def": "a radio message from a ship or plane asking for help because it is in serious danger",
+          "vi": "tín hiệu cầu cứu khẩn cấp",
+          "ex": [
+            { "en": "The coastguard received a mayday from a fishing boat.", "vi": "Cảnh sát biển nhận được tín hiệu cầu cứu từ một tàu đánh cá." },
+            { "en": "The pilot sent out a mayday before the crash.", "vi": "Phi công đã phát tín hiệu cầu cứu trước khi máy bay rơi." }
+          ],
+          "col": [
+            { "t": "Động từ + mayday", "w": ["send (out)", "issue", "put out", "receive", "answer"] },
+            { "t": "mayday + danh từ", "w": ["call", "signal", "message"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": ["SOS", "distress call"],
+  "opp": [],
+  "note": "Xuất phát từ tiếng Pháp m'aidez (\"hãy giúp tôi\"), không liên quan tới tháng Năm. Theo quy định thường nói ba lần liền: Mayday, mayday, mayday. Đừng nhầm với May Day (ngày 1/5, viết tách và viết hoa)."
+}

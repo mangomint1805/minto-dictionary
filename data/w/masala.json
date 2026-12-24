@@ -1,0 +1,53 @@
+{
+  "w": "masala",
+  "uk": "/məˈsɑː.lə/",
+  "us": "/məˈsɑː.lə/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "SPICES",
+          "gram": "[C or U]",
+          "def": "a mixture of spices used in South Asian cooking",
+          "vi": "masala, hỗn hợp gia vị (kiểu Ấn Độ)",
+          "ex": [
+            { "en": "Add a spoonful of garam masala at the end.", "vi": "Cho một thìa garam masala vào cuối cùng." },
+            { "en": "Every family has its own masala recipe.", "vi": "Mỗi nhà có công thức trộn gia vị masala riêng." }
+          ],
+          "col": [
+            { "t": "tính từ/danh từ + masala", "w": ["garam", "chai", "chaat", "tikka"] }
+          ]
+        },
+        {
+          "gw": "DISH",
+          "gram": "[C or U]",
+          "def": "a dish cooked in a thick, spicy sauce made with masala",
+          "vi": "món masala (nấu sốt sệt nhiều gia vị)",
+          "ex": [
+            { "en": "I ordered chicken tikka masala and rice.", "vi": "Tôi gọi gà tikka masala với cơm." },
+            { "en": "The restaurant is famous for its fish masala.", "vi": "Nhà hàng nổi tiếng với món cá masala." }
+          ],
+          "pat": ["chicken/fish/vegetable masala"]
+        },
+        {
+          "gw": "MIXTURE",
+          "gram": "[S or U]",
+          "def": "(informal) a lively mixture of different things, especially a film that mixes action, romance, comedy, songs and dance",
+          "vi": "sự pha trộn đủ thứ (nhất là phim Bollywood có đủ hành động, tình cảm, hài, ca múa)",
+          "ex": [
+            { "en": "It's a typical Bollywood masala film with lots of songs.", "vi": "Đó là một phim Bollywood \"thập cẩm\" điển hình, đầy bài hát." }
+          ]
+        }
+      ],
+      "phr": [
+        { "p": "masala chai", "def": "Indian tea made with milk and spices", "vi": "trà sữa gia vị kiểu Ấn", "ex": "We had masala chai at the station." },
+        { "p": "garam masala", "def": "a mixture of hot spices used in Indian cooking", "vi": "hỗn hợp gia vị garam masala", "ex": "Sprinkle garam masala over the curry." }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": ["spice mix", "curry powder"],
+  "opp": [],
+  "note": "Từ gốc tiếng Hindi/Urdu, đã phổ biến trong tiếng Anh nhất là ở Anh (chicken tikka masala). Nghĩa đầu là hỗn hợp gia vị, không phải một loại gia vị riêng lẻ."
+}

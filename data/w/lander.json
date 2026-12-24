@@ -1,0 +1,31 @@
+{
+  "w": "lander",
+  "uk": "/ˈlæn.dər/",
+  "us": "/ˈlæn.dɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: landers",
+      "senses": [
+        {
+          "gw": "SPACECRAFT",
+          "gram": "[C]",
+          "def": "a spacecraft that is designed to land on the surface of the moon or a planet",
+          "vi": "tàu đổ bộ, tàu hạ cánh (lên Mặt Trăng, hành tinh)",
+          "ex": [
+            { "en": "The lander touched down near the moon's south pole.", "vi": "Tàu đổ bộ đã hạ cánh gần cực nam Mặt Trăng." },
+            { "en": "The mission includes an orbiter, a lander and a rover.", "vi": "Sứ mệnh gồm một tàu quỹ đạo, một tàu đổ bộ và một xe tự hành." }
+          ],
+          "col": [
+            { "t": "Tính từ/Danh từ + lander", "w": ["lunar", "Mars", "robotic", "moon"] },
+            { "t": "Động từ + lander", "w": ["launch", "send", "land", "deploy"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["land (v)", "landing (n)"],
+  "syn": [],
+  "opp": [],
+  "note": "Hay gặp trong tin khoa học vũ trụ. Phân biệt: lander (tàu đổ bộ, đứng yên sau khi hạ cánh), rover (xe tự hành, chạy trên bề mặt), orbiter (tàu bay quanh quỹ đạo)."
+}

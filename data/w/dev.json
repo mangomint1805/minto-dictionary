@@ -1,0 +1,47 @@
+{
+  "w": "dev",
+  "uk": "/dev/",
+  "us": "/dev/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: developer / development; cách đọc: thành từ /dev/; số nhiều: devs",
+      "senses": [
+        {
+          "gw": "PERSON",
+          "gram": "[C]",
+          "def": "(informal) a developer; a person who writes software or makes video games",
+          "vi": "dev, lập trình viên; nhà phát triển (game, phần mềm)",
+          "ex": [
+            { "en": "The devs fixed the bug in the latest update.", "vi": "Các dev đã sửa lỗi trong bản cập nhật mới nhất." },
+            { "en": "She works as a front-end dev at a start-up.", "vi": "Cô ấy làm dev front-end ở một công ty khởi nghiệp." },
+            { "en": "The game's devs read every comment from players.", "vi": "Đội phát triển game đọc mọi bình luận của người chơi." }
+          ],
+          "col": [
+            { "t": "danh từ/tính từ + dev", "w": ["game", "web", "front-end", "back-end", "indie", "lead"] },
+            { "t": "dev + danh từ", "w": ["team", "studio"] }
+          ]
+        },
+        {
+          "gw": "PROCESS",
+          "gram": "[U]",
+          "def": "(informal) development; the work of creating and building software or a product",
+          "vi": "việc phát triển (phần mềm, sản phẩm)",
+          "ex": [
+            { "en": "The new feature is still in dev.", "vi": "Tính năng mới vẫn đang được phát triển." },
+            { "en": "Push your changes to the dev branch, not to main.", "vi": "Đẩy thay đổi của bạn lên nhánh dev, đừng đẩy lên main." }
+          ],
+          "pat": ["in dev"],
+          "col": [
+            { "t": "dev + danh từ", "w": ["branch", "server", "environment", "build", "work"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["developer (n)", "development (n)", "develop (v)"],
+  "syn": ["developer", "programmer", "coder"],
+  "opp": [],
+  "note": "Cách gọi tắt thân mật, rất phổ biến trong giới IT, game thủ và trên mạng (devs = các nhà phát triển). Đọc như một từ /dev/, không đọc từng chữ. Trong văn bản trang trọng, email công việc chính thức hay bài thi nên viết đầy đủ developer / development."
+}

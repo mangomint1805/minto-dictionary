@@ -1,0 +1,29 @@
+{
+  "w": "winless",
+  "uk": "/ˈwɪn.ləs/",
+  "us": "/ˈwɪn.ləs/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NO WINS",
+          "def": "(of a team or player) having won no games during a particular period",
+          "vi": "chưa thắng trận nào, không thắng (trong một giai đoạn)",
+          "ex": [
+            { "en": "The team is winless in its last eight games.", "vi": "Đội bóng không thắng trận nào trong tám trận gần nhất." },
+            { "en": "They ended a long winless run with a 2–0 victory.", "vi": "Họ chấm dứt chuỗi trận dài không thắng bằng chiến thắng 2–0." }
+          ],
+          "pat": ["winless in + số trận"],
+          "col": [
+            { "t": "winless + danh từ", "w": ["run", "streak", "season", "start"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["win (v, n)", "winner (n)"],
+  "syn": ["without a win"],
+  "opp": ["unbeaten", "undefeated"],
+  "note": "Rất hay gặp trong tin thể thao. Phân biệt: winless = không thắng (có thể hoà), còn unbeaten/undefeated = bất bại (không thua)."
+}

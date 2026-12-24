@@ -1,0 +1,41 @@
+{
+  "w": "freeport",
+  "uk": "/ˈfriː.pɔːt/",
+  "us": "/ˈfriː.pɔːrt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: freeports",
+      "senses": [
+        {
+          "gw": "TAX-FREE AREA",
+          "gram": "[C]",
+          "def": "a port or special area where goods can be brought in, stored or made into products without paying the normal import taxes",
+          "vi": "cảng tự do, khu thương mại tự do (miễn thuế nhập khẩu)",
+          "ex": [
+            { "en": "The government plans to open three new freeports next year.", "vi": "Chính phủ dự định mở ba cảng tự do mới vào năm sau." },
+            { "en": "Companies inside the freeport pay lower taxes on imported parts.", "vi": "Các công ty trong khu cảng tự do đóng thuế thấp hơn cho linh kiện nhập khẩu." }
+          ],
+          "col": [
+            { "t": "Động từ + freeport", "w": ["create", "set up", "open", "establish"] },
+            { "t": "freeport + danh từ", "w": ["status", "zone", "policy"] }
+          ]
+        },
+        {
+          "gw": "STORAGE",
+          "gram": "[C]",
+          "def": "a secure, tax-free warehouse, often near an airport, where rich people store valuable things such as art, gold or wine",
+          "vi": "kho miễn thuế bảo mật (nơi cất giữ tranh, vàng, rượu quý…)",
+          "ex": [
+            { "en": "Many famous paintings sit in a freeport and are never shown to the public.", "vi": "Nhiều bức tranh nổi tiếng nằm trong kho miễn thuế và không bao giờ được trưng bày." },
+            { "en": "The gold is kept in a freeport in Geneva.", "vi": "Số vàng được cất trong một kho miễn thuế ở Geneva." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["free trade (n)", "free trade zone (n)"],
+  "syn": ["free port", "free trade zone", "free zone"],
+  "opp": [],
+  "note": "Còn viết tách: free port. Hay gặp trong tin kinh tế (Anh-Anh: chính sách freeports của Anh). Đừng nhầm với Freeport là tên một số thành phố/công ty (viết hoa)."
+}

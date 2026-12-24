@@ -1,0 +1,53 @@
+{
+  "w": "codec",
+  "uk": "/ˈkəʊ.dek/",
+  "us": "/ˈkoʊ.dek/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: codecs",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "(computing) a program or device that changes sound or video into digital data so it is smaller, and changes it back so it can be played",
+          "vi": "codec (bộ mã hóa – giải mã âm thanh, video)",
+          "ex": [
+            {
+              "en": "You need to install a codec to play this video.",
+              "vi": "Bạn cần cài codec để phát video này."
+            },
+            {
+              "en": "The headphones support several Bluetooth codecs.",
+              "vi": "Tai nghe hỗ trợ nhiều codec Bluetooth."
+            },
+            {
+              "en": "This codec gives good sound quality at a low bitrate.",
+              "vi": "Codec này cho chất lượng âm thanh tốt ở bitrate thấp."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + codec",
+              "w": [
+                "audio",
+                "video",
+                "Bluetooth",
+                "lossless",
+                "missing"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "code (v)",
+    "decode (v)",
+    "encode (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Ghép từ coder + decoder (hoặc compressor + decompressor). Hay gặp khi nói về video (H.264, HEVC) và tai nghe Bluetooth (AAC, LDAC, aptX)."
+}

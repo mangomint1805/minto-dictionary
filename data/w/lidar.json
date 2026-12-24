@@ -1,0 +1,54 @@
+{
+  "w": "lidar",
+  "uk": "/ˈlaɪ.dɑː/",
+  "us": "/ˈlaɪ.dɑːr/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: light detection and ranging; cách đọc: đọc thành từ /ˈlaɪ.dɑː/; cũng viết LIDAR, LiDAR",
+      "senses": [
+        {
+          "gw": "TECHNOLOGY",
+          "gram": "[U]",
+          "def": "a system that measures distance and makes 3D maps by sending out laser light and measuring how long it takes to bounce back",
+          "vi": "lidar, công nghệ quét laser đo khoảng cách",
+          "ex": [
+            {
+              "en": "Self-driving cars use lidar to see the road.",
+              "vi": "Xe tự lái dùng lidar để \"nhìn\" đường."
+            },
+            {
+              "en": "The new phone has a lidar scanner.",
+              "vi": "Điện thoại mới có cảm biến quét lidar."
+            },
+            {
+              "en": "Archaeologists used lidar to find hidden ruins in the jungle.",
+              "vi": "Các nhà khảo cổ dùng lidar để tìm phế tích ẩn trong rừng."
+            }
+          ],
+          "col": [
+            {
+              "t": "lidar + danh từ",
+              "w": [
+                "sensor",
+                "scanner",
+                "data",
+                "system",
+                "map"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "radar (n)",
+    "laser (n)",
+    "sonar (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Viết tắt của light detection and ranging, đọc thành một từ \"lai-đa\" (giống radar). Hay gặp khi nói về xe tự lái, điện thoại, bản đồ 3D. Dùng được trong văn bản trang trọng, kỹ thuật."
+}

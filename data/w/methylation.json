@@ -1,0 +1,30 @@
+{
+  "w": "methylation",
+  "uk": "/ˌmeθ.ɪˈleɪ.ʃən/",
+  "us": "/ˌmeθ.əˈleɪ.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CHEMISTRY",
+          "gram": "[U]",
+          "def": "(technical) a chemical process in which a methyl group is added to a molecule, especially to DNA, which can turn genes on or off",
+          "vi": "sự methyl hoá (gắn nhóm methyl vào phân tử, nhất là ADN)",
+          "ex": [
+            { "en": "DNA methylation can change how genes work without changing the DNA itself.", "vi": "Sự methyl hoá ADN có thể thay đổi cách gen hoạt động mà không làm thay đổi bản thân ADN." },
+            { "en": "Scientists measured methylation levels in older patients.", "vi": "Các nhà khoa học đo mức độ methyl hoá ở những bệnh nhân lớn tuổi." }
+          ],
+          "col": [
+            { "t": "danh từ + methylation", "w": ["DNA", "gene", "protein"] },
+            { "t": "methylation + danh từ", "w": ["level", "pattern", "status", "process"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["methyl (n)", "methylate (v)", "demethylation (n)"],
+  "syn": [],
+  "opp": ["demethylation"],
+  "note": "Thuật ngữ sinh học/hoá học, hay gặp trong bài đọc về di truyền học biểu sinh (epigenetics). Trọng âm ở \"-la-\": meth-y-LA-tion."
+}

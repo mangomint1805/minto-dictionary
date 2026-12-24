@@ -1,0 +1,47 @@
+{
+  "w": "backcountry",
+  "uk": "/ˈbæk.kʌn.tri/",
+  "us": "/ˈbæk.kʌn.tri/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WILD AREA",
+          "gram": "[U]",
+          "def": "(mainly US) an area far from towns and roads, with very few people living there",
+          "vi": "vùng hoang dã, vùng xa xôi hẻo lánh (ít người, không có đường sá)",
+          "ex": [
+            { "en": "They spent a week hiking in the backcountry.", "vi": "Họ dành một tuần đi bộ đường dài trong vùng hoang dã." },
+            { "en": "There is no phone signal in the backcountry.", "vi": "Ở vùng hẻo lánh không có sóng điện thoại." }
+          ],
+          "col": [
+            { "t": "Động từ + the backcountry", "w": ["explore", "hike in", "camp in", "head into"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN WILD AREAS",
+          "gram": "only before noun",
+          "def": "happening in or relating to areas far from towns, roads or prepared ski slopes",
+          "vi": "ở vùng hoang dã, ngoài khu vực có đường đi/đường trượt sẵn",
+          "ex": [
+            { "en": "Backcountry skiing can be dangerous because of avalanches.", "vi": "Trượt tuyết ngoài khu vực có đường trượt có thể nguy hiểm vì tuyết lở." },
+            { "en": "You need a permit for backcountry camping.", "vi": "Bạn cần giấy phép để cắm trại ở vùng hoang dã." }
+          ],
+          "col": [
+            { "t": "backcountry + danh từ", "w": ["skiing", "camping", "trail", "road", "permit"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["country (n)"],
+  "syn": ["wilderness", "the bush", "outback (Úc)"],
+  "opp": ["city", "town"],
+  "note": "Chủ yếu Anh-Mỹ, hay gặp trong du lịch, cắm trại, trượt tuyết. Không nhầm với countryside (vùng nông thôn nói chung, vẫn có làng mạc, đường sá)."
+}

@@ -1,0 +1,75 @@
+{
+  "w": "boolean",
+  "show": "Boolean",
+  "uk": "/ˈbuː.li.ən/",
+  "us": "/ˈbuː.li.ən/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "LOGIC / COMPUTING",
+          "def": "(computing, mathematics) using a system in which values are only true or false, and that combines them with words such as AND, OR and NOT",
+          "vi": "(tin học, toán) logic Boole, kiểu đúng/sai",
+          "ex": [
+            {
+              "en": "A Boolean value can only be true or false.",
+              "vi": "Giá trị Boolean chỉ có thể là đúng hoặc sai."
+            },
+            {
+              "en": "Use Boolean operators like AND and OR to narrow your search.",
+              "vi": "Dùng các toán tử Boolean như AND và OR để thu hẹp tìm kiếm."
+            },
+            {
+              "en": "The function returns a Boolean result.",
+              "vi": "Hàm trả về một kết quả Boolean."
+            }
+          ],
+          "col": [
+            {
+              "t": "Boolean + danh từ",
+              "w": [
+                "value",
+                "operator",
+                "logic",
+                "expression",
+                "search",
+                "algebra"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: booleans",
+      "senses": [
+        {
+          "gw": "DATA TYPE",
+          "gram": "[C]",
+          "def": "(computing) a type of data that can only have the value true or false",
+          "vi": "(tin học) kiểu dữ liệu boolean (đúng/sai)",
+          "ex": [
+            {
+              "en": "This variable is a boolean.",
+              "vi": "Biến này là kiểu boolean."
+            },
+            {
+              "en": "Set the boolean to false when the user logs out.",
+              "vi": "Đặt biến boolean thành false khi người dùng đăng xuất."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bool (n, tin học)"
+  ],
+  "syn": [
+    "true/false"
+  ],
+  "opp": [],
+  "note": "Đặt theo tên nhà toán học George Boole nên tính từ thường viết hoa: Boolean; trong lập trình hay viết thường boolean (hoặc bool). Đọc /ˈbuː.li.ən/ (\"bu-li-ần\")."
+}

@@ -1,0 +1,100 @@
+{
+  "w": "med",
+  "uk": "/med/",
+  "us": "/med/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: medication / medicine; cách đọc: đọc thành từ /med/; số nhiều: meds",
+      "senses": [
+        {
+          "gw": "MEDICINE",
+          "gram": "[C, usually plural]",
+          "def": "(informal) a medicine or drug that a doctor tells you to take",
+          "vi": "thuốc (cách nói tắt, thân mật của medication)",
+          "ex": [
+            {
+              "en": "Did you remember to take your meds this morning?",
+              "vi": "Sáng nay bạn nhớ uống thuốc chưa?"
+            },
+            {
+              "en": "The nurse brings his meds at eight o'clock.",
+              "vi": "Y tá mang thuốc cho ông ấy lúc tám giờ."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + meds",
+              "w": [
+                "take",
+                "be on",
+                "stop",
+                "run out of"
+              ]
+            },
+            {
+              "t": "Tính từ / danh từ + meds",
+              "w": [
+                "pain",
+                "heart",
+                "allergy"
+              ]
+            }
+          ]
+        }
+      ],
+      "phr": [
+        {
+          "p": "be on meds",
+          "def": "to be taking medicine regularly",
+          "vi": "đang dùng thuốc (thường xuyên)",
+          "ex": "She's been on meds for her blood pressure for years."
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MEDICAL",
+          "gram": "only before noun",
+          "def": "(informal) medical, especially connected with studying medicine",
+          "vi": "(thuộc) y khoa (cách nói tắt)",
+          "ex": [
+            {
+              "en": "He's in his second year of med school.",
+              "vi": "Cậu ấy đang học năm hai trường y."
+            },
+            {
+              "en": "She wants to be a med student like her sister.",
+              "vi": "Cô ấy muốn làm sinh viên y giống chị mình."
+            }
+          ],
+          "col": [
+            {
+              "t": "med + danh từ",
+              "w": [
+                "school",
+                "student",
+                "kit"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "medication (n)",
+    "medicine (n)",
+    "medical (adj)"
+  ],
+  "syn": [
+    "medication",
+    "medicine",
+    "drugs"
+  ],
+  "opp": [],
+  "note": "Med là dạng nói tắt thân mật, hay gặp nhất ở số nhiều meds = thuốc (medication) và trong \"med school\" = trường y. Đọc /med/. Dùng khi nói chuyện, nhắn tin; trong email công việc hay bài thi nên viết medication, medicine hoặc medical."
+}

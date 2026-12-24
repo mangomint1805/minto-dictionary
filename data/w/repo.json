@@ -1,0 +1,130 @@
+{
+  "w": "repo",
+  "uk": "/ˈriː.pəʊ/",
+  "us": "/ˈriː.poʊ/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: repository / repossession / repurchase agreement; cách đọc: đọc thành từ /ˈriː.pəʊ/; số nhiều: repos",
+      "senses": [
+        {
+          "gw": "CODE STORE",
+          "gram": "[C]",
+          "def": "(informal) a repository; a place where the files of a software project and their history are kept, for example on GitHub",
+          "vi": "kho mã nguồn, repo (repository)",
+          "ex": [
+            {
+              "en": "I pushed the new code to the repo this morning.",
+              "vi": "Sáng nay tôi đã đẩy code mới lên repo."
+            },
+            {
+              "en": "You can clone the repo from GitHub.",
+              "vi": "Bạn có thể clone repo về từ GitHub."
+            },
+            {
+              "en": "Star the repo if you find it useful.",
+              "vi": "Thấy hữu ích thì bấm sao cho repo nhé."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + repo",
+              "w": [
+                "clone",
+                "fork",
+                "push to",
+                "create",
+                "star"
+              ]
+            },
+            {
+              "t": "Tính từ + repo",
+              "w": [
+                "public",
+                "private",
+                "remote",
+                "local"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "TAKING BACK",
+          "gram": "[C or U]",
+          "def": "(informal) repossession; when a bank or company takes back something because the person did not finish paying for it",
+          "vi": "việc thu hồi tài sản (do không trả nợ)",
+          "ex": [
+            {
+              "en": "He fell behind on his car payments, and now it's facing repo.",
+              "vi": "Anh ta trễ tiền góp xe và giờ chiếc xe sắp bị thu hồi."
+            },
+            {
+              "en": "The repo man came to take the truck.",
+              "vi": "Người đi thu hồi tài sản đến lấy chiếc xe tải."
+            }
+          ],
+          "col": [
+            {
+              "t": "repo + danh từ",
+              "w": [
+                "man",
+                "company",
+                "agent"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FINANCE",
+          "gram": "[C]",
+          "def": "(finance) a repurchase agreement; a deal in which someone sells something such as bonds and agrees to buy them back later at a higher price",
+          "vi": "hợp đồng mua lại (repo, trong tài chính)",
+          "ex": [
+            {
+              "en": "The central bank used repos to add money to the market.",
+              "vi": "Ngân hàng trung ương dùng các hợp đồng repo để bơm tiền vào thị trường."
+            },
+            {
+              "en": "The repo rate was raised last month.",
+              "vi": "Lãi suất repo đã được tăng vào tháng trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "repoed, repoed, repoing",
+      "senses": [
+        {
+          "gw": "TAKE BACK",
+          "gram": "[T]",
+          "def": "(informal, US) to take back something such as a car or house because the owner did not pay for it",
+          "vi": "thu hồi (xe, nhà… do không trả nợ)",
+          "ex": [
+            {
+              "en": "The bank repoed his car last week.",
+              "vi": "Ngân hàng đã thu hồi xe của anh ấy tuần trước."
+            },
+            {
+              "en": "If you miss three payments, they'll repo the house.",
+              "vi": "Trễ ba kỳ góp là họ thu hồi nhà."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "repository (n)",
+    "repossess (v)",
+    "repossession (n)"
+  ],
+  "syn": [
+    "repository",
+    "repossession"
+  ],
+  "opp": [],
+  "note": "Repo là dạng nói tắt, nghĩa tùy lĩnh vực: dân IT dùng repo = repository (kho code trên GitHub); ở Mỹ repo = repossession (thu hồi xe/nhà vì không trả nợ); trong tài chính repo = repurchase agreement (lãi suất repo). Đọc /ˈriː.pəʊ/ (\"ri-pâu\"). Trong văn bản trang trọng nên viết đầy đủ."
+}

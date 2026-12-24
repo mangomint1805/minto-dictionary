@@ -1,0 +1,51 @@
+{
+  "w": "postgame",
+  "uk": "/ˌpəʊstˈɡeɪm/",
+  "us": "/ˌpoʊstˈɡeɪm/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "AFTER A MATCH",
+          "gram": "only before noun",
+          "def": "(mainly US) happening after a sports game",
+          "vi": "sau trận đấu",
+          "ex": [
+            { "en": "The coach talked about the injury at the postgame press conference.", "vi": "Huấn luyện viên nói về chấn thương trong buổi họp báo sau trận." },
+            { "en": "Fans waited outside for postgame autographs.", "vi": "Người hâm mộ chờ bên ngoài để xin chữ ký sau trận." }
+          ],
+          "col": [
+            { "t": "postgame + danh từ", "w": ["interview", "press conference", "show", "celebration", "analysis"] }
+          ]
+        },
+        {
+          "gw": "IN VIDEO GAMES",
+          "def": "relating to the part of a video game that you can still play after finishing the main story",
+          "vi": "(nội dung) sau khi phá đảo cốt truyện chính (trong game)",
+          "ex": [
+            { "en": "The postgame content adds another 20 hours of play.", "vi": "Nội dung sau khi phá đảo cho thêm 20 giờ chơi nữa." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PART OF A GAME",
+          "gram": "[S]",
+          "def": "the part of a video game after the main story is finished",
+          "vi": "phần chơi sau khi phá đảo (trong game)",
+          "ex": [
+            { "en": "The best levels are in the postgame.", "vi": "Những màn hay nhất nằm ở phần sau khi phá đảo." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["pregame (adj, n)"],
+  "syn": ["post-match (Anh-Anh)", "endgame (game)"],
+  "opp": ["pregame"],
+  "note": "Anh-Mỹ hay viết postgame hoặc post-game; Anh-Anh nói post-match (post-match interview). Trong cộng đồng game (Pokémon, Zelda…) postgame = nội dung sau khi phá đảo."
+}

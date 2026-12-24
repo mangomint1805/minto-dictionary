@@ -1,0 +1,29 @@
+{
+  "w": "redox",
+  "uk": "/ˈred.ɒks/",
+  "us": "/ˈred.ɑːks/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CHEMISTRY",
+          "gram": "[U]",
+          "def": "(specialized) a chemical reaction in which one substance gains electrons and another loses them at the same time (short for 'reduction-oxidation')",
+          "vi": "phản ứng oxi hoá – khử (hoá học)",
+          "ex": [
+            { "en": "Rusting is an example of redox.", "vi": "Sự gỉ sét là một ví dụ của phản ứng oxi hoá – khử." },
+            { "en": "We learned how to balance redox equations.", "vi": "Chúng tôi đã học cách cân bằng phương trình oxi hoá – khử." }
+          ],
+          "col": [
+            { "t": "redox + danh từ", "w": ["reaction", "equation", "potential", "process"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["oxidation (n)", "reduction (n)", "oxidize (v)", "reduce (v)"],
+  "syn": ["oxidation-reduction"],
+  "opp": [],
+  "note": "Ghép từ reduction + oxidation. Thường dùng như tính từ đứng trước danh từ: a redox reaction (phản ứng oxi hoá – khử)."
+}

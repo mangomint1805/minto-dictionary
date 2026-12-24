@@ -1,0 +1,42 @@
+{
+  "w": "babel",
+  "uk": "/ˈbeɪ.bəl/",
+  "us": "/ˈbeɪ.bəl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NOISE",
+          "gram": "[S or U]",
+          "def": "a confused noise made by many people talking at the same time, often in different languages",
+          "vi": "tiếng ồn ào hỗn độn, tiếng nói lao xao (nhiều người, nhiều thứ tiếng)",
+          "ex": [
+            { "en": "A babel of voices filled the busy market.", "vi": "Tiếng nói lao xao vang khắp khu chợ đông đúc." },
+            { "en": "It was hard to hear the teacher above the babel in the hall.", "vi": "Khó mà nghe thầy giáo nói giữa tiếng ồn ào hỗn độn trong hội trường." }
+          ],
+          "pat": ["a babel of sth"],
+          "col": [
+            { "t": "a babel of + danh từ", "w": ["voices", "languages", "sounds", "opinions"] }
+          ]
+        },
+        {
+          "gw": "CONFUSED SITUATION",
+          "gram": "[S or U]",
+          "def": "a situation where there are so many different ideas, languages or opinions that people cannot understand each other",
+          "vi": "tình trạng hỗn loạn, không ai hiểu ai",
+          "ex": [
+            { "en": "The meeting turned into a babel of complaints.", "vi": "Cuộc họp biến thành một mớ than phiền hỗn loạn." }
+          ]
+        }
+      ],
+      "phr": [
+        { "p": "the Tower of Babel", "def": "(in the Bible) a tall tower whose builders suddenly began speaking different languages and could not understand each other", "vi": "tháp Babel (trong Kinh Thánh)", "ex": "The story of the Tower of Babel explains why people speak different languages." }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": ["din", "clamour", "hubbub", "racket"],
+  "opp": ["silence", "quiet"],
+  "note": "Từ văn viết, bắt nguồn từ tháp Babel trong Kinh Thánh. Đừng nhầm với babble /ˈbæb.əl/ (nói lảm nhảm): babel đọc /ˈbeɪ.bəl/."
+}

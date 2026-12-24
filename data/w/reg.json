@@ -1,0 +1,45 @@
+{
+  "w": "reg",
+  "uk": "/redʒ/",
+  "us": "/redʒ/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: regulation / registration; cách đọc: thành từ /redʒ/; số nhiều: regs",
+      "senses": [
+        {
+          "gw": "RULE",
+          "gram": "[C usually plural]",
+          "def": "(informal) a regulation; an official rule",
+          "vi": "quy định, điều lệ (cách nói tắt, thường ở số nhiều: regs)",
+          "ex": [
+            { "en": "Check the safety regs before you start the machine.", "vi": "Kiểm tra các quy định an toàn trước khi khởi động máy." },
+            { "en": "New EU regs came into force this year.", "vi": "Các quy định mới của EU có hiệu lực từ năm nay." }
+          ],
+          "col": [
+            { "t": "danh từ/tính từ + regs", "w": ["safety", "building", "fire", "new", "government"] },
+            { "t": "Động từ + regs", "w": ["follow", "break", "meet", "check"] }
+          ]
+        },
+        {
+          "gw": "CAR NUMBER",
+          "gram": "[C or U]",
+          "def": "(UK, informal) the registration number on a car, or the part of it that shows how old the car is",
+          "vi": "biển số xe; ký hiệu năm đăng ký trên biển số (Anh-Anh)",
+          "ex": [
+            { "en": "Did you get the reg of the car that hit you?", "vi": "Anh có ghi được biển số chiếc xe đâm anh không?" },
+            { "en": "It's a 2019 reg, so it's not very old.", "vi": "Xe đăng ký năm 2019 nên cũng chưa cũ lắm." }
+          ],
+          "col": [
+            { "t": "reg + danh từ", "w": ["number", "plate"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["regulation (n)", "registration (n)", "regulate (v)", "register (v)"],
+  "syn": ["regulation", "rule", "registration number", "number plate (Anh-Anh)"],
+  "opp": [],
+  "note": "Cách nói tắt thân mật, đọc như một từ /redʒ/ (\"rét-giơ\"). Nghĩa \"quy định\" hầu như luôn ở số nhiều: regs. Nghĩa \"biển số xe\" chủ yếu Anh-Anh. Trong văn bản chính thức và bài thi nên dùng regulations / registration number."
+}
