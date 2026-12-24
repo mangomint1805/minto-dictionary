@@ -38,6 +38,59 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "MEDICAL TREATMENT",
+          "gram": "[C or U]",
+          "def": "something done by a doctor to treat a patient or stop an illness from getting worse, for example an operation or a drug",
+          "vi": "sự can thiệp (y tế), biện pháp điều trị",
+          "ex": [
+            {
+              "en": "The baby was born without any medical intervention.",
+              "vi": "Em bé được sinh ra mà không cần can thiệp y tế nào."
+            },
+            {
+              "en": "Some patients need surgical intervention.",
+              "vi": "Một số bệnh nhân cần can thiệp phẫu thuật."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + intervention",
+              "w": [
+                "medical",
+                "surgical",
+                "early",
+                "emergency"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "ABOUT A PROBLEM",
+          "gram": "[C]",
+          "def": "a planned meeting where family or friends talk to someone about a serious problem, especially drinking or drugs, and try to make them get help",
+          "vi": "buổi người thân cùng khuyên ai đó (thường về nghiện rượu, ma tuý) đi chữa trị",
+          "ex": [
+            {
+              "en": "His family held an intervention to get him to stop drinking.",
+              "vi": "Gia đình anh ấy tổ chức một buổi nói chuyện để khuyên anh ấy bỏ rượu."
+            },
+            {
+              "en": "After the intervention, she agreed to go to rehab.",
+              "vi": "Sau buổi nói chuyện đó, cô ấy đồng ý đi cai nghiện."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + intervention",
+              "w": [
+                "hold",
+                "stage",
+                "plan"
+              ]
+            }
+          ]
         }
       ]
     }

@@ -10,6 +10,7 @@
       "senses": [
         {
           "gw": "DRINK",
+          "lv": "B2",
           "gram": "[C or U]",
           "def": "a type of American whisky made mainly from corn",
           "vi": "rượu bourbon (whiskey Mỹ làm chủ yếu từ ngô)",
@@ -23,7 +24,35 @@
               "vi": "Bang Kentucky nổi tiếng với rượu bourbon."
             }
           ],
-          "lv": "B2"
+          "col": [
+            {
+              "t": "Động từ + bourbon",
+              "w": [
+                "drink",
+                "sip",
+                "pour",
+                "order"
+              ]
+            },
+            {
+              "t": "bourbon + danh từ",
+              "w": [
+                "whiskey",
+                "bottle",
+                "barrel",
+                "glass"
+              ]
+            },
+            {
+              "t": "Danh từ/Tính từ + bourbon",
+              "w": [
+                "a glass of",
+                "Kentucky",
+                "aged",
+                "neat"
+              ]
+            }
+          ]
         }
       ]
     }

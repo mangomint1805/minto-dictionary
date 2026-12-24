@@ -21,6 +21,16 @@
               "en": "After the rain, there were slugs all over the path.",
               "vi": "Sau cơn mưa, sên bò đầy lối đi."
             }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + slug",
+              "w": [
+                "slimy",
+                "garden",
+                "giant"
+              ]
+            }
           ]
         },
         {
@@ -36,6 +46,47 @@
             {
               "en": "She drank a quick slug of water before the race.",
               "vi": "Cô ấy uống vội một ngụm nước trước cuộc đua."
+            }
+          ],
+          "pat": [
+            "a slug of sth",
+            "take a slug of sth"
+          ],
+          "col": [
+            {
+              "t": "Động từ + slug",
+              "w": [
+                "take",
+                "have",
+                "pour"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BULLET",
+          "gram": "[C] (thân mật, Anh-Mỹ)",
+          "def": "a bullet from a gun",
+          "vi": "viên đạn",
+          "ex": [
+            {
+              "en": "The police found two slugs in the wall.",
+              "vi": "Cảnh sát tìm thấy hai viên đạn trong tường."
+            },
+            {
+              "en": "He took a slug in the shoulder.",
+              "vi": "Anh ta bị trúng một viên đạn vào vai."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + slug",
+              "w": [
+                "find",
+                "fire",
+                "take",
+                "dig out"
+              ]
             }
           ]
         }
@@ -55,6 +106,9 @@
               "en": "He slugged the man and ran away.",
               "vi": "Hắn đấm mạnh người đàn ông rồi bỏ chạy."
             }
+          ],
+          "pat": [
+            "slug sb in the face/stomach"
           ]
         }
       ],
