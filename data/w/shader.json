@@ -1,0 +1,71 @@
+{
+  "w": "shader",
+  "uk": "/ˈʃeɪ.dər/",
+  "us": "/ˈʃeɪ.dɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: shaders",
+      "senses": [
+        {
+          "gw": "IN COMPUTER GRAPHICS",
+          "gram": "[C]",
+          "def": "a small computer program that decides the colour, light and shadow of each part of an image in 3D graphics and games",
+          "vi": "(đồ hoạ máy tính) shader, chương trình đổ bóng / tô màu",
+          "ex": [
+            {
+              "en": "The game uses custom shaders to make the water look real.",
+              "vi": "Game dùng shader riêng để nước trông như thật."
+            },
+            {
+              "en": "Installing a shader pack makes Minecraft look much nicer.",
+              "vi": "Cài gói shader giúp Minecraft trông đẹp hơn nhiều."
+            },
+            {
+              "en": "He is learning to write shaders in GLSL.",
+              "vi": "Anh ấy đang học viết shader bằng GLSL."
+            }
+          ],
+          "col": [
+            {
+              "t": "danh từ/tính từ + shader",
+              "w": [
+                "vertex",
+                "pixel",
+                "fragment",
+                "custom"
+              ]
+            },
+            {
+              "t": "shader + danh từ",
+              "w": [
+                "pack",
+                "code",
+                "language"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "PERSON OR TOOL",
+          "gram": "[C]",
+          "def": "a person or thing that shades something, for example in drawing",
+          "vi": "người / dụng cụ tô bóng (trong vẽ)",
+          "ex": [
+            {
+              "en": "Use a soft pencil as a shader for the dark areas.",
+              "vi": "Dùng bút chì mềm để tô bóng các vùng tối."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "shade (n, v)",
+    "shading (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Nghĩa hay gặp nhất là trong game và đồ hoạ 3D (shader pack, pixel shader)."
+}

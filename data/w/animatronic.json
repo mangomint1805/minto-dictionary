@@ -1,0 +1,53 @@
+{
+  "w": "animatronic",
+  "uk": "/ˌæn.ɪ.məˈtrɒn.ɪk/",
+  "us": "/ˌæn.ə.məˈtrɑː.nɪk/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MOVING ROBOT",
+          "gram": "only before noun",
+          "def": "describes a model of a person or animal that is moved by machines and electronics so that it looks alive",
+          "vi": "(mô hình) cử động bằng máy, người/thú máy",
+          "ex": [
+            { "en": "The museum has a huge animatronic dinosaur that roars.", "vi": "Bảo tàng có một con khủng long máy khổng lồ biết gầm." },
+            { "en": "Kids loved the animatronic animals at the theme park.", "vi": "Bọn trẻ mê mấy con thú máy cử động ở công viên giải trí." }
+          ],
+          "col": [
+            { "t": "animatronic + danh từ", "w": ["dinosaur", "figure", "puppet", "creature", "character"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: animatronics",
+      "senses": [
+        {
+          "gw": "ROBOT MODEL",
+          "gram": "[C]",
+          "def": "a model of a person or animal that moves using machines and electronics",
+          "vi": "mô hình người/thú máy cử động như thật",
+          "ex": [
+            { "en": "The animatronics in the haunted house were really scary.", "vi": "Mấy hình nhân máy trong nhà ma đáng sợ thật." }
+          ]
+        },
+        {
+          "gw": "TECHNOLOGY",
+          "gram": "[U] (animatronics)",
+          "def": "the technology of making models that move like real people or animals, used in films and theme parks",
+          "vi": "kỹ thuật làm mô hình cử động (dùng trong phim, công viên giải trí)",
+          "ex": [
+            { "en": "The film used animatronics instead of computer graphics.", "vi": "Bộ phim dùng kỹ thuật mô hình cử động thay vì đồ hoạ máy tính." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["animation (n)", "robotics (n)"],
+  "syn": ["robotic"],
+  "opp": [],
+  "note": "Ghép từ animation + electronics. Danh từ chỉ ngành kỹ thuật là animatronics (dạng -s nhưng đi với động từ số ít: Animatronics is…)."
+}

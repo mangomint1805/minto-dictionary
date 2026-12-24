@@ -1,0 +1,51 @@
+{
+  "w": "qubit",
+  "uk": "/ˈkjuː.bɪt/",
+  "us": "/ˈkjuː.bɪt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: qubits",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "the basic unit of information in a quantum computer, which can be 0, 1, or both at the same time",
+          "vi": "qubit, bit lượng tử (đơn vị thông tin của máy tính lượng tử)",
+          "ex": [
+            {
+              "en": "The new quantum chip has more than 100 qubits.",
+              "vi": "Con chip lượng tử mới có hơn 100 qubit."
+            },
+            {
+              "en": "Qubits are very sensitive to heat and noise.",
+              "vi": "Qubit rất nhạy với nhiệt và nhiễu."
+            },
+            {
+              "en": "Scientists are trying to keep qubits stable for longer.",
+              "vi": "Các nhà khoa học đang cố giữ qubit ổn định lâu hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "số / tính từ + qubit",
+              "w": [
+                "logical",
+                "physical",
+                "stable",
+                "superconducting"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "bit (n)",
+    "quantum (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Viết tắt từ quantum bit. Đọc \"kiu-bit\" /ˈkjuː.bɪt/. Hay gặp trong tin công nghệ về máy tính lượng tử (quantum computing)."
+}

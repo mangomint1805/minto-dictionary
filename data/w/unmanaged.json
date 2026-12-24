@@ -1,0 +1,63 @@
+{
+  "w": "unmanaged",
+  "uk": "/ʌnˈmæn.ɪdʒd/",
+  "us": "/ʌnˈmæn.ɪdʒd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NOT CONTROLLED",
+          "def": "not controlled, organized or looked after by anyone",
+          "vi": "không được quản lý, không được kiểm soát",
+          "ex": [
+            {
+              "en": "Unmanaged forests can be at risk of fire.",
+              "vi": "Những khu rừng không được quản lý có thể dễ cháy."
+            },
+            {
+              "en": "Unmanaged stress can lead to health problems.",
+              "vi": "Căng thẳng không được kiểm soát có thể dẫn tới vấn đề sức khoẻ."
+            }
+          ],
+          "col": [
+            {
+              "t": "unmanaged + danh từ",
+              "w": [
+                "risk",
+                "stress",
+                "land",
+                "growth",
+                "forest"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "COMPUTING",
+          "def": "(of a computer network device) working without any settings or control by a user",
+          "vi": "(thiết bị mạng) không quản lý được, cắm là chạy",
+          "ex": [
+            {
+              "en": "An unmanaged switch is cheap and easy to set up.",
+              "vi": "Switch không quản lý thì rẻ và dễ lắp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "manage (v)",
+    "management (n)",
+    "managed (adj)"
+  ],
+  "syn": [
+    "uncontrolled",
+    "unregulated"
+  ],
+  "opp": [
+    "managed"
+  ],
+  "note": "Trong IT, 'unmanaged switch' (switch thường, cắm là chạy) đối lập với 'managed switch' (switch cấu hình được)."
+}

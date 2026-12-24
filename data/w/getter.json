@@ -1,0 +1,67 @@
+{
+  "w": "getter",
+  "uk": "/ˈɡet.ər/",
+  "us": "/ˈɡet̬.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: getters",
+      "senses": [
+        {
+          "gw": "IN PROGRAMMING",
+          "gram": "[C]",
+          "def": "in computer programming, a method that returns the value of a property of an object",
+          "vi": "(lập trình) hàm getter, hàm lấy giá trị thuộc tính",
+          "ex": [
+            {
+              "en": "Add a getter and a setter for the name field.",
+              "vi": "Thêm hàm getter và setter cho thuộc tính name."
+            },
+            {
+              "en": "The getter simply returns the user's age.",
+              "vi": "Hàm getter chỉ trả về tuổi của người dùng."
+            }
+          ],
+          "col": [
+            {
+              "t": "getter + and + …",
+              "w": [
+                "setter"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "SOMETHING THAT GETS",
+          "gram": "[C]",
+          "def": "used after a noun to mean something or someone that gets that thing, for example attention",
+          "vi": "thứ / người thu hút, giành được (thường trong từ ghép)",
+          "ex": [
+            {
+              "en": "A funny headline is a good attention-getter.",
+              "vi": "Tiêu đề hài hước là cách thu hút sự chú ý tốt."
+            },
+            {
+              "en": "He was the team's top goal-getter this season.",
+              "vi": "Anh ấy là cây săn bàn số một của đội mùa này."
+            }
+          ],
+          "pat": [
+            "attention-getter",
+            "goal-getter"
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "get (v)",
+    "go-getter (n)",
+    "setter (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "setter"
+  ],
+  "note": "Nghĩa hay gặp nhất là trong lập trình (getter/setter). Người siêng năng, nhiều tham vọng thì nói go-getter, không nói getter."
+}

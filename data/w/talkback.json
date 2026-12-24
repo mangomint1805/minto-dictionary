@@ -1,0 +1,81 @@
+{
+  "w": "talkback",
+  "uk": "/ˈtɔːk.bæk/",
+  "us": "/ˈtɑːk.bæk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "RADIO",
+          "gram": "[U]",
+          "def": "(Australian, NZ) a radio programme in which people phone in to give their opinions",
+          "vi": "chương trình radio cho thính giả gọi điện vào",
+          "ex": [
+            {
+              "en": "He hosts a talkback show every morning.",
+              "vi": "Ông ấy dẫn chương trình radio cho thính giả gọi vào mỗi sáng."
+            },
+            {
+              "en": "Talkback radio was full of angry callers.",
+              "vi": "Chương trình radio đầy những thính giả gọi vào đầy bức xúc."
+            }
+          ],
+          "col": [
+            {
+              "t": "talkback + danh từ",
+              "w": [
+                "radio",
+                "show",
+                "host",
+                "caller"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STUDIO SYSTEM",
+          "gram": "[U]",
+          "def": "a system that lets people in a studio talk to each other, for example a director speaking to a presenter through an earpiece",
+          "vi": "hệ thống liên lạc nội bộ (trong phòng thu, trường quay)",
+          "ex": [
+            {
+              "en": "The director spoke to her through talkback.",
+              "vi": "Đạo diễn nói với cô ấy qua hệ thống liên lạc nội bộ."
+            },
+            {
+              "en": "Press the talkback button to speak to the singer.",
+              "vi": "Nhấn nút talkback để nói chuyện với ca sĩ."
+            }
+          ]
+        },
+        {
+          "gw": "PHONE FEATURE",
+          "gram": "[U]",
+          "def": "TalkBack: a feature on Android phones that reads out what is on the screen for people who cannot see well",
+          "vi": "TalkBack (tính năng đọc màn hình cho người khiếm thị trên Android)",
+          "ex": [
+            {
+              "en": "Turn on TalkBack in the accessibility settings.",
+              "vi": "Bật TalkBack trong phần cài đặt trợ năng."
+            },
+            {
+              "en": "TalkBack reads each button aloud.",
+              "vi": "TalkBack đọc to từng nút trên màn hình."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "talk (v)"
+  ],
+  "syn": [
+    "phone-in (Anh-Anh)",
+    "call-in (Anh-Mỹ)",
+    "intercom"
+  ],
+  "opp": [],
+  "note": "Anh-Anh: phone-in; Anh-Mỹ: call-in show; Úc: talkback radio. Nếu lỡ bật TalkBack trên điện thoại Android, tắt bằng cách giữ cả hai nút âm lượng vài giây."
+}

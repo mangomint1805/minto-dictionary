@@ -1,0 +1,63 @@
+{
+  "w": "plaintext",
+  "uk": "/ˈpleɪn.tekst/",
+  "us": "/ˈpleɪn.tekst/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "NOT ENCRYPTED",
+          "gram": "[U]",
+          "def": "(computing) information that is not encrypted (not changed into a secret code) and can be read by anyone",
+          "vi": "văn bản gốc, bản rõ (chưa mã hoá)",
+          "ex": [
+            {
+              "en": "Never store passwords in plaintext.",
+              "vi": "Đừng bao giờ lưu mật khẩu dưới dạng chưa mã hoá."
+            },
+            {
+              "en": "The message is turned from plaintext into ciphertext.",
+              "vi": "Tin nhắn được chuyển từ bản rõ sang bản mã."
+            }
+          ],
+          "pat": [
+            "in plaintext"
+          ],
+          "col": [
+            {
+              "t": "Động từ + in plaintext",
+              "w": [
+                "store",
+                "send",
+                "save",
+                "transmit"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NO FORMATTING",
+          "gram": "[U]",
+          "def": "(computing) text without any special formatting such as bold letters, pictures or different fonts",
+          "vi": "văn bản thuần (không định dạng)",
+          "ex": [
+            {
+              "en": "Send the email as plaintext, not HTML.",
+              "vi": "Hãy gửi email dạng văn bản thuần, không phải HTML."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "ciphertext (n)",
+    "encrypt (v)"
+  ],
+  "syn": [],
+  "opp": [
+    "ciphertext"
+  ],
+  "note": "Cũng viết plain text (hai chữ), nhất là với nghĩa \"văn bản không định dạng\". Từ chuyên ngành IT, an ninh mạng."
+}

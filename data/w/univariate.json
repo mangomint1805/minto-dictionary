@@ -1,0 +1,47 @@
+{
+  "w": "univariate",
+  "uk": "/ˌjuː.nɪˈveə.ri.ət/",
+  "us": "/ˌjuː.nɪˈver.i.ət/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ONE VARIABLE",
+          "gram": "only before noun",
+          "def": "(statistics) involving only one variable (one thing that is measured)",
+          "vi": "(thống kê) đơn biến, một biến",
+          "ex": [
+            {
+              "en": "We started with a simple univariate analysis of age.",
+              "vi": "Chúng tôi bắt đầu bằng phân tích đơn biến đơn giản về tuổi."
+            },
+            {
+              "en": "A histogram shows univariate data.",
+              "vi": "Biểu đồ tần suất thể hiện dữ liệu một biến."
+            }
+          ],
+          "col": [
+            {
+              "t": "univariate + danh từ",
+              "w": [
+                "analysis",
+                "data",
+                "model",
+                "regression",
+                "distribution"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [
+    "bivariate",
+    "multivariate"
+  ],
+  "note": "Từ thống kê. So sánh: univariate (1 biến), bivariate (2 biến), multivariate (nhiều biến)."
+}

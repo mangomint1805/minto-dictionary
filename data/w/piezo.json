@@ -1,0 +1,70 @@
+{
+  "w": "piezo",
+  "uk": "/piˈeɪ.zəʊ/",
+  "us": "/piˈeɪ.zoʊ/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ELECTRICITY",
+          "gram": "only before noun",
+          "def": "short for piezoelectric: producing electricity when pressed, or moving when electricity passes through it",
+          "vi": "áp điện (viết tắt của piezoelectric)",
+          "ex": [
+            {
+              "en": "The lighter uses a piezo spark instead of a flint.",
+              "vi": "Cái bật lửa dùng tia lửa áp điện thay vì đá lửa."
+            },
+            {
+              "en": "A small piezo buzzer beeps when the timer ends.",
+              "vi": "Một cái còi áp điện nhỏ kêu bíp khi hẹn giờ kết thúc."
+            }
+          ],
+          "col": [
+            {
+              "t": "piezo + danh từ",
+              "w": [
+                "buzzer",
+                "speaker",
+                "sensor",
+                "pickup",
+                "element",
+                "igniter"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: piezos",
+      "senses": [
+        {
+          "gw": "DEVICE",
+          "gram": "[C]",
+          "def": "(informal) a small piezoelectric part, for example a buzzer, sensor or guitar pickup",
+          "vi": "linh kiện áp điện (còi, cảm biến, pickup đàn…)",
+          "ex": [
+            {
+              "en": "He fitted a piezo under the bridge of his acoustic guitar.",
+              "vi": "Anh ấy gắn một pickup áp điện dưới ngựa đàn guitar thùng."
+            },
+            {
+              "en": "The piezo turns each tap on the drum pad into a signal.",
+              "vi": "Linh kiện áp điện biến mỗi cú gõ lên pad trống thành tín hiệu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "piezoelectric (adj)",
+    "piezoelectricity (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Đọc /piˈeɪ.zəʊ/ (pi-ÊI-dâu), không đọc \"pi-ê-dô\". Hay gặp trong điện tử, nhạc cụ (piezo pickup) và bật lửa, bếp ga (piezo igniter = bộ đánh lửa)."
+}

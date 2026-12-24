@@ -1,0 +1,41 @@
+{
+  "w": "rego",
+  "uk": "/ˈredʒ.əʊ/",
+  "us": "/ˈredʒ.oʊ/",
+  "tag": "abbr",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "đầy đủ: registration; cách đọc: đọc thành từ /ˈredʒ.əʊ/ (\"re-giâu\"); số nhiều: regos",
+      "senses": [
+        {
+          "gw": "VEHICLE REGISTRATION",
+          "gram": "[U] or [C]",
+          "def": "(Australian and New Zealand English, informal) the official registration of a vehicle, or the fee you pay for it",
+          "vi": "(Úc, New Zealand, thân mật) đăng ký xe; phí đăng ký xe",
+          "ex": [
+            { "en": "My car rego is due next month.", "vi": "Tháng sau là tới hạn đóng phí đăng ký xe của mình." },
+            { "en": "He was fined for driving with an expired rego.", "vi": "Anh ta bị phạt vì lái xe khi đăng ký đã hết hạn." }
+          ],
+          "col": [
+            { "t": "Động từ + rego", "w": ["pay", "renew", "check"] },
+            { "t": "rego + danh từ", "w": ["check", "papers", "fee", "plate"] }
+          ]
+        },
+        {
+          "gw": "SIGNING UP",
+          "gram": "[U]",
+          "def": "(Australian English, informal) the act of signing up for a course, event or sports team",
+          "vi": "(Úc, thân mật) việc đăng ký (khoá học, sự kiện, đội thể thao)",
+          "ex": [
+            { "en": "Rego for the junior football season closes on Friday.", "vi": "Hạn đăng ký mùa bóng đá thiếu niên đóng vào thứ Sáu." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["registration (n)", "register (v)"],
+  "syn": ["registration"],
+  "opp": [],
+  "note": "Cách nói tắt thân mật của registration, chủ yếu ở Úc và New Zealand. Đọc thành từ, âm g đọc như \"j\": /ˈredʒ.əʊ/. Không dùng trong bài thi hay văn bản trang trọng; viết đầy đủ là registration. Người Anh nói tương ứng là \"car tax\" hoặc \"registration\"."
+}

@@ -1,0 +1,65 @@
+{
+  "w": "vesper",
+  "uk": "/ˈves.pər/",
+  "us": "/ˈves.pɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: vespers",
+      "senses": [
+        {
+          "gw": "EVENING PRAYER",
+          "gram": "[U] (vespers)",
+          "def": "an evening service of prayer, especially in the Catholic or Orthodox Church",
+          "vi": "kinh chiều, giờ kinh chiều (buổi cầu nguyện buổi tối trong nhà thờ)",
+          "ex": [
+            { "en": "The monks gather for vespers at six o'clock.", "vi": "Các thầy tu tập trung đọc kinh chiều lúc sáu giờ." },
+            { "en": "We heard the bells ringing for vespers.", "vi": "Chúng tôi nghe chuông nhà thờ đổ báo giờ kinh chiều." }
+          ],
+          "col": [
+            { "t": "Động từ + vespers", "w": ["attend", "sing", "say", "go to"] }
+          ]
+        },
+        {
+          "gw": "EVENING STAR",
+          "gram": "[S] (Vesper)",
+          "def": "(literary) the planet Venus when it shines in the evening sky",
+          "vi": "sao Hôm (sao Kim lúc chiều tối)",
+          "ex": [
+            { "en": "Vesper shone brightly above the hills.", "vi": "Sao Hôm sáng rực trên những ngọn đồi." }
+          ]
+        },
+        {
+          "gw": "EVENING",
+          "gram": "[U]",
+          "def": "(old use, literary) evening",
+          "vi": "chiều tà, buổi tối (từ cổ)",
+          "ex": [
+            { "en": "The poem describes the quiet of vesper.", "vi": "Bài thơ tả sự tĩnh lặng của chiều tà." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "EVENING",
+          "gram": "only before noun",
+          "def": "(literary) connected with the evening or with evening prayers",
+          "vi": "(thuộc) buổi chiều, giờ kinh chiều",
+          "ex": [
+            { "en": "The vesper bell rang across the valley.", "vi": "Tiếng chuông chiều vang khắp thung lũng." }
+          ],
+          "col": [
+            { "t": "vesper + danh từ", "w": ["bell", "hour", "service", "star"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["vespertine (adj)"],
+  "syn": ["evensong", "evening star"],
+  "opp": ["matins", "morning star"],
+  "note": "Từ cổ / văn chương; còn gặp chủ yếu trong nhà thờ (vespers), thơ ca, phim cổ trang. Vespers có -s nhưng thường đi với động từ số ít."
+}

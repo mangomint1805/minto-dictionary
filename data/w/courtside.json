@@ -1,0 +1,44 @@
+{
+  "w": "courtside",
+  "uk": "/ˈkɔːt.saɪd/",
+  "us": "/ˈkɔːrt.saɪd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "NEXT TO A COURT",
+          "gram": "only before noun",
+          "def": "next to the court where a game such as basketball or tennis is played",
+          "vi": "sát sân, cạnh sân (bóng rổ, quần vợt)",
+          "ex": [
+            { "en": "He paid thousands of dollars for courtside seats.", "vi": "Anh ấy trả hàng nghìn đô cho ghế ngồi sát sân." },
+            { "en": "A courtside reporter interviewed the coach after the game.", "vi": "Một phóng viên cạnh sân phỏng vấn huấn luyện viên sau trận." }
+          ],
+          "col": [
+            { "t": "courtside + danh từ", "w": ["seat", "ticket", "view", "reporter"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "NEXT TO A COURT",
+          "def": "next to the court during a game",
+          "vi": "ở sát sân, cạnh sân",
+          "ex": [
+            { "en": "Several celebrities were sitting courtside.", "vi": "Nhiều người nổi tiếng ngồi ở hàng ghế sát sân." },
+            { "en": "We watched the final courtside.", "vi": "Chúng tôi xem trận chung kết từ sát sân." }
+          ],
+          "pat": ["sit courtside", "watch sth courtside"]
+        }
+      ]
+    }
+  ],
+  "fam": ["court (n)", "ringside (adj)", "pitchside (adj)"],
+  "syn": ["ringside"],
+  "opp": [],
+  "note": "Dùng cho sân bóng rổ, quần vợt (court). Với sân bóng đá dùng pitchside (Anh-Anh) hoặc sideline/field-level; với võ đài dùng ringside."
+}

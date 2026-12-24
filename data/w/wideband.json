@@ -1,0 +1,51 @@
+{
+  "w": "wideband",
+  "uk": "/ˈwaɪd.bænd/",
+  "us": "/ˈwaɪd.bænd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "RANGE OF FREQUENCIES",
+          "def": "(technical) able to use or send signals over a wide range of frequencies",
+          "vi": "(kỹ thuật) băng rộng, dải tần rộng",
+          "ex": [
+            {
+              "en": "The new radio uses a wideband antenna.",
+              "vi": "Chiếc radio mới dùng ăng-ten dải tần rộng."
+            },
+            {
+              "en": "Wideband audio makes phone calls sound much clearer.",
+              "vi": "Âm thanh băng rộng giúp cuộc gọi nghe rõ hơn nhiều."
+            },
+            {
+              "en": "The lab tested a wideband amplifier.",
+              "vi": "Phòng thí nghiệm đã thử một bộ khuếch đại băng rộng."
+            }
+          ],
+          "col": [
+            {
+              "t": "wideband + danh từ",
+              "w": [
+                "signal",
+                "antenna",
+                "audio",
+                "amplifier",
+                "network"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "broadband"
+  ],
+  "opp": [
+    "narrowband"
+  ],
+  "note": "Từ kỹ thuật (điện tử, viễn thông). Khi nói về Internet tốc độ cao, dùng broadband chứ không dùng wideband."
+}

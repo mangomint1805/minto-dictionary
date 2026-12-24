@@ -1,0 +1,46 @@
+{
+  "w": "downlink",
+  "uk": "/ˈdaʊn.lɪŋk/",
+  "us": "/ˈdaʊn.lɪŋk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: downlinks",
+      "senses": [
+        {
+          "gw": "COMMUNICATION",
+          "gram": "[C or U]",
+          "def": "a connection that sends signals or data from a satellite, aircraft or network down to a station or user",
+          "vi": "đường xuống, kết nối truyền tín hiệu xuống (từ vệ tinh, mạng tới trạm/người dùng)",
+          "ex": [
+            { "en": "The satellite downlink was lost during the storm.", "vi": "Kết nối đường xuống từ vệ tinh bị mất trong cơn bão." },
+            { "en": "5G networks offer much faster downlink speeds.", "vi": "Mạng 5G cung cấp tốc độ đường xuống (tải xuống) nhanh hơn nhiều." }
+          ],
+          "col": [
+            { "t": "downlink + danh từ", "w": ["speed", "signal", "frequency", "data", "channel"] },
+            { "t": "Danh từ + downlink", "w": ["satellite", "video", "data"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "downlinked, downlinked, downlinking",
+      "senses": [
+        {
+          "gw": "SEND DOWN",
+          "gram": "[T]",
+          "def": "to send data or signals from a satellite or spacecraft down to a station on Earth",
+          "vi": "truyền (dữ liệu, tín hiệu) xuống mặt đất",
+          "ex": [
+            { "en": "The probe downlinked the first images of the planet.", "vi": "Tàu thăm dò đã truyền về mặt đất những bức ảnh đầu tiên của hành tinh." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["uplink (n, v)", "link (n)"],
+  "syn": [],
+  "opp": ["uplink"],
+  "note": "Thuật ngữ viễn thông. Ngược nghĩa với uplink (đường lên). Khi đo tốc độ mạng: downlink ≈ tốc độ tải xuống (download), uplink ≈ tốc độ tải lên (upload)."
+}

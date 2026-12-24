@@ -1,0 +1,45 @@
+{
+  "w": "transfection",
+  "uk": "/trænsˈfek.ʃən/",
+  "us": "/trænsˈfek.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CELLS",
+          "gram": "[U]",
+          "def": "the process of putting DNA or RNA into a cell, especially a cell from an animal, in a laboratory",
+          "vi": "sự chuyển nhiễm (đưa DNA/RNA vào tế bào)",
+          "ex": [
+            {
+              "en": "Transfection was used to put the new gene into the cells.",
+              "vi": "Kỹ thuật chuyển nhiễm được dùng để đưa gen mới vào tế bào."
+            },
+            {
+              "en": "The rate of transfection was higher at 37°C.",
+              "vi": "Hiệu suất chuyển nhiễm cao hơn ở 37°C."
+            }
+          ],
+          "col": [
+            {
+              "t": "Tính từ + transfection",
+              "w": [
+                "transient",
+                "stable",
+                "efficient"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "transfect (v)",
+    "transfected (adj)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ sinh học phân tử. Phân biệt với transformation (đưa DNA vào vi khuẩn) và transduction (dùng virus để đưa gen vào)."
+}

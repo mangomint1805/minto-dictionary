@@ -1,0 +1,31 @@
+{
+  "w": "glucocorticoid",
+  "uk": "/ˌɡluː.kəʊˈkɔː.tɪ.kɔɪd/",
+  "us": "/ˌɡluː.koʊˈkɔːr.t̬ə.kɔɪd/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: glucocorticoids",
+      "senses": [
+        {
+          "gw": "HORMONE OR DRUG",
+          "gram": "[C]",
+          "def": "(medical) a type of steroid hormone made in the body, or a similar drug used to reduce swelling and treat conditions such as asthma and arthritis",
+          "vi": "(y học) glucocorticoid, corticoid (hormone steroid hoặc thuốc chống viêm loại steroid)",
+          "ex": [
+            { "en": "Glucocorticoids are often used to treat severe asthma.", "vi": "Glucocorticoid thường được dùng để điều trị hen suyễn nặng." },
+            { "en": "Long-term use of glucocorticoids can weaken the bones.", "vi": "Dùng corticoid lâu dài có thể làm xương yếu đi." }
+          ],
+          "col": [
+            { "t": "glucocorticoid + danh từ", "w": ["therapy", "treatment", "receptor", "levels"] },
+            { "t": "Tính từ + glucocorticoid", "w": ["oral", "inhaled", "synthetic"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["cortisol (n)", "corticosteroid (n)", "steroid (n)"],
+  "syn": ["corticosteroid"],
+  "opp": [],
+  "note": "Thuật ngữ y dược. Ở Việt Nam, nhóm thuốc này hay được gọi chung là \"corticoid\" (vd prednisolone, dexamethasone). Cortisol là glucocorticoid tự nhiên chính của cơ thể."
+}

@@ -1,0 +1,52 @@
+{
+  "w": "lossy",
+  "uk": "/ˈlɒs.i/",
+  "us": "/ˈlɑː.si/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPRESSION",
+          "def": "(computing) used to describe a way of making computer files smaller that removes some of the data, so the quality becomes lower",
+          "vi": "(tin học) nén có mất dữ liệu (giảm chất lượng)",
+          "ex": [
+            {
+              "en": "MP3 and JPEG are lossy formats.",
+              "vi": "MP3 và JPEG là các định dạng nén có mất dữ liệu."
+            },
+            {
+              "en": "Lossy compression makes the file much smaller.",
+              "vi": "Nén mất dữ liệu làm tệp nhỏ đi rất nhiều."
+            },
+            {
+              "en": "Audiophiles avoid lossy files and prefer FLAC.",
+              "vi": "Dân chơi âm thanh tránh các tệp nén mất dữ liệu và chuộng FLAC hơn."
+            }
+          ],
+          "col": [
+            {
+              "t": "lossy + danh từ",
+              "w": [
+                "compression",
+                "format",
+                "file",
+                "codec",
+                "audio"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "loss (n)",
+    "lossless (adj)"
+  ],
+  "syn": [],
+  "opp": [
+    "lossless"
+  ],
+  "note": "Thuật ngữ tin học, âm thanh, hình ảnh. Cặp đối lập: lossy (MP3, AAC, JPEG) ↔ lossless (FLAC, WAV, PNG). Rất hay gặp với người chơi tai nghe, nhạc số."
+}

@@ -1,0 +1,74 @@
+{
+  "w": "subnet",
+  "uk": "/ˈsʌb.net/",
+  "us": "/ˈsʌb.net/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: subnets",
+      "senses": [
+        {
+          "gw": "NETWORK",
+          "gram": "[C]",
+          "def": "a smaller part of a computer network that has its own range of addresses",
+          "vi": "mạng con (một phần nhỏ của mạng máy tính, có dải địa chỉ IP riêng)",
+          "ex": [
+            {
+              "en": "Each department is on a different subnet.",
+              "vi": "Mỗi phòng ban dùng một mạng con khác nhau."
+            },
+            {
+              "en": "The printer is not on the same subnet as my laptop.",
+              "vi": "Máy in không cùng mạng con với laptop của tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "subnet + danh từ",
+              "w": [
+                "mask",
+                "address",
+                "range"
+              ]
+            },
+            {
+              "t": "Động từ + subnet",
+              "w": [
+                "create",
+                "configure",
+                "assign"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "subnetted, subnetted, subnetting",
+      "senses": [
+        {
+          "gw": "DIVIDE",
+          "gram": "[T]",
+          "def": "to divide a computer network into smaller networks",
+          "vi": "chia mạng thành các mạng con",
+          "ex": [
+            {
+              "en": "We subnetted the office network to improve security.",
+              "vi": "Chúng tôi chia mạng văn phòng thành các mạng con để tăng bảo mật."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "subnetting (n)",
+    "network (n)"
+  ],
+  "syn": [
+    "subnetwork"
+  ],
+  "opp": [],
+  "note": "Từ chuyên ngành mạng máy tính (IT). Subnet mask = mặt nạ mạng con (vd 255.255.255.0)."
+}

@@ -1,0 +1,75 @@
+{
+  "w": "multimodal",
+  "uk": "/ˌmʌl.tiˈməʊ.dəl/",
+  "us": "/ˌmʌl.tiˈmoʊ.dəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "TRANSPORT",
+          "def": "using more than one type of transport, such as ship, train and truck, to move goods or people",
+          "vi": "đa phương thức (vận tải)",
+          "ex": [
+            {
+              "en": "The port offers multimodal transport by sea, rail and road.",
+              "vi": "Cảng cung cấp vận tải đa phương thức bằng đường biển, đường sắt và đường bộ."
+            },
+            {
+              "en": "A new multimodal hub will connect the airport with the metro.",
+              "vi": "Một đầu mối giao thông đa phương thức mới sẽ nối sân bay với tàu điện."
+            }
+          ],
+          "col": [
+            {
+              "t": "multimodal + danh từ",
+              "w": [
+                "transport",
+                "logistics",
+                "freight",
+                "hub"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "MANY FORMS",
+          "def": "using or combining several types of information or communication, such as text, images, sound and video",
+          "vi": "đa phương thức (kết hợp chữ, hình ảnh, âm thanh…)",
+          "ex": [
+            {
+              "en": "Multimodal AI models can understand both pictures and text.",
+              "vi": "Các mô hình AI đa phương thức có thể hiểu cả hình ảnh lẫn chữ."
+            },
+            {
+              "en": "Teachers use multimodal materials such as videos, songs and pictures.",
+              "vi": "Giáo viên dùng tài liệu đa phương thức như video, bài hát và hình ảnh."
+            }
+          ],
+          "col": [
+            {
+              "t": "multimodal + danh từ",
+              "w": [
+                "AI",
+                "model",
+                "learning",
+                "approach",
+                "data"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "mode (n)",
+    "modal (adj)",
+    "modality (n)"
+  ],
+  "syn": [
+    "mixed-mode"
+  ],
+  "opp": [],
+  "note": "Nghĩa cũ thường gặp trong logistics (TOEIC): multimodal transport. Ngày nay rất hay gặp trong công nghệ AI: multimodal model (mô hình xử lý cả chữ, ảnh, âm thanh). Trọng âm: mul-ti-MO-dal."
+}

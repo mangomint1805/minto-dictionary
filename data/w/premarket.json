@@ -1,0 +1,84 @@
+{
+  "w": "premarket",
+  "uk": "/ˌpriːˈmɑː.kɪt/",
+  "us": "/ˌpriːˈmɑːr.kɪt/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "BEFORE TRADING",
+          "gram": "only before noun",
+          "def": "happening before a stock market officially opens for the day",
+          "vi": "trước giờ mở cửa thị trường (chứng khoán)",
+          "ex": [
+            {
+              "en": "Shares rose 5% in premarket trading.",
+              "vi": "Cổ phiếu tăng 5% trong phiên giao dịch trước giờ mở cửa."
+            },
+            {
+              "en": "Premarket prices can change quickly.",
+              "vi": "Giá trước giờ mở cửa có thể thay đổi rất nhanh."
+            }
+          ],
+          "col": [
+            {
+              "t": "premarket + danh từ",
+              "w": [
+                "trading",
+                "session",
+                "gains",
+                "futures"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BEFORE SALE",
+          "gram": "only before noun",
+          "def": "happening before a product is allowed to be sold, especially a medicine or medical device",
+          "vi": "trước khi đưa ra thị trường (thử nghiệm, phê duyệt sản phẩm)",
+          "ex": [
+            {
+              "en": "The device must pass premarket approval.",
+              "vi": "Thiết bị phải qua thẩm định trước khi lưu hành."
+            },
+            {
+              "en": "Premarket testing of new drugs takes years.",
+              "vi": "Việc thử nghiệm thuốc mới trước khi lưu hành mất nhiều năm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "BEFORE TRADING",
+          "def": "before a stock market opens for the day",
+          "vi": "trước giờ mở cửa thị trường",
+          "ex": [
+            {
+              "en": "The stock was up 3% premarket.",
+              "vi": "Cổ phiếu tăng 3% trước giờ mở cửa."
+            },
+            {
+              "en": "Oil prices fell premarket.",
+              "vi": "Giá dầu giảm trước giờ mở cửa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "market (n, v)"
+  ],
+  "syn": [],
+  "opp": [
+    "after-hours",
+    "aftermarket"
+  ],
+  "note": "Từ tin tức tài chính. Cũng viết pre-market. Đối lập: after-hours trading (giao dịch sau giờ đóng cửa)."
+}

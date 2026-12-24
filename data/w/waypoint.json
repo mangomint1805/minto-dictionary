@@ -1,0 +1,75 @@
+{
+  "w": "waypoint",
+  "uk": "/ˈweɪ.pɔɪnt/",
+  "us": "/ˈweɪ.pɔɪnt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: waypoints",
+      "senses": [
+        {
+          "gw": "ON A ROUTE",
+          "gram": "[C]",
+          "def": "a point on a route where you stop or change direction, often marked on a map or GPS",
+          "vi": "điểm mốc, điểm định vị trên lộ trình (thường đánh dấu trên bản đồ/GPS)",
+          "ex": [
+            {
+              "en": "Set a waypoint at the bridge so we don't get lost.",
+              "vi": "Đặt một điểm mốc ở cây cầu để mình khỏi lạc."
+            },
+            {
+              "en": "The pilot flew the plane through several waypoints.",
+              "vi": "Phi công lái máy bay qua nhiều điểm định vị."
+            },
+            {
+              "en": "In the game, follow the waypoint to find the next mission.",
+              "vi": "Trong game, đi theo điểm đánh dấu để tìm nhiệm vụ tiếp theo."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + waypoint",
+              "w": [
+                "set",
+                "add",
+                "mark",
+                "reach",
+                "follow"
+              ]
+            },
+            {
+              "t": "waypoint + danh từ",
+              "w": [
+                "marker",
+                "system"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "STAGE",
+          "gram": "[C]",
+          "def": "a stage in a process or a period of time",
+          "vi": "mốc, cột mốc (trong một quá trình)",
+          "ex": [
+            {
+              "en": "Finishing the first draft is an important waypoint in the project.",
+              "vi": "Hoàn thành bản nháp đầu là một mốc quan trọng của dự án."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "way (n)",
+    "point (n)"
+  ],
+  "syn": [
+    "checkpoint",
+    "marker",
+    "milestone"
+  ],
+  "opp": [],
+  "note": "Hay gặp trong GPS, hàng không, đi bộ đường dài và trò chơi điện tử (waypoint marker)."
+}

@@ -1,0 +1,40 @@
+{
+  "w": "ridgeline",
+  "uk": "/ˈrɪdʒ.laɪn/",
+  "us": "/ˈrɪdʒ.laɪn/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: ridgelines",
+      "senses": [
+        {
+          "gw": "TOP OF HILLS",
+          "gram": "[C]",
+          "def": "the long, narrow line along the top of a hill or a row of mountains",
+          "vi": "đường sống núi, dải đỉnh núi",
+          "ex": [
+            { "en": "We hiked along the ridgeline and watched the sunset.", "vi": "Chúng tôi đi bộ dọc theo sống núi và ngắm hoàng hôn." },
+            { "en": "Snow covered the distant ridgeline.", "vi": "Tuyết phủ trắng dải đỉnh núi phía xa." }
+          ],
+          "col": [
+            { "t": "Giới từ + ridgeline", "w": ["along the", "on the", "over the", "across the"] },
+            { "t": "Tính từ + ridgeline", "w": ["rocky", "distant", "narrow", "steep"] }
+          ]
+        },
+        {
+          "gw": "TOP OF ROOF",
+          "gram": "[C]",
+          "def": "the line along the top of a sloping roof, where the two sides meet",
+          "vi": "đường nóc mái nhà",
+          "ex": [
+            { "en": "The ridgeline of the old barn was sagging.", "vi": "Đường nóc mái của nhà kho cũ đã bị võng xuống." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["ridge (n)"],
+  "syn": ["ridge", "crest", "skyline"],
+  "opp": ["valley"],
+  "note": "Ghép từ ridge (sống núi) + line. Hay gặp trong văn miêu tả phong cảnh, leo núi, quân sự."
+}

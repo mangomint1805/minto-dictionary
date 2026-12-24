@@ -1,0 +1,94 @@
+{
+  "w": "superset",
+  "uk": "/ˈsuː.pə.set/",
+  "us": "/ˈsuː.pɚ.set/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: supersets",
+      "senses": [
+        {
+          "gw": "IN MATHS",
+          "gram": "[C]",
+          "def": "a set that contains all the members of another set, and possibly more",
+          "vi": "tập cha, tập hợp chứa (toán học)",
+          "ex": [
+            {
+              "en": "The set of all animals is a superset of the set of dogs.",
+              "vi": "Tập hợp mọi loài động vật là tập cha của tập hợp loài chó."
+            },
+            {
+              "en": "A is a superset of B if every element of B is also in A.",
+              "vi": "A là tập cha của B nếu mọi phần tử của B đều thuộc A."
+            }
+          ],
+          "pat": [
+            "a superset of sth"
+          ]
+        },
+        {
+          "gw": "LARGER VERSION",
+          "gram": "[C]",
+          "def": "something that includes everything in another thing and adds more features",
+          "vi": "phiên bản mở rộng, bao trùm (chứa hết cái kia và có thêm)",
+          "ex": [
+            {
+              "en": "TypeScript is a superset of JavaScript.",
+              "vi": "TypeScript là bản mở rộng của JavaScript."
+            },
+            {
+              "en": "The new standard is a superset of the old one, so old files still work.",
+              "vi": "Chuẩn mới bao trùm chuẩn cũ, nên file cũ vẫn chạy được."
+            }
+          ],
+          "pat": [
+            "a superset of sth"
+          ]
+        },
+        {
+          "gw": "IN EXERCISE",
+          "gram": "[C]",
+          "def": "two exercises done one straight after the other without a rest in between",
+          "vi": "supersets: tập hai bài liên tiếp không nghỉ (thể hình)",
+          "ex": [
+            {
+              "en": "Do three supersets of push-ups and pull-ups.",
+              "vi": "Tập ba hiệp superset hít đất và kéo xà."
+            },
+            {
+              "en": "Supersets save time at the gym.",
+              "vi": "Tập superset giúp tiết kiệm thời gian ở phòng gym."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "supersets, superset, superset, supersetting",
+      "senses": [
+        {
+          "gw": "IN EXERCISE",
+          "gram": "[I or T]",
+          "def": "to do two exercises one straight after the other without resting",
+          "vi": "tập superset (ghép hai bài liên tiếp không nghỉ)",
+          "ex": [
+            {
+              "en": "I like to superset biceps and triceps exercises.",
+              "vi": "Tôi thích ghép bài tay trước và tay sau thành superset."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "set (n)",
+    "subset (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "subset"
+  ],
+  "note": "Ngược nghĩa với subset (tập con). Trong lập trình hay gặp câu \"X is a superset of Y\" = X chứa toàn bộ Y và có thêm tính năng."
+}
