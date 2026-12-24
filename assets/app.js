@@ -62,10 +62,14 @@
 
   /* ---------- phát âm ---------- */
   function say(w, rg) {
-    var a = new Audio('audio/' + rg + '/' + encodeURIComponent(w) + '.mp3');
-    a.play().catch(function () {
+    // phát âm nằm ở 2 repo riêng: giọng Anh ở audio1, giọng Mỹ ở audio2 (repo chính hết chỗ)
+    var f = encodeURIComponent(w) + '.mp3', src = rg === 'uk'
+      ? ['https://mangomint1805.github.io/audio1/uk/' + f, 'https://raw.githubusercontent.com/mangomint1805/audio1/main/uk/' + f]
+      : ['https://mangomint1805.github.io/audio2/us/' + f, 'https://raw.githubusercontent.com/mangomint1805/audio2/main/us/' + f];
+    (function next(i) {
+      if (i < src.length) { var a = new Audio(src[i]); a.play().catch(function () { next(i + 1); }); return; }
       try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(w.split('~')[0]); u.lang = rg === 'uk' ? 'en-GB' : 'en-US'; u.rate = 0.85; speechSynthesis.speak(u); } catch (e) { toast('Máy này chưa phát âm được.'); }
-    });
+    })(0);
   }
   document.addEventListener('click', function (e) { var b = e.target.closest('[data-say]'); if (b) say(b.getAttribute('data-say'), b.getAttribute('data-rg')); });
 

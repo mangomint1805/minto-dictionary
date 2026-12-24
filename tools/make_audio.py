@@ -35,6 +35,8 @@ def mp3(text, rg, out, is_ph):
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', t.name, '-ac', '1', '-b:a', '48k', out], check=True)
 
 MF = os.path.join(ROOT, 'audio', 'ipa.json')
+# file mp3 nằm ở repo riêng: audio1 (uk) và audio2 (us). Đặt MD_AUDIO_UK / MD_AUDIO_US trỏ tới thư mục uk/, us/ của 2 repo đó.
+AD = {rg: os.environ.get('MD_AUDIO_' + rg.upper(), os.path.join(ROOT, 'audio', rg)) for rg in ('uk', 'us')}
 man = json.load(open(MF)) if os.path.exists(MF) else {}
 words = sorted(f[:-5] for f in os.listdir(os.path.join(ROOT, 'data/w')) if f.endswith('.json'))
 n = 0
@@ -46,7 +48,7 @@ for w in words:
     for rg in V:
         jobs = [(w, d[rg])] + [(w + '~' + str(i), e[rg]) for i, e in enumerate(d['entries']) if e.get(rg)]
         for name, ipa in jobs:
-            out = os.path.join(ROOT, 'audio', rg, name + '.mp3'); key = rg + '/' + name
+            out = os.path.join(AD[rg], name + '.mp3'); key = rg + '/' + name
             if het:
                 p = phon(ipa, rg)
                 if os.path.exists(out) and man.get(key) == p: continue
