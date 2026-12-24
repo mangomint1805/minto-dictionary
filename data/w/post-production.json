@@ -1,0 +1,46 @@
+{
+  "w": "post-production",
+  "uk": "/ˌpəʊst.prəˈdʌk.ʃən/",
+  "us": "/ˌpoʊst.prəˈdʌk.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FILM/MUSIC WORK",
+          "gram": "[U]",
+          "def": "the work done on a film, video or recording after it has been filmed or recorded, such as editing, adding sound and special effects",
+          "vi": "hậu kỳ (dựng phim, chỉnh màu, lồng tiếng, kỹ xảo sau khi quay/thu)",
+          "ex": [
+            { "en": "The film is now in post-production and will come out next year.", "vi": "Bộ phim đang trong giai đoạn hậu kỳ và sẽ ra mắt năm sau." },
+            { "en": "Most of the special effects were added in post-production.", "vi": "Phần lớn kỹ xảo được thêm vào ở khâu hậu kỳ." },
+            { "en": "She works in post-production as a video editor.", "vi": "Cô ấy làm hậu kỳ, công việc dựng video." }
+          ],
+          "pat": ["in post-production"],
+          "col": [
+            { "t": "post-production + danh từ", "w": ["work", "team", "house", "process", "editing"] },
+            { "t": "Động từ + in post-production", "w": ["be", "add sth", "fix sth", "remove sth"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "FILM/MUSIC WORK",
+          "gram": "only before noun",
+          "def": "connected with the work done after filming or recording",
+          "vi": "(thuộc) hậu kỳ",
+          "ex": [
+            { "en": "The post-production budget was bigger than expected.", "vi": "Kinh phí hậu kỳ lớn hơn dự tính." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["production (n)", "pre-production (n)", "produce (v)"],
+  "syn": ["editing"],
+  "opp": ["pre-production"],
+  "note": "Cũng viết postproduction (Anh-Mỹ) hoặc post production. Ba giai đoạn làm phim: pre-production (tiền kỳ), production (quay), post-production (hậu kỳ). Nói \"in post-production\", không nói \"on post-production\"; dân trong nghề hay gọi tắt là \"post\"."
+}

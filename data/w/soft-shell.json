@@ -1,0 +1,56 @@
+{
+  "w": "soft-shell",
+  "uk": "/ˈsɒft.ʃel/",
+  "us": "/ˈsɑːft.ʃel/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "ANIMAL/FOOD",
+          "gram": "only before noun",
+          "def": "(of a crab, turtle, etc.) having a soft shell, for example a crab that has just lost its old shell and can be eaten whole",
+          "vi": "mai mềm, vỏ mềm (cua lột, ba ba…)",
+          "ex": [
+            { "en": "We had fried soft-shell crab for dinner.", "vi": "Bữa tối chúng tôi ăn cua lột chiên." },
+            { "en": "Soft-shell crabs are eaten shell and all.", "vi": "Cua lột được ăn cả vỏ." }
+          ],
+          "col": [
+            { "t": "soft-shell + danh từ", "w": ["crab", "turtle", "taco"] }
+          ]
+        },
+        {
+          "gw": "CLOTHING",
+          "gram": "only before noun",
+          "def": "(of a jacket) made of a stretchy material that keeps out wind and light rain",
+          "vi": "(áo khoác) vải softshell, co giãn, chắn gió và mưa nhẹ",
+          "ex": [
+            { "en": "A soft-shell jacket is perfect for hiking in spring.", "vi": "Áo khoác softshell rất hợp để đi bộ đường dài mùa xuân." }
+          ],
+          "col": [
+            { "t": "soft-shell + danh từ", "w": ["jacket", "pants", "fabric"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: soft-shells",
+      "senses": [
+        {
+          "gw": "JACKET",
+          "gram": "[C]",
+          "def": "a soft-shell jacket",
+          "vi": "áo khoác softshell",
+          "ex": [
+            { "en": "I always pack a soft-shell when I go to the mountains.", "vi": "Tôi luôn mang theo một chiếc áo softshell khi lên núi." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["soft (adj)", "shell (n)", "hard-shell (adj)"],
+  "syn": [],
+  "opp": ["hard-shell"],
+  "note": "Cũng viết softshell (thường gặp với áo khoác) hoặc soft shell. Soft-shell crab = cua lột (cua vừa thay vỏ, ăn được cả con)."
+}

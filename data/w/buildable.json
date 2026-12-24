@@ -1,0 +1,66 @@
+{
+  "w": "buildable",
+  "uk": "/ˈbɪl.də.bəl/",
+  "us": "/ˈbɪl.də.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "LAND",
+          "def": "(of land) suitable or allowed to be built on",
+          "vi": "(đất) có thể xây dựng, được phép xây",
+          "ex": [
+            {
+              "en": "The farm has ten acres of buildable land.",
+              "vi": "Trang trại có mười mẫu đất được phép xây dựng."
+            },
+            {
+              "en": "Buildable plots near the coast are very expensive.",
+              "vi": "Các lô đất xây được gần biển rất đắt."
+            }
+          ],
+          "col": [
+            {
+              "t": "buildable + danh từ",
+              "w": [
+                "land",
+                "lot",
+                "plot",
+                "site",
+                "area"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "POSSIBLE TO BUILD",
+          "def": "possible to build or make, for example in a game or with a kit",
+          "vi": "có thể xây/lắp ráp được",
+          "ex": [
+            {
+              "en": "The game has over 200 buildable structures.",
+              "vi": "Trò chơi có hơn 200 công trình có thể xây."
+            },
+            {
+              "en": "The code is not buildable until you fix these errors.",
+              "vi": "Mã nguồn chưa thể biên dịch được cho đến khi bạn sửa các lỗi này."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "build (v)",
+    "building (n)",
+    "builder (n)"
+  ],
+  "syn": [
+    "developable"
+  ],
+  "opp": [
+    "unbuildable"
+  ],
+  "note": "Hay gặp trong quảng cáo bất động sản (buildable lot) và trong game xây dựng, lập trình."
+}

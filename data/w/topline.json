@@ -1,0 +1,85 @@
+{
+  "w": "topline",
+  "uk": "/ˈtɒp.laɪn/",
+  "us": "/ˈtɑːp.laɪn/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "MAIN FIGURES",
+          "gram": "only before noun",
+          "def": "giving only the most important facts or numbers, without details",
+          "vi": "(số liệu, kết quả) tổng quát, chính, tóm lược",
+          "ex": [
+            { "en": "The topline results of the survey will be ready on Monday.", "vi": "Kết quả tổng quát của cuộc khảo sát sẽ có vào thứ Hai." },
+            { "en": "Here are the topline numbers; the full report comes next week.", "vi": "Đây là các con số chính; báo cáo đầy đủ sẽ có vào tuần sau." }
+          ],
+          "col": [
+            { "t": "topline + danh từ", "w": ["results", "figures", "numbers", "findings", "data"] }
+          ]
+        },
+        {
+          "gw": "REVENUE",
+          "gram": "only before noun",
+          "def": "connected with a company's total sales, before costs are taken away",
+          "vi": "(thuộc) doanh thu tổng",
+          "ex": [
+            { "en": "The company reported strong topline growth this quarter.", "vi": "Công ty báo cáo doanh thu tổng tăng mạnh trong quý này." },
+            { "en": "Topline revenue rose by 8%, but profits fell.", "vi": "Doanh thu tổng tăng 8%, nhưng lợi nhuận lại giảm." }
+          ],
+          "col": [
+            { "t": "topline + danh từ", "w": ["growth", "revenue", "sales"] }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "forms": "số nhiều: toplines",
+      "senses": [
+        {
+          "gw": "REVENUE",
+          "gram": "[S]",
+          "def": "(business) the total amount of money a company gets from sales, shown on the top line of its accounts",
+          "vi": "doanh thu (dòng đầu của báo cáo kết quả kinh doanh)",
+          "ex": [
+            { "en": "New products helped grow the topline.", "vi": "Các sản phẩm mới giúp tăng doanh thu." },
+            { "en": "Cutting costs helps profit, but it does not improve the topline.", "vi": "Cắt giảm chi phí giúp tăng lợi nhuận nhưng không làm tăng doanh thu." }
+          ],
+          "pat": ["grow/boost the topline"]
+        },
+        {
+          "gw": "IN MUSIC",
+          "gram": "[C]",
+          "def": "the main tune and words of a pop song, written over a backing track",
+          "vi": "giai điệu chính và lời (của bài hát pop, viết trên nền nhạc có sẵn)",
+          "ex": [
+            { "en": "She writes toplines for several K-pop groups.", "vi": "Cô ấy viết giai điệu và lời cho vài nhóm nhạc K-pop." },
+            { "en": "The producer sent the beat and asked me for a topline.", "vi": "Nhà sản xuất gửi beat và nhờ tôi viết giai điệu chính." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "toplined, toplined, toplining",
+      "senses": [
+        {
+          "gw": "STAR",
+          "gram": "[T]",
+          "def": "(mainly US, informal) to be the main star of a film, show or event",
+          "vi": "đóng vai chính, là ngôi sao chính (của phim, chương trình)",
+          "ex": [
+            { "en": "Two famous actors will topline the new series.", "vi": "Hai diễn viên nổi tiếng sẽ đóng chính trong loạt phim mới." },
+            { "en": "The singer toplined the festival on Saturday night.", "vi": "Ca sĩ ấy là ngôi sao chính của lễ hội tối thứ Bảy." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["top (n, adj)", "line (n)", "bottom line (n)"],
+  "syn": ["revenue", "headline", "summary"],
+  "opp": ["bottom line"],
+  "note": "Cũng viết top-line hoặc top line. Trong kinh doanh: top line = doanh thu (dòng đầu báo cáo), bottom line = lợi nhuận (dòng cuối). Hay gặp trong báo cáo tài chính, tin kinh tế."
+}

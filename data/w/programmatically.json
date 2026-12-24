@@ -1,0 +1,62 @@
+{
+  "w": "programmatically",
+  "uk": "/ˌprəʊ.ɡrəˈmæt.ɪ.kli/",
+  "us": "/ˌproʊ.ɡrəˈmæt̬.ɪ.kli/",
+  "entries": [
+    {
+      "pos": "adverb",
+      "senses": [
+        {
+          "gw": "BY A PROGRAM",
+          "def": "by using a computer program or code, not by hand",
+          "vi": "bằng chương trình, bằng mã lệnh (tự động, không làm tay)",
+          "ex": [
+            {
+              "en": "The reports are generated programmatically every night.",
+              "vi": "Các báo cáo được tạo tự động bằng chương trình mỗi đêm."
+            },
+            {
+              "en": "You can access the data programmatically through our API.",
+              "vi": "Bạn có thể truy cập dữ liệu bằng mã lệnh qua API của chúng tôi."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + programmatically",
+              "w": [
+                "generate",
+                "create",
+                "access",
+                "update",
+                "control"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "BY A PLAN",
+          "def": "(formal) in a way that follows a plan or programme",
+          "vi": "theo chương trình, theo kế hoạch",
+          "ex": [
+            {
+              "en": "The changes were introduced programmatically over five years.",
+              "vi": "Các thay đổi được đưa vào theo kế hoạch trong năm năm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "program (n, v)",
+    "programmatic (adj)",
+    "programmer (n)"
+  ],
+  "syn": [
+    "automatically"
+  ],
+  "opp": [
+    "manually"
+  ],
+  "note": "Rất hay gặp trong tài liệu lập trình. Chú ý trọng âm rơi vào -mat-: pro-gra-MAT-i-cally."
+}

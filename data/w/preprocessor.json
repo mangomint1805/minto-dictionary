@@ -1,0 +1,63 @@
+{
+  "w": "preprocessor",
+  "uk": "/ˌpriːˈprəʊ.ses.ər/",
+  "us": "/ˌpriːˈprɑː.ses.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: preprocessors",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[C]",
+          "def": "a computer program that changes or prepares data or code before another program uses it",
+          "vi": "bộ tiền xử lý (chương trình xử lý trước dữ liệu/mã nguồn)",
+          "ex": [
+            {
+              "en": "Sass is a CSS preprocessor.",
+              "vi": "Sass là một bộ tiền xử lý CSS."
+            },
+            {
+              "en": "The C preprocessor handles lines that start with #.",
+              "vi": "Bộ tiền xử lý C xử lý các dòng bắt đầu bằng dấu #."
+            },
+            {
+              "en": "We use a preprocessor to clean the data before training the model.",
+              "vi": "Chúng tôi dùng bộ tiền xử lý để làm sạch dữ liệu trước khi huấn luyện mô hình."
+            }
+          ],
+          "col": [
+            {
+              "t": "Danh từ + preprocessor",
+              "w": [
+                "CSS",
+                "C",
+                "text",
+                "data"
+              ]
+            },
+            {
+              "t": "preprocessor + danh từ",
+              "w": [
+                "directive",
+                "macro",
+                "step"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "preprocess (v)",
+    "preprocessing (n)",
+    "process (v)",
+    "processor (n)"
+  ],
+  "syn": [],
+  "opp": [
+    "postprocessor"
+  ],
+  "note": "Thuật ngữ lập trình. Anh-Mỹ đọc process /ˈprɑː.ses/, Anh-Anh /ˈprəʊ.ses/. Hoạt động tiền xử lý dữ liệu gọi là preprocessing (data preprocessing)."
+}

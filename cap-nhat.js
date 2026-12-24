@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: '2026-12-21r2', date: '21/12/2026', title: 'Thêm từ còn thiếu (đợt r2)', items: [ 'Thêm các từ người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21r1', date: '21/12/2026', title: 'Thêm từ còn thiếu (đợt r1)', items: [ 'Thêm các từ người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21r0', date: '21/12/2026', title: 'Thêm từ còn thiếu (đợt r0)', items: [ 'Thêm các từ người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-24nghia', date: '24/12/2026', title: 'Rà lại nghĩa các từ đã có', items: [ 'Rà khoảng 1.400 từ thông dụng mới có ít nghĩa, thêm 46 nghĩa còn thiếu, như lag "bị giật, bị lag", intervention "can thiệp y tế", negotiate "vượt qua (khúc cua, cầu thang)", supervisor "giáo viên hướng dẫn", ranch "sốt ranch".', 'Thêm kết hợp từ cho khoảng 110 nghĩa trước đây chưa có.' ] },

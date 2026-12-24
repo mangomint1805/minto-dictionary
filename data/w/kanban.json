@@ -1,0 +1,51 @@
+{
+  "w": "kanban",
+  "uk": "/ˈkæn.bæn/",
+  "us": "/ˈkɑːn.bɑːn/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "WORK METHOD",
+          "gram": "[U]",
+          "def": "a way of managing work in which tasks are shown as cards on a board and moved through stages such as 'to do', 'doing' and 'done'",
+          "vi": "phương pháp Kanban (quản lý công việc bằng bảng thẻ chia cột: cần làm, đang làm, đã xong)",
+          "ex": [
+            {
+              "en": "Our team uses kanban to track tasks.",
+              "vi": "Nhóm chúng tôi dùng Kanban để theo dõi công việc."
+            },
+            {
+              "en": "Move the card to the 'Done' column on the kanban board.",
+              "vi": "Kéo thẻ sang cột 'Đã xong' trên bảng Kanban."
+            },
+            {
+              "en": "Kanban was first developed in Japanese car factories.",
+              "vi": "Kanban được phát triển đầu tiên trong các nhà máy ô tô Nhật Bản."
+            }
+          ],
+          "pat": [
+            "kanban board",
+            "kanban card"
+          ],
+          "col": [
+            {
+              "t": "kanban + danh từ",
+              "w": [
+                "board",
+                "card",
+                "system",
+                "method"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "Từ gốc tiếng Nhật (nghĩa là \"bảng hiệu\"), hay gặp trong quản lý dự án, phần mềm (Trello, Jira). Thường viết Kanban viết hoa."
+}

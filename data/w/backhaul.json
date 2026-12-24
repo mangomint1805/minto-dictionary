@@ -1,0 +1,91 @@
+{
+  "w": "backhaul",
+  "uk": "/ˈbæk.hɔːl/",
+  "us": "/ˈbæk.hɑːl/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "RETURN JOURNEY",
+          "gram": "[C or U]",
+          "def": "the journey a truck, ship, etc. makes back to its starting point, especially when it carries goods instead of travelling empty",
+          "vi": "chặng chở hàng chiều về (thay vì chạy rỗng)",
+          "ex": [
+            {
+              "en": "Finding backhaul loads helps truck drivers save money.",
+              "vi": "Tìm được hàng chở chiều về giúp tài xế xe tải tiết kiệm tiền."
+            },
+            {
+              "en": "The company offers cheap backhaul rates.",
+              "vi": "Công ty có giá cước chiều về rẻ."
+            }
+          ],
+          "col": [
+            {
+              "t": "backhaul + danh từ",
+              "w": [
+                "load",
+                "rate",
+                "trip",
+                "freight"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "NETWORK",
+          "gram": "[U]",
+          "def": "(technical) the part of a phone or internet network that connects local sites, such as mobile phone towers, to the main network",
+          "vi": "mạng truyền dẫn trung chuyển (nối trạm phát với mạng lõi)",
+          "ex": [
+            {
+              "en": "The operator is upgrading its fibre backhaul for 5G.",
+              "vi": "Nhà mạng đang nâng cấp đường truyền cáp quang trung chuyển cho 5G."
+            },
+            {
+              "en": "Slow backhaul can limit internet speeds even with a strong signal.",
+              "vi": "Đường truyền trung chuyển chậm có thể làm giảm tốc độ mạng dù sóng mạnh."
+            }
+          ],
+          "col": [
+            {
+              "t": "tính từ + backhaul",
+              "w": [
+                "mobile",
+                "fibre (Anh-Anh) / fiber (Anh-Mỹ)",
+                "wireless",
+                "microwave"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "forms": "backhauled, backhauled, backhauling",
+      "senses": [
+        {
+          "gw": "CARRY BACK",
+          "gram": "[T]",
+          "def": "to carry goods on the return part of a journey",
+          "vi": "chở hàng chiều về",
+          "ex": [
+            {
+              "en": "The trucks deliver food to the city and backhaul empty crates.",
+              "vi": "Xe tải chở thực phẩm vào thành phố rồi chở thùng rỗng về."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "haul (v, n)",
+    "haulage (n)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Từ chuyên ngành logistics và viễn thông. Trong logistics, chặng đi chính gọi là headhaul (hoặc linehaul); chở hàng chiều về giúp xe không phải chạy rỗng (empty backhaul)."
+}

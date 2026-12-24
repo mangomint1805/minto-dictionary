@@ -1,0 +1,50 @@
+{
+  "w": "bootable",
+  "uk": "/ˈbuː.tə.bəl/",
+  "us": "/ˈbuː.t̬ə.bəl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "def": "(computing) able to be used to start a computer and load its operating system",
+          "vi": "(máy tính) có thể khởi động được, dùng để boot máy",
+          "ex": [
+            {
+              "en": "You need a bootable USB drive to install Windows.",
+              "vi": "Bạn cần một USB boot để cài Windows."
+            },
+            {
+              "en": "Make a bootable copy of your system before upgrading.",
+              "vi": "Hãy tạo một bản sao có thể khởi động của hệ thống trước khi nâng cấp."
+            },
+            {
+              "en": "The disk is no longer bootable.",
+              "vi": "Ổ đĩa không còn khởi động được nữa."
+            }
+          ],
+          "col": [
+            {
+              "t": "bootable + danh từ",
+              "w": [
+                "USB (drive)",
+                "disk",
+                "CD",
+                "image",
+                "partition"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "boot (v, n)",
+    "reboot (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ tin học, dân IT Việt Nam hay nói \"USB boot\" = bootable USB drive."
+}

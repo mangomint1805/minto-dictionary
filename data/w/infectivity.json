@@ -1,0 +1,30 @@
+{
+  "w": "infectivity",
+  "uk": "/ˌɪn.fekˈtɪv.ə.ti/",
+  "us": "/ˌɪn.fekˈtɪv.ə.ti/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "ABILITY TO INFECT",
+          "gram": "[U]",
+          "def": "(technical) how easily a virus, bacteria, etc. can enter the body and cause an infection",
+          "vi": "khả năng lây nhiễm, độ lây nhiễm (của mầm bệnh)",
+          "ex": [
+            { "en": "The new variant has higher infectivity than earlier ones.", "vi": "Biến thể mới có khả năng lây nhiễm cao hơn các biến thể trước." },
+            { "en": "Scientists measured the virus's infectivity at different temperatures.", "vi": "Các nhà khoa học đo khả năng lây nhiễm của virus ở các nhiệt độ khác nhau." }
+          ],
+          "col": [
+            { "t": "Tính từ + infectivity", "w": ["high", "low", "increased", "reduced"] },
+            { "t": "Động từ + infectivity", "w": ["increase", "reduce", "measure", "lose"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["infect (v)", "infection (n)", "infective (adj)", "infectious (adj)", "infectiousness (n)"],
+  "syn": ["infectiousness", "transmissibility"],
+  "opp": [],
+  "note": "Từ chuyên ngành y sinh. Văn nói thường dùng infectiousness hoặc nói \"how easily it spreads\". Nhấn âm \"tiv\": in-fek-TIV-i-ty."
+}

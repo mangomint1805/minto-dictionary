@@ -1,0 +1,51 @@
+{
+  "w": "convolutional",
+  "uk": "/ˌkɒn.vəˈluː.ʃən.əl/",
+  "us": "/ˌkɑːn.vəˈluː.ʃən.əl/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "IN COMPUTING",
+          "gram": "only before noun",
+          "def": "(specialized) using convolution, a mathematical method that moves a small filter across data such as an image to find patterns",
+          "vi": "tích chập (trong AI, xử lý ảnh)",
+          "ex": [
+            {
+              "en": "A convolutional neural network can recognize faces in photos.",
+              "vi": "Mạng nơ-ron tích chập có thể nhận diện khuôn mặt trong ảnh."
+            },
+            {
+              "en": "The first convolutional layer detects simple edges.",
+              "vi": "Lớp tích chập đầu tiên phát hiện các cạnh đơn giản."
+            },
+            {
+              "en": "Convolutional models are widely used in image processing.",
+              "vi": "Các mô hình tích chập được dùng rộng rãi trong xử lý ảnh."
+            }
+          ],
+          "col": [
+            {
+              "t": "convolutional + danh từ",
+              "w": [
+                "neural network",
+                "layer",
+                "filter",
+                "model",
+                "code"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "convolution (n)",
+    "convolve (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Gặp chủ yếu trong trí tuệ nhân tạo: convolutional neural network (CNN) = mạng nơ-ron tích chập. Trong viễn thông còn có convolutional code (mã chập). Trọng âm: con-vơ-LU-sân-nồl."
+}

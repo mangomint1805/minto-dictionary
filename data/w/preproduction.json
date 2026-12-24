@@ -1,0 +1,79 @@
+{
+  "w": "preproduction",
+  "uk": "/ˌpriː.prəˈdʌk.ʃən/",
+  "us": "/ˌpriː.prəˈdʌk.ʃən/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "FILM",
+          "gram": "[U]",
+          "def": "the work done before filming or recording starts, such as planning, writing, casting and finding places to film",
+          "vi": "giai đoạn tiền kỳ (chuẩn bị trước khi quay phim, thu âm)",
+          "ex": [
+            {
+              "en": "The movie is currently in preproduction.",
+              "vi": "Bộ phim hiện đang trong giai đoạn tiền kỳ."
+            },
+            {
+              "en": "Preproduction took almost a year.",
+              "vi": "Khâu tiền kỳ mất gần một năm."
+            },
+            {
+              "en": "We spent preproduction choosing locations and actors.",
+              "vi": "Trong giai đoạn tiền kỳ, chúng tôi chọn bối cảnh và diễn viên."
+            }
+          ],
+          "pat": [
+            "in preproduction"
+          ],
+          "col": [
+            {
+              "t": "Động từ + (into) preproduction",
+              "w": [
+                "be in",
+                "go into",
+                "enter",
+                "begin"
+              ]
+            },
+            {
+              "t": "preproduction + danh từ",
+              "w": [
+                "stage",
+                "phase",
+                "work",
+                "meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "gw": "FACTORY",
+          "gram": "[U]",
+          "def": "the stage before a product is made in large numbers, when it is tested and prepared",
+          "vi": "giai đoạn trước sản xuất hàng loạt (chạy thử, hoàn thiện mẫu)",
+          "ex": [
+            {
+              "en": "The preproduction models were sent to reviewers.",
+              "vi": "Các mẫu trước sản xuất hàng loạt đã được gửi cho người đánh giá."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "production (n)",
+    "postproduction (n)",
+    "produce (v)"
+  ],
+  "syn": [
+    "planning stage"
+  ],
+  "opp": [
+    "postproduction"
+  ],
+  "note": "Còn viết pre-production. Ba giai đoạn làm phim: preproduction (tiền kỳ) → production (quay) → postproduction (hậu kỳ: dựng phim, âm thanh, kỹ xảo)."
+}

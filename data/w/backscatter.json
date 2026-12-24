@@ -1,0 +1,57 @@
+{
+  "w": "backscatter",
+  "uk": "/ˈbækˌskæt.ər/",
+  "us": "/ˈbækˌskæt̬.ɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "PHYSICS",
+          "gram": "[U]",
+          "def": "(technical) the bouncing back of light, radio waves, X-rays or particles in the direction they came from",
+          "vi": "hiện tượng tán xạ ngược",
+          "ex": [
+            {
+              "en": "The radar measures backscatter from the sea surface.",
+              "vi": "Radar đo tín hiệu tán xạ ngược từ mặt biển."
+            },
+            {
+              "en": "Fog causes backscatter, so high-beam lights make it harder to see.",
+              "vi": "Sương mù gây tán xạ ngược, nên bật đèn pha lại càng khó nhìn."
+            }
+          ]
+        },
+        {
+          "gw": "SCANNER",
+          "gram": "[U]",
+          "def": "used to describe a type of X-ray scanner, for example at airports, that shows objects hidden under clothes",
+          "vi": "(máy quét) tia X tán xạ ngược, máy soi chiếu toàn thân",
+          "ex": [
+            {
+              "en": "Some airports removed their backscatter scanners because of privacy concerns.",
+              "vi": "Một số sân bay gỡ bỏ máy soi chiếu toàn thân vì lo ngại quyền riêng tư."
+            }
+          ],
+          "col": [
+            {
+              "t": "backscatter + danh từ",
+              "w": [
+                "scanner",
+                "machine",
+                "X-ray",
+                "imaging"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "scatter (v)"
+  ],
+  "syn": [],
+  "opp": [],
+  "note": "Thuật ngữ vật lý, kỹ thuật. Trong chụp ảnh dưới nước, backscatter là những đốm sáng do đèn flash chiếu vào hạt bụi trong nước."
+}

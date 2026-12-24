@@ -1,0 +1,52 @@
+{
+  "w": "narrowband",
+  "uk": "/ˈnær.əʊ.bænd/",
+  "us": "/ˈner.oʊ.bænd/",
+  "entries": [
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "gw": "COMMUNICATIONS",
+          "gram": "only before noun",
+          "def": "using only a small range of frequencies, so that it can send only a small amount of data at one time",
+          "vi": "băng hẹp (truyền dữ liệu ít, tốc độ thấp)",
+          "ex": [
+            { "en": "Old dial-up internet was a narrowband connection.", "vi": "Internet quay số ngày xưa là kết nối băng hẹp." },
+            { "en": "Smart meters often use narrowband networks to send small amounts of data.", "vi": "Đồng hồ điện thông minh thường dùng mạng băng hẹp để gửi lượng dữ liệu nhỏ." }
+          ],
+          "col": [
+            { "t": "narrowband + danh từ", "w": ["connection", "network", "signal", "IoT"] }
+          ]
+        },
+        {
+          "gw": "LIGHT/SOUND",
+          "gram": "only before noun",
+          "def": "(technical) covering only a small range of wavelengths or sound frequencies",
+          "vi": "dải hẹp (ánh sáng, âm thanh chỉ trong một khoảng bước sóng/tần số nhỏ)",
+          "ex": [
+            { "en": "The camera uses a narrowband filter to photograph distant stars.", "vi": "Máy ảnh dùng kính lọc dải hẹp để chụp các ngôi sao xa." }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMMUNICATIONS",
+          "gram": "[U]",
+          "def": "a way of sending data that uses a small range of frequencies and is slower than broadband",
+          "vi": "công nghệ truyền dẫn băng hẹp",
+          "ex": [
+            { "en": "Many rural areas were still on narrowband in the early 2000s.", "vi": "Nhiều vùng nông thôn vẫn dùng mạng băng hẹp vào đầu những năm 2000." }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["broadband (n, adj)", "bandwidth (n)"],
+  "syn": [],
+  "opp": ["broadband", "wideband"],
+  "note": "Trái nghĩa với broadband (băng rộng). Hay gặp trong bài về viễn thông, mạng IoT (NB-IoT = Narrowband IoT)."
+}

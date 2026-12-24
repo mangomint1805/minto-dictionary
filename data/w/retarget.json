@@ -1,0 +1,41 @@
+{
+  "w": "retarget",
+  "uk": "/ˌriːˈtɑː.ɡɪt/",
+  "us": "/ˌriːˈtɑːr.ɡɪt/",
+  "entries": [
+    {
+      "pos": "verb",
+      "forms": "retargeted, retargeted, retargeting",
+      "senses": [
+        {
+          "gw": "AIM AGAIN",
+          "gram": "[T]",
+          "def": "to aim something, such as a product, plan or weapon, at a different target or group",
+          "vi": "nhắm lại mục tiêu, chuyển hướng sang mục tiêu/đối tượng khác",
+          "ex": [
+            { "en": "The company retargeted the drink at teenagers.", "vi": "Công ty chuyển hướng đồ uống sang đối tượng thanh thiếu niên." },
+            { "en": "The funding was retargeted to rural schools.", "vi": "Nguồn tài trợ được chuyển sang các trường học ở nông thôn." }
+          ],
+          "pat": ["retarget sth at/to sb/sth"]
+        },
+        {
+          "gw": "ONLINE ADVERTISING",
+          "gram": "[T]",
+          "def": "to show online adverts to people who have already visited a website or looked at a product",
+          "vi": "tiếp thị lại, quảng cáo bám đuổi (hiện quảng cáo cho người đã từng ghé web/xem sản phẩm)",
+          "ex": [
+            { "en": "Shoppers who leave items in their cart are retargeted with ads on social media.", "vi": "Người mua để quên hàng trong giỏ sẽ bị quảng cáo bám đuổi trên mạng xã hội." },
+            { "en": "Retargeting can increase sales, but some users find it annoying.", "vi": "Tiếp thị lại có thể tăng doanh số, nhưng một số người dùng thấy phiền." }
+          ],
+          "col": [
+            { "t": "retargeting + danh từ", "w": ["ads", "campaign", "strategy", "pixel"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": ["target (n, v)", "retargeting (n)", "remarketing (n)"],
+  "syn": ["redirect", "refocus", "remarket"],
+  "opp": [],
+  "note": "Trong marketing hay gặp danh từ retargeting (= remarketing): tiếp thị lại, quảng cáo bám đuổi. Đọc nhấn âm \"tar\": re-TAR-get; chữ g đọc /ɡ/ (không đọc /dʒ/)."
+}

@@ -1,0 +1,40 @@
+{
+  "w": "ciphertext",
+  "uk": "/ˈsaɪ.fə.tekst/",
+  "us": "/ˈsaɪ.fɚ.tekst/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "CODED TEXT",
+          "gram": "[U]",
+          "def": "text that has been changed into a secret code so that only people with the key can read it",
+          "vi": "bản mã, văn bản đã mã hoá",
+          "ex": [
+            {
+              "en": "The program turns your message into ciphertext.",
+              "vi": "Chương trình biến tin nhắn của bạn thành bản mã."
+            },
+            {
+              "en": "Without the key, the ciphertext is impossible to read.",
+              "vi": "Không có khoá thì không thể đọc được bản mã."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "cipher (n)",
+    "encrypt (v)",
+    "decrypt (v)"
+  ],
+  "syn": [
+    "encrypted text"
+  ],
+  "opp": [
+    "plaintext"
+  ],
+  "note": "Thuật ngữ mật mã / công nghệ thông tin. Cặp đối: plaintext (bản rõ) → mã hoá (encrypt) → ciphertext (bản mã)."
+}
