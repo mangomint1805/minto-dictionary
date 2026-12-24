@@ -1,0 +1,53 @@
+{
+  "w": "rubber duck",
+  "uk": "/ˌrʌb.ə ˈdʌk/",
+  "us": "/ˌrʌb.ɚ ˈdʌk/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: rubber ducks",
+      "senses": [
+        {
+          "gw": "TOY",
+          "gram": "[C]",
+          "def": "a small toy duck made of rubber or plastic that floats in the bath",
+          "vi": "vịt cao su (đồ chơi trong bồn tắm)",
+          "ex": [
+            {
+              "en": "The baby loves playing with her rubber duck in the bath.",
+              "vi": "Em bé thích chơi với con vịt cao su trong bồn tắm."
+            },
+            {
+              "en": "Thousands of rubber ducks were released into the river for the charity race.",
+              "vi": "Hàng nghìn con vịt cao su được thả xuống sông cho cuộc đua từ thiện."
+            }
+          ]
+        },
+        {
+          "gw": "PROGRAMMING",
+          "gram": "[C]",
+          "def": "an object that a programmer explains their code to, line by line, in order to find mistakes",
+          "vi": "con vịt cao su (vật để lập trình viên giảng giải code cho nó nghe nhằm tìm lỗi)",
+          "ex": [
+            {
+              "en": "I found the bug by explaining my code to a rubber duck.",
+              "vi": "Tôi tìm ra lỗi nhờ giảng giải code cho con vịt cao su nghe."
+            },
+            {
+              "en": "Rubber duck debugging works because talking forces you to think slowly.",
+              "vi": "Cách gỡ lỗi kiểu vịt cao su hiệu quả vì nói ra buộc bạn phải nghĩ chậm lại."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "rubber (n)",
+    "duck (n)"
+  ],
+  "syn": [
+    "rubber ducky"
+  ],
+  "opp": []
+}

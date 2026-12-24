@@ -1,0 +1,33 @@
+{
+  "w": "word wrap",
+  "uk": "/ˈwɜːd ræp/",
+  "us": "/ˈwɝːd ræp/",
+  "entries": [
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "gw": "COMPUTING",
+          "gram": "[U]",
+          "def": "a feature in a computer program that automatically moves a word to the next line when there is no more space on the current line",
+          "vi": "tự động xuống dòng (trong phần mềm soạn thảo)",
+          "ex": [
+            {
+              "en": "Turn on word wrap so you can read the whole line without scrolling.",
+              "vi": "Bật chế độ tự xuống dòng để đọc hết dòng mà không phải cuộn ngang."
+            },
+            {
+              "en": "The text looks strange because word wrap is switched off.",
+              "vi": "Văn bản trông lạ vì đang tắt chế độ tự xuống dòng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [
+    "wrap (v)"
+  ],
+  "syn": [],
+  "opp": []
+}
