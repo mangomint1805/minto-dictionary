@@ -1,0 +1,33 @@
+{
+  "w": "single point of failure",
+  "uk": "/ˌsɪŋ.ɡəl ˌpɔɪnt əv ˈfeɪ.ljər/",
+  "us": "/ˌsɪŋ.ɡəl ˌpɔɪnt əv ˈfeɪ.ljɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: single points of failure",
+      "senses": [
+        {
+          "gw": "WEAK PART",
+          "gram": "[C]",
+          "def": "one part of a system that, if it stops working, causes the whole system to stop working",
+          "vi": "điểm lỗi duy nhất, mắt xích yếu làm sập cả hệ thống",
+          "ex": [
+            {
+              "en": "The old server is a single point of failure for the whole website.",
+              "vi": "Máy chủ cũ là điểm lỗi duy nhất có thể làm sập cả trang web."
+            },
+            {
+              "en": "If only one person knows the password, that person is a single point of failure.",
+              "vi": "Nếu chỉ một người biết mật khẩu thì người đó là mắt xích yếu của cả hệ thống."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [],
+  "opp": [],
+  "note": "Viết tắt SPOF, dùng trong CNTT và quản trị rủi ro."
+}

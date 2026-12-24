@@ -1,0 +1,46 @@
+{
+  "w": "web server",
+  "uk": "/ˈweb ˌsɜː.vər/",
+  "us": "/ˈweb ˌsɝː.vɚ/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: web servers",
+      "senses": [
+        {
+          "gw": "COMPUTER",
+          "gram": "[C]",
+          "def": "a computer or a program that stores websites and sends web pages to people's browsers when they ask for them",
+          "vi": "máy chủ web",
+          "ex": [
+            {
+              "en": "The website went down because the web server crashed.",
+              "vi": "Trang web bị sập vì máy chủ web gặp sự cố."
+            },
+            {
+              "en": "Our web server is hosted in a data centre in Singapore.",
+              "vi": "Máy chủ web của chúng tôi được đặt ở một trung tâm dữ liệu tại Singapore."
+            }
+          ],
+          "col": [
+            {
+              "t": "Động từ + web server",
+              "w": [
+                "run",
+                "set up",
+                "host",
+                "restart"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "server",
+    "host"
+  ],
+  "opp": []
+}
