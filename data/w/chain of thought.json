@@ -1,0 +1,47 @@
+{
+  "w": "chain of thought",
+  "uk": "/ˌtʃeɪn əv ˈθɔːt/",
+  "us": "/ˌtʃeɪn əv ˈθɑːt/",
+  "entries": [
+    {
+      "pos": "noun",
+      "forms": "số nhiều: chains of thought",
+      "senses": [
+        {
+          "gw": "IDEAS",
+          "gram": "[C]",
+          "def": "a series of connected ideas that follow one after another in your mind",
+          "vi": "chuỗi suy nghĩ, mạch suy nghĩ",
+          "ex": [
+            {
+              "en": "The phone rang and broke my chain of thought.",
+              "vi": "Điện thoại reo làm đứt mạch suy nghĩ của tôi."
+            },
+            {
+              "en": "It's hard to follow his chain of thought when he jumps between topics.",
+              "vi": "Khó theo kịp mạch suy nghĩ của anh ấy khi anh ấy cứ nhảy từ chủ đề này sang chủ đề khác."
+            }
+          ]
+        },
+        {
+          "gw": "IN AI",
+          "gram": "[U]",
+          "def": "a way of getting an AI model to solve a problem by writing out the steps of its reasoning one by one before giving an answer",
+          "vi": "chuỗi suy luận (trong AI)",
+          "ex": [
+            {
+              "en": "Chain-of-thought prompting helps the model solve maths problems more accurately.",
+              "vi": "Kỹ thuật gợi ý theo chuỗi suy luận giúp mô hình giải toán chính xác hơn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fam": [],
+  "syn": [
+    "train of thought"
+  ],
+  "opp": [],
+  "note": "Nghĩa thông thường giống \"train of thought\" (phổ biến hơn). Khi đứng trước danh từ thường viết có gạch nối: chain-of-thought reasoning."
+}
