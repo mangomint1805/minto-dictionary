@@ -102,6 +102,10 @@ ul.ex .tr{display:block;color:var(--dim);font-size:14.5px}
 .phr b{display:block;font-size:16.5px}
 .side{display:grid;gap:10px;margin:22px 0 0}
 .side .box{background:var(--card);border:1px solid var(--line)}
+.fam{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:var(--card);border:1px solid var(--line);display:flex;gap:4px 14px;align-items:baseline}
+.fam h2{flex:none;margin:0;font:700 12.5px/1.6 'IBM Plex Sans',sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--dim)}
+.fam .links{min-width:0}
+@media (max-width:520px){.fam{display:block}}
 .links a{display:inline-block;margin:2px 8px 2px 0;font-weight:600}
 .note{background:var(--hl);border-left:4px solid var(--acc);border-radius:0 var(--r) var(--r) 0;padding:12px 16px 12px 14px;margin:24px 0 0;font-size:15.5px;line-height:1.6}
 .note .nh{font-weight:700;color:var(--acc-ink);font-size:15px;margin:0 0 6px;letter-spacing:.02em}

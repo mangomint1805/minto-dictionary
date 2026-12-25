@@ -389,6 +389,8 @@
       (d.entries.length > 1 ? '<nav class="posnav" aria-label="Từ loại">' + d.entries.map(function (e, i) { return '<a href="#p' + i + '" data-jump="p' + i + '">' + esc(e.pos) + (d.entries.filter(function (x) { return x.pos === e.pos; }).length > 1 ? ' (' + esc(e.senses[0].gw.toLowerCase()) + ')' : '') + '</a>'; }).join('') + '</nav>' : '') + '</header>';
     if (rv) h += warnHtml(rv) + (hideAll ? vbtn(rv) + '<div class="vbody" hidden>' : '');
     else if (Object.keys(stg).length) h += '<p class="vmini">' + (stg.slur ? '🚫 Từ này có một nghĩa miệt thị, xúc phạm' : '⚠ Từ này có nghĩa thô tục') + ' (đánh dấu ở nghĩa đó' + (showV() ? '' : ', đang ẩn') + '). Không dùng nghĩa này với thầy cô, người lớn hay trong bài thi.</p>';
+    // họ từ nằm ngay dưới đầu trang, trước phần nghĩa
+    if (d.fam && d.fam.length) h += '<section class="fam" aria-label="Họ từ"><h2>Họ từ</h2><div class="links">' + words(d.fam) + '</div></section>';
     var multi = d.entries.some(function (e) { return e.uk; });
     d.entries.forEach(function (e, i) {
       h += '<section class="entry" id="p' + i + '"><div class="pos"><h2>' + esc(dispE(d.w, e.pos)) + '</h2><em>' + esc(e.pos) + '</em><span class="muted">(' + esc(POSV[e.pos] || e.pos) + ')</span>' + (CHIP[d.tag] ? '<span class="tagchip">' + CHIP[d.tag] + '</span>' : '') + '</div>';
@@ -400,7 +402,6 @@
     });
     if (d.note) h += noteHtml(d.note, d.w);
     var side = '';
-    if (d.fam && d.fam.length) side += '<div class="box"><h3>Họ từ</h3><div class="links">' + words(d.fam) + '</div></div>';
     if (d.syn && d.syn.length) side += '<div class="box"><h3>Từ đồng nghĩa</h3>' + glossList(d.syn, d.entries[0].pos) + '</div>';
     if (d.opp && d.opp.length) side += '<div class="box"><h3>Từ trái nghĩa</h3>' + glossList(d.opp, d.entries[0].pos) + '</div>';
     if (side) h += '<div class="side">' + side + '</div>';
