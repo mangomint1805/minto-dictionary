@@ -63,6 +63,120 @@
           "pat": [
             "pull up a chair"
           ]
+        },
+        {
+          "gw": "MOVE UPWARDS",
+          "gram": "[T, separable]",
+          "def": "to pull clothes or something else up to a higher position",
+          "vi": "kéo (quần, tất, tay áo…) lên",
+          "ex": [
+            {
+              "en": "He pulled up his socks and tied his shoes.",
+              "vi": "Anh ấy kéo tất lên rồi buộc dây giày."
+            },
+            {
+              "en": "Pull your sleeves up or they'll get wet.",
+              "vi": "Xắn tay áo lên đi kẻo bị ướt."
+            }
+          ],
+          "pat": [
+            "pull sth up / pull up sth"
+          ]
+        },
+        {
+          "gw": "SHOW ON SCREEN",
+          "gram": "[T, separable]",
+          "def": "(informal) to find a file, web page or piece of information and show it on a computer or phone screen",
+          "vi": "mở, tìm cho hiện ra (tài liệu, trang web) trên màn hình",
+          "ex": [
+            {
+              "en": "Can you pull up last month's sales figures?",
+              "vi": "Bạn mở số liệu bán hàng tháng trước lên được không?"
+            },
+            {
+              "en": "She pulled up a map on her phone.",
+              "vi": "Cô ấy mở bản đồ trên điện thoại."
+            }
+          ],
+          "pat": [
+            "pull up sth / pull sth up (on sth)"
+          ]
+        },
+        {
+          "gw": "CRITICIZE",
+          "gram": "[T, separable]",
+          "def": "(mainly UK) to tell someone that they have done something wrong",
+          "vi": "nhắc nhở, bắt lỗi, phê bình (ai)",
+          "ex": [
+            {
+              "en": "The teacher pulled him up on his spelling.",
+              "vi": "Cô giáo nhắc lỗi chính tả của cậu ấy."
+            },
+            {
+              "en": "I was pulled up for arriving late.",
+              "vi": "Tôi bị nhắc nhở vì đến muộn."
+            }
+          ],
+          "pat": [
+            "pull sb up (on/for sth)"
+          ]
+        },
+        {
+          "gw": "STOP RUNNING",
+          "gram": "[I]",
+          "def": "if a runner or a horse pulls up, they suddenly stop during a race, often because of an injury",
+          "vi": "(vận động viên, ngựa đua) đột ngột dừng lại giữa cuộc đua (thường do chấn thương)",
+          "ex": [
+            {
+              "en": "The favourite pulled up with a leg injury halfway through the race.",
+              "vi": "Con ngựa được kỳ vọng nhất phải dừng giữa chừng vì đau chân."
+            },
+            {
+              "en": "He pulled up holding his hamstring.",
+              "vi": "Anh ấy dừng lại, ôm lấy đùi sau."
+            }
+          ]
+        },
+        {
+          "gw": "ARRIVE",
+          "gram": "(tiếng lóng)",
+          "tag": "slang",
+          "def": "to come to a place, arrive or come over, often by car; 'pull up on someone' means to go and see someone, sometimes to confront them",
+          "vi": "tới, ghé qua, có mặt; (pull up on sb) tìm tới gặp ai, có khi để gây sự",
+          "ex": [
+            {
+              "en": "We're having a party tonight – pull up!",
+              "vi": "Tối nay tụi mình có tiệc đó – ghé qua nha!"
+            },
+            {
+              "en": "He pulled up on me after school to talk about it.",
+              "vi": "Sau giờ học cậu ta tìm tới gặp tôi để nói chuyện đó."
+            }
+          ],
+          "pat": [
+            "pull up (to sth)",
+            "pull up on sb"
+          ]
+        },
+        {
+          "gw": "DJ REWIND",
+          "gram": "(tiếng lóng)",
+          "tag": "slang",
+          "def": "(UK, Jamaican) to stop a song and play it again from the start because the crowd loves it; also shouted by the crowd or the MC",
+          "vi": "(DJ) dừng bài rồi cho chạy lại từ đầu vì khán giả quá phấn khích; tiếng hô 'chơi lại!'",
+          "ex": [
+            {
+              "en": "The crowd went wild, so the DJ had to pull up the tune.",
+              "vi": "Đám đông phát cuồng nên DJ phải cho chạy lại bài."
+            },
+            {
+              "en": "\"Pull up! Pull up!\" everyone shouted.",
+              "vi": "\"Chơi lại! Chơi lại!\" mọi người hét lên."
+            }
+          ],
+          "pat": [
+            "pull up the tune"
+          ]
         }
       ]
     }
@@ -73,5 +187,6 @@
     "stop",
     "uproot"
   ],
-  "opp": []
+  "opp": [],
+  "note": "Nghĩa thường: (xe) dừng lại, nhổ cây, kéo lên, mở trên màn hình, nhắc lỗi ai (Anh-Anh). Hai nghĩa cuối là tiếng lóng: \"pull up\" = tới, ghé qua (nhất là bằng xe) và \"pull up on sb\" = tìm tới gặp ai, có khi để gây sự, rất hay gặp trong rap Mỹ và Anh; \"pull up!\" trong tiệc reggae, grime, garage ở Anh và Jamaica là đòi DJ cho bài chạy lại. Chỉ dùng với bạn bè, không dùng trong email công việc hay bài thi; nói trang trọng thì dùng come over, stop by."
 }
