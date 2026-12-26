@@ -33,6 +33,23 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "CAR",
+          "gram": "(tiếng lóng)",
+          "def": "(slang) a car, especially an expensive or nice one",
+          "vi": "xe hơi, 'con xế'",
+          "ex": [
+            {
+              "en": "Check out his new whip!",
+              "vi": "Nhìn con xế mới của anh ta kìa!"
+            },
+            {
+              "en": "She's saving up for a whip.",
+              "vi": "Cô ấy đang dành dụm mua xe."
+            }
+          ],
+          "tag": "slang"
         }
       ]
     },
@@ -131,5 +148,6 @@
     "lash",
     "beat"
   ],
-  "opp": []
+  "opp": [],
+  "note": "Nghĩa lóng 'xe hơi' (whip) gốc từ tiếng lóng Mỹ, nay dùng cả ở Anh. Không dùng trong email công việc hay bài thi."
 }

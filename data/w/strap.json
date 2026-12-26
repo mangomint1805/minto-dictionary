@@ -40,6 +40,23 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "GUN",
+          "gram": "(tiếng lóng)",
+          "def": "(slang) a gun",
+          "vi": "súng",
+          "ex": [
+            {
+              "en": "Police said the man was carrying a strap.",
+              "vi": "Cảnh sát cho biết người đàn ông mang theo súng."
+            },
+            {
+              "en": "In drill lyrics, 'strap' often means a gun.",
+              "vi": "Trong lời nhạc drill, 'strap' thường có nghĩa là súng."
+            }
+          ],
+          "tag": "slang"
         }
       ]
     },
@@ -89,5 +106,6 @@
     "fasten",
     "tie"
   ],
-  "opp": []
+  "opp": [],
+  "note": "Nghĩa lóng 'súng' (strap) là tiếng lóng đường phố Mỹ và Anh, hay gặp trong nhạc rap/drill; nói trung tính: gun. Không dùng trong email công việc hay bài thi."
 }

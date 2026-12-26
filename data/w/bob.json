@@ -65,6 +65,27 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "MONEY",
+          "gram": "(tiếng lóng)",
+          "def": "(UK slang, old-fashioned) a shilling, an old British coin; now used in 'a few bob' to mean some money",
+          "vi": "đồng shilling (cũ); 'a few bob' = kha khá tiền",
+          "ex": [
+            {
+              "en": "That car must have cost a few bob.",
+              "vi": "Chiếc xe đó chắc tốn kha khá tiền."
+            },
+            {
+              "en": "I managed to save a few bob this month.",
+              "vi": "Tháng này tôi để dành được chút đỉnh."
+            }
+          ],
+          "pat": [
+            "a few bob",
+            "a bob or two"
+          ],
+          "tag": "slang"
         }
       ]
     }
@@ -74,5 +95,6 @@
     "bounce",
     "float"
   ],
-  "opp": []
+  "opp": [],
+  "note": "\"Bob\" (shilling, tiền) là tiếng lóng Anh kiểu cũ, nay chủ yếu còn trong \"a few bob\". Không dùng trong email công việc hay bài thi."
 }

@@ -102,6 +102,23 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "SUPPLIER",
+          "gram": "(tiếng lóng)",
+          "def": "(slang) a person who can get you things you want, often illegal drugs",
+          "vi": "mối, người 'có hàng' (thường là ma tuý)",
+          "ex": [
+            {
+              "en": "Police arrested the man they believed was the local plug.",
+              "vi": "Cảnh sát bắt người mà họ cho là mối cung cấp ma tuý ở khu đó."
+            },
+            {
+              "en": "My cousin is the plug for cheap concert tickets.",
+              "vi": "Anh họ tôi là 'mối' có vé concert giá rẻ."
+            }
+          ],
+          "tag": "slang"
         }
       ],
       "phr": [
@@ -199,5 +216,5 @@
   "opp": [
     "unplug"
   ],
-  "note": "plug là phích cắm; ổ cắm trên tường là socket (Anh-Anh) / outlet (Anh-Mỹ)."
+  "note": "plug là phích cắm; ổ cắm trên tường là socket (Anh-Anh) / outlet (Anh-Mỹ). Nghĩa lóng 'mối, người có hàng' (thường ám chỉ ma tuý) là tiếng lóng đường phố Mỹ và Anh. Không dùng trong email công việc hay bài thi."
 }
