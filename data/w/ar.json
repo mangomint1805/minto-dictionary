@@ -7,7 +7,7 @@
   "entries": [
     {
       "pos": "noun",
-      "forms": "đầy đủ: augmented reality; cách đọc: từng chữ A-R /ˌeɪˈɑː/",
+      "forms": "đầy đủ: augmented reality (nghĩa 1), ArmaLite Rifle (nghĩa 2); cách đọc: từng chữ A-R /ˌeɪˈɑː/",
       "senses": [
         {
           "gw": "ADDED IMAGES",
@@ -36,17 +36,34 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "RIFLE",
+          "gram": "[C]",
+          "def": "(informal, especially US) short for an AR-15 or a rifle of the same style; here AR comes from 'ArmaLite Rifle', the company that first made it, not from 'assault rifle'",
+          "vi": "súng trường kiểu AR-15 (gọi tắt)",
+          "ex": [
+            {
+              "en": "Police said the man was carrying an AR when he was arrested.",
+              "vi": "Cảnh sát cho biết người đàn ông mang theo một khẩu súng trường kiểu AR khi bị bắt."
+            },
+            {
+              "en": "The new law limits the sale of AR-style rifles in the state.",
+              "vi": "Luật mới hạn chế việc bán súng trường kiểu AR ở bang này."
+            }
+          ]
         }
       ]
     }
   ],
   "fam": [
     "augmented reality (n)",
-    "augment (v)"
+    "augment (v)",
+    "AR-15 (n)"
   ],
   "syn": [
     "augmented reality"
   ],
   "opp": [],
-  "note": "AR = augmented reality (thực tế tăng cường). Đọc từng chữ A-R. Bộ lọc khuôn mặt trên mạng xã hội và game bắt Pokémon ngoài đường là ví dụ quen thuộc của AR. Đừng nhầm với VR (virtual reality, thực tế ảo)."
+  "note": "AR = augmented reality (thực tế tăng cường). Đọc từng chữ A-R. Bộ lọc khuôn mặt trên mạng xã hội và game bắt Pokémon ngoài đường là ví dụ quen thuộc của AR. Đừng nhầm với VR (virtual reality, thực tế ảo). Trong tin tức Mỹ và nhạc rap, AR còn là cách gọi tắt súng trường AR-15: chữ AR lấy từ ArmaLite Rifle (súng trường của hãng ArmaLite), không phải assault rifle như nhiều người tưởng."
 }
