@@ -20,7 +20,7 @@ Từ điển Anh–Việt cho người học của Minto English: https://mangom
 4. Thêm mục vào `cap-nhat.js`.
 
 ## Hình minh hoạ
-Một số danh từ cụ thể có hình vẽ `pics/<từ>.svg` (Twemoji của Twitter và cộng đồng, giấy phép CC BY 4.0, github.com/jdecked/twemoji), danh sách ở `data/pic.js`, hiển thị bởi `assets/pic.js`.
+Những từ hợp với hình vẽ có hình `pics/<mã>.svg` (Twemoji của Twitter và cộng đồng, giấy phép CC BY 4.0, github.com/jdecked/twemoji), danh sách ở `data/pic.js`, hiển thị bởi `assets/pic.js`.
 
 GitHub Pages: Settings → Pages → Branch `main`, folder `/ (root)`.
 
