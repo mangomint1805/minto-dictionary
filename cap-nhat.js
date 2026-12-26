@@ -1,6 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
-  { id: '2026-12-26', date: '26/12/2026', title: 'Tiếng lóng London và Jamaica', items: [ 'Thêm gần 80 từ lóng hay gặp trong nhạc, phim và mạng xã hội Anh: wagwan, bruv, blud, mandem, aight, peng ting, allow it, wasteman, big up, irie, ya mon…', 'Hơn 30 từ quen có thêm nghĩa lóng, như safe, bare, peak, long, whip, crib, proper, sound, mint.', 'Vài câu chửi kiểu Jamaica (bumbaclaat…) vẫn có nhãn thô tục, ẩn mặc định.' ] },
+  { id: '2026-12-26', date: '26/12/2026', title: 'Tiếng lóng London và Jamaica', items: [ 'Thêm gần 80 từ lóng hay gặp trong nhạc, phim và mạng xã hội Anh: wagwan, bruv, blud, mandem, aight, gyaldem, allow it, wasteman, big up, irie, ya mon…', 'Hơn 30 từ quen có thêm nghĩa lóng, như safe, bare, peak, long, whip, crib, proper, sound, mint.', 'Vài câu chửi kiểu Jamaica (bumbaclaat…) vẫn có nhãn thô tục, ẩn mặc định.' ] },
   { id: '2026-12-25', date: '25/12/2026', title: 'Họ từ nằm ngay đầu trang', items: [ 'Mở một từ là thấy ngay các từ cùng họ (danh từ, động từ, tính từ, trạng từ) ở trên cùng, khỏi kéo xuống cuối trang. Bấm vào từ nào là mở trang của từ đó.' ] },
   { id: '2026-12-21r7', date: '21/12/2026', title: 'Thêm từ còn thiếu (đợt r7)', items: [ 'Thêm các từ người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },
   { id: '2026-12-21r6', date: '21/12/2026', title: 'Thêm từ còn thiếu (đợt r6)', items: [ 'Thêm các từ người học hay tra mà trước đây chưa có, có phát âm Anh–Mỹ.' ] },
