@@ -16,6 +16,9 @@ Từ điển Anh–Việt cho người học của Minto English: https://mangom
 3. Clone audio1, audio2 rồi chạy `MD_AUDIO_UK=<audio1>/uk MD_AUDIO_US=<audio2>/us python3 tools/make_audio.py <thư_mục_model_kokoro>` → phát âm cho từ mới; đẩy audio1, audio2 lên trước repo chính.
 4. Thêm mục vào `cap-nhat.js`.
 
+## Hình minh hoạ
+Một số danh từ cụ thể có hình vẽ `pics/<từ>.svg` (Twemoji của Twitter và cộng đồng, giấy phép CC BY 4.0, github.com/jdecked/twemoji), danh sách ở `data/pic.js`, hiển thị bởi `assets/pic.js`.
+
 GitHub Pages: Settings → Pages → Branch `main`, folder `/ (root)`.
 
 

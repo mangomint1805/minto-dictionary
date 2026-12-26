@@ -407,6 +407,7 @@
     if (side) h += '<div class="side">' + side + '</div>';
     main.innerHTML = h + (hideAll ? '</div>' : '') + '</article>';
     var sv = document.getElementById('sv'); if (sv) sv.onclick = function () { toggleCard(d, this); };
+    if (window.mdPic) window.mdPic(d.w, main);
   }
   function renderBasic(w, b) {
     var POS = b[1], bt = bad(w) ? (VULG[rtag(w)] ? rtag(w) : rtag((window.MD_FORMS || {})[w])) : '';
