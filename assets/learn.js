@@ -274,7 +274,7 @@ window.MD_LEARN = function (A) {
   var TGP = null;
   function loadTags() {
     if (TGP) return TGP;
-    return (TGP = new Promise(function (res) { var s = document.createElement('script'); s.src = 'data/tags.js?v=9'; s.onload = function () { res(window.MD_TAGS || { slang: [], abbr: [] }); }; s.onerror = function () { TGP = null; res({ slang: [], abbr: [] }); }; document.head.appendChild(s); }));
+    return (TGP = new Promise(function (res) { var s = document.createElement('script'); s.src = 'data/tags.js?v=10'; s.onload = function () { res(window.MD_TAGS || { slang: [], abbr: [] }); }; s.onerror = function () { TGP = null; res({ slang: [], abbr: [] }); }; document.head.appendChild(s); }));
   }
   function tagList(kind) {
     var slang = kind === 'slang';
@@ -317,7 +317,7 @@ window.MD_LEARN = function (A) {
   var VIP = null;
   function loadVi() {
     if (VIP) return VIP;
-    return (VIP = new Promise(function (res) { var s = document.createElement('script'); s.src = 'data/vi.js?v=11'; s.onload = function () { res(window.MD_VI || []); }; s.onerror = function () { VIP = null; res([]); }; document.head.appendChild(s); }));
+    return (VIP = new Promise(function (res) { var s = document.createElement('script'); s.src = 'data/vi.js?v=12'; s.onload = function () { res(window.MD_VI || []); }; s.onerror = function () { VIP = null; res([]); }; document.head.appendChild(s); }));
   }
   var IDIOM = /^(idiom|phrase)$/, TONE = /[\u0300\u0301\u0303\u0309\u0323]/g;
   // "huỷ" và "hủy", "hoà" và "hòa" viết khác chỗ đặt dấu: đưa dấu thanh về cuối âm tiết để so cho khớp
