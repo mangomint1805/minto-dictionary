@@ -38,6 +38,23 @@
               "vi": "Tôi dùng máy băm điện để làm tỏi băm cho nhanh."
             }
           ]
+        },
+        {
+          "gw": "GUN",
+          "gram": "(tiếng lóng)",
+          "def": "(rap slang) a large automatic rifle, such as an AK-47",
+          "vi": "súng trường (kiểu AK)",
+          "ex": [
+            {
+              "en": "In rap lyrics, 'chopper' often means a rifle, not a helicopter.",
+              "vi": "Trong lời rap, 'chopper' thường là súng trường chứ không phải trực thăng."
+            },
+            {
+              "en": "The rapper's song about his chopper was criticised in the news.",
+              "vi": "Bài hát về khẩu súng trường của rapper đó bị báo chí chỉ trích."
+            }
+          ],
+          "tag": "slang"
         }
       ]
     }
@@ -50,5 +67,6 @@
     "helicopter",
     "cleaver"
   ],
-  "opp": []
+  "opp": [],
+  "note": "Nghĩa lóng 'súng trường' (chopper, còn viết choppa) là tiếng lóng rap Mỹ; nói trung tính: rifle; không dùng trong email công việc hay bài thi."
 }
