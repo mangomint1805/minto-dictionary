@@ -173,6 +173,62 @@
               ]
             }
           ]
+        },
+        {
+          "gw": "GUILTY",
+          "def": "feeling sorry or guilty about something",
+          "vi": "áy náy, thấy có lỗi",
+          "ex": [
+            {
+              "en": "I feel bad about forgetting her birthday.",
+              "vi": "Tôi thấy áy náy vì quên sinh nhật cô ấy."
+            },
+            {
+              "en": "Don't feel bad – it wasn't your fault.",
+              "vi": "Đừng thấy có lỗi – đâu phải lỗi của bạn."
+            }
+          ],
+          "pat": [
+            "feel bad (about sth / about doing sth)"
+          ]
+        },
+        {
+          "gw": "NOT SKILLED",
+          "def": "not able to do something well",
+          "vi": "kém, dở (về việc gì)",
+          "ex": [
+            {
+              "en": "I'm really bad at maths.",
+              "vi": "Tôi rất kém môn toán."
+            },
+            {
+              "en": "He's bad at remembering names.",
+              "vi": "Anh ấy rất dở nhớ tên người khác."
+            }
+          ],
+          "pat": [
+            "be bad at sth / doing sth"
+          ]
+        },
+        {
+          "gw": "COOL",
+          "gram": "(tiếng lóng)",
+          "tag": "slang",
+          "def": "(slang) very good, cool or very attractive",
+          "vi": "(lóng) đỉnh, chất, quá xinh/ngầu",
+          "ex": [
+            {
+              "en": "That new car is bad!",
+              "vi": "Chiếc xe mới đó chất thật!"
+            },
+            {
+              "en": "In the song, 'bad' means attractive, not evil.",
+              "vi": "Trong bài hát, 'bad' nghĩa là quyến rũ chứ không phải xấu xa."
+            }
+          ],
+          "pat": [
+            "bad and boujee"
+          ]
         }
       ],
       "phr": [
@@ -215,5 +271,5 @@
   "opp": [
     "good"
   ],
-  "note": "So sánh bất quy tắc: bad – worse – worst (KHÔNG nói \"badder\"). \"I feel bad\" nghĩa là \"tôi thấy áy náy/không khỏe\", còn \"I feel badly\" là cách nói ít chuẩn hơn."
+  "note": "So sánh bất quy tắc: bad – worse – worst (KHÔNG nói \"badder\"). \"I feel bad\" nghĩa là \"tôi thấy áy náy/không khỏe\", còn \"I feel badly\" là cách nói ít chuẩn hơn. Tiếng lóng (nhất là Mỹ, nhạc hip-hop): bad lại có nghĩa tốt, như đỉnh, chất, quyến rũ (\"bad and boujee\"); nghĩa này chỉ dùng với bạn bè, không dùng trong bài thi."
 }
