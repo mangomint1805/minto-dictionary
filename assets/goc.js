@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var CACHE = {};
-  function get(f) { return CACHE[f] || (CACHE[f] = fetch('data/goc/' + f + '.json?v=1').then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { delete CACHE[f]; return {}; })); }
+  function get(f) { return CACHE[f] || (CACHE[f] = fetch('data/goc/' + f + '.json?v=2').then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { delete CACHE[f]; return {}; })); }
   function isAffix(t) { return /^[*-]|-$/.test(t); }
   function kind(t) { return t.charAt(0) === '*' ? ['root', 'gốc từ'] : t.charAt(0) === '-' ? ['suf', 'hậu tố'] : /-$/.test(t) ? ['pre', 'tiền tố'] : ['word', 'từ gốc']; }
   // mã → chữ hiển thị: *spect → spect, in2- → in-
