@@ -317,6 +317,8 @@
       art.querySelector('.head').insertAdjacentHTML('beforeend', jump);
     });
   }
+  // ô tách tiền tố / gốc / hậu tố (assets/goc.js)
+  function addGoc(d) { if (window.MD_GOC && !VULG[d.tag]) window.MD_GOC({ art: main.querySelector('article'), w: d.w, has: HAS, esc: esc, link: link, disp: disp }); }
   /* ---------- trang ngữ pháp (?p=ngu-phap, ?p=ngu-phap&b=<id>) ---------- */
   var NP = null;
   function nguPhap(id) {
@@ -425,7 +427,7 @@
     w = norm(w); document.title = w + ' · Minto Dictionary'; if (inp) inp.value = w;
     main.innerHTML = '<p class="muted" style="margin-top:24px">Đang tải…</p>';
     var tryRich = function (x) { return fetch('data/w/' + encodeURIComponent(x) + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }); };
-    ((window.MD_FORMS || {})[w] && !HAS[w] ? (history.replaceState(null, '', link(MD_FORMS[w])), w = MD_FORMS[w], tryRich(w)) : HAS[w] ? tryRich(w) : Promise.reject()).then(function (d) { renderRich(d); addXin(d); remember(w); }, function () {
+    ((window.MD_FORMS || {})[w] && !HAS[w] ? (history.replaceState(null, '', link(MD_FORMS[w])), w = MD_FORMS[w], tryRich(w)) : HAS[w] ? tryRich(w) : Promise.reject()).then(function (d) { renderRich(d); addXin(d); addGoc(d); remember(w); }, function () {
       return loadBasic().then(function () {
         var L = lemma(w);
         if (L !== w && HAS[L]) { history.replaceState(null, '', link(L)); return showWord(L); }

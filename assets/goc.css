@@ -1,0 +1,15 @@
+/* Ô "Tách từ" */
+.goc{margin:14px 0 0;padding:10px 14px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+.goc h2{margin:0 0 8px;font:700 12.5px/1.6 'IBM Plex Sans',sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--dim)}
+.gparts{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:0;padding:0;list-style:none}
+.gp{display:flex;flex-direction:column;min-width:96px;max-width:220px;padding:6px 12px 8px;border-radius:10px;background:var(--panel2);border-top:3px solid var(--dim);line-height:1.35}
+.gp.pre{border-top-color:var(--uk)}.gp.suf{border-top-color:var(--us)}.gp.root{border-top-color:var(--acc)}
+.gp small{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--dim)}
+.gp b{font-size:19px;overflow-wrap:anywhere}
+.gp span{font-size:14px;color:var(--ex)}
+.gplus{align-self:center;font-weight:700;font-size:18px;color:var(--dim)}
+.goc details{margin-top:10px;font-size:14.5px}
+.goc summary{cursor:pointer;color:var(--acc-ink);font-weight:600}
+.goc details p{margin:6px 0 0}
+.goc details i{color:var(--dim)}
+@media (max-width:520px){.gparts{gap:6px}.gp{min-width:0;flex:1 1 88px;padding:5px 8px 7px}.gp b{font-size:17px}.gp span{font-size:13px}.gplus{display:none}}

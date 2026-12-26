@@ -10,6 +10,9 @@ Từ điển Anh–Việt cho người học của Minto English: https://mangom
 - Nhãn TOEIC theo chủ đề: mỗi chủ đề một file `tools/toeic/<chủ đề>.txt` (mỗi dòng một từ). Sửa xong chạy `node tools/build_learn.js` (hoặc `node tools/build.js`) để cập nhật `data/toeic.js`; `node tools/toeic/check.js` để kiểm tra.
 - Tra ngược Việt → Anh dùng `data/vi.js` (tạo tự động khi chạy `node tools/build.js`).
 
+## Tách tiền tố, gốc, hậu tố
+Ô 🧩 Tách từ trên trang từ lấy từ `tools/goc/tach.txt` (mỗi dòng `từ: phần1 phần2 …`) và bảng nghĩa `tools/goc/hinh-vi.txt`. Chỉ tách khi đúng cấu tạo từ (không tách kiểu uncle = un + cle). Sửa xong chạy `node tools/build_goc.js` để tạo lại `data/goc/`.
+
 ## Thêm / sửa từ
 1. Viết `data/w/<từ>.json` theo `data/SCHEMA.md`, chạy `node tools/check.js`.
 2. `node tools/build.js` → cập nhật `data/index.js` (danh sách tìm kiếm).
