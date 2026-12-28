@@ -1,0 +1,33 @@
+{
+ "w": "spelling checker",
+ "uk": "/ˈspel.ɪŋ ˌtʃek.ə/",
+ "us": "/ˈspel.ɪŋ ˌtʃek.ɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTER",
+     "gram": "[C]",
+     "def": "a computer program that finds words you have spelled wrongly",
+     "vi": "công cụ kiểm tra chính tả",
+     "ex": [
+      {
+       "en": "Run the spelling checker before you send the letter.",
+       "vi": "Hãy chạy kiểm tra chính tả trước khi gửi thư."
+      },
+      {
+       "en": "A spelling checker won't notice \"form\" instead of \"from\".",
+       "vi": "Công cụ kiểm tra chính tả sẽ không nhận ra lỗi gõ \"form\" thay vì \"from\"."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: spelling checkers"
+  }
+ ],
+ "syn": [
+  "spell checker",
+  "spellcheck"
+ ]
+}

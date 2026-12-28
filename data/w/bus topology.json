@@ -1,0 +1,29 @@
+{
+ "w": "bus topology",
+ "uk": "/ˈbʌs təˌpɒl.ə.dʒi/",
+ "us": "/ˈbʌs təˌpɑː.lə.dʒi/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C or U]",
+     "def": "a network in which all the computers are connected to one main cable",
+     "vi": "mạng hình tuyến (dạng bus)",
+     "ex": [
+      {
+       "en": "In a bus topology, one broken cable stops the network.",
+       "vi": "Trong mạng dạng bus, đứt một dây cáp chính là cả mạng ngừng."
+      },
+      {
+       "en": "Bus topology is cheap but old-fashioned.",
+       "vi": "Mạng dạng bus rẻ nhưng lỗi thời."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: bus topologies"
+  }
+ ]
+}
