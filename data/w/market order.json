@@ -1,0 +1,35 @@
+{
+ "w": "market order",
+ "uk": "/ˈmɑː.kɪt ˌɔː.dər/",
+ "us": "/ˈmɑːr.kɪt ˌɔːr.dɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "FINANCE",
+     "gram": "[C]",
+     "def": "an instruction to buy or sell shares immediately at the best price available",
+     "vi": "lệnh thị trường",
+     "ex": [
+      {
+       "en": "A market order is completed almost at once.",
+       "vi": "Lệnh thị trường được khớp gần như ngay lập tức."
+      },
+      {
+       "en": "She placed a market order for 100 shares.",
+       "vi": "Cô ấy đặt lệnh thị trường mua 100 cổ phiếu."
+      }
+     ],
+     "pat": [
+      "place a market order"
+     ]
+    }
+   ],
+   "forms": "số nhiều: market orders"
+  }
+ ],
+ "opp": [
+  "limit order"
+ ]
+}

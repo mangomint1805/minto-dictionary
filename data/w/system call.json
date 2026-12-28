@@ -1,0 +1,29 @@
+{
+ "w": "system call",
+ "uk": "/ˈsɪs.təm ˌkɔːl/",
+ "us": "/ˈsɪs.təm ˌkɑːl/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a request that a program makes to the computer's operating system, for example to open a file",
+     "vi": "lời gọi hệ thống",
+     "ex": [
+      {
+       "en": "The program uses a system call to read the file.",
+       "vi": "Chương trình dùng lời gọi hệ thống để đọc tệp."
+      },
+      {
+       "en": "Too many system calls can slow the program down.",
+       "vi": "Quá nhiều lời gọi hệ thống có thể làm chương trình chậm đi."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: system calls"
+  }
+ ]
+}
