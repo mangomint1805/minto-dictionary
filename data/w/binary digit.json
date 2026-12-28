@@ -1,0 +1,33 @@
+{
+ "w": "binary digit",
+ "uk": "/ˌbaɪ.nər.i ˈdɪdʒ.ɪt/",
+ "us": "/ˌbaɪ.ner.i ˈdɪdʒ.ɪt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "one of the two numbers, 0 or 1, that computers use to store information",
+     "vi": "chữ số nhị phân, bit",
+     "ex": [
+      {
+       "en": "Each binary digit is either 0 or 1.",
+       "vi": "Mỗi chữ số nhị phân là 0 hoặc 1."
+      },
+      {
+       "en": "Eight binary digits make one byte.",
+       "vi": "Tám chữ số nhị phân tạo thành một byte."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: binary digits"
+  }
+ ],
+ "syn": [
+  "bit"
+ ],
+ "note": "\"Bit\" chính là dạng rút gọn của \"binary digit\"."
+}

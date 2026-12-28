@@ -1,0 +1,32 @@
+{
+ "w": "sampling frequency",
+ "uk": "/ˈsɑːm.plɪŋ ˌfriː.kwən.si/",
+ "us": "/ˈsæm.plɪŋ ˌfriː.kwən.si/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOUND",
+     "gram": "[C]",
+     "def": "the number of times per second that a sound or signal is measured when it is turned into digital form",
+     "vi": "tần số lấy mẫu",
+     "ex": [
+      {
+       "en": "CDs use a sampling frequency of 44.1 kHz.",
+       "vi": "Đĩa CD dùng tần số lấy mẫu 44,1 kHz."
+      },
+      {
+       "en": "A higher sampling frequency makes the file larger.",
+       "vi": "Tần số lấy mẫu càng cao thì tệp càng nặng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: sampling frequencies"
+  }
+ ],
+ "syn": [
+  "sampling rate"
+ ]
+}

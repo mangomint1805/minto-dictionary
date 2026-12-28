@@ -1,0 +1,45 @@
+{
+ "w": "sliding window",
+ "uk": "/ˌslaɪ.dɪŋ ˈwɪn.dəʊ/",
+ "us": "/ˌslaɪ.dɪŋ ˈwɪn.doʊ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "WINDOW",
+     "gram": "[C]",
+     "def": "a window that you open by moving it to one side or up",
+     "vi": "cửa sổ lùa, cửa sổ trượt",
+     "ex": [
+      {
+       "en": "The kitchen has a large sliding window.",
+       "vi": "Bếp có một cửa sổ lùa lớn."
+      },
+      {
+       "en": "Sliding windows are good for small rooms.",
+       "vi": "Cửa sổ lùa hợp với phòng nhỏ."
+      }
+     ]
+    },
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a method that looks at one small part of a list of data at a time and moves along it",
+     "vi": "kỹ thuật cửa sổ trượt (lập trình)",
+     "ex": [
+      {
+       "en": "You can solve this problem with a sliding window.",
+       "vi": "Bài này giải được bằng kỹ thuật cửa sổ trượt."
+      },
+      {
+       "en": "The program uses a sliding window of ten numbers.",
+       "vi": "Chương trình dùng cửa sổ trượt gồm mười số."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: sliding windows"
+  }
+ ]
+}

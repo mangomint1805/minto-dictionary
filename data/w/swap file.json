@@ -1,0 +1,29 @@
+{
+ "w": "swap file",
+ "uk": "/ˈswɒp ˌfaɪl/",
+ "us": "/ˈswɑːp ˌfaɪl/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a file on a computer's disk that is used as extra memory when the main memory is full",
+     "vi": "tệp hoán đổi (bộ nhớ ảo)",
+     "ex": [
+      {
+       "en": "The computer uses a swap file when it runs out of memory.",
+       "vi": "Máy tính dùng tệp hoán đổi khi hết bộ nhớ."
+      },
+      {
+       "en": "A larger swap file may stop the program from crashing.",
+       "vi": "Tệp hoán đổi lớn hơn có thể giúp chương trình khỏi bị treo."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: swap files"
+  }
+ ]
+}

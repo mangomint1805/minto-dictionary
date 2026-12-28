@@ -1,0 +1,29 @@
+{
+ "w": "transmission control protocol",
+ "uk": "/trænzˌmɪʃ.ən kənˈtrəʊl ˌprəʊ.tə.kɒl/",
+ "us": "/trænsˌmɪʃ.ən kənˈtroʊl ˌproʊ.t̬ə.kɑːl/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[U]",
+     "def": "a set of rules that makes sure data sent over the internet arrives complete and in the right order",
+     "vi": "giao thức điều khiển truyền vận (TCP)",
+     "ex": [
+      {
+       "en": "Transmission control protocol checks that no data is lost.",
+       "vi": "Giao thức TCP kiểm tra để không mất dữ liệu."
+      },
+      {
+       "en": "Web pages are usually sent using transmission control protocol.",
+       "vi": "Trang web thường được gửi bằng giao thức TCP."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "note": "Hầu như ai cũng gọi tắt là TCP, nhất là trong cụm TCP/IP."
+}

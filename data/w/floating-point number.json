@@ -1,0 +1,32 @@
+{
+ "w": "floating-point number",
+ "uk": "/ˌfləʊ.tɪŋ ˈpɔɪnt ˌnʌm.bər/",
+ "us": "/ˌfloʊ.t̬ɪŋ ˈpɔɪnt ˌnʌm.bɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a way for a computer to store a number that has a decimal part, such as 3.14",
+     "vi": "số thực dấu phẩy động",
+     "ex": [
+      {
+       "en": "Use a floating-point number to store the price.",
+       "vi": "Dùng số dấu phẩy động để lưu giá tiền."
+      },
+      {
+       "en": "Floating-point numbers can cause small errors.",
+       "vi": "Số dấu phẩy động có thể gây ra sai số nhỏ."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: floating-point numbers"
+  }
+ ],
+ "syn": [
+  "float"
+ ]
+}
