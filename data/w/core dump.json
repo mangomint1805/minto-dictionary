@@ -1,0 +1,29 @@
+{
+ "w": "core dump",
+ "uk": "/ˈkɔː ˌdʌmp/",
+ "us": "/ˈkɔːr ˌdʌmp/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a file showing what was in a computer's memory when a program stopped working",
+     "vi": "tệp kết xuất bộ nhớ (khi chương trình bị sập)",
+     "ex": [
+      {
+       "en": "The engineer studied the core dump to find the bug.",
+       "vi": "Kỹ sư xem tệp kết xuất bộ nhớ để tìm lỗi."
+      },
+      {
+       "en": "The server crashed and created a huge core dump.",
+       "vi": "Máy chủ sập và tạo ra một tệp kết xuất bộ nhớ khổng lồ."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: core dumps"
+  }
+ ]
+}

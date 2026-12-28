@@ -1,0 +1,29 @@
+{
+ "w": "substring",
+ "uk": "/ˈsʌb.strɪŋ/",
+ "us": "/ˈsʌb.strɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a group of letters or numbers that is part of a longer one in a computer program",
+     "vi": "chuỗi con",
+     "ex": [
+      {
+       "en": "\"Cat\" is a substring of \"education\".",
+       "vi": "\"Cat\" là một chuỗi con của \"education\"."
+      },
+      {
+       "en": "The function checks if the text contains a certain substring.",
+       "vi": "Hàm này kiểm tra xem văn bản có chứa một chuỗi con nào đó không."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: substrings"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "w": "dot product",
+ "uk": "/ˈdɒt ˌprɒd.ʌkt/",
+ "us": "/ˈdɑːt ˌprɑː.dʌkt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "MATHS",
+     "gram": "[C]",
+     "def": "a single number you get by multiplying the matching parts of two vectors and adding the results",
+     "vi": "tích vô hướng",
+     "ex": [
+      {
+       "en": "The dot product of two perpendicular vectors is zero.",
+       "vi": "Tích vô hướng của hai vectơ vuông góc bằng không."
+      },
+      {
+       "en": "Calculate the dot product of these vectors.",
+       "vi": "Hãy tính tích vô hướng của các vectơ này."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: dot products"
+  }
+ ],
+ "syn": [
+  "scalar product"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "w": "run-time error",
+ "uk": "/ˈrʌn taɪm ˌer.ər/",
+ "us": "/ˈrʌn taɪm ˌer.ɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTER PROBLEM",
+     "gram": "[C]",
+     "def": "a problem that happens while a computer program is running",
+     "vi": "lỗi khi chạy chương trình, lỗi thời gian chạy",
+     "ex": [
+      {
+       "en": "Dividing by zero causes a run-time error.",
+       "vi": "Chia cho số không gây ra lỗi khi chạy."
+      },
+      {
+       "en": "The program stopped because of a run-time error.",
+       "vi": "Chương trình dừng vì lỗi thời gian chạy."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: run-time errors"
+  }
+ ],
+ "note": "Cũng viết \"runtime error\". Khác \"compile error\" = lỗi khi biên dịch."
+}

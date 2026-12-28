@@ -1,0 +1,30 @@
+{
+ "w": "eigenvalue",
+ "uk": "/ˈaɪ.ɡənˌvæl.juː/",
+ "us": "/ˈaɪ.ɡənˌvæl.juː/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "MATHS",
+     "gram": "[C]",
+     "def": "in maths, a number that shows how much a special vector is stretched by a matrix",
+     "vi": "giá trị riêng (toán học)",
+     "ex": [
+      {
+       "en": "Find the eigenvalues of this matrix.",
+       "vi": "Tìm các giá trị riêng của ma trận này."
+      },
+      {
+       "en": "This matrix has only one eigenvalue.",
+       "vi": "Ma trận này chỉ có một giá trị riêng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: eigenvalues"
+  }
+ ],
+ "note": "Từ toán đại học (đại số tuyến tính)."
+}

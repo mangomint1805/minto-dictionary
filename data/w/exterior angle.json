@@ -1,0 +1,35 @@
+{
+ "w": "exterior angle",
+ "uk": "/ɪkˌstɪə.ri.ər ˈæŋ.ɡəl/",
+ "us": "/ɪkˌstɪr.i.ɚ ˈæŋ.ɡəl/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "MATHS",
+     "gram": "[C]",
+     "def": "the angle between one side of a shape and the line that continues from the next side",
+     "vi": "góc ngoài (của đa giác)",
+     "ex": [
+      {
+       "en": "The exterior angles of any polygon add up to 360 degrees.",
+       "vi": "Tổng các góc ngoài của đa giác bất kỳ là 360 độ."
+      },
+      {
+       "en": "Find the exterior angle of this triangle.",
+       "vi": "Tìm góc ngoài của tam giác này."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: exterior angles"
+  }
+ ],
+ "syn": [
+  "external angle"
+ ],
+ "opp": [
+  "interior angle"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "w": "read-only memory",
+ "uk": "/ˌriːdˌəʊn.li ˈmem.ər.i/",
+ "us": "/ˌriːdˌoʊn.li ˈmem.ɚ.i/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTERS",
+     "gram": "[U]",
+     "def": "computer memory whose contents can be used but not changed, and stay when the power is off",
+     "vi": "bộ nhớ chỉ đọc (ROM)",
+     "ex": [
+      {
+       "en": "The start-up program is kept in read-only memory.",
+       "vi": "Chương trình khởi động nằm trong bộ nhớ chỉ đọc."
+      },
+      {
+       "en": "You cannot delete data from read-only memory.",
+       "vi": "Bạn không thể xoá dữ liệu trong bộ nhớ chỉ đọc."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "random access memory"
+ ],
+ "note": "Viết tắt: ROM. Khác với RAM, dữ liệu trong ROM không mất khi tắt máy."
+}

@@ -1,0 +1,32 @@
+{
+ "w": "inner product",
+ "uk": "/ˌɪn.ə ˈprɒd.ʌkt/",
+ "us": "/ˌɪn.ɚ ˈprɑː.dʌkt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "MATHS",
+     "gram": "[C]",
+     "def": "a number you get by combining two vectors, used to find lengths and angles",
+     "vi": "tích vô hướng, tích trong (của hai vectơ)",
+     "ex": [
+      {
+       "en": "The inner product of these two vectors is zero.",
+       "vi": "Tích vô hướng của hai vectơ này bằng không."
+      },
+      {
+       "en": "If the inner product is zero, the lines meet at a right angle.",
+       "vi": "Nếu tích vô hướng bằng không thì hai đường vuông góc với nhau."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: inner products"
+  }
+ ],
+ "syn": [
+  "dot product"
+ ]
+}
