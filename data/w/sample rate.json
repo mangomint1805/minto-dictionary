@@ -1,0 +1,32 @@
+{
+ "w": "sample rate",
+ "uk": "/ˈsɑːm.pəl ˌreɪt/",
+ "us": "/ˈsæm.pəl ˌreɪt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "DIGITAL SOUND",
+     "gram": "[C]",
+     "def": "how many times per second a sound is measured when it is turned into digital form",
+     "vi": "tần số lấy mẫu",
+     "ex": [
+      {
+       "en": "CDs use a sample rate of 44.1 kHz.",
+       "vi": "Đĩa CD dùng tần số lấy mẫu 44,1 kHz."
+      },
+      {
+       "en": "A higher sample rate makes the file bigger.",
+       "vi": "Tần số lấy mẫu càng cao thì tệp càng nặng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: sample rates"
+  }
+ ],
+ "syn": [
+  "sampling rate"
+ ]
+}

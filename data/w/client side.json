@@ -1,0 +1,32 @@
+{
+ "w": "client side",
+ "uk": "/ˈklaɪ.ənt ˌsaɪd/",
+ "us": "/ˈklaɪ.ənt ˌsaɪd/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[U]",
+     "def": "the part of a program or website that runs on the user's own device, not on the server",
+     "vi": "phía máy khách, phía người dùng (trong lập trình)",
+     "ex": [
+      {
+       "en": "The form is checked on the client side first.",
+       "vi": "Biểu mẫu được kiểm tra ở phía máy khách trước."
+      },
+      {
+       "en": "JavaScript usually runs on the client side.",
+       "vi": "JavaScript thường chạy ở phía máy khách."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "server side"
+ ],
+ "note": "Dùng như tính từ thì viết \"client-side\": client-side code."
+}

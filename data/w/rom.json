@@ -1,0 +1,34 @@
+{
+ "w": "rom",
+ "uk": "/rɒm/",
+ "us": "/rɑːm/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTER MEMORY",
+     "gram": "[U]",
+     "def": "the part of a computer's memory that keeps its information when the power is off and cannot easily be changed",
+     "vi": "bộ nhớ chỉ đọc",
+     "ex": [
+      {
+       "en": "The start-up program is stored in ROM.",
+       "vi": "Chương trình khởi động được lưu trong ROM."
+      },
+      {
+       "en": "ROM keeps its data when the power is off.",
+       "vi": "ROM vẫn giữ dữ liệu khi tắt nguồn."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "RAM"
+ ],
+ "note": "Viết tắt của \"read-only memory\". Đọc như một từ, không đọc từng chữ cái.",
+ "tag": "abbr",
+ "show": "ROM"
+}

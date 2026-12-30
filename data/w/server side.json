@@ -1,0 +1,31 @@
+{
+ "w": "server side",
+ "uk": "/ˈsɜː.və ˌsaɪd/",
+ "us": "/ˈsɝː.vɚ ˌsaɪd/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[số ít]",
+     "def": "the part of a website or app that runs on a central computer rather than on the user's device",
+     "vi": "phía máy chủ",
+     "ex": [
+      {
+       "en": "The error is on the server side, not on your phone.",
+       "vi": "Lỗi nằm ở phía máy chủ chứ không phải ở điện thoại bạn."
+      },
+      {
+       "en": "Passwords must be checked on the server side.",
+       "vi": "Mật khẩu phải được kiểm tra ở phía máy chủ."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "client side"
+ ]
+}
