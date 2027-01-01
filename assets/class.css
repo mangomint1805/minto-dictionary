@@ -1,0 +1,92 @@
+/* Dùng trên lớp: bộ từ, nghe – viết, chiếu lớp, in phiếu (assets/class.js) */
+.cbar{margin:8px 0}
+.mk2 label[for]{display:block;font-weight:700;margin:12px 0 4px}
+.mk2 .filt{max-width:none}
+.mk2 textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font:16px/1.5 'IBM Plex Sans',system-ui,sans-serif;background:var(--card);color:var(--ink);resize:vertical}
+.mk2 textarea:focus{border-color:var(--acc);outline:0}
+.pk{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid var(--line)}
+.pk li{border-bottom:1px solid var(--line)}
+.pk label{display:flex;gap:12px;align-items:flex-start;padding:10px 2px;cursor:pointer;min-height:48px}
+.pk input,.chk input{width:22px;height:22px;flex:none;accent-color:var(--acc);margin:1px 0 0}
+.pk .pw{min-width:0}.pk small{display:block;color:var(--acc-ink);font-size:14.5px}
+.mkbar{position:sticky;bottom:12px;display:flex;justify-content:center;margin:14px 0 0;z-index:20}
+.mkbar .btn{min-height:48px;font-size:16px;padding:8px 24px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.mkbar .btn:disabled{opacity:1;background:var(--card);color:var(--dim);border-color:var(--line)}
+@media (max-width:760px){.mkbar{bottom:82px}}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.chk[hidden]{display:none}
+
+.tl.snd li{grid-template-columns:44px auto auto 1fr 44px;grid-template-areas:"a w l p s" "a m m m s"}
+.tl.snd .say{grid-area:a}
+
+.dict{text-align:center}
+.dplay{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.say.big{width:84px;height:84px;background:var(--acc-soft)}.say.big svg{width:42px;height:42px}
+.mask{font:600 28px/1.3 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;margin:14px 0 2px;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--dim)}
+.dm{margin:0;color:var(--acc-ink);font-weight:600}.dm small{color:var(--dim);font-weight:400}
+#df{display:flex;gap:8px;margin:14px 0 10px;justify-content:center;flex-wrap:wrap}
+#df .filt{margin:0;flex:1 1 200px;font-size:19px;text-align:center;min-height:48px}
+#df .btn{min-height:48px;padding:8px 20px}
+.dict .fbk{text-align:left}
+.spell{font:600 18px/1.4 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.spell em{font-style:normal;border-radius:3px;padding:0 1px}
+.spell em.bad{background:#fbe4df;color:#8a2c1c;text-decoration:line-through}
+.spell em.good{background:#d9efdc;color:#1d5a20;text-decoration:underline}
+
+body.md-show{overflow:hidden}
+.show{position:fixed;inset:0;z-index:100;background:var(--paper);display:flex;flex-direction:column;padding:calc(8px + env(safe-area-inset-top,0px)) 12px calc(12px + env(safe-area-inset-bottom,0px))}
+.stop{display:flex;align-items:center;gap:10px}
+.stop b{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:center}
+.stop span{font-weight:700;color:var(--dim);font-variant-numeric:tabular-nums}
+.sopt{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:8px 0}
+.show .btn{min-height:44px}
+.stage{flex:1;min-height:0;overflow:auto;display:flex;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:20px;text-align:center}
+.sin{margin:auto;padding:20px 16px;width:100%}
+.stage img{width:min(34vmin,260px);height:auto;margin:0 auto 6px;display:block}
+.sw1{font:600 clamp(44px,11vmin,140px)/1.1 'Fraunces',Georgia,serif;margin:0;overflow-wrap:anywhere}
+.sipa{font-size:clamp(18px,3.5vmin,36px);color:var(--ex);margin:4px 0 12px}
+.svi{font-size:clamp(24px,5.5vmin,64px);font-weight:700;color:var(--acc-ink);margin:8px 0 0;line-height:1.3}
+.spos{font-style:italic;color:var(--dim);margin:0 0 8px;font-size:clamp(14px,2.4vmin,24px)}
+.sex span{display:block;font-size:clamp(17px,3.6vmin,38px);font-style:italic;color:var(--ex)}
+.sex small{display:block;font-size:clamp(14px,2.6vmin,26px);color:var(--dim)}
+.snav{display:flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 0}
+.snav .btn{min-height:48px;padding:6px 12px;white-space:nowrap}
+.snav #fl{min-width:132px}
+.snav .say{width:48px;height:48px}
+
+.paper{background:#fff;color:#111;border:1px solid var(--line);border-radius:10px;padding:18px 14px;margin:8px 0 0;overflow-x:auto}
+.paper .ph{border-bottom:2px solid #111;margin:0 0 10px;padding:0 0 6px}
+.paper h2{margin:2px 0 6px;font-size:22px;color:#111}
+.paper .who{margin:0;font-size:14px}
+.paper .task{font-weight:600;margin:8px 0}
+.paper table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 14px}
+.paper th,.paper td{border:1px solid #888;padding:6px 7px;text-align:left;vertical-align:top}
+.paper th{background:#eee;font-size:13px}
+.paper .c{text-align:center;width:1%;white-space:nowrap}
+.paper th.wide{width:38%}
+.paper td.ans{min-width:54px}
+.paper .ipa span{white-space:nowrap}
+.paper td.hint{font-family:ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap}
+.paper i{color:#555;font-size:12px}
+.anskey{border-top:2px dashed #888;margin-top:18px;padding-top:10px}
+@media (max-width:480px){.paper{font-size:13px;padding:12px 8px}.paper table{font-size:12.5px}.paper th,.paper td{padding:5px 4px}.paper .c{white-space:normal}}
+
+@media print{
+  @page{margin:14mm}
+  body.md-print{background:#fff!important;background-image:none!important;padding:0!important;color:#000}
+  body.md-print::before,body.md-print::after{display:none!important}
+  body.md-print :is(.mnav,.top,.noprint,.toast){display:none!important}
+  body.md-print .wrap{max-width:none;padding:0}
+  body.md-print .paper{border:0;padding:0;margin:0;overflow:visible;font-size:12pt}
+  body.md-print .paper table{font-size:11pt}
+  body.md-print .paper tr{break-inside:avoid}
+  body.md-print .paper th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body.md-print .anskey{break-before:page;border:0;margin:0;padding:0}
+}
+
+/* phiếu luôn là giấy trắng chữ đen, kể cả khi đang dùng phong cách nền tối */
+.paper :is(h2,b,.ipa,p,td,th){color:#111!important;text-shadow:none!important}
+.paper i{color:#555!important}
+@media print{html:has(body.md-print){background:#fff!important}}
+/* phong cách khác trên điện thoại: thu tên trang để nút ⚙ không bị đẩy khỏi màn hình */
+@media (max-width:480px){html[data-skin=scifi] .mbrand b{letter-spacing:0;font-size:17px}html[data-skin] .mnav .in{gap:8px;padding-left:12px;padding-right:12px}html[data-skin=scifi] .mbrand b em{display:none}}

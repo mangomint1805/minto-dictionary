@@ -61,14 +61,14 @@
   function lemma(q) { q = norm(q); if (HAS[q]) return q; var mf = (window.MD_FORMS || {})[q]; if (mf && HAS[mf]) return mf; var qd = q.replace(/\./g, ''); if (qd !== q && HAS[qd]) return qd; if (!BASIC) return q; var f = BASIC.f[q]; if (f && HAS[f]) return f; if (BASIC.e[q]) return q; return f || q; }
 
   /* ---------- phát âm ---------- */
-  function say(w, rg) {
+  function say(w, rg, rate) {
     // phát âm nằm ở 2 repo riêng: giọng Anh ở audio1, giọng Mỹ ở audio2 (repo chính hết chỗ)
     var f = encodeURIComponent(w) + '.mp3', src = rg === 'uk'
       ? ['https://mangomint1805.github.io/audio1/uk/' + f, 'https://raw.githubusercontent.com/mangomint1805/audio1/main/uk/' + f]
       : ['https://mangomint1805.github.io/audio2/us/' + f, 'https://raw.githubusercontent.com/mangomint1805/audio2/main/us/' + f];
     (function next(i) {
-      if (i < src.length) { var a = new Audio(src[i]); a.play().catch(function () { next(i + 1); }); return; }
-      try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(w.split('~')[0]); u.lang = rg === 'uk' ? 'en-GB' : 'en-US'; u.rate = 0.85; speechSynthesis.speak(u); } catch (e) { toast('Máy này chưa phát âm được.'); }
+      if (i < src.length) { var a = new Audio(src[i]); if (rate) a.defaultPlaybackRate = a.playbackRate = rate; a.play().catch(function () { next(i + 1); }); return; }
+      try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(w.split('~')[0]); u.lang = rg === 'uk' ? 'en-GB' : 'en-US'; u.rate = rate || 0.85; speechSynthesis.speak(u); } catch (e) { toast('Máy này chưa phát âm được.'); }
     })(0);
   }
   document.addEventListener('click', function (e) { var b = e.target.closest('[data-say]'); if (b) say(b.getAttribute('data-say'), b.getAttribute('data-rg')); });
@@ -453,6 +453,7 @@
         '<a class="lt" href="?p=so-tu"><span class="li">📒</span><b>Sổ từ &amp; flashcard</b><small>' + (st.total ? st.total + ' từ · ' + (st.due ? st.due + ' từ cần ôn' : 'hôm nay ôn xong') : 'Lưu từ để ôn đúng lúc sắp quên') + '</small></a>' +
         '<a class="lt" href="?p=toeic"><span class="li">🎯</span><b>Từ vựng TOEIC</b><small>' + nT + ' chủ đề: văn phòng, du lịch, tài chính…</small></a>' +
         ((window.MD_LOP || []).length ? '<a class="lt" href="?p=lop"><span class="li">📘</span><b>Từ vựng theo bài học</b><small>Lớp TOEIC Pre và TOEIC A, từng bài một</small></a>' : '') +
+        '<a class="lt" href="?p=bo"><span class="li">📝</span><b>Bộ từ cho lớp</b><small>Gửi link cho học viên, nghe – viết, chiếu lớp, in phiếu</small></a>' +
         '<a class="lt" href="?p=long"><span class="li">💬</span><b>Tiếng lóng</b><small>lowkey, sus, vibe, no cap… hiểu khi lướt mạng, xem phim</small></a>' +
         '<a class="lt" href="?p=viet-tat"><span class="li">🔤</span><b>Chữ viết tắt</b><small>ASAP, FYI, e.g., CEO trong email · LOL, BTW khi nhắn tin</small></a>' +
         '<a class="lt" href="?vi=' + encodeURIComponent('hủy bỏ') + '"><span class="li">🔁</span><b>Tra Việt → Anh</b><small>Gõ tiếng Việt, ví dụ “hủy bỏ”, ra các từ tiếng Anh và cách phân biệt</small></a>' +
@@ -466,9 +467,13 @@
   }
 
   function route() {
-    LAST = location.search; document.onkeydown = null;
+    LAST = location.search; document.onkeydown = null; if (CL) CL.leave();
     var P = new URLSearchParams(location.search), w = P.get('w'), p = P.get('p'), v = P.get('vi');
     if (LR && v) return LR.vi(v);
+    if (CL && p === 'bo') return CL.set(P);
+    if (CL && p === 'nghe') return CL.dictation(P);
+    if (CL && p === 'chieu') return CL.present(P);
+    if (CL && p === 'in') return CL.sheet(P);
     if (p === 'loi') return loiQuiz();
     if (p === 'ngu-phap') return nguPhap(P.get('b'));
     if (LR && p === 'so-tu') return LR.notebook();
@@ -482,6 +487,7 @@
   function wodFor(day) { if (!RICH.length) return null; var i = (((day * 7919) % RICH.length) + RICH.length) % RICH.length, k = 0; while (badAny(RICH[i][0]) && k++ < RICH.length) i = (i + 1) % RICH.length; return RICH[i]; }
   function goVi(q) { sug.hidden = true; inp.blur(); history.pushState(null, '', '?vi=' + encodeURIComponent(q)); route(); window.scrollTo(0, 0); }
   var LR = window.MD_LEARN ? window.MD_LEARN({ esc: esc, disp: disp, link: link, J: J, S: S, toast: toast, norm: norm, deaccent: deaccent, RICH: RICH, HAS: HAS, main: main, inp: inp, POSS: POSS, POSV: POSV, SPK: SPK, hw: hw, cards: cards, cardFrom: cardFrom, wod: wodFor, bad: bad, badAny: badAny, rtag: rtag, showV: showV }) : null;
+  var CL = window.MD_CLASS && LR ? window.MD_CLASS({ esc: esc, disp: disp, link: link, J: J, S: S, toast: toast, norm: norm, RICH: RICH, HAS: HAS, main: main, inp: inp, SPK: SPK, cards: cards, bad: bad, showV: showV, say: say, route: function () { route(); } }, LR) : null;
   /* ---------- ⚙ Cài đặt: công tắc "Hiện từ thô tục" (mặc định tắt) ---------- */
   function settingsUi() {
     var nav = document.querySelector('.mnav .in'); if (!nav || document.querySelector('.stw')) return;

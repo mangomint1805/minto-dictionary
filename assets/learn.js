@@ -51,6 +51,7 @@ window.MD_LEARN = function (A) {
       main.innerHTML = h; return;
     }
     h += '<div class="tools big">' + (st.due ? '<a class="btn on" href="?p=on-tap">🃏 Ôn ' + Math.min(st.due, 20) + ' từ cần ôn</a>' : '<span class="okmsg">✓ Hôm nay ôn xong rồi!</span><a class="btn" href="?p=on-tap&them=1">🃏 Ôn thêm 10 từ</a>') + '</div>';
+    if (window.mdBar) h += window.mdBar('so=1');
     h += '<input class="filt" id="nf" type="search" placeholder="Tìm trong sổ từ…" aria-label="Tìm trong sổ từ"><ul class="nb" id="nbl">' + ks.map(function (w) {
       var c = C[w], k = A.hw(w);
       return '<li data-w="' + esc(w) + '"><div class="nw">' + (k ? '<a href="' + link(k) + '">' + esc(disp(w)) + '</a>' : '<b>' + esc(w) + '</b>') + boxDots(R[w]) + '</div><p class="nm">' + esc(c.m || '') + '</p><p class="nd ' + (due(R[w], now) ? 'due' : '') + '">' + whenTxt(R[w]) + '</p><button class="x" type="button" data-del="' + esc(w) + '" aria-label="Xoá ' + esc(w) + ' khỏi sổ từ">✕</button></li>';
@@ -216,7 +217,7 @@ window.MD_LEARN = function (A) {
     }
     title(u.title + ' · ' + u.cname);
     main.innerHTML = back('?p=lop', 'Tất cả bài học') + '<section class="hero sm"><p class="kick">' + esc(u.cname) + '</p><h1>' + esc(u.title) + '</h1><p>' + u.words.length + ' từ trong Bảng từ vựng của bài. <a href="' + esc(u.url) + '" target="_blank" rel="noopener">Mở bài tóm tắt ↗</a></p></section>' +
-      '<div class="tools"><button class="btn" type="button" id="sva">☆ Lưu cả bài vào sổ từ</button></div><ul class="tl" id="tl"></ul>';
+      '<div class="tools"><button class="btn" type="button" id="sva">☆ Lưu cả bài vào sổ từ</button></div>' + (window.mdBar ? window.mdBar('u=' + u.id) : '') + '<ul class="tl" id="tl"></ul>';
     function paint() {
       var C = A.cards();
       document.getElementById('tl').innerHTML = u.words.map(function (w) {
@@ -245,7 +246,7 @@ window.MD_LEARN = function (A) {
     title(t.name + ' · TOEIC');
     var lv = 'all', h = back('?p=toeic', 'Tất cả chủ đề') + '<section class="hero sm"><h1>' + t.icon + ' ' + esc(t.name) + '</h1><p>' + t.words.length + ' từ hay gặp trong đề TOEIC, xếp từ thông dụng nhất trở xuống.</p></section>' +
       '<div class="lvf" role="group" aria-label="Lọc theo bậc">' + [['all', 'Tất cả'], ['A', 'A1–A2'], ['B1', 'B1'], ['B2', 'B2'], ['C', 'C1–C2']].map(function (x) { return '<button type="button" data-lv="' + x[0] + '" aria-pressed="' + (x[0] === 'all') + '">' + x[1] + '</button>'; }).join('') + '</div>' +
-      '<div class="tools"><input class="filt" id="tf" type="search" placeholder="Tìm trong chủ đề…" aria-label="Tìm trong chủ đề"><button class="btn" type="button" id="sva">☆ Lưu cả chủ đề vào sổ từ</button></div><ul class="tl" id="tl"></ul>';
+      '<div class="tools"><input class="filt" id="tf" type="search" placeholder="Tìm trong chủ đề…" aria-label="Tìm trong chủ đề"><button class="btn" type="button" id="sva">☆ Lưu cả chủ đề vào sổ từ</button></div>' + (window.mdBar ? window.mdBar('tp=' + t.id) : '') + '<ul class="tl" id="tl"></ul>';
     main.innerHTML = h;
     function paint() {
       var C = A.cards(), q = A.norm(document.getElementById('tf').value), dq = A.deaccent(q), n = 0;
@@ -386,5 +387,5 @@ window.MD_LEARN = function (A) {
   }
   function viHits(q, cb) { loadVi().then(function (rows) { cb(viSearch(q, rows)); }); }
 
-  return { notebook: notebook, review: review, quiz: quiz, quizState: quizState, toeic: toeic, lop: lop, topicChips: topicChips, vi: vi, viHits: viHits, tagList: tagList, stats: stats, today: today };
+  return { addRow: addRow, delCard: delCard, notebook: notebook, review: review, quiz: quiz, quizState: quizState, toeic: toeic, lop: lop, topicChips: topicChips, vi: vi, viHits: viHits, tagList: tagList, stats: stats, today: today };
 };
