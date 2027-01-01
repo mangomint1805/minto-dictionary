@@ -1,0 +1,31 @@
+{
+ "w": "bool",
+ "uk": "/buːl/",
+ "us": "/buːl/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a type of data in a computer program that can only be true or false",
+     "vi": "kiểu bool (đúng/sai)",
+     "ex": [
+      {
+       "en": "The function returns a bool.",
+       "vi": "Hàm này trả về kiểu bool."
+      },
+      {
+       "en": "Set the bool to true when the game starts.",
+       "vi": "Đặt biến bool thành true khi trò chơi bắt đầu."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: bools"
+  }
+ ],
+ "note": "Dạng rút gọn của \"Boolean\", chỉ dùng trong lập trình.",
+ "tag": "abbr"
+}

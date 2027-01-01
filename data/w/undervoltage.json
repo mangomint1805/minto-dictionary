@@ -1,0 +1,31 @@
+{
+ "w": "undervoltage",
+ "uk": "/ˌʌn.dəˈvəʊl.tɪdʒ/",
+ "us": "/ˌʌn.dɚˈvoʊl.t̬ɪdʒ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "ELECTRICITY",
+     "gram": "[U]",
+     "def": "a situation in which the electrical voltage is lower than it should be",
+     "vi": "tình trạng điện áp thấp, sụt áp",
+     "ex": [
+      {
+       "en": "Undervoltage can damage the motor in a fridge.",
+       "vi": "Điện áp thấp có thể làm hỏng động cơ tủ lạnh."
+      },
+      {
+       "en": "The device switches off to protect itself from undervoltage.",
+       "vi": "Thiết bị tự tắt để tránh bị sụt áp."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "overvoltage"
+ ]
+}
