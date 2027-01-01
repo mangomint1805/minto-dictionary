@@ -1,4 +1,4 @@
-// node tools/build.js → data/index.js (danh sách từ có mục đầy đủ) + data/basic.js (từ điển rút gọn en_vn_dic, MIT)
+// node tools/build.js → data/core.json + data/nghia.json (danh sách từ có mục đầy đủ, xem tools/rich.js) + data/basic.js (từ điển rút gọn en_vn_dic, MIT)
 const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..');
 const D = path.join(R, 'data/w'), rich = [], VULG = ['vulgar', 'very-vulgar', 'slur'];
 const ONLY = process.env.ONLY ? new Set(fs.readFileSync(process.env.ONLY, 'utf8').split('\n').filter(Boolean)) : null;
@@ -13,7 +13,7 @@ for (const f of fs.readdirSync(D).filter(f => f.endsWith('.json') && (!ONLY || O
   if (d.show) row.push(d.show);
   rich.push(row);
 }
-fs.writeFileSync(path.join(R, 'data/index.js'), '/* Tạo bởi tools/build.js — đừng sửa tay */\nwindow.MD_RICH=' + JSON.stringify(rich) + ';\n');
+require('./rich.js').write(rich);
 const src = process.env.BASIC_SRC || path.join(R, '../mangomint1805/cam/shared/dict.js');
 if (fs.existsSync(src)) {
   global.window = {}; eval(fs.readFileSync(src, 'utf8'));

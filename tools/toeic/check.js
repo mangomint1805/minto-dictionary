@@ -1,11 +1,10 @@
-// Kiểm tra danh sách từ TOEIC theo chủ đề: mỗi dòng phải là headword có trong data/index.js,
+// Kiểm tra danh sách từ TOEIC theo chủ đề: mỗi dòng phải là headword có trong data/core.json,
 // không trùng trong một file, mỗi từ xuất hiện tối đa ở 2 chủ đề.
 // Chạy: node tools/toeic/check.js
 const fs = require('fs');
 const path = require('path');
 global.window = {};
-require(path.join(__dirname, '..', '..', 'data', 'index.js'));
-const heads = new Set(window.MD_RICH.map(r => r[0]));
+const heads = new Set(require('../rich.js').read().map(r => r[0]));
 const dir = __dirname;
 const files = fs.readdirSync(dir).filter(f => f.endsWith('.txt')).sort();
 const usage = new Map();

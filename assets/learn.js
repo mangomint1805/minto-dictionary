@@ -192,9 +192,9 @@ window.MD_LEARN = function (A) {
   function quizState() { var s = J('md.quiz', {}) || {}, d = today(); return { done: s.last === d, score: s.score, n: s.n, streak: s.last >= d - 1 ? s.streak || 0 : 0 }; }
 
   /* ================= TOEIC THEO CHỦ ĐỀ ================= */
-  var TOP = window.MD_TOEIC || [], TW = {};
+  var TOP = window.MD_TOEIC || [], TW = Object.create(null);
   TOP.forEach(function (t) { t.words.forEach(function (w) { (TW[w] = TW[w] || []).push(t); }); });
-  var LOP = window.MD_LOP || [], LW = {};
+  var LOP = window.MD_LOP || [], LW = Object.create(null);
   LOP.forEach(function (u) { u.words.forEach(function (w) { (LW[w] = LW[w] || []).push(u); }); });
   function ushort(u) { return u.cname.replace(' (giáo trình cũ)', ' cũ') + ' · ' + u.title.split(':')[0].replace('Listening ', 'Nghe ').replace('Reading ', 'Đọc '); }
   function topicChips(w) {

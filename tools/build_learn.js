@@ -1,9 +1,9 @@
 // node tools/build_learn.js → data/vi.js (tra ngược Việt → Anh) + data/toeic.js (nhãn chủ đề TOEIC)
-// tools/build.js tự gọi file này sau khi làm data/index.js.
+// tools/build.js tự gọi file này sau khi làm data/core.json, data/nghia.json.
 // Sửa nhãn TOEIC: thêm/bớt từ trong tools/toeic/<chủ đề>.txt (mỗi dòng một từ, dòng # là ghi chú), rồi chạy lại.
 const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..');
-global.window = {}; eval(fs.readFileSync(path.join(R, 'data/index.js'), 'utf8'));
-const RICH = window.MD_RICH, IDX = {}, VULG = ['vulgar', 'very-vulgar', 'slur'];
+global.window = {};
+const RICH = require('./rich.js').read(), IDX = {}, VULG = ['vulgar', 'very-vulgar', 'slur'];
 RICH.forEach((r, i) => { IDX[r[0]] = i; });
 // từ thô tục / miệt thị (nhãn ở cả mục) không vào tra ngược, TOEIC, bài học
 const BAD = w => IDX[w] !== undefined && VULG.includes(RICH[IDX[w]][4]);

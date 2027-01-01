@@ -1,8 +1,7 @@
 // node tools/build_goc.js → data/goc/<chữ cái>.json = { từ: "un- happy -ness" } + data/goc/hinh-vi.json = { mã: [nghĩa, [từ cùng loại]] }
 // Nguồn: tools/goc/hinh-vi.txt (mã | nghĩa) và tools/goc/tach.txt (từ: phần1 phần2 …)
 const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..');
-global.window = {}; require(path.join(R, 'data/index.js'));
-const W = new Map(window.MD_RICH.map(r => [r[0], r])), M = new Map(), err = [];
+const W = new Map(require('./rich.js').read().map(r => [r[0], r])), M = new Map(), err = [];
 const lines = f => fs.readFileSync(path.join(__dirname, 'goc', f), 'utf8').split('\n').filter(l => l.trim() && l[0] !== '#');
 for (const l of lines('hinh-vi.txt')) { const [k, v] = l.split(' | '); M.set(k.trim(), v.trim()); }
 const isAffix = t => /^[*-]|-$/.test(t), out = {}, ex = {};

@@ -10,9 +10,9 @@ jobs:
       - name: Kiểm tra mục từ và file JS
         run: |
           node tools/check.js
-          for f in assets/*.js data/index.js cap-nhat.js; do node --check "$f"; done
-      - name: data/index.js khớp với data/w
+          for f in assets/*.js cap-nhat.js; do node --check "$f"; done
+      - name: data/core.json, data/nghia.json khớp với data/w
         run: |
-          cp data/index.js /tmp/old.js
+          cp data/core.json data/nghia.json /tmp/
           BASIC_SRC=/nonexistent node tools/build.js
-          diff -q /tmp/old.js data/index.js || (echo "Chạy lại: node tools/build.js" && exit 1)
+          diff -q /tmp/core.json data/core.json && diff -q /tmp/nghia.json data/nghia.json || (echo "Chạy lại: node tools/build.js" && exit 1)

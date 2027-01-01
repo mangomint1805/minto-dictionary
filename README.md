@@ -10,6 +10,9 @@ Từ điển Anh–Việt cho người học của Minto English: https://mangom
 - Nhãn TOEIC theo chủ đề: mỗi chủ đề một file `tools/toeic/<chủ đề>.txt` (mỗi dòng một từ). Sửa xong chạy `node tools/build_learn.js` (hoặc `node tools/build.js`) để cập nhật `data/toeic.js`; `node tools/toeic/check.js` để kiểm tra.
 - Tra ngược Việt → Anh dùng `data/vi.js` (tạo tự động khi chạy `node tools/build.js`).
 
+## Tải nhanh
+Trang không chờ danh sách từ mới hiện: trang từ lấy thẳng `data/w/<từ>.json`, rồi web tải ngầm `data/core.json` (từ, bậc, từ loại: để gợi ý và gắn liên kết) và sau đó `data/nghia.json` (nghĩa ngắn). Định dạng ở `tools/rich.js`, bên đọc ở `assets/app.js`. Trong `app.js`, chỗ nào cần danh sách từ thì chờ `whenReady()`; cần nghĩa ngắn (`r[3]`) thì chờ `whenFull()`. Đừng nạp lại danh sách bằng thẻ `<script>` trong `index.html`.
+
 ## Dùng trên lớp
 Bộ từ cho lớp (`?p=bo`, gửi bằng link `?p=bo&n=<tên>&w=a~b~c`), nghe – viết (`?p=nghe`), chiếu lớp (`?p=chieu`), in phiếu (`?p=in`). Ba trang sau nhận `w=` (bộ từ), `u=` (bài học), `tp=` (chủ đề TOEIC) hoặc `so=1` (sổ từ). Code ở `assets/class.js`, `assets/class.css`.
 
@@ -18,7 +21,7 @@ Bộ từ cho lớp (`?p=bo`, gửi bằng link `?p=bo&n=<tên>&w=a~b~c`), nghe 
 
 ## Thêm / sửa từ
 1. Viết `data/w/<từ>.json` theo `data/SCHEMA.md`, chạy `node tools/check.js`.
-2. `node tools/build.js` → cập nhật `data/index.js` (danh sách tìm kiếm).
+2. `node tools/build.js` → cập nhật `data/core.json`, `data/nghia.json` (danh sách tìm kiếm).
 3. Clone audio1, audio2 rồi chạy `MD_AUDIO_UK=<audio1>/uk MD_AUDIO_US=<audio2>/us python3 tools/make_audio.py <thư_mục_model_kokoro>` → phát âm cho từ mới; đẩy audio1, audio2 lên trước repo chính.
 4. Thêm mục vào `cap-nhat.js`.
 
