@@ -484,7 +484,8 @@
       return tryRich(w).then(function (d) {
         if (seq !== SEQ) return;
         renderRich(d); remember(w);
-        whenReady().then(function () { if (seq === SEQ) { renderRich(d); extras(d); } }, function () {});
+        // để mục từ kịp hiện lên màn hình rồi mới nạp danh sách (xử lý 100.000 dòng làm máy khựng một nhịp)
+        setTimeout(function () { whenReady().then(function () { if (seq === SEQ) { renderRich(d); extras(d); } }, function () {}); }, 60);
       }, function () { // dạng chia (went) hoặc từ chỉ có nghĩa ngắn: phải chờ danh sách
         whenReady().then(function () { if (seq === SEQ) showWord(w); }, function () { if (seq === SEQ) loadFail(); });
       });
@@ -585,5 +586,6 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', settingsUi); else settingsUi();
   route();
-  whenFull().catch(function () {});
+  // trang từ tự nạp danh sách sau khi đã hiện mục từ; các trang khác nạp ngay
+  if (!new URLSearchParams(location.search).get('w')) whenFull().catch(function () {});
 })();
