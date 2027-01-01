@@ -1,0 +1,33 @@
+{
+ "w": "pen tester",
+ "uk": "/ˈpen ˌtes.tər/",
+ "us": "/ˈpen ˌtes.tɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[C]",
+     "def": "someone whose job is to attack a company's computer system, with permission, to find weak points",
+     "vi": "chuyên viên kiểm thử xâm nhập",
+     "ex": [
+      {
+       "en": "He works as a pen tester for a large bank.",
+       "vi": "Anh ấy làm kiểm thử xâm nhập cho một ngân hàng lớn."
+      },
+      {
+       "en": "The pen tester got in through an old password.",
+       "vi": "Chuyên viên kiểm thử vào được hệ thống nhờ một mật khẩu cũ."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: pen testers"
+  }
+ ],
+ "syn": [
+  "penetration tester",
+  "ethical hacker"
+ ]
+}
