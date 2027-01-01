@@ -1,0 +1,35 @@
+{
+ "w": "unmount",
+ "uk": "/ʌnˈmaʊnt/",
+ "us": "/ʌnˈmaʊnt/",
+ "entries": [
+  {
+   "pos": "verb",
+   "senses": [
+    {
+     "gw": "COMPUTER",
+     "gram": "[T]",
+     "def": "to tell a computer to stop using a disk or drive so that you can remove it safely",
+     "vi": "ngắt kết nối (ổ đĩa), tháo gắn kết",
+     "ex": [
+      {
+       "en": "Unmount the USB drive before you pull it out.",
+       "vi": "Hãy ngắt kết nối ổ USB trước khi rút ra."
+      },
+      {
+       "en": "The system could not unmount the disk because a file was open.",
+       "vi": "Hệ thống không ngắt được ổ đĩa vì có một tệp đang mở."
+      }
+     ]
+    }
+   ],
+   "forms": "unmounted, unmounted, unmounting"
+  }
+ ],
+ "syn": [
+  "eject"
+ ],
+ "opp": [
+  "mount"
+ ]
+}

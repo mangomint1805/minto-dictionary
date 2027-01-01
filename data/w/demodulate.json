@@ -1,0 +1,36 @@
+{
+ "w": "demodulate",
+ "uk": "/ˌdiːˈmɒdʒ.ə.leɪt/",
+ "us": "/ˌdiːˈmɑː.dʒə.leɪt/",
+ "entries": [
+  {
+   "pos": "verb",
+   "senses": [
+    {
+     "gw": "SIGNALS",
+     "gram": "[T]",
+     "def": "to take the original sound or information out of a radio signal",
+     "vi": "giải điều chế (tín hiệu)",
+     "ex": [
+      {
+       "en": "The receiver demodulates the signal and plays the sound.",
+       "vi": "Máy thu giải điều chế tín hiệu rồi phát ra âm thanh."
+      },
+      {
+       "en": "A modem modulates and demodulates data.",
+       "vi": "Modem điều chế và giải điều chế dữ liệu."
+      }
+     ]
+    }
+   ],
+   "forms": "demodulated, demodulated, demodulating"
+  }
+ ],
+ "fam": [
+  "demodulator (n)"
+ ],
+ "opp": [
+  "modulate"
+ ],
+ "note": "Từ \"modem\" là ghép của \"modulator\" và \"demodulator\"."
+}

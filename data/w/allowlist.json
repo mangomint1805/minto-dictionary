@@ -1,0 +1,62 @@
+{
+ "w": "allowlist",
+ "uk": "/əˈlaʊ.lɪst/",
+ "us": "/əˈlaʊ.lɪst/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "APPROVED LIST",
+     "gram": "[C]",
+     "def": "a list of people, websites or programs that are allowed to do something, for example to enter a computer system",
+     "vi": "danh sách cho phép",
+     "ex": [
+      {
+       "en": "Add our email address to your allowlist.",
+       "vi": "Hãy thêm địa chỉ email của chúng tôi vào danh sách cho phép."
+      },
+      {
+       "en": "Only devices on the allowlist can connect to the network.",
+       "vi": "Chỉ thiết bị trong danh sách cho phép mới kết nối được mạng."
+      }
+     ],
+     "pat": [
+      "on the allowlist",
+      "add sth to an allowlist"
+     ]
+    }
+   ],
+   "forms": "số nhiều: allowlists"
+  },
+  {
+   "pos": "verb",
+   "senses": [
+    {
+     "gw": "ALLOW",
+     "gram": "[T]",
+     "def": "to put someone or something on a list of those that are allowed",
+     "vi": "đưa vào danh sách cho phép",
+     "ex": [
+      {
+       "en": "We have allowlisted your IP address.",
+       "vi": "Chúng tôi đã đưa địa chỉ IP của bạn vào danh sách cho phép."
+      },
+      {
+       "en": "Ask the IT team to allowlist this app.",
+       "vi": "Hãy nhờ nhóm IT cho phép ứng dụng này."
+      }
+     ]
+    }
+   ],
+   "forms": "allowlisted, allowlisting"
+  }
+ ],
+ "syn": [
+  "whitelist"
+ ],
+ "opp": [
+  "blocklist"
+ ],
+ "note": "Nhiều công ty công nghệ nay dùng \"allowlist/blocklist\" thay cho \"whitelist/blacklist\"."
+}

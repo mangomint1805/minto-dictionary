@@ -1,0 +1,36 @@
+{
+ "w": "safelist",
+ "uk": "/ˈseɪf.lɪst/",
+ "us": "/ˈseɪf.lɪst/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "ALLOWED LIST",
+     "gram": "[C]",
+     "def": "a list of people, websites or email addresses that are trusted and allowed",
+     "vi": "danh sách an toàn, danh sách cho phép",
+     "ex": [
+      {
+       "en": "Add our address to your safelist so our emails don't go to spam.",
+       "vi": "Hãy thêm địa chỉ của chúng tôi vào danh sách an toàn để email không bị vào thư rác."
+      },
+      {
+       "en": "Only sites on the safelist will open.",
+       "vi": "Chỉ các trang trong danh sách cho phép mới mở được."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: safelists"
+  }
+ ],
+ "syn": [
+  "whitelist",
+  "allowlist"
+ ],
+ "opp": [
+  "blocklist"
+ ]
+}

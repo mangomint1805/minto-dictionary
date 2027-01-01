@@ -1,0 +1,33 @@
+{
+ "w": "tokenizer",
+ "uk": "/ˈtəʊ.kən.aɪ.zər/",
+ "us": "/ˈtoʊ.kən.aɪ.zɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a program that splits text into small units, such as words or parts of words, so that a computer can process it",
+     "vi": "bộ tách từ, bộ tách token",
+     "ex": [
+      {
+       "en": "The tokenizer splits \"unhappy\" into two parts.",
+       "vi": "Bộ tách token chia \"unhappy\" thành hai phần."
+      },
+      {
+       "en": "Each language model has its own tokenizer.",
+       "vi": "Mỗi mô hình ngôn ngữ có bộ tách token riêng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: tokenizers"
+  }
+ ],
+ "fam": [
+  "tokenize (v)",
+  "tokenization (n)"
+ ]
+}

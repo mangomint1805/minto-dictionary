@@ -1,0 +1,32 @@
+{
+ "w": "minifier",
+ "uk": "/ˈmɪn.ɪ.faɪ.ər/",
+ "us": "/ˈmɪn.ə.faɪ.ɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a program that makes computer code smaller by removing spaces and other parts that are not needed",
+     "vi": "công cụ nén mã, rút gọn mã nguồn",
+     "ex": [
+      {
+       "en": "Run the script through a minifier before you upload it.",
+       "vi": "Hãy cho đoạn mã chạy qua công cụ rút gọn trước khi tải lên."
+      },
+      {
+       "en": "The minifier cut the file size in half.",
+       "vi": "Công cụ nén mã giảm một nửa kích thước tệp."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: minifiers"
+  }
+ ],
+ "fam": [
+  "minify (v)"
+ ]
+}

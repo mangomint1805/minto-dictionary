@@ -1,0 +1,33 @@
+{
+ "w": "lemmatize",
+ "uk": "/ˈlem.ə.taɪz/",
+ "us": "/ˈlem.ə.taɪz/",
+ "entries": [
+  {
+   "pos": "verb",
+   "senses": [
+    {
+     "gw": "LANGUAGE COMPUTING",
+     "gram": "[T]",
+     "def": "to change the forms of a word to its basic dictionary form, for example \"went\" to \"go\"",
+     "vi": "đưa từ về dạng gốc (trong xử lý ngôn ngữ)",
+     "ex": [
+      {
+       "en": "The program lemmatizes every word before counting.",
+       "vi": "Chương trình đưa mọi từ về dạng gốc trước khi đếm."
+      },
+      {
+       "en": "If you lemmatize \"mice\", you get \"mouse\".",
+       "vi": "Nếu đưa \"mice\" về dạng gốc, bạn được \"mouse\"."
+      }
+     ]
+    }
+   ],
+   "forms": "lemmatized, lemmatizing"
+  }
+ ],
+ "fam": [
+  "lemma (n)",
+  "lemmatization (n)"
+ ]
+}
