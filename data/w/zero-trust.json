@@ -1,0 +1,28 @@
+{
+ "w": "zero-trust",
+ "uk": "/ˌzɪə.rəʊˈtrʌst/",
+ "us": "/ˌzɪr.oʊˈtrʌst/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "COMPUTER SECURITY",
+     "gram": "only before noun",
+     "def": "(of a computer security system) checking every user and machine each time, trusting nobody",
+     "vi": "(bảo mật) không tin cậy mặc định",
+     "ex": [
+      {
+       "en": "The company moved to a zero-trust system.",
+       "vi": "Công ty chuyển sang hệ thống bảo mật không tin cậy mặc định."
+      },
+      {
+       "en": "Zero-trust security checks every login.",
+       "vi": "Bảo mật zero-trust kiểm tra mọi lần đăng nhập."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
