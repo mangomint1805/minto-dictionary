@@ -1,0 +1,30 @@
+{
+ "w": "initializer",
+ "uk": "/ɪˈnɪʃ.əl.aɪ.zər/",
+ "us": "/ɪˈnɪʃ.əl.aɪ.zɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a piece of code that gives something its first value",
+     "vi": "hàm/đoạn mã khởi tạo",
+     "ex": [
+      {
+       "en": "The initializer sets the score to zero.",
+       "vi": "Hàm khởi tạo đặt điểm số về 0."
+      },
+      {
+       "en": "You forgot to call the initializer.",
+       "vi": "Bạn quên gọi hàm khởi tạo rồi."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: initializers"
+  }
+ ],
+ "note": "Thuật ngữ lập trình."
+}
