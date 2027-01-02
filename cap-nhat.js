@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: "2027-01-02l", date: '02/01/2027', title: "Thêm 3.000 từ và cụm từ", items: [ "Danh từ ghép, cụm động từ, thành ngữ và từ phái sinh, như peppercorn rent, strappy sandals, dual-income, social upheaval. Từ điển giờ có 118.787 mục, đều có phát âm Anh và Mỹ." ] },
   { id: "2027-01-02k", date: '02/01/2027', title: "Thêm 3.014 từ và cụm từ", items: [ "Danh từ ghép, cụm động từ, thành ngữ và từ phái sinh, như hit for six, play the martyr, speechless with rage, keepie-uppie. Từ điển giờ có 115.787 mục, đều có phát âm Anh và Mỹ." ] },
   { id: "2027-01-02j", date: '02/01/2027', title: "Thêm 2.995 từ và cụm từ", items: [ "Danh từ ghép, cụm động từ, thành ngữ và từ phái sinh, như bring the curtain down on, cautious optimism, fall for a trick, behind a paywall. Từ điển giờ có 112.773 mục, đều có phát âm Anh và Mỹ." ] },
   { id: "2027-01-02i", date: '02/01/2027', title: "Thêm 3.293 từ và cụm từ", items: [ "Danh từ ghép, cụm động từ, thành ngữ và từ phái sinh, như as stiff as a board, in stark contrast, spaced repetition, against all the odds. Từ điển giờ có 109.778 mục, đều có phát âm Anh và Mỹ." ] },
