@@ -145,10 +145,10 @@
 
   /* ---------- phát âm ---------- */
   function say(w, rg, rate) {
-    // phát âm nằm ở 2 repo riêng: giọng Anh ở audio1, giọng Mỹ ở audio2 (repo chính hết chỗ)
-    var f = encodeURIComponent(w) + '.mp3', src = rg === 'uk'
-      ? ['https://mangomint1805.github.io/audio1/uk/' + f, 'https://raw.githubusercontent.com/mangomint1805/audio1/main/uk/' + f]
-      : ['https://mangomint1805.github.io/audio2/us/' + f, 'https://raw.githubusercontent.com/mangomint1805/audio2/main/us/' + f];
+    // phát âm nằm ở repo riêng: giọng Anh ở audio1, giọng Mỹ ở audio2, từ mới sau này (cả 2 giọng) ở audio3 vì 2 repo kia sắp đầy
+    var f = encodeURIComponent(w) + '.mp3', d = rg === 'uk' ? 'uk/' : 'us/', r = rg === 'uk' ? 'audio1' : 'audio2',
+      src = ['https://mangomint1805.github.io/' + r + '/' + d + f, 'https://mangomint1805.github.io/audio3/' + d + f,
+        'https://raw.githubusercontent.com/mangomint1805/' + r + '/main/' + d + f, 'https://raw.githubusercontent.com/mangomint1805/audio3/main/' + d + f];
     (function next(i) {
       if (i < src.length) { var a = new Audio(src[i]); if (rate) a.defaultPlaybackRate = a.playbackRate = rate; a.play().catch(function () { next(i + 1); }); return; }
       try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(w.split('~')[0]); u.lang = rg === 'uk' ? 'en-GB' : 'en-US'; u.rate = rate || 0.85; speechSynthesis.speak(u); } catch (e) { toast('Máy này chưa phát âm được.'); }

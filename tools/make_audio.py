@@ -35,7 +35,9 @@ def mp3(text, rg, out, is_ph):
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', t.name, '-ac', '1', '-b:a', '48k', out], check=True)
 
 MF = os.path.join(ROOT, 'audio', 'ipa.json')
-# file mp3 nằm ở repo riêng: audio1 (uk) và audio2 (us). Đặt MD_AUDIO_UK / MD_AUDIO_US trỏ tới thư mục uk/, us/ của 2 repo đó.
+# file mp3 nằm ở repo riêng: audio1 (uk) và audio2 (us); 2 repo đó gần đầy thì từ mới để vào audio3 (uk/, us/).
+# File đã có trong audio3 (MD_AUDIO_MORE, mặc định ../audio3) không bị tạo lại vào audio1/audio2.
+# Đặt MD_AUDIO_UK / MD_AUDIO_US trỏ tới thư mục uk/, us/ của 2 repo đó.
 AD = {rg: os.environ.get('MD_AUDIO_' + rg.upper(), os.path.join(ROOT, 'audio', rg)) for rg in ('uk', 'us')}
 for rg in AD:
     if not os.path.isdir(AD[rg]):
@@ -52,6 +54,8 @@ for w in words:
         jobs = [(w, d[rg])] + [(w + '~' + str(i), e[rg]) for i, e in enumerate(d['entries']) if e.get(rg)]
         for name, ipa in jobs:
             out = os.path.join(AD[rg], name + '.mp3'); key = rg + '/' + name
+            more = os.path.join(os.environ.get('MD_AUDIO_MORE', os.path.join(ROOT, '..', 'audio3')), rg, name + '.mp3')
+            if not os.path.isfile(out) and os.path.isfile(more): out = more
             if het:
                 p = phon(ipa, rg)
                 if os.path.exists(out) and man.get(key) == p: continue

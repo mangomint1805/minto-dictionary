@@ -1,5 +1,6 @@
 /* Trang "Có gì mới". Thêm mục mới vào ĐẦU danh sách: id = ngày YYYY-MM-DD (cùng ngày thêm b, c…), date = DD/MM/YYYY. */
 window.MD_NEWS = [
+  { id: "2027-01-02g", date: '02/01/2027', title: "Thêm 3.094 từ và cụm từ", items: [ "Danh từ ghép, cụm động từ, thành ngữ và từ phái sinh, như pet-proof, golden plover, close-run, student welfare officer. Từ điển giờ có 103.491 mục, đều có phát âm Anh và Mỹ." ] },
   { id: "2027-01-02f", date: '02/01/2027', title: "Thêm 1.056 từ và cụm từ", items: [ "Danh từ ghép, cụm động từ, thành ngữ và từ phái sinh, như duty officer, title race, cheese counter, keep-fit class. Từ điển giờ có 100.397 mục, đều có phát âm Anh và Mỹ." ] },
   { id: "2027-01-02e", date: '02/01/2027', title: "Thêm 3.236 từ và cụm từ", items: [ "Danh từ ghép, cụm động từ, thành ngữ và từ phái sinh, như gig work, get your way, nail bed, sea defences. Từ điển giờ có 99.341 mục, đều có phát âm Anh và Mỹ." ] },
   { id: "2027-01-02d", date: '02/01/2027', title: "Thêm 4.079 từ và cụm từ", items: [ "Danh từ ghép, cụm động từ, thành ngữ và từ phái sinh, như quite a while, natural wonder, reasonable doubt, action movie. Từ điển giờ có 96.105 mục, đều có phát âm Anh và Mỹ." ] },
