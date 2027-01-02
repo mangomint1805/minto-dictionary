@@ -1,0 +1,28 @@
+{
+ "w": "factor theorem",
+ "uk": "/ˌfæk.tər ˈθɪə.rəm/",
+ "us": "/ˌfæk.tɚ ˈθiː.ɚ.əm/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "ALGEBRA",
+     "gram": "[S]",
+     "def": "the rule that if putting a number a into a polynomial gives zero, then (x − a) is a factor of it",
+     "vi": "định lý về nhân tử (hệ quả của định lý Bézout)",
+     "ex": [
+      {
+       "en": "By the factor theorem, x − 2 is a factor of this polynomial.",
+       "vi": "Theo định lý về nhân tử, x − 2 là một nhân tử của đa thức này."
+      },
+      {
+       "en": "Use the factor theorem to start solving the cubic equation.",
+       "vi": "Hãy dùng định lý này để bắt đầu giải phương trình bậc ba."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

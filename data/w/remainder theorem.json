@@ -1,0 +1,28 @@
+{
+ "w": "remainder theorem",
+ "uk": "/rɪˌmeɪn.dər ˈθɪə.rəm/",
+ "us": "/rɪˌmeɪn.dɚ ˈθiː.ɚ.əm/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "ALGEBRA",
+     "gram": "[S]",
+     "def": "the rule that when you divide a polynomial by x − a, the amount left over is what you get by putting a into it",
+     "vi": "định lý về số dư, định lý Bézout",
+     "ex": [
+      {
+       "en": "The remainder theorem lets you find the remainder without long division.",
+       "vi": "Định lý số dư giúp tìm số dư mà không cần chia đa thức."
+      },
+      {
+       "en": "Use the remainder theorem with x = 3.",
+       "vi": "Hãy áp dụng định lý số dư với x = 3."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

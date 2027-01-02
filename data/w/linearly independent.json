@@ -1,0 +1,30 @@
+{
+ "w": "linearly independent",
+ "uk": "/ˌlɪn.i.ə.li ˌɪn.dɪˈpen.dənt/",
+ "us": "/ˌlɪn.i.ɚ.li ˌɪn.dɪˈpen.dənt/",
+ "entries": [
+  {
+   "pos": "phrase",
+   "senses": [
+    {
+     "gw": "VECTORS",
+     "def": "(of vectors) not able to be made by adding or multiplying the others in the group",
+     "vi": "độc lập tuyến tính",
+     "ex": [
+      {
+       "en": "These three vectors are linearly independent.",
+       "vi": "Ba vectơ này độc lập tuyến tính."
+      },
+      {
+       "en": "If two vectors point the same way, they are not linearly independent.",
+       "vi": "Nếu hai vectơ cùng hướng thì chúng không độc lập tuyến tính."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fam": [
+  "linear independence (n)"
+ ]
+}

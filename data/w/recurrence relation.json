@@ -1,0 +1,29 @@
+{
+ "w": "recurrence relation",
+ "uk": "/rɪˌkʌr.əns rɪˈleɪ.ʃən/",
+ "us": "/rɪˌkɝː.əns rɪˈleɪ.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SEQUENCE",
+     "gram": "[C]",
+     "def": "a rule that gives each number in a sequence by using the numbers before it",
+     "vi": "hệ thức truy hồi",
+     "ex": [
+      {
+       "en": "In this recurrence relation, each term is twice the last one plus 1.",
+       "vi": "Trong hệ thức truy hồi này, mỗi số hạng bằng hai lần số hạng trước cộng 1."
+      },
+      {
+       "en": "Use the recurrence relation to find the fifth term.",
+       "vi": "Hãy dùng hệ thức truy hồi để tìm số hạng thứ năm."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: recurrence relations"
+  }
+ ]
+}

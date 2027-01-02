@@ -1,0 +1,29 @@
+{
+ "w": "factor tree",
+ "uk": "/ˈfæk.tər ˌtriː/",
+ "us": "/ˈfæk.tɚ ˌtriː/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "NUMBERS",
+     "gram": "[C]",
+     "def": "a diagram with branches that shows how a number is split into prime numbers",
+     "vi": "sơ đồ cây phân tích thừa số nguyên tố",
+     "ex": [
+      {
+       "en": "Draw a factor tree for 60.",
+       "vi": "Hãy vẽ sơ đồ cây phân tích số 60."
+      },
+      {
+       "en": "Keep going until every branch of the factor tree ends in a prime number.",
+       "vi": "Hãy làm tiếp đến khi mọi nhánh của cây kết thúc bằng số nguyên tố."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: factor trees"
+  }
+ ]
+}

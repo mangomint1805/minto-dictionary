@@ -1,0 +1,32 @@
+{
+ "w": "local maximum",
+ "uk": "/ˌləʊ.kəl ˈmæk.sɪ.məm/",
+ "us": "/ˌloʊ.kəl ˈmæk.sə.məm/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "GRAPH",
+     "gram": "[C]",
+     "def": "a point on a graph that is higher than all the points close to it",
+     "vi": "cực đại (địa phương)",
+     "ex": [
+      {
+       "en": "The curve has a local maximum at x = −1.",
+       "vi": "Đường cong có cực đại tại x = −1."
+      },
+      {
+       "en": "A local maximum is not always the highest point of the whole graph.",
+       "vi": "Cực đại địa phương không phải lúc nào cũng là điểm cao nhất của cả đồ thị."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: local maxima"
+  }
+ ],
+ "opp": [
+  "local minimum"
+ ]
+}

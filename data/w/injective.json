@@ -1,0 +1,30 @@
+{
+ "w": "injective",
+ "uk": "/ɪnˈdʒek.tɪv/",
+ "us": "/ɪnˈdʒek.tɪv/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "FUNCTION",
+     "def": "(of a function) never giving the same result for two different starting values",
+     "vi": "đơn ánh",
+     "ex": [
+      {
+       "en": "The function f(x) = 2x is injective.",
+       "vi": "Hàm số f(x) = 2x là đơn ánh."
+      },
+      {
+       "en": "Squaring is not injective, because 3 and −3 give the same answer.",
+       "vi": "Phép bình phương không phải đơn ánh vì 3 và −3 cho cùng một kết quả."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "syn": [
+  "one-to-one"
+ ]
+}

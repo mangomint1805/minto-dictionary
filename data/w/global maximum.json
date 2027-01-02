@@ -1,0 +1,35 @@
+{
+ "w": "global maximum",
+ "uk": "/ˌɡləʊ.bəl ˈmæk.sɪ.məm/",
+ "us": "/ˌɡloʊ.bəl ˈmæk.sə.məm/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "GRAPH",
+     "gram": "[C]",
+     "def": "the highest value that a function reaches anywhere",
+     "vi": "giá trị lớn nhất, cực đại toàn cục",
+     "ex": [
+      {
+       "en": "The global maximum of this curve is 12.",
+       "vi": "Giá trị lớn nhất của đường cong này là 12."
+      },
+      {
+       "en": "Check the end points too when you look for the global maximum.",
+       "vi": "Khi tìm giá trị lớn nhất, hãy kiểm tra cả hai đầu mút."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: global maxima"
+  }
+ ],
+ "syn": [
+  "absolute maximum"
+ ],
+ "opp": [
+  "global minimum"
+ ]
+}

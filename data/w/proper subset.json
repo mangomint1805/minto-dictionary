@@ -1,0 +1,29 @@
+{
+ "w": "proper subset",
+ "uk": "/ˌprɒp.ər ˈsʌb.set/",
+ "us": "/ˌprɑː.pɚ ˈsʌb.set/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SETS",
+     "gram": "[C]",
+     "def": "a smaller set inside another set that does not include all of its members",
+     "vi": "tập con thực sự",
+     "ex": [
+      {
+       "en": "{1, 2} is a proper subset of {1, 2, 3}.",
+       "vi": "{1, 2} là tập con thực sự của {1, 2, 3}."
+      },
+      {
+       "en": "A set is never a proper subset of itself.",
+       "vi": "Một tập hợp không bao giờ là tập con thực sự của chính nó."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: proper subsets"
+  }
+ ]
+}

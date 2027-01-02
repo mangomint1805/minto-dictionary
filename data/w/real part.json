@@ -1,0 +1,32 @@
+{
+ "w": "real part",
+ "uk": "/ˌrɪəl ˈpɑːt/",
+ "us": "/ˌriːl ˈpɑːrt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPLEX NUMBERS",
+     "gram": "[C]",
+     "def": "the part of a complex number that is an ordinary number, without i",
+     "vi": "phần thực",
+     "ex": [
+      {
+       "en": "The real part of 5 + 4i is 5.",
+       "vi": "Phần thực của 5 + 4i là 5."
+      },
+      {
+       "en": "Two complex numbers are equal only if their real parts are equal too.",
+       "vi": "Hai số phức chỉ bằng nhau nếu phần thực của chúng cũng bằng nhau."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: real parts"
+  }
+ ],
+ "opp": [
+  "imaginary part"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "power set",
+ "uk": "/ˈpaʊər ˌset/",
+ "us": "/ˈpaʊ.ɚ ˌset/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SETS",
+     "gram": "[C]",
+     "def": "the set of all the smaller sets you can make from a particular set, including the empty one",
+     "vi": "tập các tập con, tập luỹ thừa",
+     "ex": [
+      {
+       "en": "A set with three members has a power set with eight members.",
+       "vi": "Tập hợp có ba phần tử thì tập các tập con có tám phần tử."
+      },
+      {
+       "en": "Write out the power set of {a, b}.",
+       "vi": "Hãy viết tập các tập con của {a, b}."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: power sets"
+  }
+ ]
+}

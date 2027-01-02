@@ -1,0 +1,32 @@
+{
+ "w": "local minimum",
+ "uk": "/ˌləʊ.kəl ˈmɪn.ɪ.məm/",
+ "us": "/ˌloʊ.kəl ˈmɪn.ə.məm/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "GRAPH",
+     "gram": "[C]",
+     "def": "a point on a graph that is lower than all the points close to it",
+     "vi": "cực tiểu (địa phương)",
+     "ex": [
+      {
+       "en": "There is a local minimum at x = 3.",
+       "vi": "Có cực tiểu tại x = 3."
+      },
+      {
+       "en": "The slope changes from negative to positive at a local minimum.",
+       "vi": "Tại cực tiểu, hệ số góc đổi từ âm sang dương."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: local minima"
+  }
+ ],
+ "opp": [
+  "local maximum"
+ ]
+}

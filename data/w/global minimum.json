@@ -1,0 +1,35 @@
+{
+ "w": "global minimum",
+ "uk": "/ˌɡləʊ.bəl ˈmɪn.ɪ.məm/",
+ "us": "/ˌɡloʊ.bəl ˈmɪn.ə.məm/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "GRAPH",
+     "gram": "[C]",
+     "def": "the lowest value that a function reaches anywhere",
+     "vi": "giá trị nhỏ nhất, cực tiểu toàn cục",
+     "ex": [
+      {
+       "en": "The program searches for the global minimum of the cost.",
+       "vi": "Chương trình tìm giá trị nhỏ nhất của chi phí."
+      },
+      {
+       "en": "A curve can have several low points but only one global minimum value.",
+       "vi": "Một đường cong có thể có nhiều điểm thấp nhưng chỉ có một giá trị nhỏ nhất."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: global minima"
+  }
+ ],
+ "syn": [
+  "absolute minimum"
+ ],
+ "opp": [
+  "global maximum"
+ ]
+}
