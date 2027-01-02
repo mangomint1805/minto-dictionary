@@ -361,26 +361,61 @@ window.MD_LEARN = function (A) {
     for (var h = 0; h < hits.length; h++) {
       if (exact && !hits[h][2]) continue;
       var i = hits[h][0], sc = hits[h][1], v = rows[i][4];
-      var r = RICH[rows[i][0]]; if (!r) continue;
+      var r = typeof rows[i][0] === 'number' ? RICH[rows[i][0]] : rows[i][0]; if (!r) continue;
       sc += [0, 14, 12, 9, 6, 3, 0][LVN[r[1]] || 4] + (rows[i][1] === 0 && rows[i][2] === 0 ? 8 : rows[i][2] === 0 ? 3 : 0) - (r[0].indexOf(' ') > 0 && !IDIOM.test(r[2]) ? 2 : 0) - Math.min(6, Math.floor(v.length / 25));
       var k = r[0]; if (!best[k] || best[k].sc < sc) best[k] = { sc: sc, r: r, ei: rows[i][1], si: rows[i][2], vi: rows[i][3] };
     }
     var all = Object.keys(best).map(function (k) { return best[k]; }).sort(function (a, b) { return b.sc - a.sc || (LVN[a.r[1]] || 4) - (LVN[b.r[1]] || 4) || a.r[0].length - b.r[0].length; });
     var top = all.length ? all[0].sc : 0, cut = top >= 60 ? 40 : 0;
     all = all.filter(function (x) { return x.sc >= cut; });
-    return { words: all.filter(function (x) { return !IDIOM.test(x.r[2].split(', ')[x.ei] || x.r[2]); }).slice(0, 10), idioms: all.filter(function (x) { return IDIOM.test(x.r[2].split(', ')[x.ei] || x.r[2]); }).slice(0, 8), more: all.length };
+    return { top: top, words: all.filter(function (x) { return !IDIOM.test(x.r[2].split(', ')[x.ei] || x.r[2]); }).slice(0, 10), idioms: all.filter(function (x) { return IDIOM.test(x.r[2].split(', ')[x.ei] || x.r[2]); }).slice(0, 8), more: all.length };
+  }
+  /* ---------- chỉ mục nhỏ data/vi-s/ (xem tools/build_learn.js): chỉ tải phần chứa tiếng đang tra ---------- */
+  var VSN = null, VSF = {};
+  function viHash(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 128; return h; }
+  function viGet(f) { return VSF[f] || (VSF[f] = fetch('data/vi-s/' + f + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function (e) { delete VSF[f]; throw e; })); }
+  // các dòng chứa tiếng hiếm nhất của câu tra (null: câu không có tiếng nào để chọn file)
+  function viRows(q) {
+    var T = A.deaccent(vkey(A.norm(q).replace(/[“”"]/g, ''))).match(/[a-z]+/g);
+    if (!T) return Promise.resolve(null);
+    return (VSN || (VSN = viGet('_'))).then(function (m) {
+      var own = Object.prototype.hasOwnProperty, count = function (t) { return own.call(m.n, t) ? m.n[t] : 0; };
+      var t = T.reduce(function (a, b) { return count(b) < count(a) ? b : a; });
+      var get = count(t) ? viGet(t.replace(/^(con|prn|aux|nul|com\d|lpt\d)$/, '$1_')).then(function (j) { return j.t; }) : viGet('_' + viHash(t)).then(function (j) { return own.call(j, t) ? j[t] : ''; });
+      return get.then(function (s) {
+        return s ? s.split('\n').map(function (line) { var a = line.split('|'); return [[a[0], a[1], a[2], '', '', a[6]], +a[3], +a[4], a[5]]; }) : [];
+      });
+    }).catch(function (e) { VSN = null; return null; });
+  }
+  // kết quả từ chỉ mục nhỏ đã chắc giống hệt tra cả vi.json chưa? Điểm từ 60: phần khớp nửa chữ (≤ 37) bị loại hết.
+  function viSure(R) { var full = function (L, n) { return L.length >= n && L[n - 1].sc > 37; }; return R.top >= 60 || full(R.words, 10) && full(R.idioms, 8); }
+  function viKey(R) { return R.words.concat(R.idioms).map(function (x) { return x.r[0] + ':' + x.ei + ':' + x.si; }).join(); }
+  // cb(kết quả, cònTìm): gọi ngay với phần tìm được; chỉ tải cả vi.json khi phần đó chưa chắc đủ
+  function viLookup(q, cb) {
+    viRows(q).then(function (rows) {
+      var R = rows && viSearch(q, rows);
+      if (R && viSure(R)) return cb(R);
+      var shown = R && R.words.length + R.idioms.length;
+      if (shown) cb(R, true);
+      loadVi().then(function (all) {
+        var F = viSearch(q, all);
+        if (!shown || all.length && viKey(F) !== viKey(R)) cb(F);
+      });
+    });
   }
   function vi(q) {
     q = String(q || '').trim(); title(q + ' (Việt → Anh)');
     if (A.inp) A.inp.value = q;
     main.innerHTML = '<p class="muted" style="margin-top:24px">Đang tìm các từ tiếng Anh có nghĩa “' + esc(q) + '”…</p>';
-    loadVi().then(function (rows) {
-      var R = viSearch(q, rows), n = R.words.length + R.idioms.length;
+    var mine = location.search;
+    viLookup(q, function (R) {
+      if (location.search !== mine) return;
+      var n = R.words.length + R.idioms.length;
       var h = '<section class="hero sm"><p class="kick">Tra ngược Việt → Anh</p><h1>“' + esc(q) + '” tiếng Anh là gì?</h1>';
       if (!n) { main.innerHTML = h + '<p>Chưa tìm thấy từ nào có nghĩa này. Em thử gõ ngắn hơn, hoặc gõ có dấu (ví dụ: <a href="?vi=' + encodeURIComponent('hủy bỏ') + '">hủy bỏ</a>, <a href="?vi=' + encodeURIComponent('cuộc họp') + '">cuộc họp</a>).</p></section>'; return; }
       h += '<p>' + (R.words.length > 1 ? 'Có ' + R.words.length + ' từ hay gặp, xếp theo mức thông dụng. Đọc phần <b>dùng khi nào</b> và ví dụ để chọn từ cho đúng.' : 'Bấm vào từ để xem đủ nghĩa, ví dụ và cấu trúc.') + '</p></section>';
-      h += '<div id="vr">' + R.words.map(function (x, k) { return '<article class="vc" data-k="' + k + '"><header><a class="vw" href="' + link(x.r[0]) + '">' + esc(disp(x.r[0])) + '</a>' + lvb(x.r[1]) + '<em>' + esc(x.r[2].split(', ')[x.ei] || x.r[2]) + '</em></header><p class="vm">' + esc(x.vi) + '</p><div class="vd muted">Đang tải ví dụ…</div></article>'; }).join('') + '</div>';
-      if (R.idioms.length) h += '<section class="sec"><h2>Cụm từ &amp; thành ngữ có nghĩa này</h2><div class="chips">' + R.idioms.map(function (x) { return '<a href="' + link(x.r[0]) + '"><b>' + esc(disp(x.r[0])) + '</b> <small class="muted">' + esc(x.vi) + '</small></a>'; }).join('') + '</div></section>';
+      h += '<div id="vr">' + R.words.map(function (x, k) { return '<article class="vc" data-k="' + k + '"><header><a class="vw" href="' + link(x.r[0]) + '">' + esc(x.r[5] || disp(x.r[0])) + '</a>' + lvb(x.r[1]) + '<em>' + esc(x.r[2].split(', ')[x.ei] || x.r[2]) + '</em></header><p class="vm">' + esc(x.vi) + '</p><div class="vd muted">Đang tải ví dụ…</div></article>'; }).join('') + '</div>';
+      if (R.idioms.length) h += '<section class="sec"><h2>Cụm từ &amp; thành ngữ có nghĩa này</h2><div class="chips">' + R.idioms.map(function (x) { return '<a href="' + link(x.r[0]) + '"><b>' + esc(x.r[5] || disp(x.r[0])) + '</b> <small class="muted">' + esc(x.vi) + '</small></a>'; }).join('') + '</div></section>';
       h += '<p class="muted" style="margin-top:22px">Mẹo: từ có bậc thấp hơn (A1, A2, B1) thường dùng hằng ngày; bậc C1–C2 trang trọng hoặc ít gặp hơn.</p>';
       main.innerHTML = h;
       // tải chi tiết: định nghĩa tiếng Anh (cho biết dùng khi nào), từ hay đi kèm, 1 ví dụ; ghi chú phân biệt nếu mục từ có
@@ -397,7 +432,7 @@ window.MD_LEARN = function (A) {
       });
     });
   }
-  function viHits(q, cb) { loadVi().then(function (rows) { cb(viSearch(q, rows)); }); }
+  function viHits(q, cb) { viLookup(q, function (R, more) { if (!more) cb(R); }); }
 
-  return { loadVi: loadVi, addRow: addRow, delCard: delCard, notebook: notebook, review: review, quiz: quiz, quizState: quizState, toeic: toeic, lop: lop, topicChips: topicChips, vi: vi, viHits: viHits, tagList: tagList, stats: stats, today: today };
+  return { addRow: addRow, delCard: delCard, notebook: notebook, review: review, quiz: quiz, quizState: quizState, toeic: toeic, lop: lop, topicChips: topicChips, vi: vi, viHits: viHits, tagList: tagList, stats: stats, today: today };
 };

@@ -107,7 +107,7 @@
   /* ---------- dòng lẻ theo chữ đầu (data/goi-y/, data/hoc*.json): dùng khi chưa có cả danh sách ---------- */
   var SH = {}, SHP = {};
   function addRows(rows) { rows.forEach(function (r) { if (!own(HAS, r[0])) HAS[r[0]] = r; }); }
-  function skey(p) { return p.replace(/[^a-z0-9]/g, function (c) { return '_' + c.charCodeAt(0).toString(16) + '_'; }); }
+  function skey(p) { return p.replace(/[^a-z0-9]/g, function (c) { return '_' + c.charCodeAt(0).toString(16) + '_'; }).replace(/^(con|prn|aux|nul|com\d|lpt\d)$/, '$1_'); }
   function shardAt(url) {
     return SHP[url] || (SHP[url] = fetch(url).then(function (r) { if (r.status === 404) return { r: [] }; if (!r.ok) throw 0; return r.json(); }).then(function (j) { addRows(j.r); SH[url] = j; return j; }).catch(function (e) { delete SHP[url]; throw e; }));
   }
@@ -291,7 +291,7 @@
       e.preventDefault(); var q = norm(inp.value);
       if (SEL >= 0 && LIST[SEL]) return LIST[SEL][3] === 'vi' ? goVi(LIST[SEL][0]) : go(LIST[SEL][0]);
       // chưa có danh sách từ: từ tiếng Anh thì mở thẳng, còn tiếng Việt thì chờ tải xong đã
-      if (!READY) { if (!q) return; if (!/[^\x00-\x7f]/.test(q)) return go(q); return whenReady().then(function () { if (norm(inp.value) === q) { if (LR && !HAS[q]) goVi(q); else go(q); } }, loadFail); }
+      if (!READY) { if (!q) return; if (!/[^\x00-\x7f]/.test(q)) return go(q); return needWords([q]).then(function () { if (norm(inp.value) === q) { if (LR && !own(HAS, q)) goVi(q); else go(q); } }, loadFail); }
       if (LR && /[^\x00-\x7f]/.test(q) && !HAS[q]) return goVi(q);
       var w = LIST[0] && LIST[0][0] === q && LIST[0][3] !== 'vi' ? LIST[0][0] : q; if (w) go(w);
     });
@@ -659,7 +659,7 @@
     LAST = location.search; SEQ++; document.onkeydown = null; if (CL) CL.leave();
     var P = new URLSearchParams(location.search), w = P.get('w'), p = P.get('p'), v = P.get('vi');
     function show() { dispatch(P, w, p, v); }
-    if (v) { if (READY) return show(); if (LR) LR.loadVi(); return waiting(whenReady(), show); }
+    if (v) return show(); // tra Việt → Anh tự tải phần nó cần (learn.js)
     if (FULL) return show();
     var need = p ? pageNeeds(P, p) : null;
     if (need) return waiting(need(), show);

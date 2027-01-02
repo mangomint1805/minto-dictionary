@@ -8,7 +8,7 @@ Từ điển Anh–Việt cho người học của Minto English: https://mangom
 - Phát âm UK/US (Kokoro TTS) nằm ở 2 repo riêng: giọng Anh ở `mangomint1805/audio1` (`uk/<từ>.mp3`), giọng Mỹ ở `mangomint1805/audio2` (`us/<từ>.mp3`); thiếu file thì dùng giọng đọc của trình duyệt. `audio/ipa.json` vẫn ở đây.
 - Sổ từ lưu vào `vocab.cards` — dùng chung với web TOEIC / IELTS (cùng tên miền). Lịch ôn (lặp lại ngắt quãng) ở `md.srs`, quiz hằng ngày ở `md.quiz`. Trang: `?p=so-tu`, `?p=on-tap`, `?p=quiz`, `?p=toeic`, `?vi=<tiếng Việt>` (code ở `assets/learn.js`).
 - Nhãn TOEIC theo chủ đề: mỗi chủ đề một file `tools/toeic/<chủ đề>.txt` (mỗi dòng một từ). Sửa xong chạy `node tools/build_learn.js` (hoặc `node tools/build.js`) để cập nhật `data/toeic.js`; `node tools/toeic/check.js` để kiểm tra.
-- Tra ngược Việt → Anh dùng `data/vi.json` (tạo tự động khi chạy `node tools/build.js`).
+- Tra ngược Việt → Anh dùng chỉ mục nhỏ `data/vi-s/`, chỉ khi chưa chắc đủ kết quả mới tải `data/vi.json` (tạo tự động khi chạy `node tools/build.js`).
 
 ## Tải nhanh
 Trang không chờ danh sách từ mới hiện: trang từ lấy thẳng `data/w/<từ>.json`, rồi web tải ngầm `data/core.json` (từ, bậc, từ loại: để gợi ý và gắn liên kết) và sau đó `data/nghia.json` (nghĩa ngắn). Định dạng ở `tools/rich.js`, bên đọc ở `assets/app.js`. Trong `app.js`, chỗ nào cần danh sách từ thì chờ `whenReady()`; cần nghĩa ngắn (`r[3]`) thì chờ `whenFull()`. Đừng nạp lại danh sách bằng thẻ `<script>` trong `index.html`. Gợi ý khi gõ và các trang chỉ cần vài chục từ (bộ từ, bài học, chủ đề TOEIC) lấy dòng từ `data/goi-y/` và `data/hoc*.json`, không chờ cả danh sách. Việc nặng khi gõ (tìm gần giống, dò nghĩa tiếng Việt) chạy từng lát để ô gõ không đơ.
@@ -21,7 +21,7 @@ Bộ từ cho lớp (`?p=bo`, gửi bằng link `?p=bo&n=<tên>&w=a~b~c`), nghe 
 
 ## Thêm / sửa từ
 1. Viết `data/w/<từ>.json` theo `data/SCHEMA.md`, chạy `node tools/check.js`.
-2. `node tools/build.js` → cập nhật danh sách tìm kiếm trong `data/` (`core.json`, `nghia.json`, `goi-y/`, `vi.json`, `hoc*.json`); commit bằng `git add -A data` để không sót file mới.
+2. `node tools/build.js` → cập nhật danh sách tìm kiếm trong `data/` (`core.json`, `nghia.json`, `goi-y/`, `vi.json`, `vi-s/`, `hoc*.json`); commit bằng `git add -A data` để không sót file mới.
 3. Clone audio1, audio2 rồi chạy `MD_AUDIO_UK=<audio1>/uk MD_AUDIO_US=<audio2>/us python3 tools/make_audio.py <thư_mục_model_kokoro>` → phát âm cho từ mới; đẩy audio1, audio2 lên trước repo chính.
 4. Thêm mục vào `cap-nhat.js`.
 

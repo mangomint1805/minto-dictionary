@@ -27,7 +27,8 @@ function write(rows) {
 
 const MAX = 800, TOP = 30;
 // tên file: chữ a-z, số giữ nguyên, ký tự khác thành _<mã>_ (giống skey() trong assets/app.js)
-const skey = p => p.replace(/[^a-z0-9]/g, c => '_' + c.charCodeAt(0).toString(16) + '_');
+// tên Windows cấm (con, aux, nul…) thêm _ ở cuối để clone về máy không lỗi
+const skey = p => p.replace(/[^a-z0-9]/g, c => '_' + c.charCodeAt(0).toString(16) + '_').replace(/^(con|prn|aux|nul|com\d|lpt\d)$/, '$1_');
 function shards(rows) {
   const out = new Map();
   const group = (list, n) => { const m = new Map(); for (const r of list) { if (r[0].length < n) continue; const k = r[0].slice(0, n); if (!m.has(k)) m.set(k, []); m.get(k).push(r); } return m; };
@@ -62,4 +63,4 @@ function read() {
   });
 }
 
-module.exports = { write, read };
+module.exports = { write, read, skey };

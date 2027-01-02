@@ -37,6 +37,35 @@ fs.writeFileSync(path.join(R, 'data/hoc-tag.json'), pick([...TG.slang, ...TG.abb
   const v = JSON.parse(fs.readFileSync(path.join(R, 'data/core.json'), 'utf8')).v;
   fs.writeFileSync(path.join(R, 'data/vi.json'), JSON.stringify({ v, t }) + '\n');
 }
+// data/vi-s/: chỉ mục nhỏ theo từng tiếng trong nghĩa (bỏ dấu), để tra Việt → Anh khỏi phải tải cả vi.json.
+//   Dòng "từ|bậc|từ loại|mục|nghĩa số|nghĩa tiếng Việt[|cách viết]". Tiếng gặp từ BIG dòng trở lên có file riêng {t},
+//   còn lại gom vào _<0–127>.json { tiếng: dòng }. _.json ghi số dòng của các tiếng có file riêng.
+{
+  const BIG = 200, { skey } = require('./rich.js');
+  const bare = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+  const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 128, 0); // giống viHash() trong assets/learn.js
+  const by = new Map();
+  for (const [i, ei, si, vi] of VI) {
+    const r = RICH[i];
+    if ((r[0] + r[2] + vi + (r[5] || '')).includes('|')) throw new Error('Mục có ký tự |: ' + r[0]);
+    const line = [r[0], r[1], r[2], ei, si, vi].join('|') + (r[5] ? '|' + r[5] : '');
+    for (const k of new Set(bare(vi).match(/[a-z]+/g) || [])) { if (!by.has(k)) by.set(k, []); by.get(k).push(line); }
+  }
+  const out = new Map(), n = Object.create(null), small = [];
+  for (const [k, L] of by) {
+    if (L.length >= BIG) { n[k] = L.length; out.set(skey(k) + '.json', { t: L.join('\n') }); }
+    else { const h = hash(k); (small[h] || (small[h] = Object.create(null)))[k] = L.join('\n'); }
+  }
+  small.forEach((o, h) => out.set('_' + h + '.json', o));
+  out.set('_.json', { n });
+  const dir = path.join(R, 'data/vi-s');
+  fs.mkdirSync(dir, { recursive: true });
+  for (const f of fs.readdirSync(dir)) if (!out.has(f)) fs.unlinkSync(path.join(dir, f));
+  for (const [f, j] of out) {
+    const s = JSON.stringify(j) + '\n', p = path.join(dir, f);
+    if (!fs.existsSync(p) || fs.readFileSync(p, 'utf8') !== s) fs.writeFileSync(p, s);
+  }
+}
 
 // ---- Nhãn TOEIC theo chủ đề (thứ tự hiện trên web)
 const TOPICS = [
