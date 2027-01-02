@@ -1,0 +1,29 @@
+{
+ "w": "memory leak",
+ "uk": "/ˈmem.ər.i ˌliːk/",
+ "us": "/ˈmem.ɚ.i ˌliːk/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTER",
+     "gram": "[C]",
+     "def": "a fault in which a program keeps using more and more of the computer's memory",
+     "vi": "rò rỉ bộ nhớ",
+     "ex": [
+      {
+       "en": "A memory leak made the game crash.",
+       "vi": "Lỗi rò rỉ bộ nhớ làm trò chơi bị sập."
+      },
+      {
+       "en": "The developers fixed the memory leak.",
+       "vi": "Các lập trình viên đã sửa lỗi rò rỉ bộ nhớ."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: memory leaks"
+  }
+ ]
+}

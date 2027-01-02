@@ -1,0 +1,31 @@
+{
+ "w": "unsupervised learning",
+ "uk": "/ˌʌnˌsuː.pə.vaɪzd ˈlɜː.nɪŋ/",
+ "us": "/ˌʌnˌsuː.pɚ.vaɪzd ˈlɝː.nɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "AI",
+     "gram": "[U]",
+     "def": "a way of training computers in which they look for patterns without being given the answers",
+     "vi": "học không giám sát",
+     "ex": [
+      {
+       "en": "Unsupervised learning can sort customers into groups.",
+       "vi": "Học không giám sát có thể chia khách hàng thành nhóm."
+      },
+      {
+       "en": "In unsupervised learning, nobody labels the data.",
+       "vi": "Trong học không giám sát, không ai gắn nhãn dữ liệu."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "supervised learning"
+ ]
+}

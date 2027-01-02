@@ -1,0 +1,32 @@
+{
+ "w": "public key",
+ "uk": "/ˌpʌb.lɪk ˈkiː/",
+ "us": "/ˌpʌb.lɪk ˈkiː/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[C]",
+     "def": "a code that anyone can use to send you a locked message that only you can open",
+     "vi": "khoá công khai",
+     "ex": [
+      {
+       "en": "Send me your public key so I can write to you safely.",
+       "vi": "Gửi tôi khoá công khai để tôi nhắn cho bạn một cách an toàn."
+      },
+      {
+       "en": "The public key and the private key work together.",
+       "vi": "Khoá công khai và khoá riêng tư đi thành một cặp."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: public keys"
+  }
+ ],
+ "opp": [
+  "private key"
+ ]
+}

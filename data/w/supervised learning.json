@@ -1,0 +1,31 @@
+{
+ "w": "supervised learning",
+ "uk": "/ˌsuː.pə.vaɪzd ˈlɜː.nɪŋ/",
+ "us": "/ˌsuː.pɚ.vaɪzd ˈlɝː.nɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "AI",
+     "gram": "[U]",
+     "def": "a way of training computers with examples that already have the correct answers",
+     "vi": "học có giám sát",
+     "ex": [
+      {
+       "en": "In supervised learning, each photo has a label.",
+       "vi": "Trong học có giám sát, mỗi tấm ảnh đều có nhãn."
+      },
+      {
+       "en": "Spam filters are trained with supervised learning.",
+       "vi": "Bộ lọc thư rác được huấn luyện bằng học có giám sát."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "unsupervised learning"
+ ]
+}
