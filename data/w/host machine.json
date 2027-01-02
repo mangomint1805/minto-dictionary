@@ -1,0 +1,29 @@
+{
+ "w": "host machine",
+ "uk": "/ˈhəʊst məˌʃiːn/",
+ "us": "/ˈhoʊst məˌʃiːn/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "the real computer on which a virtual one is running",
+     "vi": "máy chủ vật lý (chạy máy ảo)",
+     "ex": [
+      {
+       "en": "The host machine needs plenty of memory.",
+       "vi": "Máy vật lý cần có nhiều bộ nhớ."
+      },
+      {
+       "en": "Files can be shared between the host machine and the virtual machine.",
+       "vi": "Có thể chia sẻ tệp giữa máy vật lý và máy ảo."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: host machines"
+  }
+ ]
+}

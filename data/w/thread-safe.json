@@ -1,0 +1,27 @@
+{
+ "w": "thread-safe",
+ "uk": "/ˌθredˈseɪf/",
+ "us": "/ˌθredˈseɪf/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "def": "(of code) able to be used by several running tasks at once without errors",
+     "vi": "an toàn khi chạy đa luồng",
+     "ex": [
+      {
+       "en": "This list is not thread-safe.",
+       "vi": "Danh sách này không an toàn khi chạy đa luồng."
+      },
+      {
+       "en": "Make the counter thread-safe before you release it.",
+       "vi": "Hãy làm cho bộ đếm an toàn đa luồng trước khi phát hành."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

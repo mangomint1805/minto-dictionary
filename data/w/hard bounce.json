@@ -1,0 +1,32 @@
+{
+ "w": "hard bounce",
+ "uk": "/ˌhɑːd ˈbaʊns/",
+ "us": "/ˌhɑːrd ˈbaʊns/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "EMAIL",
+     "gram": "[C]",
+     "def": "an email that is returned for ever because the address does not exist",
+     "vi": "thư bị trả lại vĩnh viễn",
+     "ex": [
+      {
+       "en": "Delete every address that gives a hard bounce.",
+       "vi": "Hãy xóa mọi địa chỉ khiến thư bị trả lại vĩnh viễn."
+      },
+      {
+       "en": "A spelling mistake in the address caused a hard bounce.",
+       "vi": "Gõ sai địa chỉ khiến thư bị trả lại."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: hard bounces"
+  }
+ ],
+ "opp": [
+  "soft bounce"
+ ]
+}

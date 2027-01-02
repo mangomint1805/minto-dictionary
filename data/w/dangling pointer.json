@@ -1,0 +1,29 @@
+{
+ "w": "dangling pointer",
+ "uk": "/ˌdæŋ.ɡlɪŋ ˈpɔɪn.tər/",
+ "us": "/ˌdæŋ.ɡlɪŋ ˈpɔɪn.t̬ɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a value in a program that still points to memory that is no longer in use",
+     "vi": "con trỏ lơ lửng",
+     "ex": [
+      {
+       "en": "Using a dangling pointer can crash the program.",
+       "vi": "Dùng con trỏ lơ lửng có thể làm sập chương trình."
+      },
+      {
+       "en": "The tool found two dangling pointers in my code.",
+       "vi": "Công cụ tìm thấy hai con trỏ lơ lửng trong mã của tôi."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: dangling pointers"
+  }
+ ]
+}

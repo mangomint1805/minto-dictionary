@@ -1,0 +1,27 @@
+{
+ "w": "zero-indexed",
+ "uk": "/ˌzɪə.rəʊ ˈɪn.dekst/",
+ "us": "/ˌzɪr.oʊ ˈɪn.dekst/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "def": "(of a list) counted from 0, not from 1",
+     "vi": "đánh số từ 0",
+     "ex": [
+      {
+       "en": "Lists are zero-indexed, so the first item is number 0.",
+       "vi": "Danh sách được đánh số từ 0 nên phần tử đầu tiên là số 0."
+      },
+      {
+       "en": "Beginners forget that the list is zero-indexed.",
+       "vi": "Người mới hay quên rằng danh sách đánh số từ 0."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

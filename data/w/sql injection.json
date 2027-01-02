@@ -1,0 +1,30 @@
+{
+ "w": "sql injection",
+ "uk": "/ˌes.kjuːˈel ɪnˌdʒek.ʃən/",
+ "us": "/ˌes.kjuːˈel ɪnˌdʒek.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[C or U]",
+     "def": "an attack that types database commands into a form to read or destroy data",
+     "vi": "tấn công chèn mã SQL",
+     "ex": [
+      {
+       "en": "The school's website was hit by an SQL injection.",
+       "vi": "Trang web của trường bị tấn công chèn mã SQL."
+      },
+      {
+       "en": "Checking all input protects you from SQL injection.",
+       "vi": "Kiểm tra mọi dữ liệu nhập giúp bạn tránh bị chèn mã SQL."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: SQL injections"
+  }
+ ],
+ "show": "SQL injection"
+}

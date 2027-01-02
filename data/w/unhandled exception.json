@@ -1,0 +1,29 @@
+{
+ "w": "unhandled exception",
+ "uk": "/ʌnˌhæn.dəld ɪkˈsep.ʃən/",
+ "us": "/ʌnˌhæn.dəld ɪkˈsep.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "an error that the code does not deal with, so the program stops",
+     "vi": "ngoại lệ chưa được xử lý",
+     "ex": [
+      {
+       "en": "The app closed because of an unhandled exception.",
+       "vi": "Ứng dụng đóng lại vì một ngoại lệ chưa được xử lý."
+      },
+      {
+       "en": "Write a log entry for every unhandled exception.",
+       "vi": "Hãy ghi nhật ký cho mọi ngoại lệ chưa được xử lý."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: unhandled exceptions"
+  }
+ ]
+}

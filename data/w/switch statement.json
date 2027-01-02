@@ -1,0 +1,29 @@
+{
+ "w": "switch statement",
+ "uk": "/ˈswɪtʃ ˌsteɪt.mənt/",
+ "us": "/ˈswɪtʃ ˌsteɪt.mənt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a piece of code that chooses one of many actions depending on a value",
+     "vi": "câu lệnh switch",
+     "ex": [
+      {
+       "en": "Use a switch statement for the seven days of the week.",
+       "vi": "Hãy dùng câu lệnh switch cho bảy ngày trong tuần."
+      },
+      {
+       "en": "The switch statement has a default case at the end.",
+       "vi": "Câu lệnh switch có một trường hợp mặc định ở cuối."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: switch statements"
+  }
+ ]
+}

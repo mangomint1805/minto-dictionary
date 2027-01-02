@@ -1,0 +1,28 @@
+{
+ "w": "session hijacking",
+ "uk": "/ˈseʃ.ən ˌhaɪ.dʒæk.ɪŋ/",
+ "us": "/ˈseʃ.ən ˌhaɪ.dʒæk.ɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[U]",
+     "def": "stealing the data that keeps someone logged in, in order to use their account",
+     "vi": "chiếm phiên đăng nhập",
+     "ex": [
+      {
+       "en": "Logging out helps to prevent session hijacking.",
+       "vi": "Đăng xuất giúp ngăn việc bị chiếm phiên đăng nhập."
+      },
+      {
+       "en": "Session hijacking works even without the password.",
+       "vi": "Kẻ xấu có thể chiếm phiên đăng nhập mà không cần mật khẩu."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

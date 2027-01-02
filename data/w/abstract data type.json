@@ -1,0 +1,29 @@
+{
+ "w": "abstract data type",
+ "uk": "/ˌæb.strækt ˌdeɪ.tə ˈtaɪp/",
+ "us": "/ˌæb.strækt ˌdeɪ.t̬ə ˈtaɪp/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a type of data described by what you can do with it, not by how it is built",
+     "vi": "kiểu dữ liệu trừu tượng",
+     "ex": [
+      {
+       "en": "A stack is a simple abstract data type.",
+       "vi": "Ngăn xếp là một kiểu dữ liệu trừu tượng đơn giản."
+      },
+      {
+       "en": "The lecturer introduced abstract data types in week three.",
+       "vi": "Giảng viên giới thiệu kiểu dữ liệu trừu tượng vào tuần thứ ba."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: abstract data types"
+  }
+ ]
+}

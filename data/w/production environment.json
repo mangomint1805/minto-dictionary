@@ -1,0 +1,29 @@
+{
+ "w": "production environment",
+ "uk": "/prəˈdʌk.ʃən ɪnˌvaɪə.rən.mənt/",
+ "us": "/prəˈdʌk.ʃən ɪnˌvaɪ.rən.mənt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[C]",
+     "def": "the real system that customers use, not the one for testing",
+     "vi": "môi trường chạy thật",
+     "ex": [
+      {
+       "en": "Never test new code in the production environment.",
+       "vi": "Đừng bao giờ thử mã mới trên môi trường chạy thật."
+      },
+      {
+       "en": "The bug appeared only in the production environment.",
+       "vi": "Lỗi chỉ xuất hiện ở môi trường chạy thật."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: production environments"
+  }
+ ]
+}

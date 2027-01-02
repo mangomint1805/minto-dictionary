@@ -1,0 +1,29 @@
+{
+ "w": "primary key",
+ "uk": "/ˌpraɪ.mər.i ˈkiː/",
+ "us": "/ˌpraɪ.mer.i ˈkiː/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "DATABASES",
+     "gram": "[C]",
+     "def": "a column whose value is different for every row, so it can identify each one",
+     "vi": "khóa chính",
+     "ex": [
+      {
+       "en": "The student number is the primary key.",
+       "vi": "Mã học sinh là khóa chính."
+      },
+      {
+       "en": "A primary key cannot be empty.",
+       "vi": "Khóa chính không được để trống."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: primary keys"
+  }
+ ]
+}

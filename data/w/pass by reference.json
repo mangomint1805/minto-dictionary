@@ -1,0 +1,30 @@
+{
+ "w": "pass by reference",
+ "uk": "/ˌpɑːs baɪ ˈref.ər.əns/",
+ "us": "/ˌpæs baɪ ˈref.ɚ.əns/",
+ "entries": [
+  {
+   "pos": "phrase",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "def": "to give a function the real data, so that changes inside the function also change the original",
+     "vi": "truyền theo tham chiếu",
+     "ex": [
+      {
+       "en": "Objects are passed by reference in this language.",
+       "vi": "Trong ngôn ngữ này, đối tượng được truyền theo tham chiếu."
+      },
+      {
+       "en": "If you pass by reference, the function can change your list.",
+       "vi": "Nếu truyền theo tham chiếu, hàm có thể thay đổi danh sách của bạn."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "pass by value"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "failover",
+ "uk": "/ˈfeɪlˌəʊ.vər/",
+ "us": "/ˈfeɪlˌoʊ.vɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C or U]",
+     "def": "when a second system automatically takes over because the first one has stopped",
+     "vi": "việc tự chuyển sang hệ thống dự phòng",
+     "ex": [
+      {
+       "en": "Failover took less than ten seconds.",
+       "vi": "Việc chuyển sang hệ thống dự phòng mất chưa tới mười giây."
+      },
+      {
+       "en": "We test the failover every month.",
+       "vi": "Chúng tôi thử việc chuyển dự phòng mỗi tháng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: failovers"
+  }
+ ]
+}

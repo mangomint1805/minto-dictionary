@@ -1,0 +1,32 @@
+{
+ "w": "shallow copy",
+ "uk": "/ˌʃæl.əʊ ˈkɒp.i/",
+ "us": "/ˌʃæl.oʊ ˈkɑː.pi/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a copy of some data that still shares its inner parts with the original",
+     "vi": "bản sao nông",
+     "ex": [
+      {
+       "en": "If you make a shallow copy, changing the list inside changes both.",
+       "vi": "Nếu tạo bản sao nông, sửa danh sách bên trong sẽ đổi cả hai."
+      },
+      {
+       "en": "A shallow copy is quick but can surprise you.",
+       "vi": "Bản sao nông thì nhanh nhưng dễ gây bất ngờ."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: shallow copies"
+  }
+ ],
+ "opp": [
+  "deep copy"
+ ]
+}

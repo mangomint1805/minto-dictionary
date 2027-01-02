@@ -1,0 +1,29 @@
+{
+ "w": "if statement",
+ "uk": "/ˈɪf ˌsteɪt.mənt/",
+ "us": "/ˈɪf ˌsteɪt.mənt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a piece of code that runs only when something is true",
+     "vi": "câu lệnh if",
+     "ex": [
+      {
+       "en": "The if statement checks whether the user is over 18.",
+       "vi": "Câu lệnh if kiểm tra xem người dùng có trên 18 tuổi không."
+      },
+      {
+       "en": "Too many if statements make the code messy.",
+       "vi": "Quá nhiều câu lệnh if làm mã rối."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: if statements"
+  }
+ ]
+}

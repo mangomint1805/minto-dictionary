@@ -1,0 +1,29 @@
+{
+ "w": "stack frame",
+ "uk": "/ˈstæk ˌfreɪm/",
+ "us": "/ˈstæk ˌfreɪm/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "the part of memory that holds the data of one running function",
+     "vi": "khung ngăn xếp",
+     "ex": [
+      {
+       "en": "Each function call adds a new stack frame.",
+       "vi": "Mỗi lần gọi hàm sẽ thêm một khung ngăn xếp mới."
+      },
+      {
+       "en": "The stack frame disappears when the function ends.",
+       "vi": "Khung ngăn xếp biến mất khi hàm kết thúc."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: stack frames"
+  }
+ ]
+}

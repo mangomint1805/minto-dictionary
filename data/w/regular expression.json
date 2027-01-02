@@ -1,0 +1,30 @@
+{
+ "w": "regular expression",
+ "uk": "/ˌreɡ.jə.lər ɪkˈspreʃ.ən/",
+ "us": "/ˌreɡ.jə.lɚ ɪkˈspreʃ.ən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a line of symbols that describes a pattern to search for in text",
+     "vi": "biểu thức chính quy",
+     "ex": [
+      {
+       "en": "This regular expression finds all email addresses.",
+       "vi": "Biểu thức chính quy này tìm mọi địa chỉ email."
+      },
+      {
+       "en": "Regular expressions look scary at first.",
+       "vi": "Biểu thức chính quy thoạt nhìn khá đáng sợ."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: regular expressions"
+  }
+ ],
+ "note": "Thường gọi tắt là \"regex\"."
+}

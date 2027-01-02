@@ -1,0 +1,28 @@
+{
+ "w": "graceful degradation",
+ "uk": "/ˌɡreɪs.fəl ˌdeɡ.rəˈdeɪ.ʃən/",
+ "us": "/ˌɡreɪs.fəl ˌdeɡ.rəˈdeɪ.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "WEB DESIGN",
+     "gram": "[U]",
+     "def": "making a site or system still work in a simpler way when some parts are not available",
+     "vi": "suy giảm mềm (vẫn chạy được ở mức đơn giản hơn)",
+     "ex": [
+      {
+       "en": "With graceful degradation, old browsers show a simple page.",
+       "vi": "Nhờ suy giảm mềm, trình duyệt cũ sẽ hiện một trang đơn giản."
+      },
+      {
+       "en": "The system was built for graceful degradation.",
+       "vi": "Hệ thống được xây dựng để vẫn chạy được khi có phần bị hỏng."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "w": "serverless",
+ "uk": "/ˈsɜː.və.ləs/",
+ "us": "/ˈsɝː.vɚ.ləs/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "def": "(of a service) letting programmers run code without looking after any servers themselves",
+     "vi": "không máy chủ (không phải tự quản lý máy chủ)",
+     "ex": [
+      {
+       "en": "We built the form with a serverless function.",
+       "vi": "Chúng tôi làm biểu mẫu bằng một hàm không máy chủ."
+      },
+      {
+       "en": "Going serverless cut our costs.",
+       "vi": "Chuyển sang mô hình không máy chủ giúp giảm chi phí."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "note": "Thực ra vẫn có máy chủ, nhưng nhà cung cấp lo phần đó."
+}

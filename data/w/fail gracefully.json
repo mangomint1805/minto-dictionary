@@ -1,0 +1,27 @@
+{
+ "w": "fail gracefully",
+ "uk": "/ˌfeɪl ˈɡreɪs.fəl.i/",
+ "us": "/ˌfeɪl ˈɡreɪs.fəl.i/",
+ "entries": [
+  {
+   "pos": "phrase",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "def": "(of a system) to keep working in a limited way, or stop without causing damage, when something goes wrong",
+     "vi": "gặp lỗi mà không gây hậu quả lớn",
+     "ex": [
+      {
+       "en": "If the map service is down, the app should fail gracefully.",
+       "vi": "Nếu dịch vụ bản đồ bị sập, ứng dụng nên xử lý êm mà không sập theo."
+      },
+      {
+       "en": "The system failed gracefully and no data was lost.",
+       "vi": "Hệ thống gặp lỗi nhưng dừng êm và không mất dữ liệu nào."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

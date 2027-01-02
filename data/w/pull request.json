@@ -1,0 +1,36 @@
+{
+ "w": "pull request",
+ "uk": "/ˈpʊl rɪˌkwest/",
+ "us": "/ˈpʊl rɪˌkwest/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[C]",
+     "def": "a message that asks others to check your code changes and add them to a project",
+     "vi": "yêu cầu kéo (xin gộp mã)",
+     "ex": [
+      {
+       "en": "She opened a pull request with two small fixes.",
+       "vi": "Cô ấy tạo một yêu cầu gộp mã với hai chỗ sửa nhỏ."
+      },
+      {
+       "en": "Your pull request needs one more review.",
+       "vi": "Yêu cầu gộp mã của bạn cần thêm một người duyệt."
+      }
+     ],
+     "pat": [
+      "open a pull request",
+      "review a pull request"
+     ]
+    }
+   ],
+   "forms": "số nhiều: pull requests"
+  }
+ ],
+ "syn": [
+  "merge request"
+ ]
+}

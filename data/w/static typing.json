@@ -1,0 +1,31 @@
+{
+ "w": "static typing",
+ "uk": "/ˌstæt.ɪk ˈtaɪ.pɪŋ/",
+ "us": "/ˌstæt̬.ɪk ˈtaɪ.pɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "a system in which the kind of each piece of data is fixed before the program runs",
+     "vi": "định kiểu tĩnh",
+     "ex": [
+      {
+       "en": "Static typing finds many mistakes before the program starts.",
+       "vi": "Định kiểu tĩnh tìm ra nhiều lỗi trước khi chương trình chạy."
+      },
+      {
+       "en": "Large teams often prefer static typing.",
+       "vi": "Các nhóm lớn thường thích định kiểu tĩnh hơn."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "dynamic typing"
+ ]
+}

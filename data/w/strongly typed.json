@@ -1,0 +1,30 @@
+{
+ "w": "strongly typed",
+ "uk": "/ˌstrɒŋ.li ˈtaɪpt/",
+ "us": "/ˌstrɑːŋ.li ˈtaɪpt/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "def": "(of a programming language) strict about which kinds of data can be mixed",
+     "vi": "định kiểu mạnh",
+     "ex": [
+      {
+       "en": "In a strongly typed language, you cannot add a word to a number.",
+       "vi": "Trong ngôn ngữ định kiểu mạnh, bạn không thể cộng chữ với số."
+      },
+      {
+       "en": "Strongly typed code has fewer surprises.",
+       "vi": "Mã định kiểu mạnh ít gây bất ngờ hơn."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "weakly typed"
+ ]
+}

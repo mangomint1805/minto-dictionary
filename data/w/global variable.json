@@ -1,0 +1,32 @@
+{
+ "w": "global variable",
+ "uk": "/ˌɡləʊ.bəl ˈveə.ri.ə.bəl/",
+ "us": "/ˌɡloʊ.bəl ˈver.i.ə.bəl/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a named value that can be used in every part of a program",
+     "vi": "biến toàn cục",
+     "ex": [
+      {
+       "en": "Too many global variables make code hard to fix.",
+       "vi": "Quá nhiều biến toàn cục làm mã khó sửa."
+      },
+      {
+       "en": "The score is stored in a global variable.",
+       "vi": "Điểm số được lưu trong một biến toàn cục."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: global variables"
+  }
+ ],
+ "opp": [
+  "local variable"
+ ]
+}

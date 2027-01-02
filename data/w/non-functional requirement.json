@@ -1,0 +1,32 @@
+{
+ "w": "non-functional requirement",
+ "uk": "/ˌnɒn.fʌŋk.ʃən.əl rɪˈkwaɪə.mənt/",
+ "us": "/ˌnɑːn.fʌŋk.ʃən.əl rɪˈkwaɪr.mənt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[C]",
+     "def": "a description of how well a system must work, for example how fast or safe it must be",
+     "vi": "yêu cầu phi chức năng",
+     "ex": [
+      {
+       "en": "\"Pages must load in two seconds\" is a non-functional requirement.",
+       "vi": "\"Trang phải tải trong hai giây\" là một yêu cầu phi chức năng."
+      },
+      {
+       "en": "Security is an important non-functional requirement.",
+       "vi": "Bảo mật là một yêu cầu phi chức năng quan trọng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: non-functional requirements"
+  }
+ ],
+ "opp": [
+  "functional requirement"
+ ]
+}

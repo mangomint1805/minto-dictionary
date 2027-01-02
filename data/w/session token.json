@@ -1,0 +1,29 @@
+{
+ "w": "session token",
+ "uk": "/ˈseʃ.ən ˌtəʊ.kən/",
+ "us": "/ˈseʃ.ən ˌtoʊ.kən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[C]",
+     "def": "a secret piece of data that keeps you logged in while you use a website",
+     "vi": "mã phiên đăng nhập",
+     "ex": [
+      {
+       "en": "The browser sends the session token with every click.",
+       "vi": "Trình duyệt gửi mã phiên theo mỗi lần bấm."
+      },
+      {
+       "en": "If someone steals your session token, they can use your account.",
+       "vi": "Nếu ai đó lấy trộm mã phiên, họ có thể dùng tài khoản của bạn."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: session tokens"
+  }
+ ]
+}

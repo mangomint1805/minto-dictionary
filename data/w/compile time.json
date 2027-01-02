@@ -1,0 +1,31 @@
+{
+ "w": "compile time",
+ "uk": "/kəmˈpaɪl ˌtaɪm/",
+ "us": "/kəmˈpaɪl ˌtaɪm/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "the time when code is being turned into a program, before it runs",
+     "vi": "thời điểm biên dịch",
+     "ex": [
+      {
+       "en": "This mistake is found at compile time.",
+       "vi": "Lỗi này được phát hiện lúc biên dịch."
+      },
+      {
+       "en": "Short compile times keep programmers happy.",
+       "vi": "Thời gian biên dịch ngắn làm lập trình viên vui vẻ."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "runtime"
+ ]
+}

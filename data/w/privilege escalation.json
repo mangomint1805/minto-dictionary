@@ -1,0 +1,28 @@
+{
+ "w": "privilege escalation",
+ "uk": "/ˈprɪv.əl.ɪdʒ ˌes.kəˌleɪ.ʃən/",
+ "us": "/ˈprɪv.əl.ɪdʒ ˌes.kəˌleɪ.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[U]",
+     "def": "when an attacker uses a weakness to get more power in a system than they should have",
+     "vi": "leo thang đặc quyền",
+     "ex": [
+      {
+       "en": "The bug allowed privilege escalation from guest to administrator.",
+       "vi": "Lỗi này cho phép leo thang đặc quyền từ khách lên quản trị viên."
+      },
+      {
+       "en": "Privilege escalation is often the second step of an attack.",
+       "vi": "Leo thang đặc quyền thường là bước thứ hai của một cuộc tấn công."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

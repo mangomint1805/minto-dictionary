@@ -1,0 +1,29 @@
+{
+ "w": "bootloader",
+ "uk": "/ˈbuːtˌləʊ.dər/",
+ "us": "/ˈbuːtˌloʊ.dɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "the small program that starts first and loads a device's operating system",
+     "vi": "trình nạp khởi động",
+     "ex": [
+      {
+       "en": "Unlocking the bootloader may end your warranty.",
+       "vi": "Mở khóa trình nạp khởi động có thể làm mất bảo hành."
+      },
+      {
+       "en": "The bootloader runs as soon as you press the power button.",
+       "vi": "Trình nạp khởi động chạy ngay khi bạn nhấn nút nguồn."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: bootloaders"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "denial of service",
+ "uk": "/dɪˌnaɪ.əl əv ˈsɜː.vɪs/",
+ "us": "/dɪˌnaɪ.əl əv ˈsɝː.vɪs/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[U]",
+     "def": "an attack that sends so many requests to a website that normal users cannot open it",
+     "vi": "tấn công từ chối dịch vụ",
+     "ex": [
+      {
+       "en": "The bank's site was down because of a denial of service attack.",
+       "vi": "Trang của ngân hàng bị sập do tấn công từ chối dịch vụ."
+      },
+      {
+       "en": "The bug could lead to denial of service.",
+       "vi": "Lỗi này có thể dẫn đến tình trạng từ chối dịch vụ."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "note": "Viết tắt là DoS."
+}

@@ -1,0 +1,29 @@
+{
+ "w": "return value",
+ "uk": "/rɪˈtɜːn ˌvæl.juː/",
+ "us": "/rɪˈtɝːn ˌvæl.juː/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "the result that a function gives back",
+     "vi": "giá trị trả về",
+     "ex": [
+      {
+       "en": "The return value is true if the user exists.",
+       "vi": "Giá trị trả về là đúng nếu người dùng tồn tại."
+      },
+      {
+       "en": "This function has no return value.",
+       "vi": "Hàm này không có giá trị trả về."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: return values"
+  }
+ ]
+}

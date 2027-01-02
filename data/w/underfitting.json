@@ -1,0 +1,31 @@
+{
+ "w": "underfitting",
+ "uk": "/ˌʌn.dəˈfɪt.ɪŋ/",
+ "us": "/ˌʌn.dɚˈfɪt̬.ɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "AI",
+     "gram": "[U]",
+     "def": "when a computer model is too simple to learn the pattern in the data",
+     "vi": "hiện tượng chưa khớp",
+     "ex": [
+      {
+       "en": "Underfitting gives poor results even on the training examples.",
+       "vi": "Chưa khớp cho kết quả kém ngay cả trên dữ liệu huấn luyện."
+      },
+      {
+       "en": "A larger model fixed the underfitting.",
+       "vi": "Mô hình lớn hơn đã khắc phục hiện tượng chưa khớp."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "overfitting"
+ ]
+}

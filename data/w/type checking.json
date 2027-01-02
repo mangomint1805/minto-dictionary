@@ -1,0 +1,28 @@
+{
+ "w": "type checking",
+ "uk": "/ˈtaɪp ˌtʃek.ɪŋ/",
+ "us": "/ˈtaɪp ˌtʃek.ɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "making sure that code uses the right kinds of data",
+     "vi": "kiểm tra kiểu dữ liệu",
+     "ex": [
+      {
+       "en": "Type checking found a word where a number should be.",
+       "vi": "Kiểm tra kiểu phát hiện một chữ ở chỗ đáng lẽ là số."
+      },
+      {
+       "en": "Some languages do type checking before the program runs.",
+       "vi": "Một số ngôn ngữ kiểm tra kiểu trước khi chương trình chạy."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

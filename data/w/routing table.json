@@ -1,0 +1,29 @@
+{
+ "w": "routing table",
+ "uk": "/ˈruː.tɪŋ ˌteɪ.bəl/",
+ "us": "/ˈruː.t̬ɪŋ ˌteɪ.bəl/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "NETWORKS",
+     "gram": "[C]",
+     "def": "a list in a router that says which way to send data",
+     "vi": "bảng định tuyến",
+     "ex": [
+      {
+       "en": "The router checks its routing table for every packet.",
+       "vi": "Bộ định tuyến kiểm tra bảng định tuyến với mỗi gói tin."
+      },
+      {
+       "en": "A mistake in the routing table cut off the office.",
+       "vi": "Một lỗi trong bảng định tuyến khiến văn phòng mất mạng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: routing tables"
+  }
+ ]
+}

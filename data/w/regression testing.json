@@ -1,0 +1,28 @@
+{
+ "w": "regression testing",
+ "uk": "/rɪˈɡreʃ.ən ˌtes.tɪŋ/",
+ "us": "/rɪˈɡreʃ.ən ˌtes.tɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[U]",
+     "def": "checking that old features still work after the code has been changed",
+     "vi": "kiểm thử hồi quy",
+     "ex": [
+      {
+       "en": "Regression testing showed that the search box was broken.",
+       "vi": "Kiểm thử hồi quy cho thấy ô tìm kiếm bị hỏng."
+      },
+      {
+       "en": "We do regression testing after every update.",
+       "vi": "Chúng tôi kiểm thử hồi quy sau mỗi lần cập nhật."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "status code",
+ "uk": "/ˈsteɪ.təs ˌkəʊd/",
+ "us": "/ˈsteɪ.t̬əs ˌkoʊd/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "WEB",
+     "gram": "[C]",
+     "def": "a number that a server sends to say whether a request worked, such as 200 or 404",
+     "vi": "mã trạng thái",
+     "ex": [
+      {
+       "en": "Status code 404 means the page was not found.",
+       "vi": "Mã trạng thái 404 nghĩa là không tìm thấy trang."
+      },
+      {
+       "en": "The server answered with the wrong status code.",
+       "vi": "Máy chủ trả lời bằng mã trạng thái sai."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: status codes"
+  }
+ ]
+}

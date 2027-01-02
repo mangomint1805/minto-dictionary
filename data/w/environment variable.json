@@ -1,0 +1,29 @@
+{
+ "w": "environment variable",
+ "uk": "/ɪnˈvaɪ.rən.mənt ˌveə.ri.ə.bəl/",
+ "us": "/ɪnˈvaɪ.rən.mənt ˌver.i.ə.bəl/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a value stored outside a program that the program can read while it runs",
+     "vi": "biến môi trường",
+     "ex": [
+      {
+       "en": "Store the password in an environment variable.",
+       "vi": "Hãy lưu mật khẩu trong một biến môi trường."
+      },
+      {
+       "en": "The program stops if this environment variable is missing.",
+       "vi": "Chương trình dừng nếu thiếu biến môi trường này."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: environment variables"
+  }
+ ]
+}

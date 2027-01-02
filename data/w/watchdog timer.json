@@ -1,0 +1,29 @@
+{
+ "w": "watchdog timer",
+ "uk": "/ˈwɒtʃ.dɒɡ ˌtaɪ.mər/",
+ "us": "/ˈwɑːtʃ.dɑːɡ ˌtaɪ.mɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "HARDWARE",
+     "gram": "[C]",
+     "def": "a part that restarts a machine by itself if the machine stops answering",
+     "vi": "bộ đếm giám sát",
+     "ex": [
+      {
+       "en": "The watchdog timer restarted the sensor after it froze.",
+       "vi": "Bộ đếm giám sát đã khởi động lại cảm biến khi nó bị treo."
+      },
+      {
+       "en": "Machines in space need a watchdog timer.",
+       "vi": "Máy móc trên vũ trụ cần có bộ đếm giám sát."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: watchdog timers"
+  }
+ ]
+}

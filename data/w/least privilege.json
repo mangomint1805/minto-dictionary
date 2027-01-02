@@ -1,0 +1,28 @@
+{
+ "w": "least privilege",
+ "uk": "/ˌliːst ˈprɪv.əl.ɪdʒ/",
+ "us": "/ˌliːst ˈprɪv.əl.ɪdʒ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[U]",
+     "def": "the rule that each user should have only the access they need for their job",
+     "vi": "quyền tối thiểu",
+     "ex": [
+      {
+       "en": "We follow the rule of least privilege.",
+       "vi": "Chúng tôi tuân theo nguyên tắc quyền tối thiểu."
+      },
+      {
+       "en": "Least privilege limits the damage if an account is stolen.",
+       "vi": "Quyền tối thiểu hạn chế thiệt hại nếu một tài khoản bị đánh cắp."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

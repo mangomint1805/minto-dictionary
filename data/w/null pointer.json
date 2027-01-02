@@ -1,0 +1,29 @@
+{
+ "w": "null pointer",
+ "uk": "/ˈnʌl ˌpɔɪn.tər/",
+ "us": "/ˈnʌl ˌpɔɪn.t̬ɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a value in a program that should lead to some data but leads to nothing",
+     "vi": "con trỏ rỗng",
+     "ex": [
+      {
+       "en": "The app crashed because of a null pointer.",
+       "vi": "Ứng dụng sập vì con trỏ rỗng."
+      },
+      {
+       "en": "Always check for a null pointer first.",
+       "vi": "Luôn kiểm tra con trỏ rỗng trước."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: null pointers"
+  }
+ ]
+}

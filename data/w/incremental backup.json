@@ -1,0 +1,32 @@
+{
+ "w": "incremental backup",
+ "uk": "/ˌɪŋ.krə.men.təl ˈbæk.ʌp/",
+ "us": "/ˌɪŋ.krə.men.t̬əl ˈbæk.ʌp/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a copy of only the files that have changed since the last copy",
+     "vi": "sao lưu phần thay đổi",
+     "ex": [
+      {
+       "en": "An incremental backup takes only a few minutes.",
+       "vi": "Sao lưu phần thay đổi chỉ mất vài phút."
+      },
+      {
+       "en": "We do a full backup weekly and incremental backups daily.",
+       "vi": "Chúng tôi sao lưu toàn bộ hằng tuần và sao lưu phần thay đổi hằng ngày."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: incremental backups"
+  }
+ ],
+ "opp": [
+  "full backup"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "w": "non-volatile memory",
+ "uk": "/ˌnɒn ˌvɒl.ə.taɪl ˈmem.ər.i/",
+ "us": "/ˌnɑːn ˌvɑː.lə.t̬əl ˈmem.ɚ.i/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "HARDWARE",
+     "gram": "[U]",
+     "def": "memory that keeps its information even when there is no power",
+     "vi": "bộ nhớ không khả biến (không mất khi tắt nguồn)",
+     "ex": [
+      {
+       "en": "A USB stick uses non-volatile memory.",
+       "vi": "USB dùng bộ nhớ không khả biến."
+      },
+      {
+       "en": "The clock settings are kept in non-volatile memory.",
+       "vi": "Cài đặt đồng hồ được giữ trong bộ nhớ không khả biến."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "volatile memory"
+ ]
+}

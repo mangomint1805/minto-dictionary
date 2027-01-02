@@ -1,0 +1,32 @@
+{
+ "w": "event listener",
+ "uk": "/ɪˈvent ˌlɪs.ən.ər/",
+ "us": "/ɪˈvent ˌlɪs.ən.ɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a piece of code that waits for something to happen, such as a click, and then runs",
+     "vi": "trình lắng nghe sự kiện",
+     "ex": [
+      {
+       "en": "Add an event listener to the button.",
+       "vi": "Hãy thêm trình lắng nghe sự kiện vào nút."
+      },
+      {
+       "en": "The event listener runs each time a key is pressed.",
+       "vi": "Trình lắng nghe sự kiện chạy mỗi khi một phím được nhấn."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: event listeners"
+  }
+ ],
+ "syn": [
+  "event handler"
+ ]
+}

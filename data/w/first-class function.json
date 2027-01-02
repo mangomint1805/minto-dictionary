@@ -1,0 +1,29 @@
+{
+ "w": "first-class function",
+ "uk": "/ˌfɜːst.klɑːs ˈfʌŋk.ʃən/",
+ "us": "/ˌfɝːst.klæs ˈfʌŋk.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a function that can be stored, passed and returned like any other value",
+     "vi": "hàm hạng nhất",
+     "ex": [
+      {
+       "en": "The language has first-class functions.",
+       "vi": "Ngôn ngữ này có hàm hạng nhất."
+      },
+      {
+       "en": "First-class functions let you pass one function to another.",
+       "vi": "Hàm hạng nhất cho phép bạn truyền một hàm vào hàm khác."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: first-class functions"
+  }
+ ]
+}

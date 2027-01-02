@@ -1,0 +1,30 @@
+{
+ "w": "single-threaded",
+ "uk": "/ˌsɪŋ.ɡəl ˈθred.ɪd/",
+ "us": "/ˌsɪŋ.ɡəl ˈθred.ɪd/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "def": "(of a program) doing only one job at a time",
+     "vi": "đơn luồng",
+     "ex": [
+      {
+       "en": "The program is single-threaded, so it uses only one core.",
+       "vi": "Chương trình chạy đơn luồng nên chỉ dùng một nhân."
+      },
+      {
+       "en": "Single-threaded code is easier to understand.",
+       "vi": "Mã đơn luồng dễ hiểu hơn."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "multi-threaded"
+ ]
+}

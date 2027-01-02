@@ -1,0 +1,29 @@
+{
+ "w": "hash function",
+ "uk": "/ˈhæʃ ˌfʌŋk.ʃən/",
+ "us": "/ˈhæʃ ˌfʌŋk.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a function that turns any data into a short fixed code",
+     "vi": "hàm băm",
+     "ex": [
+      {
+       "en": "A hash function always gives the same code for the same input.",
+       "vi": "Hàm băm luôn cho cùng một mã với cùng một đầu vào."
+      },
+      {
+       "en": "Passwords are stored after passing through a hash function.",
+       "vi": "Mật khẩu được lưu sau khi đi qua hàm băm."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: hash functions"
+  }
+ ]
+}

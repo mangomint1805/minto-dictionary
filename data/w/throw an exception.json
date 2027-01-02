@@ -1,0 +1,30 @@
+{
+ "w": "throw an exception",
+ "uk": "/ˌθrəʊ ən ɪkˈsep.ʃən/",
+ "us": "/ˌθroʊ ən ɪkˈsep.ʃən/",
+ "entries": [
+  {
+   "pos": "phrase",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "def": "(of a program) to stop its normal work and report an error",
+     "vi": "ném ngoại lệ, báo lỗi",
+     "ex": [
+      {
+       "en": "The function throws an exception if the file is missing.",
+       "vi": "Hàm sẽ ném ngoại lệ nếu thiếu tệp."
+      },
+      {
+       "en": "If you divide by zero, the program throws an exception.",
+       "vi": "Nếu bạn chia cho 0, chương trình sẽ báo lỗi."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "syn": [
+  "throw an error"
+ ]
+}

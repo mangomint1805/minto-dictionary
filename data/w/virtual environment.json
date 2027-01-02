@@ -1,0 +1,44 @@
+{
+ "w": "virtual environment",
+ "uk": "/ˌvɜː.tʃu.əl ɪnˈvaɪə.rən.mənt/",
+ "us": "/ˌvɝː.tʃu.əl ɪnˈvaɪ.rən.mənt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a place made by a computer in which people can move, learn or work",
+     "vi": "môi trường ảo",
+     "ex": [
+      {
+       "en": "Pilots practise landings in a virtual environment.",
+       "vi": "Phi công tập hạ cánh trong môi trường ảo."
+      },
+      {
+       "en": "Students met in a virtual environment during the lockdown.",
+       "vi": "Học sinh gặp nhau trong môi trường ảo suốt thời gian phong tỏa."
+      }
+     ]
+    },
+    {
+     "gw": "PROGRAMMING",
+     "def": "a separate space on a computer that keeps one project's code libraries apart from others",
+     "vi": "môi trường ảo (tách riêng cho từng dự án)",
+     "ex": [
+      {
+       "en": "Create a virtual environment for each project.",
+       "vi": "Hãy tạo một môi trường ảo cho mỗi dự án."
+      },
+      {
+       "en": "The library is missing because the virtual environment is not active.",
+       "vi": "Thiếu thư viện vì môi trường ảo chưa được bật."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: virtual environments"
+  }
+ ]
+}

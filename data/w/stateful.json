@@ -1,0 +1,30 @@
+{
+ "w": "stateful",
+ "uk": "/ˈsteɪt.fəl/",
+ "us": "/ˈsteɪt.fəl/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "def": "(of a system) remembering what happened before",
+     "vi": "có lưu trạng thái",
+     "ex": [
+      {
+       "en": "A stateful service remembers what is in your basket.",
+       "vi": "Dịch vụ có lưu trạng thái sẽ nhớ trong giỏ hàng có gì."
+      },
+      {
+       "en": "Stateful programs are harder to run on many servers.",
+       "vi": "Chương trình có lưu trạng thái khó chạy trên nhiều máy chủ hơn."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "stateless"
+ ]
+}

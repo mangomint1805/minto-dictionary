@@ -1,0 +1,29 @@
+{
+ "w": "stack overflow",
+ "uk": "/ˈstæk ˌəʊ.və.fləʊ/",
+ "us": "/ˈstæk ˌoʊ.vɚ.floʊ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "an error when a program uses up the small memory area for running functions",
+     "vi": "lỗi tràn ngăn xếp",
+     "ex": [
+      {
+       "en": "A function that calls itself for ever causes a stack overflow.",
+       "vi": "Hàm tự gọi chính nó mãi sẽ gây tràn ngăn xếp."
+      },
+      {
+       "en": "The game crashed with a stack overflow.",
+       "vi": "Trò chơi sập vì tràn ngăn xếp."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: stack overflows"
+  }
+ ]
+}

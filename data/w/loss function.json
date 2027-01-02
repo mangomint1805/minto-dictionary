@@ -1,0 +1,29 @@
+{
+ "w": "loss function",
+ "uk": "/ˈlɒs ˌfʌŋk.ʃən/",
+ "us": "/ˈlɑːs ˌfʌŋk.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "AI",
+     "gram": "[C]",
+     "def": "a formula that measures how wrong a model's answers are",
+     "vi": "hàm mất mát",
+     "ex": [
+      {
+       "en": "Training tries to make the loss function as small as possible.",
+       "vi": "Huấn luyện cố làm cho hàm mất mát nhỏ nhất có thể."
+      },
+      {
+       "en": "They changed the loss function and got better results.",
+       "vi": "Họ đổi hàm mất mát và có kết quả tốt hơn."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: loss functions"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "undefined behavior",
+ "uk": "/ˌʌn.dɪ.faɪnd bɪˈheɪ.vjər/",
+ "us": "/ˌʌn.dɪ.faɪnd bɪˈheɪ.vjɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "what happens when code breaks the rules of a language and any result is possible",
+     "vi": "hành vi không xác định",
+     "ex": [
+      {
+       "en": "Reading past the end of the list is undefined behavior.",
+       "vi": "Đọc quá cuối danh sách là hành vi không xác định."
+      },
+      {
+       "en": "Undefined behavior may look fine on one computer and crash on another.",
+       "vi": "Hành vi không xác định có thể chạy ổn trên máy này mà sập trên máy khác."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "note": "Anh–Anh viết \"behaviour\"."
+}

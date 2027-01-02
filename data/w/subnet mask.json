@@ -1,0 +1,29 @@
+{
+ "w": "subnet mask",
+ "uk": "/ˈsʌb.net ˌmɑːsk/",
+ "us": "/ˈsʌb.net ˌmæsk/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "NETWORKS",
+     "gram": "[C]",
+     "def": "a number that shows which part of an IP address is the network",
+     "vi": "mặt nạ mạng con",
+     "ex": [
+      {
+       "en": "Enter the IP address and the subnet mask.",
+       "vi": "Nhập địa chỉ IP và mặt nạ mạng con."
+      },
+      {
+       "en": "A wrong subnet mask stops the printer from connecting.",
+       "vi": "Sai mặt nạ mạng con khiến máy in không kết nối được."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: subnet masks"
+  }
+ ]
+}

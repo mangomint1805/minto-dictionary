@@ -1,0 +1,30 @@
+{
+ "w": "weakly typed",
+ "uk": "/ˌwiːk.li ˈtaɪpt/",
+ "us": "/ˌwiːk.li ˈtaɪpt/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "def": "(of a programming language) allowing different kinds of data to be mixed freely",
+     "vi": "định kiểu yếu",
+     "ex": [
+      {
+       "en": "In a weakly typed language, \"5\" plus 1 may give 51.",
+       "vi": "Trong ngôn ngữ định kiểu yếu, \"5\" cộng 1 có thể ra 51."
+      },
+      {
+       "en": "Weakly typed languages are easy to start with.",
+       "vi": "Ngôn ngữ định kiểu yếu dễ bắt đầu học."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "strongly typed"
+ ]
+}

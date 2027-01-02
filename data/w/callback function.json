@@ -1,0 +1,29 @@
+{
+ "w": "callback function",
+ "uk": "/ˈkɔːl.bæk ˌfʌŋk.ʃən/",
+ "us": "/ˈkɑːl.bæk ˌfʌŋk.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a function that you give to another function so that it can be run later",
+     "vi": "hàm gọi lại",
+     "ex": [
+      {
+       "en": "The callback function runs when the download is finished.",
+       "vi": "Hàm gọi lại chạy khi tải xong."
+      },
+      {
+       "en": "Beginners often find callback functions confusing.",
+       "vi": "Người mới học thường thấy hàm gọi lại khó hiểu."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: callback functions"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "w": "relative reference",
+ "uk": "/ˌrel.ə.tɪv ˈref.ər.əns/",
+ "us": "/ˌrel.ə.t̬ɪv ˈref.ɚ.əns/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SPREADSHEETS",
+     "gram": "[C]",
+     "def": "a cell name that changes when you copy a formula to another place",
+     "vi": "tham chiếu tương đối",
+     "ex": [
+      {
+       "en": "A relative reference moves down one row when you copy the formula down.",
+       "vi": "Tham chiếu tương đối dời xuống một hàng khi bạn chép công thức xuống dưới."
+      },
+      {
+       "en": "Spreadsheets use relative references by default.",
+       "vi": "Bảng tính mặc định dùng tham chiếu tương đối."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: relative references"
+  }
+ ],
+ "opp": [
+  "absolute reference"
+ ]
+}

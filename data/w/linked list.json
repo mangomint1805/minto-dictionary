@@ -1,0 +1,29 @@
+{
+ "w": "linked list",
+ "uk": "/ˌlɪŋkt ˈlɪst/",
+ "us": "/ˌlɪŋkt ˈlɪst/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a way of storing data in which each item points to the next one",
+     "vi": "danh sách liên kết",
+     "ex": [
+      {
+       "en": "It is easy to add an item to a linked list.",
+       "vi": "Thêm một phần tử vào danh sách liên kết rất dễ."
+      },
+      {
+       "en": "Linked lists are slower to search than arrays.",
+       "vi": "Tìm trong danh sách liên kết chậm hơn trong mảng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: linked lists"
+  }
+ ]
+}

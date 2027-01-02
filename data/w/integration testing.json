@@ -1,0 +1,28 @@
+{
+ "w": "integration testing",
+ "uk": "/ˌɪn.tɪˈɡreɪ.ʃən ˌtes.tɪŋ/",
+ "us": "/ˌɪn.t̬əˈɡreɪ.ʃən ˌtes.tɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[U]",
+     "def": "checking that different parts of a program work well together",
+     "vi": "kiểm thử tích hợp",
+     "ex": [
+      {
+       "en": "Each part worked alone, but integration testing found problems.",
+       "vi": "Từng phần thì chạy tốt, nhưng kiểm thử tích hợp lại thấy vấn đề."
+      },
+      {
+       "en": "Integration testing comes after unit testing.",
+       "vi": "Kiểm thử tích hợp diễn ra sau kiểm thử đơn vị."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

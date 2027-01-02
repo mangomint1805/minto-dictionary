@@ -1,0 +1,29 @@
+{
+ "w": "linter",
+ "uk": "/ˈlɪn.tər/",
+ "us": "/ˈlɪn.t̬ɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a tool that reads code and points out mistakes and bad style",
+     "vi": "công cụ soát lỗi mã",
+     "ex": [
+      {
+       "en": "The linter says that this variable is never used.",
+       "vi": "Công cụ soát lỗi báo biến này không bao giờ được dùng."
+      },
+      {
+       "en": "Run the linter before you share your code.",
+       "vi": "Hãy chạy công cụ soát lỗi trước khi chia sẻ mã."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: linters"
+  }
+ ]
+}

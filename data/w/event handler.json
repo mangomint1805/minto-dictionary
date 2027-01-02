@@ -1,0 +1,29 @@
+{
+ "w": "event handler",
+ "uk": "/ɪˈvent ˌhænd.lər/",
+ "us": "/ɪˈvent ˌhænd.lɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "the code that runs when something happens, such as a click or a key press",
+     "vi": "trình xử lý sự kiện",
+     "ex": [
+      {
+       "en": "The event handler opens the menu when you click.",
+       "vi": "Trình xử lý sự kiện mở thực đơn khi bạn nhấp chuột."
+      },
+      {
+       "en": "Your event handler is never called.",
+       "vi": "Trình xử lý sự kiện của bạn không bao giờ được gọi."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: event handlers"
+  }
+ ]
+}

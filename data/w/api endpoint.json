@@ -1,0 +1,30 @@
+{
+ "w": "api endpoint",
+ "uk": "/ˌeɪ.piː.aɪ ˈend.pɔɪnt/",
+ "us": "/ˌeɪ.piː.aɪ ˈend.pɔɪnt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a web address where a program can send requests to an online service",
+     "vi": "điểm cuối API",
+     "ex": [
+      {
+       "en": "This API endpoint returns a list of users.",
+       "vi": "Điểm cuối API này trả về danh sách người dùng."
+      },
+      {
+       "en": "The app calls three API endpoints when it opens.",
+       "vi": "Ứng dụng gọi ba điểm cuối API khi mở lên."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: API endpoints"
+  }
+ ],
+ "show": "API endpoint"
+}

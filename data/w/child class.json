@@ -1,0 +1,35 @@
+{
+ "w": "child class",
+ "uk": "/ˈtʃaɪld ˌklɑːs/",
+ "us": "/ˈtʃaɪld ˌklæs/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a class in code that is made from another class and has all its features",
+     "vi": "lớp con",
+     "ex": [
+      {
+       "en": "The child class adds one new method.",
+       "vi": "Lớp con thêm một phương thức mới."
+      },
+      {
+       "en": "Dog is a child class of Animal.",
+       "vi": "Dog là lớp con của Animal."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: child classes"
+  }
+ ],
+ "syn": [
+  "subclass"
+ ],
+ "opp": [
+  "parent class"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "side-channel attack",
+ "uk": "/ˈsaɪd.tʃæn.əl əˌtæk/",
+ "us": "/ˈsaɪd.tʃæn.əl əˌtæk/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[C]",
+     "def": "an attack that learns secrets from things like a chip's heat, sound or timing",
+     "vi": "tấn công kênh kề",
+     "ex": [
+      {
+       "en": "A side-channel attack can read a key from the power a chip uses.",
+       "vi": "Tấn công kênh kề có thể đọc khóa qua mức điện mà chip tiêu thụ."
+      },
+      {
+       "en": "Side-channel attacks are rare but hard to stop.",
+       "vi": "Tấn công kênh kề hiếm gặp nhưng khó ngăn."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: side-channel attacks"
+  }
+ ]
+}

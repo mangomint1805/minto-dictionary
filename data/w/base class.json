@@ -1,0 +1,33 @@
+{
+ "w": "base class",
+ "uk": "/ˈbeɪs ˌklɑːs/",
+ "us": "/ˈbeɪs ˌklæs/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a class in code that other classes are built from",
+     "vi": "lớp cơ sở",
+     "ex": [
+      {
+       "en": "All the animals share one base class.",
+       "vi": "Tất cả các con vật dùng chung một lớp cơ sở."
+      },
+      {
+       "en": "Put the common code in the base class.",
+       "vi": "Hãy đặt phần mã chung vào lớp cơ sở."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: base classes"
+  }
+ ],
+ "syn": [
+  "parent class",
+  "superclass"
+ ]
+}

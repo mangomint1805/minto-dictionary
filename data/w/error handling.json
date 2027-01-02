@@ -1,0 +1,28 @@
+{
+ "w": "error handling",
+ "uk": "/ˈer.ə ˌhænd.lɪŋ/",
+ "us": "/ˈer.ɚ ˌhænd.lɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "the part of a program that decides what to do when something goes wrong",
+     "vi": "xử lý lỗi",
+     "ex": [
+      {
+       "en": "The app crashes because it has no error handling.",
+       "vi": "Ứng dụng bị sập vì không có phần xử lý lỗi."
+      },
+      {
+       "en": "Good error handling tells the user what to do next.",
+       "vi": "Xử lý lỗi tốt sẽ cho người dùng biết phải làm gì tiếp."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

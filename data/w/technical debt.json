@@ -1,0 +1,32 @@
+{
+ "w": "technical debt",
+ "uk": "/ˌtek.nɪ.kəl ˈdet/",
+ "us": "/ˌtek.nɪ.kəl ˈdet/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[U]",
+     "def": "extra work that you will have later because you chose a quick and easy answer now",
+     "vi": "nợ kỹ thuật",
+     "ex": [
+      {
+       "en": "Skipping tests creates technical debt.",
+       "vi": "Bỏ qua kiểm thử sẽ tạo ra nợ kỹ thuật."
+      },
+      {
+       "en": "We spent the whole month paying off technical debt.",
+       "vi": "Chúng tôi mất cả tháng để trả nợ kỹ thuật."
+      }
+     ],
+     "pat": [
+      "pay off technical debt"
+     ]
+    }
+   ]
+  }
+ ],
+ "note": "Nói thân mật: \"tech debt\"."
+}

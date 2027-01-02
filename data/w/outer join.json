@@ -1,0 +1,32 @@
+{
+ "w": "outer join",
+ "uk": "/ˌaʊ.tə ˈdʒɔɪn/",
+ "us": "/ˌaʊ.t̬ɚ ˈdʒɔɪn/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "DATABASES",
+     "gram": "[C]",
+     "def": "a command that puts two tables together and also keeps rows that have no match",
+     "vi": "phép nối ngoài",
+     "ex": [
+      {
+       "en": "An outer join also shows customers with no orders.",
+       "vi": "Phép nối ngoài hiện cả những khách chưa có đơn hàng."
+      },
+      {
+       "en": "The outer join left many empty cells.",
+       "vi": "Phép nối ngoài để lại nhiều ô trống."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: outer joins"
+  }
+ ],
+ "opp": [
+  "inner join"
+ ]
+}

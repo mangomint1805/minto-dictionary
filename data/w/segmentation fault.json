@@ -1,0 +1,29 @@
+{
+ "w": "segmentation fault",
+ "uk": "/ˌseɡ.menˈteɪ.ʃən ˌfɔːlt/",
+ "us": "/ˌseɡ.menˈteɪ.ʃən ˌfɑːlt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "an error when a program tries to use memory that it is not allowed to touch",
+     "vi": "lỗi truy cập vùng nhớ trái phép",
+     "ex": [
+      {
+       "en": "The program ended with a segmentation fault.",
+       "vi": "Chương trình kết thúc với lỗi truy cập vùng nhớ."
+      },
+      {
+       "en": "A bad pointer often causes a segmentation fault.",
+       "vi": "Con trỏ sai thường gây ra lỗi truy cập vùng nhớ."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: segmentation faults"
+  }
+ ]
+}

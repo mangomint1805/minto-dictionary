@@ -1,0 +1,32 @@
+{
+ "w": "parent class",
+ "uk": "/ˈpeə.rənt ˌklɑːs/",
+ "us": "/ˈper.ənt ˌklæs/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a class in code from which other classes get their features",
+     "vi": "lớp cha",
+     "ex": [
+      {
+       "en": "The button gets its colour from the parent class.",
+       "vi": "Nút lấy màu từ lớp cha."
+      },
+      {
+       "en": "Change the parent class and every child class changes too.",
+       "vi": "Sửa lớp cha thì mọi lớp con cũng thay đổi theo."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: parent classes"
+  }
+ ],
+ "opp": [
+  "child class"
+ ]
+}

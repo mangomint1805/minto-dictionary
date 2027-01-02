@@ -1,0 +1,31 @@
+{
+ "w": "lossless compression",
+ "uk": "/ˌlɒs.ləs kəmˈpreʃ.ən/",
+ "us": "/ˌlɑːs.ləs kəmˈpreʃ.ən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "FILES",
+     "gram": "[U]",
+     "def": "making a file smaller without losing any quality",
+     "vi": "nén không mất dữ liệu",
+     "ex": [
+      {
+       "en": "PNG images use lossless compression.",
+       "vi": "Ảnh PNG dùng kiểu nén không mất dữ liệu."
+      },
+      {
+       "en": "With lossless compression, the original file can be rebuilt exactly.",
+       "vi": "Với kiểu nén không mất dữ liệu, tệp gốc có thể khôi phục y nguyên."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "lossy compression"
+ ]
+}

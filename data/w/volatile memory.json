@@ -1,0 +1,31 @@
+{
+ "w": "volatile memory",
+ "uk": "/ˌvɒl.ə.taɪl ˈmem.ər.i/",
+ "us": "/ˌvɑː.lə.t̬əl ˈmem.ɚ.i/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "HARDWARE",
+     "gram": "[U]",
+     "def": "memory that loses everything when the power is turned off",
+     "vi": "bộ nhớ khả biến (mất khi tắt nguồn)",
+     "ex": [
+      {
+       "en": "RAM is volatile memory.",
+       "vi": "RAM là bộ nhớ khả biến."
+      },
+      {
+       "en": "Save your work, because volatile memory is emptied when the computer stops.",
+       "vi": "Hãy lưu bài lại, vì bộ nhớ khả biến bị xóa khi máy tắt."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "non-volatile memory"
+ ]
+}

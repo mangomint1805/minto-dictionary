@@ -1,0 +1,29 @@
+{
+ "w": "nested loop",
+ "uk": "/ˈnes.tɪd ˌluːp/",
+ "us": "/ˈnes.tɪd ˌluːp/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a loop that is inside another loop",
+     "vi": "vòng lặp lồng nhau",
+     "ex": [
+      {
+       "en": "Use a nested loop to go through rows and columns.",
+       "vi": "Dùng vòng lặp lồng nhau để duyệt qua hàng và cột."
+      },
+      {
+       "en": "A nested loop can make the program very slow.",
+       "vi": "Vòng lặp lồng nhau có thể làm chương trình rất chậm."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: nested loops"
+  }
+ ]
+}

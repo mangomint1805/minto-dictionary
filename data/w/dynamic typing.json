@@ -1,0 +1,31 @@
+{
+ "w": "dynamic typing",
+ "uk": "/daɪˌnæm.ɪk ˈtaɪ.pɪŋ/",
+ "us": "/daɪˌnæm.ɪk ˈtaɪ.pɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "a system in which the kind of each piece of data is checked only while the program runs",
+     "vi": "định kiểu động",
+     "ex": [
+      {
+       "en": "Dynamic typing makes short scripts quick to write.",
+       "vi": "Định kiểu động giúp viết nhanh các đoạn mã ngắn."
+      },
+      {
+       "en": "With dynamic typing, the same name can hold a number and then a word.",
+       "vi": "Với định kiểu động, cùng một tên có thể chứa số rồi chứa chữ."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "static typing"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "anonymous function",
+ "uk": "/əˌnɒn.ɪ.məs ˈfʌŋk.ʃən/",
+ "us": "/əˌnɑː.nə.məs ˈfʌŋk.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a function in code that has no name",
+     "vi": "hàm ẩn danh",
+     "ex": [
+      {
+       "en": "He passed an anonymous function to the sort method.",
+       "vi": "Anh ấy truyền một hàm ẩn danh vào phương thức sắp xếp."
+      },
+      {
+       "en": "Anonymous functions are useful when you need them only once.",
+       "vi": "Hàm ẩn danh hữu ích khi bạn chỉ cần dùng một lần."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: anonymous functions"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "w": "backpropagation",
+ "uk": "/ˌbæk.prɒp.əˈɡeɪ.ʃən/",
+ "us": "/ˌbæk.prɑː.pəˈɡeɪ.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "AI",
+     "gram": "[U]",
+     "def": "the way a neural network learns by sending its errors back through its layers",
+     "vi": "lan truyền ngược",
+     "ex": [
+      {
+       "en": "Backpropagation tells each part of the network how to change.",
+       "vi": "Lan truyền ngược cho từng phần của mạng biết cần thay đổi thế nào."
+      },
+      {
+       "en": "We learned the maths behind backpropagation.",
+       "vi": "Chúng tôi học phần toán đằng sau lan truyền ngược."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

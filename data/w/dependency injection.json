@@ -1,0 +1,28 @@
+{
+ "w": "dependency injection",
+ "uk": "/dɪˈpen.dən.si ɪnˌdʒek.ʃən/",
+ "us": "/dɪˈpen.dən.si ɪnˌdʒek.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "a way of writing code in which an object is given the things it needs and does not make them itself",
+     "vi": "tiêm phụ thuộc",
+     "ex": [
+      {
+       "en": "Dependency injection makes the code easier to test.",
+       "vi": "Tiêm phụ thuộc giúp mã dễ kiểm thử hơn."
+      },
+      {
+       "en": "The framework uses dependency injection everywhere.",
+       "vi": "Khung này dùng tiêm phụ thuộc ở khắp nơi."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

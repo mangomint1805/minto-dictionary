@@ -1,0 +1,29 @@
+{
+ "w": "call stack",
+ "uk": "/ˈkɔːl ˌstæk/",
+ "us": "/ˈkɑːl ˌstæk/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "the list a computer keeps of the functions that are running now",
+     "vi": "ngăn xếp lời gọi",
+     "ex": [
+      {
+       "en": "The debugger shows the call stack.",
+       "vi": "Trình gỡ lỗi hiển thị ngăn xếp lời gọi."
+      },
+      {
+       "en": "Look at the call stack to find where the error began.",
+       "vi": "Hãy xem ngăn xếp lời gọi để tìm nơi lỗi bắt đầu."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: call stacks"
+  }
+ ]
+}

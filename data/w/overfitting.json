@@ -1,0 +1,31 @@
+{
+ "w": "overfitting",
+ "uk": "/ˌəʊ.vəˈfɪt.ɪŋ/",
+ "us": "/ˌoʊ.vɚˈfɪt̬.ɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "AI",
+     "gram": "[U]",
+     "def": "when a computer model learns its examples too exactly and does badly with new data",
+     "vi": "hiện tượng quá khớp",
+     "ex": [
+      {
+       "en": "Overfitting is like learning the answers by heart without understanding.",
+       "vi": "Quá khớp giống như học thuộc đáp án mà không hiểu."
+      },
+      {
+       "en": "More data helps to prevent overfitting.",
+       "vi": "Thêm dữ liệu giúp tránh hiện tượng quá khớp."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "underfitting"
+ ]
+}

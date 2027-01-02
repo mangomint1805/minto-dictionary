@@ -1,0 +1,29 @@
+{
+ "w": "hidden layer",
+ "uk": "/ˌhɪd.ən ˈleɪ.ər/",
+ "us": "/ˌhɪd.ən ˈleɪ.ɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "AI",
+     "gram": "[C]",
+     "def": "a level inside a neural network between the input and the output",
+     "vi": "lớp ẩn",
+     "ex": [
+      {
+       "en": "This small network has only one hidden layer.",
+       "vi": "Mạng nhỏ này chỉ có một lớp ẩn."
+      },
+      {
+       "en": "Adding hidden layers lets the model learn harder things.",
+       "vi": "Thêm lớp ẩn giúp mô hình học được thứ khó hơn."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: hidden layers"
+  }
+ ]
+}

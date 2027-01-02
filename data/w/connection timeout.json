@@ -1,0 +1,29 @@
+{
+ "w": "connection timeout",
+ "uk": "/kəˈnek.ʃən ˌtaɪm.aʊt/",
+ "us": "/kəˈnek.ʃən ˌtaɪm.aʊt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "INTERNET",
+     "gram": "[C]",
+     "def": "an error that happens when a computer waits too long for an answer from another one",
+     "vi": "lỗi hết thời gian kết nối",
+     "ex": [
+      {
+       "en": "I keep getting a connection timeout on the hotel wifi.",
+       "vi": "Tôi cứ bị lỗi hết thời gian kết nối với wifi khách sạn."
+      },
+      {
+       "en": "A connection timeout usually means the server is busy.",
+       "vi": "Lỗi hết thời gian kết nối thường nghĩa là máy chủ đang bận."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: connection timeouts"
+  }
+ ]
+}

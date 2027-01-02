@@ -1,0 +1,31 @@
+{
+ "w": "smoke testing",
+ "uk": "/ˈsməʊk ˌtes.tɪŋ/",
+ "us": "/ˈsmoʊk ˌtes.tɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[U]",
+     "def": "a quick first check that the main parts of a program work at all",
+     "vi": "kiểm thử nhanh các chức năng chính",
+     "ex": [
+      {
+       "en": "Smoke testing takes only ten minutes.",
+       "vi": "Kiểm thử nhanh chỉ mất mười phút."
+      },
+      {
+       "en": "The build failed smoke testing, so we stopped there.",
+       "vi": "Bản dựng không qua được kiểm thử nhanh nên chúng tôi dừng ở đó."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fam": [
+  "smoke test (n)"
+ ]
+}

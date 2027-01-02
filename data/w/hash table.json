@@ -1,0 +1,29 @@
+{
+ "w": "hash table",
+ "uk": "/ˈhæʃ ˌteɪ.bəl/",
+ "us": "/ˈhæʃ ˌteɪ.bəl/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a way of storing data that lets a program find an item very quickly by its key",
+     "vi": "bảng băm",
+     "ex": [
+      {
+       "en": "Looking up a name in a hash table is almost instant.",
+       "vi": "Tra một cái tên trong bảng băm gần như tức thì."
+      },
+      {
+       "en": "The program keeps the prices in a hash table.",
+       "vi": "Chương trình lưu các mức giá trong một bảng băm."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: hash tables"
+  }
+ ]
+}

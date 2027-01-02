@@ -1,0 +1,29 @@
+{
+ "w": "commit message",
+ "uk": "/kəˈmɪt ˌmes.ɪdʒ/",
+ "us": "/kəˈmɪt ˌmes.ɪdʒ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[C]",
+     "def": "a short note that says what you changed in the code",
+     "vi": "lời nhắn mô tả thay đổi mã",
+     "ex": [
+      {
+       "en": "Write a clear commit message, not just \"fix\".",
+       "vi": "Hãy viết lời mô tả thay đổi rõ ràng, đừng chỉ ghi \"fix\"."
+      },
+      {
+       "en": "The commit message explains why the line was removed.",
+       "vi": "Lời mô tả giải thích vì sao dòng đó bị xóa."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: commit messages"
+  }
+ ]
+}

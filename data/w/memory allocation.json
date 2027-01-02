@@ -1,0 +1,28 @@
+{
+ "w": "memory allocation",
+ "uk": "/ˈmem.ər.i ˌæl.əˌkeɪ.ʃən/",
+ "us": "/ˈmem.ɚ.i ˌæl.əˌkeɪ.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "giving part of a computer's memory to a program",
+     "vi": "cấp phát bộ nhớ",
+     "ex": [
+      {
+       "en": "Memory allocation failed because the image was too big.",
+       "vi": "Cấp phát bộ nhớ thất bại vì ảnh quá lớn."
+      },
+      {
+       "en": "In this language, memory allocation is automatic.",
+       "vi": "Trong ngôn ngữ này, việc cấp phát bộ nhớ là tự động."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

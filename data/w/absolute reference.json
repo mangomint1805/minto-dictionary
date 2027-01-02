@@ -1,0 +1,32 @@
+{
+ "w": "absolute reference",
+ "uk": "/ˌæb.sə.luːt ˈref.ər.əns/",
+ "us": "/ˌæb.sə.luːt ˈref.ɚ.əns/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SPREADSHEETS",
+     "gram": "[C]",
+     "def": "a cell name with dollar signs, such as $A$1, that stays the same when you copy a formula",
+     "vi": "tham chiếu tuyệt đối",
+     "ex": [
+      {
+       "en": "Use an absolute reference for the tax rate.",
+       "vi": "Hãy dùng tham chiếu tuyệt đối cho thuế suất."
+      },
+      {
+       "en": "Press F4 to make it an absolute reference.",
+       "vi": "Nhấn F4 để đổi thành tham chiếu tuyệt đối."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: absolute references"
+  }
+ ],
+ "opp": [
+  "relative reference"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "w": "pass by value",
+ "uk": "/ˌpɑːs baɪ ˈvæl.juː/",
+ "us": "/ˌpæs baɪ ˈvæl.juː/",
+ "entries": [
+  {
+   "pos": "phrase",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "def": "to give a function a copy of the data, so that the original stays the same",
+     "vi": "truyền theo giá trị",
+     "ex": [
+      {
+       "en": "Numbers are passed by value.",
+       "vi": "Các con số được truyền theo giá trị."
+      },
+      {
+       "en": "Because we pass by value, the original price does not change.",
+       "vi": "Vì truyền theo giá trị nên giá ban đầu không đổi."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "pass by reference"
+ ]
+}

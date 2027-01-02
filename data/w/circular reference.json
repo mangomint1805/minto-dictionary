@@ -1,0 +1,29 @@
+{
+ "w": "circular reference",
+ "uk": "/ˌsɜː.kjə.lə ˈref.ər.əns/",
+ "us": "/ˌsɝː.kjə.lɚ ˈref.ɚ.əns/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SPREADSHEETS",
+     "gram": "[C]",
+     "def": "a mistake in which a formula depends on its own result",
+     "vi": "tham chiếu vòng",
+     "ex": [
+      {
+       "en": "The spreadsheet warned me about a circular reference.",
+       "vi": "Bảng tính cảnh báo tôi về một tham chiếu vòng."
+      },
+      {
+       "en": "Cell A1 adds itself to A2, so there is a circular reference.",
+       "vi": "Ô A1 cộng chính nó với A2 nên sinh ra tham chiếu vòng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: circular references"
+  }
+ ]
+}

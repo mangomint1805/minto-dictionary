@@ -1,0 +1,29 @@
+{
+ "w": "binary search",
+ "uk": "/ˌbaɪ.nər.i ˈsɜːtʃ/",
+ "us": "/ˌbaɪ.nɚ.i ˈsɝːtʃ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C or U]",
+     "def": "a fast way of finding something in an ordered list by cutting the list in half again and again",
+     "vi": "tìm kiếm nhị phân",
+     "ex": [
+      {
+       "en": "Binary search works only if the list is sorted.",
+       "vi": "Tìm kiếm nhị phân chỉ chạy đúng khi danh sách đã được sắp xếp."
+      },
+      {
+       "en": "A binary search finds the name in about ten steps.",
+       "vi": "Tìm kiếm nhị phân tìm ra cái tên trong khoảng mười bước."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: binary searches"
+  }
+ ]
+}

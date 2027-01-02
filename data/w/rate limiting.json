@@ -1,0 +1,31 @@
+{
+ "w": "rate limiting",
+ "uk": "/ˈreɪt ˌlɪm.ɪt.ɪŋ/",
+ "us": "/ˈreɪt ˌlɪm.ɪt̬.ɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "WEB",
+     "gram": "[U]",
+     "def": "stopping a user or program from making too many requests in a short time",
+     "vi": "giới hạn tần suất truy cập",
+     "ex": [
+      {
+       "en": "Rate limiting protects the login page from attacks.",
+       "vi": "Giới hạn tần suất giúp bảo vệ trang đăng nhập khỏi tấn công."
+      },
+      {
+       "en": "Because of rate limiting, the script waits between requests.",
+       "vi": "Vì bị giới hạn tần suất, kịch bản phải chờ giữa các lần gửi yêu cầu."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fam": [
+  "rate limit (n)"
+ ]
+}

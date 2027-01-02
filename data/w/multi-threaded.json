@@ -1,0 +1,30 @@
+{
+ "w": "multi-threaded",
+ "uk": "/ˌmʌl.ti ˈθred.ɪd/",
+ "us": "/ˌmʌl.ti ˈθred.ɪd/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "def": "(of a program) doing several jobs at the same time",
+     "vi": "đa luồng",
+     "ex": [
+      {
+       "en": "The multi-threaded version is four times faster.",
+       "vi": "Phiên bản đa luồng nhanh gấp bốn lần."
+      },
+      {
+       "en": "Bugs in multi-threaded programs are hard to find.",
+       "vi": "Lỗi trong chương trình đa luồng rất khó tìm."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "opp": [
+  "single-threaded"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "domain controller",
+ "uk": "/dəˈmeɪn kənˌtrəʊ.lər/",
+ "us": "/doʊˈmeɪn kənˌtroʊ.lɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "NETWORKS",
+     "gram": "[C]",
+     "def": "a server that checks who is allowed to sign in to a company's network",
+     "vi": "máy chủ quản lý miền",
+     "ex": [
+      {
+       "en": "Nobody could log in because the domain controller was down.",
+       "vi": "Không ai đăng nhập được vì máy chủ quản lý miền bị sập."
+      },
+      {
+       "en": "The domain controller stores all staff passwords.",
+       "vi": "Máy chủ quản lý miền lưu mọi mật khẩu của nhân viên."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: domain controllers"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "buffer overflow",
+ "uk": "/ˈbʌf.ər ˌəʊ.və.fləʊ/",
+ "us": "/ˈbʌf.ɚ ˌoʊ.vɚ.floʊ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[C]",
+     "def": "a fault in which a program puts too much data in one part of memory, which attackers can use",
+     "vi": "lỗi tràn bộ đệm",
+     "ex": [
+      {
+       "en": "The hacker used a buffer overflow to take control of the server.",
+       "vi": "Tin tặc dùng lỗi tràn bộ đệm để chiếm quyền máy chủ."
+      },
+      {
+       "en": "Buffer overflows are common in older programs.",
+       "vi": "Lỗi tràn bộ đệm thường gặp ở các chương trình cũ."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: buffer overflows"
+  }
+ ]
+}

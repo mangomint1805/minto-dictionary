@@ -1,0 +1,28 @@
+{
+ "w": "tail recursion",
+ "uk": "/ˈteɪl rɪˌkɜː.ʃən/",
+ "us": "/ˈteɪl rɪˌkɝː.ʒən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "when the last thing a function does is call itself",
+     "vi": "đệ quy đuôi",
+     "ex": [
+      {
+       "en": "Tail recursion can be turned into a simple loop.",
+       "vi": "Đệ quy đuôi có thể được đổi thành vòng lặp đơn giản."
+      },
+      {
+       "en": "Some languages make tail recursion very fast.",
+       "vi": "Một số ngôn ngữ giúp đệ quy đuôi chạy rất nhanh."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

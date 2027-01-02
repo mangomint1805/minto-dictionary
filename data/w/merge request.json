@@ -1,0 +1,32 @@
+{
+ "w": "merge request",
+ "uk": "/ˈmɜːdʒ rɪˌkwest/",
+ "us": "/ˈmɝːdʒ rɪˌkwest/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[C]",
+     "def": "a message asking your team to check your code and add it to the main project",
+     "vi": "yêu cầu gộp mã",
+     "ex": [
+      {
+       "en": "I opened a merge request this morning.",
+       "vi": "Sáng nay tôi đã tạo một yêu cầu gộp mã."
+      },
+      {
+       "en": "Two people must approve each merge request.",
+       "vi": "Mỗi yêu cầu gộp mã phải được hai người duyệt."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: merge requests"
+  }
+ ],
+ "syn": [
+  "pull request"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "off-by-one error",
+ "uk": "/ˌɒf.baɪˈwʌn ˌer.ər/",
+ "us": "/ˌɑːf.baɪˈwʌn ˌer.ɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a mistake in which a program counts one too many or one too few",
+     "vi": "lỗi lệch một đơn vị",
+     "ex": [
+      {
+       "en": "An off-by-one error made the program skip the last name.",
+       "vi": "Lỗi lệch một đơn vị khiến chương trình bỏ sót cái tên cuối."
+      },
+      {
+       "en": "Off-by-one errors are common in loops.",
+       "vi": "Lỗi lệch một đơn vị hay gặp trong vòng lặp."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: off-by-one errors"
+  }
+ ]
+}

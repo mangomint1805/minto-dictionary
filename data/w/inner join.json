@@ -1,0 +1,32 @@
+{
+ "w": "inner join",
+ "uk": "/ˌɪn.ə ˈdʒɔɪn/",
+ "us": "/ˌɪn.ɚ ˈdʒɔɪn/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "DATABASES",
+     "gram": "[C]",
+     "def": "a command that puts two tables together and keeps only the rows that match in both",
+     "vi": "phép nối trong",
+     "ex": [
+      {
+       "en": "An inner join shows only customers who have orders.",
+       "vi": "Phép nối trong chỉ hiện những khách đã có đơn hàng."
+      },
+      {
+       "en": "Use an inner join on the ID column.",
+       "vi": "Hãy dùng phép nối trong theo cột ID."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: inner joins"
+  }
+ ],
+ "opp": [
+  "outer join"
+ ]
+}

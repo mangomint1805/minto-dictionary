@@ -1,0 +1,29 @@
+{
+ "w": "identity provider",
+ "uk": "/aɪˈden.tə.ti prəˌvaɪ.dər/",
+ "us": "/aɪˈden.t̬ə.t̬i prəˌvaɪ.dɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[C]",
+     "def": "a service that checks who you are so that you can sign in to other websites",
+     "vi": "nhà cung cấp định danh",
+     "ex": [
+      {
+       "en": "The identity provider sends you back to the site after you log in.",
+       "vi": "Nhà cung cấp định danh đưa bạn trở lại trang web sau khi đăng nhập."
+      },
+      {
+       "en": "If the identity provider is down, nobody can sign in.",
+       "vi": "Nếu nhà cung cấp định danh bị sập thì không ai đăng nhập được."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: identity providers"
+  }
+ ]
+}

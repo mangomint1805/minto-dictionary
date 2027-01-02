@@ -1,0 +1,32 @@
+{
+ "w": "cache hit",
+ "uk": "/ˈkæʃ ˌhɪt/",
+ "us": "/ˈkæʃ ˌhɪt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "when a computer finds the data it needs in its fast temporary memory",
+     "vi": "lần truy cập trúng bộ nhớ đệm",
+     "ex": [
+      {
+       "en": "A cache hit is much faster than reading from the disk.",
+       "vi": "Truy cập trúng bộ nhớ đệm nhanh hơn nhiều so với đọc từ ổ đĩa."
+      },
+      {
+       "en": "More cache hits mean a faster website.",
+       "vi": "Càng nhiều lần trúng bộ nhớ đệm thì trang web càng nhanh."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: cache hits"
+  }
+ ],
+ "opp": [
+  "cache miss"
+ ]
+}

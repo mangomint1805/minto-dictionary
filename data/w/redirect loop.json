@@ -1,0 +1,29 @@
+{
+ "w": "redirect loop",
+ "uk": "/ˌriː.daɪˈrekt ˌluːp/",
+ "us": "/ˌriː.dəˈrekt ˌluːp/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "WEB",
+     "gram": "[C]",
+     "def": "a fault in which two web pages keep sending you to each other for ever",
+     "vi": "lỗi chuyển hướng vòng lặp",
+     "ex": [
+      {
+       "en": "The browser stopped because of a redirect loop.",
+       "vi": "Trình duyệt dừng lại vì lỗi chuyển hướng vòng lặp."
+      },
+      {
+       "en": "Clearing cookies sometimes fixes a redirect loop.",
+       "vi": "Xóa cookie đôi khi sửa được lỗi chuyển hướng vòng lặp."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: redirect loops"
+  }
+ ]
+}

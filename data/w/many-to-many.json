@@ -1,0 +1,27 @@
+{
+ "w": "many-to-many",
+ "uk": "/ˌmen.i tə ˈmen.i/",
+ "us": "/ˌmen.i tə ˈmen.i/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "DATABASES",
+     "def": "(of two groups) in which each item in one group can be connected to many in the other",
+     "vi": "(quan hệ) nhiều–nhiều",
+     "ex": [
+      {
+       "en": "Students and courses have a many-to-many relationship.",
+       "vi": "Học sinh và khóa học có quan hệ nhiều–nhiều."
+      },
+      {
+       "en": "A many-to-many link needs a third table.",
+       "vi": "Liên kết nhiều–nhiều cần có bảng thứ ba."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

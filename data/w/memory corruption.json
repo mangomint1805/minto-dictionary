@@ -1,0 +1,28 @@
+{
+ "w": "memory corruption",
+ "uk": "/ˈmem.ər.i kəˌrʌp.ʃən/",
+ "us": "/ˈmem.ɚ.i kəˌrʌp.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "when a program changes part of the memory by mistake, causing strange errors",
+     "vi": "lỗi hỏng bộ nhớ",
+     "ex": [
+      {
+       "en": "Memory corruption made random letters appear on the screen.",
+       "vi": "Lỗi hỏng bộ nhớ khiến các chữ cái lạ hiện trên màn hình."
+      },
+      {
+       "en": "Attackers look for memory corruption bugs.",
+       "vi": "Kẻ tấn công tìm các lỗi hỏng bộ nhớ."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

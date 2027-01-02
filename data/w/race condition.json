@@ -1,0 +1,29 @@
+{
+ "w": "race condition",
+ "uk": "/ˈreɪs kənˌdɪʃ.ən/",
+ "us": "/ˈreɪs kənˌdɪʃ.ən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a bug that happens when two actions run at the same time and the result depends on which finishes first",
+     "vi": "lỗi tranh chấp (chạy đua)",
+     "ex": [
+      {
+       "en": "A race condition let two people book the same seat.",
+       "vi": "Lỗi tranh chấp khiến hai người đặt được cùng một ghế."
+      },
+      {
+       "en": "Race conditions are difficult to repeat in tests.",
+       "vi": "Lỗi tranh chấp rất khó tái hiện khi kiểm thử."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: race conditions"
+  }
+ ]
+}

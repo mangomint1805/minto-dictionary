@@ -1,0 +1,32 @@
+{
+ "w": "load balancer",
+ "uk": "/ˈləʊd ˌbæl.ən.sər/",
+ "us": "/ˈloʊd ˌbæl.ən.sɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "NETWORKS",
+     "gram": "[C]",
+     "def": "a device or program that shares visitors or work between several servers",
+     "vi": "bộ cân bằng tải",
+     "ex": [
+      {
+       "en": "The load balancer sends each user to the least busy server.",
+       "vi": "Bộ cân bằng tải đưa mỗi người dùng tới máy chủ ít bận nhất."
+      },
+      {
+       "en": "The site stayed up because of the load balancer.",
+       "vi": "Trang web không sập là nhờ bộ cân bằng tải."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: load balancers"
+  }
+ ],
+ "fam": [
+  "load balancing (n)"
+ ]
+}

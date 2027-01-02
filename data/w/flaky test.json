@@ -1,0 +1,29 @@
+{
+ "w": "flaky test",
+ "uk": "/ˌfleɪ.ki ˈtest/",
+ "us": "/ˌfleɪ.ki ˈtest/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[C]",
+     "def": "a software test that sometimes passes and sometimes fails although nothing has changed",
+     "vi": "bài kiểm thử lúc đạt lúc hỏng",
+     "ex": [
+      {
+       "en": "Just run it again, it's a flaky test.",
+       "vi": "Cứ chạy lại đi, bài kiểm thử đó lúc đạt lúc hỏng ấy mà."
+      },
+      {
+       "en": "Flaky tests make people stop trusting the results.",
+       "vi": "Các bài kiểm thử chập chờn làm mọi người mất tin vào kết quả."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: flaky tests"
+  }
+ ]
+}

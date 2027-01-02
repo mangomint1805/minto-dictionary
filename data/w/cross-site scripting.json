@@ -1,0 +1,29 @@
+{
+ "w": "cross-site scripting",
+ "uk": "/ˌkrɒsˌsaɪt ˈskrɪp.tɪŋ/",
+ "us": "/ˌkrɑːsˌsaɪt ˈskrɪp.tɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[U]",
+     "def": "an attack that puts harmful code into a website so that it runs in visitors' browsers",
+     "vi": "tấn công chèn kịch bản chéo trang",
+     "ex": [
+      {
+       "en": "Cross-site scripting can steal a user's login details.",
+       "vi": "Tấn công chèn kịch bản chéo trang có thể đánh cắp thông tin đăng nhập."
+      },
+      {
+       "en": "The comment box was open to cross-site scripting.",
+       "vi": "Ô bình luận có thể bị tấn công chèn kịch bản chéo trang."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "note": "Thường viết tắt là XSS."
+}

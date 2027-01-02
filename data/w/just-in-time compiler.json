@@ -1,0 +1,29 @@
+{
+ "w": "just-in-time compiler",
+ "uk": "/ˌdʒʌst.ɪn.taɪm kəmˈpaɪ.lər/",
+ "us": "/ˌdʒʌst.ɪn.taɪm kəmˈpaɪ.lɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a program that turns code into machine language while the code is running",
+     "vi": "trình biên dịch tức thời",
+     "ex": [
+      {
+       "en": "The just-in-time compiler makes web apps run much faster.",
+       "vi": "Trình biên dịch tức thời giúp ứng dụng web chạy nhanh hơn nhiều."
+      },
+      {
+       "en": "Modern browsers include a just-in-time compiler.",
+       "vi": "Trình duyệt hiện đại có kèm trình biên dịch tức thời."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: just-in-time compilers"
+  }
+ ]
+}

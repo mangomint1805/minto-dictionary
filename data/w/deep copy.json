@@ -1,0 +1,32 @@
+{
+ "w": "deep copy",
+ "uk": "/ˌdiːp ˈkɒp.i/",
+ "us": "/ˌdiːp ˈkɑː.pi/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a copy of some data in which every inner part is also copied",
+     "vi": "bản sao sâu",
+     "ex": [
+      {
+       "en": "Make a deep copy so the original list does not change.",
+       "vi": "Hãy tạo bản sao sâu để danh sách gốc không đổi."
+      },
+      {
+       "en": "A deep copy of a large object takes more time.",
+       "vi": "Tạo bản sao sâu của đối tượng lớn tốn nhiều thời gian hơn."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: deep copies"
+  }
+ ],
+ "opp": [
+  "shallow copy"
+ ]
+}

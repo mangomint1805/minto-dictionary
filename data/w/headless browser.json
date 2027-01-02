@@ -1,0 +1,29 @@
+{
+ "w": "headless browser",
+ "uk": "/ˌhed.ləs ˈbraʊ.zər/",
+ "us": "/ˌhed.ləs ˈbraʊ.zɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[C]",
+     "def": "a web browser that runs without showing a window, used for tests and scripts",
+     "vi": "trình duyệt không giao diện",
+     "ex": [
+      {
+       "en": "The tests open each page in a headless browser.",
+       "vi": "Các bài kiểm thử mở từng trang trong trình duyệt không giao diện."
+      },
+      {
+       "en": "A headless browser can take pictures of a website automatically.",
+       "vi": "Trình duyệt không giao diện có thể tự động chụp hình trang web."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: headless browsers"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "feature flag",
+ "uk": "/ˈfiː.tʃə ˌflæɡ/",
+ "us": "/ˈfiː.tʃɚ ˌflæɡ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[C]",
+     "def": "a switch in the code that turns a new feature on or off without changing the program",
+     "vi": "cờ bật tắt tính năng",
+     "ex": [
+      {
+       "en": "The chat tool is hidden behind a feature flag.",
+       "vi": "Công cụ trò chuyện đang được ẩn sau một cờ tính năng."
+      },
+      {
+       "en": "We used a feature flag to show it to ten percent of users.",
+       "vi": "Chúng tôi dùng cờ tính năng để cho 10% người dùng thấy nó."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: feature flags"
+  }
+ ]
+}

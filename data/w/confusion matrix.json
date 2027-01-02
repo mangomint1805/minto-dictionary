@@ -1,0 +1,29 @@
+{
+ "w": "confusion matrix",
+ "uk": "/kənˈfjuː.ʒən ˌmeɪ.trɪks/",
+ "us": "/kənˈfjuː.ʒən ˌmeɪ.trɪks/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "AI",
+     "gram": "[C]",
+     "def": "a table that shows which things a model recognizes correctly and which it mixes up",
+     "vi": "ma trận nhầm lẫn",
+     "ex": [
+      {
+       "en": "The confusion matrix shows that the model mixes up cats and foxes.",
+       "vi": "Ma trận nhầm lẫn cho thấy mô hình lẫn mèo với cáo."
+      },
+      {
+       "en": "Look at the confusion matrix, not just the score.",
+       "vi": "Hãy xem ma trận nhầm lẫn chứ đừng chỉ nhìn điểm số."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: confusion matrices"
+  }
+ ]
+}

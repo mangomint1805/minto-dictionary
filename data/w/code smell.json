@@ -1,0 +1,29 @@
+{
+ "w": "code smell",
+ "uk": "/ˈkəʊd ˌsmel/",
+ "us": "/ˈkoʊd ˌsmel/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[C]",
+     "def": "a sign in computer code that there may be a deeper problem",
+     "vi": "dấu hiệu mã có vấn đề",
+     "ex": [
+      {
+       "en": "A function with 300 lines is a code smell.",
+       "vi": "Một hàm dài 300 dòng là dấu hiệu mã có vấn đề."
+      },
+      {
+       "en": "Repeating the same lines is a common code smell.",
+       "vi": "Lặp đi lặp lại cùng những dòng mã là một dấu hiệu xấu thường gặp."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: code smells"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "continuous integration",
+ "uk": "/kənˌtɪn.ju.əs ˌɪn.tɪˈɡreɪ.ʃən/",
+ "us": "/kənˌtɪn.ju.əs ˌɪn.t̬əˈɡreɪ.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[U]",
+     "def": "a way of working in which programmers join their code together often and test it each time",
+     "vi": "tích hợp liên tục",
+     "ex": [
+      {
+       "en": "Continuous integration finds mistakes early.",
+       "vi": "Tích hợp liên tục giúp tìm ra lỗi sớm."
+      },
+      {
+       "en": "Every team here uses continuous integration.",
+       "vi": "Nhóm nào ở đây cũng dùng tích hợp liên tục."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "note": "Thường viết tắt là CI."
+}

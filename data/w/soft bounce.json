@@ -1,0 +1,32 @@
+{
+ "w": "soft bounce",
+ "uk": "/ˌsɒft ˈbaʊns/",
+ "us": "/ˌsɑːft ˈbaʊns/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "EMAIL",
+     "gram": "[C]",
+     "def": "an email that is returned for a short-term reason, such as a full inbox",
+     "vi": "thư bị trả lại tạm thời",
+     "ex": [
+      {
+       "en": "It was a soft bounce, so the system will try again.",
+       "vi": "Thư chỉ bị trả lại tạm thời nên hệ thống sẽ gửi lại."
+      },
+      {
+       "en": "A full mailbox causes a soft bounce.",
+       "vi": "Hộp thư đầy khiến thư bị trả lại tạm thời."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: soft bounces"
+  }
+ ],
+ "opp": [
+  "hard bounce"
+ ]
+}

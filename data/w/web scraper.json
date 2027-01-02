@@ -1,0 +1,32 @@
+{
+ "w": "web scraper",
+ "uk": "/ˈweb ˌskreɪ.pər/",
+ "us": "/ˈweb ˌskreɪ.pɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a program that collects information from web pages automatically",
+     "vi": "công cụ cào dữ liệu web",
+     "ex": [
+      {
+       "en": "The web scraper copies hotel prices every hour.",
+       "vi": "Công cụ này chép giá khách sạn mỗi giờ."
+      },
+      {
+       "en": "My web scraper broke when the site changed its design.",
+       "vi": "Công cụ cào dữ liệu của tôi hỏng khi trang web đổi giao diện."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: web scrapers"
+  }
+ ],
+ "fam": [
+  "web scraping (n)"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "w": "input validation",
+ "uk": "/ˈɪn.pʊt ˌvæl.ɪˌdeɪ.ʃən/",
+ "us": "/ˈɪn.pʊt ˌvæl.əˌdeɪ.ʃən/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[U]",
+     "def": "checking what users type to be sure it is safe and correct",
+     "vi": "kiểm tra dữ liệu nhập vào",
+     "ex": [
+      {
+       "en": "Weak input validation let the attackers in.",
+       "vi": "Kiểm tra dữ liệu nhập yếu đã để kẻ tấn công lọt vào."
+      },
+      {
+       "en": "Input validation rejects dates like 31 February.",
+       "vi": "Việc kiểm tra dữ liệu nhập sẽ loại những ngày như 31 tháng 2."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

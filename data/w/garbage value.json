@@ -1,0 +1,29 @@
+{
+ "w": "garbage value",
+ "uk": "/ˈɡɑː.bɪdʒ ˌvæl.juː/",
+ "us": "/ˈɡɑːr.bɪdʒ ˌvæl.juː/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a meaningless number that a variable has before you give it a real value",
+     "vi": "giá trị rác",
+     "ex": [
+      {
+       "en": "The program printed a garbage value because x was never set.",
+       "vi": "Chương trình in ra giá trị rác vì x chưa được gán."
+      },
+      {
+       "en": "Start the counter at zero to avoid garbage values.",
+       "vi": "Hãy đặt bộ đếm bằng 0 từ đầu để tránh giá trị rác."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: garbage values"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "media query",
+ "uk": "/ˈmiː.di.ə ˌkwɪə.ri/",
+ "us": "/ˈmiː.di.ə ˌkwɪr.i/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "WEB DESIGN",
+     "gram": "[C]",
+     "def": "a rule in a page's style code that changes the design for different screen sizes",
+     "vi": "truy vấn media (đổi giao diện theo màn hình)",
+     "ex": [
+      {
+       "en": "This media query hides the sidebar on phones.",
+       "vi": "Truy vấn media này ẩn thanh bên trên điện thoại."
+      },
+      {
+       "en": "Write a media query for screens under 600 pixels.",
+       "vi": "Hãy viết một truy vấn media cho màn hình dưới 600 điểm ảnh."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: media queries"
+  }
+ ]
+}

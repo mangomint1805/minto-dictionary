@@ -1,0 +1,28 @@
+{
+ "w": "bitwise",
+ "uk": "/ˈbɪt.waɪz/",
+ "us": "/ˈbɪt.waɪz/",
+ "entries": [
+  {
+   "pos": "adjective",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "only before noun",
+     "def": "working on the separate bits (0s and 1s) of numbers",
+     "vi": "theo từng bit",
+     "ex": [
+      {
+       "en": "The function uses a bitwise operator to save time.",
+       "vi": "Hàm dùng một toán tử theo bit để tiết kiệm thời gian."
+      },
+      {
+       "en": "Bitwise operations are very fast.",
+       "vi": "Các phép toán theo bit chạy rất nhanh."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "context window",
+ "uk": "/ˈkɒn.tekst ˌwɪn.dəʊ/",
+ "us": "/ˈkɑːn.tekst ˌwɪn.doʊ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "AI",
+     "gram": "[C]",
+     "def": "the amount of text that an AI model can keep in mind at one time",
+     "vi": "cửa sổ ngữ cảnh",
+     "ex": [
+      {
+       "en": "The report is too long for the model's context window.",
+       "vi": "Báo cáo quá dài so với cửa sổ ngữ cảnh của mô hình."
+      },
+      {
+       "en": "Newer models have a much larger context window.",
+       "vi": "Các mô hình mới có cửa sổ ngữ cảnh lớn hơn nhiều."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: context windows"
+  }
+ ]
+}

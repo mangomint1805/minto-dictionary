@@ -1,0 +1,29 @@
+{
+ "w": "reverse proxy",
+ "uk": "/rɪˌvɜːs ˈprɒk.si/",
+ "us": "/rɪˌvɝːs ˈprɑːk.si/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "NETWORKS",
+     "gram": "[C]",
+     "def": "a server that receives visitors' requests and passes them to the right machine behind it",
+     "vi": "máy chủ proxy ngược",
+     "ex": [
+      {
+       "en": "The reverse proxy hides our real servers from visitors.",
+       "vi": "Máy chủ proxy ngược che các máy chủ thật của chúng tôi khỏi người ghé trang."
+      },
+      {
+       "en": "One reverse proxy can serve five websites.",
+       "vi": "Một máy chủ proxy ngược có thể phục vụ năm trang web."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: reverse proxies"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "w": "local variable",
+ "uk": "/ˌləʊ.kəl ˈveə.ri.ə.bəl/",
+ "us": "/ˌloʊ.kəl ˈver.i.ə.bəl/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a named value that can be used only inside one part of a program",
+     "vi": "biến cục bộ",
+     "ex": [
+      {
+       "en": "The local variable disappears when the function ends.",
+       "vi": "Biến cục bộ biến mất khi hàm kết thúc."
+      },
+      {
+       "en": "Use local variables where you can.",
+       "vi": "Hãy dùng biến cục bộ khi có thể."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: local variables"
+  }
+ ],
+ "opp": [
+  "global variable"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "greedy algorithm",
+ "uk": "/ˌɡriː.di ˈæl.ɡə.rɪ.ðəm/",
+ "us": "/ˌɡriː.di ˈæl.ɡə.rɪ.ðəm/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a method that always takes the best choice at each step without looking ahead",
+     "vi": "thuật toán tham lam",
+     "ex": [
+      {
+       "en": "A greedy algorithm is fast but not always right.",
+       "vi": "Thuật toán tham lam nhanh nhưng không phải lúc nào cũng đúng."
+      },
+      {
+       "en": "Giving change with the biggest coins first is a greedy algorithm.",
+       "vi": "Trả tiền thừa bằng đồng xu lớn nhất trước là một thuật toán tham lam."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: greedy algorithms"
+  }
+ ]
+}

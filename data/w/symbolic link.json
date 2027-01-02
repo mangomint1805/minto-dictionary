@@ -1,0 +1,30 @@
+{
+ "w": "symbolic link",
+ "uk": "/sɪmˌbɒl.ɪk ˈlɪŋk/",
+ "us": "/sɪmˌbɑː.lɪk ˈlɪŋk/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a small file that points to another file or folder",
+     "vi": "liên kết tượng trưng",
+     "ex": [
+      {
+       "en": "The symbolic link opens a folder on another disk.",
+       "vi": "Liên kết tượng trưng mở một thư mục trên ổ đĩa khác."
+      },
+      {
+       "en": "If you delete the real file, the symbolic link stops working.",
+       "vi": "Nếu bạn xóa tệp thật, liên kết tượng trưng sẽ hỏng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: symbolic links"
+  }
+ ],
+ "note": "Thường gọi tắt là \"symlink\"."
+}

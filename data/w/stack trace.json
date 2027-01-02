@@ -1,0 +1,29 @@
+{
+ "w": "stack trace",
+ "uk": "/ˈstæk ˌtreɪs/",
+ "us": "/ˈstæk ˌtreɪs/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a list, shown after an error, of the functions that were running at that moment",
+     "vi": "dấu vết ngăn xếp (danh sách hàm khi lỗi)",
+     "ex": [
+      {
+       "en": "Send me the whole stack trace.",
+       "vi": "Gửi tôi toàn bộ dấu vết ngăn xếp."
+      },
+      {
+       "en": "The stack trace points to line 42.",
+       "vi": "Dấu vết ngăn xếp chỉ tới dòng 42."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: stack traces"
+  }
+ ]
+}

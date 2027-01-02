@@ -1,0 +1,28 @@
+{
+ "w": "exception handling",
+ "uk": "/ɪkˈsep.ʃən ˌhænd.lɪŋ/",
+ "us": "/ɪkˈsep.ʃən ˌhænd.lɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "writing code that deals with unexpected errors so that the program does not stop",
+     "vi": "xử lý ngoại lệ",
+     "ex": [
+      {
+       "en": "Exception handling keeps the program running after an error.",
+       "vi": "Xử lý ngoại lệ giúp chương trình tiếp tục chạy sau khi có lỗi."
+      },
+      {
+       "en": "The chapter on exception handling is short.",
+       "vi": "Chương về xử lý ngoại lệ khá ngắn."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "foreign key",
+ "uk": "/ˌfɒr.ən ˈkiː/",
+ "us": "/ˌfɔːr.ən ˈkiː/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "DATABASES",
+     "gram": "[C]",
+     "def": "a column in one table of a database that points to a row in another table",
+     "vi": "khóa ngoại",
+     "ex": [
+      {
+       "en": "The customer number is a foreign key in the orders table.",
+       "vi": "Mã khách hàng là khóa ngoại trong bảng đơn hàng."
+      },
+      {
+       "en": "You need a foreign key to connect the two tables.",
+       "vi": "Bạn cần một khóa ngoại để nối hai bảng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: foreign keys"
+  }
+ ]
+}

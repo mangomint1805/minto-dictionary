@@ -1,0 +1,32 @@
+{
+ "w": "deduplicate",
+ "uk": "/ˌdiːˈdjuː.plɪ.keɪt/",
+ "us": "/ˌdiːˈduː.plə.keɪt/",
+ "entries": [
+  {
+   "pos": "verb",
+   "senses": [
+    {
+     "gw": "DATA",
+     "gram": "[T]",
+     "def": "to remove repeated items from a set of data",
+     "vi": "loại bỏ dữ liệu trùng lặp",
+     "ex": [
+      {
+       "en": "We need to deduplicate the customer list.",
+       "vi": "Chúng ta cần loại các mục trùng trong danh sách khách hàng."
+      },
+      {
+       "en": "The script deduplicates the photos automatically.",
+       "vi": "Kịch bản tự động loại các ảnh trùng lặp."
+      }
+     ]
+    }
+   ],
+   "forms": "deduplicated, deduplicated, deduplicating"
+  }
+ ],
+ "fam": [
+  "deduplication (n)"
+ ]
+}

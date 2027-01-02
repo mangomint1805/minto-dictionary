@@ -1,0 +1,28 @@
+{
+ "w": "gradient descent",
+ "uk": "/ˌɡreɪ.di.ənt dɪˈsent/",
+ "us": "/ˌɡreɪ.di.ənt dɪˈsent/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "AI",
+     "gram": "[U]",
+     "def": "a method that improves a model by many small steps, each making its mistakes a little smaller",
+     "vi": "phương pháp hạ gradient",
+     "ex": [
+      {
+       "en": "Gradient descent is like walking down a hill in fog.",
+       "vi": "Hạ gradient giống như đi xuống đồi trong sương mù."
+      },
+      {
+       "en": "Most AI models are trained with some form of gradient descent.",
+       "vi": "Hầu hết mô hình AI được huấn luyện bằng một dạng hạ gradient."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

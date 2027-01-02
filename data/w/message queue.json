@@ -1,0 +1,29 @@
+{
+ "w": "message queue",
+ "uk": "/ˈmes.ɪdʒ ˌkjuː/",
+ "us": "/ˈmes.ɪdʒ ˌkjuː/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a list of messages that wait until a program is ready to deal with them",
+     "vi": "hàng đợi thông điệp",
+     "ex": [
+      {
+       "en": "Orders go into a message queue during busy hours.",
+       "vi": "Vào giờ cao điểm, đơn hàng được đưa vào hàng đợi."
+      },
+      {
+       "en": "The message queue is growing because one server is down.",
+       "vi": "Hàng đợi đang dài ra vì một máy chủ bị sập."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: message queues"
+  }
+ ]
+}

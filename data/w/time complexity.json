@@ -1,0 +1,28 @@
+{
+ "w": "time complexity",
+ "uk": "/ˈtaɪm kəmˌplek.sə.ti/",
+ "us": "/ˈtaɪm kəmˌplek.sə.t̬i/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "how the time a method needs grows when there is more data",
+     "vi": "độ phức tạp thời gian",
+     "ex": [
+      {
+       "en": "Binary search has a better time complexity than checking every item.",
+       "vi": "Tìm kiếm nhị phân có độ phức tạp thời gian tốt hơn so với dò từng phần tử."
+      },
+      {
+       "en": "The interviewer asked about the time complexity of my answer.",
+       "vi": "Người phỏng vấn hỏi về độ phức tạp thời gian trong lời giải của tôi."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

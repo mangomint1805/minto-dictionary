@@ -1,0 +1,29 @@
+{
+ "w": "merge sort",
+ "uk": "/ˈmɜːdʒ ˌsɔːt/",
+ "us": "/ˈmɝːdʒ ˌsɔːrt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C or U]",
+     "def": "a way of sorting a list by cutting it into small parts, sorting them and joining them again",
+     "vi": "sắp xếp trộn",
+     "ex": [
+      {
+       "en": "Merge sort is much faster than bubble sort on long lists.",
+       "vi": "Với danh sách dài, sắp xếp trộn nhanh hơn nhiều so với sắp xếp nổi bọt."
+      },
+      {
+       "en": "The teacher showed merge sort with playing cards.",
+       "vi": "Thầy minh họa sắp xếp trộn bằng bộ bài."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: merge sorts"
+  }
+ ]
+}

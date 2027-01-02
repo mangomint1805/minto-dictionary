@@ -1,0 +1,29 @@
+{
+ "w": "state machine",
+ "uk": "/ˈsteɪt məˌʃiːn/",
+ "us": "/ˈsteɪt məˌʃiːn/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "a model of a system that can be in only one of a few conditions at a time",
+     "vi": "máy trạng thái",
+     "ex": [
+      {
+       "en": "A traffic light is a simple state machine: red, green, yellow.",
+       "vi": "Đèn giao thông là một máy trạng thái đơn giản: đỏ, xanh, vàng."
+      },
+      {
+       "en": "We drew the order process as a state machine.",
+       "vi": "Chúng tôi vẽ quy trình đặt hàng thành một máy trạng thái."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: state machines"
+  }
+ ]
+}

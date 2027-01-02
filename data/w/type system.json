@@ -1,0 +1,29 @@
+{
+ "w": "type system",
+ "uk": "/ˈtaɪp ˌsɪs.təm/",
+ "us": "/ˈtaɪp ˌsɪs.təm/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "the rules in a programming language about kinds of data, such as numbers and text",
+     "vi": "hệ thống kiểu",
+     "ex": [
+      {
+       "en": "The language has a strict type system.",
+       "vi": "Ngôn ngữ này có hệ thống kiểu chặt chẽ."
+      },
+      {
+       "en": "A good type system prevents silly mistakes.",
+       "vi": "Hệ thống kiểu tốt ngăn được các lỗi ngớ ngẩn."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: type systems"
+  }
+ ]
+}

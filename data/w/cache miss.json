@@ -1,0 +1,32 @@
+{
+ "w": "cache miss",
+ "uk": "/ˈkæʃ ˌmɪs/",
+ "us": "/ˈkæʃ ˌmɪs/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "COMPUTING",
+     "gram": "[C]",
+     "def": "when the data a computer needs is not in its fast temporary memory",
+     "vi": "lần truy cập trượt bộ nhớ đệm",
+     "ex": [
+      {
+       "en": "After a cache miss, the computer has to look in the main memory.",
+       "vi": "Sau khi trượt bộ nhớ đệm, máy tính phải tìm trong bộ nhớ chính."
+      },
+      {
+       "en": "Too many cache misses slow the program down.",
+       "vi": "Trượt bộ nhớ đệm quá nhiều làm chương trình chậm đi."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: cache misses"
+  }
+ ],
+ "opp": [
+  "cache hit"
+ ]
+}

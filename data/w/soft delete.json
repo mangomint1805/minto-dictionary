@@ -1,0 +1,29 @@
+{
+ "w": "soft delete",
+ "uk": "/ˌsɒft dɪˈliːt/",
+ "us": "/ˌsɑːft dɪˈliːt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "DATABASES",
+     "gram": "[C or U]",
+     "def": "hiding a piece of data and not really removing it, so that it can be brought back",
+     "vi": "xóa mềm (chỉ ẩn đi)",
+     "ex": [
+      {
+       "en": "With soft delete, an account can be restored within thirty days.",
+       "vi": "Nhờ xóa mềm, tài khoản có thể khôi phục trong ba mươi ngày."
+      },
+      {
+       "en": "The photos were only a soft delete, so we got them back.",
+       "vi": "Ảnh chỉ bị xóa mềm nên chúng tôi lấy lại được."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: soft deletes"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "w": "abstract class",
+ "uk": "/ˌæb.strækt ˈklɑːs/",
+ "us": "/ˌæb.strækt ˈklæs/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a class in a program that cannot make objects itself and is only used as a base for other classes",
+     "vi": "lớp trừu tượng",
+     "ex": [
+      {
+       "en": "Shape is an abstract class, and Circle inherits from it.",
+       "vi": "Shape là một lớp trừu tượng, còn Circle kế thừa từ nó."
+      },
+      {
+       "en": "You cannot create an object directly from an abstract class.",
+       "vi": "Bạn không thể tạo đối tượng trực tiếp từ một lớp trừu tượng."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: abstract classes"
+  }
+ ]
+}

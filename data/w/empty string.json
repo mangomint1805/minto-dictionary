@@ -1,0 +1,29 @@
+{
+ "w": "empty string",
+ "uk": "/ˌemp.ti ˈstrɪŋ/",
+ "us": "/ˌemp.ti ˈstrɪŋ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a piece of text in a program that contains no characters",
+     "vi": "chuỗi rỗng",
+     "ex": [
+      {
+       "en": "The function returns an empty string if there is no name.",
+       "vi": "Hàm trả về chuỗi rỗng nếu không có tên."
+      },
+      {
+       "en": "An empty string is not the same as null.",
+       "vi": "Chuỗi rỗng không giống với null."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: empty strings"
+  }
+ ]
+}

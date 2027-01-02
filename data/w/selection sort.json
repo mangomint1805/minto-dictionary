@@ -1,0 +1,28 @@
+{
+ "w": "selection sort",
+ "uk": "/sɪˈlek.ʃən ˌsɔːt/",
+ "us": "/səˈlek.ʃən ˌsɔːrt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[U]",
+     "def": "a simple way of sorting a list by finding the smallest item again and again",
+     "vi": "sắp xếp chọn",
+     "ex": [
+      {
+       "en": "In selection sort, you find the smallest number and move it to the front.",
+       "vi": "Trong sắp xếp chọn, bạn tìm số nhỏ nhất rồi đưa lên đầu."
+      },
+      {
+       "en": "Selection sort is fine for very short lists.",
+       "vi": "Sắp xếp chọn ổn với các danh sách rất ngắn."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

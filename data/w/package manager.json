@@ -1,0 +1,29 @@
+{
+ "w": "package manager",
+ "uk": "/ˈpæk.ɪdʒ ˌmæn.ɪ.dʒər/",
+ "us": "/ˈpæk.ɪdʒ ˌmæn.ə.dʒɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[C]",
+     "def": "a tool that installs, updates and removes programs or code libraries",
+     "vi": "trình quản lý gói",
+     "ex": [
+      {
+       "en": "Install the library with a package manager.",
+       "vi": "Hãy cài thư viện bằng trình quản lý gói."
+      },
+      {
+       "en": "The package manager updates everything with one command.",
+       "vi": "Trình quản lý gói cập nhật mọi thứ chỉ bằng một lệnh."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: package managers"
+  }
+ ]
+}

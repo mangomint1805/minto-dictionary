@@ -1,0 +1,29 @@
+{
+ "w": "packet sniffer",
+ "uk": "/ˈpæk.ɪt ˌsnɪf.ər/",
+ "us": "/ˈpæk.ɪt ˌsnɪf.ɚ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SECURITY",
+     "gram": "[C]",
+     "def": "a program that reads the data passing through a network",
+     "vi": "công cụ bắt gói tin",
+     "ex": [
+      {
+       "en": "The engineer used a packet sniffer to find the fault.",
+       "vi": "Kỹ sư dùng công cụ bắt gói tin để tìm lỗi."
+      },
+      {
+       "en": "A packet sniffer on public wifi can read unprotected messages.",
+       "vi": "Công cụ bắt gói tin trên wifi công cộng có thể đọc tin nhắn không được bảo vệ."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: packet sniffers"
+  }
+ ]
+}

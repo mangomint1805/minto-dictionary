@@ -1,0 +1,29 @@
+{
+ "w": "monkey patch",
+ "uk": "/ˈmʌŋ.ki ˌpætʃ/",
+ "us": "/ˈmʌŋ.ki ˌpætʃ/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "PROGRAMMING",
+     "gram": "[C]",
+     "def": "a quick change to how a program works while it is running, without touching the original code",
+     "vi": "vá tạm lúc chạy",
+     "ex": [
+      {
+       "en": "This monkey patch will break when the library is updated.",
+       "vi": "Bản vá tạm này sẽ hỏng khi thư viện được cập nhật."
+      },
+      {
+       "en": "We used a monkey patch until the real fix arrived.",
+       "vi": "Chúng tôi dùng bản vá tạm cho đến khi có bản sửa chính thức."
+      }
+     ]
+    }
+   ],
+   "forms": "số nhiều: monkey patches"
+  }
+ ]
+}

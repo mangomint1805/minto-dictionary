@@ -1,0 +1,32 @@
+{
+ "w": "merge conflict",
+ "uk": "/ˈmɜːdʒ ˌkɒn.flɪkt/",
+ "us": "/ˈmɝːdʒ ˌkɑːn.flɪkt/",
+ "entries": [
+  {
+   "pos": "noun",
+   "senses": [
+    {
+     "gw": "SOFTWARE",
+     "gram": "[C]",
+     "def": "a problem when two people have changed the same lines of code in different ways",
+     "vi": "xung đột khi gộp mã",
+     "ex": [
+      {
+       "en": "We both edited line 20, so there was a merge conflict.",
+       "vi": "Cả hai cùng sửa dòng 20 nên bị xung đột khi gộp."
+      },
+      {
+       "en": "It took an hour to fix the merge conflicts.",
+       "vi": "Mất một tiếng để xử lý các xung đột khi gộp."
+      }
+     ],
+     "pat": [
+      "resolve a merge conflict"
+     ]
+    }
+   ],
+   "forms": "số nhiều: merge conflicts"
+  }
+ ]
+}
