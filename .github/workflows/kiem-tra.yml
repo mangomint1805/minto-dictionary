@@ -11,8 +11,8 @@ jobs:
         run: |
           node tools/check.js
           for f in assets/*.js cap-nhat.js; do node --check "$f"; done
-      - name: data/core.json, data/nghia.json khớp với data/w
+      - name: các file trong data/ khớp với data/w
         run: |
-          cp data/core.json data/nghia.json /tmp/
           BASIC_SRC=/nonexistent node tools/build.js
-          diff -q /tmp/core.json data/core.json && diff -q /tmp/nghia.json data/nghia.json || (echo "Chạy lại: node tools/build.js" && exit 1)
+          git status --porcelain data | head -20
+          test -z "$(git status --porcelain data)" || (echo "Chạy lại: node tools/build.js rồi git add -A data" && exit 1)

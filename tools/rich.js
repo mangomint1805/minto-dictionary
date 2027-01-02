@@ -1,6 +1,8 @@
 // Danh sách từ cho web, tách 2 file để tải nhanh:
 //   data/core.json  (tải trước): từ, bậc, từ loại, nhãn, cách viết. Dòng: <số chữ trùng từ trước, hệ 36><phần còn lại>|bậc|số từ loại[|nhãn[|cách viết]]
 //   data/nghia.json (tải sau, chạy nền): nghĩa tiếng Việt ngắn, mỗi dòng một từ, cùng thứ tự.
+//   data/goi-y/<chữ đầu>.json: các dòng đầy đủ theo 2 chữ đầu, để gợi ý ngay khi gõ mà chưa cần tải 2 file trên.
+//     Nhóm quá MAX dòng thì {s:1, r: 30 dòng đầu} và chia tiếp theo chữ kế; nhóm 1 chữ chỉ giữ 30 dòng đầu.
 // v = mã phiên bản chung, web dùng để không ghép nhầm 2 file lệch nhau. Bên đọc trên web: assets/app.js.
 const fs = require('fs'), path = require('path'), crypto = require('crypto'), D = path.join(__dirname, '..', 'data');
 
@@ -20,6 +22,30 @@ function write(rows) {
   const v = crypto.createHash('md5').update(JSON.stringify(pos) + t + '\0' + g).digest('hex').slice(0, 10);
   fs.writeFileSync(path.join(D, 'core.json'), JSON.stringify({ v, pos, t }) + '\n');
   fs.writeFileSync(path.join(D, 'nghia.json'), JSON.stringify({ v, t: g }) + '\n');
+  shards(rows);
+}
+
+const MAX = 800, TOP = 30;
+// tên file: chữ a-z, số giữ nguyên, ký tự khác thành _<mã>_ (giống skey() trong assets/app.js)
+const skey = p => p.replace(/[^a-z0-9]/g, c => '_' + c.charCodeAt(0).toString(16) + '_');
+function shards(rows) {
+  const out = new Map();
+  const group = (list, n) => { const m = new Map(); for (const r of list) { if (r[0].length < n) continue; const k = r[0].slice(0, n); if (!m.has(k)) m.set(k, []); m.get(k).push(r); } return m; };
+  const top = (k, list) => { const t = list.slice(0, TOP), ex = list.find(r => r[0] === k); if (ex && !t.includes(ex)) t.push(ex); return t; };
+  function emit(k, list) {
+    if (list.length <= MAX || k.length >= 12) { out.set(skey(k) + '.json', { r: list }); return; }
+    out.set(skey(k) + '.json', { s: 1, r: top(k, list) });
+    for (const [k2, l2] of group(list, k.length + 1)) emit(k2, l2);
+  }
+  for (const [k, list] of group(rows, 1)) out.set(skey(k) + '.json', { r: top(k, list) });
+  for (const [k, list] of group(rows, 2)) emit(k, list);
+  const dir = path.join(D, 'goi-y');
+  fs.mkdirSync(dir, { recursive: true });
+  for (const f of fs.readdirSync(dir)) if (!out.has(f)) fs.unlinkSync(path.join(dir, f));
+  for (const [f, j] of out) {
+    const s = JSON.stringify(j) + '\n', p = path.join(dir, f);
+    if (!fs.existsSync(p) || fs.readFileSync(p, 'utf8') !== s) fs.writeFileSync(p, s);
+  }
 }
 
 // trả về [[từ, bậc, từ loại, nghĩa, nhãn?, cách viết?], …]

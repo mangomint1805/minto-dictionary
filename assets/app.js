@@ -46,30 +46,39 @@
   }
   function toast(m) { var t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = m; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 2200); }
   function norm(s) { return String(s || '').toLowerCase().trim().replace(/\s+/g, ' '); }
-  var VKC = [], TONES = /[\u0300\u0301\u0303\u0309\u0323]/g;
+  var VKC = [], DKC = [], TONES = /[\u0300\u0301\u0303\u0309\u0323]/g;
   function vkey(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\p{L}\p{M}]+/gu, function (t) { var m = t.match(TONES) || []; return t.replace(TONES, '') + m.join(''); }); }
   function deaccent(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd'); }
 
   /* ---------- nạp danh sách từ: chạy ngầm, trang không phải chờ (định dạng: tools/rich.js) ---------- */
   var readyP = null, fullP = null, CV = '';
   function getJson(u, o) { return fetch(u, o).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+  // nhường máy cho thao tác của người dùng giữa các lát việc nặng
+  var TASKS = [], CH = new MessageChannel();
+  CH.port1.onmessage = function () { TASKS.shift()(); };
+  function later(f) { TASKS.push(f); CH.port2.postMessage(0); }
   function fillCore(c) {
-    var L = c.t.split('\n'), prev = '';
+    var L = c.t.split('\n'), prev = '', k = 0;
     CV = c.v; RICH.length = 0;
-    for (var k = 0; k < L.length; k++) {
-      var a = L[k].split('|');
-      prev = prev.slice(0, parseInt(a[0].charAt(0), 36)) + a[0].slice(1);
-      var r = [prev, a[1], c.pos[a[2]], ''];
-      if (a.length > 3) r.push(a[3]);
-      if (a.length > 4) r.push(a[4]);
-      RICH.push(r); HAS[prev] = r;
-    }
+    return new Promise(function (res) {
+      (function slice() {
+        for (var end = Math.min(L.length, k + 4000); k < end; k++) {
+          var a = L[k].split('|');
+          prev = prev.slice(0, parseInt(a[0].charAt(0), 36)) + a[0].slice(1);
+          var old = own(HAS, prev) ? HAS[prev] : null, r = [prev, a[1], c.pos[a[2]], old ? old[3] : ''];
+          if (a.length > 3) r.push(a[3]);
+          if (a.length > 4) r.push(a[4]);
+          RICH.push(r); HAS[prev] = r;
+        }
+        if (k < L.length) later(slice); else res();
+      })();
+    });
   }
   function loadForms() {
     return new Promise(function (res) { var s = document.createElement('script'); s.src = 'data/forms.js?v=13'; s.onload = s.onerror = res; document.head.appendChild(s); });
   }
   function whenReady() {
-    return readyP || (readyP = Promise.all([getJson('data/core.json'), loadForms()]).then(function (x) { fillCore(x[0]); READY = true; arrived(); }).catch(function (e) { readyP = null; throw e; }));
+    return readyP || (readyP = Promise.all([getJson('data/core.json'), loadForms()]).then(function (x) { return fillCore(x[0]); }).then(function () { READY = true; arrived(); }).catch(function (e) { readyP = null; throw e; }));
   }
   var glossP = null;
   function getGloss() { if (!glossP) { glossP = getJson('data/nghia.json'); glossP.catch(function () { glossP = null; }); } return glossP; }
@@ -94,6 +103,33 @@
     });
   }
   function loadFail() { main.innerHTML = '<div class="basic"><p>Chưa tải được danh sách từ. Kiểm tra mạng rồi tải lại trang nhé.</p></div>'; }
+
+  /* ---------- dòng lẻ theo chữ đầu (data/goi-y/, data/hoc*.json): dùng khi chưa có cả danh sách ---------- */
+  var SH = {}, SHP = {};
+  function addRows(rows) { rows.forEach(function (r) { if (!own(HAS, r[0])) HAS[r[0]] = r; }); }
+  function skey(p) { return p.replace(/[^a-z0-9]/g, function (c) { return '_' + c.charCodeAt(0).toString(16) + '_'; }); }
+  function shardAt(url) {
+    return SHP[url] || (SHP[url] = fetch(url).then(function (r) { if (r.status === 404) return { r: [] }; if (!r.ok) throw 0; return r.json(); }).then(function (j) { addRows(j.r); SH[url] = j; return j; }).catch(function (e) { delete SHP[url]; throw e; }));
+  }
+  function gurl(k) { return 'data/goi-y/' + skey(k) + '.json'; }
+  // các dòng bắt đầu bằng q: {rows} nếu đã có, {need: url} nếu phải tải thêm
+  function prefixRows(q) {
+    var n = Math.min(2, q.length);
+    for (;;) {
+      var j = SH[gurl(q.slice(0, n))];
+      if (!j) return { need: gurl(q.slice(0, n)) };
+      if (j.s && q.length > n) { n++; continue; }
+      return { rows: j.r };
+    }
+  }
+  function rowFor(w) {
+    return (function walk(n) { return shardAt(gurl(w.slice(0, n))).then(function (j) { if (j.s && w.length > n && !own(HAS, w)) return walk(n + 1); }); })(Math.min(2, w.length));
+  }
+  function needWords(ws) {
+    var miss = ws.filter(function (w) { return w && !own(HAS, w); });
+    if (miss.length > 150) return whenFull();
+    return Promise.all(miss.map(rowFor));
+  }
 
   function loadBasic() {
     if (BASIC) return Promise.resolve(BASIC);
@@ -136,14 +172,33 @@
     if (w.length >= 4) { var m = w.length >= 7 ? 2 : 1, d = lev(w, t, m); if (d <= m) return 3 - d; }
     return 0;
   }
-  function near(q, lim) {
+  // mỗi chữ cái một bit; sửa tối đa m lỗi thì chữ cái của w vắng trong t không thể quá m (lọc trước, khỏi tính lev)
+  function mask(t) { var m = 0; for (var i = 0; i < t.length; i++) { var c = t.charCodeAt(i) - 97; m |= 1 << (c >= 0 && c < 26 ? c : 26); } return m; }
+  function bits(x) { var n = 0; while (x) { x &= x - 1; n++; } return n; }
+  var TOKM = null, TOKN = 0;
+  function* nearGen(q, lim) {
     var qw = toks(q); if (!qw.length || !RICH.length) return [];
-    if (!TOK) { TOK = {}; RICH.forEach(function (r, i) { toks(r[0]).forEach(function (t) { (TOK[t] || (TOK[t] = [])).push(i); }); }); TOKK = Object.keys(TOK); }
+    if (!TOKK || TOKN !== RICH.length) {
+      var T = Object.create(null), n = RICH.length;
+      for (var k = 0; k < n; k++) { if (!(k % 1000)) yield; var tk = toks(RICH[k][0]); for (var j = 0; j < tk.length; j++) (T[tk[j]] || (T[tk[j]] = [])).push(k); }
+      var keys = Object.keys(T), M = new Int32Array(keys.length);
+      for (var x = 0; x < keys.length; x++) M[x] = mask(keys[x]);
+      TOK = T; TOKK = keys; TOKM = M; TOKN = n;
+    }
     var F = window.MD_FORMS || {}, hit = {};
-    qw.forEach(function (w, k) {
-      var alt = F[w] && F[w] !== w ? F[w] : '', last = k === qw.length - 1, seenRow = {};
-      TOKK.forEach(function (t) { var m = Math.max(tokMatch(w, t, last), alt ? tokMatch(alt, t, false) : 0); if (!m) return; TOK[t].forEach(function (i) { if (seenRow[i]) return; seenRow[i] = 1; var h = hit[i] || (hit[i] = { n: 0, s: 0 }); h.n++; h.s += m; }); });
-    });
+    for (var wi = 0; wi < qw.length; wi++) {
+      var w = qw[wi], alt = F[w] && F[w] !== w ? F[w] : '', last = wi === qw.length - 1, seenRow = {}, mw = mask(w), ma = mask(alt);
+      var miss = w.length >= 4 ? (w.length >= 7 ? 2 : 1) : 0, amiss = alt.length >= 4 ? (alt.length >= 7 ? 2 : 1) : 0;
+      for (var ti = 0; ti < TOKK.length; ti++) {
+        if (!(ti % 2000)) yield;
+        var t = TOKK[ti], tm = TOKM[ti], m = 0;
+        // bỏ qua nhanh: không thể là trùng, tiền tố hay sai vài chữ
+        if (bits(mw & ~tm) <= miss || w.indexOf(t) === 0) m = tokMatch(w, t, last);
+        if (alt && (bits(ma & ~tm) <= amiss || alt.indexOf(t) === 0)) m = Math.max(m, tokMatch(alt, t, false));
+        if (!m) continue;
+        var L = TOK[t]; for (var y = 0; y < L.length; y++) { var i = L[y]; if (seenRow[i]) continue; seenRow[i] = 1; var h = hit[i] || (hit[i] = { n: 0, s: 0 }); h.n++; h.s += m; }
+      }
+    }
     var need = qw.length >= 3 ? qw.length - 1 : qw.length, res = [];
     Object.keys(hit).forEach(function (i) {
       var h = hit[i], r = RICH[i], hn = toks(r[0]).length || 1, n = Math.min(h.n, hn);
@@ -152,35 +207,76 @@
     });
     return res.sort(function (a, b) { return b.sc - a.sc || a.lv - b.lv; }).slice(0, lim || 8).map(function (x) { return RICH[x.i]; });
   }
+  function near(q, lim) { var g = nearGen(q, lim), r; do { r = g.next(); } while (!r.done); return r.value; }
   /* ---------- gợi ý khi gõ ---------- */
-  var inp = document.getElementById('q'), sug = document.getElementById('sug'), SEL = -1, LIST = [];
+  var inp = document.getElementById('q'), sug = document.getElementById('sug'), SEL = -1, LIST = [], JOB = 0;
+  function hideSug() { JOB++; sug.hidden = true; }
+  function waitRow(t) { return '<li class="wait"><small>' + t + '</small></li>'; }
   function suggest() {
     var q = norm(inp.value); SEL = -1;
+    var job = ++JOB;
     if (!q) { sug.hidden = true; return; }
-    if (!READY) { LIST = []; sug.innerHTML = '<li class="wait"><small>Đang tải danh sách từ…</small></li>'; sug.hidden = false; whenFull().catch(function () {}); return; }
-    var vn = /[^\x00-\x7f]/.test(q) || q.indexOf(' ') > 0 && !HAS[q], out = [], seen = {};
+    var vn = /[^\x00-\x7f]/.test(q) || q.indexOf(' ') > 0 && !HAS[q], viq = /[^\x00-\x7f]/.test(q), out = [], seen = {};
     var sv = showV();
+    // chữ viết tắt lưu không dấu chấm (eg, ie, etc): gõ "e.g", "i.e." hay "etc." vẫn ra
+    var qd = q.indexOf('.') >= 0 ? q.replace(/\./g, '') : q, rows = RICH;
+    if (!FULL) {
+      whenFull().catch(function () {}); // tải ngầm; xong thì arrived() gợi ý lại cho đủ
+      var P = prefixRows(qd || q);
+      if (P.need) {
+        if (sug.hidden || !LIST.length) { LIST = []; sug.innerHTML = waitRow('Đang tìm…'); sug.hidden = false; }
+        shardAt(P.need).then(function () { if (job === JOB && norm(inp.value) === q) suggest(); }, function () {});
+        return;
+      }
+      rows = P.rows;
+    }
     function add(w, info, full) { if (seen[w] || out.length >= 10 || !sv && bad(w)) return; seen[w] = 1; out.push([w, info, full]); }
     // gõ đúng một từ thô tục / miệt thị: vẫn hiện đầu danh sách (kèm nhãn), nhưng che nghĩa khi công tắc đang tắt
     var ex = HAS[q] ? q : (window.MD_FORMS || {})[q];
     if (ex && HAS[ex] && bad(ex)) { seen[ex] = 1; out.push([ex, sv ? HAS[ex][3] : 'Nghĩa đang ẩn, bấm để xem', 1]); }
-    // chữ viết tắt lưu không dấu chấm (eg, ie, etc): gõ "e.g", "i.e." hay "etc." vẫn ra
-    var qd = q.indexOf('.') >= 0 ? q.replace(/\./g, '') : q;
     if (qd !== q && qd && HAS[qd]) add(qd, HAS[qd][3], 1);
-    RICH.forEach(function (r) { if (r[0].indexOf(q) === 0 || qd !== q && qd.length > 1 && r[0].indexOf(qd) === 0) add(r[0], r[3], 1); });
+    for (var i = 0; i < rows.length && out.length < 10; i++) { var r = rows[i]; if (r[0].indexOf(q) === 0 || qd !== q && qd.length > 1 && r[0].indexOf(qd) === 0) add(r[0], r[3], 1); }
     if (BASIC) { var L = lemma(q); if (L !== q && (HAS[L] || BASIC.e[L])) add(L, '← ' + q, !!HAS[L]); BASIC.keys.forEach(function (k) { if (out.length < 10 && k.indexOf(q) === 0) add(k, (BASIC.e[k][1][0] || ['', []])[1].slice(0, 2).join(', '), !!HAS[k]); }); }
-    if (FULL && out.length < 10 && (vn || out.length < 3)) {
-      // khớp nghĩa tiếng Việt đúng dấu trước ("ngon" không ra "ngốn"); chỉ khi gõ không dấu mà không có nghĩa nào khớp đúng thì mới so kiểu bỏ dấu
-      var vq = vkey(q), vre = new RegExp('(^|[^\\p{L}\\p{M}])' + vq.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}\\p{M}])', 'u'), n0 = out.length;
-      RICH.forEach(function (r, i) { if (vre.test(VKC[i] || (VKC[i] = vkey(r[3])))) add(r[0], r[3], 1); });
-      var dq = deaccent(q); if (out.length === n0 && dq === q) RICH.forEach(function (r) { if (deaccent(r[3].toLowerCase()).indexOf(dq) >= 0) add(r[0], r[3], 1); });
-    }
-    if (out.length < 6 && q.length >= 4 && !/[^\x00-\x7f]/.test(q)) near(q, 8).forEach(function (r) { add(r[0], r[3], 1); });
-    if (vn && LR && /[^\x00-\x7f]/.test(q)) out.unshift([q, '', 0, 'vi']); else if (LR && out.length < 4 && q.length > 2 && !HAS[q]) out.push([q, '', 0, 'vi']);
-    LIST = out;
-    sug.innerHTML = out.map(function (o, i) { if (o[3] === 'vi') return '<li role="option" id="sg' + i + '" data-vi="' + esc(o[0]) + '" class="tovi"><b>🔁 Tìm từ tiếng Anh có nghĩa “' + esc(o[0]) + '”</b></li>'; return item(o, i); }).join('');
     function item(o, i) { var vt = bad(o[0]) && (TAGV[rtag(o[0])] || TAGV[rtag((window.MD_FORMS || {})[o[0]])]); return '<li role="option" id="sg' + i + '" data-w="' + esc(o[0]) + '"><b>' + esc(disp(o[0])) + '</b>' + (vt ? '<span class="tagchip v' + (/miệt/.test(vt) ? ' slur' : '') + '">' + esc(vt) + '</span>' : '') + (o[2] ? '<span class="full" title="Có đủ nghĩa, ví dụ, cấu trúc và từ đi kèm">có ví dụ</span>' : '') + '<small>' + esc(o[1]) + '</small></li>'; }
-    sug.hidden = !out.length;
+    function paint(more) {
+      var list = out.slice();
+      if (vn && LR && viq) list.unshift([q, '', 0, 'vi']); else if (!more && LR && list.length < 4 && q.length > 2 && !HAS[q]) list.push([q, '', 0, 'vi']);
+      LIST = list;
+      sug.innerHTML = list.map(function (o, i) { if (o[3] === 'vi') return '<li role="option" id="sg' + i + '" data-vi="' + esc(o[0]) + '" class="tovi"><b>🔁 Tìm từ tiếng Anh có nghĩa “' + esc(o[0]) + '”</b></li>'; return item(o, i); }).join('') + (more && !out.length ? waitRow('Đang tìm thêm…') : '');
+      sug.hidden = !sug.innerHTML;
+    }
+    var slowVi = out.length < 10 && (vn || out.length < 3), slowNear = out.length < 6 && q.length >= 4 && !viq;
+    if (!slowVi && !slowNear) return paint(false);
+    paint(true);
+    if (FULL) runJob(job, slow(), function () { paint(false); });
+    // việc nặng: dò nghĩa tiếng Việt và tìm gần giống, chia lát để ô gõ không đơ
+    function* slow() {
+      if (slowVi && out.length < 10 && (vn || out.length < 3)) {
+        // khớp nghĩa tiếng Việt đúng dấu trước ("ngon" không ra "ngốn"); chỉ khi gõ không dấu mà không có nghĩa nào khớp đúng thì mới so kiểu bỏ dấu
+        var vq = vkey(q), vre = new RegExp('(^|[^\\p{L}\\p{M}])' + vq.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}\\p{M}])', 'u'), n0 = out.length, k, v;
+        for (k = 0; k < RICH.length && out.length < 10; k++) {
+          if (!(k % 500)) yield;
+          // gõ không dấu: nghĩa phải chứa đúng chuỗi đó thì mới khớp được, khỏi tách dấu
+          if (!viq && RICH[k][3].toLowerCase().indexOf(q) < 0) continue;
+          v = VKC[k] || (VKC[k] = vkey(RICH[k][3]));
+          if (v.indexOf(vq) >= 0 && vre.test(v)) add(RICH[k][0], RICH[k][3], 1);
+        }
+        var dq = deaccent(q);
+        if (out.length === n0 && dq === q) for (k = 0; k < RICH.length && out.length < 10; k++) {
+          if (!(k % 500)) yield;
+          if ((DKC[k] || (DKC[k] = deaccent(RICH[k][3].toLowerCase()))).indexOf(dq) >= 0) add(RICH[k][0], RICH[k][3], 1);
+        }
+      }
+      if (out.length < 6 && q.length >= 4 && !viq) (yield* nearGen(q, 8)).forEach(function (r) { add(r[0], r[3], 1); });
+    }
+  }
+  function runJob(job, gen, done) {
+    later(function step() {
+      if (job !== JOB) return;
+      var t = performance.now(), r;
+      do { r = gen.next(); } while (!r.done && performance.now() - t < 12);
+      if (r.done) done(); else later(step);
+    });
   }
   if (inp) {
     inp.addEventListener('focus', function () { loadBasic().then(suggest); });
@@ -189,22 +285,22 @@
       var n = LIST.length;
       if (e.key === 'ArrowDown' && n) { SEL = (SEL + 1) % n; paintSel(); e.preventDefault(); }
       else if (e.key === 'ArrowUp' && n) { SEL = (SEL - 1 + n) % n; paintSel(); e.preventDefault(); }
-      else if (e.key === 'Escape') sug.hidden = true;
+      else if (e.key === 'Escape') hideSug();
     });
     document.getElementById('sf').addEventListener('submit', function (e) {
       e.preventDefault(); var q = norm(inp.value);
+      if (SEL >= 0 && LIST[SEL]) return LIST[SEL][3] === 'vi' ? goVi(LIST[SEL][0]) : go(LIST[SEL][0]);
       // chưa có danh sách từ: từ tiếng Anh thì mở thẳng, còn tiếng Việt thì chờ tải xong đã
       if (!READY) { if (!q) return; if (!/[^\x00-\x7f]/.test(q)) return go(q); return whenReady().then(function () { if (norm(inp.value) === q) { if (LR && !HAS[q]) goVi(q); else go(q); } }, loadFail); }
-      if (SEL >= 0) return LIST[SEL][3] === 'vi' ? goVi(LIST[SEL][0]) : go(LIST[SEL][0]);
       if (LR && /[^\x00-\x7f]/.test(q) && !HAS[q]) return goVi(q);
       var w = LIST[0] && LIST[0][0] === q && LIST[0][3] !== 'vi' ? LIST[0][0] : q; if (w) go(w);
     });
     sug.addEventListener('mousedown', function (e) { var li = e.target.closest('li'); if (!li) return; e.preventDefault(); if (li.className === 'wait') return; if (li.hasAttribute('data-vi')) goVi(li.getAttribute('data-vi')); else go(li.getAttribute('data-w')); });
-    document.addEventListener('click', function (e) { if (!e.target.closest('.sbox')) sug.hidden = true; });
+    document.addEventListener('click', function (e) { if (!e.target.closest('.sbox')) hideSug(); });
   }
   function paintSel() { [].forEach.call(sug.children, function (li, i) { li.setAttribute('aria-selected', String(i === SEL)); }); if (SEL >= 0) inp.setAttribute('aria-activedescendant', 'sg' + SEL); }
 
-  function go(w) { sug.hidden = true; inp.blur(); history.pushState(null, '', link(w)); route(); window.scrollTo(0, 0); }
+  function go(w) { hideSug(); inp.blur(); history.pushState(null, '', link(w)); route(); window.scrollTo(0, 0); }
   var LAST = location.search;
   window.addEventListener('popstate', function () { if (location.search === LAST) return; route(); });
   document.addEventListener('click', function (e) {
@@ -217,7 +313,7 @@
     var a = e.target.closest('a[href^="?"]'); if (!a || e.metaKey || e.ctrlKey || a.target) return;
     e.preventDefault(); var h = a.getAttribute('href');
     if (/^\?w=/.test(h) && h.indexOf('&') < 0) return go(decodeURIComponent(h.slice(3)));
-    sug.hidden = true; history.pushState(null, '', h); route(); window.scrollTo(0, 0);
+    hideSug(); history.pushState(null, '', h); route(); window.scrollTo(0, 0);
   });
 
   /* ---------- flashcard (dùng chung với web TOEIC/IELTS) ---------- */
@@ -539,18 +635,39 @@
     if (wod) box.innerHTML = '<a class="w" href="' + link(wod[0]) + '">' + esc(disp(wod[0])) + '</a><p style="margin:4px 0 0"><em>' + esc(wod[2]) + '</em> — ' + esc(wod[3]) + '</p>';
   }
 
+  function waiting(p, then) {
+    var seq = SEQ; main.innerHTML = '<p class="muted" style="margin-top:24px">Đang tải…</p>';
+    return p.then(function () { if (seq === SEQ) then(); }, function () { if (seq === SEQ) loadFail(); });
+  }
+  // trang chỉ cần dòng của một ít từ: trả về cách lấy đúng những dòng đó (khỏi chờ cả từ điển)
+  function pageNeeds(P, p) {
+    var find = function (L, id) { var x = (L || []).filter(function (x) { return x.id === id; })[0]; return x ? x.words : []; };
+    var hoc = function () { return shardAt('data/hoc.json'); };
+    if (p === 'toeic') return P.get('t') ? hoc : function () { return Promise.resolve(); };
+    if (p === 'lop') return P.get('u') ? hoc : function () { return Promise.resolve(); };
+    if (p === 'long' || p === 'viet-tat') return function () { return shardAt('data/hoc-tag.json'); };
+    if (p === 'so-tu' || p === 'on-tap') return function () { return needWords(Object.keys(cards())); };
+    if (/^(bo|nghe|chieu|in)$/.test(p)) {
+      if (p !== 'bo' && (P.get('u') || P.get('tp'))) return hoc;
+      if (p !== 'bo' && P.get('so')) return function () { return needWords(Object.keys(cards())); };
+      if (P.get('w')) return function () { return needWords(P.get('w').split('~').map(norm).slice(0, 120)); };
+    }
+    return null;
+  }
+  // trả về Promise nếu còn đang chờ dữ liệu
   function route() {
     LAST = location.search; SEQ++; document.onkeydown = null; if (CL) CL.leave();
     var P = new URLSearchParams(location.search), w = P.get('w'), p = P.get('p'), v = P.get('vi');
-    // trang nào cần danh sách từ thì chờ: câu sai / ngữ pháp / sổ từ chỉ cần READY, còn lại cần cả nghĩa ngắn
-    if (v || /^(bo|nghe|chieu|in|loi|ngu-phap|so-tu|on-tap|quiz|toeic|lop|long|viet-tat)$/.test(p || '')) {
-      var light = !v && /^(loi|ngu-phap|so-tu|on-tap)$/.test(p);
-      if (light ? !READY : !FULL) {
-        if (!light) getGloss(); // trang này cần cả 2 file: tải song song cho nhanh
-        var seq = SEQ; main.innerHTML = '<p class="muted" style="margin-top:24px">Đang tải danh sách từ…</p>';
-        return (light ? whenReady() : whenFull()).then(function () { if (seq === SEQ) route(); }, function () { if (seq === SEQ) loadFail(); });
-      }
-    }
+    function show() { dispatch(P, w, p, v); }
+    if (v) { if (READY) return show(); if (LR) LR.loadVi(); return waiting(whenReady(), show); }
+    if (FULL) return show();
+    var need = p ? pageNeeds(P, p) : null;
+    if (need) return waiting(need(), show);
+    if (p === 'loi' || p === 'ngu-phap') return READY ? show() : waiting(whenReady(), show);
+    if (p === 'bo' || p === 'quiz') return waiting(whenFull(), show);
+    return show();
+  }
+  function dispatch(P, w, p, v) {
     if (LR && v) return LR.vi(v);
     if (CL && p === 'bo') return CL.set(P);
     if (CL && p === 'nghe') return CL.dictation(P);
@@ -567,8 +684,8 @@
     if (w) showWord(w); else showHome();
   }
   function wodFor(day) { if (!RICH.length) return null; var i = (((day * 7919) % RICH.length) + RICH.length) % RICH.length, k = 0; while (badAny(RICH[i][0]) && k++ < RICH.length) i = (i + 1) % RICH.length; return RICH[i]; }
-  function goVi(q) { sug.hidden = true; inp.blur(); history.pushState(null, '', '?vi=' + encodeURIComponent(q)); route(); window.scrollTo(0, 0); }
-  var LR = window.MD_LEARN ? window.MD_LEARN({ esc: esc, disp: disp, link: link, J: J, S: S, toast: toast, norm: norm, deaccent: deaccent, RICH: RICH, HAS: HAS, main: main, inp: inp, POSS: POSS, POSV: POSV, SPK: SPK, hw: hw, cards: cards, cardFrom: cardFrom, wod: wodFor, bad: bad, badAny: badAny, rtag: rtag, showV: showV }) : null;
+  function goVi(q) { hideSug(); inp.blur(); history.pushState(null, '', '?vi=' + encodeURIComponent(q)); route(); window.scrollTo(0, 0); }
+  var LR = window.MD_LEARN ? window.MD_LEARN({ esc: esc, disp: disp, link: link, J: J, S: S, toast: toast, norm: norm, deaccent: deaccent, RICH: RICH, HAS: HAS, main: main, inp: inp, POSS: POSS, POSV: POSV, SPK: SPK, hw: hw, cards: cards, cardFrom: cardFrom, wod: wodFor, bad: bad, badAny: badAny, rtag: rtag, showV: showV, ready: whenReady, cv: function () { return CV; } }) : null;
   var CL = window.MD_CLASS && LR ? window.MD_CLASS({ esc: esc, disp: disp, link: link, J: J, S: S, toast: toast, norm: norm, RICH: RICH, HAS: HAS, main: main, inp: inp, SPK: SPK, cards: cards, bad: bad, showV: showV, say: say, route: function () { route(); } }, LR) : null;
   /* ---------- ⚙ Cài đặt: công tắc "Hiện từ thô tục" (mặc định tắt) ---------- */
   function settingsUi() {
@@ -585,7 +702,11 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', settingsUi); else settingsUi();
-  route();
-  // trang từ tự nạp danh sách sau khi đã hiện mục từ; các trang khác nạp ngay
-  if (!new URLSearchParams(location.search).get('w')) whenFull().catch(function () {});
+  var first = route(), P0 = new URLSearchParams(location.search);
+  // trang từ tự nạp danh sách sau khi đã hiện mục từ; trang khác nạp ngầm sau khi đã hiện trang.
+  // Tra Việt → Anh, câu sai, ngữ pháp chỉ cần phần nhẹ nên chưa tải phần nghĩa.
+  if (!P0.get('w') && !P0.get('vi') && !/^(loi|ngu-phap)$/.test(P0.get('p') || '')) {
+    var bg = function () { whenFull().catch(function () {}); };
+    if (first) first.then(bg); else bg();
+  }
 })();

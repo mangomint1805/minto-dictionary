@@ -318,7 +318,16 @@ window.MD_LEARN = function (A) {
   var VIP = null;
   function loadVi() {
     if (VIP) return VIP;
-    return (VIP = new Promise(function (res) { var s = document.createElement('script'); s.src = 'data/vi.js?v=13'; s.onload = function () { res(window.MD_VI || []); }; s.onerror = function () { VIP = null; res([]); }; document.head.appendChild(s); }));
+    var get = function (o) { return fetch('data/vi.json', o).then(function (r) { if (!r.ok) throw 0; return r.json(); }); };
+    // số thứ tự trong vi.json phải khớp core.json cùng phiên bản; lệch (web vừa cập nhật) thì tải lại bản mới
+    return (VIP = Promise.all([get(), A.ready()]).then(function (x) { if (x[0].v === A.cv()) return x[0]; return get({ cache: 'reload' }).then(function (j) { if (j.v !== A.cv()) throw 0; return j; }); }).then(function (j) {
+      var rows = [], L = j.t.split('\n'), at = 0;
+      for (var k = 0; k < L.length; k++) {
+        var p = L[k].split('§'); at += parseInt(p[0], 36);
+        for (var e = 1; e < p.length; e++) { if (!p[e]) continue; var S2 = p[e].split('¦'); for (var s = 0; s < S2.length; s++) if (S2[s]) rows.push([at, e - 1, s, S2[s]]); }
+      }
+      return rows;
+    }).catch(function () { VIP = null; return []; }));
   }
   var IDIOM = /^(idiom|phrase)$/, TONE = /[\u0300\u0301\u0303\u0309\u0323]/g;
   // "huỷ" và "hủy", "hoà" và "hòa" viết khác chỗ đặt dấu: đưa dấu thanh về cuối âm tiết để so cho khớp
@@ -331,6 +340,9 @@ window.MD_LEARN = function (A) {
     // Gõ không dấu mà vẫn là chữ đúng ("ngon", "ma", "ban"): nếu có nghĩa khớp đúng y chữ đó thì bỏ các nghĩa chỉ khớp khi bỏ dấu ("ngốn", "mã", "bán")
     var hits = [], exact = false;
     for (var i = 0; i < rows.length; i++) {
+      // lọc nhanh trước (bỏ dấu), chỉ dòng có thể khớp mới so kỹ
+      var d0 = rows[i][5] || (rows[i][5] = A.deaccent(rows[i][3].toLowerCase()));
+      if (d0.indexOf(dq) < 0) continue;
       var v = rows[i][4] || (rows[i][4] = vkey(rows[i][3])), sc = 0, ex = false;
       if (v.indexOf(q) >= 0) {
         var segs = v.split(/[,;\/()]|\s[-–]\s/).map(function (x) { return x.trim(); });
@@ -387,5 +399,5 @@ window.MD_LEARN = function (A) {
   }
   function viHits(q, cb) { loadVi().then(function (rows) { cb(viSearch(q, rows)); }); }
 
-  return { addRow: addRow, delCard: delCard, notebook: notebook, review: review, quiz: quiz, quizState: quizState, toeic: toeic, lop: lop, topicChips: topicChips, vi: vi, viHits: viHits, tagList: tagList, stats: stats, today: today };
+  return { loadVi: loadVi, addRow: addRow, delCard: delCard, notebook: notebook, review: review, quiz: quiz, quizState: quizState, toeic: toeic, lop: lop, topicChips: topicChips, vi: vi, viHits: viHits, tagList: tagList, stats: stats, today: today };
 };

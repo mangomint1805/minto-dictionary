@@ -21,7 +21,22 @@ for (const r of RICH) {
   }
 }
 fs.writeFileSync(path.join(R, 'data/tags.js'), '/* Tạo bởi tools/build_learn.js — đừng sửa tay. Trang Tiếng lóng / Viết tắt: [từ, nghĩa, 1 = cả mục | 0 = một nghĩa] */\nwindow.MD_TAGS=' + JSON.stringify(TG) + ';\n');
-fs.writeFileSync(path.join(R, 'data/vi.js'), '/* Tạo bởi tools/build_learn.js — đừng sửa tay. [số thứ tự từ trong MD_RICH, mục, nghĩa, nghĩa tiếng Việt] */\nwindow.MD_VI=' + JSON.stringify(VI) + ';\n');
+// dòng đầy đủ của các từ trong trang Tiếng lóng / Viết tắt, để trang đó khỏi chờ cả từ điển
+const pick = ws => JSON.stringify({ r: [...new Set(ws)].map(w => RICH[IDX[w]]).filter(Boolean) }) + '\n';
+fs.writeFileSync(path.join(R, 'data/hoc-tag.json'), pick([...TG.slang, ...TG.abbr].map(x => x[0])));
+// data/vi.json: mỗi dòng một từ "<cách từ trước mấy số, hệ 36>§mục§mục…", trong mục các nghĩa cách nhau bằng ¦ (nghĩa bỏ qua để trống)
+{
+  const by = new Map();
+  for (const [i, ei, si, vi] of VI) {
+    if (/[§¦\n]/.test(vi)) throw new Error('Nghĩa có ký tự § ¦ hoặc xuống dòng: ' + RICH[i][0]);
+    if (!by.has(i)) by.set(i, []);
+    const e = by.get(i); (e[ei] || (e[ei] = []))[si] = vi;
+  }
+  let prev = 0;
+  const t = [...by].map(([i, e]) => { const d = (i - prev).toString(36); prev = i; return [d, ...Array.from(e, x => x ? Array.from(x, y => y || '').join('¦') : '')].join('§'); }).join('\n');
+  const v = JSON.parse(fs.readFileSync(path.join(R, 'data/core.json'), 'utf8')).v;
+  fs.writeFileSync(path.join(R, 'data/vi.json'), JSON.stringify({ v, t }) + '\n');
+}
 
 // ---- Nhãn TOEIC theo chủ đề (thứ tự hiện trên web)
 const TOPICS = [
@@ -80,4 +95,10 @@ if (fs.existsSync(UF)) {
   }
   fs.writeFileSync(path.join(R, 'data/lop.js'), '/* Tạo bởi tools/build_learn.js từ tools/lop/units.json — đừng sửa tay. as = cụm từ trong bài ứng với từ gốc */\nwindow.MD_LOP=' + JSON.stringify(LOP) + ';\n');
   console.log('lớp:', LOP.length, 'bài,', nm, 'mục khớp từ điển, chưa khớp', nmiss.length + (nmiss.length ? ' (' + nmiss.slice(0, 15).join(', ') + '…)' : ''));
+}
+// dòng đầy đủ của các từ trong chủ đề TOEIC và bài học (trang ?p=toeic&t=, ?p=lop&u=)
+{
+  const win = {}, load = f => { if (fs.existsSync(path.join(R, f))) new Function('window', fs.readFileSync(path.join(R, f), 'utf8'))(win); };
+  load('data/toeic.js'); load('data/lop.js');
+  fs.writeFileSync(path.join(R, 'data/hoc.json'), pick([].concat(...(win.MD_TOEIC || []).map(t => t.words), ...(win.MD_LOP || []).map(u => u.words))));
 }
